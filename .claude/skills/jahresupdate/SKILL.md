@@ -13,8 +13,8 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 
 - `generate_csvs.sh` führt pro Region `csv/<region>/<region>.py` aus (falls vorhanden) und danach
   `generate_from_config.py --status=done` für jede Config. Configs mit `status: in-progress` werden übersprungen.
-- Skript-Regionen prüfen zuerst `cache:` in der Config. Ist ein Cache-Eintrag gesetzt, wird nur
-  `cache/<datei>.csv` kopiert und **nichts heruntergeladen**. Der Cache ist eingefroren, damit sich die
+- Skript-Regionen prüfen zuerst `cache:` in der Config. Ist ein Cache-Eintrag gesetzt **und** `status: done`,
+  wird nur `cache/<datei>.csv` kopiert und **nichts heruntergeladen**. Bei `status: in-progress` lädt das Skript neu. Der Cache ist eingefroren, damit sich die
   Daten nicht ändern, wenn die Quelle verschwindet oder Unsinn liefert.
 - In der CI (`.github/workflows/deploy.yml` und `update_database.yml`, Schritt "Load data in cache")
   werden die Cache-Dateien per `wget` von Dropbox geholt. `cache/` ist in `.gitignore`.
@@ -54,8 +54,9 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
 
 ### 2. Skript-Regionen (Open Data & ICS)
 
-1. Config auf Bearbeitung stellen: `start_date`/`end_date` aufs Zieljahr, `status: in-progress`,
-   **`cache:`-Block vorübergehend entfernen** (sonst lädt das Skript nur die alte Cache-Datei).
+1. Config auf Bearbeitung stellen: `start_date`/`end_date` aufs Zieljahr, `status: in-progress`.
+   Der `cache:`-Block bleibt stehen (er wird bei `in-progress` ignoriert bzw. von zimmerberg.py für den Merge gebraucht).
+   Vorher die aktuellen Cache-Dateien sichern (z.B. ins Scratchpad), damit man vergleichen kann.
 2. Quelle prüfen:
    - Zürich: `year` in `csv/zurich/zurich.py` anpassen; prüfen ob alle URLs 200 liefern
      (`curl -sL -o /dev/null -w '%{http_code}'`). Datensatznamen ändern sich gelegentlich → auf
@@ -76,14 +77,18 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
    Plausibilität: Jede Zone/jeder Abfalltyp sollte über das ganze Jahr verteilt Termine haben,
    Anzahl ungefähr wie im Vorjahr (Vorjahreswerte stehen in `cache/<region>.csv`, falls vorhanden – vor dem
    Überschreiben vergleichen!). Stichprobe von 2–3 Daten gegen den offiziellen Kalender der Gemeinde.
-   Zimmerberg/entsorglos: Das ICS kann Termine aus Wiederholungsregeln über das publizierte Jahr hinaus
-   enthalten – nur übernehmen, wenn die Gemeinde den Kalender fürs Zieljahr offiziell publiziert hat.
+   Zimmerberg/entsorglos: `calendar.ics` liefert nur ein **rollendes Fenster (heute bis heute + 1 Jahr)**;
+   vergangene Abfuhren verschwinden aus dem Feed. `zimmerberg.py` übernimmt deshalb alle Termine vor heute
+   aus `cache/<gemeinde>.csv` und ab heute den Feed – die lokale Cache-Datei muss also vorhanden sein.
+   Wird vor dem 1. Januar aktualisiert, fehlen die letzten Dezembertage des Zieljahres → im Januar nochmals
+   laufen lassen und die CSVs erneut hochladen. Ob die Termine offiziell sind: `CREATED` der Events im
+   Zieljahr prüfen (frisch erfasst = publiziert) und dass an Feiertagen keine Abfuhren liegen.
 5. Cache einfrieren:
    - `cp csv/<region>/<region>.csv cache/<region>.csv` (Stationen analog, falls im Cache).
    - **User** lädt die Datei in Dropbox hoch und ersetzt die bestehende Datei (Link bleibt dann gleich).
      Claude lädt nichts selbst hoch. Bei neuer Region/neuem Link: User nach dem Link fragen und die
      `wget -O cache/<datei> '<link>'`-Zeile in **beiden** Workflows (`deploy.yml`, `update_database.yml`) ergänzen.
-   - Config: `cache:`-Block wieder einfügen, `status: done`.
+   - Config: `status: done` (und `cache:`-Block ergänzen, falls die Region noch keinen hatte).
 6. `uv run validate_config.py` und `npm test` (Tests brauchen evtl. eine lokale DB, siehe README).
 
 ### 3. Regel-Config-Regionen
@@ -119,7 +124,8 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
 
 ## Stolpersteine aus früheren Jahren
 
-- Ein vergessener `cache:`-Eintrag führt dazu, dass still die alten Daten verwendet werden.
+- Ein vergessenes `status: done` bzw. ein fehlender `cache:`-Eintrag führt dazu, dass die Region in der CI
+  neu herunterlädt oder ganz fehlt; eine nicht hochgeladene Dropbox-Datei dazu, dass still die alten Daten verwendet werden.
 - Früher wurden Skripte mit `sys.exit(0)` am Anfang "abgeschaltet" – solche Zeilen entfernen.
 - Neue Kategorien in Quell-Daten (z.B. `Metall` statt `Altmetall`, `Wertstoffsammelstelle (verlängert)`)
   brechen das Mapping.
