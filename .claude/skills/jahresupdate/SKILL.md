@@ -1,0 +1,127 @@
+---
+name: jahresupdate
+description: Jährliche Aktualisierung der OpenERZ-Abfuhrdaten aller Gemeinden auf das neue Jahr (Configs, Download-Skripte, Cache/Dropbox, Workflows). Verwenden bei "Daten fürs neue Jahr", "Jahreswechsel", "Gemeinde X aktualisieren", "Daten 2027 einspielen" oder wenn Regionen-Configs veraltete start_date/end_date haben.
+---
+
+# Jahresupdate OpenERZ
+
+Ziel: Für jede Region in `config/regions/*.yml` liegen Kalenderdaten für das Zieljahr vor,
+der Status ist `done` und die CI kann die Daten aus dem Cache laden.
+Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
+
+## Wie die Daten fliessen (wichtig zum Verständnis)
+
+- `generate_csvs.sh` führt pro Region `csv/<region>/<region>.py` aus (falls vorhanden) und danach
+  `generate_from_config.py --status=done` für jede Config. Configs mit `status: in-progress` werden übersprungen.
+- Skript-Regionen prüfen zuerst `cache:` in der Config. Ist ein Cache-Eintrag gesetzt, wird nur
+  `cache/<datei>.csv` kopiert und **nichts heruntergeladen**. Der Cache ist eingefroren, damit sich die
+  Daten nicht ändern, wenn die Quelle verschwindet oder Unsinn liefert.
+- In der CI (`.github/workflows/deploy.yml` und `update_database.yml`, Schritt "Load data in cache")
+  werden die Cache-Dateien per `wget` von Dropbox geholt. `cache/` ist in `.gitignore`.
+- `zimmerberg.py` erzeugt die CSVs für adliswil, horgen, kilchberg, langnau, oberrieden, richterswil,
+  rueschlikon, thalwil und waedenswil (Quelle `https://<gemeinde>.entsorglos.swiss/calendar.ics`).
+
+## Regionstypen
+
+| Typ | Regionen | Quelle |
+|---|---|---|
+| Open Data CSV | zurich, basel, stgallen | Jahres-URL (Zürich: `year = "…"` in `zurich.py`) bzw. Gesamt-Datensatz |
+| ICS-Skript | uster, duebendorf, wetzikon, winterthur, zimmerberg (9 Gemeinden) | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern |
+| Regel-Config | bassersdorf, embrach, gossau-zh, hombrechtikon, seon, wangen-bruttisellen, wiesendangen | Abfallkalender (PDF/Website) der Gemeinde, manuell in YAML-Regeln übertragen |
+
+Beim Start immer `uv run status_config.py` bzw. `check_coverage.py` laufen lassen, um den aktuellen Stand zu sehen;
+die Tabelle oben kann veraltet sein.
+
+## Ablauf pro Region
+
+Arbeite eine Region (bzw. Zimmerberg als Gruppe) nach der anderen ab und committe pro Region/Gruppe
+(Commit-Stil: `Add new <region> data for <jahr>` / `Update <region> data`).
+
+Fortschritt wird in einem GitHub-Issue "Update <jahr>" mit Checkliste verfolgt (2027: metaodi/openerz#209).
+Zu Beginn das Issue lesen (`gh issue view <nr> --repo metaodi/openerz`). Gibt es noch keins, eine Checkliste
+nach Regionstyp gruppiert vorschlagen und erst auf Wunsch des Users erstellen. Ist eine Region fertig,
+die Checkbox abhaken (Body mit `gh issue edit --body-file` aktualisieren) und den Commit mit `refs #<nr>` referenzieren.
+Neue Erkenntnisse (z.B. neue Quell-URL, Quelle noch nicht publiziert) als Notiz beim jeweiligen Punkt ergänzen.
+
+### 1. Bestandsaufnahme
+```bash
+uv run status_config.py
+uv run .claude/skills/jahresupdate/scripts/check_coverage.py --year <jahr>
+```
+Liegt das CSV lokal noch nicht vor, ist das normal (CSV-Dateien sind gitignored).
+Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8): Skripte direkt mit
+`.venv/bin/python3 <skript>` ausführen und den User darauf hinweisen.
+
+### 2. Skript-Regionen (Open Data & ICS)
+
+1. Config auf Bearbeitung stellen: `start_date`/`end_date` aufs Zieljahr, `status: in-progress`,
+   **`cache:`-Block vorübergehend entfernen** (sonst lädt das Skript nur die alte Cache-Datei).
+2. Quelle prüfen:
+   - Zürich: `year` in `csv/zurich/zurich.py` anpassen; prüfen ob alle URLs 200 liefern
+     (`curl -sL -o /dev/null -w '%{http_code}'`). Datensatznamen ändern sich gelegentlich → auf
+     data.stadt-zuerich.ch nach "entsorgungskalender" suchen.
+   - Basel/St. Gallen: Datensatz enthält mehrere Jahre; prüfen, bis wann Daten vorhanden sind.
+     St. Gallen publiziert oft nur halbjährlich → `end_date` entsprechend setzen.
+   - ICS-Gemeinden: Die Gemeinden publizieren oft neue Dokument-IDs (`_doc/…`, `_rtr/publikation_…`, `apid=…`).
+     Website der Gemeinde (Abfallkalender/Entsorgung) im Browser öffnen und neue ICS-Links pro Zone holen.
+     Prüfen, dass das ICS tatsächlich Termine im Zieljahr enthält – nicht nur Ausläufer bis Januar/März.
+3. Skript laufen lassen: `uv run csv/<region>/<region>.py` (Zimmerberg: `uv run csv/zimmerberg/zimmerberg.py`).
+   Unbekannte Kategorien im ICS führen zu KeyErrors im `waste_type`-Mapping → Mapping ergänzen
+   (gültige Typen in `config/waste_types.yml`) oder bewusst ignorieren (z.B. `other_categories` in zimmerberg.py).
+4. Prüfen:
+   ```bash
+   uv run sort_csv.py -i csv/<region>/<region>.csv -o csv/<region>/<region>.csv -s "col_date, waste_type"
+   uv run .claude/skills/jahresupdate/scripts/check_coverage.py --year <jahr> --detail <region>
+   ```
+   Plausibilität: Jede Zone/jeder Abfalltyp sollte über das ganze Jahr verteilt Termine haben,
+   Anzahl ungefähr wie im Vorjahr (Vorjahreswerte stehen in `cache/<region>.csv`, falls vorhanden – vor dem
+   Überschreiben vergleichen!). Stichprobe von 2–3 Daten gegen den offiziellen Kalender der Gemeinde.
+   Zimmerberg/entsorglos: Das ICS kann Termine aus Wiederholungsregeln über das publizierte Jahr hinaus
+   enthalten – nur übernehmen, wenn die Gemeinde den Kalender fürs Zieljahr offiziell publiziert hat.
+5. Cache einfrieren:
+   - `cp csv/<region>/<region>.csv cache/<region>.csv` (Stationen analog, falls im Cache).
+   - **User** lädt die Datei in Dropbox hoch und ersetzt die bestehende Datei (Link bleibt dann gleich).
+     Claude lädt nichts selbst hoch. Bei neuer Region/neuem Link: User nach dem Link fragen und die
+     `wget -O cache/<datei> '<link>'`-Zeile in **beiden** Workflows (`deploy.yml`, `update_database.yml`) ergänzen.
+   - Config: `cache:`-Block wieder einfügen, `status: done`.
+6. `uv run validate_config.py` und `npm test` (Tests brauchen evtl. eine lokale DB, siehe README).
+
+### 3. Regel-Config-Regionen
+
+1. Aktuellen Abfallkalender der Gemeinde für das Zieljahr finden (Gemeinde-Website, meist PDF).
+   Ist er noch nicht publiziert: Region auf `in-progress` lassen und im Abschluss-Bericht vermerken.
+2. Config analog zur bestehenden Struktur und `config/example.yml` neu schreiben:
+   - `start_date`/`end_date` aufs Zieljahr.
+   - Wiederkehrende Abfuhren als Regel (`weekly every Tuesday`, `every 1st Wednesday of the month` …),
+     einzelne Daten als `YYYY-MM-DD # Kommentar`.
+   - `exclude:` mit den Feiertagen des Zieljahres (Neujahr, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai,
+     Auffahrt, Pfingstmontag, 1. August, Weihnachten, Stephanstag – nur jene, die laut Kalender ausfallen),
+     Wochentag als Kommentar. Ostern-abhängige Daten selbst berechnen (z.B. `python -c "from dateutil.easter import easter; print(easter(<jahr>))"`).
+   - Ersatzdaten (verschobene Abfuhren) explizit in den jeweiligen `schedule` aufnehmen.
+3. Generieren und prüfen:
+   ```bash
+   uv run validate_config.py
+   uv run generate_from_config.py -c config/regions/<region>.yml -o csv/<region>/<region>.csv --verbose
+   uv run .claude/skills/jahresupdate/scripts/check_coverage.py --year <jahr> --detail <region>
+   ```
+   Alle Termine gegen das PDF abgleichen (bei wenigen Einzeldaten vollständig, bei Regeln Stichproben
+   inkl. aller Feiertagswochen).
+4. `status: done` setzen, wenn alles stimmt.
+
+### 4. Abschluss
+
+- Dokumentation nachführen, falls sich Gemeinden/Typen geändert haben (`docs/README.md`, `csv/README.md`,
+  `test/test.api.js`).
+- `CHANGELOG.md` ergänzen.
+- Dem User eine Übersicht geben: welche Regionen `done`, welche noch offen (und warum), welche Dateien
+  er in Dropbox hochladen muss, und dass danach der Workflow "Update data in database" manuell gestartet werden muss.
+- Nicht selbst pushen, Workflows auslösen oder Releases erstellen, ausser der User verlangt es.
+
+## Stolpersteine aus früheren Jahren
+
+- Ein vergessener `cache:`-Eintrag führt dazu, dass still die alten Daten verwendet werden.
+- Früher wurden Skripte mit `sys.exit(0)` am Anfang "abgeschaltet" – solche Zeilen entfernen.
+- Neue Kategorien in Quell-Daten (z.B. `Metall` statt `Altmetall`, `Wertstoffsammelstelle (verlängert)`)
+  brechen das Mapping.
+- St. Gallen-/Basel-CSV: `quoting=csv.QUOTE_MINIMAL` und `encoding='utf-8-sig'` nötig.
+- Winterthur/Wetzikon-Skripte enthalten pro Zone und Abfalltyp eine eigene URL – alle prüfen.
