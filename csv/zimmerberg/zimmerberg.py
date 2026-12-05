@@ -5,6 +5,7 @@ import os
 import csv
 import re
 import logging
+from datetime import date
 from openerzpy import download as dl
 from openerzpy import parse_ics
 from openerzpy import csv_file
@@ -89,6 +90,7 @@ other_categories = [
     'Wertstoffsammelstelle (verlängert)',
     'Abfälle Räbenchilbi',
     'Christbäume',
+    'Häckseldienst Anmeldeschluss',
 ]
 
 
@@ -123,10 +125,31 @@ def generate_muni_csv(muni, config):
     dl.download_file(url, cal_path)
 
     events = parse_ics.parse_file(cal_path)
+
+    # entsorglos.swiss only publishes a rolling window (today until today + 1 year),
+    # past recurring collections are removed from the feed.
+    # Keep all entries before today from the previous cache file and add the feed from today on.
+    cutoff = date.today().isoformat()
     output_rows = []
+    cache_loaded = False
+    if cache_config and cache_config.get("calendar"):
+        cache_path = os.path.join(__location__, '..', '..', cache_config["calendar"])
+        if os.path.exists(cache_path):
+            with open(cache_path, encoding='utf-8') as f:
+                old_rows = [r for r in csv.DictReader(f) if r['col_date'] < cutoff]
+            log.info(f"Keep {len(old_rows)} entries before {cutoff} from {cache_config['calendar']}")
+            output_rows.extend(old_rows)
+            cache_loaded = True
+        else:
+            log.warning(f"Cache file {cache_path} not found, entries before {cutoff} will be missing")
+
     for event in events:
         m = re.match(r'(?P<art>.*?)( (Zone|Tour) (?P<zone>\w+?)(?P<rest>.*))?$', event['summary'])
         if m['art'] in other_categories:
+            continue
+        col_date = event['start_date'].date().isoformat()
+        if cache_loaded and col_date < cutoff:
+            # older entries are taken from the cache
             continue
         area = ''
         if m['zone']:
@@ -135,12 +158,18 @@ def generate_muni_csv(muni, config):
             'region': muni,
             'area': area,
             'zip': config['zip'],
-            'col_date': event['start_date'].date().isoformat(),
+            'col_date': col_date,
             'waste_type': waste_type(m['art']),
             'description': '',
         }
         output_rows.append(out)
-    csv_file.write_calendar_to_csv(csv_path, output_rows)
+
+    # the feed sometimes contains the same collection twice
+    unique_rows = {}
+    for row in output_rows:
+        key = (row['area'], row['waste_type'], row['col_date'])
+        unique_rows.setdefault(key, row)
+    csv_file.write_calendar_to_csv(csv_path, list(unique_rows.values()))
 
 try:
     for muni, config in municipalities.items():
