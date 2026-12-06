@@ -14,6 +14,18 @@ describe('make sure the server is running (test.api)', function() {
         console.log('Server initialized');
     });
 
+    describe('CORS headers', function() {
+        it('should allow requests from other origins', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/parameter/regions',
+                headers: { origin: 'https://metaodi.ch' }
+            });
+            response.statusCode.should.equal(200);
+            should(response.headers['access-control-allow-origin']).equal('https://metaodi.ch');
+        });
+    });
+
     describe('/api/stations is working', function() {
         it('should return something', async function() {
             var response = await server.inject({
