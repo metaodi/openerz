@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project follows [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased][unreleased]
+### Changed
+- The API documentation is now an OpenAPI 3.0 specification, served at `/openapi.json`. The old `/swagger.json` URL permanently redirects (301) to `/openapi.json`
+- Upgrade ESLint to v10 and simplify the ESLint config
+- Update dependencies (`@hapi/hapi`, `@hapi/inert`, `dotenv`, `pg`)
+
+### Removed
+- Remove unused `lint` package from the production dependencies
 
 ## [9.6.0] - 2026-01-05
 ### Added
