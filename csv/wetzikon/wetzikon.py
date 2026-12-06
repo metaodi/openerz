@@ -4,6 +4,7 @@ import sys
 import os
 import re
 import logging
+import csv
 import time
 from datetime import datetime, date, timedelta
 from openerzpy import download as dl
@@ -209,7 +210,23 @@ try:
         cache.copy_file_from_cache(cache_config["calendar"], csv_path) 
         sys.exit(0)
 
+    # the ICS feeds only contain entries from today on, past collections are removed.
+    # Keep all entries before today from the previous cache file and add the feeds from today on.
+    cutoff = date.today().isoformat()
     output_rows = []
+    cache_loaded = False
+    if cache_config and cache_config.get("calendar"):
+        cache_path = os.path.join(__location__, '..', '..', cache_config["calendar"])
+        if os.path.exists(cache_path):
+            with open(cache_path, encoding='utf-8') as f:
+                old_rows = [r for r in csv.DictReader(f) if r['col_date'] < cutoff]
+            log.info(f"Keep {len(old_rows)} entries before {cutoff} from {cache_config['calendar']}")
+            output_rows.extend(old_rows)
+            cache_loaded = True
+        else:
+            log.warning(f"Cache file {cache_path} not found, entries before {cutoff} will be missing")
+
+    start_date, end_date = parse_config.date_range(config)
     for data in source:
         zone = data['area']
         wt_config = data['waste_type']
@@ -219,7 +236,6 @@ try:
         print(f"Download URL: {data['url']}")
         dl.download_file(data['url'], cal_path)
 
-        start_date, end_date = parse_config.date_range(config)
         events = parse_ics.parse_file(cal_path, start_date, end_date)
         for event in events:
             log.debug(event)
@@ -229,12 +245,17 @@ try:
             if event['summary'] in ignore_entries:
                 continue
 
+            col_date = event['start_date'].date().isoformat()
+            if cache_loaded and col_date < cutoff:
+                # older entries are taken from the cache
+                continue
+
             try:
                 out = {
                     'region': 'wetzikon',
                     'area': zone,
                     'zip': '8620',
-                    'col_date': event['start_date'].date().isoformat(),
+                    'col_date': col_date,
                     'waste_type': wt_config,
                     'description': '',
                 }
@@ -244,8 +265,16 @@ try:
                 raise
         time.sleep(20)
 
+    # only keep entries within start_date/end_date of the config (in refresh mode the end date is extended)
+    start, end = start_date.date().isoformat(), end_date.date().isoformat()
+    unique_rows = {}
+    for row in output_rows:
+        if start <= row['col_date'] < end:
+            unique_rows.setdefault((row['area'], row['waste_type'], row['col_date']), row)
+    log.info(f"Keep {len(unique_rows)} of {len(output_rows)} entries between {start} and {end} (exclusive)")
+
     log.info("Start writing wetzikon.csv")
-    csv_file.write_calendar_to_csv(csv_path, output_rows)
+    csv_file.write_calendar_to_csv(csv_path, list(unique_rows.values()))
 
 except Exception:
     log.exception("Error in wetzikon.py")
