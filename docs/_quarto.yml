@@ -1,0 +1,62 @@
+project:
+  type: website
+  output-dir: _site
+  # only render the website pages (not README.md etc.)
+  render:
+    - "*.qmd"
+    - "news/*.qmd"
+  # files used by the raw HTML of the start page (not detected automatically)
+  resources:
+    - assets/
+
+lang: de
+
+website:
+  title: "OpenERZ"
+  description: "Abfuhrtermine für Kehricht, Grüngut, Papier, Karton und mehr – ansehen und als Kalender abonnieren."
+  site-url: "https://metaodi.ch/openerz/"
+  favicon: assets/img/logo.svg
+  open-graph: true
+  search: false
+  navbar:
+    logo: assets/img/logo.svg
+    logo-alt: "OpenERZ Logo"
+    left:
+      - href: index.qmd#termine
+        text: Termine
+      - href: index.qmd#anleitung
+        text: Abonnieren
+      - href: index.qmd#gemeinden
+        text: Gemeinden
+      - href: news.qmd
+        text: News
+      - href: api.qmd
+        text: API
+    right:
+      - icon: rss
+        href: news.xml
+        aria-label: "News als RSS-Feed"
+      - icon: github
+        href: https://github.com/metaodi/openerz
+        aria-label: "OpenERZ auf GitHub"
+  page-footer:
+    left: "Ein Projekt von Stefan Oderbolz · Logo: sigit milshtein, Noun Project (CC-BY 3.0)"
+    right:
+      - text: "GitHub"
+        href: https://github.com/metaodi/openerz
+      - text: "API-Dokumentation"
+        href: https://openerz.metaodi.ch/documentation
+      - text: "RSS"
+        href: news.xml
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/theme.scss]
+      dark: [cosmo, assets/theme-dark.scss]
+    respect-user-color-scheme: true
+    css: assets/css/app.css
+    toc: false
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: false

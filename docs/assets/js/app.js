@@ -86,6 +86,7 @@
     /* ---------------- Init ---------------- */
 
     function init() {
+        if (!$('filters')) { return; }
         readSelection();
         bindEvents();
         loadRegions().then(function () {
@@ -495,7 +496,7 @@
         });
         html += '</div>';
         if (dates.length > shown.length) {
-            html += '<div class="list-more"><button type="button" class="btn btn--ghost" id="list-more">' +
+            html += '<div class="list-more"><button type="button" class="oe-btn oe-btn--ghost" id="list-more">' +
                 'Weitere Termine anzeigen (' + (dates.length - shown.length) + ')</button></div>';
         }
         container.innerHTML = html;
@@ -605,7 +606,7 @@
     }
 
     function renderApiExample() {
-        if (!state.region || (state.areas.length && !state.area)) { return; }
+        if (!$('api-example') || !state.region || (state.areas.length && !state.area)) { return; }
         $('api-example').textContent = calendarUrl('json');
         $('api-example-note').textContent = 'Passend zu deiner Auswahl oben.';
     }
@@ -654,9 +655,9 @@
     function toast(msg) {
         var el = $('toast');
         el.textContent = msg;
-        el.classList.add('toast--show');
+        el.classList.add('oe-toast--show');
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () { el.classList.remove('toast--show'); }, 2200);
+        toastTimer = setTimeout(function () { el.classList.remove('oe-toast--show'); }, 2200);
     }
 
     /* ---------------- Formatting ---------------- */

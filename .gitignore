@@ -27,3 +27,8 @@ csv/**/*.ics
 !csv/wetzikon/wetzikon_stationen.csv
 !csv/wiesendangen/wiesendangen_stationen.csv
 !csv/winterthur/winterthur_stationen.csv
+
+# Quarto website (docs/)
+docs/_site/
+docs/.quarto/
+docs/**/*.quarto_ipynb

@@ -1,0 +1,45 @@
+# OpenERZ Website
+
+Quelle der Webseite <https://metaodi.ch/openerz/>, gebaut mit [Quarto](https://quarto.org).
+Diese Datei wird nicht mitgerendert.
+
+## Struktur
+
+| Datei / Ordner | Inhalt |
+|----------------|--------|
+| `_quarto.yml` | Projekt-Konfiguration: Navigation, Footer, Theme |
+| `index.qmd` | Startseite: Hero, Termin-App, neueste News, Anleitung, Gemeinden, Beispiele, FAQ |
+| `api.qmd` | Dokumentation des API |
+| `news.qmd` | News-Übersicht (Quarto-Listing, inkl. RSS-Feed `news.xml`) |
+| `news/` | News-Beiträge, ein `.qmd` pro Beitrag |
+| `assets/js/app.js` | Termin-App (Filter, Liste, Kalender, Abo-Links), lädt die Daten aus dem API |
+| `assets/css/app.css` | Stil der Termin-App und der Startseite |
+| `assets/theme.scss`, `assets/theme-dark.scss` | Farben des Quarto-Themes (hell/dunkel) |
+
+## News-Beitrag schreiben
+
+1. `news/_vorlage.qmd` kopieren nach `news/JJJJ-MM-TT-kurzer-titel.qmd`.
+2. Titel, Beschreibung, Datum und Kategorie ausfüllen (`Neue Daten`, `Neue Gemeinde`, `Webseite`, `API`).
+3. `draft: true` entfernen (oder auf `false` setzen), sobald der Beitrag erscheinen soll.
+4. Committen und nach `main` mergen – der Beitrag erscheint auf der Startseite, unter `/news.html` und im RSS-Feed.
+
+## Neue Gemeinde
+
+Die Liste der Gemeinden kommt aus dem API. Für den schönen Namen und die Beschreibung der Gebiete
+den Eintrag in `REGIONS` in `assets/js/app.js` ergänzen.
+
+## Lokal ansehen
+
+```bash
+cd docs
+quarto preview
+```
+
+Gegen ein lokal laufendes API testen: `?api=http://localhost:8080` an die URL der Startseite anhängen
+(nur `localhost`/`127.0.0.1` sind erlaubt).
+
+## Deployment
+
+Der Workflow `.github/workflows/website.yml` rendert die Seite bei jedem Push auf `main` (Änderungen in `docs/`)
+und veröffentlicht sie auf GitHub Pages. Dafür muss unter *Settings → Pages → Build and deployment* als
+Quelle **GitHub Actions** eingestellt sein.

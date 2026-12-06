@@ -1,0 +1,20 @@
+---
+title: "News"
+subtitle: "Neue Daten, neue Gemeinden und Neuerungen bei OpenERZ."
+listing:
+  contents: "news/*.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  date-format: "D[.&nbsp;]MMMM YYYY"
+  fields: [date, title, description, categories]
+  feed:
+    title: "OpenERZ News"
+    description: "Neue Abfuhrdaten, neue Gemeinden und Neuerungen bei OpenERZ."
+page-layout: full
+title-block-banner: false
+---
+
+Abonniere die News als [RSS-Feed](news.xml), um nichts zu verpassen.

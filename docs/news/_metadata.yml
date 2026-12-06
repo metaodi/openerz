@@ -1,0 +1,3 @@
+# defaults for all news posts
+author: "Stefan Oderbolz"
+date-format: "D[.&nbsp;]MMMM YYYY"

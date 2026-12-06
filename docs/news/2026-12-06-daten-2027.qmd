@@ -1,0 +1,24 @@
+---
+title: "Abfuhrdaten 2027 für 13 Gemeinden"
+description: "Für die Zimmerberg-Gemeinden, Dübendorf, Uster, Winterthur und St. Gallen sind die Termine für 2027 verfügbar."
+date: 2026-12-06
+categories: [Neue Daten]
+---
+
+Die ersten Gemeinden haben ihre Abfuhrkalender für 2027 veröffentlicht. Die Termine sind ab sofort in OpenERZ verfügbar:
+
+| Gemeinde | Daten bis |
+|----------|-----------|
+| Adliswil, Horgen, Kilchberg, Langnau a. A., Oberrieden, Richterswil, Rüschlikon, Thalwil, Wädenswil | 31.12.2027 |
+| Dübendorf | 31.12.2027 |
+| Uster | 31.12.2027 |
+| Winterthur | 31.12.2027 |
+| St. Gallen | 30.6.2027 |
+
+Für **St. Gallen** stellt die Stadt die Daten neu in einem anderen Format bereit (pro Strasse mit Abfuhrgebiet). Die Gebiete in OpenERZ bleiben gleich.
+
+Die übrigen Gemeinden folgen, sobald ihre Kalender für 2027 veröffentlicht sind.
+
+**Du hast den Kalender abonniert?** Dann musst du nichts tun – die neuen Termine erscheinen automatisch in deiner Kalender-App.
+
+[Termine für 2027 ansehen →](../index.qmd#termine)

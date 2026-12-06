@@ -1,0 +1,20 @@
+---
+# Vorlage für einen neuen News-Beitrag
+# 1. Datei kopieren nach news/JJJJ-MM-TT-kurzer-titel.qmd (ohne _ am Anfang, sonst wird sie ignoriert)
+# 2. Felder ausfüllen, Text schreiben
+# 3. Committen – der Beitrag erscheint auf der Startseite, unter /news.html und im RSS-Feed
+#
+# Kategorien (bitte möglichst diese verwenden):
+#   Neue Daten · Neue Gemeinde · Webseite · API
+#
+# Mit `draft: true` wird ein Beitrag nicht veröffentlicht.
+title: "Titel des Beitrags"
+description: "Ein Satz, der in der Übersicht angezeigt wird."
+date: 2027-01-01
+categories: [Neue Daten]
+draft: true
+---
+
+Text des Beitrags in Markdown.
+
+[Jetzt Termine ansehen →](../index.qmd#termine)

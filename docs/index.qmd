@@ -1,0 +1,303 @@
+---
+pagetitle: "OpenERZ – Abfuhrtermine als Kalender abonnieren"
+description: "Abfuhrtermine für Kehricht, Grüngut, Altpapier, Karton und mehr für Zürich, Basel, St. Gallen und viele weitere Gemeinden – ansehen und mit einem Klick als Kalender abonnieren."
+page-layout: custom
+anchor-sections: false
+listing:
+  - id: news-latest
+    contents: "news/*.qmd"
+    sort: "date desc"
+    type: grid
+    max-items: 3
+    grid-columns: 3
+    image-height: 0px
+    date-format: "D[.&nbsp;]MMMM YYYY"
+    fields: [date, title, description, categories]
+    feed: false
+---
+
+```{=html}
+<section class="hero">
+  <div class="oe-container hero__inner">
+    <div class="hero__text">
+      <p class="eyebrow">Offene Entsorgungsdaten für die Schweiz</p>
+      <h1>Nie mehr den Papiersack zu spät rausstellen.</h1>
+      <p class="lead">
+        OpenERZ sammelt die Abfuhrtermine von <strong><span data-region-count>über 20</span> Gemeinden</strong>
+        – Kehricht, Grüngut, Altpapier, Karton und mehr – und stellt sie als
+        <strong>abonnierbaren Kalender</strong> und als offenes <strong>API</strong> zur Verfügung.
+      </p>
+      <div class="hero__cta">
+        <a class="oe-btn oe-btn--primary oe-btn--lg" href="#termine">Meine Termine finden</a>
+        <a class="oe-btn oe-btn--ghost oe-btn--lg" href="#anleitung">So funktioniert's</a>
+      </div>
+    </div>
+    <ol class="hero__steps" id="so-gehts" aria-label="In drei Schritten zum Kalender">
+      <li><span class="step-num">1</span><div><strong>Gemeinde &amp; Gebiet wählen</strong><p>Grössere Gemeinden sind in Gebiete, Zonen oder PLZ aufgeteilt.</p></div></li>
+      <li><span class="step-num">2</span><div><strong>Abfallarten auswählen</strong><p>Nur was dich interessiert – z.B. Papier und Karton.</p></div></li>
+      <li><span class="step-num">3</span><div><strong>Kalender abonnieren</strong><p>Ein Klick genügt. Neue Termine erscheinen automatisch.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="oe-section" id="termine" aria-labelledby="termine-title">
+  <div class="oe-container">
+    <div class="oe-section__head">
+      <h2 id="termine-title">Termine finden</h2>
+      <p class="muted">Wähle deine Gemeinde – deine Auswahl wird im Link gespeichert, du kannst ihn also teilen oder als Lesezeichen ablegen.</p>
+    </div>
+
+    <div class="app">
+      <!-- Filters -->
+      <form class="oe-card filters" id="filters" onsubmit="return false" aria-label="Filter">
+        <div class="field">
+          <label for="region">Gemeinde</label>
+          <div class="select">
+            <select id="region" name="region">
+              <option value="">Gemeinde wählen …</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field" id="area-field" hidden>
+          <label for="area">Gebiet</label>
+          <div class="select">
+            <select id="area" name="area"></select>
+          </div>
+          <p class="hint" id="area-hint"></p>
+        </div>
+
+        <div class="field" id="types-field" hidden>
+          <div class="field__label-row">
+            <span class="label" id="types-label">Abfallarten</span>
+            <span class="link-buttons">
+              <button type="button" class="link-btn" id="types-all">Alle</button>
+              <button type="button" class="link-btn" id="types-none">Keine</button>
+            </span>
+          </div>
+          <div class="chips" id="types" role="group" aria-labelledby="types-label"></div>
+        </div>
+      </form>
+
+      <!-- Results -->
+      <div class="results">
+        <div class="oe-card empty-state" id="empty-state">
+          <img src="assets/img/logo.svg" alt="" width="56" height="56">
+          <h3>Wähle zuerst deine Gemeinde</h3>
+          <p class="muted">Danach siehst du hier alle kommenden Abfuhrtermine – als Liste oder im Monatskalender.</p>
+        </div>
+
+        <div id="results-content" hidden>
+          <div class="next" id="next" aria-live="polite"></div>
+
+          <!-- Subscribe -->
+          <div class="oe-card subscribe" id="abonnieren">
+            <div class="subscribe__head">
+              <div>
+                <h3>Diesen Kalender abonnieren</h3>
+                <p class="muted" id="subscribe-summary"></p>
+              </div>
+            </div>
+
+            <div class="sub-buttons">
+              <a class="sub-btn" id="sub-apple" href="#">
+                <span class="sub-btn__icon sub-btn__icon--apple" aria-hidden="true">📅</span>
+                <span><strong>Apple / iPhone</strong><small>Kalender-App öffnen</small></span>
+              </a>
+              <a class="sub-btn" id="sub-google" href="#" target="_blank" rel="noopener">
+                <span class="sub-btn__icon sub-btn__icon--google" aria-hidden="true">G</span>
+                <span><strong>Google Kalender</strong><small>auch für Android</small></span>
+              </a>
+              <a class="sub-btn" id="sub-outlook" href="#" target="_blank" rel="noopener">
+                <span class="sub-btn__icon sub-btn__icon--outlook" aria-hidden="true">O</span>
+                <span><strong>Outlook.com</strong><small>privates Konto</small></span>
+              </a>
+              <a class="sub-btn" id="sub-o365" href="#" target="_blank" rel="noopener">
+                <span class="sub-btn__icon sub-btn__icon--ms" aria-hidden="true">M</span>
+                <span><strong>Microsoft 365</strong><small>Geschäftskonto</small></span>
+              </a>
+            </div>
+
+            <label class="label" for="sub-url">Oder Kalender-URL kopieren</label>
+            <div class="copy-field">
+              <input id="sub-url" type="text" readonly spellcheck="false">
+              <button type="button" class="oe-btn oe-btn--primary" id="copy-url">Kopieren</button>
+            </div>
+            <p class="hint">
+              Diese URL in jeder Kalender-App mit «Kalender abonnieren» / «Aus dem Internet hinzufügen» einfügen.
+              <a href="#" id="dl-ics">.ics herunterladen</a> (einmaliger Import, ohne Updates) ·
+              <a href="#" id="dl-json" target="_blank" rel="noopener">als JSON</a>
+            </p>
+          </div>
+          <div class="oe-card">
+            <div class="toolbar">
+              <div class="segmented" role="tablist" aria-label="Ansicht">
+                <button type="button" role="tab" id="tab-list" aria-controls="view-list" aria-selected="true">Liste</button>
+                <button type="button" role="tab" id="tab-month" aria-controls="view-month" aria-selected="false">Kalender</button>
+              </div>
+              <label class="toggle" id="past-toggle">
+                <input type="checkbox" id="show-past">
+                <span>Vergangene anzeigen</span>
+              </label>
+            </div>
+
+            <div id="status" class="status" role="status" aria-live="polite"></div>
+
+            <div id="view-list" role="tabpanel" aria-labelledby="tab-list" class="list-view"></div>
+
+            <div id="view-month" role="tabpanel" aria-labelledby="tab-month" hidden>
+              <div class="month-nav">
+                <button type="button" class="icon-btn" id="month-prev" aria-label="Vorheriger Monat">‹</button>
+                <h3 id="month-title" aria-live="polite"></h3>
+                <button type="button" class="icon-btn" id="month-next" aria-label="Nächster Monat">›</button>
+                <button type="button" class="oe-btn oe-btn--small oe-btn--ghost" id="month-today">Heute</button>
+              </div>
+              <div class="month-grid" id="month-grid"></div>
+              <div class="day-detail" id="day-detail" aria-live="polite"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+::::: {#news .oe-section .oe-section--alt}
+:::: {.oe-container}
+::: {.oe-section__head .oe-section__head--row}
+<h2>Neuigkeiten</h2>
+<a class="oe-btn oe-btn--ghost oe-btn--small" href="news.html">Alle News →</a>
+
+:::
+
+::: {#news-latest}
+:::
+::::
+:::::
+
+::::: {#anleitung .oe-section}
+:::: {.oe-container}
+::: {.oe-section__head}
+<h2>So abonnierst du den Kalender</h2>
+<p class="muted">Ein <em>Abo</em> ist besser als ein einmaliger Import: Werden Termine angepasst oder kommt das neue Jahr dazu, aktualisiert sich dein Kalender von selbst.</p>
+
+:::
+
+::: {.panel-tabset}
+
+### iPhone / iPad
+
+1. Oben deine Gemeinde und Abfallarten wählen.
+2. Auf **«Apple / iPhone»** tippen.
+3. Im Dialog **«Abonnieren»** bestätigen und *Hinzufügen* wählen.
+
+Alternativ: *Einstellungen → Kalender → Accounts → Account hinzufügen → Andere → Kalenderabo hinzufügen* und die kopierte URL einfügen.
+
+### Google Kalender / Android
+
+1. Auf **«Google Kalender»** klicken (am besten am Computer).
+2. Hinzufügen bestätigen – der Kalender erscheint unter «Weitere Kalender».
+3. Auf Android erscheint er automatisch in der Kalender-App (ggf. in den Einstellungen den Kalender aktivieren bzw. «Synchronisieren» einschalten).
+
+Manuell: Google Kalender → «Weitere Kalender» → **+** → «Per URL» → URL einfügen. [Hilfe von Google](https://support.google.com/calendar/answer/37100?hl=de)
+
+### Outlook
+
+1. Auf **«Outlook.com»** (privates Konto) bzw. **«Microsoft 365»** (Geschäftskonto) klicken.
+2. Namen vergeben und *Importieren* klicken.
+
+Desktop-Outlook: *Kalender → Kalender hinzufügen → «Aus dem Internet»* → URL einfügen. [Hilfe von Microsoft](https://support.microsoft.com/de-de/office/importieren-oder-abonnieren-eines-kalenders-in-outlook-com-oder-outlook-im-web-cff1429c-5af6-41ec-a5b4-74f2c278e98c)
+
+### Mac
+
+1. Auf **«Apple / iPhone»** klicken – die Kalender-App öffnet sich.
+2. Aktualisierungsintervall wählen (z.B. «Jede Woche») und *OK*.
+
+Manuell: *Ablage → Neues Kalenderabonnement* → URL einfügen. [Hilfe von Apple](https://support.apple.com/de-ch/guide/calendar/icl1022/mac)
+
+:::
+::::
+:::::
+
+```{=html}
+<section class="oe-section oe-section--alt" id="gemeinden" aria-labelledby="gemeinden-title">
+  <div class="oe-container">
+    <div class="oe-section__head">
+      <h2 id="gemeinden-title">Verfügbare Gemeinden</h2>
+      <p class="muted">Klicke auf eine Gemeinde, um ihre Termine anzuzeigen. Grössere Gemeinden sind in mehrere Gebiete aufgeteilt.</p>
+    </div>
+    <ul class="region-grid" id="region-grid"></ul>
+    <p class="muted small">Deine Gemeinde fehlt? <a href="https://github.com/metaodi/openerz/issues/new" rel="noopener">Erstelle ein Issue auf GitHub</a> – idealerweise mit einem Link zum offiziellen Abfallkalender.</p>
+  </div>
+</section>
+
+<section class="oe-section" aria-labelledby="examples-title">
+  <div class="oe-container">
+    <div class="oe-section__head">
+      <h2 id="examples-title">Wer nutzt OpenERZ?</h2>
+    </div>
+    <div class="examples">
+      <a class="oe-card example" href="https://zuericitygpt.ch/?q=Wann+ist+die+n%C3%A4chste+Papiersammlung+in+Wollishofen%3F" rel="noopener">
+        <img src="https://github.com/user-attachments/assets/3b6c5bb1-9bd0-4faa-b0c0-77583af00842" alt="Screenshot von ZüriCityGPT" loading="lazy">
+        <div>
+          <h3>ZüriCityGPT</h3>
+          <p class="muted">Ein Chatbot für die Webseite der Stadt Zürich. Dank OpenERZ beantwortet er auch Fragen zu kommenden Entsorgungsterminen.</p>
+        </div>
+      </a>
+      <a class="oe-card example" href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/statistik-und-daten/open-government-data/anwendungen/anwendungen-2020/altpapier_bot.html" rel="noopener">
+        <img src="https://www.stadt-zuerich.ch/content/web/de/politik-und-verwaltung/statistik-und-daten/open-government-data/anwendungen/anwendungen-2020/altpapier_bot/_jcr_content/mainparsys/texttitleimage_89136/image.876.png/1600522212468.png" alt="Screenshot des Altpapier Bots" loading="lazy">
+        <div>
+          <h3>Altpapier Bot</h3>
+          <p class="muted">Ein Telegram-Bot, der rechtzeitig an die nächste Sammlung erinnert.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+```
+
+::::: {#faq .oe-section .oe-section--alt}
+:::: {.oe-container .oe-container--narrow}
+::: {.oe-section__head}
+<h2>Häufige Fragen</h2>
+
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Werden Änderungen automatisch übernommen?
+Ja, wenn du den Kalender **abonnierst** (nicht importierst). Kalender-Apps laden abonnierte Kalender regelmässig neu – je nach App alle paar Stunden bis einmal pro Tag. Über neue Daten (z.B. fürs neue Jahr) informieren wir in den [News](news.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Woher stammen die Daten?
+Aus den offiziellen Abfallkalendern der Gemeinden bzw. von Open-Data-Portalen (z.B. dem [Open-Data-Portal der Stadt Zürich](https://data.stadt-zuerich.ch/)). Massgebend sind immer die Angaben deiner Gemeinde.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Welches Gebiet ist meines?
+Das steht im Abfallkalender oder auf der Webseite deiner Gemeinde. In Zürich entspricht das Gebiet der Postleitzahl.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Kostet das etwas?
+Nein. OpenERZ ist ein Freizeitprojekt, Open Source (MIT-Lizenz) und ohne Tracking.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Ich möchte die Daten in meiner eigenen App verwenden.
+Gerne! Alle Daten sind frei über das [API](api.qmd) verfügbar – als JSON oder ICS.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Ich habe einen Fehler gefunden.
+Danke! Bitte melde ihn auf [GitHub](https://github.com/metaodi/openerz/issues).
+:::
+::::
+:::::
+
+```{=html}
+<div class="oe-toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/app.js" defer></script>
+```

@@ -1,0 +1,14 @@
+---
+title: "Neue Gemeinde: Seon"
+description: "Die Abfuhrtermine der Aargauer Gemeinde Seon sind jetzt in OpenERZ verfügbar."
+date: 2025-03-07
+categories: [Neue Gemeinde]
+---
+
+Neu sind die Abfuhrtermine von **Seon (AG)** in OpenERZ verfügbar – die erste Gemeinde ausserhalb der Kantone Zürich, Basel-Stadt und St. Gallen.
+
+Die Daten stammen aus dem von der Gemeinde publizierten Abfallkalender (PDF). Herzlichen Dank an [colinfrei](https://github.com/colinfrei) für den Beitrag!
+
+Deine Gemeinde fehlt auch noch? [Erstelle ein Issue auf GitHub](https://github.com/metaodi/openerz/issues/new) – idealerweise mit einem Link zum offiziellen Abfallkalender.
+
+[Termine für Seon ansehen →](../index.qmd#termine)

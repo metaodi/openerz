@@ -5,7 +5,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
-- New explainer web app (https://metaodi.ch/openerz/): show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
+- New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
+- News section on the website (with RSS feed) to announce new data and new municipalities
+- GitHub workflow to build the website and deploy it to GitHub Pages
 - CORS headers on all API routes, so the data can be used directly from web apps in the browser
 
 ### Changed

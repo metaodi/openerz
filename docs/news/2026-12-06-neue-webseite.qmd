@@ -1,0 +1,18 @@
+---
+title: "Neue Webseite: Termine ansehen und direkt abonnieren"
+description: "OpenERZ hat eine neue Webseite. Du siehst deine Abfuhrtermine als Liste oder Kalender und kannst sie mit deinen Filtern abonnieren."
+date: 2026-12-06
+categories: [Webseite]
+---
+
+Die Webseite von OpenERZ ist neu gestaltet. Statt einer reinen Anleitung gibt es jetzt eine kleine App:
+
+- **Gemeinde, Gebiet und Abfallarten wählen** – nur was dich interessiert, z.B. Papier und Karton.
+- **Termine ansehen** – als Liste mit den nächsten Abfuhren oder als Monatskalender.
+- **Direkt abonnieren** – mit einem Klick in Apple Kalender, Google Kalender oder Outlook, mit genau den gewählten Filtern.
+
+Deine Auswahl steht im Link der Seite. Du kannst ihn also als Lesezeichen speichern oder mit deinen Mitbewohner:innen teilen.
+
+Neu gibt es auch diese **News-Seite**: Hier erfährst du, wenn neue Daten oder neue Gemeinden verfügbar sind – auch als [RSS-Feed](../news.xml).
+
+[Jetzt Termine ansehen →](../index.qmd#termine)
