@@ -8,8 +8,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `staefa` (Stäfa) based on the ICS file published by the municipality
 - New region `uetikon` (Uetikon am See) based on the collection table on the municipality website and rules for the weekly collections
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
+- New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
+- News section on the website (with RSS feed) to announce new data and new municipalities
+- GitHub workflow to build the website and deploy it to GitHub Pages
+- CORS headers on all API routes, so the data can be used directly from web apps in the browser
 
 ### Changed
+- The default `limit` of the calendar endpoint is now 10000 for ICS (was 500), so a subscribed calendar contains all entries. JSON keeps the default of 500. An explicit `limit` parameter is still respected.
 - Wiesendangen: fix 2026 data (no organic waste collection on 2026-01-03)
 - Wangen-Brüttisellen: fix 2026 data (organic waste in January, on 2026-05-26 and 2026-11-30, bulky goods on 2026-12-23 and 2026-12-30, no paper collection on 2026-04-04)
 - Seon: add data for 2027 and fix 2026 data (organic waste on 2026-05-27, paper on 2026-03-13 and 2026-05-22)
@@ -18,6 +23,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Bassersdorf: add data for 2027
 - Dübendorf: the ICS files are no longer available, the dates are now taken from the table on the website, data until 2027-12-31
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
+
+### Fixed
+- ICS export no longer fails for entries with a waste type that is missing in `config/waste_types.yml`
 
 ## [10.0.0] - 2026-12-06
 ### Added

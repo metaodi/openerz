@@ -128,9 +128,13 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
 
 ### 4. Abschluss
 
-- Dokumentation nachführen, falls sich Gemeinden/Typen geändert haben (`docs/README.md`, `csv/README.md`,
-  `test/test.api.js`).
+- Dokumentation nachführen, falls sich Gemeinden/Typen geändert haben (`REGIONS`/`TYPES` in
+  `docs/assets/js/app.js`, `csv/README.md`, `test/test.api.js`).
 - `CHANGELOG.md` ergänzen.
+- News-Beitrag für die Webseite vorschlagen: Kopie von `docs/news/_vorlage.qmd` nach
+  `docs/news/JJJJ-MM-TT-titel.qmd`, Kategorie `Neue Daten` (bzw. `Neue Gemeinde`), mit einer Tabelle der
+  Gemeinden und dem neuen Enddatum (`end_date` der Configs). Mit `draft: true` anlegen, wenn die Daten erst
+  nach dem Deploy live sind, und den User entscheiden lassen.
 - Dem User eine Übersicht geben: welche Regionen `done`, welche noch offen (und warum). Der Merge auf `main`
   deployt die Daten (Workflow "Deploy to fly.io").
 - Nicht selbst pushen, Workflows auslösen oder Releases erstellen, ausser der User verlangt es.
