@@ -1,0 +1,41 @@
+name: Check data coverage
+
+# Checks if the API still has collection dates far enough in the future for each region.
+# Opens an issue (label: data-coverage) per outdated region and closes it again when data is back.
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # every Monday
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Number of days into the future that must be covered'
+        required: false
+        default: '14'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check_coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: ".python-version"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Install dependencies
+        run: uv sync --locked --all-extras --dev
+
+      - name: Check coverage and update issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COVERAGE_DAYS: ${{ inputs.days || '14' }}
+        run: uv run check_data_coverage.py --issues

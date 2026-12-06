@@ -20,3 +20,17 @@ def copy_file_from_cache(cache_path, output_path):
     log.debug(f"Copy file from cache {cache_path} to {output_path}")
     shutil.copy(cache_loc, output_path)
 
+
+
+def use_cache(config, kind="calendar"):
+    """
+    Return True if the cached file should be used instead of downloading the data.
+
+    The cache is only used if it is configured and the config has status `done`.
+    Set the environment variable OPENERZ_REFRESH=1 to always download fresh data
+    (e.g. to check if a source has new data).
+    """
+    if os.environ.get("OPENERZ_REFRESH"):
+        return False
+    cache_config = config.get("cache") or {}
+    return bool(cache_config.get(kind)) and config.get("status") == "done"

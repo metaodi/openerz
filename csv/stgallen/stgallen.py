@@ -34,13 +34,13 @@ config = parse_config.load_config(config_path)
 calendar_loaded = False
 station_loaded = False
 cache_config = config.get("cache")
-if cache_config and cache_config.get("calendar"):
+if cache.use_cache(config, "calendar"):
     log.info(f"Load CSV stgallen.csv from {cache_config['calendar']}...")
     calendar_path = os.path.join(__location__, 'stgallen.csv')
     cache.copy_file_from_cache(cache_config["calendar"], calendar_path) 
     calendar_loaded = True
 
-if cache_config and cache_config.get("station"):
+if cache.use_cache(config, "station"):
     log.info(f"Load CSV stgallen_stationen.csv from {cache_config['station']}...")
     station_path = os.path.join(__location__, 'stgallen_stationen.csv')
     cache.copy_file_from_cache(cache_config["station"], station_path) 

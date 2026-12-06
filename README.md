@@ -55,6 +55,15 @@ Most regions are updated using Python scripts.
 This project uses `uv` to manage dependencies and virtual envs.
 To run scripts it's therefore recommended to use `uv run <script>` to run the script in the correct environment.
 
+The calendar CSVs of script-based regions are frozen in `cache/` (see `cache:` in the region configs, used if `status: done`).
+In the GitHub workflows the cache files are downloaded from Dropbox using `load_cache.sh`.
+Set `OPENERZ_REFRESH=1` to make the scripts ignore the cache and download fresh data from the sources.
+
+Two scheduled GitHub workflows help to keep the data up to date:
+
+* **Check data coverage** (`check_data_coverage.yml`, weekly): checks if the API has data at least 14 days into the future for each region and opens an issue (label `data-coverage`) for each region that is running out of data. The issue is closed automatically once new data is available. Run locally with `uv run check_data_coverage.py`.
+* **Check for new data** (`refresh_data.yml`, on the 2nd and 16th of each month): downloads the data of all script-based regions from their sources, compares it with the cache (`compare_data.py`) and opens/updates an issue (label `data-update`) with a report. The new CSVs are attached as workflow artifact and can be uploaded to Dropbox after review.
+
 Add a new municipality
 ======================
 
