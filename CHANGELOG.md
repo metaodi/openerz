@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `staefa` (Stäfa) based on the ICS file published by the municipality
+- New region `uetikon` (Uetikon am See) based on the collection table on the municipality website and rules for the weekly collections
+- Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
 - New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
 - News section on the website (with RSS feed) to announce new data and new municipalities
 - GitHub workflow to build the website and deploy it to GitHub Pages

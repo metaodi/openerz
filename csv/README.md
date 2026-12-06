@@ -28,9 +28,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `richterswil`
     - `rueschlikon`
     - `seon`
+    - `staefa`
     - `stgallen`
     - `thalwil`
     - `thalwil`
+    - `uetikon`
     - `uster`
     - `waedenswil`
     - `wangen-bruttisellen`
@@ -81,9 +83,11 @@ The collection stations must be available as CSV with the following structure:
     - `richterswil`
     - `rueschlikon`
     - `seon`
+    - `staefa`
     - `stgallen`
     - `thalwil`
     - `thalwil`
+    - `uetikon`
     - `uster`
     - `waedenswil`
     - `wangen-bruttisellen`
@@ -210,3 +214,14 @@ The information is taken from the [municipality website](https://www.gossau-zh.c
 Seon doesn't expose any machine readable format, the CSV is generated from the config file [`seon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/seon.yml).
 
 The information is taken from the [municipality website](https://www.seon.ch/verwaltung/dienstleistungen.html/21/egov_service/370)
+
+### Stäfa
+
+Stäfa publishes an [ICS file per year on the municipality website](https://www.staefa.ch/verwaltung/gemeindeverwaltung/dienstleistungen-a-z.html/339/egov_service/754).
+The script [`staefa.py`](https://github.com/metaodi/openerz/blob/main/csv/staefa/staefa.py) reads the links to the ICS files from this page.
+
+### Uetikon am See
+
+Uetikon am See lists the collections of paper, cardboard, metal and special waste in a [table on the municipality website](https://www.uetikonamsee.ch/abfalldaten) (i-web, JSON in the attribute `data-entities`, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+The weekly collections (waste, bulky goods, organic) are generated from rules in the config file [`uetikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/uetikon.yml), based on the [Entsorgungskalender](https://www.uetikonamsee.ch/entsorgungskalender).
