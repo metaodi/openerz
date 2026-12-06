@@ -22,7 +22,7 @@ collections:
       description: "Wiesendangen, Gundetswil, Bertschikon, Attikon"
       schedule:
         - weekly every Thursday
-        - 2026-01-03 # Ersatzdatum für Neujahr
+        # Ersatzdatum für Neujahr 2026: Dienstag, 30. Dezember 2025
         - 2026-05-15 # Ersatzdatum für Auffahrt
     - area: Aussenwachten
       description: "Oberbertschikon, Bewangen, Buch, Gündlikon, Liebensberg, Menzengrüt, Meisberg, Sammelsgrüt, Stegen, Wallikon, Zünikon"

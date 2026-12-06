@@ -15,12 +15,14 @@ collections:
   
   organic:
     - schedule:
-        - every 2nd and 4th Monday in Jan
+        - every 1st and 3rd Monday in Jan
         - every 1st and 3rd Monday in Feb
         - weekly every Monday from March until December
         - every 1st and 3rd Monday in Dec
         - 2026-04-07 # Ersatzdatum für Ostermontag
-        - 2026-06-26 # Ersatzdatum für Pfingsmontag
+        - 2026-05-26 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2026-11-30 # gemäss Abfallkalender 2026 bereits alle zwei Wochen
 
   chipping_service:
     - schedule:
@@ -35,7 +37,9 @@ collections:
     - schedule:
         - weekly every Friday
         - 2026-04-01 # Ersatzdatum für Karfreitag
-        - 2026-04-29 # Ersatzdatum für 1. Mai 
+        - 2026-04-29 # Ersatzdatum für 1. Mai
+        - 2026-12-23 # Ersatzdatum für Weihnachten
+        - 2026-12-30 # Ersatzdatum für Neujahr 2027
 
   paper:
     - schedule:
@@ -43,6 +47,8 @@ collections:
         - 2026-04-11 # Ersatzdatum für Karsamstag
         - 2026-08-08 # Ersatzdatum für 1. August
         - 2026-10-10 # Ersatzdatum Dorfchilbi Wangen
+      exclude:
+        - 2026-04-04 # Karsamstag
 
   cardboard:
     - schedule:

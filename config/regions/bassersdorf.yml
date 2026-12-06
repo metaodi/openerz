@@ -1,7 +1,7 @@
 region: bassersdorf
 zip: 8303
 start_date: 2026-01-01
-end_date: 2026-12-31
+end_date: 2027-12-31
 status: done
 
 collections:
@@ -14,6 +14,8 @@ collections:
         - weekly every Monday
         - 2026-04-08 # Ersatzdatum für Ostermontag
         - 2026-05-27 # Ersatzdatum für Pfingstmontag
+        - 2027-03-31 # Ersatzdatum für Ostermontag
+        - 2027-05-19 # Ersatzdatum für Pfingstmontag
 
   bulky_goods:
     - schedule:
@@ -27,19 +29,30 @@ collections:
         - 2026-07-04
         - 2026-09-19
         - 2026-11-21
+        - 2027-01-16
+        - 2027-03-06
+        - 2027-05-08
+        - 2027-07-03
+        - 2027-09-18
+        - 2027-11-20
 
   special:
     - schedule:
         - 2026-03-19
         - 2026-10-29
+        - 2027-03-18
+        - 2027-10-28
       station: "Wertstoffsammelstelle Ufmatten, Ufmattenstrasse 5, 8303 Bassersdorf"
 
+  # Betriebsferien zwischen Weihnachten und Neujahr
   oekibus:
     - schedule:
-        - every 2nd, 3rd, 4th and 5th Wednesday of the month until 24th Dec
+        - every 2nd, 3rd, 4th and 5th Wednesday of the month until 2026-12-24
+        - every 2nd, 3rd, 4th and 5th Wednesday of the month starting 2027-01-01 until 2027-12-24
       description: "Ökibus am Morgen"
     - schedule:
-        - every 1st Wednesday of the month until 24th Dec
+        - every 1st Wednesday of the month until 2026-12-24
+        - every 1st Wednesday of the month starting 2027-01-01 until 2027-12-24
       description: "Ökibus am Abend"
 
 exclude:
@@ -54,3 +67,14 @@ exclude:
   - 2026-08-01 # 1. August, Samstag
   - 2026-12-25 # Weihnachten, Freitag
   - 2026-12-26 # Stephanstag, Samstag
+  # 2027
+  - 2027-01-01 # Neujahr, Freitag
+  - 2027-01-02 # Berchtoldstag, Samstag
+  - 2027-03-26 # Karfreitag, Freitag
+  - 2027-03-29 # Ostermontag, Montag
+  - 2027-05-01 # 1. Mai, Samstag
+  - 2027-05-06 # Auffahrt, Donnerstag
+  - 2027-05-17 # Pfingstmontag, Montag
+  - 2027-08-01 # 1. August, Sonntag
+  - 2027-12-25 # Weihnachten, Samstag
+  - 2027-12-26 # Stephanstag, Sonntag
