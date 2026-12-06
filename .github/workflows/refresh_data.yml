@@ -1,0 +1,102 @@
+name: Check for new data
+
+# Downloads the data of all script-based regions from their sources (ignoring the cache),
+# compares it with the cache files in Dropbox and proposes an update:
+# the changed CSVs are attached as workflow artifact and summarized in an issue (label: data-update).
+# Uploading the CSVs to Dropbox and updating the database remains a manual step.
+
+on:
+  schedule:
+    - cron: '0 5 2,16 * *' # on the 2nd and 16th of every month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: ".python-version"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Install dependencies
+        run: uv sync --locked --all-extras --dev
+
+      - name: Load data in cache
+        run: ./load_cache.sh
+
+      - name: Download data from sources
+        env:
+          OPENERZ_REFRESH: '1'
+        run: |
+          touch failed.txt
+          for script in csv/*/*.py; do
+            group=$(basename "$script" .py)
+            echo "::group::$group"
+            if ! uv run "$script"; then
+              # regions without a new CSV are reported as failed by compare_data.py
+              echo "::warning::$script failed"
+              echo "$group" >> failed.txt
+            fi
+            echo "::endgroup::"
+          done
+          for f in csv/*/*.csv; do
+            region=$(basename "$(dirname "$f")")
+            if [ "$f" = "csv/$region/$region.csv" ]; then
+              uv run sort_csv.py -i "$f" -o "$f" -s "col_date, waste_type"
+            fi
+          done
+
+      - name: Compare with cache
+        id: compare
+        run: |
+          uv run compare_data.py --report report.md --changed changed.txt --failed failed.txt
+          mkdir -p update
+          while read -r f; do cp "$f" update/; done < changed.txt
+          cp report.md update/
+          echo "count=$(wc -l < changed.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: Upload changed CSVs
+        if: steps.compare.outputs.count != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: openerz-data-update
+          path: update/
+          retention-days: 30
+
+      - name: Create or update issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ ! -s changed.txt ]; then
+            echo "No changes found"
+            exit 0
+          fi
+          {
+            cat report.md
+            echo
+            echo "### Geänderte Dateien"
+            sed 's/^/- `/; s/$/`/' changed.txt
+            echo
+            echo "Die neuen CSVs sind im Artefakt \`openerz-data-update\` des Workflow-Laufs: $RUN_URL (30 Tage verfügbar)."
+            echo
+            echo "**Vorgehen:** Daten prüfen (z.B. \`.claude/skills/jahresupdate/scripts/check_coverage.py --detail\`), Configs (\`start_date\`/\`end_date\`) bei Bedarf anpassen, CSVs in Dropbox hochladen (bestehende Datei ersetzen) und danach den Workflow \"Update data in database\" starten."
+          } > issue.md
+          gh label create data-update --color 0e8a16 --description "Neue Abfuhrdaten verfügbar" --force
+          title="Neue Abfuhrdaten verfügbar"
+          number=$(gh issue list --label data-update --state open --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -1)
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file issue.md
+          else
+            gh issue create --title "$title" --label data-update --body-file issue.md
+          fi

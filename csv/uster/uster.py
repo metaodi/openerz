@@ -78,7 +78,7 @@ try:
 
     # check if the cache is available, if so skip all steps and use cached file instead
     cache_config = config.get("cache")
-    if cache_config and cache_config.get("calendar"):
+    if cache.use_cache(config, "calendar"):
         log.info(f"Load CSV uster.csv from {cache_config['calendar']}...")
         cache.copy_file_from_cache(cache_config["calendar"], csv_path) 
         sys.exit(0)
@@ -89,8 +89,7 @@ try:
         cal_path = os.path.join(__location__, f'uster_calendar_{zone}.ics')
         dl.download_file(data['url'], cal_path)
 
-        start_date = datetime.fromisoformat(config['start_date'])
-        end_date = datetime.fromisoformat(config['end_date'])
+        start_date, end_date = parse_config.date_range(config)
         events = parse_ics.parse_file(cal_path, start_date, end_date)
         for event in events:
             if 'summary' not in event or not event['summary']:

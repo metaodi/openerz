@@ -3,7 +3,7 @@
 
 from recurrent.event_parser import RecurringEvent
 from dateutil import rrule
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 import yaml
 import json
 from schema import Schema, And, Or, Use, Optional, SchemaError
@@ -150,3 +150,20 @@ class RuleExcluder(RuleGenerator):
 
     def date_action(self, rule_date):
         self.ruleset.exdate(rule_date)
+
+
+def date_range(config):
+    """
+    Return (start_date, end_date) of a config as datetime objects (end exclusive).
+
+    If the environment variable OPENERZ_REFRESH is set, the end date is extended
+    to at least 400 days from today, so that new data published in a source
+    (e.g. the calendar of next year) can be detected.
+    """
+    start_date = datetime.fromisoformat(str(config['start_date']))
+    # the end of the range is exclusive, add one day to include events on the end date
+    end_date = datetime.fromisoformat(str(config['end_date'])) + timedelta(days=1)
+    if os.environ.get("OPENERZ_REFRESH"):
+        min_end = datetime.combine(date.today(), datetime.min.time()) + timedelta(days=400)
+        end_date = max(end_date, min_end)
+    return start_date, end_date

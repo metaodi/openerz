@@ -39,6 +39,27 @@ describe('make sure the server is running (test.server)', function() {
         });
     });
 
+    describe('OpenAPI spec is working', function() {
+        it('should return an OpenAPI 3.0 spec.', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/openapi.json'
+            });
+            response.statusCode.should.equal(200);
+            response.result.openapi.should.match(/^3\.0/);
+            response.result.info.title.should.equal('Open ERZ API');
+        });
+
+        it('should redirect the old swagger.json to openapi.json.', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/swagger.json'
+            });
+            response.statusCode.should.equal(301);
+            response.headers.location.should.equal('/openapi.json');
+        });
+    });
+
     describe('Catch-all redirect is working', function() {
         it('should redirect to the api docs.', async function() {
             var response = await server.inject({
