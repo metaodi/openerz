@@ -26,8 +26,8 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 | Typ | Regionen | Quelle |
 |---|---|---|
 | Open Data CSV | zurich, basel, stgallen | Jahres-URL (Zürich: `year = "…"` in `zurich.py`) bzw. Gesamt-Datensatz |
-| ICS-Skript | uster, duebendorf, wetzikon, winterthur, zimmerberg (9 Gemeinden) | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern |
-| Regel-Config | bassersdorf, embrach, gossau-zh, hombrechtikon, seon, wangen-bruttisellen, wiesendangen | Abfallkalender (PDF/Website) der Gemeinde, manuell in YAML-Regeln übertragen |
+| ICS-Skript | uster, duebendorf, gossau-zh, wetzikon, winterthur, zimmerberg (9 Gemeinden) | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern |
+| Regel-Config | bassersdorf, embrach, hombrechtikon, seon, wangen-bruttisellen, wiesendangen | Abfallkalender (PDF/Website) der Gemeinde, manuell in YAML-Regeln übertragen |
 
 Beim Start immer `uv run status_config.py` bzw. `check_coverage.py` laufen lassen, um den aktuellen Stand zu sehen;
 die Tabelle oben kann veraltet sein.
