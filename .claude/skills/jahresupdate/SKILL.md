@@ -25,7 +25,7 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 
 | Typ | Regionen | Quelle |
 |---|---|---|
-| Open Data CSV | zurich, basel, stgallen | Jahres-URL (Zürich: `year = "…"` in `zurich.py`) bzw. Gesamt-Datensatz |
+| Open Data CSV | zurich, basel, stgallen | Jahres-URL (Zürich: Jahr aus `start_date`/`end_date` der Config) bzw. Gesamt-Datensatz |
 | ICS-Skript | uster, duebendorf, wetzikon, winterthur, zimmerberg (9 Gemeinden) | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern |
 | Regel-Config | bassersdorf, embrach, gossau-zh, hombrechtikon, seon, wangen-bruttisellen, wiesendangen | Abfallkalender (PDF/Website) der Gemeinde, manuell in YAML-Regeln übertragen |
 
@@ -54,11 +54,15 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
 
 ### 2. Skript-Regionen (Open Data & ICS)
 
-1. Config auf Bearbeitung stellen: `start_date`/`end_date` aufs Zieljahr, `status: in-progress`.
+1. Config auf Bearbeitung stellen: `end_date` aufs Zieljahr, `status: in-progress`.
+   **`start_date` bleibt auf dem 1.1. des laufenden Jahres** (z.B. Update im Dezember 2026: `2026-01-01` bis
+   `2027-12-31`). Bei ICS-Skripten (`date_range()`) und Zürich (Jahres-CSVs) bestimmt der Zeitraum, welche Daten
+   geladen werden – ein zu frühes Umstellen würde die restlichen Termine des laufenden Jahres verlieren.
+   `start_date` rückt erst beim ersten Update im neuen Jahr nach.
    Der `cache:`-Block bleibt stehen (er wird bei `in-progress` ignoriert bzw. von zimmerberg.py für den Merge gebraucht).
    Vorher die aktuellen Cache-Dateien sichern (z.B. ins Scratchpad), damit man vergleichen kann.
 2. Quelle prüfen:
-   - Zürich: `year` in `csv/zurich/zurich.py` anpassen; prüfen ob alle URLs 200 liefern
+   - Zürich: Das Jahr kommt aus `start_date`/`end_date` der Config (kein Code-Change nötig); prüfen ob alle URLs 200 liefern
      (`curl -sL -o /dev/null -w '%{http_code}'`). Datensatznamen ändern sich gelegentlich → auf
      data.stadt-zuerich.ch nach "entsorgungskalender" suchen.
    - Basel/St. Gallen: Datensatz enthält mehrere Jahre; prüfen, bis wann Daten vorhanden sind.
@@ -96,7 +100,10 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
 1. Aktuellen Abfallkalender der Gemeinde für das Zieljahr finden (Gemeinde-Website, meist PDF).
    Ist er noch nicht publiziert: Region auf `in-progress` lassen und im Abschluss-Bericht vermerken.
 2. Config analog zur bestehenden Struktur und `config/example.yml` neu schreiben:
-   - `start_date`/`end_date` aufs Zieljahr.
+   - `start_date`/`end_date` aufs Zieljahr. Ausnahme von der `start_date`-Regel oben: Die Regeln gelten für den
+     ganzen Zeitraum, mit Regeln des Zieljahres würde ein `start_date` im laufenden Jahr falsche Termine erzeugen.
+     Da das generierte CSV komplett ersetzt wird, fehlen danach die restlichen Termine des laufenden Jahres –
+     Regel-Gemeinden deshalb erst kurz vor Neujahr (bzw. nach der letzten Abfuhr des Jahres) einspielen.
    - Wiederkehrende Abfuhren als Regel (`weekly every Tuesday`, `every 1st Wednesday of the month` …),
      einzelne Daten als `YYYY-MM-DD # Kommentar`.
    - `exclude:` mit den Feiertagen des Zieljahres (Neujahr, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai,
