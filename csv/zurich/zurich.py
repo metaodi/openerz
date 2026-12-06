@@ -4,6 +4,7 @@ import os
 import csv
 import sys
 import logging
+from datetime import timedelta
 from openerzpy import csv_file
 from openerzpy import cache
 from openerzpy import parse_config
@@ -45,57 +46,80 @@ if cache.use_cache(config, "station"):
     cache.copy_file_from_cache(cache_config["station"], station_path) 
     station_loaded = True
 
-year = "2026"
+# The data is published as one CSV per year and waste type.
+# The years are taken from start_date/end_date of the config. In refresh mode (OPENERZ_REFRESH=1)
+# date_range() extends the end date, so that the data of the next year is included if already published.
+start_date, end_date = parse_config.date_range(config)
+config_end_year = int(str(config['end_date'])[:4])
+years = list(range(start_date.year, (end_date - timedelta(days=1)).year + 1))
+required_years = [y for y in years if y <= config_end_year]
 
+base_url = "https://data.stadt-zuerich.ch/dataset"
 waste_sources = [
     {
         "waste_type": 'organic',
-        "url": f"https://data.stadt-zuerich.ch/dataset/entsorgungskalender_bioabfall/download/entsorgungskalender_bioabfall_{year}.csv",
+        "url": base_url + "/entsorgungskalender_bioabfall/download/entsorgungskalender_bioabfall_{year}.csv",
     },
     {
         "waste_type": 'mobile',
-        "url": f"https://data.stadt-zuerich.ch/dataset/entsorgungskalender_mobiler_recyclinghof/download/mobiler_recyclinghof_{year}.csv",
+        "url": base_url + "/entsorgungskalender_mobiler_recyclinghof/download/mobiler_recyclinghof_{year}.csv",
     },
     {
         "waste_type": 'cardboard',
-        "url": f"https://data.stadt-zuerich.ch/dataset/entsorgungskalender_karton/download/entsorgungskalender_karton_{year}.csv",
+        "url": base_url + "/entsorgungskalender_karton/download/entsorgungskalender_karton_{year}.csv",
     },
     {
         "waste_type": 'waste',
-        "url": f"https://data.stadt-zuerich.ch/dataset/entsorgungskalender_kehricht/download/entsorgungskalender_kehricht_{year}.csv",
+        "url": base_url + "/entsorgungskalender_kehricht/download/entsorgungskalender_kehricht_{year}.csv",
     },
     {
         "waste_type": 'paper',
-        "url": f"https://data.stadt-zuerich.ch/dataset/entsorgungskalender_papier/download/entsorgungskalender_papier_{year}.csv",
+        "url": base_url + "/entsorgungskalender_papier/download/entsorgungskalender_papier_{year}.csv",
     },
     {
         "waste_type": 'special',
-        "url": f"https://data.stadt-zuerich.ch/dataset/entsorgungskalender_sonderabfall/download/entsorgungskalender_sonderabfall_{year}.csv",
+        "url": base_url + "/entsorgungskalender_sonderabfall/download/entsorgungskalender_sonderabfall_{year}.csv",
     },
 ]
+station_url = base_url + "/entsorgungskalender_sammelstellen/download/entsorgungskalender_sammelstellen_{year}.csv"
+
+
+def read_year_csv(url_template, year):
+    """
+    Read the CSV of a year. Returns None if the CSV of an optional year
+    (not part of the config, only checked in refresh mode) is not available yet.
+    """
+    url = url_template.format(year=year)
+    log.info(f"Get CSV from {url}")
+    try:
+        return list(csv_file.read_csv_from_url(url, encoding='utf-8-sig'))
+    except Exception as e:
+        if year in required_years:
+            raise
+        log.warning(f"Data for {year} not available yet ({url}): {e}")
+        return None
+
 
 # Abfuhrtermine
 def calendar_csv():
     output_rows = []
-    for s in waste_sources:
-        waste_type = s['waste_type']
-        url = s['url']
-        log.info(f"Get {waste_type} CSV from {url}")
-        rows = csv_file.read_csv_from_url(url, encoding='utf-8-sig')
-
-        for row in rows:
-            from pprint import pprint
-            pprint(row)
-            out = {
-                'region': 'zurich',
-                'area': int(row['PLZ']),
-                'zip': int(row['PLZ']),
-                'col_date': row['Abholdatum'],
-                'waste_type': waste_type,
-                'station': row.get('Station', ''),
-                'description': '',
-            }
-            output_rows.append(out)
+    for year in years:
+        for source in waste_sources:
+            waste_type = source['waste_type']
+            rows = read_year_csv(source['url'], year)
+            if rows is None:
+                continue
+            for row in rows:
+                out = {
+                    'region': 'zurich',
+                    'area': int(row['PLZ']),
+                    'zip': int(row['PLZ']),
+                    'col_date': row['Abholdatum'],
+                    'waste_type': waste_type,
+                    'station': row.get('Station', ''),
+                    'description': '',
+                }
+                output_rows.append(out)
 
     log.info("Start writing zurich.csv")
     csv_path = os.path.join(__location__, 'zurich.csv')
@@ -104,15 +128,19 @@ def calendar_csv():
 
 # Recyclingstationen
 def station_csv():
-    station_csv_url = f"https://data.stadt-zuerich.ch/dataset/entsorgungskalender_sammelstellen/download/entsorgungskalender_sammelstellen_{year}.csv"
-    log.info(f"Get station CSV from {station_csv_url}")
-    rows = csv_file.read_csv_from_url(station_csv_url, encoding='utf-8-sig')
+    # use the station list of the most recent year that is available
+    rows = None
+    for year in sorted(years, reverse=True):
+        rows = read_year_csv(station_url, year)
+        if rows is not None:
+            break
+    if rows is None:
+        raise Exception(f"No station CSV found for {years}")
 
     output_rows = []
     for row in rows:
         if not row["Station"] or row["Station"] == '.':
             continue
-        print(row)
         new_row = {
             'region': 'zurich',
             'zip': int(row['PLZ']),
