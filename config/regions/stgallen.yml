@@ -1,6 +1,6 @@
 region: stgallen
 start_date: 2026-01-01
-end_date: 2026-06-30
+end_date: 2027-06-30
 status: done
 cache:
   station: cache/stgallen_stationen.csv
