@@ -3,6 +3,7 @@ name: Check for new data
 # Downloads the data of all script-based regions from their sources (ignoring the cache),
 # compares it with the cache files in cache/ and proposes an update as pull request (branch: data-update).
 # Merging the pull request deploys the new data (see deploy_fly.yml).
+# Each region script runs in its own job (matrix), the CSVs are passed as artifacts to the update job.
 #
 # Requires the repository setting "Allow GitHub Actions to create and approve pull requests".
 
@@ -12,13 +13,35 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pull-requests: write
-  issues: write # labels
+  contents: read
 
 jobs:
-  refresh:
+  regions:
+    name: List regions
     runs-on: ubuntu-latest
+    outputs:
+      scripts: ${{ steps.list.outputs.scripts }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: List region scripts
+        id: list
+        run: |
+          scripts=$(for script in csv/*/*.py; do basename "$script" .py; done | jq -R . | jq -sc .)
+          echo "$scripts"
+          echo "scripts=$scripts" >> "$GITHUB_OUTPUT"
+
+  download:
+    # one job per region script, so that each download runs (and fails) separately
+    name: Download ${{ matrix.region }}
+    needs: regions
+    runs-on: ubuntu-latest
+    # a failing region is reported in the pull request, it does not fail the workflow
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        region: ${{ fromJSON(needs.regions.outputs.scripts) }}
     steps:
       - uses: actions/checkout@v7
 
@@ -33,49 +56,65 @@ jobs:
       - name: Install dependencies
         run: uv sync --locked --all-extras --dev
 
-      - name: Download data from sources
+      - name: Download data from source
         env:
           OPENERZ_REFRESH: '1'
+          REGION: ${{ matrix.region }}
+        run: uv run "csv/$REGION/$REGION.py"
+
+      - name: Collect calendar CSVs
+        # some scripts write several regions (e.g. zimmerberg), collect all csv/<region>/<region>.csv
         run: |
-          touch failed.txt
-          logs="$RUNNER_TEMP/refresh-logs"
-          mkdir -p "$logs"
-          # run all scripts in parallel (each script only writes to its own csv/ folder),
-          # the output is collected per script and printed once all scripts are done
-          for script in csv/*/*.py; do
-            group=$(basename "$script" .py)
-            (
-              start=$SECONDS
-              if uv run "$script" > "$logs/$group.log" 2>&1; then
-                status=ok
-              else
-                status=failed
-              fi
-              echo "$status $((SECONDS - start))" > "$logs/$group.status"
-            ) &
-          done
-          wait
-          for script in csv/*/*.py; do
-            group=$(basename "$script" .py)
-            read -r status duration < "$logs/$group.status"
-            echo "::group::$group (${duration}s, $status)"
-            cat "$logs/$group.log"
-            echo "::endgroup::"
-            if [ "$status" != ok ]; then
-              # regions without a new CSV are reported as failed by compare_data.py
-              echo "::warning::$script failed"
-              echo "$group" >> failed.txt
-            fi
-          done
+          mkdir -p out
           for f in csv/*/*.csv; do
             region=$(basename "$(dirname "$f")")
             if [ "$f" = "csv/$region/$region.csv" ]; then
-              uv run sort_csv.py -i "$f" -o "$f" -s "col_date, waste_type"
+              cp --parents "$f" out/
             fi
           done
+          find out -type f
+
+      - name: Upload CSVs
+        uses: actions/upload-artifact@v7
+        with:
+          name: csv-${{ matrix.region }}
+          path: out/
+          if-no-files-found: error
+          retention-days: 7
+
+  update:
+    name: Compare and update pull request
+    needs: download
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write # labels
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version-file: ".python-version"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Install dependencies
+        run: uv sync --locked --all-extras --dev
+
+      - name: Download CSVs of all regions
+        uses: actions/download-artifact@v8
+        with:
+          pattern: csv-*
+          merge-multiple: true
+          path: .
 
       - name: Compare with cache
-        run: uv run compare_data.py --report report.md --changed changed.txt --failed failed.txt --apply
+        # regions without a new CSV (failed download job) are reported as failed
+        run: uv run compare_data.py --report report.md --changed changed.txt --apply
 
       - name: Create or update pull request
         env:
