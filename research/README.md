@@ -1,0 +1,48 @@
+# Recherche: Abfallkalender von Schweizer Gemeinden
+
+Ziel: systematisch herausfinden, welche Gemeinden ihren Abfallkalender so publizieren,
+dass OpenERZ ihn integrieren kann. Die Recherche läuft Kanton für Kanton und darin Bezirk für Bezirk.
+
+## `gemeinden.csv`
+
+Eine Zeile pro Gemeinde. Die Stammdaten stammen aus offiziellen swisstopo-Daten
+(swissBOUNDARIES3D und Amtliches Ortschaftenverzeichnis) und werden mit
+`build_gemeinden.py` erzeugt:
+
+```bash
+uv run research/build_gemeinden.py          # Kanton Zürich
+uv run research/build_gemeinden.py ZH AG    # weitere Kantone hinzufügen
+```
+
+Ein erneuter Lauf aktualisiert nur die Stammdaten. Die Recherche-Spalten bleiben erhalten.
+Gemeinden mit einer Config in `config/regions/` werden automatisch als `integriert` markiert.
+
+| Spalte | Inhalt |
+|---|---|
+| `bfs_nr`, `gemeinde`, `kanton`, `bezirk`, `einwohner`, `plz` | Stammdaten (generiert) |
+| `openerz_region` | Name der Region in `config/regions/`, falls integriert |
+| `status` | `offen`, `recherchiert`, `kandidat`, `ungeeignet`, `integriert` |
+| `quelle_url` | beste gefundene Quelle für den Kalender |
+| `format` | `ics`, `pdf`, `html`, `api`, `app`, `keins` (kombinierbar, z.B. `ics+pdf`) |
+| `plattform` | CMS bzw. Anbieter, z.B. `i-web`, `GOViS`, `WordPress` |
+| `verband` | Zweckverband oder Entsorger, falls relevant |
+| `notizen` | Freitext: aktuelles Jahr, Zonen, Besonderheiten |
+
+Bedeutung der Status:
+
+- `offen`: noch nicht angeschaut (oder Website nicht erreichbar, siehe Notizen)
+- `recherchiert`: Quelle gefunden, aber nur schwer maschinell lesbar (meist PDF)
+- `kandidat`: maschinenlesbare Quelle (ICS, strukturierte HTML-Daten, API), Integration lohnt sich
+- `ungeeignet`: kein Kalender oder nicht sinnvoll integrierbar
+- `integriert`: in OpenERZ vorhanden
+
+## Plattformen
+
+Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele Gemeinden abdecken.
+
+- **i-web**: Die Seite `/abfalldaten` enthält eine Tabelle `icmsTable-abfallsammlung`, deren Daten
+  als JSON im Attribut `data-entities` stehen. Manche Gemeinden pflegen dort Einzeltermine
+  (z.B. Uetikon am See, Dübendorf), andere nur Regeltexte oder einen Link aufs PDF.
+  `csv/duebendorf/duebendorf.py` liest dieses Format bereits.
+- **GOViS**: URLs der Form `…/dienstleistungen-a-z.html/<id>/service/<id>` und `/public/upload/assets/`.
+  Einzelne Gemeinden legen dort ein ICS ab (z.B. Stäfa).
