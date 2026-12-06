@@ -158,7 +158,7 @@ The script to generate the CSV is `uster.py`
 
 Wangen-Brüttisellen doesnt expose any machine readable format. The CSV is generated from the config file [wangen-bruttisellen.yml](https://github.com/metaodi/openerz/blob/main/config/regions/wangen-bruttisellen.yml).
 
-The information is taken from the [municipality website](https://www.wangen-bruettisellen.ch/de/verwaltung/abfall)
+The information is taken from the [Abfallkalender of the municipality](https://www.wangen-bruettisellen.ch/_rte/thema2/58526) (PDF with a yearly overview, e.g. [2026](https://www.wangen-bruettisellen.ch/reglemente/596390))
 
 ### Dübendorf
 
