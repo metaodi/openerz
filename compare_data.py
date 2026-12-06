@@ -6,9 +6,10 @@ Run the region scripts with OPENERZ_REFRESH=1 first, so that they download
 the data instead of copying the cache. This script then compares
 csv/<region>/<region>.csv with the cache file of each region (only entries
 from today on) and writes a markdown report.
+With --apply the changed CSVs are copied to their cache file (cache/<region>.csv).
 
 Usage:
-  compare_data.py [--report report.md] [--changed changed.txt] [--failed failed.txt]
+  compare_data.py [--report report.md] [--changed changed.txt] [--failed failed.txt] [--apply]
 """
 
 import argparse
@@ -17,6 +18,7 @@ import datetime
 import logging
 import os
 import pathlib
+import shutil
 import sys
 
 import yaml
@@ -48,6 +50,7 @@ def main():
     parser.add_argument("--report", help="write markdown report to this file")
     parser.add_argument("--changed", help="write paths of changed CSVs to this file")
     parser.add_argument("--failed", help="file with regions whose script failed (one per line)")
+    parser.add_argument("--apply", action="store_true", help="copy the changed CSVs to their cache file")
     args = parser.parse_args()
 
     cutoff = datetime.date.today().isoformat()
@@ -88,6 +91,9 @@ def main():
             if removed and len(removed) > len(old_keys) / 2:
                 result += " (:warning: mehr als die Hälfte der zukünftigen Termine entfernt, prüfen!)"
             changed.append(str(new_path.relative_to(ROOT)))
+            if args.apply:
+                shutil.copyfile(new_path, old_path)
+                log.info(f"Copied {new_path.relative_to(ROOT)} to {cache_file}")
 
         rows.append(f"| {region} | {old_last or '–'} | {new_last or '–'} | {len(added)} | {len(removed)} | {result} |")
         log.info(f"{region}: +{len(added)} -{len(removed)} ({result})")

@@ -2,14 +2,25 @@ name: Deploy to fly.io
 
 # Generates the Parquet files of all regions and deploys them together with the app.
 # The data is part of the Docker image, so this workflow is also used to update the data.
-# Runs on every new GitHub release, or manually to update the data.
+# Runs on every new GitHub release, when the data changes on main (cache/, region configs,
+# e.g. by merging a pull request of "Check for new data") or manually.
 #
 # Required secret: FLY_API_TOKEN
 
 on:
   release:
     types: [created]
+  push:
+    branches: [main]
+    paths:
+      - 'cache/**'
+      - 'config/regions/**'
   workflow_dispatch:
+
+# never run two deployments at the same time
+concurrency:
+  group: deploy-fly
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -46,9 +57,6 @@ jobs:
 
       - name: Validate config
         run: uv run validate_config.py
-
-      - name: Load data in cache
-        run: ./load_cache.sh
 
       - name: Generate CSVs
         run: ./generate_csvs.sh

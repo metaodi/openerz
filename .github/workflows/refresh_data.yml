@@ -1,9 +1,10 @@
 name: Check for new data
 
 # Downloads the data of all script-based regions from their sources (ignoring the cache),
-# compares it with the cache files in Dropbox and proposes an update:
-# the changed CSVs are attached as workflow artifact and summarized in an issue (label: data-update).
-# Uploading the CSVs to Dropbox and updating the database remains a manual step.
+# compares it with the cache files in cache/ and proposes an update as pull request (branch: data-update).
+# Merging the pull request deploys the new data (see deploy_fly.yml).
+#
+# Requires the repository setting "Allow GitHub Actions to create and approve pull requests".
 
 on:
   schedule:
@@ -11,8 +12,9 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  issues: write
+  contents: write
+  pull-requests: write
+  issues: write # labels
 
 jobs:
   refresh:
@@ -30,9 +32,6 @@ jobs:
 
       - name: Install dependencies
         run: uv sync --locked --all-extras --dev
-
-      - name: Load data in cache
-        run: ./load_cache.sh
 
       - name: Download data from sources
         env:
@@ -57,46 +56,41 @@ jobs:
           done
 
       - name: Compare with cache
-        id: compare
-        run: |
-          uv run compare_data.py --report report.md --changed changed.txt --failed failed.txt
-          mkdir -p update
-          while read -r f; do cp "$f" update/; done < changed.txt
-          cp report.md update/
-          echo "count=$(wc -l < changed.txt)" >> "$GITHUB_OUTPUT"
+        run: uv run compare_data.py --report report.md --changed changed.txt --failed failed.txt --apply
 
-      - name: Upload changed CSVs
-        if: steps.compare.outputs.count != '0'
-        uses: actions/upload-artifact@v4
-        with:
-          name: openerz-data-update
-          path: update/
-          retention-days: 30
-
-      - name: Create or update issue
+      - name: Create or update pull request
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          if [ ! -s changed.txt ]; then
+          if [ -z "$(git status --porcelain -- cache/)" ]; then
             echo "No changes found"
             exit 0
           fi
           {
             cat report.md
             echo
-            echo "### Geänderte Dateien"
-            sed 's/^/- `/; s/$/`/' changed.txt
+            echo "Workflow-Lauf: $RUN_URL"
             echo
-            echo "Die neuen CSVs sind im Artefakt \`openerz-data-update\` des Workflow-Laufs: $RUN_URL (30 Tage verfügbar)."
+            echo "**Vorgehen:** Daten prüfen (z.B. \`uv run .claude/skills/jahresupdate/scripts/check_coverage.py --detail\` auf diesem Branch), Configs (\`start_date\`/\`end_date\`) bei Bedarf anpassen und mergen. Der Merge deployt die neuen Daten (Workflow \"Deploy to fly.io\")."
             echo
-            echo "**Vorgehen:** Daten prüfen (z.B. \`.claude/skills/jahresupdate/scripts/check_coverage.py --detail\`), Configs (\`start_date\`/\`end_date\`) bei Bedarf anpassen, CSVs in Dropbox hochladen (bestehende Datei ersetzen) und danach den Workflow \"Update data in database\" starten."
-          } > issue.md
+            echo ":warning: Der Branch \`data-update\` wird bei jedem Lauf neu von \`main\` erstellt, eigene Commits darauf gehen dabei verloren. Also vor dem nächsten Lauf mergen oder schliessen."
+            echo
+            echo "_Dieser PR wird vom Workflow \"Check for new data\" erstellt und bei jedem Lauf mit neuen Daten aktualisiert._"
+          } > pr.md
+          branch=data-update
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add cache/
+          git commit -m "Update data from sources ($(date +%Y-%m-%d))"
+          # the branch always contains exactly one commit on top of main
+          git push --force origin "$branch"
           gh label create data-update --color 0e8a16 --description "Neue Abfuhrdaten verfügbar" --force
-          title="Neue Abfuhrdaten verfügbar"
-          number=$(gh issue list --label data-update --state open --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -1)
+          number=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number')
           if [ -n "$number" ]; then
-            gh issue comment "$number" --body-file issue.md
+            gh pr edit "$number" --body-file pr.md
+            gh pr comment "$number" --body "Mit neuen Daten aktualisiert: $RUN_URL"
           else
-            gh issue create --title "$title" --label data-update --body-file issue.md
+            gh pr create --head "$branch" --title "Neue Abfuhrdaten verfügbar" --label data-update --body-file pr.md
           fi
