@@ -64,6 +64,33 @@ Two scheduled GitHub workflows help to keep the data up to date:
 * **Check data coverage** (`check_data_coverage.yml`, weekly): checks if the API has data at least 14 days into the future for each region and opens an issue (label `data-coverage`) for each region that is running out of data. The issue is closed automatically once new data is available. Run locally with `uv run check_data_coverage.py`.
 * **Check for new data** (`refresh_data.yml`, on the 2nd and 16th of each month): downloads the data of all script-based regions from their sources, compares it with the cache (`compare_data.py`) and opens/updates an issue (label `data-update`) with a report. The new CSVs are attached as workflow artifact and can be uploaded to Dropbox after review.
 
+DuckDB backend / fly.io (prototype)
+===================================
+
+As an alternative to PostgreSQL, OpenERZ can run with an in-process [DuckDB](https://duckdb.org/) database.
+The backend is selected with the `DB_BACKEND` env variable (`postgres` is the default, or `duckdb`).
+
+With `DB_BACKEND=duckdb` the app loads `calendar.parquet` and `station.parquet` from `DATA_DIR` (default: `data/`) into memory on startup.
+
+```bash
+./load_cache.sh && ./generate_csvs.sh     # generate the CSVs of all regions
+node export_parquet.js --out data         # write data/calendar.parquet and data/station.parquet
+DB_BACKEND=duckdb npm start
+```
+
+The tests can run against the Parquet fixtures in `test/fixtures` (no Docker/Postgres needed):
+
+```bash
+npm run test:duckdb
+```
+
+The fixtures are generated from `dump.sql`: `node export_parquet.js --from-dump dump.sql --out test/fixtures`.
+
+For fly.io the Parquet files are part of the Docker image (`Dockerfile`, `fly.toml`), so there is no external database or storage.
+The workflow **Deploy to fly.io** (`deploy_fly.yml`) runs lint and tests, generates the CSVs and Parquet files and deploys them together with the app.
+To update the data, simply run this workflow again (each data version is a fly release and can be rolled back).
+Required secret: `FLY_API_TOKEN`.
+
 Add a new municipality
 ======================
 

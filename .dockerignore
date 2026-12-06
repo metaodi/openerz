@@ -1,0 +1,9 @@
+*
+!package.json
+!package-lock.json
+!index.js
+!lib/
+!config/
+!public/
+!data/calendar.parquet
+!data/station.parquet

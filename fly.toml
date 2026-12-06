@@ -1,0 +1,30 @@
+# fly.io config (prototype, DuckDB backend)
+# The Parquet files are part of the image (see Dockerfile), a data update is a new deploy.
+app = "openerz"
+primary_region = "fra"
+
+[build]
+
+[env]
+  NODE_ENV = "production"
+  DB_BACKEND = "duckdb"
+  PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  # stop the machine when idle, start it on the next request (cold start: node + loading the Parquet files)
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    grace_period = "15s"
+    interval = "30s"
+    method = "GET"
+    path = "/isalive"
+    timeout = "5s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

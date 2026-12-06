@@ -1,6 +1,7 @@
 'use strict';
 
 var liftOff = require('./lib/server').liftOff;
+var db = require('./lib/db');
 
 const formatLogEvent = function(event) {
     console.log(`[${event.tags}], ${event.data}`);
@@ -9,6 +10,10 @@ const formatLogEvent = function(event) {
 
 (async () => {
     try {
+        // load the data before accepting requests (fails early if data is missing)
+        await db.init();
+        console.log(`Using DB backend: ${db.backendName}`);
+
         var server = await liftOff();
         await server.start();
         console.log(`Server started at ${server.info.uri}`);

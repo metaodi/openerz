@@ -8,6 +8,8 @@
     "pretest": "NODE_ENV='test' ./start_test_database.sh",
     "test": "NODE_ENV='test' mocha -R spec -t 10000 --exit",
     "posttest": "docker stop openerz-pg-test",
+    "test:duckdb": "NODE_ENV='test' DB_BACKEND=duckdb mocha -R spec -t 10000 --exit",
+    "export:parquet": "node export_parquet.js",
     "lint": "eslint './**/*.js'"
   },
   "repository": {
@@ -21,6 +23,7 @@
   },
   "homepage": "https://github.com/metaodi/openerz",
   "dependencies": {
+    "@duckdb/node-api": "2.0.1-r.1",
     "@hapi/boom": "^10.0.1",
     "@hapi/h2o2": "^10.0.4",
     "@hapi/hapi": "^21.4.14",
