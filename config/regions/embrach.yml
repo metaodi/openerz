@@ -15,6 +15,7 @@ collections:
         - 2026-04-02 # Ersatzdatum für Karfreitag
         - 2026-04-30 # Ersatzdatum für 1. Mai, Freitag
         - 2026-12-24 # Ersatzdatum für Weihnachten, Freitag
+        - 2026-12-31 # Ersatzdatum für Neujahr 2027, Freitag
 
   bulky_goods:
     - area: Ost
@@ -26,6 +27,7 @@ collections:
         - 2026-04-02 # Ersatzdatum für Karfreitag
         - 2026-04-30 # Ersatzdatum für 1. Mai, Freitag
         - 2026-12-24 # Ersatzdatum für Weihnachten, Freitag
+        - 2026-12-31 # Ersatzdatum für Neujahr 2027, Freitag
   
   organic:
     - area: Ost
@@ -38,8 +40,8 @@ collections:
         - every other Monday in Jan and Feb starting jan 12th
         - every Monday from feb 26th until December
         - every other Monday in Dec
-        - 2025-04-08 # Ersatzdatum für Ostermontag
-        - 2025-05-27 # Ersatzdatum für Pfingstmontag
+        - 2026-04-08 # Ersatzdatum für Ostermontag
+        - 2026-05-27 # Ersatzdatum für Pfingstmontag
 
   metal:
     - schedule:
@@ -62,7 +64,7 @@ collections:
   
   cardboard:
     - schedule:
-        - every other Thurday starting jan 8th
+        - weekly every Thursday # gemäss Abfallkalender 2026: jeden Donnerstag, ausgenommen an Feiertagen
 
   incombustibles:
     - schedule:

@@ -21,27 +21,27 @@ collections:
     - schedule:
         - every Wednesday
       exclude:
-        - 2026-12-30 # keine Kartonsammlung an Silvester
+        - 2026-12-30 # keine Grüngutsammlung vor Silvester
 
   paper:
     - schedule:
-        - 2025-03-07
-        - 2025-06-27
-        - 2025-11-14
+        - 2026-03-07
+        - 2026-06-27
+        - 2026-11-14
   
   cardboard:
     - schedule:
-        - 2025-01-07
-        - 2025-03-11
-        - 2025-05-06
-        - 2025-07-08
-        - 2025-09-16
-        - 2025-11-11
+        - 2026-01-07
+        - 2026-03-11
+        - 2026-05-06
+        - 2026-07-08
+        - 2026-09-16
+        - 2026-11-11
 
   special:
     - schedule:
-        - 2025-06-16
-        - 2025-11-10
+        - 2026-06-16
+        - 2026-11-10
       station: "Sammelstelle Holflüe"
 
 exclude:
