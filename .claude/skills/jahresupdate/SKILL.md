@@ -19,7 +19,9 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 - `cache/` ist Teil des Repos. Jede Änderung an `cache/` oder `config/regions/` auf `main` löst den Workflow
   "Deploy to fly.io" aus: CSVs generieren → Parquet exportieren → Deploy. Datenupdates laufen also über Commits/PRs.
 - Der Workflow "Check for new data" (`refresh_data.yml`, 2. und 16. jedes Monats) lädt alle Skript-Regionen mit
-  `OPENERZ_REFRESH=1` neu, kopiert geänderte CSVs nach `cache/` (`compare_data.py --apply`) und erstellt bzw.
+  `OPENERZ_REFRESH=1` neu, übernimmt geänderte Daten nach `cache/` (`compare_data.py --apply`: Termine vor heute
+  bleiben aus dem Cache, ab heute kommen sie aus der Quelle, alles begrenzt auf `start_date`/`end_date` der Config;
+  Termine nach `end_date` werden nur im Bericht gemeldet) und erstellt bzw.
   aktualisiert den PR "Neue Abfuhrdaten verfügbar" (Branch `data-update`). Für Skript-Regionen, deren Quelle
   bereits stimmt, reicht es also, diesen PR zu prüfen und zu mergen (bzw. den Workflow manuell zu starten).
 - `zimmerberg.py` erzeugt die CSVs für adliswil, horgen, kilchberg, langnau, oberrieden, richterswil,
