@@ -7,19 +7,19 @@ jobs:
   update_data:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version-file: ".python-version"
           
       - name: Install uv
-        uses: astral-sh/setup-uv@v6
+        uses: astral-sh/setup-uv@v10.4.2
           
       - name: Install heroku-cli
         run: curl https://cli-assets.heroku.com/install-ubuntu.sh | sh
@@ -32,7 +32,7 @@ jobs:
       - name: Validate config
         run: uv run validate_config.py
 
-      - uses: akhileshns/heroku-deploy@v3.12.14
+      - uses: akhileshns/heroku-deploy@v3.15.15
         with:
           heroku_api_key: ${{secrets.HEROKU_API_KEY}}
           heroku_app_name: "openerz"
