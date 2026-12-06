@@ -3,10 +3,11 @@
 import sys
 import os
 import re
+import csv
+import json
+import html
 import logging
-from datetime import datetime, date, timedelta
 from openerzpy import download as dl
-from openerzpy import parse_ics
 from openerzpy import csv_file
 from openerzpy import cache
 from openerzpy import parse_config
@@ -30,111 +31,132 @@ logging.basicConfig(
 )
 logging.captureWarnings(True)
 
-source = [
-    {
-        'url': 'https://www.duebendorf.ch/_doc/6390563',
-        'area': '1',
-    },
-    {
-        'url': 'https://www.duebendorf.ch/_doc/6390566',
-        'area': '2',
-    },
-    {
-        'url': 'https://www.duebendorf.ch/_doc/6390569',
-        'area': '3',
-    },
-    {
-        'url': 'https://www.duebendorf.ch/_doc/6390572',
-        'area': '4',
-    },
-]
+# Seit 2027 publiziert Dübendorf keine ICS-Dateien mehr. Die Sammeltermine stehen
+# als Tabelle (JSON im Attribut `data-entities`) auf der Seite "Abfall".
+# Die Tabelle enthält nur Termine ab heute, ältere Termine werden aus dem Cache übernommen.
+calendar_url = 'https://www.duebendorf.ch/abfall'
+
+areas = ['1', '2', '3', '4']
 
 waste_type_map = {
-    'Kehricht': 'waste',
+    'Kehricht & Sperrgut': 'waste',
     'Grüngut': 'organic',
-    'Gruengut': 'organic',
-    'Gr ngut': 'organic',
     'Papier': 'paper',
     'Karton': 'cardboard',
-    'Sonderabfallmobil': 'special',
-    'Häckselaktion': 'chipping_service',
-    'Haeckselaktion': 'chipping_service',
+    'Sonderabfall': 'special',
 }
 
 ignore_entries = [
-    'Tour Öki-Bus fällt aus',
-    'Tour Oeki Bus faellt aus',
-    'Tour Öki-Bus Nachmittag fällt aus',
-    'Tour Oeki Bus Nachmittag faellt aus',
-    'Hauptsammelstelle geschlossen',
-    'Hauptsammelstelle Nachmittag geschlossen',
-    'Hauptsammelstelle Vormittag geöffnet',
-    'Hauptsammelstelle Vormittag ge ffnet',
-    'Hauptsammelstelle nur am Vormittag geoeffnet',
-    'Hauptsammelstelle',
-    'Kompostabgabe',
+    'Abgabe von Gratiskompost',
+]
+
+# Die Häckselaktion ist nicht in der Tabelle, Daten aus dem Entsorgungskalender (PDF)
+# https://www.duebendorf.ch/dienstleistungen/133735
+chipping_dates = [
+    '2027-03-30',
+    '2027-03-31',
+    '2027-04-01',
+    '2027-11-02',
+    '2027-11-03',
+    '2027-11-04',
 ]
 
 
-def waste_type(in_type):
-    in_type = in_type.replace('"', '')
+def parse_entries(page):
+    m = re.search(r'id="icmsTable-abfallsammlung"[^>]*data-entities="([^"]*)"', page, re.S)
+    if not m:
+        raise ValueError("Table icmsTable-abfallsammlung not found")
+    entities = json.loads(html.unescape(m.group(1)))
+    for entry in entities['data']:
+        name = re.sub(r'<[^>]+>', '', html.unescape(entry['name'])).strip()
+        d = re.search(r'(\d{2})\.(\d{2})\.(\d{4})', entry['_anlassDate'])
+        if not d:
+            raise ValueError(f"No date found for {name}: {entry['_anlassDate']}")
+        yield name, f"{d[3]}-{d[2]}-{d[1]}"
+
+
+def rows_for_entry(name, col_date):
+    if name in ignore_entries:
+        return []
+    m = re.match(r'(?P<art>.*?)( \((?P<tours>Tour .*)\))?$', name)
     try:
-        return waste_type_map[in_type]
+        current_waste_type = waste_type_map[m['art']]
     except KeyError:
-        # try to match the first word
-        m = re.match(r'(?P<first>[\w]*)(?P<rest>.*)?', in_type)
-        if not m:
-            raise
-        return waste_type_map[m['first']]
+        log.error(f"Could not map {name}")
+        raise
+    entry_areas = re.findall(r'Tour (\d)', m['tours']) if m['tours'] else areas
+    return [
+        {
+            'region': 'duebendorf',
+            'area': area,
+            'zip': '8600',
+            'col_date': col_date,
+            'waste_type': current_waste_type,
+            'description': '',
+        }
+        for area in entry_areas
+    ]
 
 
 try:
-    # iCal Download URL
     config_path = os.path.join(__location__, '..', '..', 'config', 'regions', 'duebendorf.yml')
     config = parse_config.load_config(config_path)
-    csv_path = os.path.join(__location__, f'duebendorf.csv')
+    csv_path = os.path.join(__location__, 'duebendorf.csv')
 
     # check if the cache is available, if so skip all steps and use cached file instead
     cache_config = config.get("cache")
     if cache.use_cache(config, "calendar"):
         log.info(f"Load CSV duebendorf.csv from {cache_config['calendar']}...")
-        cache.copy_file_from_cache(cache_config["calendar"], csv_path) 
+        cache.copy_file_from_cache(cache_config["calendar"], csv_path)
         sys.exit(0)
 
+    log.info(f"Download URL: {calendar_url}")
+    page = dl.download(calendar_url)
+
+    new_rows = []
+    for name, col_date in parse_entries(page):
+        new_rows.extend(rows_for_entry(name, col_date))
+    for col_date in chipping_dates:
+        for area in areas:
+            new_rows.append({
+                'region': 'duebendorf',
+                'area': area,
+                'zip': '8600',
+                'col_date': col_date,
+                'waste_type': 'chipping_service',
+                'description': '',
+            })
+
+    # the table only contains entries from today on, older entries are taken from the cache
+    cutoff = min(r['col_date'] for r in new_rows if r['waste_type'] != 'chipping_service')
+    # collections with rules in the config (e.g. oekibus) are generated by generate_from_config.py
+    config_types = {k for k, v in config['collections'].items() if v}
     output_rows = []
-    for data in source:
-        zone = data['area']
-        # iCal Download URL
-        cal_path = os.path.join(__location__, f'duebendorf_calendar_{zone}.ics')
+    if cache_config and cache_config.get("calendar"):
+        cache_path = os.path.join(__location__, '..', '..', cache_config["calendar"])
+        if os.path.exists(cache_path):
+            with open(cache_path, encoding='utf-8') as f:
+                old_rows = [
+                    r for r in csv.DictReader(f)
+                    if r['col_date'] < cutoff and r['waste_type'] not in config_types
+                ]
+            log.info(f"Keep {len(old_rows)} entries before {cutoff} from {cache_config['calendar']}")
+            output_rows.extend(old_rows)
+        else:
+            log.warning(f"Cache file {cache_path} not found, entries before {cutoff} will be missing")
+    output_rows.extend(r for r in new_rows if r['col_date'] >= cutoff)
 
-        print(f"Download URL: {data['url']}")
-        dl.download_file(data['url'], cal_path)
-
-        start_date, end_date = parse_config.date_range(config)
-        events = parse_ics.parse_file(cal_path, start_date, end_date)
-        for event in events:
-            if 'summary' not in event or not event['summary']:
-                continue
-
-            if event['summary'] in ignore_entries:
-                continue
-
-            try:
-                out = {
-                    'region': 'duebendorf',
-                    'area': zone,
-                    'zip': '8600',
-                    'col_date': event['start_date'].date().isoformat(),
-                    'waste_type': waste_type(event['summary']),
-                    'description': '',
-                }
-                output_rows.append(out)
-            except KeyError:
-                print(f"ERROR: could not map {event['summary']}", file=sys.stderr)
-                raise
+    # only keep entries within start_date/end_date of the config (in refresh mode the end date is extended)
+    start_date, end_date = parse_config.date_range(config)
+    start, end = start_date.date().isoformat(), end_date.date().isoformat()
+    unique_rows = {}
+    for row in output_rows:
+        if start <= row['col_date'] < end:
+            unique_rows.setdefault((row['area'], row['waste_type'], row['col_date']), row)
+    log.info(f"Keep {len(unique_rows)} of {len(output_rows)} entries between {start} and {end} (exclusive)")
 
     log.info("Start writing duebendorf.csv")
-    csv_file.write_calendar_to_csv(csv_path, output_rows)
+    csv_file.write_calendar_to_csv(csv_path, list(unique_rows.values()))
 
 except Exception:
     log.exception("Error in duebendorf.py")

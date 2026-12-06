@@ -162,7 +162,9 @@ The information is taken from the [municipality website](https://www.wangen-brue
 
 ### Dübendorf
 
-Dübendorf publishes it's calendar as [iCal/ICS file on their website](https://www.duebendorf.ch/dienstleistungen/97555) (one for each area).
+Since 2027 Dübendorf no longer publishes ICS files. The collection dates are scraped from the [table on their website](https://www.duebendorf.ch/abfall) (areas = "Tour 1" to "Tour 4").
+The table only contains dates from today on, older dates are kept from the cache.
+The dates of the chipping service (Häckselaktion) are taken from the [Entsorgungskalender (PDF)](https://www.duebendorf.ch/dienstleistungen/133735), the Öki-Bus is generated from the config file [duebendorf.yml](https://github.com/metaodi/openerz/blob/main/config/regions/duebendorf.yml).
 The stations are [published](https://www.duebendorf.ch/abfallorte) as well.
 
 ### Bassersdorf
