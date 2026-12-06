@@ -30,28 +30,55 @@ logging.basicConfig(
 )
 logging.captureWarnings(True)
 
+# one ICS per zone and year (2027: links "ICS-File Kreis X" on https://www.uster.ch/entsorgung/3849)
 source = {
     '1': {
-        'url': 'https://www.uster.ch/_rtr/publikation_595463',
+        'urls': [
+            'https://www.uster.ch/_rtr/publikation_595463',  # 2026
+            'https://www.uster.ch/_rte/publikation/648397',  # 2027
+        ],
     },
     '2': {
-        'url': 'https://www.uster.ch/_rtr/publikation_595469',
+        'urls': [
+            'https://www.uster.ch/_rtr/publikation_595469',  # 2026
+            'https://www.uster.ch/_rte/publikation/648400',  # 2027
+        ],
     },
     '3': {
-        'url': 'https://www.uster.ch/_rtr/publikation_595475',
+        'urls': [
+            'https://www.uster.ch/_rtr/publikation_595475',  # 2026
+            'https://www.uster.ch/_rte/publikation/648403',  # 2027
+        ],
     },
     '4': {
-        'url': 'https://www.uster.ch/_doc/6422570',
+        'urls': [
+            'https://www.uster.ch/_doc/6422570',  # 2026
+            'https://www.uster.ch/_rte/publikation/648406',  # 2027
+        ],
+    },
+}
+
+# Häcksel dates 2027 are missing in the ICS files, taken from the PDF calendars
+# "Entsorgungskalender 2027 Kreis X" on https://www.uster.ch/entsorgung/3849
+extra_events = {
+    'chipping_service': {
+        '1': ['2027-02-16', '2027-05-04', '2027-09-07', '2027-11-02'],
+        '2': ['2027-02-23', '2027-05-11', '2027-09-14', '2027-11-09'],
+        '3': ['2027-03-02', '2027-05-18', '2027-09-21', '2027-11-16'],
+        '4': ['2027-02-16', '2027-05-04', '2027-09-07', '2027-11-02'],
     },
 }
 
 waste_type_map = {
     'Kleidersammlung': 'textile',
     'Textilsammlung': 'textile',
+    'Textilien': 'textile',
     'Kehricht': 'waste',
     'Grüngut': 'organic',
     'Metallsammlung': 'metal',
+    'Metall': 'metal',
     'Papiersammlung': 'paper',
+    'Papier': 'paper',
     'Kartonsammlung': 'cardboard',
     'Karton': 'cardboard',
     'Sonderabfallsammlung': 'special',
@@ -84,25 +111,40 @@ try:
         sys.exit(0)
 
     output_rows = []
+    start_date, end_date = parse_config.date_range(config)
     for zone, data in source.items():
-        log.info(f"Download URL: {data['url']}")
-        cal_path = os.path.join(__location__, f'uster_calendar_{zone}.ics')
-        dl.download_file(data['url'], cal_path)
+        for i, url in enumerate(data['urls']):
+            log.info(f"Download URL: {url}")
+            cal_path = os.path.join(__location__, f'uster_calendar_{zone}_{i}.ics')
+            dl.download_file(url, cal_path)
 
-        start_date, end_date = parse_config.date_range(config)
-        events = parse_ics.parse_file(cal_path, start_date, end_date)
-        for event in events:
-            if 'summary' not in event or not event['summary']:
-                continue
-            out = {
-                'region': 'uster',
-                'area': zone,
-                'zip': '8610',
-                'col_date': event['start_date'].date().isoformat(),
-                'waste_type': waste_type(event.get('summary', '')),
-                'description': '',
-            }
-            output_rows.append(out)
+            events = parse_ics.parse_file(cal_path, start_date, end_date)
+            for event in events:
+                if 'summary' not in event or not event['summary']:
+                    continue
+                out = {
+                    'region': 'uster',
+                    'area': zone,
+                    'zip': '8610',
+                    'col_date': event['start_date'].date().isoformat(),
+                    'waste_type': waste_type(event.get('summary', '')),
+                    'description': '',
+                }
+                output_rows.append(out)
+
+    for extra_type, zones in extra_events.items():
+        for zone, dates in zones.items():
+            for date in dates:
+                if not (start_date.date().isoformat() <= date < end_date.date().isoformat()):
+                    continue
+                output_rows.append({
+                    'region': 'uster',
+                    'area': zone,
+                    'zip': '8610',
+                    'col_date': date,
+                    'waste_type': extra_type,
+                    'description': '',
+                })
 
     log.info("Start writing uster.csv")
     csv_file.write_calendar_to_csv(csv_path, output_rows)
