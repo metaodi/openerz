@@ -117,6 +117,41 @@ describe('make sure the server is running (test.api)', function() {
             });
             response.statusCode.should.equal(400);
         });
+        it('should reject SQL in the sort parameter', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/stations?region=thalwil&sort=' + encodeURIComponent('(SELECT 1)')
+            });
+            response.statusCode.should.equal(400);
+        });
+        it('should reject an invalid sort order', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/stations?region=thalwil&sort=' + encodeURIComponent('name:desc;--')
+            });
+            response.statusCode.should.equal(400);
+        });
+    });
+
+    describe('/api/stations API with name parameter', function() {
+        it('should find stations by a case-insensitive part of the name', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/stations?region=thalwil&name=tödistrasse'
+            });
+            response.statusCode.should.equal(200);
+            response.result.result.length.should.be.above(0);
+            response.result.result.forEach((s) => s.name.should.match(/tödistrasse/i));
+        });
+        it('should support anchored regex in the name', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/stations?region=thalwil&name=' + encodeURIComponent('^Tödi')
+            });
+            response.statusCode.should.equal(200);
+            response.result.result.length.should.be.above(0);
+            response.result.result.forEach((s) => s.name.should.startWith('Tödi'));
+        });
     });
 
     describe('/api/parameter/regions is working', function() {

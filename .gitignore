@@ -8,6 +8,7 @@ __pycache__
 *.egg-info
 csv/**/*.csv
 csv/**/*.ics
+.claude/worktrees/*
 !csv/adliswil/adliswil_stationen.csv
 !csv/bassersdorf/bassersdorf_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
