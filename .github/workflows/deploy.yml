@@ -1,8 +1,9 @@
-name: Deploy to heroku
+name: Deploy to heroku (legacy)
+
+# OpenERZ is deployed to fly.io now (see deploy_fly.yml), this workflow is only
+# kept as a manual fallback until heroku is shut down.
 
 on:
-  release:
-    types: [created]
   workflow_dispatch:
 
 jobs:
