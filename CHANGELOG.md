@@ -9,8 +9,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - CORS headers on all API routes, so the data can be used directly from web apps in the browser
 
 ### Changed
+- The default `limit` of the calendar endpoint is now 10000 for ICS (was 500), so a subscribed calendar contains all entries. JSON keeps the default of 500. An explicit `limit` parameter is still respected.
+
 - Dübendorf: the ICS files are no longer available, the dates are now taken from the table on the website, data until 2027-12-31
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
+
+### Fixed
+- ICS export no longer fails for entries with a waste type that is missing in `config/waste_types.yml`
 
 ## [10.0.0] - 2026-12-06
 ### Added

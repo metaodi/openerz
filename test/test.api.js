@@ -346,6 +346,38 @@ describe('make sure the server is running (test.api)', function() {
         });
     });
 
+    describe('default limit depends on the format', function() {
+        var countEvents = function(ics) {
+            return (ics.match(/BEGIN:VEVENT/g) || []).length;
+        };
+        it('should return up to 500 entries as JSON', async function() {
+            var response = await server.inject({ method: 'GET', url: '/api/calendar.json?region=basel' });
+            response.statusCode.should.equal(200);
+            response.result._metadata.row_count.should.equal(500);
+            response.result._metadata.total_count.should.be.above(500);
+        });
+        it('should return all entries (up to 10000) as ICS', async function() {
+            var json = await server.inject({ method: 'GET', url: '/api/calendar.json?region=basel&limit=1' });
+            var response = await server.inject({ method: 'GET', url: '/api/calendar.ics?region=basel' });
+            response.statusCode.should.equal(200);
+            countEvents(response.payload).should.equal(json.result._metadata.total_count);
+        });
+        it('should use the ICS default when requested with the Accept header', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar?region=basel',
+                headers: { accept: 'text/calendar' }
+            });
+            response.statusCode.should.equal(200);
+            countEvents(response.payload).should.be.above(500);
+        });
+        it('should respect an explicit limit for ICS', async function() {
+            var response = await server.inject({ method: 'GET', url: '/api/calendar.ics?region=basel&limit=10' });
+            response.statusCode.should.equal(200);
+            countEvents(response.payload).should.equal(10);
+        });
+    });
+
     describe('/api/calendar.json is working', function() {
         it('should return something', async function() {
             var response = await server.inject({
