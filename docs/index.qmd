@@ -21,7 +21,7 @@ listing:
   <div class="oe-container hero__inner">
     <div class="hero__text">
       <p class="eyebrow">Offene Entsorgungsdaten für die Schweiz</p>
-      <h1>Nie mehr den Papiersack zu spät rausstellen.</h1>
+      <h1>Nie mehr den Karton zu spät rausstellen.</h1>
       <p class="lead">
         OpenERZ sammelt die Abfuhrtermine von <strong><span data-region-count>über 20</span> Gemeinden</strong>
         – Kehricht, Grüngut, Altpapier, Karton und mehr – und stellt sie als
