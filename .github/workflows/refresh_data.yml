@@ -38,15 +38,34 @@ jobs:
           OPENERZ_REFRESH: '1'
         run: |
           touch failed.txt
+          logs="$RUNNER_TEMP/refresh-logs"
+          mkdir -p "$logs"
+          # run all scripts in parallel (each script only writes to its own csv/ folder),
+          # the output is collected per script and printed once all scripts are done
           for script in csv/*/*.py; do
             group=$(basename "$script" .py)
-            echo "::group::$group"
-            if ! uv run "$script"; then
+            (
+              start=$SECONDS
+              if uv run "$script" > "$logs/$group.log" 2>&1; then
+                status=ok
+              else
+                status=failed
+              fi
+              echo "$status $((SECONDS - start))" > "$logs/$group.status"
+            ) &
+          done
+          wait
+          for script in csv/*/*.py; do
+            group=$(basename "$script" .py)
+            read -r status duration < "$logs/$group.status"
+            echo "::group::$group (${duration}s, $status)"
+            cat "$logs/$group.log"
+            echo "::endgroup::"
+            if [ "$status" != ok ]; then
               # regions without a new CSV are reported as failed by compare_data.py
               echo "::warning::$script failed"
               echo "$group" >> failed.txt
             fi
-            echo "::endgroup::"
           done
           for f in csv/*/*.csv; do
             region=$(basename "$(dirname "$f")")
