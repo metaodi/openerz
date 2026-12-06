@@ -1,35 +1,57 @@
 region: seon
 start_date: 2026-01-01
-end_date: 2026-12-31
+end_date: 2027-12-31
 status: done
 
+# Entsorgungskalender 2026 und 2027 der Gemeinde Seon
+# https://www.seon.ch/verwaltung/dienstleistungen.html/21/egov_service/370
 collections:
   cardboard: 
     - schedule:
+      # 2026
       - 2026-01-09
       - 2026-03-06
       - 2026-05-08
       - 2026-07-03
       - 2026-09-04
       - 2026-11-06
+      # 2027
+      - 2027-01-15
+      - 2027-03-19
+      - 2027-05-14
+      - 2027-08-20
+      - 2027-10-22
+      - 2027-12-17
   chipping_service: 
     - schedule:
+      # 2026
       - 2026-03-18
       - 2026-10-14
+      # 2027
+      - 2027-03-17
+      - 2027-10-20
   organic:
     - schedule:
-      - weekly every Monday from March to December
-      - every 2 weeks on Monday from January to February, starting Jan 5
-      - every 2 weeks on Monday in December, starting Dec 14
-      - 2026-04-08 # Ersatzdatum für Ostern
-      - 2026-06-27 # Ersatzdatum für Pfingstmontag
+      # 2026
+      - every 2 weeks on Monday starting 2026-01-05 until 2026-02-28
+      - every Monday starting 2026-03-01 until 2026-11-30
+      - every 2 weeks on Monday starting 2026-12-14 until 2026-12-31
+      - 2026-04-08 # Ersatzdatum für Ostermontag
+      - 2026-05-27 # Ersatzdatum für Pfingstmontag
+      # 2027
+      - every 2 weeks on Monday starting 2027-01-04 until 2027-02-28
+      - every Monday starting 2027-03-01 until 2027-11-30
+      - every 2 weeks on Monday starting 2027-12-06 until 2027-12-31
+      - 2027-03-31 # Ersatzdatum für Ostermontag
+      - 2027-05-19 # Ersatzdatum für Pfingstmontag
   paper:
     - schedule:
+      # 2026
       - 2026-01-16
       - 2026-02-13
-      - 2026-03-14
+      - 2026-03-13
       - 2026-04-24
-      - 2026-05-24
+      - 2026-05-22
       - 2026-06-26
       - 2026-07-24
       - 2026-08-21
@@ -37,10 +59,24 @@ collections:
       - 2026-10-23
       - 2026-11-20
       - 2026-12-18
+      # 2027
+      - 2027-01-08
+      - 2027-02-19
+      - 2027-03-12
+      - 2027-04-09
+      - 2027-05-21
+      - 2027-06-18
+      - 2027-07-16
+      - 2027-08-13
+      - 2027-09-03
+      - 2027-10-01
+      - 2027-11-05
+      - 2027-12-10
   waste:
     - schedule:
       - weekly every Thursday starting jan 8th
       - 2026-05-13 # Ersatzdatum für Auffahrt
+      - 2027-05-07 # Ersatzdatum für Auffahrt
 
 exclude:
   # 2026
@@ -54,3 +90,14 @@ exclude:
   - 2026-08-01 # 1. August, Samstag
   - 2026-12-25 # Weihnachten, Freitag
   - 2026-12-26 # Stephanstag, Samstag
+  # 2027
+  - 2027-01-01 # Neujahr, Freitag
+  - 2027-01-02 # Berchtoldstag, Samstag
+  - 2027-03-26 # Karfreitag, Freitag
+  - 2027-03-29 # Ostermontag, Montag
+  - 2027-05-01 # 1. Mai, Samstag
+  - 2027-05-06 # Auffahrt, Donnerstag
+  - 2027-05-17 # Pfingstmontag, Montag
+  - 2027-08-01 # 1. August, Sonntag
+  - 2027-12-25 # Weihnachten, Samstag
+  - 2027-12-26 # Stephanstag, Sonntag
