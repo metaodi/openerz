@@ -4,6 +4,7 @@ import os
 import sys
 import logging
 import csv
+from urllib.parse import urlencode
 from openerzpy import csv_file
 from openerzpy import cache
 from openerzpy import parse_config
@@ -61,15 +62,32 @@ def waste_type(in_type):
 
 # Abfuhrtermine
 def calendar_csv():
-    calendar_url = "https://daten.stadt.sg.ch/explore/dataset/abfuhrdaten-stadt-stgallen/download/?format=csv&timezone=Europe/Zurich&lang=de&use_labels_for_header=false&csv_separator=%2C"
+    # Der Datensatz enthält seit 2026 eine Zeile pro Strasse und Termin (>600k Zeilen).
+    # Mit der Export-API werden die Termine direkt pro Abfuhrgebiet, Sammlung und Datum
+    # gruppiert und auf den Zeitraum der Config beschränkt.
+    # Das Feld `datum` liegt jeweils einen Tag vor der Abfuhr, massgebend ist `zeit`
+    # (Beginn der Sammlung, z.B. 07:00 Uhr).
+    start_date, end_date = parse_config.date_range(config)
+    params = {
+        'select': 'abfuhrgebiet, sammlung, col_date',
+        'group_by': "abfuhrgebiet, sammlung, date_format(zeit, 'yyyy-MM-dd') as col_date",
+        'where': f"zeit >= date'{start_date.date().isoformat()}' and zeit < date'{end_date.date().isoformat()}'",
+        'order_by': 'col_date, abfuhrgebiet, sammlung',
+        'timezone': 'Europe/Zurich',
+        'delimiter': ',',
+    }
+    calendar_url = (
+        "https://daten.stadt.sg.ch/api/explore/v2.1/catalog/datasets/abfuhrdaten-stadt-stgallen/exports/csv?"
+        + urlencode(params)
+    )
     rows = csv_file.read_csv_from_url(calendar_url, encoding='utf-8-sig', quoting=csv.QUOTE_MINIMAL)
     output_rows = []
     for row in rows:
         out = {
             'region': 'stgallen',
-            'area': row['gebiets_id'],
+            'area': row['abfuhrgebiet'],
             'zip': '',
-            'col_date': row['datum'],
+            'col_date': row['col_date'],
             'waste_type': waste_type(row['sammlung']),
             'description': '',
         }
@@ -89,7 +107,6 @@ def station_csv():
     output_rows = []
 
     for row in rows:
-        print(row)
         waste_types = [a.strip() for a in row['abfallarten'].split(';')]
         new_row = {
             'region': 'stgallen',
@@ -101,7 +118,6 @@ def station_csv():
             'textile': ('Alttextilien' in waste_types), 
             'description': '',
         }
-        print(new_row)
         output_rows.append(new_row)
 
     log.info("Start writing stgallen_stationen.csv")
