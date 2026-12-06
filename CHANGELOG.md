@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project follows [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased][unreleased]
+## [10.0.0] - 2026-12-06
+### Added
+- Deployment via fly.io
+- Use DuckDB instead of PostgreSQL
+
+### Removed
+- Deployment via heroku
+
 ### Changed
 - The API documentation is now an OpenAPI 3.0 specification, served at `/openapi.json`. The old `/swagger.json` URL permanently redirects (301) to `/openapi.json`
 - Upgrade ESLint to v10 and simplify the ESLint config
