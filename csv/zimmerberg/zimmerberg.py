@@ -164,9 +164,15 @@ def generate_muni_csv(muni, config):
         }
         output_rows.append(out)
 
+    # only keep entries within start_date/end_date of the config (in refresh mode the end date is extended)
+    start_date, end_date = parse_config.date_range(muni_config)
+    start, end = start_date.date().isoformat(), end_date.date().isoformat()
+    in_range = [r for r in output_rows if start <= r['col_date'] < end]
+    log.info(f"Keep {len(in_range)} of {len(output_rows)} entries between {start} and {end} (exclusive)")
+
     # the feed sometimes contains the same collection twice
     unique_rows = {}
-    for row in output_rows:
+    for row in in_range:
         key = (row['area'], row['waste_type'], row['col_date'])
         unique_rows.setdefault(key, row)
     csv_file.write_calendar_to_csv(csv_path, list(unique_rows.values()))
