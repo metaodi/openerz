@@ -1,4 +1,4 @@
-name: Check for new data
+name: Refresh data
 
 # Downloads the data of all script-based regions from their sources (ignoring the cache),
 # compares it with the cache files in cache/ and proposes an update as pull request (branch: data-update).
