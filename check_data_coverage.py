@@ -79,7 +79,7 @@ Zeitraum {config.get('start_date')} bis {config.get('end_date')}, Status `{confi
 - API: https://openerz.metaodi.ch/api/calendar.json?region={region}&sort=date:desc
 
 Mögliche Ursachen: Die Gemeinde hat die neuen Daten noch nicht publiziert, die Quelle liefert nur ein
-rollendes Zeitfenster (z.B. entsorglos.swiss) oder die neuen Daten wurden noch nicht in Dropbox/die DB geladen.
+rollendes Zeitfenster (z.B. entsorglos.swiss) oder die neuen Daten wurden noch nicht in `cache/` übernommen bzw. deployt.
 Vorgehen siehe `.claude/skills/jahresupdate/SKILL.md`.
 
 _Dieses Issue wird vom Workflow "Check data coverage" erstellt und automatisch geschlossen, sobald wieder genug Daten vorhanden sind._

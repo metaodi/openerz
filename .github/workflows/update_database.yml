@@ -32,9 +32,6 @@ jobs:
       - name: Validate config
         run: uv run validate_config.py
 
-      - name: Load data in cache
-        run: ./load_cache.sh
-
       - uses: akhileshns/heroku-deploy@v3.12.14
         with:
           heroku_api_key: ${{secrets.HEROKU_API_KEY}}

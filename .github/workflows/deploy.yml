@@ -60,9 +60,6 @@ jobs:
         run: |
           npm ci
           uv sync --locked --all-extras --dev
-          
-      - name: Load data in cache
-        run: ./load_cache.sh
 
       - name: Validate config
         run: uv run validate_config.py

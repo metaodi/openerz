@@ -50,20 +50,23 @@ Each year, new waste collection data is released.
 Update the CSVs in the `csv` directory by replacing the data or running the provided scripts.
 
 The data is served from Parquet files that are part of the Docker image on fly.io (see [Deployment](#deployment-flyio)).
-To update the data in production, run the GitHub workflow **Deploy to fly.io** (`deploy_fly.yml`).
+To update the data in production, commit the new data to `main` (see below), this runs the GitHub workflow **Deploy to fly.io** (`deploy_fly.yml`).
 
 Most regions are updated using Python scripts.
 This project uses `uv` to manage dependencies and virtual envs.
 To run scripts it's therefore recommended to use `uv run <script>` to run the script in the correct environment.
 
 The calendar CSVs of script-based regions are frozen in `cache/` (see `cache:` in the region configs, used if `status: done`).
-In the GitHub workflows the cache files are downloaded from Dropbox using `load_cache.sh`.
+The cache files are part of the repository, so every data change is a commit (and can be reviewed in a pull request).
 Set `OPENERZ_REFRESH=1` to make the scripts ignore the cache and download fresh data from the sources.
+To update a region manually, run its script with `OPENERZ_REFRESH=1` (or with `status: in-progress`) and copy `csv/<region>/<region>.csv` to `cache/<region>.csv`.
+
+Every change of `cache/` or `config/regions/` on `main` deploys the new data to fly.io.
 
 Two scheduled GitHub workflows help to keep the data up to date:
 
 * **Check data coverage** (`check_data_coverage.yml`, weekly): checks if the API has data at least 14 days into the future for each region and opens an issue (label `data-coverage`) for each region that is running out of data. The issue is closed automatically once new data is available. Run locally with `uv run check_data_coverage.py`.
-* **Check for new data** (`refresh_data.yml`, on the 2nd and 16th of each month): downloads the data of all script-based regions from their sources, compares it with the cache (`compare_data.py`) and opens/updates an issue (label `data-update`) with a report. The new CSVs are attached as workflow artifact and can be uploaded to Dropbox after review.
+* **Check for new data** (`refresh_data.yml`, on the 2nd and 16th of each month): downloads the data of all script-based regions from their sources, compares it with the cache (`compare_data.py`) and opens/updates a pull request (branch `data-update`, label `data-update`) with the changed cache files and a report. Merging the pull request deploys the new data. The repository setting "Allow GitHub Actions to create and approve pull requests" must be enabled.
 
 Deployment (fly.io)
 ===================
@@ -74,7 +77,7 @@ The backend is selected with the `DB_BACKEND` env variable (`duckdb`, or `postgr
 With `DB_BACKEND=duckdb` the app loads `calendar.parquet` and `station.parquet` from `DATA_DIR` (default: `data/`) into memory on startup.
 
 ```bash
-./load_cache.sh && ./generate_csvs.sh     # generate the CSVs of all regions
+./generate_csvs.sh                        # generate the CSVs of all regions
 node export_parquet.js --out data         # write data/calendar.parquet and data/station.parquet
 DB_BACKEND=duckdb npm start
 ```
@@ -89,7 +92,7 @@ The fixtures are generated from `dump.sql`: `node export_parquet.js --from-dump 
 
 For fly.io the Parquet files are part of the Docker image (`Dockerfile`, `fly.toml`), so there is no external database or storage.
 The workflow **Deploy to fly.io** (`deploy_fly.yml`) runs lint and tests, generates the CSVs and Parquet files and deploys them together with the app (one machine in region `fra`).
-It runs on every new GitHub release; to update the data, simply run it manually (each data version is a fly release and can be rolled back).
+It runs on every new GitHub release, on every data change on `main` (`cache/`, `config/regions/`) and manually (each data version is a fly release and can be rolled back).
 Required secret: `FLY_API_TOKEN`.
 
 To compare two deployments route by route (status, content type, redirects and JSON/ICS bodies), use `compare_api.py`:

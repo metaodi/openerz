@@ -1,12 +1,12 @@
 ---
 name: jahresupdate
-description: Jährliche Aktualisierung der OpenERZ-Abfuhrdaten aller Gemeinden auf das neue Jahr (Configs, Download-Skripte, Cache/Dropbox, Workflows). Verwenden bei "Daten fürs neue Jahr", "Jahreswechsel", "Gemeinde X aktualisieren", "Daten 2027 einspielen" oder wenn Regionen-Configs veraltete start_date/end_date haben.
+description: Jährliche Aktualisierung der OpenERZ-Abfuhrdaten aller Gemeinden auf das neue Jahr (Configs, Download-Skripte, Cache, Workflows). Verwenden bei "Daten fürs neue Jahr", "Jahreswechsel", "Gemeinde X aktualisieren", "Daten 2027 einspielen" oder wenn Regionen-Configs veraltete start_date/end_date haben.
 ---
 
 # Jahresupdate OpenERZ
 
 Ziel: Für jede Region in `config/regions/*.yml` liegen Kalenderdaten für das Zieljahr vor,
-der Status ist `done` und die CI kann die Daten aus dem Cache laden.
+der Status ist `done` und die Daten liegen eingefroren in `cache/`.
 Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 
 ## Wie die Daten fliessen (wichtig zum Verständnis)
@@ -16,8 +16,12 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 - Skript-Regionen prüfen zuerst `cache:` in der Config. Ist ein Cache-Eintrag gesetzt **und** `status: done`,
   wird nur `cache/<datei>.csv` kopiert und **nichts heruntergeladen**. Bei `status: in-progress` lädt das Skript neu. Der Cache ist eingefroren, damit sich die
   Daten nicht ändern, wenn die Quelle verschwindet oder Unsinn liefert.
-- In der CI (`.github/workflows/deploy.yml` und `update_database.yml`, Schritt "Load data in cache")
-  werden die Cache-Dateien per `wget` von Dropbox geholt. `cache/` ist in `.gitignore`.
+- `cache/` ist Teil des Repos. Jede Änderung an `cache/` oder `config/regions/` auf `main` löst den Workflow
+  "Deploy to fly.io" aus: CSVs generieren → Parquet exportieren → Deploy. Datenupdates laufen also über Commits/PRs.
+- Der Workflow "Check for new data" (`refresh_data.yml`, 2. und 16. jedes Monats) lädt alle Skript-Regionen mit
+  `OPENERZ_REFRESH=1` neu, kopiert geänderte CSVs nach `cache/` (`compare_data.py --apply`) und erstellt bzw.
+  aktualisiert den PR "Neue Abfuhrdaten verfügbar" (Branch `data-update`). Für Skript-Regionen, deren Quelle
+  bereits stimmt, reicht es also, diesen PR zu prüfen und zu mergen (bzw. den Workflow manuell zu starten).
 - `zimmerberg.py` erzeugt die CSVs für adliswil, horgen, kilchberg, langnau, oberrieden, richterswil,
   rueschlikon, thalwil und waedenswil (Quelle `https://<gemeinde>.entsorglos.swiss/calendar.ics`).
 
@@ -48,7 +52,7 @@ Neue Erkenntnisse (z.B. neue Quell-URL, Quelle noch nicht publiziert) als Notiz 
 uv run status_config.py
 uv run .claude/skills/jahresupdate/scripts/check_coverage.py --year <jahr>
 ```
-Liegt das CSV lokal noch nicht vor, ist das normal (CSV-Dateien sind gitignored).
+Liegt das CSV unter `csv/` lokal noch nicht vor, ist das normal (die generierten CSV-Dateien sind gitignored, `cache/` nicht).
 Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8): Skripte direkt mit
 `.venv/bin/python3 <skript>` ausführen und den User darauf hinweisen.
 
@@ -60,7 +64,7 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
    geladen werden – ein zu frühes Umstellen würde die restlichen Termine des laufenden Jahres verlieren.
    `start_date` rückt erst beim ersten Update im neuen Jahr nach.
    Der `cache:`-Block bleibt stehen (er wird bei `in-progress` ignoriert bzw. von zimmerberg.py für den Merge gebraucht).
-   Vorher die aktuellen Cache-Dateien sichern (z.B. ins Scratchpad), damit man vergleichen kann.
+   Der alte Stand ist in Git (`git show main:cache/<region>.csv`), man kann also jederzeit vergleichen.
 2. Quelle prüfen:
    - Zürich: Das Jahr kommt aus `start_date`/`end_date` der Config (kein Code-Change nötig); prüfen ob alle URLs 200 liefern
      (`curl -sL -o /dev/null -w '%{http_code}'`). Datensatznamen ändern sich gelegentlich → auf
@@ -85,15 +89,14 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
    vergangene Abfuhren verschwinden aus dem Feed. `zimmerberg.py` übernimmt deshalb alle Termine vor heute
    aus `cache/<gemeinde>.csv` und ab heute den Feed – die lokale Cache-Datei muss also vorhanden sein.
    Wird vor dem 1. Januar aktualisiert, fehlen die letzten Dezembertage des Zieljahres → im Januar nochmals
-   laufen lassen und die CSVs erneut hochladen. Ob die Termine offiziell sind: `CREATED` der Events im
+   laufen lassen (macht auch der Workflow "Check for new data"). Ob die Termine offiziell sind: `CREATED` der Events im
    Zieljahr prüfen (frisch erfasst = publiziert) und dass an Feiertagen keine Abfuhren liegen.
 5. Cache einfrieren:
    - `cp csv/<region>/<region>.csv cache/<region>.csv` (Stationen analog, falls im Cache).
-   - **User** lädt die Datei in Dropbox hoch und ersetzt die bestehende Datei (Link bleibt dann gleich).
-     Claude lädt nichts selbst hoch. Bei neuer Region/neuem Link: User nach dem Link fragen und die
-     `wget -O cache/<datei> '<link>'`-Zeile in **beiden** Workflows (`deploy.yml`, `update_database.yml`) ergänzen.
    - Config: `status: done` (und `cache:`-Block ergänzen, falls die Region noch keinen hatte).
-6. `uv run validate_config.py` und `npm test` (Tests brauchen evtl. eine lokale DB, siehe README).
+   - Config und Cache-Datei zusammen committen (`git diff --stat cache/` zeigt, was sich ändert).
+     Nach dem Merge auf `main` werden die Daten automatisch deployt.
+6. `uv run validate_config.py` und `npm run test:duckdb`.
 
 ### 3. Regel-Config-Regionen
 
@@ -125,14 +128,14 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
 - Dokumentation nachführen, falls sich Gemeinden/Typen geändert haben (`docs/README.md`, `csv/README.md`,
   `test/test.api.js`).
 - `CHANGELOG.md` ergänzen.
-- Dem User eine Übersicht geben: welche Regionen `done`, welche noch offen (und warum), welche Dateien
-  er in Dropbox hochladen muss, und dass danach der Workflow "Update data in database" manuell gestartet werden muss.
+- Dem User eine Übersicht geben: welche Regionen `done`, welche noch offen (und warum). Der Merge auf `main`
+  deployt die Daten (Workflow "Deploy to fly.io").
 - Nicht selbst pushen, Workflows auslösen oder Releases erstellen, ausser der User verlangt es.
 
 ## Stolpersteine aus früheren Jahren
 
 - Ein vergessenes `status: done` bzw. ein fehlender `cache:`-Eintrag führt dazu, dass die Region in der CI
-  neu herunterlädt oder ganz fehlt; eine nicht hochgeladene Dropbox-Datei dazu, dass still die alten Daten verwendet werden.
+  neu herunterlädt oder ganz fehlt; eine nicht nach `cache/` kopierte CSV dazu, dass still die alten Daten verwendet werden.
 - Früher wurden Skripte mit `sys.exit(0)` am Anfang "abgeschaltet" – solche Zeilen entfernen.
 - Neue Kategorien in Quell-Daten (z.B. `Metall` statt `Altmetall`, `Wertstoffsammelstelle (verlängert)`)
   brechen das Mapping.
