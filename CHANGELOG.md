@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Changed
+- Bassersdorf: add data for 2027
 - Dübendorf: the ICS files are no longer available, the dates are now taken from the table on the website, data until 2027-12-31
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
 
