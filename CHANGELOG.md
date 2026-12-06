@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### Removed
 - Remove unused `lint` package from the production dependencies
+- Remove the `/apis.json` route, the file it served was already removed in 2021 (requests are now redirected to the API docs)
 
 ## [9.6.0] - 2026-01-05
 ### Added
