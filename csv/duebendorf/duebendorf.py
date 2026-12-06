@@ -4,13 +4,12 @@ import sys
 import os
 import re
 import csv
-import json
-import html
 import logging
 from openerzpy import download as dl
 from openerzpy import csv_file
 from openerzpy import cache
 from openerzpy import parse_config
+from openerzpy import parse_iweb
 
 
 __location__ = os.path.realpath(
@@ -62,19 +61,6 @@ chipping_dates = [
 ]
 
 
-def parse_entries(page):
-    m = re.search(r'id="icmsTable-abfallsammlung"[^>]*data-entities="([^"]*)"', page, re.S)
-    if not m:
-        raise ValueError("Table icmsTable-abfallsammlung not found")
-    entities = json.loads(html.unescape(m.group(1)))
-    for entry in entities['data']:
-        name = re.sub(r'<[^>]+>', '', html.unescape(entry['name'])).strip()
-        d = re.search(r'(\d{2})\.(\d{2})\.(\d{4})', entry['_anlassDate'])
-        if not d:
-            raise ValueError(f"No date found for {name}: {entry['_anlassDate']}")
-        yield name, f"{d[3]}-{d[2]}-{d[1]}"
-
-
 def rows_for_entry(name, col_date):
     if name in ignore_entries:
         return []
@@ -114,7 +100,7 @@ try:
     page = dl.download(calendar_url)
 
     new_rows = []
-    for name, col_date in parse_entries(page):
+    for name, col_date, _ in parse_iweb.parse_abfallsammlung(page):
         new_rows.extend(rows_for_entry(name, col_date))
     for col_date in chipping_dates:
         for area in areas:

@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project follows [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased][unreleased]
+### Added
+- New region `staefa` (Stäfa) based on the ICS file published by the municipality
+- New region `uetikon` (Uetikon am See) based on the collection table on the municipality website and rules for the weekly collections
+- Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
+
 ### Changed
 - Dübendorf: the ICS files are no longer available, the dates are now taken from the table on the website, data until 2027-12-31
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
