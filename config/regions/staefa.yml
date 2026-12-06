@@ -1,0 +1,15 @@
+region: staefa
+zip: 8712
+start_date: 2026-01-01
+end_date: 2026-12-31
+status: done
+cache:
+  calendar: cache/staefa.csv
+
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  cardboard: ~
+  paper: ~
+  special: ~

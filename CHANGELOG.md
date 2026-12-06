@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project follows [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased][unreleased]
+### Added
+- New region `staefa` (Stäfa) based on the ICS file published by the municipality
+- New region `uetikon` (Uetikon am See) based on the collection table on the municipality website and rules for the weekly collections
+- Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
+
 ### Changed
 - Wiesendangen: fix 2026 data (no organic waste collection on 2026-01-03)
 - Wangen-Brüttisellen: fix 2026 data (organic waste in January, on 2026-05-26 and 2026-11-30, bulky goods on 2026-12-23 and 2026-12-30, no paper collection on 2026-04-04)

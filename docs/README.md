@@ -21,8 +21,10 @@ Die Daten können von dort entweder als JSON oder ICS (iCal-Kalender) bezogen we
      <option value="richterswil">Richterswil</option>
      <option value="rueschlikon">Rüschlikon</option>
      <option value="seon">Seon</option>
+     <option value="staefa">Stäfa</option>
      <option value="stgallen">St. Gallen</option>
      <option value="thalwil">Thalwil</option>
+     <option value="uetikon">Uetikon am See</option>
      <option value="uster">Uster</option>
      <option value="waedenswil">Wädenswil</option>
      <option value="wangen-bruttisellen">Wangen-Brüttisellen</option>
@@ -85,8 +87,10 @@ Wenn du die Entsorungsdaten für deine Gemeinde als Kalender abonnieren möchtes
     * Richterswil (`richterswil`)
     * Rüschlikon (`rueschlikon`)
     * Seon (`seon`)
+    * Stäfa (`staefa`)
     * St. Gallen (`stgallen`)
     * Thalwil (`thalwil`)
+    * Uetikon am See (`uetikon`)
     * Uster (`uster`)
     * Wädenswil (`waedenswil`)
     * Wangen-Brüttisellen (`wangen-bruttisellen`)
