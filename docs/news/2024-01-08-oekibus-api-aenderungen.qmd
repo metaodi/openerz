@@ -1,6 +1,6 @@
 ---
 title: "Ökibus und Änderungen am API"
-description: "Neue Abfallart Ökibus für Bassersdorf und Dübendorf. Für Entwickler:innen: das Feld type heisst neu waste_type."
+description: "Neue Abfallart Ökibus für Bassersdorf und Dübendorf. Für Entwickler*innen: das Feld type heisst neu waste_type."
 date: 2024-01-08
 categories: [API, Neue Daten]
 ---
