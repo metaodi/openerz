@@ -1,11 +1,8 @@
 ---
-# Entwurf aus dem CHANGELOG (Version 0.10.0) – vor dem Veröffentlichen prüfen
-# TODO: URL-Beispiel an damalige Struktur anpassen? (damals noch ohne region)
 title: "Nur die Abfallarten abonnieren, die dich interessieren"
 description: "Mit dem neuen Parameter types lassen sich einzelne Abfallarten auswählen."
 date: 2015-12-17
 categories: [API]
-draft: true
 ---
 
 Neu kann der Kalender auf bestimmte Abfallarten eingeschränkt werden, z.B. nur Altpapier und Karton:
