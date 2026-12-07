@@ -1,10 +1,8 @@
 ---
 title: "Abonnierte Kalender enthalten jetzt alle Termine"
 description: "Bisher enthielt ein abonnierter Kalender höchstens 500 Termine. Diese Grenze ist für Kalender-Abos aufgehoben."
-date: 2026-12-06
+date: 2026-12-07
 categories: [API]
-# erst veröffentlichen, wenn die neue API-Version auf fly.io deployt ist
-draft: true
 ---
 
 Ein abonnierter Kalender (ICS) enthielt bisher höchstens 500 Termine. Wer viele Abfallarten in einer grossen Gemeinde abonniert hatte – z.B. alle Abfallarten in Winterthur –, dem fehlten deshalb die letzten Termine des Jahres.
