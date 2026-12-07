@@ -482,7 +482,7 @@ body.quarto-dark .navbar-logo { filter: invert(1); }
 }
 #quarto-header .navbar-nav .nav-link[href$="api.html"]:hover,
 #quarto-header .navbar-nav .nav-link[href$="api.html"].active {
-  background: var(--primary); color: #fff;
+  background: var(--primary); color: var(--on-primary);
 }
 @media (max-width: 991.98px) {
   #quarto-header .navbar-nav .nav-link[href$="api.html"] { display: inline-block; margin: .25rem 0; }
