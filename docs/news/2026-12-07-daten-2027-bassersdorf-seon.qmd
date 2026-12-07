@@ -1,8 +1,9 @@
 ---
-title: "Daten 2027 für Bassersdorf und Seon, Korrekturen für 2026"
-description: "Bassersdorf und Seon haben jetzt Termine bis Ende 2027. Für mehrere Gemeinden wurden die Termine 2026 korrigiert."
-date: 2026-12-07
+title: "Daten für 2027 aktualisiert, Korrekturen für 2026"
+description: "Aktualisierung für die bestehenden Gemeinden, diverse Gemeinden neu hinzugefügt. Für mehrere Gemeinden wurden die Termine 2026 korrigiert."
+date: 2026-12-19
 categories: [Neue Daten]
+draft: true
 ---
 
 Neu sind die Abfuhrtermine für 2027 verfügbar für:
