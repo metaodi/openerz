@@ -383,6 +383,9 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 .print__text small { color: var(--muted); font-size: .8rem; }
 .print__links { display: flex; flex-wrap: wrap; gap: .5rem; }
 .print__links a[aria-disabled="true"] { pointer-events: none; opacity: .45; }
+.print__area { flex: 1 1 100%; display: grid; gap: .35rem; max-width: 26rem; }
+.print__area[hidden] { display: none; }
+.select--small select { padding-top: .45rem; padding-bottom: .45rem; font-size: .9rem; }
 .copy-field { display: flex; gap: .5rem; }
 .copy-field input { font-family: var(--mono); font-size: .85rem; min-width: 0; }
 @media (max-width: 480px) { .copy-field { flex-direction: column; } }

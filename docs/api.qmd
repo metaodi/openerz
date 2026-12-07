@@ -58,7 +58,7 @@ Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewäh
 | Parameter | Beschreibung |
 |-----------|--------------|
 | `region` | Gemeinde, z.B. `horgen` (siehe `/api/parameter/regions`) |
-| `area` | Gebiet / Zone / PLZ, z.B. `b` oder `8004`. Termine für die ganze Gemeinde (z.B. Häckseldienst) werden immer mitgeliefert. |
+| `area` | Gebiet / Zone / PLZ, z.B. `b` oder `8004`, mehrfach möglich: `area=2&area=oekibus-dienstag`. Termine für die ganze Gemeinde (z.B. Häckseldienst) werden immer mitgeliefert. |
 | `types` | Abfallart, mehrfach möglich: `types=paper&types=cardboard` |
 | `start`, `end` | Zeitraum, z.B. `start=2027-01-01` |
 | `lang` | Sprache der Kalendereinträge: `de` oder `en` |
@@ -105,6 +105,14 @@ https://openerz.metaodi.ch/api/calendar.pdf?region=thalwil&area=a&start=2027-01-
 ```
 
 Das PDF enthält pro Jahr zwei A4-Seiten (Januar–Juni und Juli–Dezember). Jede Abfallart wird mit einem eigenen Symbol dargestellt, Wochenenden und Feiertage sind farbig hinterlegt. Ohne `start`/`end` enthält das PDF alle Jahre, für die Termine vorhanden sind.
+
+Das PDF kann auch zwei Gebiete enthalten, die Symbole erscheinen dann in zwei Spalten nebeneinander – z.B. Dübendorf, Kehrichtkreis 2 und die Ökibus-Tour am Dienstag:
+
+```bash
+https://openerz.metaodi.ch/api/calendar.pdf?region=duebendorf&area=2&area=oekibus-dienstag&start=2027-01-01&end=2027-12-31&lang=de
+```
+
+Mehr als zwei Gebiete haben im PDF keinen Platz (Fehler 400).
 
 ### Termine als JSON
 

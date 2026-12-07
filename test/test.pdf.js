@@ -49,6 +49,29 @@ describe('PDF calendar (test.pdf)', function() {
         });
     });
 
+    describe('areas', function() {
+        it('should accept a single area or a list', function() {
+            pdf.areas({ area: 'A' }).should.deepEqual(['a']);
+            pdf.areas({ area: ['2', 'Oekibus-Dienstag', '2'] }).should.deepEqual(['2', 'oekibus-dienstag']);
+            pdf.areas({}).should.deepEqual([]);
+        });
+
+        it('should use all areas in the file name', function() {
+            pdf.fileName({ region: 'duebendorf', area: ['2', 'oekibus-dienstag'] })
+                .should.equal('openerz-duebendorf-2-oekibus-dienstag.pdf');
+        });
+
+        it('should render a PDF with two areas', async function() {
+            var docs = [
+                { col_date: '2027-01-05', waste_type: 'waste', area: '2' },
+                { col_date: '2027-01-05', waste_type: 'oekibus', area: 'oekibus-dienstag', description: 'line 1\nline 2' },
+                { col_date: '2027-01-06', waste_type: 'special', area: '' }
+            ];
+            var buffer = await pdf.convertToPdf(docs, { region: 'duebendorf', area: ['2', 'oekibus-dienstag'], lang: 'de' });
+            buffer.slice(0, 5).toString().should.equal('%PDF-');
+        });
+    });
+
     describe('icons', function() {
         it('should provide an icon for every waste type', function() {
             var wasteTypes = Object.keys(require('../lib/config').wastetypes());

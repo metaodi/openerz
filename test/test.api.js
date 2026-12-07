@@ -775,6 +775,18 @@ describe('make sure the server is running (test.api)', function() {
         });
     });
 
+    describe('/api/calendar.json with multiple areas', function() {
+        it('should return the entries of all given areas', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.json?region=duebendorf&area=2&area=oekibus-dienstag&start=2024-01-01&end=2024-12-31&limit=5000'
+            });
+            response.statusCode.should.equal(200);
+            var areas = Array.from(new Set(response.result.result.map(function(e) { return e.area; }))).sort();
+            areas.should.deepEqual(['2', 'oekibus-dienstag']);
+        });
+    });
+
     describe('/api/calendar.json for Wangen-Brüttisellen', function() {
         it('should return a correct entry for wangen-bruttisellen', async function() {
             var response = await server.inject({
@@ -892,6 +904,25 @@ describe('make sure the server is running (test.api)', function() {
             });
             response.statusCode.should.equal(200);
             countPages(response.rawPayload).should.equal(2);
+        });
+
+        it('should support two areas', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.pdf?region=duebendorf&area=2&area=oekibus-dienstag&start=2024-01-01&end=2024-12-31'
+            });
+            response.statusCode.should.equal(200);
+            response.headers['content-disposition'].should.equal('attachment; filename="openerz-duebendorf-2-oekibus-dienstag.pdf"');
+            countPages(response.rawPayload).should.equal(2);
+        });
+
+        it('should not support more than two areas', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.pdf?region=duebendorf&area=1&area=2&area=3'
+            });
+            response.statusCode.should.equal(400);
+            response.result.message.should.match(/at most 2 areas/);
         });
 
         it('should require the region parameter', async function() {

@@ -78,7 +78,8 @@
         showPast: false,
         listLimit: LIST_PAGE,
         month: startOfMonth(today()),
-        selectedDay: null
+        selectedDay: null,
+        pdfArea: ''            // optional second area in the PDF
     };
     var cache = {};
     var loadToken = 0;
@@ -150,13 +151,19 @@
     function bindEvents() {
         $('region').addEventListener('change', function (e) {
             state.area = '';
+            state.pdfArea = '';
             state.types = null;
             selectRegion(e.target.value, false);
         });
         $('area').addEventListener('change', function (e) {
             state.area = e.target.value;
+            state.pdfArea = '';
             writeSelection();
             loadEntries();
+        });
+        $('pdf-area').addEventListener('change', function (e) {
+            state.pdfArea = e.target.value;
+            renderSubscribe();
         });
         $('types-all').addEventListener('click', function () {
             state.types = null;
@@ -652,6 +659,18 @@
                 (disabled ? ' aria-disabled="true" tabindex="-1"' : '') + ' download>' +
                 '<span aria-hidden="true">⤓</span> PDF ' + esc(year) + '</a>';
         }).join('');
+        renderPdfArea();
+    }
+
+    // the PDF has room for a second area (e.g. the Ökibus tour in Dübendorf)
+    function renderPdfArea() {
+        var others = state.areas.filter(function (a) { return a !== state.area; });
+        $('pdf-area-field').hidden = !state.area || !others.length;
+        if (others.indexOf(state.pdfArea) < 0) { state.pdfArea = ''; }
+        $('pdf-area').innerHTML = '<option value="">– kein zweites Gebiet –</option>' + others.map(function (a) {
+            return '<option value="' + esc(a) + '"' + (a === state.pdfArea ? ' selected' : '') + '>' +
+                esc(areaLabel(a)) + '</option>';
+        }).join('');
     }
 
     function renderApiExample() {
@@ -680,7 +699,9 @@
     }
 
     function pdfUrl(year) {
-        return calendarUrl('pdf') + '&start=' + year + '-01-01&end=' + year + '-12-31';
+        var url = calendarUrl('pdf') + '&start=' + year + '-01-01&end=' + year + '-12-31';
+        if (state.pdfArea) { url += '&area=' + encodeURIComponent(state.pdfArea); }
+        return url;
     }
 
     function calendarName() {
