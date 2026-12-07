@@ -20,6 +20,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `duebendorf`
     - `embrach`
     - `gossau-zh`
+    - `hochfelden`
     - `hombrechtikon`
     - `horgen`
     - `kilchberg`
@@ -35,6 +36,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `uetikon`
     - `uster`
     - `waedenswil`
+    - `wallisellen`
     - `wangen-bruttisellen`
     - `wetzikon`
     - `wiesendangen`
@@ -75,6 +77,7 @@ The collection stations must be available as CSV with the following structure:
     - `duebendorf`
     - `embrach`
     - `gossau-zh`
+    - `hochfelden`
     - `hombrechtikon`
     - `horgen`
     - `kilchberg`
@@ -90,6 +93,7 @@ The collection stations must be available as CSV with the following structure:
     - `uetikon`
     - `uster`
     - `waedenswil`
+    - `wallisellen`
     - `wangen-bruttisellen`
     - `wetzikon`
     - `wiesendangen`
@@ -225,3 +229,14 @@ The script [`staefa.py`](https://github.com/metaodi/openerz/blob/main/csv/staefa
 Uetikon am See lists the collections of paper, cardboard, metal and special waste in a [table on the municipality website](https://www.uetikonamsee.ch/abfalldaten) (i-web, JSON in the attribute `data-entities`, parsed with `openerzpy.parse_iweb`).
 The table only contains collections from today on, older entries are kept from the cache.
 The weekly collections (waste, bulky goods, organic) are generated from rules in the config file [`uetikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/uetikon.yml), based on the [Entsorgungskalender](https://www.uetikonamsee.ch/entsorgungskalender).
+
+### Wallisellen
+
+Wallisellen lists all collections in a [table on the municipality website](https://www.wallisellen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), split into the areas `Blau` and `Gelb`.
+The table only contains collections from today on, older entries are kept from the cache.
+Bulky goods are collected together with the waste.
+
+### Hochfelden
+
+Hochfelden publishes [ICS files per year](https://hochfelden.ch/verwaltung/dienstleistungen/dienstleistungen-details/abfallkalender) (one for all collections and one per waste type).
+The script [`hochfelden.py`](https://github.com/metaodi/openerz/blob/main/csv/hochfelden/hochfelden.py) reads the links to the `*Gesamt.ics` files from this page.
