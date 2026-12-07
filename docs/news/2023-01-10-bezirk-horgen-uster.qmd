@@ -1,10 +1,8 @@
 ---
-# Entwurf aus dem CHANGELOG (Version 6.1.0) – vor dem Veröffentlichen prüfen
 title: "Neue Gemeinden: ganzer Bezirk Horgen und Uster"
 description: "Neun neue Gemeinden: alle Gemeinden des Bezirks Horgen sowie Uster."
 date: 2023-01-10
 categories: [Neue Gemeinde]
-draft: true
 ---
 
 OpenERZ deckt jetzt den ganzen **Bezirk Horgen** ab:

@@ -1,10 +1,8 @@
 ---
-# Entwurf aus dem CHANGELOG (Version 1.1.0) – vor dem Veröffentlichen prüfen
 title: "Neue Gemeinde: Thalwil"
 description: "Als erste Gemeinde ausserhalb der Stadt Zürich ist Thalwil dabei."
 date: 2018-06-12
 categories: [Neue Gemeinde]
-draft: true
 ---
 
 Mit **Thalwil** ist die erste Gemeinde ausserhalb der Stadt Zürich in OpenERZ verfügbar.
