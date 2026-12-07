@@ -11,8 +11,8 @@ Die Webseite von OpenERZ ist neu gestaltet. Statt einer reinen Anleitung gibt es
 - **Termine ansehen** – als Liste mit den nächsten Abfuhren oder als Monatskalender.
 - **Direkt abonnieren** – mit einem Klick in Apple Kalender, Google Kalender oder Outlook, mit genau den gewählten Filtern.
 
-Deine Auswahl steht im Link der Seite. Du kannst ihn also als Lesezeichen speichern oder mit deinen Mitbewohner:innen teilen.
-
 Neu gibt es auch diese **News-Seite**: Hier erfährst du, wenn neue Daten oder neue Gemeinden verfügbar sind – auch als [RSS-Feed](../news.xml).
 
 [Jetzt Termine ansehen →](../index.qmd#termine)
+
+Technisch habe ich endlich den Umzug von Heroku zu fly.io vollzogen, dadurch ist die API jetzt auch Parquet-basiert anstatt eines PostgreSQL-Backends.
