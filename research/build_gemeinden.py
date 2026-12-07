@@ -45,7 +45,7 @@ RESEARCH_COLUMNS = [
 COLUMNS = BASE_COLUMNS + RESEARCH_COLUMNS
 
 # Regionen, deren Name nicht direkt einem Gemeindenamen entspricht
-REGION_BFS = {"gossau-zh": 115, "langnau": 136, "uetikon": 159, "wangen-bruttisellen": 200, "zurich": 261}
+REGION_BFS = {"gossau-zh": 115, "langnau": 136, "uetikon": 159, "wangen-bruttisellen": 200, "wil-zh": 71, "zurich": 261}
 
 
 def slug(name):

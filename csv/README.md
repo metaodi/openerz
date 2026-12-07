@@ -19,6 +19,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bassersdorf`
     - `duebendorf`
     - `embrach`
+    - `glattfelden`
     - `gossau-zh`
     - `hochfelden`
     - `hombrechtikon`
@@ -40,6 +41,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wangen-bruttisellen`
     - `wetzikon`
     - `wiesendangen`
+    - `wil-zh`
     - `winterthur`
     - `zurich`
 2. `zip`, sometimes a zip code is given
@@ -76,6 +78,7 @@ The collection stations must be available as CSV with the following structure:
     - `bassersdorf`
     - `duebendorf`
     - `embrach`
+    - `glattfelden`
     - `gossau-zh`
     - `hochfelden`
     - `hombrechtikon`
@@ -97,6 +100,7 @@ The collection stations must be available as CSV with the following structure:
     - `wangen-bruttisellen`
     - `wetzikon`
     - `wiesendangen`
+    - `wil-zh`
     - `winterthur`
     - `zurich`
 2. `zip`, zip code where the station is located
@@ -240,3 +244,13 @@ Bulky goods are collected together with the waste.
 
 Hochfelden publishes [ICS files per year](https://hochfelden.ch/verwaltung/dienstleistungen/dienstleistungen-details/abfallkalender) (one for all collections and one per waste type).
 The script [`hochfelden.py`](https://github.com/metaodi/openerz/blob/main/csv/hochfelden/hochfelden.py) reads the links to the `*Gesamt.ics` files from this page.
+
+### Glattfelden
+
+Glattfelden publishes the collection dates on the [municipality website](https://www.glattfelden.ch/politik-verwaltung/verwaltung/dienstleistungen-a-z.html/462/service/683) (text and PDF leaflets).
+The data is transferred manually into rules in the config file [`glattfelden.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glattfelden.yml).
+
+### Wil ZH
+
+Wil ZH publishes a yearly [Entsorgungskalender as PDF](https://www.wil-zh.ch/_docn/7307710/Entsorgungskalender_2027.pdf).
+The data is transferred manually into rules in the config file [`wil-zh.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wil-zh.yml).
