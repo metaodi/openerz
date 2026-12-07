@@ -12,7 +12,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - News section on the website (with RSS feed) to announce new data and new municipalities
 - GitHub workflow to build the website and deploy it to GitHub Pages
 - CORS headers on all API routes, so the data can be used directly from web apps in the browser
-- New output format `pdf` for the calendar endpoint (`/api/calendar.pdf` or `Accept: application/pdf`): a printable calendar (A4 landscape, two pages per year) with a symbol for every waste type, public holidays and the OpenERZ logo. The `region` parameter is required for this format (see #186)
+- New output format `pdf` for the calendar endpoint (`/api/calendar.pdf` or `Accept: application/pdf`): a printable calendar (A4 landscape, two pages per year) with a symbol for every waste type (colored badges), weekends and public holidays highlighted, OpenERZ logo and colors. The `region` parameter is required for this format (see #186)
 - Website: download the calendar of the current selection as PDF (one button per year)
 
 ### Changed

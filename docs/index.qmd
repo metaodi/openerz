@@ -292,7 +292,7 @@ Das steht im Abfallkalender oder auf der Webseite deiner Gemeinde. In Zürich en
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
 ## Kann ich den Kalender ausdrucken?
-Ja. Unter «Diesen Kalender abonnieren» gibt es für jedes Jahr ein PDF (A4 quer, zwei Seiten pro Jahr) mit deiner Auswahl an Gemeinde, Gebiet und Abfallarten. Jede Abfallart hat ein eigenes Symbol, Sonn- und Feiertage sind grau hinterlegt.
+Ja. Unter «Diesen Kalender abonnieren» gibt es für jedes Jahr ein PDF (A4 quer, zwei Seiten pro Jahr) mit deiner Auswahl an Gemeinde, Gebiet und Abfallarten. Jede Abfallart hat ein eigenes Symbol, Wochenenden und Feiertage sind farbig hinterlegt.
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}

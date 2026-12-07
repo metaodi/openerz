@@ -104,7 +104,7 @@ Thalwil, Zone A, Jahr 2027, auf Deutsch:
 https://openerz.metaodi.ch/api/calendar.pdf?region=thalwil&area=a&start=2027-01-01&end=2027-12-31&lang=de
 ```
 
-Das PDF enthält pro Jahr zwei A4-Seiten (Januar–Juni und Juli–Dezember). Jede Abfallart wird mit einem eigenen Symbol dargestellt, Sonn- und Feiertage sind grau hinterlegt. Ohne `start`/`end` enthält das PDF alle Jahre, für die Termine vorhanden sind.
+Das PDF enthält pro Jahr zwei A4-Seiten (Januar–Juni und Juli–Dezember). Jede Abfallart wird mit einem eigenen Symbol dargestellt, Wochenenden und Feiertage sind farbig hinterlegt. Ohne `start`/`end` enthält das PDF alle Jahre, für die Termine vorhanden sind.
 
 ### Termine als JSON
 
