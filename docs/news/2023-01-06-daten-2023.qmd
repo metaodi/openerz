@@ -1,10 +1,8 @@
 ---
-# Entwurf aus dem CHANGELOG (Version 6.0.0) – vor dem Veröffentlichen prüfen
 title: "Abfuhrdaten 2023 für Zürich, Basel und Thalwil"
 description: "Die Termine für 2023 sind verfügbar."
 date: 2023-01-06
 categories: [Neue Daten]
-draft: true
 ---
 
 Die Abfuhrtermine für **2023** sind für Zürich, Basel und Thalwil verfügbar.

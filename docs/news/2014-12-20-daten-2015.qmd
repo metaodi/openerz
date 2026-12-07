@@ -1,10 +1,8 @@
 ---
-# Entwurf aus dem CHANGELOG (Version 0.2.0) – vor dem Veröffentlichen prüfen
 title: "Abfuhrdaten 2015 für Zürich"
 description: "Die Termine für 2015 sind verfügbar."
 date: 2014-12-20
 categories: [Neue Daten]
-draft: true
 ---
 
 Die Abfuhrtermine der Stadt Zürich für **2015** sind jetzt in OpenERZ verfügbar.
