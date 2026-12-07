@@ -25,6 +25,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
 
 ### Fixed
+- Config parser: the `exclude` dates of a collection no longer also apply to all later collections of the same region if the config has a top-level `exclude` (the per-collection dates were added to the shared top-level list). `exclude: null` at the top level is handled as well. The generated data of the current configs does not change.
 - Website: a failed request for the areas of a municipality is no longer shown as "no areas" (e.g. "Für Thalwil gibt es keine Aufteilung in Gebiete"), instead an error with a retry button is shown
 - The API is now deployed to fly.io when the API code, dependencies or Docker image change on main (before only data changes triggered a deploy)
 - ICS export no longer fails for entries with a waste type that is missing in `config/waste_types.yml`
