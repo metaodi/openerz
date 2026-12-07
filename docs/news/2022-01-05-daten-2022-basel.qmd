@@ -1,0 +1,10 @@
+---
+# Entwurf aus dem CHANGELOG (Version 5.3.0) – vor dem Veröffentlichen prüfen
+title: "Abfuhrdaten 2022 für Basel"
+description: "Die Termine für 2022 sind auch für Basel verfügbar."
+date: 2022-01-05
+categories: [Neue Daten]
+draft: true
+---
+
+Die Abfuhrtermine für **2022** sind jetzt auch für Basel verfügbar.

@@ -1,0 +1,12 @@
+---
+# Entwurf aus dem CHANGELOG (Version 6.3.0) – vor dem Veröffentlichen prüfen
+title: "Neue Gemeinde: Dübendorf, Daten 2024 für Zürich und Uster"
+description: "Dübendorf ist neu dabei, für Zürich und Uster gibt es die Termine 2024."
+date: 2023-12-21
+categories: [Neue Gemeinde, Neue Daten]
+draft: true
+---
+
+Neu sind die Abfuhrtermine von **Dübendorf** verfügbar.
+
+Ausserdem sind die Termine **2024** für Zürich und Uster da.

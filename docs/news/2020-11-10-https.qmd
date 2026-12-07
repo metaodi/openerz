@@ -1,0 +1,12 @@
+---
+# Entwurf aus dem CHANGELOG (Version 4.1.0) – vor dem Veröffentlichen prüfen
+title: "OpenERZ jetzt mit HTTPS"
+description: "Alle Anfragen an OpenERZ laufen jetzt verschlüsselt."
+date: 2020-11-10
+categories: [API]
+draft: true
+---
+
+OpenERZ ist jetzt über **HTTPS** erreichbar, Anfragen über HTTP werden automatisch umgeleitet.
+
+Abonnierte Kalender funktionieren weiterhin. Wer die URL neu einträgt, verwendet am besten `https://openerz.metaodi.ch/…`.

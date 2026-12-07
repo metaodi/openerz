@@ -1,0 +1,11 @@
+---
+# Entwurf aus dem CHANGELOG (Version 3.0.0) – vor dem Veröffentlichen prüfen
+# TODO: Welche Gemeinden? (vermutlich Zürich und Thalwil)
+title: "Abfuhrdaten 2020"
+description: "Die Termine für 2020 sind verfügbar."
+date: 2019-12-17
+categories: [Neue Daten]
+draft: true
+---
+
+Die Abfuhrtermine für **2020** sind verfügbar.

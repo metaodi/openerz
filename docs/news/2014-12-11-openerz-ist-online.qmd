@@ -1,0 +1,12 @@
+---
+# Entwurf aus dem CHANGELOG (Version 0.0.1) – vor dem Veröffentlichen prüfen
+title: "OpenERZ ist online"
+description: "Die Abfuhrtermine der Stadt Zürich gibt es jetzt als offene Programmierschnittstelle (API)."
+date: 2014-12-11
+categories: [API]
+draft: true
+---
+
+OpenERZ ist gestartet: Die Abfuhrtermine von Entsorgung + Recycling Zürich (ERZ) gibt es jetzt als offene Programmierschnittstelle (API).
+
+Die Daten stammen aus dem [Open-Data-Portal der Stadt Zürich](https://data.stadt-zuerich.ch/) und können frei für eigene Apps, Bots und Webseiten verwendet werden.

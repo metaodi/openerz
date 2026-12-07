@@ -1,0 +1,12 @@
+---
+# Entwurf aus dem CHANGELOG (Version 4.2.0) – vor dem Veröffentlichen prüfen
+title: "Abfuhrdaten 2021 für Zürich und Thalwil"
+description: "Die Termine für 2021 sind verfügbar."
+date: 2021-01-01
+categories: [Neue Daten]
+draft: true
+---
+
+Die Abfuhrtermine für **2021** sind für Zürich und Thalwil verfügbar.
+
+*Nachtrag 31.1.2021:* In Thalwil wurde die Metallsammlung vom 28.1. auf den 25.2.2021 verschoben – die Daten sind angepasst.

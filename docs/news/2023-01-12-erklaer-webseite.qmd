@@ -1,0 +1,10 @@
+---
+# Entwurf aus dem CHANGELOG (Version 6.2.0) – vor dem Veröffentlichen prüfen
+title: "Neue Anleitung: Kalender-URL mit wenigen Klicks"
+description: "Eine neue Webseite erklärt OpenERZ und erstellt die Kalender-URL per Formular."
+date: 2023-01-12
+categories: [Webseite]
+draft: true
+---
+
+Unter [metaodi.ch/openerz](https://metaodi.ch/openerz/) gibt es neu eine Anleitung auf Deutsch. Ein Formular erstellt die passende Kalender-URL für Gemeinde, Gebiet und Abfallarten – ganz ohne API-Kenntnisse.

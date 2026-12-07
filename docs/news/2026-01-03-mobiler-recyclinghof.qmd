@@ -1,0 +1,12 @@
+---
+# Entwurf aus dem CHANGELOG (Version 9.5.0) – vor dem Veröffentlichen prüfen
+title: "Zürich: Mobiler Recyclinghof statt E-Tram und Cargo-Tram"
+description: "Die neue Abfallart «Mobiler Recyclinghof» ersetzt E-Tram und Cargo-Tram."
+date: 2026-01-03
+categories: [Neue Daten]
+draft: true
+---
+
+In Zürich ersetzt der **Mobile Recyclinghof** das E-Tram und das Cargo-Tram. In OpenERZ gibt es dafür die neue Abfallart `mobile`, die alten Abfallarten `etram` und `cargotram` entfallen.
+
+**Wichtig:** Wer einen Kalender nur mit E-Tram oder Cargo-Tram abonniert hat, sollte das Abo durch eines mit «Mobiler Recyclinghof» ersetzen.

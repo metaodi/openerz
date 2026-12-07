@@ -1,0 +1,10 @@
+---
+# Entwurf aus dem CHANGELOG (Version 0.9.1) – vor dem Veröffentlichen prüfen
+title: "Abfuhrdaten 2016 für Zürich"
+description: "Die Termine für 2016 sind verfügbar."
+date: 2015-12-01
+categories: [Neue Daten]
+draft: true
+---
+
+Die Abfuhrtermine der Stadt Zürich für **2016** sind jetzt in OpenERZ verfügbar. Wer den Kalender abonniert hat, bekommt sie automatisch.

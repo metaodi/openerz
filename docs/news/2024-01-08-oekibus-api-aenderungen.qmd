@@ -1,0 +1,18 @@
+---
+# Entwurf aus dem CHANGELOG (Version 8.0.0, 8.1.0) – vor dem Veröffentlichen prüfen
+# TODO: Prüfen: waren abonnierte ICS-URLs mit /api/region/… betroffen?
+title: "Ökibus und Änderungen am API"
+description: "Neue Abfallart Ökibus für Bassersdorf und Dübendorf. Für Entwickler:innen: das Feld type heisst neu waste_type."
+date: 2024-01-08
+categories: [API, Neue Daten]
+draft: true
+---
+
+Neu gibt es die Abfallart **Ökibus** (`oekibus`) für Bassersdorf und Dübendorf.
+
+Für Entwickler:innen gibt es zwei nicht rückwärtskompatible Änderungen:
+
+- Die Endpunkte pro Gemeinde und Abfallart (z.B. `/api/region/…`) wurden entfernt. Alles läuft über `/api/calendar` mit den Parametern `region` und `types`.
+- Im JSON heisst das Feld `type` neu `waste_type`.
+
+Abonnierte Kalender sind davon nicht betroffen.

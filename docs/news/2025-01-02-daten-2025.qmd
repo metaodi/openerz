@@ -1,0 +1,10 @@
+---
+# Entwurf aus dem CHANGELOG (Version 9.0.0, 9.1.0) – vor dem Veröffentlichen prüfen
+title: "Abfuhrdaten 2025 für alle Gemeinden"
+description: "Die Termine für 2025 sind verfügbar."
+date: 2025-01-02
+categories: [Neue Daten]
+draft: true
+---
+
+Die Abfuhrtermine für **2025** sind für alle Gemeinden verfügbar – Zürich, St. Gallen, Basel, Bezirk Horgen und alle weiteren.

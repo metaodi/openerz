@@ -1,0 +1,10 @@
+---
+# Entwurf aus dem CHANGELOG (Version 9.3.0) – vor dem Veröffentlichen prüfen
+title: "Neue Gemeinde: Gossau ZH"
+description: "Die Abfuhrtermine von Gossau ZH sind verfügbar."
+date: 2025-02-04
+categories: [Neue Gemeinde]
+draft: true
+---
+
+Neu sind die Abfuhrtermine von **Gossau ZH** verfügbar, aufgeteilt in Dorf und Aussenwachten.

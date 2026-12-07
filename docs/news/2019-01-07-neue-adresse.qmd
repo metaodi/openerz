@@ -1,0 +1,11 @@
+---
+# Entwurf aus dem CHANGELOG (Version 1.2.1) – vor dem Veröffentlichen prüfen
+# TODO: Alte Heroku-Adresse funktioniert heute nicht mehr – Hinweis ggf. ergänzen
+title: "Neue Adresse: openerz.metaodi.ch"
+description: "OpenERZ ist jetzt unter einer eigenen Domain erreichbar."
+date: 2019-01-07
+categories: [API]
+draft: true
+---
+
+OpenERZ ist neu unter **openerz.metaodi.ch** erreichbar. Die alte Adresse openerz.herokuapp.com funktionierte vorerst weiter – für abonnierte Kalender empfiehlt sich aber die neue Adresse.

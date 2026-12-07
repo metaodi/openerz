@@ -1,0 +1,10 @@
+---
+# Entwurf aus dem CHANGELOG (Version 9.6.0) – vor dem Veröffentlichen prüfen
+title: "Abfuhrdaten 2026 für alle Gemeinden"
+description: "Die Termine für 2026 sind verfügbar."
+date: 2026-01-05
+categories: [Neue Daten]
+draft: true
+---
+
+Die Abfuhrtermine für **2026** sind für alle Gemeinden verfügbar. Abonnierte Kalender werden automatisch ergänzt.
