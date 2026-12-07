@@ -6,7 +6,7 @@ status: done
 
 # Galgenen (Kanton Schwyz, Bezirk March), Abfuhr durch den Zweckverband Abfallentsorgung March (ZAM).
 # Quelle: Regeltexte auf https://www.galgenen.ch/abfalldaten (Tabelle "Regelmässige Abfuhr")
-# und Entsorgungsmerkblatt (https://www.galgenen.ch/_docn/5429818/Entsorgungsmerkblatt_2025.pdf).
+# und Entsorgungsmerkblatt 2027 (https://www.galgenen.ch/_docn/7386703/Entsorgungsmerkblatt_2027.pdf).
 #
 # Gebiete: galgenen (Galgenen und Siebnen-Galgenen), hinterberg (Hinterberg / Stöckli), vorderberg (Vorderberg).
 # Hauskehricht: Montag (Galgenen, Siebnen-Galgenen, Hinterberg / Stöckli)
@@ -15,8 +15,10 @@ status: done
 # "am nächsten Abfuhrtag nachgeholt": hier als nächster Abfuhrtag der Gemeinde (Montag -> Donnerstag,
 # Donnerstag -> Montag) interpretiert (prüfen).
 #
-# Grünabfuhr: Termine 2026 von der Website. Die Termine 2027 sind noch nicht publiziert (Stand Dezember 2026).
-# Papier und Karton: Die Website und das Merkblatt nennen nur die Termine 2025, deshalb (noch) nicht erfasst.
+# Grünabfuhr: Termine 2026 von der Website, Termine 2027 aus dem Merkblatt 2027
+# ("jeden Mittwoch vom 01. April bis zum 19. November 2027", d.h. 7.4. bis 17.11.).
+# Papier und Karton: gemeinsame Sammlung am Samstag, Termine 2027 aus dem Merkblatt 2027
+# (die Termine 2026 sind nicht mehr publiziert).
 collections:
   waste:
     - area: galgenen
@@ -67,6 +69,7 @@ collections:
   organic:
     - schedule:
         - 2026-01-07
+        - 2027-01-13
       description: nur Christbäume
     - schedule:
         - 2026-01-14
@@ -75,6 +78,23 @@ collections:
         - 2026-03-11
         - every Wednesday from 2026-03-23 until 2026-11-27
         - 2026-12-16
+        - 2027-01-20
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-03-24
+        - every Wednesday from 2027-04-01 until 2027-11-19
+        - 2027-12-15
+
+  paper:
+    - schedule: &papiersammlung
+        - 2027-01-23
+        - 2027-04-03
+        - 2027-06-26
+        - 2027-09-04
+        - 2027-12-04
+
+  cardboard:
+    - schedule: *papiersammlung
 
 # Feiertage im Kanton Schwyz
 exclude:

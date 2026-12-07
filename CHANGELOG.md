@@ -17,7 +17,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `oberengstringen` (Oberengstringen) based on the collection table on the municipality website and rules for the weekly collections
 - New region `birmensdorf` (Birmensdorf) based on the collection table on the municipality website and rules for the weekly collections
 - New region `urdorf` (Urdorf) based on the collection table on the municipality website and rules for the weekly collections (areas `Ost` and `West`)
-- New region `galgenen` (Galgenen SZ) based on rules from the waste information on the municipality website (areas `galgenen`, `hinterberg` and `vorderberg`)
+- New region `galgenen` (Galgenen SZ) based on rules from the waste information on the municipality website and the Entsorgungsmerkblatt 2027 (areas `galgenen`, `hinterberg` and `vorderberg`)
 - Collection stations for `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf` and `urdorf`
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
 - New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)

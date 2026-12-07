@@ -216,9 +216,9 @@ Galgenen (canton of Schwyz, collection by the Zweckverband Abfallentsorgung Marc
 The CSV is generated from the config file [`galgenen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/galgenen.yml).
 
 The rules are taken from the [table «Regelmässige Abfuhr» on the municipality website](https://www.galgenen.ch/abfalldaten)
-and the [Entsorgungsmerkblatt](https://www.galgenen.ch/_docn/5429818/Entsorgungsmerkblatt_2025.pdf):
-waste and bulky goods on Monday and Thursday (areas `galgenen`, `hinterberg` and `vorderberg`), organic waste with the dates published for the current year.
-The paper and cardboard collections are only published for 2025 and are therefore missing.
+and the yearly Entsorgungsmerkblatt (e.g. [2027](https://www.galgenen.ch/_docn/7386703/Entsorgungsmerkblatt_2027.pdf)):
+waste and bulky goods on Monday and Thursday (areas `galgenen`, `hinterberg` and `vorderberg`), organic waste, paper and cardboard with the dates of the Merkblatt.
+The Merkblatt is not linked on the website yet, the link to the current one may have to be found via the search.
 The stations are [published](https://www.galgenen.ch/abfallorte) as well.
 
 ### Wiesendangen
