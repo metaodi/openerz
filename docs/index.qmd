@@ -180,6 +180,19 @@ listing:
 
 ::: {#news-latest}
 :::
+
+```{=html}
+<script>
+  // Quarto schreibt bei wenigen Beiträgen keine Seitennavigation ins HTML, das Listing-Skript
+  // (list.js) erwartet aber eine – ohne sie gibt es einen JS-Fehler. Läuft vor DOMContentLoaded.
+  (function () {
+    var el = document.getElementById('listing-news-latest');
+    if (el && !el.querySelector('.pagination')) {
+      el.insertAdjacentHTML('beforeend', '<nav class="listing-pagination" hidden><ul class="pagination"></ul></nav>');
+    }
+  }());
+</script>
+```
 ::::
 :::::
 
