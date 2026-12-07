@@ -1,0 +1,33 @@
+region: schoefflisdorf
+zip: 8165
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/schoefflisdorf.csv
+
+# Grüngut im Winter, Christbäume, Papier, Karton, Sonderabfall und Häckselservice kommen aus der Tabelle
+# https://www.schoefflisdorf.ch/sammeltage (schoefflisdorf.py).
+# Die wöchentlichen Abfuhren stammen aus dem gemeinsamen Abfallkalender von Schöfflisdorf und Oberweningen
+# (https://www.schoefflisdorf.ch/_docn/6367358/Abfallkalender_2026.pdf):
+# Hauskehricht jeden Mittwoch, Sperrgut mit der Kehrichtabfuhr, Grüngut jeden Dienstag.
+# Grüngut ist von Ende Februar bis Ende November wöchentlich, die Daten dazwischen stehen in der Tabelle
+# (2027: wieder wöchentlich ab 23.2., letztmals wöchentlich am 23.11.).
+collections:
+  paper: ~
+  cardboard: ~
+  special: ~
+  chipping_service: ~
+
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+
+  organic:
+    - schedule:
+        - every Tuesday from 2027-03-02 until 2027-11-16

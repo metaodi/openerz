@@ -32,9 +32,9 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 | Typ | Regionen | Quelle |
 |---|---|---|
 | Open Data CSV | zurich, basel, stgallen | Jahres-URL (Zürich: Jahr aus `start_date`/`end_date` der Config) bzw. Gesamt-Datensatz |
-| ICS-Skript | uster, duebendorf, gossau-zh, wetzikon, winterthur, zimmerberg (9 Gemeinden), staefa | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern (staefa liest die ICS-Links selbst von der Gemeindeseite) |
-| i-web-Tabelle + Regeln | uetikon | Termine aus `/abfalldaten` (nur ab heute, ältere aus dem Cache); Wochenregeln (Kehricht, Sperrgut, Grüngut, Feiertage) in der Config jährlich gemäss Entsorgungskalender nachführen |
-| Regel-Config | bassersdorf, embrach, hombrechtikon, seon, wangen-bruttisellen, wiesendangen | Abfallkalender (PDF/Website) der Gemeinde, manuell in YAML-Regeln übertragen |
+| ICS-Skript | uster, duebendorf, gossau-zh, wetzikon, winterthur, zimmerberg (9 Gemeinden), staefa, hochfelden | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern (staefa und hochfelden lesen die ICS-Links selbst von der Gemeindeseite) |
+| i-web-Tabelle (+ Regeln) | uetikon, wallisellen, schoefflisdorf | Termine aus `/abfalldaten` bzw. `/sammeltage` (nur ab heute, ältere aus dem Cache via `cache.merge_with_cache`); bei uetikon und schoefflisdorf Wochenregeln (Kehricht, Sperrgut, Grüngut, Feiertage) in der Config jährlich gemäss Entsorgungskalender nachführen. Bei schoefflisdorf kommt Grüngut aus Tabelle (Winter) und Regel (Sommer): Die Regel-Daten dürfen die Tabellen-Daten nicht überschneiden |
+| Regel-Config | bassersdorf, embrach, glattfelden, hombrechtikon, seon, wangen-bruttisellen, wiesendangen, wil-zh | Abfallkalender (PDF/Website) der Gemeinde, manuell in YAML-Regeln übertragen |
 
 Beim Start immer `uv run status_config.py` bzw. `check_coverage.py` laufen lassen, um den aktuellen Stand zu sehen;
 die Tabelle oben kann veraltet sein.
@@ -101,6 +101,15 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
      Nach dem Merge auf `main` werden die Daten automatisch deployt.
 6. `uv run validate_config.py` und `npm run test:duckdb`.
 
+### 2b. i-web-Tabellen-Regionen
+
+Die Tabelle enthält nur Termine ab heute, das Skript übernimmt ältere Termine aus `cache/<region>.csv`
+(`cache.merge_with_cache`). Die Region deshalb **nicht** auf `in-progress` stellen und den Cache nicht leeren.
+Den neuen Stand mit `OPENERZ_REFRESH=1 uv run csv/<region>/<region>.py` laden und mit
+`compare_data.write_cache('cache/<region>.csv', compare_data.load_csv(...))` übernehmen (oder den PR des
+Workflows "Check for new data" nehmen). Danach `end_date` aufs Zieljahr setzen und die Wochenregeln der Config
+(Feiertage, Ersatzdaten, Beginn/Ende des wöchentlichen Grünguts) gemäss neuem Entsorgungskalender nachführen.
+
 ### 3. Regel-Config-Regionen
 
 1. Aktuellen Abfallkalender der Gemeinde für das Zieljahr finden (Gemeinde-Website, meist PDF).
@@ -129,9 +138,13 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
 ### 4. Abschluss
 
 - Dokumentation nachführen, falls sich Gemeinden/Typen geändert haben (`REGIONS`/`TYPES` in
-  `docs/assets/js/app.js`, `csv/README.md`, `test/test.api.js`).
+  `docs/assets/js/app.js`, `csv/README.md`, `test/test.api.js`). Für neue Gemeinden gilt die Checkliste in `CLAUDE.md`.
+- Stationen: Jede Region sollte `csv/<region>/<region>_stationen.csv` haben (mit Ausnahme in `.gitignore`).
+  Stimmen die Sammelstellen laut neuem Abfallkalender noch (neue/aufgehobene Standorte)?
+  Fehlt die Datei, ergänzen (siehe `CLAUDE.md`).
 - `CHANGELOG.md` ergänzen.
-- News-Beitrag für die Webseite vorschlagen: Kopie von `docs/news/_vorlage.qmd` nach
+- News-Beitrag für die Webseite vorschlagen: Gibt es in `docs/news/` bereits einen Entwurf (`draft: true`)
+  zum Jahresupdate, diesen ergänzen. Sonst eine Kopie von `docs/news/_vorlage.qmd` nach
   `docs/news/JJJJ-MM-TT-titel.qmd`, Kategorie `Neue Daten` (bzw. `Neue Gemeinde`), mit einer Tabelle der
   Gemeinden und dem neuen Enddatum (`end_date` der Configs). Mit `draft: true` anlegen, wenn die Daten erst
   nach dem Deploy live sind, und den User entscheiden lassen.
@@ -148,3 +161,5 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
   brechen das Mapping.
 - St. Gallen-/Basel-CSV: `quoting=csv.QUOTE_MINIMAL` und `encoding='utf-8-sig'` nötig.
 - Winterthur/Wetzikon-Skripte enthalten pro Zone und Abfalltyp eine eigene URL – alle prüfen.
+- Neue Regionen bekamen anfangs keine Stationen-CSV (2026: staefa, uetikon, wallisellen, hochfelden, glattfelden,
+  wil-zh, schoefflisdorf nachgetragen) – beim Abschluss prüfen, dass jede Region eine hat.

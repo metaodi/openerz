@@ -54,5 +54,14 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   als JSON im Attribut `data-entities` stehen. Manche Gemeinden pflegen dort Einzeltermine
   (z.B. Uetikon am See, Dübendorf), andere nur Regeltexte oder einen Link aufs PDF.
   `csv/duebendorf/duebendorf.py` liest dieses Format bereits.
+  Viele Gemeinden haben zusätzlich eine Tabelle `regulaeresammlungen` mit Regeltexten pro Abfallart
+  (Spalte `wiewannwo`, z.B. «Jeden Mittwoch ab 07.00 Uhr»). Sie eignet sich als Grundlage für eine Regel-Config.
+  Die Sammelstellen stehen unter `/abfallorte` (Tabelle `icmsTable-abfallstandortList`, Abfallarten auf der
+  Detailseite `/_rte/abfallstandort/<id>`), Details zu einem Termin (z.B. Ort der Sonderabfallsammlung) unter `/_rte/anlass/<id>`.
 - **GOViS**: URLs der Form `…/dienstleistungen-a-z.html/<id>/service/<id>` und `/public/upload/assets/`.
   Einzelne Gemeinden legen dort ein ICS ab (z.B. Stäfa).
+  Abfuhren, die als Ereignis im Gemeinde-Kalender stehen, lassen sich als iCalendar exportieren
+  (`/route/core-iCalendar-generate/entityid/<id>/entitytypeid/320`, mit RRULE und EXDATE), z.B. Hüttikon.
+- **eventfrog.ch**: Veranstaltungsplattform, über die Bülach seine Entsorgungskalender als ICS publiziert
+  (`https://eventfrog.ch/stream/de/eventgroup/<id>.ics`, eine Eventgruppe pro Gebiet).
+- **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.

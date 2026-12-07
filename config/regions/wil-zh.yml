@@ -1,0 +1,61 @@
+region: wil-zh
+zip: 8196
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Gemeinde Wil ZH
+# https://www.wil-zh.ch/_docn/7307710/Entsorgungskalender_2027.pdf
+collections:
+  # Kehricht inkl. Gewerbe und Sperrgut: jeden Mittwoch
+  waste:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-12-31
+
+  bulky_goods:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-12-31
+
+  # Grüngut: März bis November jeden Montag, im Januar, Februar und Dezember zweimal pro Monat
+  organic:
+    - schedule:
+        - every Monday from 2027-03-01 until 2027-11-30
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-27 # anstelle Ostermontag
+        - 2027-05-15 # anstelle Pfingstmontag
+        - 2027-10-07 # anstelle 04.10.
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+        - 2027-10-04
+
+  # Häckseldienst (nur mit Anmeldung), jeweils an zwei Tagen
+  chipping_service:
+    - schedule:
+        - 2027-04-20
+        - 2027-04-21
+        - 2027-10-26
+        - 2027-10-27
+
+  # Sonderabfall: alle Sammlungen im Rafzerfeld können benutzt werden
+  special:
+    - schedule:
+        - 2027-01-13
+      description: "Wil ZH, Dorfplatz, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-04-10
+      description: "Rafz, Werkgebäude, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-06-30
+      description: "Hüntwangen, Volg / Post, 08.00 - 10.00 Uhr"
+    - schedule:
+        - 2027-10-26
+      description: "Eglisau, Viehmarktplatz, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-10-27
+      description: "Wasterkingen, PP Rest. Traube, 10.30 - 12.30 Uhr"

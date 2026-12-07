@@ -1,0 +1,51 @@
+region: glattfelden
+zip: 8192
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+
+# Regeln gemäss Abfallmerkblatt und Grüngut-Merkblatt (Kehricht und Grüngut jeden Donnerstag, Sperrgut mit der Kehrichtabfuhr),
+# Einzeltermine gemäss "Abfalltermine / Abfalldaten 2026/2027" und VGO-Kalender 2026:
+# https://www.glattfelden.ch/politik-verwaltung/verwaltung/dienstleistungen-a-z.html/462/service/683
+# https://www.glattfelden.ch/politik-verwaltung/verwaltung/dienstleistungen-a-z.html/462/service/368
+collections:
+  waste:
+    - schedule:
+        - every Thursday
+        - 2027-05-07 # anstelle Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  bulky_goods:
+    - schedule:
+        - every Thursday
+        - 2027-05-07 # anstelle Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  organic:
+    - schedule:
+        - every Thursday
+        - 2027-05-05 # anstelle Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  # Altpapiersammlungen der Vereine
+  paper:
+    - schedule:
+        - 2027-02-06
+        - 2027-05-29
+        - 2027-09-04
+        - 2027-11-27
+
+  special:
+    - schedule:
+        - 2026-12-12
+        - 2027-01-16
+        - 2027-05-27
+        - 2027-09-16
+        - 2027-12-09
+      description: "Sonderabfallmobil Bülach, Einkaufszentrum Sonnenhof, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-07-14
+      description: "Sonderabfallmobil Glattfelden, Werkgebäude Wisengrund, 08.00 - 11.30 Uhr"

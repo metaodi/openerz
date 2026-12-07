@@ -1,0 +1,15 @@
+region: hochfelden
+zip: 8182
+# ICS-Dateien gibt es erst ab 2027 (2026 nur als PDF)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/hochfelden.csv
+
+collections:
+  waste: ~
+  organic: ~
+  cardboard: ~
+  paper: ~
+  chipping_service: ~

@@ -19,7 +19,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bassersdorf`
     - `duebendorf`
     - `embrach`
+    - `glattfelden`
     - `gossau-zh`
+    - `hochfelden`
     - `hombrechtikon`
     - `horgen`
     - `kilchberg`
@@ -27,6 +29,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberrieden`
     - `richterswil`
     - `rueschlikon`
+    - `schoefflisdorf`
     - `seon`
     - `staefa`
     - `stgallen`
@@ -35,9 +38,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `uetikon`
     - `uster`
     - `waedenswil`
+    - `wallisellen`
     - `wangen-bruttisellen`
     - `wetzikon`
     - `wiesendangen`
+    - `wil-zh`
     - `winterthur`
     - `zurich`
 2. `zip`, sometimes a zip code is given
@@ -74,7 +79,9 @@ The collection stations must be available as CSV with the following structure:
     - `bassersdorf`
     - `duebendorf`
     - `embrach`
+    - `glattfelden`
     - `gossau-zh`
+    - `hochfelden`
     - `hombrechtikon`
     - `horgen`
     - `kilchberg`
@@ -82,6 +89,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberrieden`
     - `richterswil`
     - `rueschlikon`
+    - `schoefflisdorf`
     - `seon`
     - `staefa`
     - `stgallen`
@@ -90,9 +98,11 @@ The collection stations must be available as CSV with the following structure:
     - `uetikon`
     - `uster`
     - `waedenswil`
+    - `wallisellen`
     - `wangen-bruttisellen`
     - `wetzikon`
     - `wiesendangen`
+    - `wil-zh`
     - `winterthur`
     - `zurich`
 2. `zip`, zip code where the station is located
@@ -225,3 +235,35 @@ The script [`staefa.py`](https://github.com/metaodi/openerz/blob/main/csv/staefa
 Uetikon am See lists the collections of paper, cardboard, metal and special waste in a [table on the municipality website](https://www.uetikonamsee.ch/abfalldaten) (i-web, JSON in the attribute `data-entities`, parsed with `openerzpy.parse_iweb`).
 The table only contains collections from today on, older entries are kept from the cache.
 The weekly collections (waste, bulky goods, organic) are generated from rules in the config file [`uetikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/uetikon.yml), based on the [Entsorgungskalender](https://www.uetikonamsee.ch/entsorgungskalender).
+
+### Wallisellen
+
+Wallisellen lists all collections in a [table on the municipality website](https://www.wallisellen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), split into the areas `Blau` and `Gelb`.
+The table only contains collections from today on, older entries are kept from the cache.
+Bulky goods are collected together with the waste.
+
+### Hochfelden
+
+Hochfelden publishes [ICS files per year](https://hochfelden.ch/verwaltung/dienstleistungen/dienstleistungen-details/abfallkalender) (one for all collections and one per waste type).
+The script [`hochfelden.py`](https://github.com/metaodi/openerz/blob/main/csv/hochfelden/hochfelden.py) reads the links to the `*Gesamt.ics` files from this page.
+
+### Glattfelden
+
+Glattfelden publishes the collection dates on the [municipality website](https://www.glattfelden.ch/politik-verwaltung/verwaltung/dienstleistungen-a-z.html/462/service/683) (text and PDF leaflets).
+The data is transferred manually into rules in the config file [`glattfelden.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glattfelden.yml).
+
+### Wil ZH
+
+Wil ZH publishes a yearly [Entsorgungskalender as PDF](https://www.wil-zh.ch/_docn/7307710/Entsorgungskalender_2027.pdf).
+The data is transferred manually into rules in the config file [`wil-zh.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wil-zh.yml).
+
+### Schöfflisdorf
+
+Schöfflisdorf lists the collections of organic waste (in winter), paper, cardboard, special waste and the chipping service in a [table on the municipality website](https://www.schoefflisdorf.ch/sammeltage) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache. Time and place of the special waste collections are read from the detail page of each event.
+The weekly collections (waste and bulky goods every Wednesday, organic waste every Tuesday from March to November) are generated from rules in the config file [`schoefflisdorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/schoefflisdorf.yml), based on the common [Abfallkalender](https://www.schoefflisdorf.ch/_docn/6367358/Abfallkalender_2026.pdf) of Schöfflisdorf and Oberweningen.
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH and Schöfflisdorf
+
+The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
+(i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"glattfelden",8192,"Wertstoffsammelstelle Wisengrund",True,True,True,True,"Wisengrundstrasse 3"
+"glattfelden",8192,"Sammelstelle Mettelitobelstrasse",False,True,False,True,"Kiesparkplatz oberhalb des Fussballplatzes"
+"glattfelden",8192,"Coop",False,False,False,True,"Altkleidercontainer"
+"glattfelden",8192,"Recyclinganhänger Zweidlen-Dorf",False,True,True,False,"Nur für Anwohner, Donnerstag 10:00 bis Freitag 16:00 Uhr"
+"glattfelden",8192,"Recyclinganhänger Schachen",False,True,True,False,"Nur für Anwohner, Montag 10:00 bis Dienstag 07:30 Uhr"

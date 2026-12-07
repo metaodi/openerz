@@ -1,0 +1,20 @@
+region: wallisellen
+zip: 8304
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/wallisellen.csv
+
+# Alle Termine kommen aus der Tabelle https://www.wallisellen.ch/abfalldaten (wallisellen.py),
+# Gebiete Blau und Gelb gemäss Entsorgungskalender (https://www.wallisellen.ch/entsorgung).
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  cardboard: ~
+  metal: ~
+  paper: ~
+  chipping_service: ~
+  special: ~

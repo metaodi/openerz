@@ -173,15 +173,17 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(25);
-            response.result.result.length.should.equal(25);
+            response.result._metadata.total_count.should.equal(30);
+            response.result.result.length.should.equal(30);
             response.result.result.should.deepEqual([
                 'adliswil',
                 'basel',
                 'bassersdorf',
                 'duebendorf',
                 'embrach',
+                'glattfelden',
                 'gossau-zh',
+                'hochfelden',
                 'hombrechtikon',
                 'horgen',
                 'kilchberg',
@@ -189,6 +191,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberrieden',
                 'richterswil',
                 'rueschlikon',
+                'schoefflisdorf',
                 'seon',
                 'staefa',
                 'stgallen',
@@ -196,9 +199,11 @@ describe('make sure the server is running (test.api)', function() {
                 'uetikon',
                 'uster',
                 'waedenswil',
+                'wallisellen',
                 'wangen-bruttisellen',
                 'wetzikon',
                 'wiesendangen',
+                'wil-zh',
                 'winterthur',
                 'zurich'
             ]);
