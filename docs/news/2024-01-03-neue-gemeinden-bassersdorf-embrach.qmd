@@ -1,0 +1,15 @@
+---
+title: "Neue Gemeinden: Bassersdorf und Embrach"
+description: "Bassersdorf und Embrach sind neu in OpenERZ, für Wangen-Brüttisellen gibt es die Termine 2024."
+date: 2024-01-03
+categories: [Neue Gemeinde, Neue Daten]
+---
+
+Neu sind die Abfuhrtermine von zwei weiteren Gemeinden verfügbar:
+
+- **Bassersdorf**
+- **Embrach**, aufgeteilt in die Gebiete Ost und West
+
+Ausserdem sind die Termine **2024** für Wangen-Brüttisellen da.
+
+Für Entwickler:innen: Der neue Endpunkt `/api/parameter/areas` liefert die Gebiete einer Gemeinde.
