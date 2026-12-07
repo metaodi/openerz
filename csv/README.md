@@ -20,6 +20,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `birmensdorf`
     - `duebendorf`
     - `embrach`
+    - `galgenen`
     - `glattfelden`
     - `gossau-zh`
     - `hochfelden`
@@ -84,6 +85,7 @@ The collection stations must be available as CSV with the following structure:
     - `birmensdorf`
     - `duebendorf`
     - `embrach`
+    - `galgenen`
     - `glattfelden`
     - `gossau-zh`
     - `hochfelden`
@@ -207,6 +209,17 @@ The information is taken from the [municipality website](https://www.embrach.ch/
 ### Wetzikon
 
 Wetzikon provides a [calender via Antrahzit](https://www.wetzikon.ch/de/verwaltung/abteilungen/70_entsorgung-+-entw%C3%A4sserung), one for each "Kreis" and waste type.
+
+### Galgenen
+
+Galgenen (canton of Schwyz, collection by the Zweckverband Abfallentsorgung March) doesn't expose any machine readable format.
+The CSV is generated from the config file [`galgenen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/galgenen.yml).
+
+The rules are taken from the [table «Regelmässige Abfuhr» on the municipality website](https://www.galgenen.ch/abfalldaten)
+and the [Entsorgungsmerkblatt](https://www.galgenen.ch/_docn/5429818/Entsorgungsmerkblatt_2025.pdf):
+waste and bulky goods on Monday and Thursday (areas `galgenen`, `hinterberg` and `vorderberg`), organic waste with the dates published for the current year.
+The paper and cardboard collections are only published for 2025 and are therefore missing.
+The stations are [published](https://www.galgenen.ch/abfallorte) as well.
 
 ### Wiesendangen
 
