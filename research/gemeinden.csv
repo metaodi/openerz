@@ -51,7 +51,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 68,Rorbas,ZH,Bülach,3008,8427 8428,,recherchiert,https://www.rorbas.ch/files/rorbas/Politik/Verwaltung/Abteilungen/Einwohnerdienste_Liegenschaften/Abfallbewirtschaftung/2027%20Abfallkalender.pdf,pdf,unbekannt,,PDF 2027; Seite: https://www.rorbas.ch/abfallbewirtschaftung
 69,Wallisellen,ZH,Bülach,17765,8304,,kandidat,https://www.wallisellen.ch/abfalldaten,html+pdf,i-web,,"i-web-Tabelle mit 291 Einzelterminen bis 30.12.2027 inkl. Kehricht, zwei Gebiete (Blau, Gelb) in abfallkreisNameList; Grüngut, Karton, Kehricht, Metall, Papier, Häckseldienst, Sonderabfallmobil; PDF 2027: https://www.wallisellen.ch/_doc/7378225"
 70,Wasterkingen,ZH,Bülach,594,8195 8196,,recherchiert,https://www.wasterkingen.ch/public/upload/assets/1866/Abfallkalender_2026.pdf?fp=1,pdf,GOViS,,PDF 2026; Seite: https://www.wasterkingen.ch/verwaltung/versorgung/entsorgung.html/126
-71,Wil (ZH),ZH,Bülach,1572,8196 8197,,offen,,,i-web,,Keine Entsorgungsseite und kein Abfallkalender auf der Website gefunden (nur Abfallverordnung)
+71,Wil (ZH),ZH,Bülach,1572,8196 8197,,recherchiert,https://www.wil-zh.ch/_docn/7307710/Entsorgungskalender_2027.pdf,pdf,i-web,,"PDF 2027 (2 Seiten), auf der Website schwer zu finden; einfache Regeln: Kehricht/Sperrgut jeden Mittwoch, Grüngut jeden Montag (Jan/Feb/Dez nur 2 Termine, Ersatzdaten an Feiertagen), Häckseldienst und Sonderabfall mit Einzeldaten; gut als Regel-Config umsetzbar"
 72,Winkel,ZH,Bülach,5086,8180 8185,,recherchiert,https://www.winkel.ch/_doc/6522416,pdf,i-web,,PDF 2026; i-web-Tabelle enthält nur 3 Termine (Dezember 2026)
 81,Bachs,ZH,Dielsdorf,678,8164,,offen,,,,,
 82,Boppelsen,ZH,Dielsdorf,1425,8113 8158,,offen,,,,,
