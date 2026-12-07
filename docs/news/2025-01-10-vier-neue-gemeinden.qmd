@@ -1,0 +1,15 @@
+---
+title: "Vier neue Gemeinden: Winterthur, Wetzikon, Hombrechtikon und Wiesendangen"
+description: "OpenERZ wächst um vier Gemeinden, darunter Winterthur."
+date: 2025-01-10
+categories: [Neue Gemeinde]
+---
+
+Neu in OpenERZ:
+
+- **Winterthur**
+- **Wetzikon**
+- **Hombrechtikon**
+- **Wiesendangen**
+
+Ausserdem wurden die Daten von Embrach aktualisiert.

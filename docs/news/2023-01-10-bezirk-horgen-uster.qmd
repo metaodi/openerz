@@ -1,0 +1,12 @@
+---
+title: "Neue Gemeinden: ganzer Bezirk Horgen und Uster"
+description: "Neun neue Gemeinden: alle Gemeinden des Bezirks Horgen sowie Uster."
+date: 2023-01-10
+categories: [Neue Gemeinde]
+---
+
+OpenERZ deckt jetzt den ganzen **Bezirk Horgen** ab:
+
+Adliswil, Horgen, Kilchberg, Langnau a. A., Oberrieden, Richterswil, Rüschlikon und Wädenswil – zusätzlich zu Thalwil.
+
+Neu dabei ist ausserdem **Uster**.

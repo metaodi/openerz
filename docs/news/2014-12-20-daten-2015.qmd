@@ -1,0 +1,8 @@
+---
+title: "Abfuhrdaten 2015 für Zürich"
+description: "Die Termine für 2015 sind verfügbar."
+date: 2014-12-20
+categories: [Neue Daten]
+---
+
+Die Abfuhrtermine der Stadt Zürich für **2015** sind jetzt in OpenERZ verfügbar.

@@ -1,0 +1,10 @@
+---
+title: "Neue Gemeinde: Thalwil"
+description: "Als erste Gemeinde ausserhalb der Stadt Zürich ist Thalwil dabei."
+date: 2018-06-12
+categories: [Neue Gemeinde]
+---
+
+Mit **Thalwil** ist die erste Gemeinde ausserhalb der Stadt Zürich in OpenERZ verfügbar.
+
+Thalwil ist in Zonen aufgeteilt. Damit die richtigen Termine angezeigt werden, gibt es dafür einen neuen Parameter (heute `area`, z.B. `area=a`).

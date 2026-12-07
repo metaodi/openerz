@@ -1,0 +1,49 @@
+---
+title: "Daten für 2027 aktualisiert, Korrekturen für 2026"
+description: "Aktualisierung für die bestehenden Gemeinden, diverse Gemeinden neu hinzugefügt. Für mehrere Gemeinden wurden die Termine 2026 korrigiert."
+date: 2026-12-19
+categories: [Neue Daten, Neue Gemeinde, API]
+draft: true
+---
+
+## Neue Gemeinden
+
+OpenERZ wächst am rechten Zürichseeufer: Neu sind die Abfuhrtermine von **Stäfa** und **Uetikon am See** verfügbar.
+
+| Gemeinde | Abfallarten | Daten bis |
+|----------|-------------|-----------|
+| Stäfa | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall | 31.12.2026 |
+| Uetikon am See | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall | 31.12.2027 |
+
+Beide Gemeinden sind nicht in Gebiete aufgeteilt – Gemeinde wählen, Abfallarten auswählen und abonnieren, fertig.
+
+Für **Stäfa** folgen die Termine für 2027, sobald die Gemeinde ihren neuen Kalender publiziert hat. In **Uetikon am See** basieren die wöchentlichen Abfuhren 2027 (Kehricht, Sperrgut, Grüngut) auf dem Muster des aktuellen Entsorgungskalenders und werden geprüft, sobald der Kalender 2027 erscheint.
+
+## Update für Gemeinden
+
+Neu sind die Abfuhrtermine für 2027 verfügbar für:
+
+| Gemeinde | Daten bis |
+|----------|-----------|
+| Bassersdorf | 31.12.2027 |
+| Seon | 31.12.2027 |
+
+Beim Abgleich mit den offiziellen Abfallkalendern haben wir ausserdem Fehler in den Terminen 2026 gefunden und korrigiert:
+
+- **Embrach:** Kartonsammlung jede Woche, Ersatztermine für Grüngut und Kehricht am 31.12.2026
+- **Hombrechtikon:** Altpapier, Karton und Sonderabfall hatten noch die Daten von 2025
+- **Seon:** Grüngut am 27.5., Altpapier am 13.3. und 22.5.
+- **Wangen-Brüttisellen:** Grüngut im Januar, am 26.5. und 30.11., Sperrgut am 23.12. und 30.12., keine Papiersammlung am 4.4.
+- **Wiesendangen:** keine Grüngutabfuhr am 3.1.
+
+**Du hast den Kalender abonniert?** Dann musst du nichts tun – deine Kalender-App übernimmt die neuen und korrigierten Termine beim nächsten Aktualisieren automatisch.
+
+[Termine ansehen →](../index.qmd#termine)
+
+## API
+
+Ein abonnierter Kalender (ICS) enthielt bisher höchstens 500 Termine. Wer viele Abfallarten in einer grossen Gemeinde abonniert hatte – z.B. alle Abfallarten in Winterthur –, dem fehlten deshalb die letzten Termine des Jahres.
+
+Ab sofort enthält ein Kalender-Abo **alle Termine**. Du musst nichts tun: Deine Kalender-App lädt beim nächsten Aktualisieren automatisch die vollständigen Daten.
+
+Für Entwickler:innen: Bei JSON bleibt die Standardgrenze bei 500 Einträgen (Paginierung mit `limit` und `offset`). Details im [API-Abschnitt](../api.qmd).

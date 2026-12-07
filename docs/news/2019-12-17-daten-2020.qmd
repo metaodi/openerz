@@ -1,0 +1,8 @@
+---
+title: "Abfuhrdaten 2020"
+description: "Die Termine für 2020 sind verfügbar."
+date: 2019-12-17
+categories: [Neue Daten]
+---
+
+Die Abfuhrtermine für **2020** sind verfügbar.

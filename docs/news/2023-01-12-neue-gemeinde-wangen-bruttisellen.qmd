@@ -1,0 +1,8 @@
+---
+title: "Neue Gemeinde: Wangen-Brüttisellen"
+description: "Die Abfuhrtermine von Wangen-Brüttisellen sind verfügbar."
+date: 2023-01-12
+categories: [Neue Gemeinde]
+---
+
+Neu sind die Abfuhrtermine von **Wangen-Brüttisellen** verfügbar. Herzlichen Dank an [gabac](https://github.com/gabac) für den Beitrag!

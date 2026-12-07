@@ -1,0 +1,10 @@
+---
+title: "OpenERZ jetzt mit HTTPS"
+description: "Alle Anfragen an OpenERZ laufen jetzt verschlüsselt."
+date: 2020-11-10
+categories: [API]
+---
+
+OpenERZ ist jetzt über **HTTPS** erreichbar, Anfragen über HTTP werden automatisch umgeleitet.
+
+Wer eine Kalender-URL neu einträgt, verwendet am besten direkt `https://openerz.metaodi.ch/…`.
