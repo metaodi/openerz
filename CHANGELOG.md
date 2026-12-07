@@ -11,6 +11,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `hochfelden` (Hochfelden) based on the ICS files published by the municipality
 - New region `wil-zh` (Wil ZH) based on rules from the waste calendar 2027 (PDF)
 - New region `glattfelden` (Glattfelden) based on rules from the waste information on the municipality website
+- New region `schoefflisdorf` (Schöfflisdorf) based on the collection table on the municipality website and rules for the weekly collections
+- Collection stations for `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh` and `schoefflisdorf`
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
 - New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
 - News section on the website (with RSS feed) to announce new data and new municipalities

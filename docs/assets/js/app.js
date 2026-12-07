@@ -31,6 +31,7 @@
         'oberrieden': { name: 'Oberrieden' },
         'richterswil': { name: 'Richterswil', areas: 'Zone A und B' },
         'rueschlikon': { name: 'Rüschlikon', areas: 'Zone A und B' },
+        'schoefflisdorf': { name: 'Schöfflisdorf' },
         'seon': { name: 'Seon' },
         'staefa': { name: 'Stäfa' },
         'stgallen': { name: 'St. Gallen', areas: 'Gebiete A–K, L Ost und L West' },

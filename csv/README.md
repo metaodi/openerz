@@ -29,6 +29,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberrieden`
     - `richterswil`
     - `rueschlikon`
+    - `schoefflisdorf`
     - `seon`
     - `staefa`
     - `stgallen`
@@ -88,6 +89,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberrieden`
     - `richterswil`
     - `rueschlikon`
+    - `schoefflisdorf`
     - `seon`
     - `staefa`
     - `stgallen`
@@ -254,3 +256,14 @@ The data is transferred manually into rules in the config file [`glattfelden.yml
 
 Wil ZH publishes a yearly [Entsorgungskalender as PDF](https://www.wil-zh.ch/_docn/7307710/Entsorgungskalender_2027.pdf).
 The data is transferred manually into rules in the config file [`wil-zh.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wil-zh.yml).
+
+### Schöfflisdorf
+
+Schöfflisdorf lists the collections of organic waste (in winter), paper, cardboard, special waste and the chipping service in a [table on the municipality website](https://www.schoefflisdorf.ch/sammeltage) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache. Time and place of the special waste collections are read from the detail page of each event.
+The weekly collections (waste and bulky goods every Wednesday, organic waste every Tuesday from March to November) are generated from rules in the config file [`schoefflisdorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/schoefflisdorf.yml), based on the common [Abfallkalender](https://www.schoefflisdorf.ch/_docn/6367358/Abfallkalender_2026.pdf) of Schöfflisdorf and Oberweningen.
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH and Schöfflisdorf
+
+The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
+(i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

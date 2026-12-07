@@ -33,7 +33,7 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 |---|---|---|
 | Open Data CSV | zurich, basel, stgallen | Jahres-URL (Zürich: Jahr aus `start_date`/`end_date` der Config) bzw. Gesamt-Datensatz |
 | ICS-Skript | uster, duebendorf, gossau-zh, wetzikon, winterthur, zimmerberg (9 Gemeinden), staefa, hochfelden | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern (staefa und hochfelden lesen die ICS-Links selbst von der Gemeindeseite) |
-| i-web-Tabelle (+ Regeln) | uetikon, wallisellen | Termine aus `/abfalldaten` (nur ab heute, ältere aus dem Cache); bei uetikon Wochenregeln (Kehricht, Sperrgut, Grüngut, Feiertage) in der Config jährlich gemäss Entsorgungskalender nachführen |
+| i-web-Tabelle (+ Regeln) | uetikon, wallisellen, schoefflisdorf | Termine aus `/abfalldaten` bzw. `/sammeltage` (nur ab heute, ältere aus dem Cache); bei uetikon und schoefflisdorf Wochenregeln (Kehricht, Sperrgut, Grüngut, Feiertage) in der Config jährlich gemäss Entsorgungskalender nachführen |
 | Regel-Config | bassersdorf, embrach, glattfelden, hombrechtikon, seon, wangen-bruttisellen, wiesendangen, wil-zh | Abfallkalender (PDF/Website) der Gemeinde, manuell in YAML-Regeln übertragen |
 
 Beim Start immer `uv run status_config.py` bzw. `check_coverage.py` laufen lassen, um den aktuellen Stand zu sehen;

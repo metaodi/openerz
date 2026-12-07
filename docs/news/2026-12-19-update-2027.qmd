@@ -8,7 +8,7 @@ draft: true
 
 ## Neue Gemeinden
 
-OpenERZ wächst am rechten Zürichseeufer und im Zürcher Unterland: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden** und **Wil ZH** verfügbar.
+OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland und im Wehntal: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH** und **Schöfflisdorf** verfügbar.
 
 | Gemeinde | Abfallarten | Daten bis |
 |----------|-------------|-----------|
@@ -18,6 +18,7 @@ OpenERZ wächst am rechten Zürichseeufer und im Zürcher Unterland: Neu sind di
 | Hochfelden | Kehricht, Grüngut, Altpapier, Karton, Häckseldienst | 31.12.2027 |
 | Glattfelden | Kehricht, Grüngut, Altpapier, Sperrgut, Sonderabfall | 31.12.2027 |
 | Wil ZH | Kehricht, Grüngut, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
+| Schöfflisdorf | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 
 **Wallisellen** ist in die Gebiete *Blau* und *Gelb* aufgeteilt – bitte beim Abonnieren das eigene Gebiet wählen. Die anderen Gemeinden sind nicht in Gebiete aufgeteilt – Gemeinde wählen, Abfallarten auswählen und abonnieren, fertig.
 
