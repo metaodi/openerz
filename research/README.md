@@ -64,4 +64,7 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (`/route/core-iCalendar-generate/entityid/<id>/entitytypeid/320`, mit RRULE und EXDATE), z.B. Hüttikon.
 - **eventfrog.ch**: Veranstaltungsplattform, über die Bülach seine Entsorgungskalender als ICS publiziert
   (`https://eventfrog.ch/stream/de/eventgroup/<id>.ics`, eine Eventgruppe pro Gebiet).
+- **anthrazit-App** (`m.<gemeinde>.ch`): Schlieren publiziert seine Sammeltage in der Gemeinde-App. Der Baum lässt sich
+  über `index.php?apid=<id>` durchlaufen, jedes Blatt hat ein ICS unter `/appl/ical.php?apid=<id>`
+  (beim Auswerten nur die `VEVENT`-Blöcke lesen, die `VTIMEZONE` enthält ebenfalls `DTSTART`).
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
