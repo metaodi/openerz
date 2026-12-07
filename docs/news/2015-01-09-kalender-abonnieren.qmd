@@ -1,0 +1,10 @@
+---
+title: "Abfuhrtermine als Kalender abonnieren"
+description: "Die Termine gibt es neu auch als iCal-Kalender (ICS) – auf Deutsch oder Englisch."
+date: 2015-01-09
+categories: [API]
+---
+
+Neu können die Abfuhrtermine nicht nur als JSON, sondern auch als **Kalender im iCal-Format (ICS)** abgerufen werden. Die Kalender-URL lässt sich in jeder gängigen Kalender-App abonnieren.
+
+Mit dem Parameter `lang` werden die Einträge auf Deutsch (`de`) oder Englisch (`en`) beschriftet.

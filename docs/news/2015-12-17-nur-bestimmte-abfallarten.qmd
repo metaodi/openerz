@@ -1,0 +1,14 @@
+---
+title: "Nur die Abfallarten abonnieren, die dich interessieren"
+description: "Mit dem neuen Parameter types lassen sich einzelne Abfallarten auswählen."
+date: 2015-12-17
+categories: [API]
+---
+
+Neu kann der Kalender auf bestimmte Abfallarten eingeschränkt werden, z.B. nur Altpapier und Karton:
+
+```
+https://openerz.metaodi.ch/api/calendar.ics?types=paper&types=cardboard
+```
+
+So bleibt der eigene Kalender übersichtlich.

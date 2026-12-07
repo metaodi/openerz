@@ -1,0 +1,8 @@
+---
+title: "Abfuhrdaten 2022 für Basel"
+description: "Die Termine für 2022 sind auch für Basel verfügbar."
+date: 2022-01-05
+categories: [Neue Daten]
+---
+
+Die Abfuhrtermine für **2022** sind jetzt auch für Basel verfügbar.

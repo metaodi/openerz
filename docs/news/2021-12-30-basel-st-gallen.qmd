@@ -1,0 +1,13 @@
+---
+title: "Neue Gemeinden: Basel und St. Gallen"
+description: "OpenERZ wächst über den Kanton Zürich hinaus: Basel und St. Gallen sind neu dabei. Dazu die Daten 2022 für Zürich und Thalwil."
+date: 2021-12-30
+categories: [Neue Gemeinde, Neue Daten]
+---
+
+OpenERZ ist nicht mehr nur in Zürich zu Hause:
+
+- **Basel** – mit neuen Abfallarten wie Unbrennbares, Sperrgut und Häckseldienst sowie den Recycling-Sammelstellen
+- **St. Gallen**
+
+Ausserdem sind die Termine **2022** für Zürich und Thalwil verfügbar.
