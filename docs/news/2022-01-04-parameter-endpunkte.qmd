@@ -4,7 +4,6 @@ title: "API: Gültige Werte für Gemeinde und Abfallart abfragen"
 description: "Neue Endpunkte liefern alle Gemeinden und Abfallarten."
 date: 2022-01-04
 categories: [API]
-draft: true
 ---
 
-Für Entwickler:innen: Die neuen Endpunkte `/api/parameter/regions` und `/api/parameter/types` liefern alle gültigen Werte für die Parameter `region` und `types`. So muss keine Liste mehr fest im eigenen Code stehen.
+Für Entwickler*innen: Die neuen Endpunkte `/api/parameter/regions` und `/api/parameter/types` liefern alle gültigen Werte für die Parameter `region` und `types`. So muss keine Liste mehr fest im eigenen Code stehen.
