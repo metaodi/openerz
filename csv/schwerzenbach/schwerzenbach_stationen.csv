@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"schwerzenbach",8603,"Bahnstrasse/Chimlimärt",True,True,True,True,"Bahnstrasse, beim Chimlimärt"
+"schwerzenbach",8603,"Friedhofparkplatz",True,True,True,False,"Parkplatz beim Friedhof"
+"schwerzenbach",8603,"Werkgebäude",True,True,True,False,"Werkgebäude der Gemeinde"

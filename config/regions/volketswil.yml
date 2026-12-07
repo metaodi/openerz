@@ -1,0 +1,21 @@
+region: volketswil
+zip: 8604
+# ICS-Dateien mit Kehricht gibt es erst ab 2027 (2026 ohne Kehricht)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/volketswil.csv
+
+# Alle Abfuhren kommen aus den ICS-Dateien pro Abfuhrkreis (volketswil.py).
+# Kehricht und Sperrgut haben eigene Tage pro Kreis (1, 2, 3 und 4), die übrigen gelten für die ganze Gemeinde.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  special: ~
+  metal: ~
+  incombustibles: ~
+  chipping_service: ~
