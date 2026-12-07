@@ -139,17 +139,17 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 228,Turbenthal,ZH,Winterthur,5300,8363 8488 8492 8495,,offen,,,,,
 230,Winterthur,ZH,Winterthur,120376,8310 8352 8400 8404 8405 8406 8408 8409 8482 8542 8545,winterthur,integriert,,,,,
 231,Zell (ZH),ZH,Winterthur,6809,8483 8486 8487,,offen,,,,,
-241,Aesch (ZH),ZH,Dietikon,1659,8904,,offen,,,,,
-242,Birmensdorf (ZH),ZH,Dietikon,7380,8142 8903,,offen,,,,,
-243,Dietikon,ZH,Dietikon,28295,8953,,offen,,,,,
-244,Geroldswil,ZH,Dietikon,5312,8951 8954,,offen,,,,,
-245,Oberengstringen,ZH,Dietikon,6914,8102,,offen,,,,,
-246,Oetwil an der Limmat,ZH,Dietikon,2573,8955,,offen,,,,,
-247,Schlieren,ZH,Dietikon,20391,8902 8952,,offen,,,,,
-248,Uitikon,ZH,Dietikon,5699,8142 8143,,offen,,,,,
-249,Unterengstringen,ZH,Dietikon,4345,8103 8951,,offen,,,,,
-250,Urdorf,ZH,Dietikon,10503,8902,,offen,,,,,
-251,Weiningen (ZH),ZH,Dietikon,5108,8104 8951,,offen,,,,,
+241,Aesch (ZH),ZH,Dietikon,1659,8904,,recherchiert,https://www.aesch-zh.ch/dienstleistungen/78874,pdf,i-web,,"Abfallkalender 2027 als PDF (_doc/7396285); i-web-Regeltexte: Kehricht jeden Donnerstag, Grünabfuhr jeden Montag (ab 13 Uhr); als Regel-Config machbar"
+242,Birmensdorf (ZH),ZH,Dietikon,7380,8142 8903,birmensdorf,integriert,https://www.birmensdorf.ch/abfalldaten,html,i-web,,"i-web-Tabelle mit Einzeldaten (Grüngut, Papier, Karton, Sonderabfall); Kehricht/Sperrgut jeden Donnerstag als Regel; Ersatzdatum Auffahrt 2027 fehlt noch (Abfallkalender 2027 nicht publiziert)"
+243,Dietikon,ZH,Dietikon,28295,8953,,recherchiert,https://www.dietikon.ch/_doc/7391398,html+pdf,i-web,,"Entsorgungskalender 2027 als PDF; i-web-Tabelle nur teilweise (Papier/Karton, Sonderabfall, Elektroschrott, Häckseldienst) mit Zonen Ost/West; Regeltexte Bioabfall und Kehricht leer"
+244,Geroldswil,ZH,Dietikon,5312,8951 8954,,recherchiert,https://www.geroldswil.ch/raumumwelt/umwelt/abfall.html/470,pdf,GOViS,,"Entsorgungskalender 2027 als PDF (/public/upload/assets/4114/), Sonderabfallmobil 2027 separat (assets/4115); Entsorgungspass 2027-2028"
+245,Oberengstringen,ZH,Dietikon,6914,8102,oberengstringen,integriert,https://www.oberengstringen.ch/abfalldaten,html+pdf,i-web,,"i-web-Tabelle mit Einzeldaten (Bioabfall, Karton, Altpapier, Häcksler-Service); Kehricht/Sperrgut jeden Freitag und Sonderabfall als Regel gemäss PDF 2027 (_doc/7334560)"
+246,Oetwil an der Limmat,ZH,Dietikon,2573,8955,,offen,https://www.oetwil-limmat.ch/,,,,Website aus der Cloud-Umgebung nicht erreichbar (SSL-Verbindung wird zurückgesetzt)
+247,Schlieren,ZH,Dietikon,20391,8902 8952,schlieren,integriert,https://m.schlieren.ch/appl/ical.php?apid=1389938,ics,i-web,,"ICS-Feeds pro Abfallart und Gebiet West/Ost in der App m.schlieren.ch (anthrazit, Baum ab apid=1450857), nur Termine ab heute; Sperrgut mit dem Kehricht"
+248,Uitikon,ZH,Dietikon,5699,8142 8143,,recherchiert,https://www.uitikon.ch/_doc/6560501,pdf,i-web,,Abfallkalender 2026 als PDF; Containerpflicht ab 01.07.2026; 2027 noch nicht publiziert
+249,Unterengstringen,ZH,Dietikon,4345,8103 8951,unterengstringen,integriert,https://unterengstringen.entsorglos.swiss/calendar.ics,ics,i-web,,"Kalender auf /entsorgungskalender als Widget von entsorglos.swiss (wie Bezirk Horgen), ICS mit rollendem Fenster von 12 Monaten; integriert über zimmerberg.py"
+250,Urdorf,ZH,Dietikon,10503,8902,urdorf,integriert,https://www.urdorf.ch/abfalldaten,html,i-web,,"i-web-Tabelle mit Einzeldaten (Papier und Karton, Altmetall, Sonderabfallmobil, Kunststoff ignoriert); Kehricht/Sperrgut Ost Dienstag, West Freitag, Bioabfall Donnerstag, Kartoncontainer Mittwoch ungerader Wochen als Regeln (PDF 2026); Ersatzdaten 2027 prüfen"
+251,Weiningen (ZH),ZH,Dietikon,5108,8104 8951,,recherchiert,https://www.weiningen.ch/_rte/information/3060898,pdf,i-web,,Entsorgungspass 2027-2028 als PDF; i-web-Regeltexte leer
 261,Zürich,ZH,Zürich,436551,8001 8002 8003 8004 8005 8006 8008 8032 8037 8038 8041 8044 8045 8046 8047 8048 8049 8050 8051 8052 8053 8055 8057 8064 8125 8134 8142 8143 8152 8952,zurich,integriert,,,,,
 291,Andelfingen,ZH,Andelfingen,3681,8450 8452 8457,,offen,,,,,
 292,Stammheim,ZH,Andelfingen,2947,8468 8476 8477 8525,,offen,,,,,

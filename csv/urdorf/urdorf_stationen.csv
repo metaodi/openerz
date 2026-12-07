@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"urdorf",8902,"Sammelstelle Schulstrasse",False,True,True,False,"Schulstrasse 38"
+"urdorf",8902,"Parkplatz Sportanlage Weihermatt",False,True,True,False,"Sportanlage Weihermatt"
+"urdorf",8902,"Werkgebäude Tyslimatt",True,False,True,True,"Tyslimatt"
+"urdorf",8902,"Parkplatz Wirtschaft zur Sonne",False,True,True,False,"Wirtschaft zur Sonne"
+"urdorf",8902,"Mehrzweckplatz Zwüschenbächen",False,True,True,True,"Zwüschenbächen"

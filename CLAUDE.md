@@ -68,6 +68,9 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
 - Häufige Plattformen:
   - **i-web**: Tabellen `/abfalldaten`, `regulaeresammlungen` (Regeltexte), `/abfallorte`;
   - **GOViS**: Dienstleistungen A-Z, `/public/upload/assets/…`, Ereignis-iCalendar;
+  - **entsorglos.swiss** (Bezirk Horgen, Unterengstringen): `https://<gemeinde>.entsorglos.swiss/calendar.ics`,
+    oft nur als Widget (`widget.js`) auf der Gemeindeseite sichtbar; neue Gemeinden in `zimmerberg.py` ergänzen;
+  - **anthrazit-App** (`m.<gemeinde>.ch`, z.B. Schlieren): ICS pro Kategorie unter `/appl/ical.php?apid=<id>`;
   - **Contao**, **eventfrog.ch**.
 - GOViS-Seiten (z.B. Glattfelden) brechen Verbindungen oft ab: mit `curl --retry 8 --retry-all-errors` arbeiten.
 - Domains nicht raten. `niederglatt.ch` ist Niederglatt SG (Oberuzwil), die Gemeinde im Kanton Zürich ist `niederglatt-zh.ch`.

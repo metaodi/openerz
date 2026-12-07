@@ -17,6 +17,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `adliswil`
     - `basel`
     - `bassersdorf`
+    - `birmensdorf`
     - `duebendorf`
     - `embrach`
     - `glattfelden`
@@ -26,16 +27,19 @@ The calendar must be available as CSV with the following structure to ensure the
     - `horgen`
     - `kilchberg`
     - `langnau`
+    - `oberengstringen`
     - `oberrieden`
     - `richterswil`
     - `rueschlikon`
+    - `schlieren`
     - `schoefflisdorf`
     - `seon`
     - `staefa`
     - `stgallen`
     - `thalwil`
-    - `thalwil`
     - `uetikon`
+    - `unterengstringen`
+    - `urdorf`
     - `uster`
     - `waedenswil`
     - `wallisellen`
@@ -77,6 +81,7 @@ The collection stations must be available as CSV with the following structure:
     - `adliswil`
     - `basel`
     - `bassersdorf`
+    - `birmensdorf`
     - `duebendorf`
     - `embrach`
     - `glattfelden`
@@ -86,16 +91,19 @@ The collection stations must be available as CSV with the following structure:
     - `horgen`
     - `kilchberg`
     - `langnau`
+    - `oberengstringen`
     - `oberrieden`
     - `richterswil`
     - `rueschlikon`
+    - `schlieren`
     - `schoefflisdorf`
     - `seon`
     - `staefa`
     - `stgallen`
     - `thalwil`
-    - `thalwil`
     - `uetikon`
+    - `unterengstringen`
+    - `urdorf`
     - `uster`
     - `waedenswil`
     - `wallisellen`
@@ -159,6 +167,9 @@ Therefore a single script called `zimmerberg.py` can be used to download the fil
 - Rüschlikon
 - Thalwil
 - Wädenswil
+
+Unterengstringen (district of Dietikon) uses the same platform ([entsorglos.swiss](https://unterengstringen.entsorglos.swiss/calendar.ics)), so it is part of `zimmerberg.py` as well.
+Entries «Hauptsammelstelle geöffnet» (opening hours of the main collection point) are ignored.
 
 ### Uster
 
@@ -263,7 +274,33 @@ Schöfflisdorf lists the collections of organic waste (in winter), paper, cardbo
 The table only contains collections from today on, older entries are kept from the cache. Time and place of the special waste collections are read from the detail page of each event.
 The weekly collections (waste and bulky goods every Wednesday, organic waste every Tuesday from March to November) are generated from rules in the config file [`schoefflisdorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/schoefflisdorf.yml), based on the common [Abfallkalender](https://www.schoefflisdorf.ch/_docn/6367358/Abfallkalender_2026.pdf) of Schöfflisdorf and Oberweningen.
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH and Schöfflisdorf
+### Schlieren
+
+Schlieren publishes the collection dates in its municipality app ([m.schlieren.ch](https://m.schlieren.ch), category «Sammeltage»).
+Every category has an ICS feed (`https://m.schlieren.ch/appl/ical.php?apid=<id>`), waste, organic waste and cardboard per area (`West` and `Ost`).
+The feeds only contain collections from today on, older entries are kept from the cache. Bulky goods are collected together with the household waste.
+The script to generate the CSV is `schlieren.py`.
+
+### Oberengstringen
+
+Oberengstringen lists the collections of organic waste, cardboard, paper and the chipping service in a [table on the municipality website](https://www.oberengstringen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+Waste and bulky goods (every Friday, with replacement dates for holidays) and special waste are generated from rules in the config file [`oberengstringen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberengstringen.yml), based on the [Entsorgungskalender 2027](https://www.oberengstringen.ch/_doc/7334560).
+
+### Birmensdorf
+
+Birmensdorf lists the collections of organic waste, paper, cardboard and special waste in a [table on the municipality website](https://www.birmensdorf.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+Waste and bulky goods (every Thursday) are generated from rules in the config file [`birmensdorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/birmensdorf.yml).
+The replacement date for Ascension 2027 is missing until the Abfallkalender 2027 is published.
+
+### Urdorf
+
+Urdorf lists the collections of paper and cardboard, metal and special waste in a [table on the municipality website](https://www.urdorf.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`); the plastic collection is ignored.
+The table only contains collections from today on, older entries are kept from the cache.
+Waste and bulky goods (area `Ost` every Tuesday, area `West` every Friday), organic waste (every Thursday) and the cardboard container (Wednesday of odd weeks) are generated from rules in the config file [`urdorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/urdorf.yml), based on the [Abfallkalender 2026](https://www.urdorf.ch/_docn/6363257/Abfallkalender_2026.pdf).
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf and Urdorf
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

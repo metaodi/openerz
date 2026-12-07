@@ -1,0 +1,65 @@
+region: urdorf
+zip: 8902
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/urdorf.csv
+
+# Altpapier und Karton, Altmetall und Sonderabfall kommen aus der Tabelle https://www.urdorf.ch/abfalldaten (urdorf.py).
+# Die wöchentlichen Abfuhren stammen aus dem Abfallkalender 2026 (https://www.urdorf.ch/_docn/6363257/Abfallkalender_2026.pdf)
+# und den Regeltexten auf der Website:
+# Kehricht und Sperrgut im Gebiet Ost jeden Dienstag, im Gebiet West jeden Freitag
+# (Grenze: Birmensdorferstrasse/Feldstrasse, westliche Strassenseite gehört zu West).
+# Bioabfall jeden Donnerstag, Karton im Container am Mittwoch der ungeraden Kalenderwochen.
+# Die Ersatzdaten für Dezember 2026 stammen aus dem Abfallkalender 2026. Für 2027 folgen sie dem Muster von 2026
+# (Kehricht West am Vortag, Bioabfall an Auffahrt am Samstag); prüfen, sobald der Abfallkalender 2027 publiziert ist.
+collections:
+  paper: ~
+  metal: ~
+  special: ~
+
+  waste:
+    - area: Ost
+      schedule:
+        - weekly every Tuesday
+    - area: West
+      schedule:
+        - weekly every Friday
+        - 2026-12-24 # Ersatzdatum für Weihnachten
+        - 2026-12-29 # Ersatzdatum für Neujahr
+        - 2027-03-25 # Ersatzdatum für Karfreitag (prüfen)
+      exclude:
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  bulky_goods:
+    - area: Ost
+      schedule:
+        - weekly every Tuesday
+    - area: West
+      schedule:
+        - weekly every Friday
+        - 2026-12-24 # Ersatzdatum für Weihnachten
+        - 2026-12-29 # Ersatzdatum für Neujahr
+        - 2027-03-25 # Ersatzdatum für Karfreitag (prüfen)
+      exclude:
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  organic:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-08 # Ersatzdatum für Auffahrt (prüfen)
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  cardboard:
+    # 2026 hat 53 Kalenderwochen: KW 53 (30.12.2026) und KW 1 (6.1.2027) folgen direkt aufeinander
+    - schedule:
+        - every 2 weeks on Wednesday starting 2026-12-02 until 2026-12-31
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-31
+      description: Karton im Container

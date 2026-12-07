@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"unterengstringen",8103,"Hauptsammelstelle",True,True,True,True,"Wechselächerstrasse 6"
+"unterengstringen",8103,"Quartiersammelstelle Sennenbüel",False,True,False,False,"Zürcherstrasse 53"
+"unterengstringen",8103,"Quartiersammelstelle Haggenacher",False,True,True,False,"Hönggerstrasse/Im Haggenacher"

@@ -60,6 +60,10 @@ municipalities = {
     'thalwil': {
         'zip': '8800',
     },
+    # not in the district of Horgen, but uses the same platform
+    'unterengstringen': {
+        'zip': '8103',
+    },
 }
 
 waste_type_map = {
@@ -91,6 +95,7 @@ other_categories = [
     'Abfälle Räbenchilbi',
     'Christbäume',
     'Häckseldienst Anmeldeschluss',
+    'Hauptsammelstelle geöffnet',
 ]
 
 

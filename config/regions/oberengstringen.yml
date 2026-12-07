@@ -1,0 +1,48 @@
+region: oberengstringen
+zip: 8102
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/oberengstringen.csv
+
+# Bioabfall, Karton, Altpapier und Häcksler-Service kommen aus der Tabelle
+# https://www.oberengstringen.ch/abfalldaten (oberengstringen.py).
+# Kehricht, Sperrgut und Sonderabfall stammen aus den Entsorgungskalendern 2026 (https://www.oberengstringen.ch/_doc/6239419)
+# und 2027 (https://www.oberengstringen.ch/_doc/7334560):
+# Kehricht und Sperrgut jeden Freitag, an Feiertagen am Vortag.
+collections:
+  organic: ~
+  cardboard: ~
+  paper: ~
+  chipping_service: ~
+
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2026-12-24 # Ersatzdatum für Weihnachten
+        - 2026-12-31 # Ersatzdatum für Neujahr
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+      exclude:
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+        - 2026-12-24 # Ersatzdatum für Weihnachten
+        - 2026-12-31 # Ersatzdatum für Neujahr
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+      exclude:
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  special:
+    - schedule:
+        - 2026-12-10
+        - 2027-06-25
+        - 2027-12-16
+      description: Sonderabfallmobil, Kirchweg 125 (vor dem Werkgebäude), 08.00 bis 11.30 Uhr
