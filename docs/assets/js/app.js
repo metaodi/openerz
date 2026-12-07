@@ -556,7 +556,7 @@
             '<div class="day-badge" aria-hidden="true"><span class="day-badge__wd">' + WEEKDAYS_SHORT[date.getDay()] +
             '</span><span class="day-badge__d">' + date.getDate() + '</span></div>' +
             '<div class="day-row__body">' +
-            '<span class="day-row__rel">' + esc(longDate(date)) + ' · ' + esc(relativeDay(date).toLowerCase()) + '</span>' +
+            '<span class="day-row__rel">' + esc(longDate(date)) + ' · ' + esc(lowerFirst(relativeDay(date))) + '</span>' +
             '<div class="day-row__items">' + uniqueTypes(entries).map(tagHtml).join('') + '</div>' +
             unique(extras).map(function (x) { return '<p class="day-row__extra">' + esc(x) + '</p>'; }).join('') +
             '</div></div>';
@@ -751,6 +751,11 @@
         if (diff >= 60) { return 'In ' + Math.round(diff / 30.4) + ' Monaten'; }
         if (diff === -1) { return 'Gestern'; }
         return 'Vor ' + (-diff) + ' Tagen';
+    }
+
+    // only the first letter: «In 2 Wochen» → «in 2 Wochen», «Am Donnerstag» → «am Donnerstag»
+    function lowerFirst(text) {
+        return text.charAt(0).toLowerCase() + text.slice(1);
     }
 
     function unique(list) {
