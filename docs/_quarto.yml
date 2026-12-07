@@ -60,3 +60,5 @@ format:
     anchor-sections: true
     smooth-scroll: true
     link-external-newwindow: false
+    # keine Formeln auf der Seite: verhindert, dass MathJax von einem CDN geladen wird
+    html-math-method: plain
