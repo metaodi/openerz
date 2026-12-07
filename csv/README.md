@@ -36,6 +36,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `thalwil`
     - `thalwil`
     - `uetikon`
+    - `unterengstringen`
     - `uster`
     - `waedenswil`
     - `wallisellen`
@@ -96,6 +97,7 @@ The collection stations must be available as CSV with the following structure:
     - `thalwil`
     - `thalwil`
     - `uetikon`
+    - `unterengstringen`
     - `uster`
     - `waedenswil`
     - `wallisellen`
@@ -159,6 +161,9 @@ Therefore a single script called `zimmerberg.py` can be used to download the fil
 - Rüschlikon
 - Thalwil
 - Wädenswil
+
+Unterengstringen (district of Dietikon) uses the same platform ([entsorglos.swiss](https://unterengstringen.entsorglos.swiss/calendar.ics)), so it is part of `zimmerberg.py` as well.
+Entries «Hauptsammelstelle geöffnet» (opening hours of the main collection point) are ignored.
 
 ### Uster
 

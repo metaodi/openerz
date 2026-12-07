@@ -1,0 +1,15 @@
+region: unterengstringen
+zip: 8103
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/unterengstringen.csv
+
+collections:
+  cardboard: ~
+  chipping_service: ~
+  organic: ~
+  paper: ~
+  special: ~
+  waste: ~

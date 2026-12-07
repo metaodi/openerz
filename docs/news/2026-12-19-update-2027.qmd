@@ -8,7 +8,7 @@ draft: true
 
 ## Neue Gemeinden
 
-OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland und im Wehntal: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH** und **Schöfflisdorf** verfügbar.
+OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal und im Limmattal: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf** und **Unterengstringen** verfügbar.
 
 | Gemeinde | Abfallarten | Daten bis |
 |----------|-------------|-----------|
@@ -19,10 +19,11 @@ OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland und im Wehntal:
 | Glattfelden | Kehricht, Grüngut, Altpapier, Sperrgut, Sonderabfall | 31.12.2027 |
 | Wil ZH | Kehricht, Grüngut, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Schöfflisdorf | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
+| Unterengstringen | Kehricht, Grüngut, Altpapier, Karton, Sonderabfall, Häckseldienst | 06.12.2027 |
 
 **Wallisellen** ist in die Gebiete *Blau* und *Gelb* aufgeteilt – bitte beim Abonnieren das eigene Gebiet wählen. Die anderen Gemeinden sind nicht in Gebiete aufgeteilt – Gemeinde wählen, Abfallarten auswählen und abonnieren, fertig.
 
-Für **Stäfa** folgen die Termine für 2027, sobald die Gemeinde ihren neuen Kalender publiziert hat. In **Uetikon am See** basieren die wöchentlichen Abfuhren 2027 (Kehricht, Sperrgut, Grüngut) auf dem Muster des aktuellen Entsorgungskalenders und werden geprüft, sobald der Kalender 2027 erscheint. Für **Hochfelden** sind erst die Termine ab 2027 verfügbar.
+Für **Stäfa** folgen die Termine für 2027, sobald die Gemeinde ihren neuen Kalender publiziert hat. In **Uetikon am See** basieren die wöchentlichen Abfuhren 2027 (Kehricht, Sperrgut, Grüngut) auf dem Muster des aktuellen Entsorgungskalenders und werden geprüft, sobald der Kalender 2027 erscheint. Für **Hochfelden** sind erst die Termine ab 2027 verfügbar. **Unterengstringen** publiziert jeweils die Termine für die nächsten zwölf Monate, die weiteren Termine werden laufend ergänzt.
 
 ## Update für Gemeinden
 

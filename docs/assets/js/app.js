@@ -37,6 +37,7 @@
         'stgallen': { name: 'St. Gallen', areas: 'Gebiete A–K, L Ost und L West' },
         'thalwil': { name: 'Thalwil', areas: 'Zone A–C' },
         'uetikon': { name: 'Uetikon am See' },
+        'unterengstringen': { name: 'Unterengstringen' },
         'uster': { name: 'Uster', areas: 'Kehrichtkreise 1–4' },
         'waedenswil': { name: 'Wädenswil', areas: 'Zone A–D' },
         'wallisellen': { name: 'Wallisellen', areas: 'Gebiet Blau und Gelb' },

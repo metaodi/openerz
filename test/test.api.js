@@ -173,8 +173,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(30);
-            response.result.result.length.should.equal(30);
+            response.result._metadata.total_count.should.equal(31);
+            response.result.result.length.should.equal(31);
             response.result.result.should.deepEqual([
                 'adliswil',
                 'basel',
@@ -197,6 +197,7 @@ describe('make sure the server is running (test.api)', function() {
                 'stgallen',
                 'thalwil',
                 'uetikon',
+                'unterengstringen',
                 'uster',
                 'waedenswil',
                 'wallisellen',

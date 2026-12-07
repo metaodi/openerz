@@ -27,6 +27,7 @@ csv/**/*.ics
 !csv/staefa/staefa_stationen.csv
 !csv/thalwil/thalwil_stationen.csv
 !csv/uetikon/uetikon_stationen.csv
+!csv/unterengstringen/unterengstringen_stationen.csv
 !csv/uster/uster_stationen.csv
 !csv/waedenswil/waedenswil_stationen.csv
 !csv/wallisellen/wallisellen_stationen.csv
