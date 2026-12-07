@@ -17,6 +17,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `adliswil`
     - `basel`
     - `bassersdorf`
+    - `bettingen`
     - `birmensdorf`
     - `duebendorf`
     - `embrach`
@@ -30,6 +31,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberengstringen`
     - `oberrieden`
     - `richterswil`
+    - `riehen`
     - `rueschlikon`
     - `schlieren`
     - `schoefflisdorf`
@@ -81,6 +83,7 @@ The collection stations must be available as CSV with the following structure:
     - `adliswil`
     - `basel`
     - `bassersdorf`
+    - `bettingen`
     - `birmensdorf`
     - `duebendorf`
     - `embrach`
@@ -94,6 +97,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberengstringen`
     - `oberrieden`
     - `richterswil`
+    - `riehen`
     - `rueschlikon`
     - `schlieren`
     - `schoefflisdorf`
@@ -146,6 +150,17 @@ The source file of Basel are published in their [Open Data Portal](https://data.
 The file from Basel is append to the corresponding CSV.
 
 You can use `basel.py` to download the latest version.
+The stations are taken from the [Recyclingstationen dataset](https://data.bs.ch/explore/dataset/100027/), the stations of Riehen and Bettingen are part of their own regions.
+
+### Riehen and Bettingen
+
+The Werkhof of Riehen collects the waste of Riehen and Bettingen. Riehen is split into two areas (`1` and `2`), Bettingen belongs to area 2 of Riehen.
+Riehen publishes an ICS file per year and area on its [website](https://www.riehen.ch/abfallwirtschaft/abfallkalender/) (`Abfallkalender-<year>-Zone-<area>.ics`).
+The collections are recurring events, moved collections (e.g. on public holidays) are exceptions of these events, sometimes without a summary.
+Bulky goods are collected together with the household waste, cardboard together with paper.
+The script `riehen.py` generates the CSVs of both regions, calendars of past years that are no longer published are kept from the cache.
+
+The stations are maintained manually in `riehen_stationen.csv` and `bettingen_stationen.csv`, based on the [Recyclingstationen](https://data.bs.ch/explore/dataset/100027/) and [Entsorgungsstellen](https://data.bs.ch/explore/dataset/100021/) of the Open Data Portal Basel-Stadt, the Abfallinfo of Riehen and the [waste page of Bettingen](https://www.bs.ch/bettingen/leben-und-mobilitaet/abfall).
 
 ### St. Gallen
 

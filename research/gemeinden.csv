@@ -1,4 +1,7 @@
 bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,format,plattform,verband,notizen
+2701,Basel,BS,,177571,4001 4031 4051 4052 4053 4054 4055 4056 4057 4058 4059,basel,integriert,https://data.bs.ch/explore/dataset/100096/,api,data.bs.ch,,Abfuhrtermine und Recyclingstationen als Open Data (data.bs.ch); Abfuhrzonen A–H
+2702,Bettingen,BS,,1279,4126,bettingen,integriert,https://www.bs.ch/bettingen/leben-und-mobilitaet/abfall,ics+pdf,bs.ch,Werkhof Riehen,"Werkhof Riehen entsorgt für Bettingen, Bettingen gehört zur Abfallzone 2 von Riehen (Daten aus den ICS von Riehen); www.bettingen.ch aus der Cloud nicht erreichbar, Website unter bs.ch/bettingen"
+2703,Riehen,BS,,22534,4058 4125,riehen,integriert,https://www.riehen.ch/abfallwirtschaft/abfallkalender/,ics+pdf,Weblication,Werkhof Riehen,"ICS pro Jahr und Zone (Abfallkalender-<Jahr>-Zone-<1|2>.ics), wiederkehrende Termine mit Ausnahmen (teilweise ohne SUMMARY); Sperrgut mit Kehricht, Karton mit Papier"
 1,Aeugst am Albis,ZH,Affoltern,1995,8914,,offen,,,,,
 2,Affoltern am Albis,ZH,Affoltern,12882,8909 8910,,offen,,,,,
 3,Bonstetten,ZH,Affoltern,5712,8906,,offen,,,,,
