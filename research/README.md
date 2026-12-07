@@ -69,4 +69,8 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
 - **anthrazit-App** (`m.<gemeinde>.ch`): Schlieren publiziert seine Sammeltage in der Gemeinde-App. Der Baum lässt sich
   über `index.php?apid=<id>` durchlaufen, jedes Blatt hat ein ICS unter `/appl/ical.php?apid=<id>`
   (beim Auswerten nur die `VEVENT`-Blöcke lesen, die `VTIMEZONE` enthält ebenfalls `DTSTART`).
+- **ZAM** (Zweckverband Abfallentsorgung March, Kanton Schwyz): `https://z-a-m.ch/<ortschaft>/` zeigt pro Ortschaft
+  (Altendorf, Galgenen, Lachen, Siebnen, Tuggen, Wangen usw.) nur die nächsten Sondersammlungen als HTML, ohne ICS oder API.
+  Nützlich sind die dort verlinkten Merkblätter pro Gemeinde (`/media/<jahr>/<monat>/<ortschaft>-…-<jahr>.pdf`),
+  die oft früher online sind als auf der Gemeinde-Website. Kehricht folgt einer Wochenregel (Galgenen: `config/regions/galgenen.yml`).
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.

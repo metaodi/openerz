@@ -6,7 +6,8 @@ status: done
 
 # Galgenen (Kanton Schwyz, Bezirk March), Abfuhr durch den Zweckverband Abfallentsorgung March (ZAM).
 # Quelle: Regeltexte auf https://www.galgenen.ch/abfalldaten (Tabelle "Regelmässige Abfuhr")
-# und Entsorgungsmerkblatt 2027 (https://www.galgenen.ch/_docn/7386703/Entsorgungsmerkblatt_2027.pdf).
+# und Entsorgungsmerkblätter 2026 (https://z-a-m.ch/media/2026/11/galgenen-entsorgungsmerkblatt-2026.pdf, Seite des ZAM
+# https://z-a-m.ch/galgenen/) und 2027 (https://www.galgenen.ch/_docn/7386703/Entsorgungsmerkblatt_2027.pdf).
 #
 # Gebiete: galgenen (Galgenen und Siebnen-Galgenen), hinterberg (Hinterberg / Stöckli), vorderberg (Vorderberg).
 # Hauskehricht: Montag (Galgenen, Siebnen-Galgenen, Hinterberg / Stöckli)
@@ -17,8 +18,7 @@ status: done
 #
 # Grünabfuhr: Termine 2026 von der Website, Termine 2027 aus dem Merkblatt 2027
 # ("jeden Mittwoch vom 01. April bis zum 19. November 2027", d.h. 7.4. bis 17.11.).
-# Papier und Karton: gemeinsame Sammlung am Samstag, Termine 2027 aus dem Merkblatt 2027
-# (die Termine 2026 sind nicht mehr publiziert).
+# Papier und Karton: gemeinsame Sammlung am Samstag, Termine aus den Merkblättern 2026 und 2027.
 collections:
   waste:
     - area: galgenen
@@ -87,6 +87,11 @@ collections:
 
   paper:
     - schedule: &papiersammlung
+        - 2026-01-31
+        - 2026-04-11
+        - 2026-06-27
+        - 2026-09-05
+        - 2026-12-05
         - 2027-01-23
         - 2027-04-03
         - 2027-06-26
