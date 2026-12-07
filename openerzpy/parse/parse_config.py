@@ -53,8 +53,9 @@ def generate_events(config_path, verbose=False):
                 log.debug(f"Adding rule for {slot} (RuleAdder)")
                 adder.add_rule(slot)
 
-            excludes = config.get('exclude', [])
-            excludes.extend(collection.get('exclude') or [])
+            # build a new list, so the per-collection excludes do not end up
+            # in the config's top-level list and apply to later collections
+            excludes = list(config.get('exclude') or []) + list(collection.get('exclude') or [])
             excluder = RuleExcluder(ruleset, start_date, end_date)
             for slot in excludes:
                 log.debug(f"Adding rule for {slot} (RuleExcluder)")
