@@ -78,7 +78,8 @@
         showPast: false,
         listLimit: LIST_PAGE,
         month: startOfMonth(today()),
-        selectedDay: null
+        selectedDay: null,
+        pdfArea: ''            // optional second area in the PDF
     };
     var cache = {};
     var loadToken = 0;
@@ -156,8 +157,13 @@
         });
         $('area').addEventListener('change', function (e) {
             state.area = e.target.value;
+            state.pdfArea = '';
             writeSelection();
             loadEntries();
+        });
+        $('pdf-area').addEventListener('change', function (e) {
+            state.pdfArea = e.target.value;
+            renderSubscribe();
         });
         $('types-all').addEventListener('click', function () {
             state.types = null;
@@ -212,6 +218,7 @@
     // user picked a region (search, map, list, location): start with a fresh filter
     function chooseRegion(region) {
         state.area = '';
+        state.pdfArea = '';
         state.types = null;
         selectRegion(region, false);
     }
@@ -629,6 +636,7 @@
             encodeURIComponent(ics) + '&name=' + encodeURIComponent(name);
         $('dl-ics').href = ics;
         $('dl-json').href = calendarUrl('json');
+        renderPdfLinks(disabled);
         Array.prototype.forEach.call(document.querySelectorAll('.sub-btn, #copy-url'), function (el) {
             el.style.pointerEvents = disabled ? 'none' : '';
             el.style.opacity = disabled ? '.45' : '';
@@ -641,6 +649,31 @@
         $('subscribe-summary').textContent = parts.join(', ') + ' · ' + typeText +
             '. Wird automatisch aktualisiert, sobald neue Termine (z.B. fürs nächste Jahr) verfügbar sind.';
         renderApiExample();
+    }
+
+    // one PDF download per year with collection dates
+    function renderPdfLinks(disabled) {
+        var years = unique(state.entries.map(function (e) { return String(e.date).slice(0, 4); }))
+            .filter(function (y) { return /^\d{4}$/.test(y); })
+            .sort();
+        $('print').hidden = !years.length;
+        $('pdf-links').innerHTML = years.map(function (year) {
+            return '<a class="oe-btn oe-btn--small oe-btn--ghost" href="' + esc(pdfUrl(year)) + '"' +
+                (disabled ? ' aria-disabled="true" tabindex="-1"' : '') + ' download>' +
+                '<span aria-hidden="true">⤓</span> PDF ' + esc(year) + '</a>';
+        }).join('');
+        renderPdfArea();
+    }
+
+    // the PDF has room for a second area (e.g. the Ökibus tour in Dübendorf)
+    function renderPdfArea() {
+        var others = state.areas.filter(function (a) { return a !== state.area; });
+        $('pdf-area-field').hidden = !state.area || !others.length;
+        if (others.indexOf(state.pdfArea) < 0) { state.pdfArea = ''; }
+        $('pdf-area').innerHTML = '<option value="">– kein zweites Gebiet –</option>' + others.map(function (a) {
+            return '<option value="' + esc(a) + '"' + (a === state.pdfArea ? ' selected' : '') + '>' +
+                esc(areaLabel(a)) + '</option>';
+        }).join('');
     }
 
     function renderApiExample() {
@@ -666,6 +699,12 @@
         }
         params.set('lang', 'de');
         return api + '/api/calendar.' + format + '?' + params.toString();
+    }
+
+    function pdfUrl(year) {
+        var url = calendarUrl('pdf') + '&start=' + year + '-01-01&end=' + year + '-12-31';
+        if (state.pdfArea) { url += '&area=' + encodeURIComponent(state.pdfArea); }
+        return url;
     }
 
     function calendarName() {

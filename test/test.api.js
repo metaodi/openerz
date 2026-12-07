@@ -775,6 +775,18 @@ describe('make sure the server is running (test.api)', function() {
         });
     });
 
+    describe('/api/calendar.json with multiple areas', function() {
+        it('should return the entries of all given areas', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.json?region=duebendorf&area=2&area=oekibus-dienstag&start=2024-01-01&end=2024-12-31&limit=5000'
+            });
+            response.statusCode.should.equal(200);
+            var areas = Array.from(new Set(response.result.result.map(function(e) { return e.area; }))).sort();
+            areas.should.deepEqual(['2', 'oekibus-dienstag']);
+        });
+    });
+
     describe('/api/calendar.json for Wangen-Brüttisellen', function() {
         it('should return a correct entry for wangen-bruttisellen', async function() {
             var response = await server.inject({
@@ -855,6 +867,68 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/calendar.ics?types=paper&types=cardboard&zip=8038&lang=de&start=2023-01-01&end=2023-01-20&sort=date'
             });
             response.payload.should.deepEqual(expectedResult);
+        });
+    });
+
+    describe('/api/calendar.pdf is working', function() {
+        var countPages = function(payload) {
+            return (payload.toString('latin1').match(/\/Type \/Page\b/g) || []).length;
+        };
+
+        it('should return a PDF with two pages per year', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.pdf?region=zurich&zip=8038&lang=de&start=2023-01-01&end=2023-12-31'
+            });
+            response.statusCode.should.equal(200);
+            response.headers['content-type'].should.equal('application/pdf');
+            response.headers['content-disposition'].should.equal('attachment; filename="openerz-zurich-8038.pdf"');
+            response.rawPayload.slice(0, 5).toString().should.equal('%PDF-');
+            countPages(response.rawPayload).should.equal(2);
+        });
+
+        it('should be returned for the Accept header application/pdf', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar?region=zurich&zip=8038&types=paper',
+                headers: { accept: 'application/pdf' }
+            });
+            response.statusCode.should.equal(200);
+            response.headers['content-type'].should.equal('application/pdf');
+        });
+
+        it('should return a calendar for the year of start/end even without entries', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.pdf?region=basel&start=2030-01-01&end=2030-12-31'
+            });
+            response.statusCode.should.equal(200);
+            countPages(response.rawPayload).should.equal(2);
+        });
+
+        it('should support two areas', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.pdf?region=duebendorf&area=2&area=oekibus-dienstag&start=2024-01-01&end=2024-12-31'
+            });
+            response.statusCode.should.equal(200);
+            response.headers['content-disposition'].should.equal('attachment; filename="openerz-duebendorf-2-oekibus-dienstag.pdf"');
+            countPages(response.rawPayload).should.equal(2);
+        });
+
+        it('should not support more than two areas', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.pdf?region=duebendorf&area=1&area=2&area=3'
+            });
+            response.statusCode.should.equal(400);
+            response.result.message.should.match(/at most 2 areas/);
+        });
+
+        it('should require the region parameter', async function() {
+            var response = await server.inject({ method: 'GET', url: '/api/calendar.pdf' });
+            response.statusCode.should.equal(400);
+            response.result.message.should.match(/region/);
         });
     });
 });

@@ -1,6 +1,6 @@
 ---
 title: "Das OpenERZ-API"
-subtitle: "Alle Abfuhrtermine als JSON oder ICS – frei verwendbar für Apps, Bots und Webseiten."
+subtitle: "Alle Abfuhrtermine als JSON, ICS oder PDF – frei verwendbar für Apps, Bots und Webseiten."
 toc: true
 toc-title: "Inhalt"
 ---
@@ -45,24 +45,25 @@ https://openerz.metaodi.ch/api/calendar.json?region=horgen&area=b&types=paper&ty
 |----------|--------------|
 | `/api/calendar.ics` | Termine als iCal-Kalender zum Abonnieren |
 | `/api/calendar.json` | Termine als JSON, z.B. für Apps und Webseiten |
+| `/api/calendar.pdf` | Jahreskalender zum Ausdrucken (A4 quer, mit Symbolen), benötigt `region` |
 | `/api/parameter/regions` | Alle verfügbaren Gemeinden |
 | `/api/parameter/areas?region=…` | Gebiete einer Gemeinde |
 | `/api/parameter/types?region=…` | Abfallarten einer Gemeinde |
 | `/api/stations.json` | Sammelstellen (Glas, Metall, Öl, Textilien) |
 
-Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewählt werden (`application/json` oder `text/calendar`).
+Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewählt werden (`application/json`, `text/calendar` oder `application/pdf`).
 
 ## Parameter
 
 | Parameter | Beschreibung |
 |-----------|--------------|
 | `region` | Gemeinde, z.B. `horgen` (siehe `/api/parameter/regions`) |
-| `area` | Gebiet / Zone / PLZ, z.B. `b` oder `8004`. Termine für die ganze Gemeinde (z.B. Häckseldienst) werden immer mitgeliefert. |
+| `area` | Gebiet / Zone / PLZ, z.B. `b` oder `8004`, mehrfach möglich: `area=2&area=oekibus-dienstag`. Termine für die ganze Gemeinde (z.B. Häckseldienst) werden immer mitgeliefert. |
 | `types` | Abfallart, mehrfach möglich: `types=paper&types=cardboard` |
 | `start`, `end` | Zeitraum, z.B. `start=2027-01-01` |
 | `lang` | Sprache der Kalendereinträge: `de` oder `en` |
 | `sort` | Sortierung, z.B. `date` oder `date:desc` |
-| `limit`, `offset` | Paginierung. Standard für `limit`: 500 bei JSON, 10'000 bei ICS |
+| `limit`, `offset` | Paginierung. Standard für `limit`: 500 bei JSON, 10'000 bei ICS und PDF |
 
 ### Abfallarten
 
@@ -94,6 +95,24 @@ https://openerz.metaodi.ch/api/calendar.ics?region=horgen&area=b&types=cardboard
 ```
 
 Diese URL kann direkt in jeder Kalender-App abonniert werden. Wenn die Daten im API aktualisiert werden, erscheinen die neuen Einträge automatisch im abonnierten Kalender.
+
+### Kalender ausdrucken (PDF)
+
+Thalwil, Zone A, Jahr 2027, auf Deutsch:
+
+```bash
+https://openerz.metaodi.ch/api/calendar.pdf?region=thalwil&area=a&start=2027-01-01&end=2027-12-31&lang=de
+```
+
+Das PDF enthält pro Jahr zwei A4-Seiten (Januar–Juni und Juli–Dezember). Jede Abfallart wird mit einem eigenen Symbol dargestellt, Wochenenden und Feiertage sind farbig hinterlegt. Ohne `start`/`end` enthält das PDF alle Jahre, für die Termine vorhanden sind.
+
+Das PDF kann auch zwei Gebiete enthalten, die Symbole erscheinen dann in zwei Spalten nebeneinander – z.B. Dübendorf, Kehrichtkreis 2 und die Ökibus-Tour am Dienstag:
+
+```bash
+https://openerz.metaodi.ch/api/calendar.pdf?region=duebendorf&area=2&area=oekibus-dienstag&start=2027-01-01&end=2027-12-31&lang=de
+```
+
+Mehr als zwei Gebiete haben im PDF keinen Platz (Fehler 400).
 
 ### Termine als JSON
 

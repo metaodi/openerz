@@ -19,6 +19,12 @@ Get all **cardboard** and **paper** collection date as **iCal** calendar (.ics) 
 https://openerz.metaodi.ch/api/calendar.ics?zip=8800&area=b&types=cardboard&types=paper&sort=date&offset=0&limit=0&lang=de
 ```
 
+Get a printable **PDF** calendar (A4 landscape, one symbol per waste type) for **Thalwil area A** for **2027**:
+
+```
+https://openerz.metaodi.ch/api/calendar.pdf?region=thalwil&area=a&start=2027-01-01&end=2027-12-31&lang=de
+```
+
 Get all waste collections for **bulky goods** and **incombustibles** in **Basel (area F)** as **JSON** sorted by ascending **date**:
 
 ```
