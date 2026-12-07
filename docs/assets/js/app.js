@@ -437,7 +437,7 @@
         var info = REGIONS[state.region] && REGIONS[state.region].areas;
         $('area-hint').textContent = (info ? 'Aufteilung: ' + info + '. ' : '') + (allAreas() ?
             'Angezeigt werden die Termine aller ' + (zipAreas() ? 'Postleitzahlen' : 'Gebiete') + '. Wähle ' + areaNoun() +
-            ', um nur deine Termine zu sehen und sie zu abonnieren.' : '');
+            ', um nur deine Termine zu sehen.' : '');
     }
 
     function renderTypes() {
@@ -632,8 +632,7 @@
         var ics = calendarUrl('ics');
         var webcal = ics.replace(/^https?:/, 'webcal:');
         var name = calendarName();
-        var needsArea = allAreas();
-        var disabled = !!(state.types && state.types.size === 0) || needsArea;
+        var disabled = !!(state.types && state.types.size === 0);
 
         $('sub-url').value = disabled ? '' : ics;
         $('sub-apple').href = webcal;
@@ -652,13 +651,12 @@
 
         var parts = [regionName(state.region)];
         if (state.area) { parts.push(areaLabel(state.area)); }
+        if (allAreas()) { parts.push(zipAreas() ? 'alle Postleitzahlen' : 'alle Gebiete'); }
         var typeText = !state.types ? 'alle Abfallarten' :
             (state.types.size ? sortTypes(Array.from(state.types)).map(typeName).join(', ') : 'keine Abfallart gewählt');
-        $('subscribe-summary').textContent = needsArea ?
-            'Wähle oben ' + areaNoun() + ', damit dein Kalender nur deine Termine enthält.' +
-            (zipAreas() ? '' : ' Welches Gebiet deines ist, steht im Abfallkalender deiner Gemeinde.') :
-            parts.join(', ') + ' · ' + typeText +
-            '. Wird automatisch aktualisiert, sobald neue Termine (z.B. fürs nächste Jahr) verfügbar sind.';
+        $('subscribe-summary').textContent = parts.join(', ') + ' · ' + typeText +
+            '. Wird automatisch aktualisiert, sobald neue Termine (z.B. fürs nächste Jahr) verfügbar sind.' +
+            (allAreas() ? ' Tipp: Wähle oben ' + areaNoun() + ', damit dein Kalender nur deine Termine enthält.' : '');
         renderApiExample();
     }
 
@@ -668,6 +666,12 @@
             .filter(function (y) { return /^\d{4}$/.test(y); })
             .sort();
         $('print').hidden = !years.length;
+        if (allAreas()) {
+            // the PDF has room for at most two areas and does not mark the area of a collection
+            $('pdf-links').innerHTML = '<small class="muted">Für das PDF wähle oben ' + areaNoun() + '.</small>';
+            $('pdf-area-field').hidden = true;
+            return;
+        }
         $('pdf-links').innerHTML = years.map(function (year) {
             return '<a class="oe-btn oe-btn--small oe-btn--ghost" href="' + esc(pdfUrl(year)) + '"' +
                 (disabled ? ' aria-disabled="true" tabindex="-1"' : '') + ' download>' +
@@ -688,7 +692,7 @@
     }
 
     function renderApiExample() {
-        if (!$('api-example') || !state.region || (state.areas.length && !state.area)) { return; }
+        if (!$('api-example') || !state.region) { return; }
         $('api-example').textContent = calendarUrl('json');
         $('api-example-note').textContent = 'Passend zu deiner Auswahl oben.';
     }
