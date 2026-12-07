@@ -1,0 +1,72 @@
+/*global describe it*/
+'use strict';
+
+var should = require('should'),
+    holidays = require('../lib/holidays'),
+    pdf = require('../lib/pdf'),
+    icons = require('../lib/pdf_icons');
+
+describe('PDF calendar (test.pdf)', function() {
+    describe('holidays', function() {
+        it('should calculate Easter Sunday', function() {
+            holidays.easter(2026).format('YYYY-MM-DD').should.equal('2026-04-05');
+            holidays.easter(2027).format('YYYY-MM-DD').should.equal('2027-03-28');
+            holidays.easter(2028).format('YYYY-MM-DD').should.equal('2028-04-16');
+        });
+
+        it('should return the holidays of the Canton of Zurich by default', function() {
+            var result = holidays.holidays(2027, 'thalwil', 'de');
+            result['2027-01-02'].should.equal('Berchtoldstag');
+            result['2027-03-26'].should.equal('Karfreitag');
+            result['2027-05-06'].should.equal('Auffahrt');
+            result['2027-05-17'].should.equal('Pfingstmontag');
+            result['2027-08-01'].should.equal('Nationalfeiertag');
+            should(result['2027-11-01']).be.undefined();
+        });
+
+        it('should use the holidays of the canton of the region', function() {
+            var result = holidays.holidays(2027, 'stgallen', 'en');
+            result['2027-11-01'].should.equal('All Saints\' Day');
+            should(result['2027-05-01']).be.undefined();
+        });
+    });
+
+    describe('years', function() {
+        it('should cover all years with entries', function() {
+            var docs = [{ col_date: '2026-12-30' }, { col_date: '2028-01-04' }];
+            pdf.years(docs, {}).should.deepEqual([2026, 2027, 2028]);
+        });
+
+        it('should use start/end if there are no entries', function() {
+            pdf.years([], { start: '2030-01-01', end: '2030-06-30' }).should.deepEqual([2030]);
+        });
+    });
+
+    describe('file name', function() {
+        it('should contain region and area', function() {
+            pdf.fileName({ region: 'thalwil', area: 'A' }).should.equal('openerz-thalwil-a.pdf');
+            pdf.fileName({ region: 'basel' }).should.equal('openerz-basel.pdf');
+        });
+    });
+
+    describe('icons', function() {
+        it('should provide an icon for every waste type', function() {
+            var wasteTypes = Object.keys(require('../lib/config').wastetypes());
+            wasteTypes.forEach(function(type) {
+                icons.TYPE_ORDER.should.containEql(type);
+            });
+        });
+    });
+
+    describe('convertToPdf', function() {
+        it('should render a PDF', async function() {
+            var docs = [
+                { col_date: '2027-01-04', waste_type: 'waste' },
+                { col_date: '2027-01-04', waste_type: 'paper', station: 'Bahnhof' },
+                { col_date: '2027-07-01', waste_type: 'unknown_type' }
+            ];
+            var buffer = await pdf.convertToPdf(docs, { region: 'thalwil', area: 'a', lang: 'de' });
+            buffer.slice(0, 5).toString().should.equal('%PDF-');
+        });
+    });
+});

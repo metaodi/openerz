@@ -857,4 +857,47 @@ describe('make sure the server is running (test.api)', function() {
             response.payload.should.deepEqual(expectedResult);
         });
     });
+
+    describe('/api/calendar.pdf is working', function() {
+        var countPages = function(payload) {
+            return (payload.toString('latin1').match(/\/Type \/Page\b/g) || []).length;
+        };
+
+        it('should return a PDF with two pages per year', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.pdf?region=zurich&zip=8038&lang=de&start=2023-01-01&end=2023-12-31'
+            });
+            response.statusCode.should.equal(200);
+            response.headers['content-type'].should.equal('application/pdf');
+            response.headers['content-disposition'].should.equal('attachment; filename="openerz-zurich-8038.pdf"');
+            response.rawPayload.slice(0, 5).toString().should.equal('%PDF-');
+            countPages(response.rawPayload).should.equal(2);
+        });
+
+        it('should be returned for the Accept header application/pdf', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar?region=zurich&zip=8038&types=paper',
+                headers: { accept: 'application/pdf' }
+            });
+            response.statusCode.should.equal(200);
+            response.headers['content-type'].should.equal('application/pdf');
+        });
+
+        it('should return a calendar for the year of start/end even without entries', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.pdf?region=basel&start=2030-01-01&end=2030-12-31'
+            });
+            response.statusCode.should.equal(200);
+            countPages(response.rawPayload).should.equal(2);
+        });
+
+        it('should require the region parameter', async function() {
+            var response = await server.inject({ method: 'GET', url: '/api/calendar.pdf' });
+            response.statusCode.should.equal(400);
+            response.result.message.should.match(/region/);
+        });
+    });
 });

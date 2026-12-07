@@ -129,6 +129,15 @@ listing:
               <a href="#" id="dl-ics">.ics herunterladen</a> (einmaliger Import, ohne Updates) ·
               <a href="#" id="dl-json" target="_blank" rel="noopener">als JSON</a>
             </p>
+
+            <div class="print" id="print" hidden>
+              <span class="sub-btn__icon sub-btn__icon--pdf" aria-hidden="true">PDF</span>
+              <div class="print__text">
+                <strong>Zum Ausdrucken</strong>
+                <small>Jahreskalender als PDF (A4 quer) mit einem Symbol pro Abfallart – passend zu deiner Auswahl.</small>
+              </div>
+              <div class="print__links" id="pdf-links"></div>
+            </div>
           </div>
           <div class="oe-card">
             <div class="toolbar">
@@ -282,13 +291,18 @@ Das steht im Abfallkalender oder auf der Webseite deiner Gemeinde. In Zürich en
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Kann ich den Kalender ausdrucken?
+Ja. Unter «Diesen Kalender abonnieren» gibt es für jedes Jahr ein PDF (A4 quer, zwei Seiten pro Jahr) mit deiner Auswahl an Gemeinde, Gebiet und Abfallarten. Jede Abfallart hat ein eigenes Symbol, Sonn- und Feiertage sind grau hinterlegt.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
 ## Kostet das etwas?
 Nein. OpenERZ ist ein Freizeitprojekt, Open Source (MIT-Lizenz) und ohne Tracking.
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
 ## Ich möchte die Daten in meiner eigenen App verwenden.
-Gerne! Alle Daten sind frei über das [API](api.qmd) verfügbar – als JSON oder ICS.
+Gerne! Alle Daten sind frei über das [API](api.qmd) verfügbar – als JSON, ICS oder PDF.
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}

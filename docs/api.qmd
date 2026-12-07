@@ -1,6 +1,6 @@
 ---
 title: "Das OpenERZ-API"
-subtitle: "Alle Abfuhrtermine als JSON oder ICS – frei verwendbar für Apps, Bots und Webseiten."
+subtitle: "Alle Abfuhrtermine als JSON, ICS oder PDF – frei verwendbar für Apps, Bots und Webseiten."
 toc: true
 toc-title: "Inhalt"
 ---
@@ -45,12 +45,13 @@ https://openerz.metaodi.ch/api/calendar.json?region=horgen&area=b&types=paper&ty
 |----------|--------------|
 | `/api/calendar.ics` | Termine als iCal-Kalender zum Abonnieren |
 | `/api/calendar.json` | Termine als JSON, z.B. für Apps und Webseiten |
+| `/api/calendar.pdf` | Jahreskalender zum Ausdrucken (A4 quer, mit Symbolen), benötigt `region` |
 | `/api/parameter/regions` | Alle verfügbaren Gemeinden |
 | `/api/parameter/areas?region=…` | Gebiete einer Gemeinde |
 | `/api/parameter/types?region=…` | Abfallarten einer Gemeinde |
 | `/api/stations.json` | Sammelstellen (Glas, Metall, Öl, Textilien) |
 
-Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewählt werden (`application/json` oder `text/calendar`).
+Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewählt werden (`application/json`, `text/calendar` oder `application/pdf`).
 
 ## Parameter
 
@@ -62,7 +63,7 @@ Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewäh
 | `start`, `end` | Zeitraum, z.B. `start=2027-01-01` |
 | `lang` | Sprache der Kalendereinträge: `de` oder `en` |
 | `sort` | Sortierung, z.B. `date` oder `date:desc` |
-| `limit`, `offset` | Paginierung. Standard für `limit`: 500 bei JSON, 10'000 bei ICS |
+| `limit`, `offset` | Paginierung. Standard für `limit`: 500 bei JSON, 10'000 bei ICS und PDF |
 
 ### Abfallarten
 
@@ -94,6 +95,16 @@ https://openerz.metaodi.ch/api/calendar.ics?region=horgen&area=b&types=cardboard
 ```
 
 Diese URL kann direkt in jeder Kalender-App abonniert werden. Wenn die Daten im API aktualisiert werden, erscheinen die neuen Einträge automatisch im abonnierten Kalender.
+
+### Kalender ausdrucken (PDF)
+
+Thalwil, Zone A, Jahr 2027, auf Deutsch:
+
+```bash
+https://openerz.metaodi.ch/api/calendar.pdf?region=thalwil&area=a&start=2027-01-01&end=2027-12-31&lang=de
+```
+
+Das PDF enthält pro Jahr zwei A4-Seiten (Januar–Juni und Juli–Dezember). Jede Abfallart wird mit einem eigenen Symbol dargestellt, Sonn- und Feiertage sind grau hinterlegt. Ohne `start`/`end` enthält das PDF alle Jahre, für die Termine vorhanden sind.
 
 ### Termine als JSON
 
