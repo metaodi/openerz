@@ -14,6 +14,7 @@ Diese Datei wird nicht mitgerendert.
 | `news/` | News-Beiträge, ein `.qmd` pro Beitrag |
 | `assets/js/app.js` | Termin-App (Filter, Liste, Kalender, Abo-Links), lädt die Daten aus dem API |
 | `assets/css/app.css` | Stil der Termin-App und der Startseite |
+| `assets/karte/` | Karten (Schweiz, je Kanton) und Suchindex aller Gemeinden, erzeugt mit `research/build_karte.py` |
 | `assets/theme.scss`, `assets/theme-dark.scss` | Farben des Quarto-Themes (hell/dunkel) |
 
 ## News-Beitrag schreiben
@@ -27,6 +28,18 @@ Diese Datei wird nicht mitgerendert.
 
 Die Liste der Gemeinden kommt aus dem API. Für den schönen Namen und die Beschreibung der Gebiete
 den Eintrag in `REGIONS` in `assets/js/app.js` ergänzen.
+
+Auf der Karte und in der Suche erscheint eine neue Gemeinde automatisch als verfügbar, sobald das API sie
+liefert und ihr Regionsname dem Gemeindenamen entspricht (z.B. `staefa` für Stäfa). Weicht der Name ab
+(z.B. `stgallen`), in `research/build_karte.py` bzw. `research/build_gemeinden.py` die BFS-Nummer
+eintragen und die Karten neu erzeugen:
+
+```bash
+uv run --with shapely --with requests --with pyyaml research/build_karte.py
+```
+
+Neu erzeugen ist sonst nur nötig, wenn sich Gemeindegrenzen ändern (Fusionen). Die Karte wird
+selbst gehostet und braucht keinen externen Kartendienst; die Standortbestimmung läuft komplett im Browser.
 
 ## Lokal ansehen
 

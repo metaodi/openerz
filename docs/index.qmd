@@ -51,12 +51,17 @@ listing:
       <!-- Filters -->
       <form class="oe-card filters" id="filters" onsubmit="return false" aria-label="Filter">
         <div class="field">
-          <label for="region">Gemeinde</label>
-          <div class="select">
-            <select id="region" name="region">
-              <option value="">Gemeinde wählen …</option>
-            </select>
+          <label for="region-input" id="region-label">Gemeinde</label>
+          <div class="combo" id="region-combo">
+            <input id="region-input" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false"
+                   aria-controls="region-list" autocomplete="off" spellcheck="false"
+                   placeholder="Name oder PLZ eingeben …">
+            <button type="button" class="combo__toggle" id="region-toggle" tabindex="-1" aria-label="Alle Gemeinden anzeigen"></button>
+            <ul class="combo__list" id="region-list" role="listbox" aria-labelledby="region-label" hidden></ul>
           </div>
+          <input type="hidden" id="region" name="region">
+          <p class="hint" id="region-hint" hidden></p>
+          <button type="button" class="link-btn locate-btn" data-locate>Meinen Standort verwenden</button>
         </div>
 
         <div class="field" id="area-field" hidden>
@@ -191,6 +196,19 @@ listing:
 
 ::: {#news-latest}
 :::
+
+```{=html}
+<script>
+  // Quarto schreibt bei wenigen Beiträgen keine Seitennavigation ins HTML, das Listing-Skript
+  // (list.js) erwartet aber eine – ohne sie gibt es einen JS-Fehler. Läuft vor DOMContentLoaded.
+  (function () {
+    var el = document.getElementById('listing-news-latest');
+    if (el && !el.querySelector('.pagination')) {
+      el.insertAdjacentHTML('beforeend', '<nav class="listing-pagination" hidden><ul class="pagination"></ul></nav>');
+    }
+  }());
+</script>
+```
 ::::
 :::::
 
@@ -243,8 +261,26 @@ Manuell: *Ablage → Neues Kalenderabonnement* → URL einfügen. [Hilfe von App
   <div class="oe-container">
     <div class="oe-section__head">
       <h2 id="gemeinden-title">Verfügbare Gemeinden</h2>
-      <p class="muted">Klicke auf eine Gemeinde, um ihre Termine anzuzeigen. Grössere Gemeinden sind in mehrere Gebiete aufgeteilt.</p>
+      <p class="muted">Wähle auf der Karte zuerst den Kanton, dann deine Gemeinde. Farbig markierte Gemeinden haben Daten – ein Klick zeigt ihre Termine.</p>
     </div>
+    <div class="oe-card karte" id="karte">
+      <div class="karte__bar">
+        <button type="button" class="oe-btn oe-btn--ghost oe-btn--small karte__back" id="karte-back" hidden>← Schweiz</button>
+        <h3 class="karte__title" id="karte-title">Schweiz</h3>
+        <button type="button" class="oe-btn oe-btn--ghost oe-btn--small" data-locate data-locate-scroll>Meinen Standort verwenden</button>
+      </div>
+      <div class="karte__map" id="karte-map" aria-describedby="karte-info">
+        <p class="muted karte__loading">Karte wird geladen …</p>
+        <div class="karte__tip" id="karte-tip" hidden></div>
+      </div>
+      <p class="karte__info" id="karte-info" aria-live="polite">Kantone mit Daten sind farbig markiert. Klicke auf einen Kanton, um seine Gemeinden zu sehen.</p>
+      <div class="karte__foot">
+        <span class="karte__legend"><i class="karte__swatch karte__swatch--ok"></i> Daten verfügbar</span>
+        <span class="karte__legend"><i class="karte__swatch"></i> noch keine Daten</span>
+        <span class="karte__source">Grenzen: swissBOUNDARIES3D © swisstopo</span>
+      </div>
+    </div>
+    <h3 class="region-grid__title">Alle Gemeinden mit Daten</h3>
     <ul class="region-grid" id="region-grid"></ul>
     <p class="muted small">Deine Gemeinde fehlt? <a href="https://github.com/metaodi/openerz/issues/new" rel="noopener">Erstelle ein Issue auf GitHub</a> – idealerweise mit einem Link zum offiziellen Abfallkalender.</p>
   </div>

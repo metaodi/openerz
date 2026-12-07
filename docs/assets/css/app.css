@@ -411,6 +411,66 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 .region-grid strong { font-size: .98rem; }
 .region-grid span { font-size: .82rem; color: var(--muted); }
 
+/* Municipality search (combobox) */
+.combo { position: relative; }
+.combo input[type="text"] { padding-right: 2.5rem; }
+.combo__toggle {
+  position: absolute; right: 0; top: 0; bottom: 0; width: 2.5rem; border: 0; background: none; cursor: pointer;
+}
+.combo__toggle::after {
+  content: ""; position: absolute; right: 1rem; top: 50%; width: 8px; height: 8px;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
+  transform: translateY(-70%) rotate(45deg);
+}
+.combo__list {
+  position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: .3rem;
+  list-style: none; max-height: 18rem; overflow-y: auto;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); box-shadow: var(--shadow-lg);
+}
+.combo__option {
+  display: flex; justify-content: space-between; align-items: baseline; gap: .75rem;
+  padding: .5rem .65rem; border-radius: 8px; cursor: pointer;
+}
+.combo__option small { color: var(--muted); font-size: .78rem; white-space: nowrap; }
+.combo__option:hover, .combo__option--active { background: var(--primary-soft); }
+.combo__option[aria-selected="true"] { font-weight: 600; }
+.combo__option--na span { color: var(--muted); }
+.combo__empty { padding: .5rem .65rem; color: var(--muted); }
+.locate-btn { justify-self: start; padding-left: 0; }
+.locate-btn::before { content: "◎ "; }
+
+/* Map */
+.karte { margin-bottom: 1.5rem; padding: 1rem; display: grid; gap: .75rem; }
+.karte__bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
+.karte__title { margin: 0; font-size: 1.1rem; flex: 1; }
+.karte__map { position: relative; }
+.karte__svg { display: block; width: 100%; height: auto; max-height: 34rem; }
+.karte__svg path {
+  fill: var(--surface-2); stroke: var(--surface); stroke-width: 1; vector-effect: non-scaling-stroke;
+  fill-rule: evenodd; stroke-linejoin: round; cursor: pointer; transition: fill .15s;
+  outline: none;
+}
+.karte__svg .karte__kanton { fill: color-mix(in srgb, var(--muted) 18%, var(--surface)); stroke-width: 1.5; }
+.karte__svg .karte__gemeinde { fill: color-mix(in srgb, var(--muted) 14%, var(--surface)); }
+.karte__svg .is-ok { fill: color-mix(in srgb, var(--primary) 70%, var(--surface)); }
+.karte__svg path:hover, .karte__svg path:focus-visible { fill: color-mix(in srgb, var(--muted) 35%, var(--surface)); }
+.karte__svg .is-ok:hover, .karte__svg .is-ok:focus-visible { fill: var(--primary-strong); }
+.karte__svg .is-selected { stroke: var(--text); stroke-width: 2.5; }
+.karte__badge { cursor: pointer; }
+.karte__badge circle { fill: var(--primary-strong); stroke: var(--surface); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.karte__badge text { font-size: 12px; font-weight: 700; fill: var(--on-primary); text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.karte__tip {
+  position: absolute; transform: translate(-50%, calc(-100% - 12px)); pointer-events: none; z-index: 5;
+  background: var(--text); color: var(--surface); padding: .3rem .6rem; border-radius: 6px; font-size: .85rem; white-space: nowrap;
+}
+.karte__info { margin: 0; min-height: 1.5em; }
+.karte__foot { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; align-items: center; font-size: .85rem; color: var(--muted); }
+.karte__legend { display: inline-flex; align-items: center; gap: .4rem; }
+.karte__swatch { display: inline-block; width: 14px; height: 14px; border-radius: 4px; background: color-mix(in srgb, var(--muted) 18%, var(--surface)); border: 1px solid var(--border); }
+.karte__swatch--ok { background: color-mix(in srgb, var(--primary) 70%, var(--surface)); }
+.karte__source { margin-left: auto; }
+.region-grid__title { font-size: 1.1rem; margin: 0 0 .75rem; }
+
 /* API */
 .api-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
 .endpoints { margin: 0; display: grid; gap: .6rem; }

@@ -149,11 +149,11 @@
     }
 
     function bindEvents() {
-        $('region').addEventListener('change', function (e) {
-            state.area = '';
-            state.pdfArea = '';
-            state.types = null;
-            selectRegion(e.target.value, false);
+        bindCombo();
+        bindMap();
+        Array.prototype.forEach.call(document.querySelectorAll('[data-locate]'), function (btn) {
+            if (!navigator.geolocation) { btn.hidden = true; return; }
+            btn.addEventListener('click', function () { locate(btn); });
         });
         $('area').addEventListener('change', function (e) {
             state.area = e.target.value;
@@ -215,9 +215,19 @@
             });
     }
 
+    // user picked a region (search, map, list, location): start with a fresh filter
+    function chooseRegion(region) {
+        state.area = '';
+        state.pdfArea = '';
+        state.types = null;
+        selectRegion(region, false);
+    }
+
     function selectRegion(region, keepSelection) {
         state.region = region;
         $('region').value = region;
+        syncCombo();
+        highlightMap();
         if (!keepSelection) {
             state.area = '';
         }
@@ -376,13 +386,8 @@
     }
 
     function renderRegions() {
-        var select = $('region');
-        var options = '<option value="">Gemeinde wählen …</option>';
-        state.regions.forEach(function (r) {
-            options += '<option value="' + esc(r) + '">' + esc(regionName(r)) + '</option>';
-        });
-        select.innerHTML = options;
-        select.value = state.region;
+        syncCombo();
+        renderMap();
 
         var grid = $('region-grid');
         grid.innerHTML = '';
@@ -393,9 +398,7 @@
             btn.innerHTML = '<strong>' + esc(regionName(r)) + '</strong><span>' +
                 esc((REGIONS[r] && REGIONS[r].areas) ? 'Gebiete: ' + REGIONS[r].areas : 'ganze Gemeinde') + '</span>';
             btn.addEventListener('click', function () {
-                state.area = '';
-                state.types = null;
-                selectRegion(r, false);
+                chooseRegion(r);
                 $('termine').scrollIntoView();
             });
             li.appendChild(btn);
@@ -732,6 +735,512 @@
         el.classList.add('oe-toast--show');
         clearTimeout(toastTimer);
         toastTimer = setTimeout(function () { el.classList.remove('oe-toast--show'); }, 2200);
+    }
+
+    /* ---------------- Municipality search (combobox) ---------------- */
+
+    var KARTE = 'assets/karte/';
+    var ISSUE_URL = 'https://github.com/metaodi/openerz/issues/new';
+    var combo = { items: [], active: -1, open: false };
+    var searchIndex = null;      // [[name, kanton, region, plz], …] of all Swiss municipalities
+    var searchIndexPromise = null;
+    var json = {};
+
+    function loadJSON(file) {
+        if (!json[file]) {
+            json[file] = fetch(KARTE + file).then(function (res) {
+                if (!res.ok) { throw new Error('HTTP ' + res.status); }
+                return res.json();
+            });
+            json[file].catch(function () { delete json[file]; });
+        }
+        return json[file];
+    }
+
+    function loadSearchIndex() {
+        if (!searchIndexPromise) {
+            searchIndexPromise = loadJSON('suche.json').then(function (rows) {
+                searchIndex = rows;
+                return rows;
+            }, function () {
+                searchIndexPromise = null;
+                return [];
+            });
+        }
+        return searchIndexPromise;
+    }
+
+    function municipalityOf(region) {
+        if (!searchIndex) { return null; }
+        for (var i = 0; i < searchIndex.length; i++) {
+            if (searchIndex[i][2] === region) { return searchIndex[i]; }
+        }
+        return null;
+    }
+
+    function isAvailable(region) { return state.regions.indexOf(region) >= 0; }
+
+    // lower case, without accents/umlauts and punctuation: «St. Gallen» → «st gallen», «Stäfa» → «stafa»
+    function norm(text) {
+        return String(text).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+            .replace(/[^a-z0-9]+/g, ' ').trim();
+    }
+
+    function matchScore(query, name, plz) {
+        if (/^\d+$/.test(query)) {
+            return plz && (' ' + plz).indexOf(' ' + query) >= 0 ? 0 : -1;
+        }
+        // «Zürich» is found with «zur…» and «zuer…»
+        var umlauts = String(name).replace(/[äöü]/gi, function (c) { return c + 'e'; });
+        var a = nameScore(query, norm(name));
+        var b = nameScore(query, norm(umlauts));
+        return a < 0 ? b : (b < 0 ? a : Math.min(a, b));
+    }
+
+    function nameScore(query, n) {
+        if (n.indexOf(query) === 0) { return 0; }
+        if ((' ' + n).indexOf(' ' + query) >= 0) { return 1; }
+        if (query.length < 2) { return -1; }
+        if (n.replace(/ /g, '').indexOf(query.replace(/ /g, '')) >= 0) { return 2; }
+        return -1;
+    }
+
+    function searchItems(text) {
+        var query = norm(text);
+        var items = [];
+        var seen = {};
+        state.regions.forEach(function (r) {
+            var m = municipalityOf(r);
+            var score = query ? matchScore(query, regionName(r), m && m[3]) : 0;
+            if (score < 0 && m && query) { score = matchScore(query, m[0], m[3]); }
+            if (score < 0) { return; }
+            seen[r] = true;
+            // municipalities with data always come first
+            items.push({ region: r, name: regionName(r), kt: m ? m[1] : '', available: true, score: score });
+        });
+        if (query && searchIndex) {
+            var others = [];
+            searchIndex.forEach(function (row) {
+                if (seen[row[2]]) { return; }
+                var score = matchScore(query, row[0], row[3]);
+                if (score >= 0) {
+                    others.push({ region: row[2], name: row[0], kt: row[1], available: false, score: score + 10 });
+                }
+            });
+            others.sort(byScore);
+            items = items.concat(others.slice(0, 8));
+        }
+        return items.sort(byScore);
+    }
+
+    function byScore(a, b) {
+        return a.score - b.score || a.name.localeCompare(b.name, 'de');
+    }
+
+    function bindCombo() {
+        var input = $('region-input');
+        input.addEventListener('focus', function () { loadSearchIndex(); });
+        input.addEventListener('click', function () { openCombo(true); });
+        input.addEventListener('input', function () {
+            $('region-hint').hidden = true;
+            openCombo(false);
+            loadSearchIndex().then(function () { if (combo.open) { openCombo(false); } });
+        });
+        input.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                e.preventDefault();
+                if (!combo.open) { openCombo(true); return; }
+                moveActive(e.key === 'ArrowDown' ? 1 : -1);
+            } else if (e.key === 'Enter') {
+                e.preventDefault();
+                if (combo.open && combo.items.length) {
+                    pickItem(combo.items[combo.active >= 0 ? combo.active : 0]);
+                } else if (!searchIndex && input.value) {
+                    // typed faster than the search index loaded
+                    loadSearchIndex().then(function () {
+                        openCombo(false);
+                        if (combo.items.length) { pickItem(combo.items[0]); }
+                    });
+                }
+            } else if (e.key === 'Escape') {
+                if (combo.open) { e.preventDefault(); }
+                closeCombo();
+                syncCombo(true);
+            }
+        });
+        input.addEventListener('blur', function () {
+            setTimeout(function () {
+                if (document.activeElement !== input) { closeCombo(); syncCombo(); }
+            }, 150);
+        });
+        $('region-toggle').addEventListener('click', function () {
+            if (combo.open) { closeCombo(); return; }
+            input.focus();
+            openCombo(true);
+        });
+        // mousedown instead of click: fires before the input loses focus
+        $('region-list').addEventListener('mousedown', function (e) {
+            var li = e.target.closest('[data-index]');
+            if (!li) { return; }
+            e.preventDefault();
+            pickItem(combo.items[+li.getAttribute('data-index')]);
+        });
+    }
+
+    function openCombo(showAll) {
+        var input = $('region-input');
+        var text = showAll && state.region && input.value === regionName(state.region) ? '' : input.value;
+        combo.items = searchItems(text);
+        combo.active = -1;
+        combo.open = true;
+        var list = $('region-list');
+        if (!combo.items.length) {
+            list.innerHTML = '<li class="combo__empty" role="presentation">Keine Gemeinde gefunden</li>';
+        } else {
+            list.innerHTML = combo.items.map(function (item, i) {
+                var meta = item.available ? (item.kt ? item.kt : '') : (item.kt ? item.kt + ' · ' : '') + 'noch keine Daten';
+                return '<li role="option" id="region-opt-' + i + '" data-index="' + i + '"' +
+                    ' class="combo__option' + (item.available ? '' : ' combo__option--na') + '"' +
+                    ' aria-selected="' + (item.region === state.region) + '">' +
+                    '<span>' + esc(item.name) + '</span><small>' + esc(meta) + '</small></li>';
+            }).join('');
+        }
+        list.hidden = false;
+        input.setAttribute('aria-expanded', 'true');
+        input.removeAttribute('aria-activedescendant');
+        var selected = list.querySelector('[aria-selected="true"]');
+        if (selected) { selected.scrollIntoView({ block: 'nearest' }); }
+    }
+
+    function closeCombo() {
+        combo.open = false;
+        $('region-list').hidden = true;
+        $('region-input').setAttribute('aria-expanded', 'false');
+        $('region-input').removeAttribute('aria-activedescendant');
+    }
+
+    function moveActive(step) {
+        if (!combo.items.length) { return; }
+        combo.active = (combo.active + step + combo.items.length) % combo.items.length;
+        var list = $('region-list');
+        Array.prototype.forEach.call(list.children, function (li, i) {
+            li.classList.toggle('combo__option--active', i === combo.active);
+        });
+        var el = $('region-opt-' + combo.active);
+        $('region-input').setAttribute('aria-activedescendant', el.id);
+        el.scrollIntoView({ block: 'nearest' });
+    }
+
+    function pickItem(item) {
+        closeCombo();
+        if (item.available) {
+            $('region-hint').hidden = true;
+            chooseRegion(item.region);
+            syncCombo(true);
+        } else {
+            syncCombo(true);
+            showMissing(item.name, $('region-hint'));
+            if (item.kt) { showCanton(item.kt, item.region); }
+        }
+    }
+
+    function showMissing(name, el) {
+        el.innerHTML = 'Für <strong>' + esc(name) + '</strong> gibt es leider noch keine Daten. ' +
+            '<a href="' + ISSUE_URL + '" rel="noopener">Gemeinde vorschlagen</a>';
+        el.hidden = false;
+    }
+
+    function syncCombo(force) {
+        var input = $('region-input');
+        if (input && (force || document.activeElement !== input)) {
+            input.value = state.region ? regionName(state.region) : '';
+        }
+    }
+
+    /* ---------------- Map ---------------- */
+
+    var map = { visible: false, kt: null, mark: null, data: null, pending: null };
+    var SVG_NS = 'http://www.w3.org/2000/svg';
+
+    function bindMap() {
+        if (!$('karte')) { return; }
+        $('karte-back').addEventListener('click', function () { showOverview(); });
+        var container = $('karte-map');
+        container.addEventListener('pointermove', function (e) {
+            var el = e.target.closest('[data-label]');
+            if (!el || e.pointerType === 'touch') { hideTip(); return; }
+            showTip(el, e);
+        });
+        container.addEventListener('pointerleave', hideTip);
+        container.addEventListener('click', function (e) {
+            var el = e.target.closest('[data-label]');
+            if (el) { activateShape(el, e); }
+        });
+        container.addEventListener('keydown', function (e) {
+            if ((e.key === 'Enter' || e.key === ' ') && e.target.hasAttribute('data-label')) {
+                e.preventDefault();
+                activateShape(e.target, null);
+            }
+        });
+        container.addEventListener('focusin', function (e) {
+            if (e.target.hasAttribute('data-label')) { setInfo(infoText(e.target)); }
+        });
+        // only load the map data once the map is (almost) visible
+        if ('IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function (entries) {
+                if (entries.some(function (en) { return en.isIntersecting; })) {
+                    io.disconnect();
+                    map.visible = true;
+                    renderMap();
+                }
+            }, { rootMargin: '400px' });
+            io.observe(container);
+        } else {
+            map.visible = true;
+        }
+    }
+
+    // called when the map comes into view and when the regions are loaded
+    function renderMap() {
+        if (!map.visible || !state.regions.length) { return; }
+        if (map.kt) { showCanton(map.kt, map.mark); } else { showOverview(); }
+    }
+
+    function regionsByCanton() {
+        var counts = {};
+        state.regions.forEach(function (r) {
+            var m = municipalityOf(r);
+            if (m) { counts[m[1]] = (counts[m[1]] || 0) + 1; }
+        });
+        return counts;
+    }
+
+    function showOverview() {
+        map.kt = null;
+        map.mark = null;
+        var token = map.pending = {};
+        Promise.all([loadJSON('schweiz.json'), loadSearchIndex()]).then(function (res) {
+            if (map.pending !== token) { return; }
+            var data = res[0];
+            var counts = regionsByCanton();
+            var svg = createSvg(data, 'Karte der Schweiz mit Kantonen');
+            // cantons with data last: drawn on top and easier to hit (e.g. the small Basel-Stadt)
+            var kantone = data.kantone.slice().sort(function (a, b) { return (counts[a.kt] ? 1 : 0) - (counts[b.kt] ? 1 : 0); });
+            var badges = [];
+            kantone.forEach(function (k) {
+                var n = counts[k.kt] || 0;
+                var label = 'Kanton ' + k.name + ': ' + (n ? (n === 1 ? '1 Gemeinde' : n + ' Gemeinden') + ' mit Daten' : 'noch keine Daten');
+                var p = shape(svg, k.d, label, 'karte__kanton' + (n ? ' is-ok' : ''));
+                p.setAttribute('data-kt', k.kt);
+                p.setAttribute('tabindex', '0');
+                if (n) { badges.push([k, n, label]); }
+            });
+            // number of municipalities with data as a badge, also a larger click target
+            badges.forEach(function (item) {
+                var g = document.createElementNS(SVG_NS, 'g');
+                g.setAttribute('class', 'karte__badge');
+                g.setAttribute('data-kt', item[0].kt);
+                g.setAttribute('data-label', item[2]);
+                g.setAttribute('aria-hidden', 'true');
+                g.innerHTML = '<circle cx="' + item[0].xy[0] + '" cy="' + item[0].xy[1] + '" r="11"></circle>' +
+                    '<text x="' + item[0].xy[0] + '" y="' + item[0].xy[1] + '">' + item[1] + '</text>';
+                svg.appendChild(g);
+            });
+            mountSvg(svg);
+            $('karte-title').textContent = 'Schweiz';
+            $('karte-back').hidden = true;
+            setInfo('Kantone mit Daten sind farbig markiert. Klicke auf einen Kanton, um seine Gemeinden zu sehen.');
+        }).catch(mapError);
+    }
+
+    function showCanton(kt, mark) {
+        map.kt = kt;
+        map.mark = mark || null;
+        var token = map.pending = {};
+        return Promise.all([loadJSON(kt + '.json'), loadSearchIndex()]).then(function (res) {
+            if (map.pending !== token) { return; }
+            var data = res[0];
+            map.data = data;
+            var svg = createSvg(data, 'Karte des Kantons ' + data.name + ' mit Gemeinden');
+            var ok = 0;
+            data.gemeinden.forEach(function (g) {
+                var available = isAvailable(g.region);
+                ok += available ? 1 : 0;
+                var label = g.name + (available ? ': Daten verfügbar' : ': noch keine Daten');
+                var p = shape(svg, g.d, label, 'karte__gemeinde' + (available ? ' is-ok' : ''));
+                p.setAttribute('data-region', g.region);
+                p.setAttribute('data-name', g.name);
+                if (available) { p.setAttribute('tabindex', '0'); }
+            });
+            mountSvg(svg);
+            highlightMap();
+            $('karte-title').textContent = 'Kanton ' + data.name;
+            $('karte-back').hidden = false;
+            setInfo(ok ? (ok === 1 ? '1 Gemeinde' : ok + ' Gemeinden') + ' im Kanton ' + data.name +
+                ' mit Daten. Klicke auf eine farbige Gemeinde, um ihre Termine zu sehen.'
+                : 'Im Kanton ' + data.name + ' gibt es leider noch keine Gemeinden mit Daten.');
+        }).catch(mapError);
+    }
+
+    function mapError() {
+        var container = $('karte-map');
+        Array.prototype.forEach.call(container.querySelectorAll('svg, .karte__loading'), function (el) { el.remove(); });
+        setInfo('Die Karte konnte nicht geladen werden.');
+    }
+
+    function createSvg(data, label) {
+        var svg = document.createElementNS(SVG_NS, 'svg');
+        svg.setAttribute('viewBox', '-4 -4 ' + (data.size[0] + 8) + ' ' + (data.size[1] + 8));
+        svg.setAttribute('role', 'group');
+        svg.setAttribute('aria-label', label);
+        svg.setAttribute('class', 'karte__svg');
+        return svg;
+    }
+
+    function shape(svg, d, label, cls) {
+        var p = document.createElementNS(SVG_NS, 'path');
+        p.setAttribute('d', d);
+        p.setAttribute('class', cls);
+        p.setAttribute('data-label', label);
+        p.setAttribute('role', 'button');
+        p.setAttribute('aria-label', label);
+        svg.appendChild(p);
+        return p;
+    }
+
+    function mountSvg(svg) {
+        var container = $('karte-map');
+        Array.prototype.forEach.call(container.querySelectorAll('svg, .karte__loading'), function (el) { el.remove(); });
+        container.insertBefore(svg, $('karte-tip'));
+        hideTip();
+    }
+
+    function highlightMap() {
+        var container = $('karte-map');
+        if (!container) { return; }
+        Array.prototype.forEach.call(container.querySelectorAll('.karte__gemeinde'), function (p) {
+            var r = p.getAttribute('data-region');
+            var on = r === state.region || r === map.mark;
+            p.classList.toggle('is-selected', on);
+            if (on) { p.parentNode.appendChild(p); } // draw on top so the outline is visible
+        });
+    }
+
+    function activateShape(el, event) {
+        var kt = el.getAttribute('data-kt');
+        if (kt) {
+            showCanton(kt).then(function () {
+                var first = $('karte-map').querySelector('.karte__gemeinde.is-ok');
+                if (!event && first) { first.focus(); }
+            });
+            return;
+        }
+        var region = el.getAttribute('data-region');
+        if (isAvailable(region)) {
+            chooseRegion(region);
+            $('termine').scrollIntoView();
+        } else {
+            map.mark = region;
+            highlightMap();
+            showMissing(el.getAttribute('data-name'), $('karte-info'));
+            if (event && event.pointerType !== 'mouse') { showTip(el, event); }
+        }
+    }
+
+    function infoText(el) { return el.getAttribute('data-label'); }
+
+    function setInfo(text) { $('karte-info').textContent = text; }
+
+    function showTip(el, e) {
+        var tip = $('karte-tip');
+        var box = $('karte-map').getBoundingClientRect();
+        tip.textContent = infoText(el);
+        tip.hidden = false;
+        var x = e.clientX - box.left;
+        tip.style.left = Math.min(Math.max(x, 80), box.width - 80) + 'px';
+        tip.style.top = (e.clientY - box.top) + 'px';
+    }
+
+    function hideTip() { var tip = $('karte-tip'); if (tip) { tip.hidden = true; } }
+
+    /* ---------------- Location ---------------- */
+
+    function locate(btn) {
+        var text = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = 'Standort wird bestimmt …';
+        var done = function () { btn.disabled = false; btn.textContent = text; };
+        navigator.geolocation.getCurrentPosition(function (pos) {
+            findMunicipality(pos.coords.latitude, pos.coords.longitude).then(function (found) {
+                done();
+                if (!found) {
+                    toast('Dein Standort liegt nicht in der Schweiz.');
+                    return;
+                }
+                showCanton(found.kt, found.g.region);
+                if (isAvailable(found.g.region)) {
+                    toast('Standort: ' + found.g.name);
+                    chooseRegion(found.g.region);
+                    if (btn.hasAttribute('data-locate-scroll')) { $('termine').scrollIntoView(); }
+                } else {
+                    showMissing(found.g.name, $('region-hint'));
+                    toast('Für ' + found.g.name + ' gibt es noch keine Daten.');
+                }
+            }).catch(function () {
+                done();
+                toast('Die Gemeinde konnte nicht bestimmt werden.');
+            });
+        }, function (err) {
+            done();
+            toast(err.code === err.PERMISSION_DENIED ? 'Standortfreigabe wurde abgelehnt.' : 'Standort nicht verfügbar.');
+        }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 60000 });
+    }
+
+    // Everything happens in the browser: the coordinates are never sent anywhere.
+    function findMunicipality(lat, lon) {
+        var lv = wgs84ToLv95(lat, lon);
+        return loadJSON('schweiz.json').then(function (ch) {
+            var hit = null;
+            ch.kantone.forEach(function (k) {
+                if (!hit && inside(k.d, ch, lv)) { hit = k; }
+            });
+            if (!hit) { return null; }
+            return loadJSON(hit.kt + '.json').then(function (data) {
+                var g = null;
+                data.gemeinden.forEach(function (m) { if (!g && inside(m.d, data, lv)) { g = m; } });
+                if (!g) { g = nearest(data, lv); } // e.g. on a lake
+                return { kt: hit.kt, g: g };
+            });
+        });
+    }
+
+    var pathCtx = null;
+    function inside(d, data, lv) {
+        pathCtx = pathCtx || document.createElement('canvas').getContext('2d');
+        var x = (lv[0] - data.origin[0]) / data.scale;
+        var y = (data.origin[1] - lv[1]) / data.scale;
+        return pathCtx.isPointInPath(new Path2D(d), x, y, 'evenodd');
+    }
+
+    function nearest(data, lv) {
+        var x = (lv[0] - data.origin[0]) / data.scale;
+        var y = (data.origin[1] - lv[1]) / data.scale;
+        var best = null;
+        var dist = Infinity;
+        data.gemeinden.forEach(function (m) {
+            var dd = Math.pow(m.xy[0] - x, 2) + Math.pow(m.xy[1] - y, 2);
+            if (dd < dist) { dist = dd; best = m; }
+        });
+        return best;
+    }
+
+    // approximate formulas of swisstopo (accuracy ~1 m), WGS84 → LV95
+    function wgs84ToLv95(lat, lon) {
+        var p = (lat * 3600 - 169028.66) / 10000;
+        var l = (lon * 3600 - 26782.5) / 10000;
+        var e = 2600072.37 + 211455.93 * l - 10938.51 * l * p - 0.36 * l * p * p - 44.54 * l * l * l;
+        var n = 1200147.07 + 308807.95 * p + 3745.25 * l * l + 76.63 * p * p - 194.56 * l * l * p + 119.79 * p * p * p;
+        return [e, n];
     }
 
     /* ---------------- Formatting ---------------- */
