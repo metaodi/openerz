@@ -471,3 +471,7 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 #faq .callout { border-left-color: var(--primary) !important; background: var(--surface); }
 
 body.quarto-dark .navbar-logo { filter: invert(1); }
+
+/* Navbar: News und API hervorheben */
+#quarto-header .navbar-nav .nav-link[href$="news.html"],
+#quarto-header .navbar-nav .nav-link[href$="api.html"] { font-weight: 700; }
