@@ -53,28 +53,28 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 70,Wasterkingen,ZH,Bülach,594,8195 8196,,recherchiert,https://www.wasterkingen.ch/public/upload/assets/1866/Abfallkalender_2026.pdf?fp=1,pdf,GOViS,,PDF 2026; Seite: https://www.wasterkingen.ch/verwaltung/versorgung/entsorgung.html/126
 71,Wil (ZH),ZH,Bülach,1572,8196 8197,wil-zh,integriert,https://www.wil-zh.ch/_docn/7307710/Entsorgungskalender_2027.pdf,pdf,i-web,,"PDF 2027 (2 Seiten), auf der Website schwer zu finden; einfache Regeln: Kehricht/Sperrgut jeden Mittwoch, Grüngut jeden Montag (Jan/Feb/Dez nur 2 Termine, Ersatzdaten an Feiertagen), Häckseldienst und Sonderabfall mit Einzeldaten; gut als Regel-Config umsetzbar"
 72,Winkel,ZH,Bülach,5086,8180 8185,,recherchiert,https://www.winkel.ch/_doc/6522416,pdf,i-web,,PDF 2026; i-web-Tabelle enthält nur 3 Termine (Dezember 2026)
-81,Bachs,ZH,Dielsdorf,678,8164,,offen,,,,,
-82,Boppelsen,ZH,Dielsdorf,1425,8113 8158,,offen,,,,,
-83,Buchs (ZH),ZH,Dielsdorf,6808,8107,,offen,,,,,
-84,Dällikon,ZH,Dielsdorf,4466,8108,,offen,,,,,
-85,Dänikon,ZH,Dielsdorf,1866,8114,,offen,,,,,
-86,Dielsdorf,ZH,Dielsdorf,6725,8157,,offen,,,,,
-87,Hüttikon,ZH,Dielsdorf,957,8115,,offen,,,,,
-88,Neerach,ZH,Dielsdorf,3328,8162 8164 8173 8174,,offen,,,,,
-89,Niederglatt,ZH,Dielsdorf,5507,8155 8172,,offen,,,,,
-90,Niederhasli,ZH,Dielsdorf,9648,8155 8156,,offen,,,,,
-91,Niederweningen,ZH,Dielsdorf,3349,8166,,offen,,,,,
-92,Oberglatt,ZH,Dielsdorf,7772,8154,,offen,,,,,
-93,Oberweningen,ZH,Dielsdorf,1905,5462 8165,,offen,,,,,
-94,Otelfingen,ZH,Dielsdorf,2924,8107 8112,,offen,,,,,
-95,Regensberg,ZH,Dielsdorf,478,8158,,offen,,,,,
-96,Regensdorf,ZH,Dielsdorf,20282,8105 8106,,offen,,,,,
-97,Rümlang,ZH,Dielsdorf,8243,8052 8152 8153,,offen,,,,,
-98,Schleinikon,ZH,Dielsdorf,868,8165,,offen,,,,,
-99,Schöfflisdorf,ZH,Dielsdorf,1412,8165,,offen,,,,,
-100,Stadel,ZH,Dielsdorf,2455,8174 8175,,offen,,,,,
-101,Steinmaur,ZH,Dielsdorf,3716,8155 8162,,offen,,,,,
-102,Weiach,ZH,Dielsdorf,2123,8187,,offen,,,,,
+81,Bachs,ZH,Dielsdorf,678,8164,,offen,https://www.bachs.ch/abfall-kehricht/,keins,WordPress,,Keine Termine/kein Kalender auf der Website gefunden (nur Abfall-Gebührenreglement)
+82,Boppelsen,ZH,Dielsdorf,1425,8113 8158,,offen,https://www.boppelsen.ch/entsorgung/,keins,WordPress,,Kein Abfallkalender gefunden; evtl. Termine im Veranstaltungskalender (/all-events/)
+83,Buchs (ZH),ZH,Dielsdorf,6808,8107,,recherchiert,https://www.buchs-zh.ch/abfalldaten,html,i-web,IGKSG,"i-web-Tabelle «regulaeresammlungen» mit Regeltexten: Kehricht und Sperrgut jeden Montag (Verschiebungen an Feiertagen), Grüngut jeden Dienstag (Dez-Feb 14-täglich, Daten bis 02.2027), Papier und Karton mit Einzeldaten 2026; 2027 noch nicht vollständig; später als Regel-Config machbar"
+84,Dällikon,ZH,Dielsdorf,4466,8108,,recherchiert,https://www.daellikon.ch/abfalldaten,html,i-web,IGKSG,"i-web-Tabelle mit nur wenigen Einzeldaten (Grüngut, Sonderabfallmobil bis 12.2026); Regeltexte: Kehricht jeden Dienstag, Grüngut Mittwoch (Jan/Feb/Dez 14-täglich); kein Kalender-PDF gefunden"
+85,Dänikon,ZH,Dielsdorf,1866,8114,,recherchiert,https://www.daenikon.ch/verwaltung/entsorgung.html/297,pdf,GOViS,,Entsorgungskalender 2026 als PDF; Grüngut auch als GOViS-Ereignis im Veranstaltungskalender; 2027 noch nicht publiziert; Website setzt Verbindungen oft zurück
+86,Dielsdorf,ZH,Dielsdorf,6725,8157,,recherchiert,https://www.dielsdorf.ch/abfallkalender,pdf,i-web,,Abfallkalender 2026 und 2027 als PDF (_doc/7376653); Kehricht in Zone A und B (je ein i-web-Anlass); keine i-web-Tabelle /abfalldaten
+87,Hüttikon,ZH,Dielsdorf,957,8115,,recherchiert,https://www.huettikon.ch/verwaltung/ver-und-entsorgung/abfall.html/145,pdf+ics,GOViS,,"Abfallkalender 2026 als PDF; Kehricht (Freitag) und Grüngut als GOViS-Ereignisse mit iCalendar-Export (RRULE + EXDATE, z.B. /route/core-iCalendar-generate/entityid/639/entitytypeid/320), aber nur für 2026"
+88,Neerach,ZH,Dielsdorf,3328,8162 8164 8173 8174,,recherchiert,https://www.neerach.ch/verwaltung/abteilungen/bau-und-infrastruktur/entsorgungsanlage.html/139,pdf,GOViS,,"Abfallkalender 2027 als PDF (4 MB, auch englische Version)"
+89,Niederglatt,ZH,Dielsdorf,5507,8155 8172,,offen,,,,,Domain niederglatt.ch leitet auf Oberuzwil SG weiter; Website der Gemeinde (vermutlich niederglatt-zh.ch) noch nicht in der Netzwerkfreigabe
+90,Niederhasli,ZH,Dielsdorf,9648,8155 8156,,recherchiert,https://www.niederhasli.ch/gebuehren,pdf,i-web,,"Entsorgungskalender 2026 als Broschüre und Agenda (PDF); Kehricht in zwei Touren (Donnerstag nördlich, Freitag südlich der Bahnlinie), Grüngut Dez-März 14-täglich; 2027 noch nicht publiziert"
+91,Niederweningen,ZH,Dielsdorf,3349,8166,,recherchiert,https://www.niederweningen.ch/dienstleistungen.html/25/service/383,pdf,GOViS,,Abfallkalender 2026 als PDF; 2027 noch nicht publiziert
+92,Oberglatt,ZH,Dielsdorf,7772,8154,,recherchiert,https://www.oberglatt.ch/politik-verwaltung/verwaltung/dienstleistungen.html/43/service/367,pdf,GOViS,IGKSG,Entsorgungskalender 2026 als PDF; 2027 noch nicht publiziert
+93,Oberweningen,ZH,Dielsdorf,1905,5462 8165,,recherchiert,https://www.oberweningen.ch/abfalldaten,html,i-web,,"i-web-Tabelle nur mit Regeltexten: Kehricht/Sperrgut jeden Mittwoch, Grüngut jeden Dienstag (Winter reduziert); Abfallkalender-PDF über den Online-Schalter, nicht direkt verlinkt"
+94,Otelfingen,ZH,Dielsdorf,2924,8107 8112,,recherchiert,https://www.otelfingen.ch/gemeinde/verwaltung/online-schalter.html/192/product/136,pdf,GOViS,IGKSG,Entsorgungskalender 2026 als PDF (Online-Schalter); 2027 noch nicht publiziert
+95,Regensberg,ZH,Dielsdorf,478,8158,,offen,https://www.regensberg.ch/,keins,GOViS,,Kein Abfallkalender auf der Website gefunden (Sitemap und Online-Schalter durchsucht)
+96,Regensdorf,ZH,Dielsdorf,20282,8105 8106,,recherchiert,https://www.regensdorf.ch/abfalldaten,html+pdf,i-web,,"i-web-Tabelle mit wenigen Einzeldaten (Papier, Karton bis 12.2026), Gebiete Tour Nord/Süd; Regeltexte: Kehricht Freitag (Nord)/Donnerstag (Süd), Grüngut Dienstag (Nord)/Montag (Süd); Entsorgungskalender über Dienstleistung «Entsorgungskalender»"
+97,Rümlang,ZH,Dielsdorf,8243,8052 8152 8153,,recherchiert,https://www.ruemlang.ch/umwelt/51352,pdf,i-web,,Abfallkalender 2026 als PDF (_docn/6468980); keine i-web-Tabelle; 2027 noch nicht publiziert
+98,Schleinikon,ZH,Dielsdorf,868,8165,,recherchiert,https://www.schleinikon.ch/abfalldaten,html,i-web,,"i-web-Tabelle «regulaeresammlungen» mit Regeltexten und Einzeldaten 2026 (Kehricht jeden Mittwoch, Grüngut Dienstag, Papier/Karton Donnerstag, Plastik letzter Freitag im Monat); 2027 noch nicht erfasst"
+99,Schöfflisdorf,ZH,Dielsdorf,1412,8165,,kandidat,https://www.schoefflisdorf.ch/sammeltage,html+pdf,i-web,,"i-web-Tabelle /sammeltage mit Einzeldaten bis 12.2027 (Grüngut im Winter, Christbäume, Papier, Karton, Sonderabfall, Häckselservice); Kehricht jeden Mittwoch und Grüngut jeden Dienstag als Regel (wie Uetikon); PDF 2026 (_docn/6367358)"
+100,Stadel,ZH,Dielsdorf,2455,8174 8175,,recherchiert,https://www.stadel.ch/abfalldaten,html,i-web,,"i-web-Tabelle nur mit Regeltexten: Kehricht jeden Dienstag ab 13 Uhr, Grüngut jeden Dienstag; Papier und Sonderabfall laut Abfallkalender 2026 (nicht direkt verlinkt)"
+101,Steinmaur,ZH,Dielsdorf,3716,8155 8162,,recherchiert,https://www.steinmaur.ch/abfalldaten,html,i-web,,i-web-Tabelle «regulaeresammlungen» ohne Inhalt; kein Kalender-PDF verlinkt gefunden
+102,Weiach,ZH,Dielsdorf,2123,8187,,recherchiert,https://www.weiach.ch/allgemeine-seiten/aktuelles2.page/402/news/2878,pdf,GOViS,,"Abfallkalender 2027 als PDF (News «Abfallentsorgung 2027», /public/upload/assets/3611/)"
 111,Bäretswil,ZH,Hinwil,5148,8340 8344 8345 8498,,offen,,,,,
 112,Bubikon,ZH,Hinwil,7661,8608 8633,,offen,,,,,
 113,Dürnten,ZH,Hinwil,8048,8340 8608 8630 8632 8635 8636,,offen,,,,,
