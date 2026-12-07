@@ -36,6 +36,16 @@ Bedeutung der Status:
 - `ungeeignet`: kein Kalender oder nicht sinnvoll integrierbar
 - `integriert`: in OpenERZ vorhanden
 
+## `build_karte.py`
+
+Erzeugt aus swissBOUNDARIES3D die Karten und den Suchindex der Webseite (`docs/assets/karte/`):
+eine Schweizkarte mit den Kantonen, pro Kanton eine Karte mit den Gemeinden und `suche.json`
+mit allen Gemeinden, ihren Postleitzahlen und dem passenden OpenERZ-Regionsnamen.
+
+```bash
+uv run --with shapely --with requests --with pyyaml research/build_karte.py
+```
+
 ## Plattformen
 
 Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele Gemeinden abdecken.
