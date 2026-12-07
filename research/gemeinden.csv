@@ -113,14 +113,14 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 181,Wila,ZH,Pfäffikon,2113,8492 8493,,offen,,,,,
 182,Wildberg,ZH,Pfäffikon,1013,8322 8488 8489,,offen,,,,,
 191,Dübendorf,ZH,Uster,32571,8044 8051 8600 8603,duebendorf,integriert,,,,,
-192,Egg,ZH,Uster,8815,8127 8132 8133,,offen,,,,,
-193,Fällanden,ZH,Uster,9637,8117 8118 8121,,offen,,,,,
-194,Greifensee,ZH,Uster,5421,8606,,offen,,,,,
-195,Maur,ZH,Uster,10884,8122 8123 8124 8127 8132,,offen,,,,,
-196,Mönchaltorf,ZH,Uster,4310,8607 8617,,offen,,,,,
-197,Schwerzenbach,ZH,Uster,5250,8600 8603,,offen,,,,,
+192,Egg,ZH,Uster,8815,8127 8132 8133,,recherchiert,https://www.egg.ch/_docn/6437477/Abfallkalender_2026.pdf,pdf,i-web,,"Abfallkalender 2026 als PDF (/entsorgung/93397); i-web-Tabelle nur mit Christbaumsammlung, keine Regeltexte; 2027 noch nicht publiziert"
+193,Fällanden,ZH,Uster,9637,8117 8118 8121,,kandidat,https://www.faellanden.ch/abfalldaten,html+pdf,i-web,,"i-web-Tabelle mit Einzeldaten bis 12.2027 (Grobmetall, Karton, Häckselservice, Sonderabfall); Regeltexte: Kehricht/Sperrgut jeden Freitag (Karfreitag: Donnerstag), Grüngut März-Nov. jeden Dienstag, Dez.-Feb. jeden zweiten Dienstag, Papier i.d.R. letzter Samstag im Monat; Abfallkalender 2026 als PDF (_doc/6606329), 2027 noch nicht publiziert; wie Uetikon"
+194,Greifensee,ZH,Uster,5421,8606,,recherchiert,https://www.greifensee.ch/_docn/6560744/Entsorgungskalender_2026.pdf,pdf,i-web,,"Entsorgungskalender 2026 als PDF; i-web-Tabelle nur mit nächster Papier- und Kartonsammlung, Regeltext leer; 2027 noch nicht publiziert"
+195,Maur,ZH,Uster,10884,8122 8123 8124 8127 8132,,recherchiert,https://www.maur.ch/public/upload/assets/9632/Entsorgungskalender%202027.pdf,pdf,GOViS,,"Entsorgungskalender 2027 als PDF (Online-Schalter, product/368); Abfuhren auch als Ereignisse im Veranstaltungskalender (Rubrik Abfall & Recycling, z.B. Kehricht event/7376) mit E-Mail/SMS-Reminder; iCalendar-Export noch prüfen (Website sperrt nach wenigen Abrufen mit 403)"
+196,Mönchaltorf,ZH,Uster,4310,8607 8617,,recherchiert,https://www.moenchaltorf.ch/abfalldaten,html,i-web,,"Kein Abfallkalender gefunden; i-web-Regeltexte: Kehricht/Sperrgut jeden Montag (Oster-/Pfingstmontag: Dienstag), Grüngut jeden Dienstag (Jan./Dez. nur zweimal), Karton erster Freitag im Monat mit Ausnahmen; Tabelle nur mit nächster Papiersammlung"
+197,Schwerzenbach,ZH,Uster,5250,8600 8603,,kandidat,https://www.schwerzenbach.ch/dienstleistungen/umwelt-und-bauen/recycling-und-entsorgung/digitaler-abfallkalender-1/,ics+pdf,TYPO3,,"ICS 2027 gesamt und pro Abfallart (/fileadmin/user_upload/Abfall_und_Entsorgung/digitaler_Abfallkalender_2027/), 132 Termine mit allen Abfallarten (Kehricht & Sperrgut, Grüngut, Papier, Karton, Altmetall, Deponiegut, Sonderabfall, Häckseldienst); ICS 2026 ebenso; Abfallkalender 2027 als PDF"
 198,Uster,ZH,Uster,36563,8605 8606 8610 8614 8615 8616 8617,uster,integriert,,,,,
-199,Volketswil,ZH,Uster,19854,8307 8604 8605,,offen,,,,,
+199,Volketswil,ZH,Uster,19854,8307 8604 8605,,kandidat,https://www.volketswil.ch/alltag-und-gesellschaft/abfall-und-recycling.html/401,ics+pdf,GOViS,,"ICS 2027 pro Abfuhrkreis (1, 2, 3+4) unter /public/upload/assets/14887, 14884, 14885 mit allen Abfallarten (Kehricht/Sperrgut, Grüngut, Papier, Karton, Sonderabfall, Metall, Grubengut, Häckseldienst); ICS 2026 ohne Kehricht; Entsorgungskalender 2027 als PDF (assets/14886)"
 200,Wangen-Brüttisellen,ZH,Uster,8292,8306 8602,wangen-bruttisellen,integriert,,,,,
 211,Altikon,ZH,Winterthur,774,8479,,offen,,,,,
 213,Brütten,ZH,Winterthur,2247,8311,,offen,,,,,

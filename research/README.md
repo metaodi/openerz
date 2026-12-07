@@ -59,7 +59,7 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   Die Sammelstellen stehen unter `/abfallorte` (Tabelle `icmsTable-abfallstandortList`, Abfallarten auf der
   Detailseite `/_rte/abfallstandort/<id>`), Details zu einem Termin (z.B. Ort der Sonderabfallsammlung) unter `/_rte/anlass/<id>`.
 - **GOViS**: URLs der Form `…/dienstleistungen-a-z.html/<id>/service/<id>` und `/public/upload/assets/`.
-  Einzelne Gemeinden legen dort ein ICS ab (z.B. Stäfa).
+  Einzelne Gemeinden legen dort ein ICS ab (z.B. Stäfa, Volketswil mit einer Datei pro Abfuhrkreis).
   Abfuhren, die als Ereignis im Gemeinde-Kalender stehen, lassen sich als iCalendar exportieren
   (`/route/core-iCalendar-generate/entityid/<id>/entitytypeid/320`, mit RRULE und EXDATE), z.B. Hüttikon.
 - **eventfrog.ch**: Veranstaltungsplattform, über die Bülach seine Entsorgungskalender als ICS publiziert
@@ -70,3 +70,5 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   über `index.php?apid=<id>` durchlaufen, jedes Blatt hat ein ICS unter `/appl/ical.php?apid=<id>`
   (beim Auswerten nur die `VEVENT`-Blöcke lesen, die `VTIMEZONE` enthält ebenfalls `DTSTART`).
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
+- **TYPO3**: Schwerzenbach legt ICS-Dateien pro Jahr (gesamt und pro Abfallart) unter
+  `/fileadmin/user_upload/Abfall_und_Entsorgung/digitaler_Abfallkalender_<jahr>/` ab.
