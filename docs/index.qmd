@@ -85,6 +85,7 @@ listing:
           <img src="assets/img/logo.svg" alt="" width="56" height="56">
           <h3>Wähle zuerst deine Gemeinde</h3>
           <p class="muted">Danach siehst du hier alle kommenden Abfuhrtermine – als Liste oder im Monatskalender.</p>
+          <button type="button" class="oe-btn oe-btn--primary" id="retry" hidden>Erneut versuchen</button>
         </div>
 
         <div id="results-content" hidden>
