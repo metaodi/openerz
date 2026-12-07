@@ -12,4 +12,4 @@ Neu sind die Abfuhrtermine von zwei weiteren Gemeinden verfügbar:
 
 Ausserdem sind die Termine **2024** für Wangen-Brüttisellen da.
 
-Für Entwickler:innen: Der neue Endpunkt `/api/parameter/areas` liefert die Gebiete einer Gemeinde.
+Für Entwickler*innen: Der neue Endpunkt `/api/parameter/areas` liefert die Gebiete einer Gemeinde.
