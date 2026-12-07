@@ -46,3 +46,6 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   `csv/duebendorf/duebendorf.py` liest dieses Format bereits.
 - **GOViS**: URLs der Form `…/dienstleistungen-a-z.html/<id>/service/<id>` und `/public/upload/assets/`.
   Einzelne Gemeinden legen dort ein ICS ab (z.B. Stäfa).
+- **eventfrog.ch**: Veranstaltungsplattform, über die Bülach seine Entsorgungskalender als ICS publiziert
+  (`https://eventfrog.ch/stream/de/eventgroup/<id>.ics`, eine Eventgruppe pro Gebiet).
+- **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
