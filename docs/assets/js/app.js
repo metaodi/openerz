@@ -159,6 +159,7 @@
             state.area = e.target.value;
             state.pdfArea = '';
             writeSelection();
+            renderAreas();
             loadEntries();
         });
         $('pdf-area').addEventListener('change', function (e) {
@@ -271,7 +272,8 @@
 
     function loadEntries() {
         updateVisibility();
-        if (!state.region || state.areasStatus !== 'ok' || (state.areas.length && !state.area)) {
+        // without a chosen area the entries of all areas are shown
+        if (!state.region || state.areasStatus !== 'ok') {
             return;
         }
         var params = new URLSearchParams({ region: state.region, lang: 'de', sort: 'date', limit: '5000' });
@@ -359,8 +361,7 @@
     function updateVisibility() {
         var hasRegion = !!state.region;
         var areasOk = state.areasStatus === 'ok';
-        var needsArea = areasOk && state.areas.length > 0 && !state.area;
-        var ready = hasRegion && areasOk && !needsArea;
+        var ready = hasRegion && areasOk;
         $('area-field').hidden = !hasRegion;
         $('types-field').hidden = !ready || !state.available.length;
         $('results-content').hidden = !ready;
@@ -377,10 +378,6 @@
             empty.querySelector('h3').textContent = 'Keine Verbindung zum OpenERZ-API';
             empty.querySelector('p').textContent = 'Die Gebiete von ' + regionName(state.region) +
                 ' konnten nicht geladen werden. Bitte versuche es später nochmals.';
-        } else if (needsArea) {
-            empty.querySelector('h3').textContent = 'Wähle jetzt dein Gebiet';
-            empty.querySelector('p').textContent = regionName(state.region) + ' ist in mehrere Gebiete aufgeteilt. ' +
-                'Welches deines ist, steht im Abfallkalender deiner Gemeinde.';
         }
         renderApiExample();
     }
@@ -431,14 +428,16 @@
             return;
         }
         $('area-field').querySelector('.select').hidden = false;
-        var options = '<option value="">Gebiet wählen …</option>';
+        var options = '<option value="">' + (zipAreas() ? 'Alle Postleitzahlen' : 'Alle Gebiete') + '</option>';
         state.areas.forEach(function (a) {
             options += '<option value="' + esc(a) + '">' + esc(areaLabel(a)) + '</option>';
         });
         select.innerHTML = options;
         select.value = state.area;
         var info = REGIONS[state.region] && REGIONS[state.region].areas;
-        $('area-hint').textContent = info ? 'Aufteilung: ' + info + '.' : '';
+        $('area-hint').textContent = (info ? 'Aufteilung: ' + info + '. ' : '') + (allAreas() ?
+            'Angezeigt werden die Termine aller ' + (zipAreas() ? 'Postleitzahlen' : 'Gebiete') + '. Wähle ' + areaNoun() +
+            ', um nur deine Termine zu sehen.' : '');
     }
 
     function renderTypes() {
@@ -502,7 +501,9 @@
                 (i === 0 ? '<span class="small" style="opacity:.85">Nächste Abfuhr</span>' : '') +
                 '<div class="next__rel">' + esc(relativeDay(date)) + '</div>' +
                 '<div class="next__date">' + esc(longDate(date)) + '</div>' +
-                '<div class="next__tags">' + uniqueTypes(groups.get(d)).map(tagHtml).join('') + '</div>' +
+                '<div class="next__tags">' + uniqueTypes(groups.get(d)).map(function (t) {
+                    return tagHtml(t, areasOf(groups.get(d), t));
+                }).join('') + '</div>' +
                 '</div>';
         }).join('');
     }
@@ -562,13 +563,19 @@
             if (e.station) { extras.push(typeName(e.waste_type) + ': ' + e.station); }
             if (e.description) { extras.push(e.description); }
         });
+        extras = unique(extras);
+        if (extras.length > 4) {
+            extras = extras.slice(0, 3).concat(['… und ' + (extras.length - 3) + ' weitere']);
+        }
         return '<div class="' + cls + '">' +
             '<div class="day-badge" aria-hidden="true"><span class="day-badge__wd">' + WEEKDAYS_SHORT[date.getDay()] +
             '</span><span class="day-badge__d">' + date.getDate() + '</span></div>' +
             '<div class="day-row__body">' +
             '<span class="day-row__rel">' + esc(longDate(date)) + ' · ' + esc(lowerFirst(relativeDay(date))) + '</span>' +
-            '<div class="day-row__items">' + uniqueTypes(entries).map(tagHtml).join('') + '</div>' +
-            unique(extras).map(function (x) { return '<p class="day-row__extra">' + esc(x) + '</p>'; }).join('') +
+            '<div class="day-row__items">' + uniqueTypes(entries).map(function (t) {
+                return tagHtml(t, areasOf(entries, t));
+            }).join('') + '</div>' +
+            extras.map(function (x) { return '<p class="day-row__extra">' + esc(x) + '</p>'; }).join('') +
             '</div></div>';
     }
 
@@ -644,10 +651,12 @@
 
         var parts = [regionName(state.region)];
         if (state.area) { parts.push(areaLabel(state.area)); }
+        if (allAreas()) { parts.push(zipAreas() ? 'alle Postleitzahlen' : 'alle Gebiete'); }
         var typeText = !state.types ? 'alle Abfallarten' :
             (state.types.size ? sortTypes(Array.from(state.types)).map(typeName).join(', ') : 'keine Abfallart gewählt');
         $('subscribe-summary').textContent = parts.join(', ') + ' · ' + typeText +
-            '. Wird automatisch aktualisiert, sobald neue Termine (z.B. fürs nächste Jahr) verfügbar sind.';
+            '. Wird automatisch aktualisiert, sobald neue Termine (z.B. fürs nächste Jahr) verfügbar sind.' +
+            (allAreas() ? ' Tipp: Wähle oben ' + areaNoun() + ', damit dein Kalender nur deine Termine enthält.' : '');
         renderApiExample();
     }
 
@@ -657,6 +666,12 @@
             .filter(function (y) { return /^\d{4}$/.test(y); })
             .sort();
         $('print').hidden = !years.length;
+        if (allAreas()) {
+            // the PDF has room for at most two areas and does not mark the area of a collection
+            $('pdf-links').innerHTML = '<small class="muted">Für das PDF wähle oben ' + areaNoun() + '.</small>';
+            $('pdf-area-field').hidden = true;
+            return;
+        }
         $('pdf-links').innerHTML = years.map(function (year) {
             return '<a class="oe-btn oe-btn--small oe-btn--ghost" href="' + esc(pdfUrl(year)) + '"' +
                 (disabled ? ' aria-disabled="true" tabindex="-1"' : '') + ' download>' +
@@ -677,7 +692,7 @@
     }
 
     function renderApiExample() {
-        if (!$('api-example') || !state.region || (state.areas.length && !state.area)) { return; }
+        if (!$('api-example') || !state.region) { return; }
         $('api-example').textContent = calendarUrl('json');
         $('api-example-note').textContent = 'Passend zu deiner Auswahl oben.';
     }
@@ -1267,9 +1282,28 @@
     function sortTypes(types) { return types.slice().sort(function (a, b) { return typeIndex(a) - typeIndex(b) || a.localeCompare(b); }); }
     function uniqueTypes(entries) { return sortTypes(unique(entries.map(function (e) { return e.waste_type; }))); }
 
-    function tagHtml(type) {
+    // areas: only set when the entries of all areas are shown (see areasOf)
+    function tagHtml(type, areas) {
+        var suffix = areas && areas.length ? '<span class="tag__areas">' + esc(areas.map(areaShort).join(', ')) + '</span>' : '';
         return '<span class="tag ' + typeClass(type) + '"><span class="tag__dot" aria-hidden="true"></span>' +
-            esc(typeName(type)) + '</span>';
+            esc(typeName(type)) + suffix + '</span>';
+    }
+
+    // the areas a collection on this day applies to, if not all areas are shown anyway
+    function areasOf(entries, type) {
+        if (!allAreas()) { return null; }
+        var areas = uniqueAreas(entries.filter(function (e) { return e.waste_type === type; })
+            .map(function (e) { return e.area; }));
+        return areas.length < state.areas.length ? areas : null;
+    }
+
+    function allAreas() { return state.areas.length > 1 && !state.area; }
+    function zipAreas() { return !!(REGIONS[state.region] && REGIONS[state.region].zipAreas); }
+    function areaNoun() { return zipAreas() ? 'deine Postleitzahl' : 'dein Gebiet'; }
+
+    function areaShort(area) {
+        if (zipAreas()) { return area; }
+        return areaLabel(area).replace(/^Gebiet /, '');
     }
 
     function today() {

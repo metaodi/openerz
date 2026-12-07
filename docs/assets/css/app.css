@@ -259,6 +259,8 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 .next__tags { display: flex; flex-wrap: wrap; gap: .35rem; }
 
 /* Tags (in lists) */
+.tag__areas { font-weight: 400; opacity: .8; }
+.tag__areas::before { content: "·"; margin: 0 .3rem 0 .1rem; }
 .tag {
   display: inline-flex; align-items: center; gap: .35rem;
   font-size: .85rem; font-weight: 500; line-height: 1.2;
