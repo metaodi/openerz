@@ -21,7 +21,9 @@
         'bassersdorf': { name: 'Bassersdorf' },
         'duebendorf': { name: 'Dübendorf', areas: 'Kehrichtkreise 1–4' },
         'embrach': { name: 'Embrach', areas: 'Ost und West' },
+        'glattfelden': { name: 'Glattfelden' },
         'gossau-zh': { name: 'Gossau ZH', areas: 'Dorf und Aussenwachten' },
+        'hochfelden': { name: 'Hochfelden' },
         'hombrechtikon': { name: 'Hombrechtikon' },
         'horgen': { name: 'Horgen', areas: 'Zone A–D' },
         'kilchberg': { name: 'Kilchberg', areas: 'Zone A und B' },
@@ -36,9 +38,11 @@
         'uetikon': { name: 'Uetikon am See' },
         'uster': { name: 'Uster', areas: 'Kehrichtkreise 1–4' },
         'waedenswil': { name: 'Wädenswil', areas: 'Zone A–D' },
+        'wallisellen': { name: 'Wallisellen', areas: 'Gebiet Blau und Gelb' },
         'wangen-bruttisellen': { name: 'Wangen-Brüttisellen' },
         'wetzikon': { name: 'Wetzikon', areas: 'Kreise 1–4' },
         'wiesendangen': { name: 'Wiesendangen', areas: 'Dorf und Aussenwachten' },
+        'wil-zh': { name: 'Wil ZH' },
         'winterthur': { name: 'Winterthur', areas: 'A + B (Altstadt) und Tour 1–9' },
         'zurich': { name: 'Zürich', areas: 'nach Postleitzahl', zipAreas: true }
     };
