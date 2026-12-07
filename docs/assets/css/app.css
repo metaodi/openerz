@@ -471,3 +471,19 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 #faq .callout { border-left-color: var(--primary) !important; background: var(--surface); }
 
 body.quarto-dark .navbar-logo { filter: invert(1); }
+
+/* Navbar: News und API hervorheben */
+#quarto-header .navbar-nav .nav-link[href$="news.html"] { font-weight: 700; }
+/* API als Button (richtet sich an Entwickler:innen) */
+#quarto-header .navbar-nav .nav-link[href$="api.html"] {
+  font-weight: 700; color: var(--primary);
+  border: 1.5px solid var(--primary); border-radius: 999px;
+  padding: .3rem .9rem; margin-left: .35rem;
+}
+#quarto-header .navbar-nav .nav-link[href$="api.html"]:hover,
+#quarto-header .navbar-nav .nav-link[href$="api.html"].active {
+  background: var(--primary); color: var(--on-primary);
+}
+@media (max-width: 991.98px) {
+  #quarto-header .navbar-nav .nav-link[href$="api.html"] { display: inline-block; margin: .25rem 0; }
+}
