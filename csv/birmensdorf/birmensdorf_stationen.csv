@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"birmensdorf",8903,"Sammelstelle Breite",True,True,True,True,"Breitestrasse 2"
+"birmensdorf",8903,"Glassammelstelle Sternen",False,True,False,False,"Haslenstrasse"

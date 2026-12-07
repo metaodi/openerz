@@ -1,0 +1,31 @@
+region: birmensdorf
+zip: 8903
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/birmensdorf.csv
+
+# Grüngut, Papier, Karton und Sonderabfall kommen aus der Tabelle https://www.birmensdorf.ch/abfalldaten (birmensdorf.py).
+# Kehricht jeden Donnerstag (https://www.birmensdorf.ch/_rte/regelmaessigeranlass/14), brennbares Sperrgut
+# mit Sperrgutmarke wird mit dem Kehricht abgeholt (Abfallkalender 2026, https://www.birmensdorf.ch/_doc/6458525).
+# An Feiertagen fällt die Abfuhr aus und wird an einem anderen Tag nachgeholt (2026: Auffahrt auf Mittwoch).
+# TODO: Ersatzdatum für Auffahrt 2027 (6. Mai) eintragen, sobald der Abfallkalender 2027 publiziert ist.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Thursday
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      exclude:
+        - 2027-05-06 # Auffahrt

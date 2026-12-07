@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"oberengstringen",8102,"Werkgebäude",True,True,True,True,"Kirchweg 125"
+"oberengstringen",8102,"Lanzrain",False,True,True,False,"Lanzrainstrasse"
+"oberengstringen",8102,"Schützenhaus",False,True,True,True,"Zwischen den Hölzern"
