@@ -2,8 +2,8 @@ name: Deploy to fly.io
 
 # Generates the Parquet files of all regions and deploys them together with the app.
 # The data is part of the Docker image, so this workflow is also used to update the data.
-# Runs on every new GitHub release, when the data changes on main (cache/, region configs,
-# e.g. by merging a pull request of "Check for new data") or manually.
+# Runs on every new GitHub release, when the data or the app changes on main (cache/, configs,
+# API code, dependencies, Docker image, e.g. by merging a pull request) or manually.
 #
 # Required secret: FLY_API_TOKEN
 
@@ -13,8 +13,19 @@ on:
   push:
     branches: [main]
     paths:
+      # data
       - 'cache/**'
-      - 'config/regions/**'
+      - 'config/**'
+      # app (everything that ends up in the Docker image, see Dockerfile)
+      - 'index.js'
+      - 'lib/**'
+      - 'public/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'export_parquet.js'
+      - 'Dockerfile'
+      - 'fly.toml'
+      - '.github/workflows/deploy_fly.yml'
   workflow_dispatch:
 
 # never run two deployments at the same time

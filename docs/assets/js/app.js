@@ -68,6 +68,7 @@
     var state = {
         regions: [],
         areas: [],
+        areasStatus: 'idle',   // idle | loading | ok | error (request for the areas of the region)
         region: '',
         area: '',
         types: null,           // null = all types, otherwise a Set of selected types
@@ -180,6 +181,7 @@
             renderMonth();
         });
         $('copy-url').addEventListener('click', copyUrl);
+        $('retry').addEventListener('click', function () { selectRegion(state.region, true); });
         $('sub-url').addEventListener('focus', function (e) { e.target.select(); });
     }
 
@@ -213,21 +215,23 @@
             state.area = '';
         }
         state.entries = [];
+        state.available = [];
+        state.areas = [];
+        state.areasStatus = region ? 'loading' : 'idle';
         writeSelection();
+        renderAreas();
         updateVisibility();
         if (!region) {
             return;
         }
         var token = ++loadToken;
-        $('area').innerHTML = '<option value="">Gebiete werden geladen …</option>';
-        $('area').disabled = true;
         getJSON('/api/parameter/areas?region=' + encodeURIComponent(region))
             .then(function (data) {
                 return data.result.map(function (r) { return r.area; }).filter(Boolean);
             })
-            .catch(function () { return []; })
             .then(function (areas) {
                 if (token !== loadToken) { return; }
+                state.areasStatus = 'ok';
                 state.areas = uniqueAreas(areas);
                 if (state.area && state.areas.indexOf(state.area) < 0) {
                     state.area = '';
@@ -238,12 +242,19 @@
                 renderAreas();
                 writeSelection();
                 loadEntries();
+            })
+            .catch(function () {
+                // do NOT treat a failed request as "no areas": the region might well have areas
+                if (token !== loadToken) { return; }
+                state.areasStatus = 'error';
+                renderAreas();
+                updateVisibility();
             });
     }
 
     function loadEntries() {
         updateVisibility();
-        if (!state.region || (state.areas.length && !state.area)) {
+        if (!state.region || state.areasStatus !== 'ok' || (state.areas.length && !state.area)) {
             return;
         }
         var params = new URLSearchParams({ region: state.region, lang: 'de', sort: 'date', limit: '5000' });
@@ -330,16 +341,25 @@
 
     function updateVisibility() {
         var hasRegion = !!state.region;
-        var needsArea = state.areas.length > 0 && !state.area;
-        var ready = hasRegion && !needsArea;
+        var areasOk = state.areasStatus === 'ok';
+        var needsArea = areasOk && state.areas.length > 0 && !state.area;
+        var ready = hasRegion && areasOk && !needsArea;
         $('area-field').hidden = !hasRegion;
         $('types-field').hidden = !ready || !state.available.length;
         $('results-content').hidden = !ready;
         $('empty-state').hidden = ready;
         var empty = $('empty-state');
+        $('retry').hidden = state.areasStatus !== 'error';
         if (!hasRegion) {
             empty.querySelector('h3').textContent = 'Wähle zuerst deine Gemeinde';
             empty.querySelector('p').textContent = 'Danach siehst du hier alle kommenden Abfuhrtermine – als Liste oder im Monatskalender.';
+        } else if (state.areasStatus === 'loading') {
+            empty.querySelector('h3').textContent = 'Gebiete werden geladen …';
+            empty.querySelector('p').textContent = 'Einen Moment bitte.';
+        } else if (state.areasStatus === 'error') {
+            empty.querySelector('h3').textContent = 'Keine Verbindung zum OpenERZ-API';
+            empty.querySelector('p').textContent = 'Die Gebiete von ' + regionName(state.region) +
+                ' konnten nicht geladen werden. Bitte versuche es später nochmals.';
         } else if (needsArea) {
             empty.querySelector('h3').textContent = 'Wähle jetzt dein Gebiet';
             empty.querySelector('p').textContent = regionName(state.region) + ' ist in mehrere Gebiete aufgeteilt. ' +
@@ -381,7 +401,20 @@
 
     function renderAreas() {
         var select = $('area');
+        var selectBox = $('area-field').querySelector('.select');
         select.disabled = false;
+        if (state.areasStatus === 'loading') {
+            selectBox.hidden = false;
+            select.innerHTML = '<option value="">Gebiete werden geladen …</option>';
+            select.disabled = true;
+            $('area-hint').textContent = '';
+            return;
+        }
+        if (state.areasStatus === 'error') {
+            selectBox.hidden = true;
+            $('area-hint').textContent = 'Die Gebiete konnten nicht geladen werden.';
+            return;
+        }
         if (!state.areas.length) {
             $('area-field').querySelector('.select').hidden = true;
             $('area-hint').textContent = 'Für ' + regionName(state.region) + ' gibt es keine Aufteilung in Gebiete.';
