@@ -173,8 +173,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(52);
-            response.result.result.length.should.equal(52);
+            response.result._metadata.total_count.should.equal(53);
+            response.result.result.length.should.equal(53);
             response.result.result.should.deepEqual([
                 'adliswil',
                 'basel',
@@ -204,6 +204,7 @@ describe('make sure the server is running (test.api)', function() {
                 'pfaeffikon',
                 'richterswil',
                 'riehen',
+                'rifferswil',
                 'rueschlikon',
                 'schlieren',
                 'schoefflisdorf',

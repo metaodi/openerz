@@ -42,6 +42,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pfaeffikon`
     - `richterswil`
     - `riehen`
+    - `rifferswil`
     - `rueschlikon`
     - `schlieren`
     - `schoefflisdorf`
@@ -123,6 +124,7 @@ The collection stations must be available as CSV with the following structure:
     - `pfaeffikon`
     - `richterswil`
     - `riehen`
+    - `rifferswil`
     - `rueschlikon`
     - `schlieren`
     - `schoefflisdorf`
@@ -452,7 +454,13 @@ The waste management of the district of Affoltern is organised by the [Dienstlei
 Wettswil am Albis publishes a yearly [Abfall-Kalender as PDF](https://www.wettswil.ch/public/upload/assets/10070/Abfallkalender%202027.pdf) (same layout as the calendars of the [DILECA](https://www.dileca.ch/abfall.php)).
 The data is transferred manually into rules in the config file [`wettswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wettswil.yml).
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon and Wettswil am Albis
+### Rifferswil
+
+Rifferswil publishes a yearly [Entsorgungskalender as PDF](https://www.rifferswil.ch/_docn/7377244/Entsorgungskalender_2027_WEB.pdf) (scanned, the dates are only shown as symbols in a year grid).
+The data is transferred manually into rules in the config file [`rifferswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rifferswil.yml).
+Places and times of the collection points are taken from the [waste page of the municipality](https://www.rifferswil.ch/abfallentsorgung).
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis and Rifferswil
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
