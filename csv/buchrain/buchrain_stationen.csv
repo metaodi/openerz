@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"buchrain",6033,"Hübeliweg",True,True,True,True,"Hübeliweg, 6033 Buchrain"
+"buchrain",6033,"Kirchbreitestrasse",False,True,True,True,"Kirchbreitestrasse, 6033 Buchrain"
+"buchrain",6035,"Perlen Dorfstrasse 11",False,True,True,True,"Dorfstrasse 11, 6035 Perlen"
+"buchrain",6033,"Reussbrücke",False,True,False,False,"Reussbrücke, 6033 Buchrain"
+"buchrain",6033,"Ökihof Kantonsstrasse 5",True,True,True,True,"Kantonsstrasse 5, 6033 Buchrain"

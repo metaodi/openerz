@@ -8,6 +8,11 @@ csv/<region>/<region>.csv with the cache file of each region (only entries
 from today on) and writes a markdown report.
 With --apply the changed CSVs are copied to their cache file (cache/<region>.csv).
 
+Regions with many areas (e.g. streets in Luzern) cache their calendar per tour
+and the mapping area -> tour separately (config `cache: areas`). For them
+csv/<region>/<region>_tours.csv is compared with the calendar cache and
+csv/<region>/<region>_areas.csv with the mapping (replaced as a whole).
+
 Usage:
   compare_data.py [--report report.md] [--changed changed.txt] [--failed failed.txt] [--apply]
 """
@@ -21,6 +26,8 @@ import pathlib
 import sys
 
 import yaml
+
+from openerzpy.file.cache import write_areas
 
 ROOT = pathlib.Path(__file__).resolve().parent
 
@@ -87,6 +94,16 @@ def write_cache(path, rows):
             writer.writerow({k: r.get(k) or "" for k in CALENDAR_HEADER})
 
 
+def area_changes(old_rows, new_rows):
+    """Return (added, removed, changed) areas of the mapping area -> tour."""
+    old = {(r["region"], r["area"]): r["tour"] for r in old_rows}
+    new = {(r["region"], r["area"]): r["tour"] for r in new_rows}
+    added = new.keys() - old.keys()
+    removed = old.keys() - new.keys()
+    changed = {k for k in old.keys() & new.keys() if old[k] != new[k]}
+    return added, removed, changed
+
+
 def cache_configs():
     for cfg_path in sorted((ROOT / "config" / "regions").glob("*.yml")):
         config = yaml.safe_load(cfg_path.read_text(encoding="utf-8"))
@@ -131,13 +148,16 @@ def main():
     for config, cache_file in cache_configs():
         region = config["region"]
         start, end = config_range(config)
-        new_path = ROOT / "csv" / region / f"{region}.csv"
+        areas_file = config["cache"].get("areas")
+        # with a mapping of the areas, the calendar is cached per tour
+        new_path = ROOT / "csv" / region / (f"{region}_tours.csv" if areas_file else f"{region}.csv")
         old_path = ROOT / cache_file
         old_rows = load_csv(old_path) if old_path.exists() else []
         old_keys = future_keys(old_rows, cutoff, end)
         old_last = last_date(old_rows)
 
-        if region in failed or not new_path.exists():
+        new_areas_path = ROOT / "csv" / region / f"{region}_areas.csv"
+        if region in failed or not new_path.exists() or (areas_file and not new_areas_path.exists()):
             rows.append(f"| {region} | {old_last or '–'} | – | – | – | :warning: Skript fehlgeschlagen |")
             continue
 
@@ -151,18 +171,37 @@ def main():
         removed = {k for k in old_keys - new_keys if k[2] in new_types}
         after_end = [r for r in new_rows if r.get("col_date", "") > end]
 
+        areas_changed = False
+        areas_note = ""
+        if areas_file:
+            old_areas_path = ROOT / areas_file
+            old_areas = load_csv(old_areas_path) if old_areas_path.exists() else []
+            new_areas = load_csv(new_areas_path)
+            areas_added, areas_removed, areas_moved = area_changes(old_areas, new_areas)
+            areas_changed = bool(areas_added or areas_removed or areas_moved)
+            if areas_changed:
+                areas_note = (
+                    f" (Gebiete: {len(areas_added)} neu, {len(areas_removed)} entfernt,"
+                    f" {len(areas_moved)} andere Tour)"
+                )
+
         if not new_keys and old_keys:
             result = ":warning: Quelle liefert keine zukünftigen Termine mehr"
-        elif not added and not removed:
+        elif not added and not removed and not areas_changed:
             result = "unverändert"
         else:
-            result = ":arrows_counterclockwise: **Aktualisierung verfügbar**"
+            result = ":arrows_counterclockwise: **Aktualisierung verfügbar**" + areas_note
             if removed and len(removed) > len(old_keys) / 2:
                 result += " (:warning: mehr als die Hälfte der zukünftigen Termine entfernt, prüfen!)"
             changed.append(str(new_path.relative_to(ROOT)))
             if args.apply:
-                write_cache(old_path, merge_rows(old_rows, new_rows, cutoff, start, end))
-                log.info(f"Updated {cache_file} with {new_path.relative_to(ROOT)} (entries from {cutoff} on)")
+                if added or removed:
+                    write_cache(old_path, merge_rows(old_rows, new_rows, cutoff, start, end))
+                    log.info(f"Updated {cache_file} with {new_path.relative_to(ROOT)} (entries from {cutoff} on)")
+                if areas_changed:
+                    # the mapping is replaced as a whole (areas are not dated)
+                    write_areas(ROOT / areas_file, new_areas)
+                    log.info(f"Updated {areas_file} with {new_areas_path.relative_to(ROOT)}")
         if after_end:
             result += (
                 f" (:information_source: {len(after_end)} Termine nach end_date {end} bis {last_date(after_end)},"

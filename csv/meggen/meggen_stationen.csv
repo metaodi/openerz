@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"meggen",6045,"Bächtenbühl Kreuzbuchrain",False,True,True,True,"Kreuzbuchrain, 6045 Meggen"
+"meggen",6045,"Lerchenbühl Lerchenbühlstrasse",False,True,True,False,"Lerchenbühlstrasse, 6045 Meggen"
+"meggen",6045,"Ökihof Bahnhofstrasse 1",True,True,True,True,"Bahnhofstrasse 1, 6045 Meggen"

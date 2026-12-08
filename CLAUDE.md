@@ -11,6 +11,10 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
   Kommt eine Abfallart aus Skript **und** Regel, dürfen sich die Daten nicht überschneiden, sonst entstehen Duplikate.
 - `cache/<region>.csv` enthält nur die Ausgabe des Skripts, nicht die Regeltermine.
   Bei `status: done` kopiert das Skript nur den Cache. Mit `OPENERZ_REFRESH=1` wird neu geladen.
+- Regionen mit sehr vielen Gebieten (Strassen, z.B. `luzern`) cachen die Termine pro Tour (`area` = Tour) und die
+  Zuordnung Gebiet -> Tour separat (`cache: areas`, `cache/<region>_areas.csv`). Das Skript schreibt dann zusätzlich
+  `<region>_tours.csv` und `<region>_areas.csv`; `compare_data.py` vergleicht diese statt `<region>.csv`.
+  Auf der Webseite brauchen solche Regionen `streetAreas: true` in `REGIONS` (Strasse muss gewählt werden).
 - Stationen: `csv/<region>/<region>_stationen.csv`, Spalten
   `"region","zip","name","oil","glass","metal","textile","description"` (Booleans als `True`/`False`).
   `export_parquet.js` liest sie für jede Region aus der Config. `csv/**/*.csv` ist gitignored, deshalb braucht
@@ -55,7 +59,7 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
    - `docs/assets/js/app.js`: `REGIONS`, mit Gebieten falls vorhanden;
    - `CHANGELOG.md`: unter Unreleased → Added;
    - Tabelle der Regionstypen im Skill `.claude/skills/jahresupdate/SKILL.md`;
-   - `research/gemeinden.csv` neu erzeugen (`uv run research/build_gemeinden.py`). Weicht der Slug vom Gemeindenamen ab,
+   - `research/gemeinden.csv` neu erzeugen (`uv run research/build_gemeinden.py`, integrierte Gemeinden aller Kantone werden automatisch aufgenommen). Weicht der Slug vom Gemeindenamen ab,
      `REGION_BFS` in `research/build_gemeinden.py` ergänzen.
 4. **News**: Gibt es in `docs/news/` einen Entwurf (`draft: true`), diesen ergänzen statt einen neuen Beitrag anzulegen.
 5. **Prüfen**:
@@ -74,6 +78,8 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
   - **entsorglos.swiss** (Bezirk Horgen, Unterengstringen): `https://<gemeinde>.entsorglos.swiss/calendar.ics`,
     oft nur als Widget (`widget.js`) auf der Gemeindeseite sichtbar; neue Gemeinden in `zimmerberg.py` ergänzen;
   - **anthrazit-App** (`m.<gemeinde>.ch`, z.B. Schlieren): ICS pro Kategorie unter `/appl/ical.php?apid=<id>`;
+  - **REAL-Abfallkalender** (Kanton Luzern, `csv/real/real.py`): ICS pro Tour, Tour pro Strasse über `?gemid=&strid=`;
+  - **recycling-map.ch**: Sammelstellen schweizweit (`/api/collection-points/data`, Gemeinde nur auf der Detailseite);
   - **Contao**, **eventfrog.ch**.
 - GOViS-Seiten (z.B. Glattfelden) brechen Verbindungen oft ab: mit `curl --retry 8 --retry-all-errors` arbeiten.
 - Domains nicht raten. `niederglatt.ch` ist Niederglatt SG (Oberuzwil), die Gemeinde im Kanton Zürich ist `niederglatt-zh.ch`.

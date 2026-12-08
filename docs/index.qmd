@@ -65,9 +65,13 @@ listing:
         </div>
 
         <div class="field" id="area-field" hidden>
-          <label for="area">Gebiet</label>
-          <div class="select">
-            <select id="area" name="area"></select>
+          <label for="area-input" id="area-label">Gebiet</label>
+          <div class="combo" id="area-combo">
+            <input id="area-input" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false"
+                   aria-controls="area-list" autocomplete="off" spellcheck="false"
+                   placeholder="Gebiet suchen …">
+            <button type="button" class="combo__toggle" id="area-toggle" tabindex="-1" aria-label="Alle Gebiete anzeigen"></button>
+            <ul class="combo__list" id="area-list" role="listbox" aria-labelledby="area-label" hidden></ul>
           </div>
           <p class="hint" id="area-hint"></p>
         </div>
