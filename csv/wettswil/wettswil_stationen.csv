@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"wettswil",8907,"Abfallsammelstelle Kirchgasse",True,True,True,True,"Hauptsammelstelle: Glas, Büchsen und Dosen, Metall, Textilien und Schuhe, Öl; Kirchgasse, Wettswil a.A."
+"wettswil",8907,"Abfallsammelstelle beim Werkgebäude",False,True,True,True,"Nebensammelstelle: Glas, Büchsen und Dosen, Papier, Textilien und Schuhe; Gewerbezone, Leimattenstrasse, Wettswil a.A."
