@@ -173,8 +173,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(67);
-            response.result.result.length.should.equal(67);
+            response.result._metadata.total_count.should.equal(74);
+            response.result.result.length.should.equal(74);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -182,19 +182,23 @@ describe('make sure the server is running (test.api)', function() {
                 'bassersdorf',
                 'bettingen',
                 'birmensdorf',
+                'buch-am-irchel',
                 'buchrain',
+                'dachsen',
                 'dierikon',
                 'dietwil',
                 'duebendorf',
                 'ebikon',
                 'embrach',
                 'emmen',
+                'feuerthalen',
                 'freienbach',
                 'galgenen',
                 'gisikon',
                 'glattfelden',
                 'gossau-zh',
                 'greppen',
+                'henggart',
                 'hochfelden',
                 'hombrechtikon',
                 'horgen',
@@ -215,6 +219,7 @@ describe('make sure the server is running (test.api)', function() {
                 'pfaeffikon',
                 'richterswil',
                 'riehen',
+                'rifferswil',
                 'root',
                 'rothenburg',
                 'rueschlikon',
@@ -224,6 +229,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schwerzenbach',
                 'seon',
                 'staefa',
+                'stallikon',
                 'stgallen',
                 'thalwil',
                 'udligenswil',
@@ -237,6 +243,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wallisellen',
                 'wangen-bruttisellen',
                 'weggis',
+                'wettswil',
                 'wetzikon',
                 'wiesendangen',
                 'wil-zh',

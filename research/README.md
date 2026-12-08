@@ -83,6 +83,16 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (z.B. Andelfingen Di, Humlikon Mo, Adlikon Mi), die Feiertagsverschiebungen stehen jährlich in
   `/wp-content/uploads/Verschiebung-<jahr>.pdf`. Damit ist Kehricht für jede KEWY-Gemeinde als Regel-Config abbildbar,
   die übrigen Abfallarten (Grüngut, Papier, Häckseldienst) organisiert jede Gemeinde selbst.
+- **DILECA** (Dienstleistungscenter Amt, `dileca.ch`): Abfallamt der 14 Gemeinden im Bezirk Affoltern.
+  Unter `https://www.dileca.ch/uploads_abfallkalender/<Gemeinde> - <Jahr>.pdf` liegt pro Gemeinde ein Jahreskalender
+  (Raster mit einer Zeile pro Tag, sechs Monate pro Spalte; die 2026er-PDFs erschienen am 10.12.2025).
+  Die Abfallarten sind Symbole (Bilder), unterscheidbar an der Grösse: Kehricht 6.4×8.8, Grüngut ca. 11×11,
+  Christbaum 11.4×12.2, Sammelstelle offen 10.5×10.5; Papier/Karton steht als Text «P+K», Sonderabfall als «s».
+  Ein gemeinsamer Parser (z.B. mit pdfplumber) könnte damit alle Gemeinden des Bezirks abdecken.
+  Einzelne Gemeinden publizieren eigene Layouts (Stallikon: Textliste pro Monat).
+- **WordPress-Entsorgungskalender** (Gossau ZH, Fischenthal): Die Kategorie `/evt-kategorie/entsorgungskalender/` liefert
+  direkt ein ICS (`text/calendar`, `PRODID:GEMEINDE-GOSSAU:TERMINE-Entsorgungskalender`, wöchentliche Abfuhren als RRULE).
+  Der Feed enthält nur kommende Termine. `csv/gossau-zh/gossau-zh.py` liest dieses Format bereits.
 - **REAL** (Recycling Entsorgung Abwasser Luzern, 22 Gemeinden): Der Abfallkalender auf `real-luzern.ch/abfall/abfallkalender/`
   liefert ein ICS pro Tour und Jahr (`?abfk_calendar_download=1&calendar[tourId]=…`). Grössere Gemeinden wählen die Tour
   über die Strasse (`?gemid=<id>&strid=<id>`), siehe `csv/real/real.py`. Die Sammelstellen stehen auf recycling-map.ch.

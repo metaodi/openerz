@@ -1,0 +1,69 @@
+region: feuerthalen
+zip: 8245
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+
+# Feuerthalen (Bezirk Andelfingen, mit Langwiesen 8246). Nicht in der Kehrichtorganisation Wyland (KEWY),
+# Abfuhrunternehmen ist Remondis.
+# Quelle: Abfallkalender 2026 und 2027 (Online-Schalter, https://www.feuerthalen.ch/verwaltung/online-schalter.html/384/l/de/product/7)
+# https://www.feuerthalen.ch/public/upload/assets/1864/Abfallkalender%202026.pdf
+# https://www.feuerthalen.ch/public/upload/assets/1953/Abfallkalender%202027.pdf
+#
+# Die Direktentsorgung im Werkhof (jeden Montag und an einem Samstag im Monat, 10.30-11.30 Uhr) ist nicht erfasst.
+collections:
+  # Hauskehricht jeden Montag, Sperrgut wird mit dem Hauskehricht mitgenommen.
+  # Ostermontag und Pfingstmontag wird am Mittwoch abgeholt.
+  waste:
+    - schedule: &kehricht
+        - every Monday from 2026-01-01 until 2027-12-31
+        - 2026-04-08 # Ersatzdatum für Ostermontag
+        - 2026-05-27 # Ersatzdatum für Pfingstmontag
+        - 2027-03-31 # Ersatzdatum für Ostermontag
+        - 2027-05-19 # Ersatzdatum für Pfingstmontag
+      exclude: &kehricht_exclude
+        - 2026-04-06 # Ostermontag
+        - 2026-05-25 # Pfingstmontag
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *kehricht_exclude
+
+  # Grüngut am Dienstag: von Mitte März bis November wöchentlich, sonst alle 14 Tage
+  organic:
+    - schedule:
+        - 2026-01-13
+        - 2026-01-27
+        - 2026-02-10
+        - 2026-02-24
+        - every Tuesday from 2026-03-10 until 2026-12-01
+        - 2026-12-15
+        - 2026-12-29
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-09 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+
+  # Altpapier und Karton werden am selben Samstag getrennt gesammelt
+  paper:
+    - schedule: &papier
+        - 2026-03-28
+        - 2026-06-27
+        - 2026-10-31
+        - 2027-03-20
+        - 2027-06-26
+        - 2027-10-30
+
+  cardboard:
+    - schedule: *papier
+
+  special:
+    - schedule:
+        - 2026-05-28
+        - 2027-06-03
+      description: "Giftsammlung, Werkhof Feuerthalen, 17.00 - 18.00 Uhr"

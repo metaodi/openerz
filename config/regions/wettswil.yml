@@ -1,0 +1,59 @@
+region: wettswil
+zip: 8907
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wettswil am Albis (Bezirk Affoltern), Abfallwesen über das Dienstleistungscenter Amt (DILECA).
+# Quelle: Abfall-Kalender 2027
+# https://www.wettswil.ch/public/upload/assets/10070/Abfallkalender%202027.pdf
+# Sperrgut wird nicht abgeholt, sondern an der Abfallsammelstelle Kirchgasse abgegeben (nicht erfasst).
+collections:
+  # Hauskehricht jeden Freitag; Neujahr wird am Montag 4.1., Karfreitag am Samstag 27.3. abgeholt.
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-01-04 # Ersatzdatum für Neujahr
+        - 2027-03-27 # Ersatzdatum für Karfreitag
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  # Grüngut am Donnerstag: von März bis Anfang Dezember wöchentlich, sonst alle 14 Tage.
+  # Auffahrt (6.5.) wird am Samstag 8.5. abgeholt. Christbaumabfuhr am 14.1. und 28.1.
+  organic:
+    - schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - every Thursday from 2027-03-01 until 2027-12-02
+        - 2027-05-08 # Ersatzdatum für Auffahrt
+        - 2027-12-16
+        - 2027-12-30
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  # Papier und Karton am ersten Mittwoch im Monat, getrennt gebündelt
+  paper:
+    - schedule: &papier
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-04-07
+        - 2027-05-05
+        - 2027-06-02
+        - 2027-07-07
+        - 2027-08-04
+        - 2027-09-01
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+
+  cardboard:
+    - schedule: *papier
+
+  special:
+    - schedule:
+        - 2027-03-30
+      description: "Parkplatz Dorf, 08.00 - 11.30 Uhr"
