@@ -19,7 +19,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `urdorf` (Urdorf) based on the collection table on the municipality website and rules for the weekly collections (areas `Ost` and `West`)
 - New region `volketswil` (Volketswil) based on the ICS files per Abfuhrkreis published by the municipality (areas `1` to `4` for waste and bulky goods)
 - New region `schwerzenbach` (Schwerzenbach) based on the ICS files published by the municipality
-- Collection stations for `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil` and `schwerzenbach`
+- New region `galgenen` (Galgenen SZ) based on rules from the waste information on the municipality website and the Entsorgungsmerkblätter 2026/2027 (areas `galgenen`, `hinterberg` and `vorderberg`)
+- Collection stations for `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil` and `schwerzenbach`
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
 - New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
 - News section on the website (with RSS feed) to announce new data and new municipalities

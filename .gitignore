@@ -13,6 +13,7 @@ csv/**/*.ics
 !csv/birmensdorf/birmensdorf_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
 !csv/embrach/embrach_stationen.csv
+!csv/galgenen/galgenen_stationen.csv
 !csv/glattfelden/glattfelden_stationen.csv
 !csv/gossau-zh/gossau-zh_stationen.csv
 !csv/hochfelden/hochfelden_stationen.csv
