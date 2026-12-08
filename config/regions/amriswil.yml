@@ -1,0 +1,88 @@
+region: amriswil
+zip: 8580
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Amriswil (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Amriswil_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Papier: Gebiet Amriswil (mit Almensberg, Biessenhofen, Schocherswil und Oberaach) sowie Räuchlisberg/Hagenwil.
+# Karton kann gebündelt der Papiersammlung mitgegeben werden.
+# Grünabfuhr am Montag; bei Wetterprognosen unter 5 °C oder Schnee wird sie um eine Woche verschoben (*).
+# In Almensberg, Hagenwil, Obermühle und Spitzerüti nur gegen Voranmeldung.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: nur Christbaumtour
+    - schedule:
+        - 2027-01-11
+        - 2027-02-08
+        - 2027-03-08
+        - 2027-04-05
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-20
+        - 2027-05-31
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-01
+        - 2027-11-15
+        - 2027-12-13
+
+  paper:
+    - area: Amriswil
+      schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-08
+        - 2027-07-03
+        - 2027-09-11
+        - 2027-11-13
+    - area: "Räuchlisberg, Hagenwil"
+      schedule:
+        - 2027-03-06
+        - 2027-09-11
+
+  cardboard:
+    - area: Amriswil
+      schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-08
+        - 2027-07-03
+        - 2027-09-11
+        - 2027-11-13
+    - area: "Räuchlisberg, Hagenwil"
+      schedule:
+        - 2027-03-06
+        - 2027-09-11
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

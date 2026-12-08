@@ -1,0 +1,59 @@
+region: kemmental
+zip: 8573
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kemmental (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Kemmental_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Papier und Karton durch die Schulen, genaue Angaben gemäss Voranzeige.
+# Keine Grünabfuhr (Grüngutsammelstelle beim Feuerwehrdepot Alterswilen).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-27 # Ersatzdatum für Karfreitag
+
+  paper:
+    - area: "Alterswilen, Altishausen, Dotnacht, Engelswilen, Siegershausen"
+      schedule:
+        - 2027-05-05
+        - 2027-10-27
+    - area: "Hugelshofen, Lippoldswilen"
+      schedule:
+        - 2027-03-10
+        - 2027-09-15
+    - area: "Neuwilen, Ellighausen"
+      schedule:
+        - 2027-03-11
+        - 2027-09-23
+
+  cardboard:
+    - area: "Alterswilen, Altishausen, Dotnacht, Engelswilen, Siegershausen"
+      schedule:
+        - 2027-05-05
+        - 2027-10-27
+    - area: "Hugelshofen, Lippoldswilen"
+      schedule:
+        - 2027-03-10
+        - 2027-09-15
+    - area: "Neuwilen, Ellighausen"
+      schedule:
+        - 2027-03-11
+        - 2027-09-23
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

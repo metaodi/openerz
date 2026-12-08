@@ -1,0 +1,59 @@
+region: kradolf-schoenenberg
+zip: 9215
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kradolf-Schönenberg (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Kradolf_Schoenenberg_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Kehricht in Kradolf, Schönenberg an der Thur, Buhwil und Neukirch an der Thur am Dienstag.
+# Papier und Karton durch Vereine. Keine Grünabfuhr (Kompostierplatz Looser Buhwil GmbH).
+# Häckseldienst ab 7.30 Uhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  paper:
+    - area: "Kradolf, Schönenberg"
+      schedule:
+        - 2027-04-24
+        - 2027-08-14
+        - 2027-11-13
+    - area: "Buhwil, Neukirch"
+      schedule:
+        - 2027-04-24
+        - 2027-11-13
+
+  cardboard:
+    - area: "Kradolf, Schönenberg"
+      schedule:
+        - 2027-04-24
+        - 2027-08-14
+        - 2027-11-13
+    - area: "Buhwil, Neukirch"
+      schedule:
+        - 2027-04-24
+        - 2027-11-13
+
+  chipping_service:
+    - schedule:
+        - 2027-04-13
+        - 2027-09-21
+        - 2027-11-02
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

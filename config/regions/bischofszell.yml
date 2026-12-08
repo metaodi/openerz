@@ -1,0 +1,98 @@
+region: bischofszell
+zip: 9220
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bischofszell (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Bischofszell_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Kehricht in Bischofszell, Halden und Schweizersholz am Dienstag.
+# Papier und Karton (getrennt gebündelt) in allen Gebieten am gleichen Tag, durch verschiedene Vereine.
+# Grünabfuhr: Halden, Schweizersholz, Stich und Thurfeld am Dienstag, Bischofszell am Mittwoch.
+# Ist im Januar, Februar oder Dezember wegen Schnee keine Sammlung möglich, wird sie eine Woche später durchgeführt.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  organic:
+    - area: "Halden, Schweizersholz, Stich, Thurfeld"
+      schedule:
+        - 2027-01-19
+        - 2027-02-16
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-29
+        - 2027-07-20
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-16
+        - 2027-12-07
+    - area: Bischofszell
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-21
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-08
+
+  paper:
+    - schedule:
+        - 2027-02-20
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-08-21
+        - 2027-10-30
+        - 2027-12-11
+
+  cardboard:
+    - schedule:
+        - 2027-02-20
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-08-21
+        - 2027-10-30
+        - 2027-12-11
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

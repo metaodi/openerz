@@ -1,0 +1,58 @@
+region: gachnang
+zip: 8547
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gachnang (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Gachnang_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Kehricht im gesamten Gemeindegebiet inkl. Erzenholz am Mittwoch.
+# Karton: jeden 1. Samstag des Monats 8.00–11.00 Uhr beim Entsorgungsplatz Gachnang (keine Sammlung).
+# Grünabfuhr am Freitag, vom 5. März bis 3. Dezember 2027 wöchentlich (Karfreitag fällt aus).
+# Häckseldienst: Anmeldung über die Website.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: Christbaumtour (gratis)
+    - schedule:
+        - every Friday from 2027-03-05 until 2027-12-03
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - 2027-12-17
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-06-19
+
+  chipping_service:
+    - schedule:
+        - 2027-03-31
+        - 2027-04-01
+        - 2027-04-02
+        - 2027-11-03
+        - 2027-11-04
+        - 2027-11-05
+      description: Anmeldung über die Website
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

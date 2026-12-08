@@ -1,0 +1,68 @@
+region: berlingen
+zip: 8267
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Berlingen (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Berlingen_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Papier: Haussammlungen zweimal pro Jahr durch die Schule Berlingen (zusätzlich jeden 1. und 3. Freitag im Monat
+# 16.00–18.00 Uhr Abgabe im Fuchsloch). Karton: eine Sammlung pro Monat an einem Montag.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-03-15
+        - 2027-04-12
+        - 2027-05-10
+        - 2027-05-31
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-08-02
+        - 2027-08-23
+        - 2027-09-13
+        - 2027-10-04
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-29
+
+  paper:
+    - schedule:
+        - 2027-04-16
+        - 2027-10-29
+
+  cardboard:
+    - schedule:
+        - 2027-01-04
+        - 2027-02-08
+        - 2027-03-01
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-06-07
+        - 2027-07-05
+        - 2027-08-02
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-01
+        - 2027-12-06
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

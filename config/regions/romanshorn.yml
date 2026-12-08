@@ -1,0 +1,112 @@
+region: romanshorn
+zip: 8590
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Romanshorn (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Romanshorn_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Papier und Karton separat gebündelt bis 8.00 Uhr am Strassenrand.
+# Grünabfuhr in zwei Gebieten (Plan im Entsorgungsplan), am 13.1. nur Christbaumabfuhr;
+# am 27.10.2027 ist die Grünabfuhr in Romanshorn Süd wegen des Jahrmarkts eingeschränkt.
+# Häckseldienst: Anmeldung bis spätestens Freitag 11.30 Uhr beim Werkhof.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+
+  organic:
+    - schedule:
+        - 2027-01-13
+      description: nur Christbaumabfuhr (kostenlos)
+    - area: Nord
+      schedule:
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+    - area: Süd
+      schedule:
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+
+  paper:
+    - schedule:
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-05-29
+        - 2027-08-07
+        - 2027-10-30
+
+  cardboard:
+    - schedule:
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-05-29
+        - 2027-08-07
+        - 2027-10-30
+
+  chipping_service:
+    - schedule:
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-04-06
+        - 2027-08-17
+        - 2027-09-14
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-09
+      description: Anmeldung bis spätestens Freitag 11.30 Uhr beim Werkhof
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

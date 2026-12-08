@@ -83,6 +83,8 @@ try:
         mode = 'a'
     else:
         mode = 'w'
+        # rule-only regions without stations have no folder in csv/ yet
+        os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
 
     with open(output_path, mode, newline='', encoding='utf-8') as f:
         writer = csv.DictWriter(f, fieldnames=header, quoting=csv.QUOTE_NONNUMERIC)

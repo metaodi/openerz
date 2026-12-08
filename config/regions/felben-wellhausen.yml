@@ -1,0 +1,60 @@
+region: felben-wellhausen
+zip: 8552
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Felben-Wellhausen (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Felben-Wellhausen_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Kehricht in Felben-Wellhausen und Hof Wellenbergstrasse am Donnerstag.
+# Kartonsammelstelle beim Gemeindehaus. Grünabfuhr in Privatcontainern am Dienstag.
+# Häckseldienst im Frühling und Herbst, Daten auf dem Gemeindeaushang und der Website.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+
+  organic:
+    - schedule:
+        - every Tuesday from 2027-03-30 until 2027-10-26
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-11-09
+        - 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+
+  paper:
+    - schedule:
+        - 2027-02-17
+        - 2027-05-05
+        - 2027-08-25
+        - 2027-11-10
+
+  cardboard:
+    - schedule:
+        - 2027-02-17
+        - 2027-05-05
+        - 2027-08-25
+        - 2027-11-10
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag
