@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"sursee",6210,"Sammelhof Beck Umweltservice AG",True,True,True,True,"Allmendstrasse 5, 6210 Sursee"
+"sursee",6210,"Sammelhof Düring AG",True,True,True,True,"Grenadierstrasse 9, 6210 Sursee"
+"sursee",6210,"Nebensammelstelle Ringstrasse",False,True,True,True,"Ringstrasse (Sursee Park), 6210 Sursee"
+"sursee",6210,"Nebensammelstelle Merkurstrasse",False,True,True,False,"Merkurstrasse 2, 6210 Sursee"

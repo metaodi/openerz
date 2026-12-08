@@ -70,6 +70,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `staefa`
     - `stallikon`
     - `stgallen`
+    - `sursee`
     - `thalwil`
     - `udligenswil`
     - `uetikon`
@@ -176,6 +177,7 @@ The collection stations must be available as CSV with the following structure:
     - `staefa`
     - `stallikon`
     - `stgallen`
+    - `sursee`
     - `thalwil`
     - `udligenswil`
     - `uetikon`
@@ -379,6 +381,15 @@ The weekly collections (waste, bulky goods, organic) are generated from rules in
 Wallisellen lists all collections in a [table on the municipality website](https://www.wallisellen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), split into the areas `Blau` and `Gelb`.
 The table only contains collections from today on, older entries are kept from the cache.
 Bulky goods are collected together with the waste.
+
+### Sursee
+
+Sursee (canton of Lucerne, member of GALL) lists all collections in a [table on the municipality website](https://www.sursee.ch/abfallsammlung) (i-web, parsed with `openerzpy.parse_iweb`; the page is `/abfallsammlung`, not `/abfalldaten`).
+The table only contains collections from today on, older entries are kept from the cache.
+From 2027, the waste collection alternates between "Kehrichtabfuhr" and "Kehrichtabfuhr + Aussentour": the area `stadt` is served every Thursday, the area `aussentour` every other Thursday.
+The streets of the Aussentour are not published, the areas have to be checked once the Entsorgungskalender 2027 is published.
+In December 2026 the waste collection is missing in the table, it is generated from a rule in [`sursee.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/sursee.yml) based on the [Entsorgungskalender 2026](https://www.sursee.ch/publikationen/594803) (every Thursday).
+Bulky goods are collected together with the waste, paper and cardboard together.
 
 ### Hochfelden
 
