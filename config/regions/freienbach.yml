@@ -1,0 +1,33 @@
+region: freienbach
+zip: 8808
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-08
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/freienbach.csv
+
+# Freienbach (Kanton Schwyz, Bezirk Höfe) mit den Dörfern Pfäffikon, Freienbach, Wilen, Bäch und Hurden.
+# Grüngut, Karton, Altpapier, Häckselservice und Nachholtage der Kehrichtabfuhr kommen aus der Tabelle
+# https://www.freienbach.ch/sammelstellenentsorgunglist (freienbach.py).
+# Altpapier wird in zwei Gebieten gesammelt: wilen-baech-freienbach und pfaeffikon-hurden.
+#
+# Kehricht und Sperrgut: "Jeweils Dienstag im ganzen Gemeindegebiet" (Regeltext in derselben Tabelle).
+# Fällt der Dienstag auf einen Feiertag, publiziert die Gemeinde einen Nachholtag in der Tabelle
+# (z.B. Mittwoch, 9.12.2026 für Mariä Empfängnis). Der Feiertag muss hier ausgeschlossen werden.
+# 2027 fällt kein Feiertag im Kanton Schwyz auf einen Dienstag.
+collections:
+  organic: ~
+  cardboard: ~
+  paper: ~
+  chipping_service: ~
+
+  waste:
+    - schedule: &kehricht
+        - weekly every Tuesday
+      exclude: &kehricht_ausfall
+        - 2026-12-08 # Mariä Empfängnis (Nachholtag 9.12.2026 aus der Tabelle)
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *kehricht_ausfall
