@@ -20,7 +20,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `volketswil` (Volketswil) based on the ICS files per Abfuhrkreis published by the municipality (areas `1` to `4` for waste and bulky goods)
 - New region `schwerzenbach` (Schwerzenbach) based on the ICS files published by the municipality
 - New region `galgenen` (Galgenen SZ) based on rules from the waste information on the municipality website and the Entsorgungsmerkblätter 2026/2027 (areas `galgenen`, `hinterberg` and `vorderberg`)
-- Collection stations for `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil` and `schwerzenbach`
+- New regions `riehen` (Riehen, areas `1` and `2`) and `bettingen` (Bettingen, area 2 of Riehen) based on the ICS files published by Riehen, completing the canton of Basel-Stadt
+- Collection stations for `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `riehen` and `bettingen`
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
 - New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
 - News section on the website (with RSS feed) to announce new data and new municipalities
@@ -31,6 +32,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - The `area` parameter of the calendar endpoint can be repeated to get the entries of several areas (e.g. `area=2&area=oekibus-dienstag`). The PDF format supports at most two areas, shown in two symbol columns side by side.
 
 ### Changed
+- The stations of `basel` no longer contain the collection points of Riehen and Bettingen, they are part of the new regions
 - The default `limit` of the calendar endpoint is now 10000 for ICS (was 500), so a subscribed calendar contains all entries. JSON keeps the default of 500. An explicit `limit` parameter is still respected.
 - Wiesendangen: fix 2026 data (no organic waste collection on 2026-01-03)
 - Wangen-Brüttisellen: fix 2026 data (organic waste in January, on 2026-05-26 and 2026-11-30, bulky goods on 2026-12-23 and 2026-12-30, no paper collection on 2026-04-04)

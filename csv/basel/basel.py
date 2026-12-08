@@ -91,6 +91,9 @@ def station_csv():
     output_rows = []
     for row in rows:
         print(row)
+        # the dataset contains the stations of Riehen and Bettingen as well, they have their own regions
+        if row['ort'] != 'Basel':
+            continue
         new_row = {
             'region': 'basel',
             'zip': row['plz'],

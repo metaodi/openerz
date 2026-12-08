@@ -10,6 +10,7 @@ csv/**/*.ics
 .claude/worktrees/*
 !csv/adliswil/adliswil_stationen.csv
 !csv/bassersdorf/bassersdorf_stationen.csv
+!csv/bettingen/bettingen_stationen.csv
 !csv/birmensdorf/birmensdorf_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
 !csv/embrach/embrach_stationen.csv
@@ -24,6 +25,7 @@ csv/**/*.ics
 !csv/oberengstringen/oberengstringen_stationen.csv
 !csv/oberrieden/oberrieden_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
+!csv/riehen/riehen_stationen.csv
 !csv/rueschlikon/rueschlikon_stationen.csv
 !csv/schlieren/schlieren_stationen.csv
 !csv/schoefflisdorf/schoefflisdorf_stationen.csv
