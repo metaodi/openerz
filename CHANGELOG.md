@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `test-claude` (Testgemeinde (bitte schliessen)) based on rules entered in the rule editor of the website
 - New region `staefa` (Stäfa) based on the ICS file published by the municipality
 - New region `uetikon` (Uetikon am See) based on the collection table on the municipality website and rules for the weekly collections
 - New region `wallisellen` (Wallisellen) based on the collection table on the municipality website (areas `Blau` and `Gelb`)

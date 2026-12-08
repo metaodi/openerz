@@ -51,6 +51,7 @@
         'seon': { name: 'Seon' },
         'staefa': { name: 'Stäfa' },
         'stgallen': { name: 'St. Gallen', areas: 'Gebiete A–K, L Ost und L West' },
+        'test-claude': { name: 'Testgemeinde (bitte schliessen)' },
         'thalwil': { name: 'Thalwil', areas: 'Zone A–C' },
         'uetikon': { name: 'Uetikon am See' },
         'unterengstringen': { name: 'Unterengstringen' },
