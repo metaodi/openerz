@@ -1,4 +1,8 @@
 region: basel
+name: Basel
+canton: BS
+bfs: 2701
+area_label: Zone A–H
 start_date: 2026-01-01
 end_date: 2026-12-31
 status: done

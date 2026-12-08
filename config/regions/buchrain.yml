@@ -1,4 +1,7 @@
 region: buchrain
+name: Buchrain
+canton: LU
+bfs: 1052
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

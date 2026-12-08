@@ -1,0 +1,79 @@
+# Gesetzliche und häufige Feiertage der Kantone.
+#
+# Verwendet von:
+# - lib/holidays.js: Feiertage im PDF-Kalender (Kanton aus `canton` der Region-Config)
+# - submit/holidays.py: Vorschläge für Ausnahmen im Regel-Editor (vorausgewählt für die aufgeführten Kantone)
+#
+# Pro Feiertag entweder `date` (MM-DD) oder `easter` (Abstand zum Ostersonntag in Tagen).
+# `cantons`: Kantone, in denen der Feiertag gilt; fehlt der Eintrag, gilt er überall.
+# `except`: alle Kantone ausser diesen.
+# Ob an einem Feiertag gesammelt wird, entscheidet jede Gemeinde selbst: die Ausnahmen
+# stehen weiterhin in `exclude` der Region-Config.
+
+holidays:
+  - name: Neujahr
+    name_en: New Year's Day
+    date: "01-01"
+  - name: Berchtoldstag
+    name_en: Berchtold's Day
+    date: "01-02"
+    cantons: [AG, BE, FR, GL, JU, LU, NE, OW, SG, SH, SO, TG, VD, ZG, ZH]
+  - name: Heilige Drei Könige
+    name_en: Epiphany
+    date: "01-06"
+    cantons: [SZ, TI, UR]
+  - name: Josefstag
+    name_en: Saint Joseph's Day
+    date: "03-19"
+    cantons: [NW, SZ, TI, UR, VS]
+  - name: Karfreitag
+    name_en: Good Friday
+    easter: -2
+    except: [TI, VS]
+  - name: Ostersonntag
+    name_en: Easter Sunday
+    easter: 0
+  - name: Ostermontag
+    name_en: Easter Monday
+    easter: 1
+    except: [VS]
+  - name: Tag der Arbeit
+    name_en: Labour Day
+    date: "05-01"
+    cantons: [BL, BS, JU, NE, SH, TG, TI, ZH]
+  - name: Auffahrt
+    name_en: Ascension Day
+    easter: 39
+  - name: Pfingstsonntag
+    name_en: Whit Sunday
+    easter: 49
+  - name: Pfingstmontag
+    name_en: Whit Monday
+    easter: 50
+    except: [VS]
+  - name: Fronleichnam
+    name_en: Corpus Christi
+    easter: 60
+    cantons: [AI, FR, JU, LU, NW, OW, SZ, TI, UR, VS, ZG, AG, SO]
+  - name: Nationalfeiertag
+    name_en: Swiss National Day
+    date: "08-01"
+  - name: Mariä Himmelfahrt
+    name_en: Assumption Day
+    date: "08-15"
+    cantons: [AI, FR, JU, LU, NW, OW, SZ, TI, UR, VS, ZG, AG, SO]
+  - name: Allerheiligen
+    name_en: All Saints' Day
+    date: "11-01"
+    cantons: [AI, FR, JU, LU, NW, OW, SZ, TI, UR, VS, ZG, AG, GL, SG, SO]
+  - name: Mariä Empfängnis
+    name_en: Immaculate Conception
+    date: "12-08"
+    cantons: [AI, LU, NW, OW, SZ, TI, UR, VS, ZG]
+  - name: Weihnachten
+    name_en: Christmas Day
+    date: "12-25"
+  - name: Stephanstag
+    name_en: St. Stephen's Day
+    date: "12-26"
+    except: [GE, JU, VD, VS]

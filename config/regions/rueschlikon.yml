@@ -1,4 +1,8 @@
 region: rueschlikon
+name: Rüschlikon
+canton: ZH
+bfs: 139
+area_label: Zone A und B
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

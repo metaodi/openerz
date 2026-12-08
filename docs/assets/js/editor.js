@@ -51,6 +51,7 @@
     var $ = function (id) { return document.getElementById(id); };
     var state = emptyState();
     var holidayCache = {};
+    var knownHolidays = {};  // date -> holiday (from /feiertage) of the shown years
     var gemeinden = [];
     var baseline = null;      // events of the loaded config (mode "aendern")
     var lastPreview = null;
@@ -140,15 +141,52 @@
         return {
             mode: 'neu', loaded: null, name: '', region: '', regionTouched: false, zip: '', kanton: 'ZH',
             start: year + '-01-01', end: year + '-12-31', areas: '', notes: [], cache: null,
+            // further metadata of the region that the editor keeps as it is (bfs, area_type, places, holidays)
+            meta: {},
             collections: [], holidays: {}, loadedYears: [], exclude: '',
+            // `holidays` in exclude: all holidays of the region (canton or `holidays` of the config)
+            allHolidays: true,
             url: '', note: '', rolle: '', person: ''
         };
     }
     function newCollection(type) {
         return {
             id: nextId++, type: type, area: '', station: '', description: '', zip: '',
-            locked: false, rules: [newRule('weekly')], exclude: ''
+            locked: false, rules: [newRule('weekly')], exclude: '',
+            // holiday_replacement: '' (none), a rule like 'next day', or 'custom' (mapping from the config)
+            replacement: '', replacementMap: null
         };
+    }
+
+    // choices for holiday_replacement (the rules of openerzpy/parse/parse_config.py)
+    var REPLACEMENTS = [['', 'kein Ersatz'], ['next day', 'am nächsten Tag'], ['previous day', 'am Tag davor']];
+    ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'].forEach(function (w, i) {
+        REPLACEMENTS.push(['next ' + w, 'am nächsten ' + WEEKDAYS[i]]);
+    });
+    ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'].forEach(function (w, i) {
+        REPLACEMENTS.push(['previous ' + w, 'am ' + WEEKDAYS[i] + ' davor']);
+    });
+
+    function replacementOptions(c) {
+        var opts = REPLACEMENTS.slice();
+        if (c.replacementMap) { opts.push(['custom', 'eigene Zuordnung (aus der Config)']); }
+        if (c.replacement && c.replacement !== 'custom' &&
+            !opts.some(function (o) { return o[0] === c.replacement; })) {
+            opts.push([c.replacement, c.replacement]);  // e.g. a fixed date for all holidays
+        }
+        return opts.map(function (o) {
+            return '<option value="' + esc(o[0]) + '"' + (o[0] === c.replacement ? ' selected' : '') + '>' + esc(o[1]) + '</option>';
+        }).join('');
+    }
+
+    function replacementLines(c) {
+        if (c.replacement === 'custom' && c.replacementMap) {
+            return ['holiday_replacement:'].concat(Object.keys(c.replacementMap).map(function (k) {
+                var name = /^\d{4}-\d{2}-\d{2}$/.test(k) && knownHolidays[k] ? knownHolidays[k].name : '';
+                return '  ' + yamlStr(k) + ': ' + yamlStr(String(c.replacementMap[k])) + comment(name);
+            }));
+        }
+        return c.replacement && c.replacement !== 'custom' ? ['holiday_replacement: ' + yamlStr(c.replacement)] : [];
     }
     function newRule(kind) {
         return {
@@ -228,9 +266,19 @@
         return lines;
     }
 
+    // holiday of the region: of the canton, or listed in `holidays` of the config (e.g. districts of Aargau)
+    function isRegionHoliday(d) {
+        var h = knownHolidays[d];
+        if (!h) { return false; }
+        var names = (state.meta || {}).holidays;
+        return names ? names.indexOf(h.name) >= 0 : h.default;
+    }
+
+    // excluded dates; with `holidays` only the ones that are not holidays of the region
     function holidayExcludes() {
         return Object.keys(state.holidays).sort().filter(function (d) {
-            return state.holidays[d].checked && d >= state.start && d <= state.end;
+            return state.holidays[d].checked && d >= state.start && d <= state.end &&
+                !(state.allHolidays && isRegionHoliday(d));
         }).map(function (d) { return d + comment(state.holidays[d].name); });
     }
 
@@ -238,6 +286,20 @@
         var out = [];
         state.notes.forEach(function (n) { out.push('#' + (n ? ' ' + n : '')); });
         out.push('region: ' + yamlStr(state.region || 'neue-gemeinde'));
+        // metadata of the region (website, PDF calendar, holidays)
+        out.push('name: ' + yamlStr(state.name.trim() || state.region || 'Neue Gemeinde'));
+        out.push('canton: ' + state.kanton);
+        var meta = state.meta || {};  // drafts saved before the metadata existed
+        var bfs = meta.bfs || bfsOf(state.name, state.kanton);
+        if (bfs) { out.push('bfs: ' + bfs); }
+        if ((state.areas || '').trim()) { out.push('area_label: ' + yamlStr(state.areas.trim())); }
+        if (meta.area_type) { out.push('area_type: ' + meta.area_type); }
+        if (meta.places && meta.places.length) {
+            out.push('places: ' + JSON.stringify(meta.places));
+        }
+        if (meta.holidays && meta.holidays.length) {
+            out.push('holidays: ' + JSON.stringify(meta.holidays));
+        }
         if (/^\d{4}$/.test(state.zip)) { out.push('zip: ' + state.zip); }
         out.push('start_date: ' + state.start);
         out.push('end_date: ' + state.end);
@@ -265,6 +327,7 @@
                 if (/^\d{4}$/.test(c.zip)) { item('zip: ' + c.zip); }
                 item('schedule:');
                 scheduleLines(c).forEach(function (l) { out.push('        - ' + l); });
+                replacementLines(c).forEach(function (l) { out.push('      ' + l); });
                 var ex = parseLines(c.exclude, true).items;
                 if (ex.length) {
                     out.push('      exclude:');
@@ -274,7 +337,7 @@
                 }
             });
         });
-        var global = holidayExcludes();
+        var global = (state.allHolidays ? ['holidays # alle Feiertage der Gemeinde'] : []).concat(holidayExcludes());
         parseLines(state.exclude, true).items.forEach(function (i) {
             global.push((i.date || yamlStr(i.rule)) + comment(i.comment));
         });
@@ -298,7 +361,10 @@
         s.regionTouched = true;
         s.zip = cfg.zip ? String(cfg.zip) : '';
         var g = findGemeinde(data.region);
-        s.kanton = (g && g.kanton) || 'ZH';
+        s.name = cfg.name || data.name;
+        s.kanton = cfg.canton || (g && g.kanton) || 'ZH';
+        s.areas = cfg.area_label || '';
+        ['bfs', 'area_type', 'places', 'holidays'].forEach(function (k) { if (cfg[k]) { s.meta[k] = cfg[k]; } });
         s.start = String(cfg.start_date);
         s.end = String(cfg.end_date);
         s.notes = data.notizen || [];
@@ -318,6 +384,13 @@
                 col.station = c.station || '';
                 col.description = c.description || '';
                 col.zip = c.zip ? String(c.zip) : '';
+                var hr = c.holiday_replacement;
+                if (hr && typeof hr === 'object') {
+                    col.replacement = 'custom';
+                    col.replacementMap = hr;
+                } else {
+                    col.replacement = hr ? String(hr) : '';
+                }
                 col.rules = [];
                 var dates = [];
                 (c.schedule || []).forEach(function (entry) {
@@ -345,9 +418,12 @@
         // Holidays of the loaded years that are not excluded stay unchecked.
         for (var y = parseInt(s.start, 10); y <= parseInt(s.end, 10); y++) { s.loadedYears.push(y); }
         var rest = [];
+        s.allHolidays = false;
         (cfg.exclude || []).forEach(function (e) {
             e = String(e);
-            if (/^\d{4}-\d{2}-\d{2}$/.test(e)) {
+            if (e.trim().toLowerCase() === 'holidays') {
+                s.allHolidays = true;
+            } else if (/^\d{4}-\d{2}-\d{2}$/.test(e)) {
                 s.holidays[e] = { name: cmts[e] || '', checked: true, fromFile: true };
             } else {
                 rest.push({ rule: e, comment: cmts[e] || '' });
@@ -355,6 +431,15 @@
         });
         s.exclude = linesText(rest);
         return s;
+    }
+
+    // BFS number of the municipality with this name (and canton), from the research list
+    function bfsOf(name, kanton) {
+        var matches = gemeinden.filter(function (g) { return g.name === String(name).trim() && g.bfs; });
+        if (matches.length > 1) {
+            matches = matches.filter(function (g) { return g.kanton === kanton; });
+        }
+        return matches.length === 1 ? matches[0].bfs : null;
     }
 
     function findGemeinde(region) {
@@ -398,20 +483,25 @@
                 });
             });
             // other dates from the loaded file stay in the list (e.g. 24.12.)
+            knownHolidays = known;
             renderHolidays(known);
             update();
         }).catch(function () { renderHolidays({}); });
     }
 
     function renderHolidays(known) {
+        $('ed-all-holidays').checked = !!state.allHolidays;
         var dates = Object.keys(state.holidays).sort().filter(function (d) {
             return d >= state.start && d <= state.end;
         });
         $('ed-holidays').innerHTML = dates.length ? dates.map(function (d) {
             var h = state.holidays[d];
             var isHoliday = !!known[d];
-            return '<label class="ed-holiday' + (isHoliday && !known[d].default ? ' ed-holiday--other' : '') + '">' +
-                '<input type="checkbox" data-holiday="' + d + '"' + (h.checked ? ' checked' : '') + '>' +
+            // covered by `holidays`: always excluded
+            var covered = state.allHolidays && isRegionHoliday(d);
+            return '<label class="ed-holiday' + (isHoliday && !isRegionHoliday(d) ? ' ed-holiday--other' : '') + '">' +
+                '<input type="checkbox" data-holiday="' + d + '"' + (h.checked || covered ? ' checked' : '') +
+                (covered ? ' disabled' : '') + '>' +
                 '<span class="ed-holiday__date">' + WEEKDAYS_SHORT[weekdayOf(d)] + ' ' + fmt(d) + '</span>' +
                 '<span>' + esc(h.name || 'Ausnahme') + '</span></label>';
         }).join('') : '<p class="hint">Keine Feiertage im gewählten Zeitraum.</p>';
@@ -499,6 +589,9 @@
                 '<button type="button" class="oe-btn oe-btn--ghost oe-btn--small" data-action="add-rule">+ Regel</button>' +
                 '<button type="button" class="oe-btn oe-btn--ghost oe-btn--small" data-action="add-dates">+ Einzelne Daten</button>' +
                 '</div>' +
+                '<div class="field ed-col__replacement"><label>Ersatztermin, wenn die Abfuhr auf einen Feiertag fällt</label>' +
+                '<div class="select select--small"><select data-col-field="replacement">' + replacementOptions(c) + '</select></div>' +
+                '<p class="hint">Sonntage und Feiertage werden übersprungen. Einzelne abweichende Ersatzdaten trägst du als Datum ein.</p></div>' +
                 '<details class="ed-col__more"' + (c.exclude || c.station || c.description ? ' open' : '') + '>' +
                 '<summary>Ausnahmen und weitere Angaben</summary>' +
                 '<div class="field"><label>Ausnahmen nur für diese Abfallart</label>' +
@@ -518,7 +611,6 @@
     function renderFields() {
         document.querySelector('input[name="ed-mode"][value="' + state.mode + '"]').checked = true;
         $('ed-load-field').hidden = state.mode !== 'aendern';
-        $('ed-areas-field').hidden = state.mode === 'aendern';
         $('ed-name').value = state.name;
         $('ed-region').value = state.region;
         $('ed-region').readOnly = state.mode === 'aendern';
@@ -554,7 +646,7 @@
     function update() {
         var yaml = buildYaml();
         $('ed-yaml').textContent = yaml;
-        var errs = parseLines(state.exclude, true).items.filter(function (i) { return i.rule && !/^every /i.test(i.rule); });
+        var errs = parseLines(state.exclude, true).items.filter(function (i) { return i.rule && !/^(every |holidays$)/i.test(i.rule); });
         document.querySelector('[data-errors="exclude"]').textContent = errs.length ?
             'Kein gültiges Datum: ' + errs.map(function (i) { return i.rule; }).join(', ') : '';
         saveDraft();
@@ -678,6 +770,16 @@
         if (f === 'name' && state.mode === 'neu' && !state.regionTouched) {
             state.region = slugify(state.name);
             $('ed-region').value = state.region;
+        }
+        if (f === 'name' && state.mode === 'neu') {
+            // known municipality: take over its canton (holidays)
+            var known = gemeinden.filter(function (g) { return g.name === state.name.trim() && g.kanton; });
+            if (known.length === 1 && known[0].kanton !== state.kanton) {
+                state.kanton = known[0].kanton;
+                $('ed-kanton').value = state.kanton;
+                state.holidays = {};
+                loadHolidays();
+            }
         }
         if (f === 'region') {
             state.regionTouched = true;
@@ -945,6 +1047,11 @@
         if (e.target.id === 'ed-load') { loadRegion(e.target.value); }
         if (e.target.dataset.holiday) {
             state.holidays[e.target.dataset.holiday].checked = e.target.checked;
+            update();
+        }
+        if (e.target.id === 'ed-all-holidays') {
+            state.allHolidays = e.target.checked;
+            renderHolidays(knownHolidays);
             update();
         }
     });

@@ -1,4 +1,10 @@
 region: zug
+name: Zug
+canton: ZG
+bfs: 1711
+area_label: nach Strasse
+area_type: street
+places: [Oberwil b. Zug]
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

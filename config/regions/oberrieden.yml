@@ -1,4 +1,7 @@
 region: oberrieden
+name: Oberrieden
+canton: ZH
+bfs: 137
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

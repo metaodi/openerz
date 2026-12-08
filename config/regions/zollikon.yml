@@ -1,4 +1,7 @@
 region: zollikon
+name: Zollikon
+canton: ZH
+bfs: 161
 zip: 8702
 start_date: 2027-01-01
 end_date: 2027-12-31
@@ -43,7 +46,7 @@ collections:
   cardboard:
     - schedule:
         - every first Friday of the month
-        - 2027-01-08 # Ersatzdatum für Neujahr
+      holiday_replacement: next friday
 
   metal:
     - schedule:
@@ -116,13 +119,4 @@ collections:
       description: "09.00 - 12.00 Uhr"
 
 exclude:
-  - 2027-01-01 # Neujahr, Freitag
-  - 2027-01-02 # Berchtoldstag, Samstag
-  - 2027-03-26 # Karfreitag, Freitag
-  - 2027-03-29 # Ostermontag, Montag
-  - 2027-05-01 # 1. Mai, Samstag
-  - 2027-05-06 # Auffahrt, Donnerstag
-  - 2027-05-17 # Pfingstmontag, Montag
-  - 2027-08-01 # 1. August, Sonntag
-  - 2027-12-25 # Weihnachten, Samstag
-  - 2027-12-26 # Stephanstag, Sonntag
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)

@@ -9,8 +9,11 @@ import json
 from schema import Schema, And, Or, Use, Optional, SchemaError
 import sys
 import os
+import re
 import logging
 from pprint import pformat
+
+from openerzpy import holidays as region_holidays
 
 
 log = logging.getLogger(__name__)
@@ -28,6 +31,144 @@ __location__ = os.path.realpath(
         os.path.dirname(__file__)
     )
 )
+
+
+CANTONS = [
+    "AG", "AI", "AR", "BE", "BL", "BS", "FR", "GE", "GL", "GR", "JU", "LU", "NE", "NW",
+    "OW", "SG", "SH", "SO", "SZ", "TG", "TI", "UR", "VD", "VS", "ZG", "ZH",
+]
+REQUIRED_METADATA = ["name", "canton", "bfs"]
+
+# keyword in `exclude`: all holidays of the region (canton or `holidays` of the config, see openerzpy/holidays.py)
+HOLIDAYS_KEYWORD = "holidays"
+
+
+def expand_excludes(config, excludes, start_date, end_date):
+    """Replace the keyword `holidays` in a list of exclusions by the holidays of the region."""
+    result = []
+    for slot in excludes:
+        if isinstance(slot, str) and slot.strip().lower() == HOLIDAYS_KEYWORD:
+            result += [d.isoformat() for d, _ in region_holidays.region_holidays(config, start_date.date(), end_date.date())]
+        else:
+            result.append(slot)
+    return result
+
+
+WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+REPLACEMENT_RE = re.compile(r"^(next|previous) (day|" + "|".join(WEEKDAYS) + r")$")
+
+
+def as_date(value):
+    """date for a date or an ISO string, None otherwise."""
+    if isinstance(value, datetime):
+        return value.date()
+    if isinstance(value, date):
+        return value
+    try:
+        return date.fromisoformat(str(value).strip())
+    except ValueError:
+        return None
+
+
+def replacement_spec(spec, holiday, name):
+    """
+    The replacement of a holiday from `holiday_replacement` of a collection: a rule
+    (e.g. `next day`) or a date for all holidays, or a mapping with the keys `default`,
+    the name of a holiday (see config/holidays.yml) or the date of a holiday.
+    The date takes precedence over the name, the name over `default`. Without a match: `none`.
+    """
+    if spec is None:
+        return "none"
+    if not isinstance(spec, dict):
+        return spec
+    for key, value in spec.items():
+        if as_date(key) == holiday:
+            return value
+    if name in spec:
+        return spec[name]
+    return spec.get("default", "none")
+
+
+def replacement_date(spec, holiday, blocked):
+    """
+    Replacement date of a collection on `holiday` according to `spec` (rule, date or `none`).
+    Rules skip Sundays and the dates in `blocked` (holidays of the region).
+    """
+    fixed = as_date(spec)
+    if fixed:
+        return fixed
+    rule = str(spec).strip().lower()
+    if rule == "none":
+        return None
+    m = REPLACEMENT_RE.match(rule)
+    if not m:
+        raise ValueError(
+            f"Unknown holiday replacement '{spec}' (next/previous day, next/previous <weekday>, none or a date)."
+        )
+    step = 1 if m.group(1) == "next" else -1
+    target = None if m.group(2) == "day" else WEEKDAYS.index(m.group(2))
+    candidate = holiday
+    for _ in range(21):
+        candidate += timedelta(days=step)
+        if candidate.weekday() == 6 or candidate in blocked:
+            continue
+        if target is None or candidate.weekday() == target:
+            return candidate
+    raise ValueError(f"No replacement found for {holiday} ('{spec}').")
+
+
+def holiday_replacements(config, collection, scheduled, remaining, start_date, end_date):
+    """
+    Replacement dates (`holiday_replacement` of a collection) for the scheduled dates
+    that were removed by an exclusion and are holidays of the region.
+    """
+    spec = collection.get("holiday_replacement")
+    if spec is None:
+        return []
+    margin = timedelta(days=21)
+    holidays = dict(region_holidays.region_holidays(config, (start_date - margin).date(), (end_date + margin).date()))
+    result = []
+    for day in sorted(scheduled - remaining):
+        if day not in holidays:
+            continue
+        replacement = replacement_date(replacement_spec(spec, day, holidays[day]), day, holidays)
+        if replacement:
+            result.append(replacement)
+    return result
+
+
+def check_holiday_replacements(config):
+    """
+    Errors in `holiday_replacement` of the collections of a (validated) config: keys must be `default`,
+    the name or the date of a holiday of the region, a fixed date under a name only if the holiday
+    occurs once in the period of the config.
+    """
+    start = as_date(config['start_date'])
+    end = as_date(config['end_date'])
+    holidays = region_holidays.region_holidays(config, start, end)
+    dates = {d for d, _ in holidays}
+    count = {}
+    for _, name in holidays:
+        count[name] = count.get(name, 0) + 1
+    errors = []
+    for waste_type, collections in config['collections'].items():
+        for collection in collections or []:
+            spec = collection.get('holiday_replacement')
+            if not isinstance(spec, dict):
+                continue
+            for key, value in spec.items():
+                where = f"holiday_replacement of {waste_type}: {key}"
+                key_date = as_date(key)
+                if key_date:
+                    if key_date not in dates:
+                        errors.append(f"{where} is no holiday of the region in the period of the config")
+                elif key != 'default':
+                    if key not in region_holidays.names():
+                        errors.append(f"{where} is no holiday (see config/holidays.yml)")
+                    elif as_date(value) and count.get(key, 0) != 1:
+                        errors.append(f"{where}: a fixed date needs the date of the holiday as key "
+                                      f"({key} occurs {count.get(key, 0)} times in the period)")
+    return errors
 
 
 def generate_events(config_path, verbose=False):
@@ -56,11 +197,19 @@ def generate_events(config_path, verbose=False):
             # build a new list, so the per-collection excludes do not end up
             # in the config's top-level list and apply to later collections
             excludes = list(config.get('exclude') or []) + list(collection.get('exclude') or [])
+            excludes = expand_excludes(config, excludes, start_date, end_date)
+            scheduled = {d.date() for d in ruleset.between(start_date, end_date, inc=True)}
             excluder = RuleExcluder(ruleset, start_date, end_date)
             for slot in excludes:
                 log.debug(f"Adding rule for {slot} (RuleExcluder)")
                 excluder.add_rule(slot)
-        
+
+            # replacement dates for the collections that fall on an excluded holiday
+            remaining = {d.date() for d in ruleset.between(start_date, end_date, inc=True)}
+            for replacement in holiday_replacements(config, collection, scheduled, remaining, start_date, end_date):
+                log.debug(f"Adding holiday replacement {replacement}")
+                ruleset.rdate(datetime.combine(replacement, datetime.min.time()))
+
             for col_date in ruleset.between(start_date, end_date, inc=True):
                 yield {
                     'region': region,
@@ -91,11 +240,26 @@ def load_config(config_path):
                      Optional("zip"): And(Use(int), lambda n: 1000 <= n <= 9999),
                      Optional("station"): And(str, len),
                      Optional("description"): And(str, len),
-                     Optional("exclude"): Or([str], [And(date, Use(lambda n: n.isoformat()))], None),
+                     Optional("exclude"): Or([Or(str, And(date, Use(lambda n: n.isoformat())))], None),
+                     # replacement dates for holidays: rule or date, or a mapping default/name/date -> rule or date
+                     Optional("holiday_replacement"): Or(str, date, {Or(str, date): Or(str, date)}),
                  }
              ], None)
         },
         Optional("zip"): And(Use(int), lambda n: 1000 <= n <= 9999),
+        # metadata of the region (website, PDF, research), required by validate_config.py
+        Optional("name"): And(str, len),
+        Optional("canton"): And(str, Use(str.upper), lambda c: c in CANTONS),
+        Optional("bfs"): And(int, lambda n: 1 <= n <= 9999),
+        # short description of the areas on the website, e.g. "Zone A–D"
+        Optional("area_label"): And(str, len),
+        # street: the areas are streets, zip: the areas are zip codes (the website asks for them)
+        Optional("area_type"): Or("street", "zip"),
+        # villages of the municipality the search of the website should find as well
+        Optional("places"): [And(str, len)],
+        # holidays of the region (names from config/holidays.yml), replaces the list of the canton,
+        # e.g. for the reformed districts of Aargau (without Fronleichnam)
+        Optional("holidays"): [And(str, len)],
         Optional("exclude"): Or([Or(str, And(date, Use(lambda n: n.isoformat())))], None),
         Optional("cache"): {
             Optional("calendar"): And(str, len),

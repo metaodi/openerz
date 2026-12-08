@@ -1,4 +1,7 @@
 region: oberengstringen
+name: Oberengstringen
+canton: ZH
+bfs: 245
 zip: 8102
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01
@@ -21,9 +24,7 @@ collections:
   waste:
     - schedule:
         - weekly every Friday
-        - 2026-12-24 # Ersatzdatum für Weihnachten
-        - 2026-12-31 # Ersatzdatum für Neujahr
-        - 2027-03-25 # Ersatzdatum für Karfreitag
+      holiday_replacement: previous day
       exclude:
         - 2026-12-25 # Weihnachten
         - 2027-01-01 # Neujahr
@@ -32,9 +33,7 @@ collections:
   bulky_goods:
     - schedule:
         - weekly every Friday
-        - 2026-12-24 # Ersatzdatum für Weihnachten
-        - 2026-12-31 # Ersatzdatum für Neujahr
-        - 2027-03-25 # Ersatzdatum für Karfreitag
+      holiday_replacement: previous day
       exclude:
         - 2026-12-25 # Weihnachten
         - 2027-01-01 # Neujahr

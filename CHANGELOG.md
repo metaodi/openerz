@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New endpoint `/api/regions.json` with the metadata of all regions (name, canton, BFS number, description of the areas)
+- The metadata of a region (`name`, `canton`, `bfs`, `area_label`, `area_type`, `places`) is part of its config file; the website, the PDF calendar and the rule editor use it instead of separate lists
+- Public holidays of all cantons in `config/holidays.yml`, used by the PDF calendar (canton from the region config) and the rule editor
+- Keyword `holidays` in `exclude` of a region config (top-level or per collection): excludes all holidays of the region, so the holiday dates no longer have to be updated every year. All configs that listed the holidays use it now (same dates as before), the rule editor writes it by default
+- `holiday_replacement` per collection of a region config: replacement dates for collections on an excluded holiday as rule (`next day`, `previous friday`, `none`, …), fixed date or per holiday (name or date). 83 collections use it instead of explicit replacement dates (same dates as before); the rule editor offers a choice per waste type
 - New regions of the 11 municipalities of the canton of Zug based on the JSON API of the ZEBA Sammelkalender: `baar`, `cham`, `huenenberg`, `menzingen`, `neuheim`, `oberaegeri`, `risch`, `steinhausen`, `unteraegeri`, `walchwil` and `zug`. The area is the street (split by house numbers where needed), addresses with an underground container (Unterflurcontainer) have no waste collection. Collection stations from recycling-map.ch
 - New region `staefa` (Stäfa) based on the ICS file published by the municipality
 - New region `uetikon` (Uetikon am See) based on the collection table on the municipality website and rules for the weekly collections
@@ -56,6 +61,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New regions for the 70 municipalities of the Verband KVA Thurgau (cantons of Thurgau and Schaffhausen, e.g. `frauenfeld`, `kreuzlingen`, `weinfelden`, `arbon`, `amriswil`, `romanshorn`, `stein-am-rhein`) based on rules from the Entsorgungspläne 2027 (PDF), with areas where the waste or organic collection differs within the municipality
 
 ### Changed
+- PDF calendar: the holidays follow the canton of the region for all regions (before, only Basel, St. Gallen and Seon had their own canton, all other regions used the holidays of the Canton of Zurich). If the holidays of a region differ from its canton (e.g. Seon in Bezirk Lenzburg without Fronleichnam), the list `holidays` of the region config replaces the one of the canton
 - Website: several areas can be selected (chips; for streets and long lists of areas a search field that adds the chosen areas as chips), e.g. for municipalities that divide waste and organic waste differently. The calendar subscription contains the dates of all selected areas, the PDF takes one or two selected areas (replaces the separate field for a second area in the PDF)
 - The stations of `basel` no longer contain the collection points of Riehen and Bettingen, they are part of the new regions
 - The default `limit` of the calendar endpoint is now 10000 for ICS (was 500), so a subscribed calendar contains all entries. JSON keeps the default of 500. An explicit `limit` parameter is still respected.

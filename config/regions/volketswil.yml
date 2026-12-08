@@ -1,4 +1,8 @@
 region: volketswil
+name: Volketswil
+canton: ZH
+bfs: 199
+area_label: Abfuhrkreise 1–4
 zip: 8604
 # ICS-Dateien mit Kehricht gibt es erst ab 2027 (2026 ohne Kehricht)
 start_date: 2027-01-01

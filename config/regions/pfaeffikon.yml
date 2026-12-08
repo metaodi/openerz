@@ -1,4 +1,8 @@
 region: pfaeffikon
+name: Pfäffikon ZH
+canton: ZH
+bfs: 177
+area_label: Sammelkreise 1–3
 zip: 8330
 start_date: 2026-01-01
 end_date: 2027-12-31

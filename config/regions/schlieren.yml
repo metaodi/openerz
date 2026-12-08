@@ -1,4 +1,8 @@
 region: schlieren
+name: Schlieren
+canton: ZH
+bfs: 247
+area_label: West und Ost
 zip: 8952
 # ICS-Feeds der Gemeinde-App enthalten nur Termine ab heute (erste Daten ab 07.12.2026)
 start_date: 2026-12-01

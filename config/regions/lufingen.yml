@@ -1,4 +1,7 @@
 region: lufingen
+name: Lufingen
+canton: ZH
+bfs: 63
 zip: 8426
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01
@@ -26,8 +29,7 @@ collections:
   waste:
     - schedule:
         - weekly every Monday
-        - 2027-03-30 # Ersatzdatum für Ostermontag
-        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next day
       exclude:
         - 2027-03-29 # Ostermontag
         - 2027-05-17 # Pfingstmontag
@@ -35,8 +37,7 @@ collections:
   bulky_goods:
     - schedule:
         - weekly every Monday
-        - 2027-03-30 # Ersatzdatum für Ostermontag
-        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next day
       exclude:
         - 2027-03-29 # Ostermontag
         - 2027-05-17 # Pfingstmontag

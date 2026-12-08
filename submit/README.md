@@ -10,7 +10,7 @@ Kleiner Dienst hinter der Seite [«Gemeinde hinzufügen/ändern»](https://metao
 | `GET /gemeinden` | Gemeinden mit Status aus `research/gemeinden.csv` und `config/regions/` |
 | `POST /preview` | Region-Config (YAML, Feld `yaml`) validieren, Termine und durch Ausnahmen entfallene Termine zurückgeben |
 | `POST /issue` | Vorschlag als GitHub-Issue erfassen (Formular) |
-| `GET /feiertage?jahr=2027&kanton=ZH` | Feiertage für den Regel-Editor (`default`: im Kanton vorausgewählt) |
+| `GET /feiertage?jahr=2027&kanton=ZH` | Feiertage für den Regel-Editor aus `config/holidays.yml` (`default`: im Kanton vorausgewählt) |
 | `GET /regionen/<region>` | aktuelle Config einer Region von GitHub (`main`), mit Kommentaren, für den Regel-Editor |
 | `POST /pr` | Pull Request aus dem Regel-Editor: neue Region (`modus: neu`) oder geänderte Regeln (`modus: aendern`) |
 
@@ -19,7 +19,8 @@ Der Dienst **merged nie etwas**. Er legt nur Issues und Pull Requests an:
 - Issues aus dem Formular, mit dem Label `neue-gemeinde`;
 - PRs aus dem Regel-Editor auf Branches `community/<region>-<id>`:
   - eine neue Region bekommt die Config und die mechanischen Schritte der Checkliste
-    (`test/test.api.js`, `REGIONS` in `docs/assets/js/app.js`, `CHANGELOG.md`), Label `neue-gemeinde`;
+    (`test/test.api.js`, `CHANGELOG.md`), Label `neue-gemeinde`. Name, Kanton, BFS-Nummer und Gebiete
+    stehen in der Config selbst (`name`, `canton`, `bfs`, `area_label`);
   - eine Änderung ersetzt nur die Config (Label `data-update`). Abfallarten aus der Datenquelle (`~`) und `cache`
     lassen sich nicht ändern, reine Skript-Regionen gar nicht. Der PR listet neue und entfallene Termine auf.
 Dateien lassen sich bewusst nicht hochladen: Ein PDF-Kalender muss auf der Webseite der Gemeinde verlinkt sein.

@@ -1,4 +1,10 @@
 region: menzingen
+name: Menzingen
+canton: ZG
+bfs: 1704
+area_label: nach Strasse
+area_type: street
+places: [Edlibach, Finstersee]
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

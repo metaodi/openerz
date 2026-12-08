@@ -1,4 +1,9 @@
 region: zurich
+name: Zürich
+canton: ZH
+bfs: 261
+area_label: nach Postleitzahl
+area_type: zip
 start_date: 2026-01-01
 end_date: 2026-12-31
 status: done

@@ -1,4 +1,9 @@
 region: root
+name: Root
+canton: LU
+bfs: 1065
+area_label: Root und Honau
+places: [Honau]
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

@@ -1,4 +1,8 @@
 region: riehen
+name: Riehen
+canton: BS
+bfs: 2703
+area_label: Zone 1 und 2
 zip: 4125
 start_date: 2026-01-01
 end_date: 2027-12-31

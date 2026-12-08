@@ -1,4 +1,8 @@
 region: duebendorf
+name: Dübendorf
+canton: ZH
+bfs: 191
+area_label: Kehrichtkreise 1–4
 start_date: 2026-01-01
 end_date: 2027-12-31
 zip: 8600

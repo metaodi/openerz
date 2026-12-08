@@ -1,4 +1,13 @@
 region: example-town
+# Metadaten der Region (Webseite, PDF-Kalender, Feiertage), Pflicht: name, canton, bfs
+name: Example-Town         # Anzeigename, z.B. "Langnau a. A."
+canton: ZH                 # Kantonskürzel, bestimmt die Feiertage (config/holidays.yml)
+bfs: 9999                  # BFS-Nummer der Gemeinde (research/gemeinden.csv)
+area_label: Zone A und B   # optional: kurze Beschreibung der Gebiete für die Webseite
+# area_type: street        # optional: Gebiete sind Strassen (street) oder Postleitzahlen (zip)
+# places: [Oberdorf]       # optional: Dörfer der Gemeinde, die die Suche der Webseite finden soll
+# holidays: [Neujahr, Karfreitag, …]  # optional: Feiertage der Region (Namen aus config/holidays.yml),
+#                                     # ersetzt die Liste des Kantons (z.B. Bezirke im Aargau)
 zip: 9999
 status: todo
 
@@ -7,12 +16,21 @@ collections:
     - area: a
       schedule:
         - weekly every Friday
-        - 2024-03-27 # Ersatzdatum für Karfreitag 
+      # Ersatztermin, wenn die Abfuhr auf einen (ausgeschlossenen) Feiertag fällt:
+      # next day / previous day / next <weekday> / previous <weekday> / none / ein Datum.
+      # Sonntage und Feiertage werden übersprungen.
+      holiday_replacement: previous day
       exclude: ~
     - area: b
       schedule:
-        - weekly every Thurday
-        - 2024-05-08 # Ersatzdatum für Auffahrt
+        - weekly every Thursday
+      # pro Feiertag abweichend: Schlüssel default, Name des Feiertags (config/holidays.yml) oder sein Datum;
+      # Datum vor Name vor default, ohne Treffer kein Ersatz
+      holiday_replacement:
+        default: next day
+        Karfreitag: previous day
+        2024-12-26: none          # Stephanstag 2024: kein Ersatz
+        2024-05-09: 2024-05-08    # Auffahrt 2024: fester Ersatztermin
       exclude: ~
   
   organic:
@@ -21,8 +39,7 @@ collections:
         - every 1st and 3rd Monday in Feb
         - weekly every Monday from March until December
         - every 2nd and 4th Monday in Dec
-        - 2024-04-03 # Ersatzdatum für Ostermontag
-        - 2024-05-22 # Ersatzdatum für Pfingsmontag
+        - 2024-04-03 # einzelne Ersatzdaten können auch weiterhin direkt im schedule stehen
       exclude: ~
 
   chipping_service:
@@ -52,14 +69,9 @@ collections:
       exclude:
         - 2024-02-14 # keine Kartonsammlung am Valentinstag
 
+# Ausnahmen für alle Sammlungen. `holidays` steht für alle Feiertage der Region im Zeitraum (Feiertage des
+# Kantons aus config/holidays.yml bzw. die Liste `holidays` oben), weitere Daten können dazukommen.
+# `holidays` ist auch im `exclude` einer einzelnen Sammlung möglich.
 exclude:
-  - 2024-01-01 # Neujahr
-  - 2024-01-02 # Berchtoldstag
-  - 2024-03-29 # Karfreitag
-  - 2024-04-01 # Ostermontag
-  - 2024-05-01 # 1. Mai
-  - 2024-05-09 # Auffahrt
-  - 2024-05-20 # Pfingstmontag
-  - 2024-08-01 # 1. August
-  - 2024-12-25 # Weihnachten
-  - 2024-12-26 # Stephanstag
+  - holidays
+  - 2024-10-05 # Chilbi

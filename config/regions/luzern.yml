@@ -1,4 +1,10 @@
 region: luzern
+name: Luzern
+canton: LU
+bfs: 1061
+area_label: nach Strasse
+area_type: street
+places: [Littau, Reussbühl]
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

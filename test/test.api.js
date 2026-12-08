@@ -166,6 +166,27 @@ describe('make sure the server is running (test.api)', function() {
         });
     });
 
+    describe('/api/regions.json is working', function() {
+        it('should return the metadata of the regions', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/regions.json'
+            });
+            response.statusCode.should.equal(200);
+            var regions = response.result.result;
+            regions.length.should.equal(response.result._metadata.total_count);
+            regions.forEach(function(r) {
+                r.should.have.properties('region', 'name', 'canton', 'bfs', 'types');
+            });
+            var byKey = Object.fromEntries(regions.map((r) => [r.region, r]));
+            byKey.langnau.name.should.equal('Langnau a. A.');
+            byKey.luzern.should.containEql({ canton: 'LU', bfs: 1061, area_type: 'street' });
+            byKey.luzern.places.should.containEql('Littau');
+            byKey.zurich.area_type.should.equal('zip');
+            byKey.thalwil.area_label.should.equal('Zone A–C');
+        });
+    });
+
     describe('/api/parameter/regions is working', function() {
         it('should return the correct parameters', async function() {
             var response = await server.inject({

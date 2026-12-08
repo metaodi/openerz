@@ -1,4 +1,8 @@
 region: opfikon
+name: Opfikon
+canton: ZH
+bfs: 66
+area_label: Glattpark und übrige Stadt (nur Karton)
 zip: 8152
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01
@@ -21,14 +25,14 @@ collections:
   waste:
     - schedule:
         - weekly every Thursday
-        - 2027-05-07 # Ersatzdatum für Auffahrt
+      holiday_replacement: next day
       exclude:
         - 2027-05-06 # Auffahrt
 
   bulky_goods:
     - schedule:
         - weekly every Thursday
-        - 2027-05-07 # Ersatzdatum für Auffahrt
+      holiday_replacement: next day
       exclude:
         - 2027-05-06 # Auffahrt
 

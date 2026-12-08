@@ -1,4 +1,7 @@
 region: glattfelden
+name: Glattfelden
+canton: ZH
+bfs: 58
 zip: 8192
 start_date: 2026-12-01
 end_date: 2027-12-31
@@ -12,21 +15,21 @@ collections:
   waste:
     - schedule:
         - every Thursday
-        - 2027-05-07 # anstelle Auffahrt
+      holiday_replacement: next day
       exclude:
         - 2027-05-06 # Auffahrt
 
   bulky_goods:
     - schedule:
         - every Thursday
-        - 2027-05-07 # anstelle Auffahrt
+      holiday_replacement: next day
       exclude:
         - 2027-05-06 # Auffahrt
 
   organic:
     - schedule:
         - every Thursday
-        - 2027-05-05 # anstelle Auffahrt
+      holiday_replacement: previous day
       exclude:
         - 2027-05-06 # Auffahrt
 

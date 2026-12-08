@@ -1,4 +1,7 @@
 region: wettswil
+name: Wettswil am Albis
+canton: ZH
+bfs: 14
 zip: 8907
 start_date: 2027-01-01
 end_date: 2027-12-31
@@ -13,8 +16,7 @@ collections:
   waste:
     - schedule:
         - weekly every Friday
-        - 2027-01-04 # Ersatzdatum für Neujahr
-        - 2027-03-27 # Ersatzdatum für Karfreitag
+      holiday_replacement: next day
       exclude:
         - 2027-01-01 # Neujahr
         - 2027-03-26 # Karfreitag
@@ -28,9 +30,9 @@ collections:
         - 2027-02-11
         - 2027-02-25
         - every Thursday from 2027-03-01 until 2027-12-02
-        - 2027-05-08 # Ersatzdatum für Auffahrt
         - 2027-12-16
         - 2027-12-30
+      holiday_replacement: next saturday
       exclude:
         - 2027-05-06 # Auffahrt
 

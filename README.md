@@ -119,7 +119,7 @@ Then you either create a python script or fill out the config file to generate t
 The details of the CSVs are described in the [README of the `csv` folder](https://github.com/metaodi/openerz/blob/main/csv/README.md).
 
 Apart from the config file:
-* Add the display name (and area description) of the municipality to `REGIONS` in `docs/assets/js/app.js` (explainer web app)
+* Add the metadata of the municipality to the config file (`name`, `canton`, `bfs`, optionally `area_label`, `area_type` and `places`, see [`config/example.yml`](https://github.com/metaodi/openerz/blob/main/config/example.yml)), they are used by the API (`/api/regions.json`), the website and the PDF calendar
 * Update the documentation in `csv/README.md`.
 * Add the correct entries in `.gitignore` (e.g. if you provide a static station CSV file)
 * Update the municipality count and list in `test/test.api.js`

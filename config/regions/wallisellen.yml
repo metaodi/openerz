@@ -1,4 +1,8 @@
 region: wallisellen
+name: Wallisellen
+canton: ZH
+bfs: 69
+area_label: Gebiet Blau und Gelb
 zip: 8304
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01

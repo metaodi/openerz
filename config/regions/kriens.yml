@@ -1,4 +1,9 @@
 region: kriens
+name: Kriens
+canton: LU
+bfs: 1059
+area_label: nach Strasse
+area_type: street
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

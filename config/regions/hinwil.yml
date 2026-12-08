@@ -1,4 +1,9 @@
 region: hinwil
+name: Hinwil
+canton: ZH
+bfs: 117
+area_label: "Dorf, Berg, Aussenrum und Industrie (je nach Abfallart anders eingeteilt)"
+places: [Wernetshausen, Girenbad, Ringwil, Hadlikon, Bossikon, Erlosen]
 zip: 8340
 start_date: 2027-01-01
 end_date: 2027-12-31

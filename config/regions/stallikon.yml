@@ -1,4 +1,8 @@
 region: stallikon
+name: Stallikon
+canton: ZH
+bfs: 13
+places: [Sellenbüren, Gamlikon]
 zip: 8143
 start_date: 2027-01-01
 end_date: 2027-12-31

@@ -1,4 +1,8 @@
 region: thalwil
+name: Thalwil
+canton: ZH
+bfs: 141
+area_label: Zone A–C
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

@@ -1,4 +1,7 @@
 region: hombrechtikon
+name: Hombrechtikon
+canton: ZH
+bfs: 153
 zip: 8634
 start_date: 2026-01-01
 end_date: 2026-12-31
@@ -8,14 +11,12 @@ collections:
   waste:
     - schedule:
         - weekly every Thursday
-        - 2026-01-03 # Ersatzdatum für Neujahr, Donnerstag
-        - 2026-05-16 # Ersatzdatum für Auffahrt
+      holiday_replacement: next saturday
 
   bulky_goods:
     - schedule:
         - weekly every Thursday
-        - 2026-01-03 # Ersatzdatum für Neujahr, Donnerstag
-        - 2026-05-16 # Ersatzdatum für Auffahrt
+      holiday_replacement: next saturday
   
   organic:
     - schedule:
@@ -45,14 +46,4 @@ collections:
       station: "Sammelstelle Holflüe"
 
 exclude:
-  # 2026
-  - 2026-01-01 # Neujahr, Donnerstag
-  - 2026-01-02 # Berchtoldstag, Freitag
-  - 2026-04-03 # Karfreitag, Freitag
-  - 2026-04-06 # Ostermontag, Montag
-  - 2026-05-01 # 1. Mai, Freitag
-  - 2026-05-14 # Auffahrt, Donnerstag
-  - 2026-05-25 # Pfingstmontag, Montag
-  - 2026-08-01 # 1. August, Samstag
-  - 2026-12-25 # Weihnachten, Freitag
-  - 2026-12-26 # Stephanstag, Samstag
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)

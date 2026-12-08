@@ -1,4 +1,10 @@
 region: schaffhausen
+name: Schaffhausen
+canton: SH
+bfs: 2939
+area_label: nach Strasse
+area_type: street
+places: [Hemmental, Herblingen, Buchthalen]
 start_date: 2026-01-01
 end_date: 2027-12-31
 zip: 8200

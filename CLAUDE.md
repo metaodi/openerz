@@ -6,6 +6,17 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
 ## Daten
 
 - Pro Region gibt es eine Config `config/regions/<region>.yml`. Aus ihnen stammt auch die Regionsliste der API.
+- Die Config enthält auch die Metadaten der Region (Pflicht: `name`, `canton`, `bfs`; optional `area_label`,
+  `area_type: street|zip`, `places`). API (`/api/regions.json`), Webseite, PDF-Kalender, Editor und
+  `research/build_*.py` lesen sie von dort; es gibt keine separaten Listen mehr in `app.js` oder `lib/`.
+- Feiertage pro Kanton stehen in `config/holidays.yml` (PDF-Kalender und Regel-Editor). Weichen die Feiertage einer
+  Region vom Kanton ab (z.B. reformierte Bezirke des Aargaus ohne Fronleichnam), ersetzt die Liste `holidays` der
+  Region-Config (Namen aus `holidays.yml`) die des Kantons. In `exclude` (oben oder pro Sammlung) steht `holidays`
+  für alle Feiertage der Region im Zeitraum, weitere Daten können dazukommen (z.B. `[holidays, 2027-10-02]`).
+  Ersatztermine pro Sammlung mit `holiday_replacement` (Regel wie `next day`/`previous friday`/`none`, festes Datum,
+  oder Zuordnung `default`/Feiertagsname/Feiertagsdatum, siehe `config/example.yml`); sie gelten nur für Termine, die
+  auf einen ausgeschlossenen Feiertag fallen, und überspringen Sonntage und Feiertage. Einzelne Ersatzdaten können
+  weiterhin explizit im `schedule` stehen.
 - `generate_csvs.sh` führt zuerst `csv/<region>/<region>.py` aus (falls vorhanden).
   Danach hängt es für jede Config mit `status: done` die Termine aus den Regeln an (`generate_from_config.py`).
   Kommt eine Abfallart aus Skript **und** Regel, dürfen sich die Daten nicht überschneiden, sonst entstehen Duplikate.
@@ -14,7 +25,7 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
 - Regionen mit sehr vielen Gebieten (Strassen, z.B. `luzern`) cachen die Termine pro Tour (`area` = Tour) und die
   Zuordnung Gebiet -> Tour separat (`cache: areas`, `cache/<region>_areas.csv`). Das Skript schreibt dann zusätzlich
   `<region>_tours.csv` und `<region>_areas.csv`; `compare_data.py` vergleicht diese statt `<region>.csv`.
-  Auf der Webseite brauchen solche Regionen `streetAreas: true` in `REGIONS` (Strasse muss gewählt werden).
+  Auf der Webseite brauchen solche Regionen `area_type: street` in der Config (Strasse muss gewählt werden).
 - Stationen: `csv/<region>/<region>_stationen.csv`, Spalten
   `"region","zip","name","oil","glass","metal","textile","description"` (Booleans als `True`/`False`).
   `export_parquet.js` liest sie für jede Region aus der Config. `csv/**/*.csv` ist gitignored, deshalb braucht
@@ -42,6 +53,8 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
 
 1. **Termine** – eine von drei Varianten:
    - **Regel-Config** (PDF/Website mit einfachen Regeln): nur `config/regions/<region>.yml`, siehe `config/example.yml`.
+   - In jedem Fall die Metadaten (`name`, `canton`, `bfs`, ggf. `area_label`, `area_type`, `places`) direkt nach `region:` eintragen.
+     Die BFS-Nummer steht in `research/gemeinden.csv`.
    - **Skript** `csv/<region>/<region>.py` (ICS, Open Data, i-web-Tabelle) plus Config mit `cache: calendar: cache/<region>.csv`.
      Den Cache mit `compare_data.write_cache(...)` schreiben (stabiles Format).
    - **i-web-Tabelle + Regeln** (z.B. `uetikon`, `wallisellen`, `schoefflisdorf`):
@@ -56,11 +69,10 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
 3. **Nachführen**:
    - `csv/README.md`: Regionslisten bei Calendar und Station, dazu ein Abschnitt zur Quelle;
    - `test/test.api.js`: Anzahl und sortierte Liste der Regionen;
-   - `docs/assets/js/app.js`: `REGIONS`, mit Gebieten falls vorhanden;
    - `CHANGELOG.md`: unter Unreleased → Added;
    - Tabelle der Regionstypen im Skill `.claude/skills/jahresupdate/SKILL.md`;
-   - `research/gemeinden.csv` neu erzeugen (`uv run research/build_gemeinden.py`, integrierte Gemeinden aller Kantone werden automatisch aufgenommen). Weicht der Slug vom Gemeindenamen ab,
-     `REGION_BFS` in `research/build_gemeinden.py` ergänzen.
+   - `research/gemeinden.csv` neu erzeugen (`uv run research/build_gemeinden.py`, integrierte Gemeinden aller Kantone werden
+     automatisch aufgenommen, die Zuordnung kommt aus `bfs` der Config).
 4. **News**: Gibt es in `docs/news/` einen Entwurf (`draft: true`), diesen ergänzen statt einen neuen Beitrag anzulegen.
 5. **Prüfen**:
    - Wochentage aller Regeltermine, Feiertage und Ersatzdaten gegen die Quelle abgleichen;

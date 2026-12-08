@@ -1,4 +1,7 @@
 region: schwerzenbach
+name: Schwerzenbach
+canton: ZH
+bfs: 197
 zip: 8603
 start_date: 2026-01-01
 end_date: 2027-12-31
