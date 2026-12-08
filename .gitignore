@@ -52,6 +52,8 @@ csv/**/*.ics
 !csv/winterthur/winterthur_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv
 !csv/dachsen/dachsen_stationen.csv
+!csv/buch-am-irchel/buch-am-irchel_stationen.csv
+!csv/henggart/henggart_stationen.csv
 
 # Quarto website (docs/)
 docs/_site/
