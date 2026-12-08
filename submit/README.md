@@ -6,20 +6,20 @@ Kleiner Dienst hinter dem Formular [«Gemeinde vorschlagen»](https://metaodi.ch
 | Endpoint | Zweck |
 |---|---|
 | `GET /isalive` | Health-Check |
-| `GET /config` | Einstellungen fürs Formular (Captcha-Site-Key, max. PDF-Grösse) |
+| `GET /config` | Einstellungen fürs Formular (Captcha-Site-Key, Arten der Quelle) |
 | `GET /gemeinden` | Gemeinden mit Status aus `research/gemeinden.csv` und `config/regions/` |
 | `POST /preview` | Region-Config (YAML, Feld `yaml`) validieren und Termine zurückgeben |
-| `POST /issue` | Vorschlag als GitHub-Issue erfassen (Formular, optional mit PDF) |
+| `POST /issue` | Vorschlag als GitHub-Issue erfassen (Formular) |
 
 Der Dienst **merged nie etwas**. Er legt nur Issues an (Label `neue Gemeinde`).
-Hochgeladene PDFs speichert er auf dem Branch `community-uploads`. Dieser Branch hat keine gemeinsame
-Geschichte mit `main` und wird nie gemergt.
+Dateien lassen sich bewusst nicht hochladen: Ein PDF-Kalender muss auf der Webseite der Gemeinde verlinkt sein.
+Ist der Kalender nicht online, beschreibt man im Formular die Regeln (später im Config-Editor).
 
 Schutz vor Missbrauch:
 
 - Rate-Limit: 5 Meldungen pro Stunde und IP, 60 Vorschauen pro Minute;
 - Honeypot-Feld;
-- nur PDFs bis 10 MB;
+- Anfragen max. 64 KB;
 - CORS nur für `SUBMIT_ALLOWED_ORIGINS`;
 - optional Cloudflare Turnstile als Captcha.
 
@@ -46,7 +46,6 @@ Tests: `uv run python -m unittest discover -s test/python`
 | `SUBMIT_REPO` | `metaodi/openerz` | |
 | `SUBMIT_ALLOWED_ORIGINS` | `https://metaodi.ch` + localhost | kommagetrennt |
 | `SUBMIT_LABELS` | `neue Gemeinde` | kommagetrennt |
-| `SUBMIT_UPLOAD_BRANCH` | `community-uploads` | |
 | `SUBMIT_ISSUES_PER_HOUR` | `5` | pro IP |
 | `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | – | optionales Captcha (Secret) |
 
@@ -56,14 +55,12 @@ Tests: `uv run python -m unittest discover -s test/python`
    - Name z.B. «OpenERZ Bot», Homepage `https://metaodi.ch/openerz/`;
    - Webhook: *Active* ausschalten;
    - Repository permissions:
-     - *Issues*: Read and write;
-     - *Contents*: Read and write (für die PDFs, später für die Config-PRs);
-     - *Pull requests*: Read and write (für den Config-Editor);
+     - *Issues*: Read and write (genügt für das Formular);
+     - für den Config-Editor kommen später *Contents* und *Pull requests* (Read and write) dazu;
    - *Only on this account*.
 
    Danach einen **Private Key** erzeugen und die **App ID** notieren.
    Die App installieren (*Install App* → *Only select repositories* → `metaodi/openerz`).
-   Tipp: Eine Branch-Protection auf `main` verhindert, dass die App (oder ein gestohlener Key) direkt auf `main` schreibt.
 2. Das **Label** `neue Gemeinde` im Repository anlegen.
 3. **fly-App** anlegen und Secrets setzen:
 

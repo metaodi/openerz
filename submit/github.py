@@ -5,7 +5,6 @@ Authenticates as a GitHub App (preferred: short-lived tokens, issues appear as t
 or with a static token (for local tests). Only the calls the service needs are implemented.
 """
 
-import base64
 import logging
 import threading
 import time
@@ -94,43 +93,6 @@ class GitHub:
         data = r.json()
         return {"number": data["number"], "url": data["html_url"]}
 
-    def ensure_orphan_branch(self, branch, readme):
-        """
-        Create `branch` as an orphan branch (no shared history with main) if it does not exist.
-        Used to store uploaded source files: the branch is never merged.
-        """
-        r = self.request("GET", f"/repos/{self.repo}/git/ref/heads/{branch}")
-        if r.status_code == 200:
-            return
-        if r.status_code != 404:
-            self._check(r)
-        r = self.request("POST", f"/repos/{self.repo}/git/trees", json={
-            "tree": [{"path": "README.md", "mode": "100644", "type": "blob", "content": readme}],
-        })
-        self._check(r)
-        tree = r.json()["sha"]
-        r = self.request("POST", f"/repos/{self.repo}/git/commits", json={
-            "message": f"Branch {branch} für Uploads anlegen", "tree": tree, "parents": [],
-        })
-        self._check(r)
-        commit = r.json()["sha"]
-        r = self.request("POST", f"/repos/{self.repo}/git/refs", json={
-            "ref": f"refs/heads/{branch}", "sha": commit,
-        })
-        # created concurrently by another request: fine
-        if r.status_code == 422 and "already exists" in r.text:
-            return
-        self._check(r)
-
-    def upload_file(self, branch, path, content, message):
-        r = self.request("PUT", f"/repos/{self.repo}/contents/{path}", json={
-            "message": message,
-            "content": base64.b64encode(content).decode("ascii"),
-            "branch": branch,
-        })
-        self._check(r)
-        return r.json()["content"]["html_url"]
-
 
 class DryRunGitHub:
     """Logs instead of writing to GitHub (local development, no credentials)."""
@@ -138,17 +100,8 @@ class DryRunGitHub:
     def __init__(self, repo):
         self.repo = repo
         self.issues = []
-        self.files = []
 
     def create_issue(self, title, body, labels=()):
         self.issues.append({"title": title, "body": body, "labels": list(labels)})
         log.info("DRY RUN: issue %r (labels %s)\n%s", title, list(labels), body)
         return {"number": 0, "url": f"https://github.com/{self.repo}/issues/new"}
-
-    def ensure_orphan_branch(self, branch, readme):
-        pass
-
-    def upload_file(self, branch, path, content, message):
-        self.files.append({"branch": branch, "path": path, "size": len(content)})
-        log.info("DRY RUN: upload %s (%d bytes) to %s", path, len(content), branch)
-        return f"https://github.com/{self.repo}/blob/{branch}/{path}"

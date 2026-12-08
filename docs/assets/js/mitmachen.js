@@ -101,9 +101,6 @@
         .then(function (r) { if (!r.ok) { throw new Error(r.status); } return r.json(); })
         .then(function (c) {
             config = c;
-            Array.prototype.forEach.call(document.querySelectorAll('[data-max-pdf]'), function (el) {
-                el.textContent = c.max_pdf_mb;
-            });
             if (c.turnstile_site_key) { loadCaptcha(c.turnstile_site_key); }
             return fetch(API + '/gemeinden').then(function (r) { return r.json(); });
         })
@@ -123,6 +120,29 @@
             if (!config) { showOffline(); }
         });
 
+    var URL_HINTS = {
+        pdf: 'Link zum PDF auf der Webseite der Gemeinde, z.B. https://www.meine-gemeinde.ch/abfallkalender.pdf',
+        papier: 'Falls es eine Seite der Gemeinde zum Thema Abfall gibt (optional).'
+    };
+    var NOTE_PLACEHOLDER = {
+        papier: 'z.B. Kehricht jeden Dienstag (Feiertag: am Mittwoch). Grüngut jeden Montag von März bis November, sonst jeden 2. Montag. Papier und Karton am ersten Samstag im Monat.'
+    };
+    var defaultUrlHint = $('mm-url-hint').textContent;
+    var defaultNotePlaceholder = form.bemerkung.placeholder;
+
+    function updateType() {
+        var type = form.quelle_typ.value;
+        $('mm-url-hint').textContent = URL_HINTS[type] || defaultUrlHint;
+        form.bemerkung.placeholder = NOTE_PLACEHOLDER[type] || defaultNotePlaceholder;
+        $('mm-bemerkung-label').innerHTML = type === 'papier'
+            ? 'Regeln <span class="mm-req" aria-hidden="true">*</span> <span class="muted">(wann wird was abgeholt?)</span>'
+            : 'Bemerkung <span class="muted">(optional)</span>';
+        form.bemerkung.rows = type === 'papier' ? 6 : 4;
+    }
+
+    Array.prototype.forEach.call(form.quelle_typ, function (radio) {
+        radio.addEventListener('change', updateType);
+    });
     gemeindeInput.addEventListener('input', updateStatus);
     form.addEventListener('input', function (e) {
         e.target.removeAttribute('aria-invalid');
@@ -139,12 +159,16 @@
         if (url && !/^https?:\/\/\S+\.\S+$/.test(url)) {
             return showError('Der Link muss mit http:// oder https:// beginnen.', 'quelle_url');
         }
-        var pdf = form.pdf.files[0];
-        if (pdf && config && pdf.size > config.max_pdf_mb * 1024 * 1024) {
-            return showError('Die Datei ist zu gross (max. ' + config.max_pdf_mb + ' MB).', 'pdf');
+        var type = form.quelle_typ.value;
+        var note = form.bemerkung.value.trim();
+        if (type === 'pdf' && !url) {
+            return showError('Bitte gib den Link zum PDF auf der Webseite der Gemeinde an. Ist der Kalender nicht online, wähle «Nicht online» und beschreibe die Regeln.', 'quelle_url');
         }
-        if (!url && !pdf && !form.bemerkung.value.trim()) {
-            return showError('Bitte gib einen Link oder ein PDF an, oder beschreibe in der Bemerkung, wo die Termine zu finden sind.', 'quelle_url');
+        if (type === 'papier' && note.length < 10) {
+            return showError('Bitte beschreibe, wann welche Abfälle abgeholt werden.', 'bemerkung');
+        }
+        if (!url && !note) {
+            return showError('Bitte gib einen Link an oder beschreibe in der Bemerkung, wo die Termine zu finden sind.', 'quelle_url');
         }
         if (!config) {
             window.open(issueUrl(), '_blank', 'noopener');

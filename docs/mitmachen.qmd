@@ -11,11 +11,11 @@ anchor-sections: false
     <div class="oe-section__head">
       <p class="eyebrow">Mitmachen</p>
       <h1 id="vorschlagen-title">Gemeinde vorschlagen</h1>
-      <p class="lead">Deine Gemeinde fehlt? Sag uns, wo sie ihre Abfuhrtermine publiziert. Ein Link oder das PDF des Abfallkalenders genügt – ein Konto brauchst du nicht.</p>
+      <p class="lead">Deine Gemeinde fehlt? Sag uns, wo sie ihre Abfuhrtermine publiziert. Ein Link zum Abfallkalender genügt – ein Konto brauchst du nicht.</p>
     </div>
 
     <ol class="mm-steps" aria-label="So geht es weiter">
-      <li><span class="step-num">1</span><div><strong>Du meldest die Quelle</strong><p>Kalender-Abo, PDF, Webseite oder App.</p></div></li>
+      <li><span class="step-num">1</span><div><strong>Du meldest die Quelle</strong><p>Einen Link – oder die Regeln, wenn der Kalender nicht online ist.</p></div></li>
       <li><span class="step-num">2</span><div><strong>Wir prüfen sie</strong><p>Deine Meldung erscheint öffentlich als Issue auf GitHub.</p></div></li>
       <li><span class="step-num">3</span><div><strong>Die Gemeinde kommt dazu</strong><p>Neue Gemeinden kündigen wir in den <a href="news.html">News</a> an.</p></div></li>
     </ol>
@@ -38,9 +38,10 @@ anchor-sections: false
         <legend class="label">Wie publiziert deine Gemeinde die Termine?</legend>
         <div class="mm-options" id="mm-quelle-typ">
           <label class="mm-option"><input type="radio" name="quelle_typ" value="ics"><span><strong>Kalender-Abo / ICS</strong><small>Termine zum Abonnieren oder als .ics-Datei</small></span></label>
-          <label class="mm-option"><input type="radio" name="quelle_typ" value="pdf"><span><strong>PDF</strong><small>Abfallkalender oder Merkblatt</small></span></label>
+          <label class="mm-option"><input type="radio" name="quelle_typ" value="pdf"><span><strong>PDF</strong><small>Abfallkalender oder Merkblatt auf der Webseite der Gemeinde</small></span></label>
           <label class="mm-option"><input type="radio" name="quelle_typ" value="html"><span><strong>Webseite</strong><small>Tabelle oder Liste mit Terminen</small></span></label>
           <label class="mm-option"><input type="radio" name="quelle_typ" value="app"><span><strong>App / Online-Dienst</strong><small>z.B. entsorglos oder eine Gemeinde-App</small></span></label>
+          <label class="mm-option"><input type="radio" name="quelle_typ" value="papier"><span><strong>Nicht online</strong><small>Nur gedruckt – ich beschreibe die Regeln</small></span></label>
           <label class="mm-option"><input type="radio" name="quelle_typ" value="unbekannt" checked><span><strong>Weiss nicht</strong><small>Ich habe nur einen Link</small></span></label>
         </div>
       </fieldset>
@@ -48,17 +49,11 @@ anchor-sections: false
       <div class="field">
         <label for="mm-url">Link zur Quelle</label>
         <input id="mm-url" name="quelle_url" type="url" inputmode="url" maxlength="500" placeholder="https://www.meine-gemeinde.ch/abfall">
-        <p class="hint">Zum Abfallkalender, zur ICS-Datei oder zur Abfallseite der Gemeinde.</p>
+        <p class="hint" id="mm-url-hint">Zum Abfallkalender, zur ICS-Datei oder zur Abfallseite der Gemeinde.</p>
       </div>
 
       <div class="field">
-        <label for="mm-pdf">PDF hochladen <span class="muted">(optional)</span></label>
-        <input id="mm-pdf" name="pdf" type="file" accept="application/pdf,.pdf">
-        <p class="hint">Max. <span data-max-pdf>10</span> MB. Die Datei wird öffentlich auf GitHub gespeichert – lade nur Dokumente hoch, die die Gemeinde selbst veröffentlicht hat.</p>
-      </div>
-
-      <div class="field">
-        <label for="mm-bemerkung">Bemerkung <span class="muted">(optional)</span></label>
+        <label for="mm-bemerkung" id="mm-bemerkung-label">Bemerkung <span class="muted">(optional)</span></label>
         <textarea id="mm-bemerkung" name="bemerkung" rows="4" maxlength="3000" placeholder="z.B. Die Gemeinde ist in zwei Gebiete aufgeteilt. Der Kalender für nächstes Jahr erscheint jeweils im Dezember."></textarea>
       </div>
 

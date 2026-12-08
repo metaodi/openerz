@@ -21,7 +21,8 @@ body:
       label: Wie publiziert die Gemeinde die Termine?
       options:
         - Kalender-Abo oder ICS-Datei
-        - PDF (Abfallkalender, Merkblatt)
+        - PDF auf der Webseite der Gemeinde
+        - nicht online (Regeln in der Bemerkung)
         - Webseite mit Terminen
         - App oder Online-Dienst (z.B. entsorglos, anthrazit)
         - weiss nicht
@@ -31,10 +32,10 @@ body:
     id: quelle_url
     attributes:
       label: Link zur Quelle
-      description: Link zum Abfallkalender, zur ICS-Datei oder zur Seite der Gemeinde.
+      description: Link zum Abfallkalender (auch PDF), zur ICS-Datei oder zur Seite der Gemeinde.
       placeholder: https://
   - type: textarea
     id: bemerkung
     attributes:
       label: Bemerkung
-      description: Gibt es mehrere Gebiete? Ist der Kalender für das nächste Jahr schon publiziert? Ein PDF kannst du hier auch anhängen.
+      description: Gibt es mehrere Gebiete? Ist der Kalender für das nächste Jahr schon publiziert? Ist er nicht online, beschreibe hier die Regeln (wann wird was abgeholt?).

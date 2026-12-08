@@ -87,21 +87,26 @@ class IssueTest(SubmitTestCase):
         self.assertIn("Stand Recherche", self.github.issues[0]["body"])
         self.assertIsNotNone(r.get_json()["status"])
 
-    def test_pdf_upload(self):
-        r = self.issue(quelle_url="", pdf=(io.BytesIO(b"%PDF-1.4 test"), "kalender.pdf"))
-        self.assertEqual(r.status_code, 200, r.get_json())
-        self.assertEqual(self.github.files[0]["branch"], "community-uploads")
-        self.assertTrue(self.github.files[0]["path"].startswith("quellen/testhausen/"))
-        self.assertIn("**PDF:**", self.github.issues[0]["body"])
-
-    def test_rejects_non_pdf(self):
-        r = self.issue(pdf=(io.BytesIO(b"<html>"), "kalender.pdf"))
+    def test_pdf_requires_link(self):
+        r = self.issue(quelle_url="", bemerkung="Der Kalender liegt im Gemeindehaus auf.")
         self.assertEqual(r.status_code, 400)
-        self.assertEqual(r.get_json()["field"], "pdf")
+        self.assertEqual(r.get_json()["field"], "quelle_url")
         self.assertEqual(self.github.issues, [])
 
+    def test_offline_requires_rules(self):
+        r = self.issue(quelle_typ="papier", quelle_url="")
+        self.assertEqual(r.get_json()["field"], "bemerkung")
+        r = self.issue(quelle_typ="papier", quelle_url="", bemerkung="Kehricht jeden Dienstag, Papier jeden 1. Samstag")
+        self.assertEqual(r.status_code, 200, r.get_json())
+        self.assertIn("### Regeln", self.github.issues[0]["body"])
+
+    def test_ignores_file_uploads(self):
+        r = self.issue(pdf=(io.BytesIO(b"%PDF-1.4 test"), "kalender.pdf"))
+        self.assertEqual(r.status_code, 200, r.get_json())
+        self.assertNotIn("PDF:", self.github.issues[0]["body"])
+
     def test_requires_source(self):
-        r = self.issue(quelle_url="")
+        r = self.issue(quelle_typ="html", quelle_url="")
         self.assertEqual(r.status_code, 400)
 
     def test_rejects_bad_url(self):

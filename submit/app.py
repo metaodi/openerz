@@ -3,13 +3,14 @@ OpenERZ submit service: accepts suggestions for new municipalities from the webs
 
 Endpoints:
   GET  /isalive    health check
-  GET  /config     settings the website needs (captcha site key, upload limit)
+  GET  /config     settings the website needs (captcha site key, source types)
   GET  /gemeinden  known municipalities and their status (from research/gemeinden.csv)
   POST /preview    validate a region config (YAML) and return the generated dates
-  POST /issue      create a GitHub issue for a new municipality (optionally with a PDF)
+  POST /issue      create a GitHub issue for a new municipality
 
-The service never merges anything: it only creates issues (and stores uploaded PDFs on a
-separate branch that is never merged). See submit/README.md for the configuration.
+The service never merges anything: it only creates issues. There are no file uploads: a PDF
+calendar must be linked on the website of the municipality, otherwise the rules are described.
+See submit/README.md for the configuration.
 """
 
 import csv
@@ -21,9 +22,8 @@ import tempfile
 import threading
 import time
 import unicodedata
-import uuid
 from collections import defaultdict, deque
-from datetime import date, datetime, timezone
+from datetime import date
 
 import requests
 import yaml
@@ -39,9 +39,10 @@ ROOT = os.environ.get("OPENERZ_ROOT") or os.path.dirname(os.path.dirname(os.path
 
 SOURCE_TYPES = {
     "ics": "Kalender-Abo oder ICS-Datei",
-    "pdf": "PDF (Abfallkalender, Merkblatt)",
+    "pdf": "PDF auf der Webseite der Gemeinde",
     "html": "Webseite mit Terminen",
     "app": "App oder Online-Dienst (z.B. entsorglos, anthrazit)",
+    "papier": "nicht online (Regeln beschrieben)",
     "unbekannt": "weiss nicht",
 }
 
@@ -51,7 +52,7 @@ ROLES = {
     "andere": "andere",
 }
 
-MAX_PDF_BYTES = 10 * 1024 * 1024
+MAX_REQUEST_BYTES = 64 * 1024
 MAX_PREVIEW_BYTES = 50 * 1024
 MAX_PREVIEW_DAYS = 2 * 366
 MAX_PREVIEW_RULES = 300
@@ -146,7 +147,7 @@ def make_github():
 
 def create_app(github=None, root=ROOT, verify_captcha=None):
     app = Flask(__name__)
-    app.config["MAX_CONTENT_LENGTH"] = MAX_PDF_BYTES + 512 * 1024
+    app.config["MAX_CONTENT_LENGTH"] = MAX_REQUEST_BYTES
     app.json.sort_keys = False  # keep the order of SOURCE_TYPES and ROLES
 
     gh = github or make_github()
@@ -154,7 +155,6 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
         "SUBMIT_ALLOWED_ORIGINS", "https://metaodi.ch,http://localhost:4200,http://127.0.0.1:4200"
     )
     labels = env_list("SUBMIT_LABELS", "neue Gemeinde")
-    upload_branch = os.environ.get("SUBMIT_UPLOAD_BRANCH", "community-uploads")
     turnstile_site_key = os.environ.get("TURNSTILE_SITE_KEY", "")
     turnstile_secret = os.environ.get("TURNSTILE_SECRET_KEY", "")
     gemeinden = load_gemeinden(root)
@@ -204,7 +204,7 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
 
     @app.errorhandler(413)
     def too_large(_e):
-        return error(f"Die Datei ist zu gross (max. {MAX_PDF_BYTES // (1024 * 1024)} MB).", 413, "pdf")
+        return error("Die Anfrage ist zu gross.", 413)
 
     @app.get("/isalive")
     def isalive():
@@ -214,7 +214,6 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
     def config():
         return jsonify({
             "turnstile_site_key": turnstile_site_key or None,
-            "max_pdf_mb": MAX_PDF_BYTES // (1024 * 1024),
             "source_types": SOURCE_TYPES,
             "roles": ROLES,
             "dry_run": isinstance(gh, DryRunGitHub),
@@ -308,36 +307,26 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
         note = (form.get("bemerkung") or "").strip()[:3000]
         name = one_line(form.get("name"), 80)
 
-        pdf = request.files.get("pdf")
-        pdf_bytes = None
-        if pdf and pdf.filename:
-            pdf_bytes = pdf.read(MAX_PDF_BYTES + 1)
-            if len(pdf_bytes) > MAX_PDF_BYTES:
-                return too_large(None)
-            if not pdf_bytes.startswith(b"%PDF-"):
-                return error("Die Datei ist kein PDF.", field="pdf")
-
-        if not source_url and not pdf_bytes and not note:
+        if source_type == "pdf" and not source_url:
             return error(
-                "Bitte gib einen Link oder ein PDF an, oder beschreibe in der Bemerkung, wo die Termine zu finden sind.",
+                "Bitte gib den Link zum PDF auf der Webseite der Gemeinde an. "
+                "Ist der Kalender nicht online, wähle «Nicht online» und beschreibe die Regeln.",
+                field="quelle_url",
+            )
+        if source_type == "papier" and len(note) < 10:
+            return error(
+                "Bitte beschreibe in der Bemerkung, wann welche Abfälle abgeholt werden.",
+                field="bemerkung",
+            )
+        if not source_url and not note:
+            return error(
+                "Bitte gib einen Link an oder beschreibe in der Bemerkung, wo die Termine zu finden sind.",
                 field="quelle_url",
             )
 
         known = gemeinden_by_name.get(gemeinde.lower())
-        slug = known["region"] if known and known["region"] else slugify(gemeinde)
 
-        pdf_url = None
         try:
-            if pdf_bytes:
-                today = datetime.now(timezone.utc).date().isoformat()
-                path = f"quellen/{slug}/{today}-{uuid.uuid4().hex[:8]}.pdf"
-                gh.ensure_orphan_branch(upload_branch, (
-                    "# Hochgeladene Quellen\n\n"
-                    "PDFs, die über das Formular auf der OpenERZ-Webseite hochgeladen wurden.\n"
-                    "Dieser Branch wird nie gemergt.\n"
-                ))
-                pdf_url = gh.upload_file(upload_branch, path, pdf_bytes, f"Quelle für {gemeinde} hochladen")
-
             lines = [
                 "_Diese Meldung wurde über das Formular auf der OpenERZ-Webseite erfasst._",
                 "",
@@ -345,13 +334,11 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
                 f"**Art der Quelle:** {SOURCE_TYPES[source_type]}",
                 f"**Link:** {neutralize(source_url) if source_url else '–'}",
             ]
-            if pdf_url:
-                lines.append(f"**PDF:** [{os.path.basename(pdf_url)}]({pdf_url})")
             if role:
                 lines.append(f"**Gemeldet von:** {ROLES[role]}" + (f" ({neutralize(name)})" if name else ""))
             elif name:
                 lines.append(f"**Gemeldet von:** {neutralize(name)}")
-            lines += ["", "### Bemerkung", "", quote(note) if note else "–", ""]
+            lines += ["", "### Regeln" if source_type == "papier" else "### Bemerkung", "", quote(note) if note else "–", ""]
             if known:
                 lines += [
                     "### Stand Recherche",

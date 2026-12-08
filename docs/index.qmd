@@ -340,7 +340,7 @@ Ja. Unter «Diesen Kalender abonnieren» gibt es für jedes Jahr ein PDF (A4 que
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
 ## Meine Gemeinde fehlt.
-[Schlag sie vor](mitmachen.qmd)! Ein Link zum Abfallkalender oder das PDF genügt, ein Konto brauchst du dafür nicht.
+[Schlag sie vor](mitmachen.qmd)! Ein Link zum Abfallkalender genügt, ein Konto brauchst du dafür nicht.
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
