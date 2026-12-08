@@ -82,6 +82,7 @@
         'staefa': { name: 'Stäfa' },
         'stallikon': { name: 'Stallikon', places: ['Sellenbüren', 'Gamlikon'] },
         'stgallen': { name: 'St. Gallen', areas: 'Gebiete A–K, L Ost und L West' },
+        'sursee': { name: 'Sursee', areas: 'Stadt und Aussentour (nur Kehricht und Sperrgut)' },
         'thalwil': { name: 'Thalwil', areas: 'Zone A–C' },
         'udligenswil': { name: 'Udligenswil' },
         'uetikon': { name: 'Uetikon am See' },
