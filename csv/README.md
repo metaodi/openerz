@@ -83,6 +83,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wallisellen`
     - `wangen-bruttisellen`
     - `weggis`
+    - `wettingen`
     - `wettswil`
     - `wetzikon`
     - `wiesendangen`
@@ -187,6 +188,7 @@ The collection stations must be available as CSV with the following structure:
     - `wallisellen`
     - `wangen-bruttisellen`
     - `weggis`
+    - `wettingen`
     - `wettswil`
     - `wetzikon`
     - `wiesendangen`
@@ -518,7 +520,13 @@ The table only contains collections from today on, older entries are kept from t
 The script to generate the CSV is `hinwil.py`. Waste, bulky goods and the chipping service are generated from rules in the config file [`hinwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hinwil.yml), based on the [Abfallplan 2027](https://www.hinwil.ch/_doc/7389289).
 Each waste type uses its own division of the municipality; the areas `dorf`, `berg`, `aussenrum` and `industrie` follow the cardboard Kreise, organic waste is only split into Dorf and Berg (incl. Industrie).
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH and Hinwil
+### Wettingen
+
+Wettingen publishes a yearly [Entsorgungskalender as PDF](https://www.wettingen.ch/_docn/3384614/2022_Entsorgungskalender_Web.pdf) (despite the file name, it contains the dates of the current year).
+The data is transferred manually into rules in the config file [`wettingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wettingen.yml).
+Waste and bulky goods are collected once a week, either on Tuesday or on Thursday depending on the address (areas `dienstag` and `donnerstag`).
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil and Wettingen
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

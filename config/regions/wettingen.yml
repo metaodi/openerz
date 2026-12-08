@@ -1,0 +1,63 @@
+region: wettingen
+zip: 5430
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Gemeinde Wettingen
+# https://www.wettingen.ch/_docn/3384614/2022_Entsorgungskalender_Web.pdf
+collections:
+  # Hauskehricht und Sperrgut: einmal wöchentlich, Dienstag oder Donnerstag (je nach Gebiet)
+  waste:
+    - area: Dienstag
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+    - area: Donnerstag
+      schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-08 # Ersatzdatum für Auffahrt
+        - 2027-05-29 # Ersatzdatum für Fronleichnam
+      exclude:
+        - 2027-05-06 # Auffahrt
+        - 2027-05-27 # Fronleichnam
+
+  bulky_goods:
+    - area: Dienstag
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+    - area: Donnerstag
+      schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-08 # Ersatzdatum für Auffahrt
+        - 2027-05-29 # Ersatzdatum für Fronleichnam
+      exclude:
+        - 2027-05-06 # Auffahrt
+        - 2027-05-27 # Fronleichnam
+
+  # Grüngut: wöchentlich am Mittwoch, im Januar, Februar und Dezember nur alle zwei Wochen
+  # (Ausfalldaten: 6./20. Januar, 3./17. Februar, 8./22. Dezember)
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - every Wednesday from 2027-03-01 until 2027-11-30
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+
+  # Altpapier und Karton (getrennt gebündelt)
+  paper:
+    - schedule:
+        - 2027-02-27
+        - 2027-06-19
+        - 2027-09-18
+        - 2027-12-18
+
+  cardboard:
+    - schedule:
+        - 2027-02-27
+        - 2027-06-19
+        - 2027-09-18
+        - 2027-12-18

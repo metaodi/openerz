@@ -95,6 +95,7 @@
         'wallisellen': { name: 'Wallisellen', areas: 'Gebiet Blau und Gelb' },
         'wangen-bruttisellen': { name: 'Wangen-Brüttisellen' },
         'weggis': { name: 'Weggis' },
+        'wettingen': { name: 'Wettingen', areas: 'Dienstag und Donnerstag (nur Kehricht und Sperrgut)' },
         'wettswil': { name: 'Wettswil am Albis' },
         'wetzikon': { name: 'Wetzikon', areas: 'Kreise 1–4' },
         'wiesendangen': { name: 'Wiesendangen', areas: 'Dorf und Aussenwachten' },

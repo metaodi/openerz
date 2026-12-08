@@ -1,4 +1,5 @@
 bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,format,plattform,verband,notizen
+4045,Wettingen,AG,Baden,21856,5430,wettingen,integriert,,,,,
 4209,Seon,AG,Lenzburg,5652,5703,seon,integriert,,,,,
 4231,Dietwil,AG,Muri,1417,6034 6042,dietwil,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 2701,Basel,BS,,177571,4001 4031 4051 4052 4053 4054 4055 4056 4057 4058 4059,basel,integriert,https://data.bs.ch/explore/dataset/100096/,api,data.bs.ch,,Abfuhrtermine und Recyclingstationen als Open Data (data.bs.ch); Abfuhrzonen A–H
