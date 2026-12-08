@@ -107,31 +107,4 @@ collections:
 
 # Feiertage im Kanton Schwyz
 exclude:
-  - 2026-01-01 # Neujahr
-  - 2026-01-06 # Dreikönigstag
-  - 2026-03-19 # Josefstag
-  - 2026-04-03 # Karfreitag
-  - 2026-04-06 # Ostermontag
-  - 2026-05-14 # Auffahrt
-  - 2026-05-25 # Pfingstmontag
-  - 2026-06-04 # Fronleichnam
-  - 2026-08-01 # 1. August
-  - 2026-08-15 # Mariä Himmelfahrt
-  - 2026-11-01 # Allerheiligen
-  - 2026-12-08 # Mariä Empfängnis
-  - 2026-12-25 # Weihnachten
-  - 2026-12-26 # Stephanstag
-  - 2027-01-01 # Neujahr
-  - 2027-01-06 # Dreikönigstag
-  - 2027-03-19 # Josefstag
-  - 2027-03-26 # Karfreitag
-  - 2027-03-29 # Ostermontag
-  - 2027-05-06 # Auffahrt
-  - 2027-05-17 # Pfingstmontag
-  - 2027-05-27 # Fronleichnam
-  - 2027-08-01 # 1. August
-  - 2027-08-15 # Mariä Himmelfahrt
-  - 2027-11-01 # Allerheiligen
-  - 2027-12-08 # Mariä Empfängnis
-  - 2027-12-25 # Weihnachten
-  - 2027-12-26 # Stephanstag
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)

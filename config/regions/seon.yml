@@ -86,25 +86,8 @@ collections:
       - 2027-05-07 # Ersatzdatum für Auffahrt
 
 exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
   # 2026
-  - 2026-01-01 # Neujahr, Donnerstag
-  - 2026-01-02 # Berchtoldstag, Freitag
-  - 2026-04-03 # Karfreitag, Freitag
-  - 2026-04-06 # Ostermontag, Montag
   - 2026-05-01 # 1. Mai, Freitag
-  - 2026-05-14 # Auffahrt, Donnerstag
-  - 2026-05-25 # Pfingstmontag, Montag
-  - 2026-08-01 # 1. August, Samstag
-  - 2026-12-25 # Weihnachten, Freitag
-  - 2026-12-26 # Stephanstag, Samstag
   # 2027
-  - 2027-01-01 # Neujahr, Freitag
-  - 2027-01-02 # Berchtoldstag, Samstag
-  - 2027-03-26 # Karfreitag, Freitag
-  - 2027-03-29 # Ostermontag, Montag
   - 2027-05-01 # 1. Mai, Samstag
-  - 2027-05-06 # Auffahrt, Donnerstag
-  - 2027-05-17 # Pfingstmontag, Montag
-  - 2027-08-01 # 1. August, Sonntag
-  - 2027-12-25 # Weihnachten, Samstag
-  - 2027-12-26 # Stephanstag, Sonntag

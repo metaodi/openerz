@@ -673,6 +673,7 @@ body.oe-editor #quarto-header .navbar-nav .nav-link[href$="mitmachen.html"],
 .ed-holidays { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: .35rem .75rem; }
 .ed-holiday { display: flex; gap: .5rem; align-items: center; font-size: .92rem; cursor: pointer; }
 .ed-holiday input { accent-color: var(--primary); }
+.ed-holiday--all { margin-bottom: .5rem; }
 .ed-holiday__date { font-variant-numeric: tabular-nums; color: var(--muted); min-width: 6.5rem; }
 .ed-holiday--other span:last-child { color: var(--muted); }
 

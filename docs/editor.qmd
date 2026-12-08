@@ -95,6 +95,8 @@ anchor-sections: false
         <fieldset class="oe-card ed-card">
           <legend class="ed-legend"><span class="step-num">3</span> Feiertage und Ausnahmen</legend>
           <p class="hint">An diesen Tagen fällt die Abfuhr für alle Abfallarten aus. Gibt es ein Ersatzdatum, zeigt die Vorschau einen Knopf dafür.</p>
+          <label class="ed-holiday ed-holiday--all"><input type="checkbox" id="ed-all-holidays" checked>
+            <span><strong>Alle Feiertage der Gemeinde</strong> (gilt jedes Jahr, schreibt <code>holidays</code> in die Config)</span></label>
           <div id="ed-holidays" class="ed-holidays"></div>
           <div class="field">
             <label for="ed-exclude">Weitere Ausnahmen <span class="muted">(optional)</span></label>

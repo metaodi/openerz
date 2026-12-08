@@ -51,6 +51,7 @@
     var $ = function (id) { return document.getElementById(id); };
     var state = emptyState();
     var holidayCache = {};
+    var knownHolidays = {};  // date -> holiday (from /feiertage) of the shown years
     var gemeinden = [];
     var baseline = null;      // events of the loaded config (mode "aendern")
     var lastPreview = null;
@@ -143,6 +144,8 @@
             // further metadata of the region that the editor keeps as it is (bfs, area_type, places, holidays)
             meta: {},
             collections: [], holidays: {}, loadedYears: [], exclude: '',
+            // `holidays` in exclude: all holidays of the region (canton or `holidays` of the config)
+            allHolidays: true,
             url: '', note: '', rolle: '', person: ''
         };
     }
@@ -230,9 +233,19 @@
         return lines;
     }
 
+    // holiday of the region: of the canton, or listed in `holidays` of the config (e.g. districts of Aargau)
+    function isRegionHoliday(d) {
+        var h = knownHolidays[d];
+        if (!h) { return false; }
+        var names = (state.meta || {}).holidays;
+        return names ? names.indexOf(h.name) >= 0 : h.default;
+    }
+
+    // excluded dates; with `holidays` only the ones that are not holidays of the region
     function holidayExcludes() {
         return Object.keys(state.holidays).sort().filter(function (d) {
-            return state.holidays[d].checked && d >= state.start && d <= state.end;
+            return state.holidays[d].checked && d >= state.start && d <= state.end &&
+                !(state.allHolidays && isRegionHoliday(d));
         }).map(function (d) { return d + comment(state.holidays[d].name); });
     }
 
@@ -290,7 +303,7 @@
                 }
             });
         });
-        var global = holidayExcludes();
+        var global = (state.allHolidays ? ['holidays # alle Feiertage der Gemeinde'] : []).concat(holidayExcludes());
         parseLines(state.exclude, true).items.forEach(function (i) {
             global.push((i.date || yamlStr(i.rule)) + comment(i.comment));
         });
@@ -364,9 +377,12 @@
         // Holidays of the loaded years that are not excluded stay unchecked.
         for (var y = parseInt(s.start, 10); y <= parseInt(s.end, 10); y++) { s.loadedYears.push(y); }
         var rest = [];
+        s.allHolidays = false;
         (cfg.exclude || []).forEach(function (e) {
             e = String(e);
-            if (/^\d{4}-\d{2}-\d{2}$/.test(e)) {
+            if (e.trim().toLowerCase() === 'holidays') {
+                s.allHolidays = true;
+            } else if (/^\d{4}-\d{2}-\d{2}$/.test(e)) {
                 s.holidays[e] = { name: cmts[e] || '', checked: true, fromFile: true };
             } else {
                 rest.push({ rule: e, comment: cmts[e] || '' });
@@ -426,20 +442,25 @@
                 });
             });
             // other dates from the loaded file stay in the list (e.g. 24.12.)
+            knownHolidays = known;
             renderHolidays(known);
             update();
         }).catch(function () { renderHolidays({}); });
     }
 
     function renderHolidays(known) {
+        $('ed-all-holidays').checked = !!state.allHolidays;
         var dates = Object.keys(state.holidays).sort().filter(function (d) {
             return d >= state.start && d <= state.end;
         });
         $('ed-holidays').innerHTML = dates.length ? dates.map(function (d) {
             var h = state.holidays[d];
             var isHoliday = !!known[d];
-            return '<label class="ed-holiday' + (isHoliday && !known[d].default ? ' ed-holiday--other' : '') + '">' +
-                '<input type="checkbox" data-holiday="' + d + '"' + (h.checked ? ' checked' : '') + '>' +
+            // covered by `holidays`: always excluded
+            var covered = state.allHolidays && isRegionHoliday(d);
+            return '<label class="ed-holiday' + (isHoliday && !isRegionHoliday(d) ? ' ed-holiday--other' : '') + '">' +
+                '<input type="checkbox" data-holiday="' + d + '"' + (h.checked || covered ? ' checked' : '') +
+                (covered ? ' disabled' : '') + '>' +
                 '<span class="ed-holiday__date">' + WEEKDAYS_SHORT[weekdayOf(d)] + ' ' + fmt(d) + '</span>' +
                 '<span>' + esc(h.name || 'Ausnahme') + '</span></label>';
         }).join('') : '<p class="hint">Keine Feiertage im gewählten Zeitraum.</p>';
@@ -581,7 +602,7 @@
     function update() {
         var yaml = buildYaml();
         $('ed-yaml').textContent = yaml;
-        var errs = parseLines(state.exclude, true).items.filter(function (i) { return i.rule && !/^every /i.test(i.rule); });
+        var errs = parseLines(state.exclude, true).items.filter(function (i) { return i.rule && !/^(every |holidays$)/i.test(i.rule); });
         document.querySelector('[data-errors="exclude"]').textContent = errs.length ?
             'Kein gültiges Datum: ' + errs.map(function (i) { return i.rule; }).join(', ') : '';
         saveDraft();
@@ -982,6 +1003,11 @@
         if (e.target.id === 'ed-load') { loadRegion(e.target.value); }
         if (e.target.dataset.holiday) {
             state.holidays[e.target.dataset.holiday].checked = e.target.checked;
+            update();
+        }
+        if (e.target.id === 'ed-all-holidays') {
+            state.allHolidays = e.target.checked;
+            renderHolidays(knownHolidays);
             update();
         }
     });

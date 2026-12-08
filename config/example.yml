@@ -61,14 +61,9 @@ collections:
       exclude:
         - 2024-02-14 # keine Kartonsammlung am Valentinstag
 
+# Ausnahmen für alle Sammlungen. `holidays` steht für alle Feiertage der Region im Zeitraum (Feiertage des
+# Kantons aus config/holidays.yml bzw. die Liste `holidays` oben), weitere Daten können dazukommen.
+# `holidays` ist auch im `exclude` einer einzelnen Sammlung möglich.
 exclude:
-  - 2024-01-01 # Neujahr
-  - 2024-01-02 # Berchtoldstag
-  - 2024-03-29 # Karfreitag
-  - 2024-04-01 # Ostermontag
-  - 2024-05-01 # 1. Mai
-  - 2024-05-09 # Auffahrt
-  - 2024-05-20 # Pfingstmontag
-  - 2024-08-01 # 1. August
-  - 2024-12-25 # Weihnachten
-  - 2024-12-26 # Stephanstag
+  - holidays
+  - 2024-10-05 # Chilbi

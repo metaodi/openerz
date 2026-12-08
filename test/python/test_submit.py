@@ -210,6 +210,14 @@ class EditorTest(unittest.TestCase):
         self.assertEqual(data["excluded"], [{"date": "2027-03-29", "waste_type": "waste", "area": ""}])
         self.assertIn({"date": "2027-03-30", "waste_type": "waste", "area": ""}, data["events"])
 
+    def test_preview_with_holidays_keyword(self):
+        yaml_text = NEW_CONFIG.replace("  - 2027-03-29 # Ostermontag", "  - holidays")
+        data = self.client.post("/preview", json={"yaml": yaml_text}).get_json()
+        excluded = {(e["date"], e["waste_type"]) for e in data["excluded"]}
+        self.assertIn(("2027-03-29", "waste"), excluded)  # Ostermontag
+        self.assertIn(("2027-05-17", "waste"), excluded)  # Pfingstmontag
+        self.assertNotIn({"date": "2027-03-29", "waste_type": "waste", "area": ""}, data["events"])
+
     def test_new_region(self):
         r = self.pr()
         self.assertEqual(r.status_code, 200, r.get_json())

@@ -12,6 +12,8 @@ import os
 import logging
 from pprint import pformat
 
+from openerzpy import holidays as region_holidays
+
 
 log = logging.getLogger(__name__)
 
@@ -35,6 +37,20 @@ CANTONS = [
     "OW", "SG", "SH", "SO", "SZ", "TG", "TI", "UR", "VD", "VS", "ZG", "ZH",
 ]
 REQUIRED_METADATA = ["name", "canton", "bfs"]
+
+# keyword in `exclude`: all holidays of the region (canton or `holidays` of the config, see openerzpy/holidays.py)
+HOLIDAYS_KEYWORD = "holidays"
+
+
+def expand_excludes(config, excludes, start_date, end_date):
+    """Replace the keyword `holidays` in a list of exclusions by the holidays of the region."""
+    result = []
+    for slot in excludes:
+        if isinstance(slot, str) and slot.strip().lower() == HOLIDAYS_KEYWORD:
+            result += [d.isoformat() for d, _ in region_holidays.region_holidays(config, start_date.date(), end_date.date())]
+        else:
+            result.append(slot)
+    return result
 
 
 def generate_events(config_path, verbose=False):
@@ -63,6 +79,7 @@ def generate_events(config_path, verbose=False):
             # build a new list, so the per-collection excludes do not end up
             # in the config's top-level list and apply to later collections
             excludes = list(config.get('exclude') or []) + list(collection.get('exclude') or [])
+            excludes = expand_excludes(config, excludes, start_date, end_date)
             excluder = RuleExcluder(ruleset, start_date, end_date)
             for slot in excludes:
                 log.debug(f"Adding rule for {slot} (RuleExcluder)")

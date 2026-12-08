@@ -126,9 +126,10 @@ Workflows "Check for new data" nehmen). Danach `end_date` aufs Zieljahr setzen u
      Regel-Gemeinden deshalb erst kurz vor Neujahr (bzw. nach der letzten Abfuhr des Jahres) einspielen.
    - Wiederkehrende Abfuhren als Regel (`weekly every Tuesday`, `every 1st Wednesday of the month` …),
      einzelne Daten als `YYYY-MM-DD # Kommentar`.
-   - `exclude:` mit den Feiertagen des Zieljahres (Neujahr, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai,
-     Auffahrt, Pfingstmontag, 1. August, Weihnachten, Stephanstag – nur jene, die laut Kalender ausfallen),
-     Wochentag als Kommentar. Ostern-abhängige Daten selbst berechnen (z.B. `python -c "from dateutil.easter import easter; print(easter(<jahr>))"`).
+   - `exclude:` mit `holidays` (alle Feiertage der Region, aus `config/holidays.yml` und `canton` bzw. `holidays`
+     der Config – gilt für jedes Jahr, muss also nicht nachgeführt werden). Prüfen, dass laut Kalender wirklich
+     an allen diesen Feiertagen nichts gesammelt wird; sonst `holidays` in der Config anpassen oder das Schlüsselwort
+     nur bei einzelnen Sammlungen verwenden. Weitere Ausfalltage als Datum mit Kommentar ergänzen.
    - Ersatzdaten (verschobene Abfuhren) explizit in den jeweiligen `schedule` aufnehmen.
 3. Generieren und prüfen:
    ```bash

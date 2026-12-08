@@ -7,7 +7,7 @@ import sys
 from pprint import pformat
 from openerzpy.parse import parse_config
 import pathlib
-import yaml
+from openerzpy import holidays
 
 __location__ = os.path.realpath(
     os.path.join(
@@ -28,8 +28,7 @@ logging.captureWarnings(True)
 
 try:
     regions = {}
-    with open(os.path.join(__location__, 'config', 'holidays.yml'), encoding='utf-8') as f:
-        holiday_names = {h['name'] for h in yaml.safe_load(f)['holidays']}
+    holiday_names = holidays.names()
     directory = os.path.join(__location__, 'config', 'regions')
     for config_path in pathlib.Path(directory).glob('*.yml'):
         # validate config

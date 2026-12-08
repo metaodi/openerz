@@ -66,13 +66,4 @@ collections:
 
 # Feiertage 2027
 exclude:
-  - 2027-01-01 # Neujahr
-  - 2027-01-02 # Berchtoldstag
-  - 2027-03-26 # Karfreitag
-  - 2027-03-29 # Ostermontag
-  - 2027-05-01 # Tag der Arbeit
-  - 2027-05-06 # Auffahrt
-  - 2027-05-17 # Pfingstmontag
-  - 2027-08-01 # Bundesfeier
-  - 2027-12-25 # Weihnachten
-  - 2027-12-26 # Stephanstag
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
