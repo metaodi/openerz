@@ -16,27 +16,43 @@
     // Display names and area hints of the regions (key = value of the `region` parameter).
     // Regions returned by the API but missing here are still shown with a generated name.
     // `places`: villages of the municipality that the search should find as well (e.g. «Pfäffikon SZ»).
+    // `streetAreas`: the areas are streets (e.g. Luzern), the street has to be chosen to see the dates.
     var REGIONS = {
+        'adligenswil': { name: 'Adligenswil' },
         'adliswil': { name: 'Adliswil' },
         'basel': { name: 'Basel', areas: 'Zone A–H' },
         'bassersdorf': { name: 'Bassersdorf' },
         'bettingen': { name: 'Bettingen' },
         'birmensdorf': { name: 'Birmensdorf' },
+        'buchrain': { name: 'Buchrain' },
+        'dierikon': { name: 'Dierikon' },
+        'dietwil': { name: 'Dietwil' },
         'duebendorf': { name: 'Dübendorf', areas: 'Kehrichtkreise 1–4' },
+        'ebikon': { name: 'Ebikon' },
         'embrach': { name: 'Embrach', areas: 'Ost und West' },
+        'emmen': { name: 'Emmen', places: ['Emmenbrücke'] },
         'freienbach': {
             name: 'Freienbach', areas: 'Pfäffikon / Hurden und Wilen / Bäch / Freienbach',
             places: ['Pfäffikon SZ', 'Hurden', 'Bäch', 'Wilen bei Wollerau']
         },
         'galgenen': { name: 'Galgenen', areas: 'Galgenen, Hinterberg und Vorderberg' },
+        'gisikon': { name: 'Gisikon' },
         'glattfelden': { name: 'Glattfelden' },
         'gossau-zh': { name: 'Gossau ZH', areas: 'Dorf und Aussenwachten' },
+        'greppen': { name: 'Greppen' },
         'hochfelden': { name: 'Hochfelden' },
         'hombrechtikon': { name: 'Hombrechtikon' },
         'horgen': { name: 'Horgen', areas: 'Zone A–D' },
+        'horw': { name: 'Horw', areas: 'nach Strasse', streetAreas: true },
+        'inwil': { name: 'Inwil', areas: 'nach Strasse', streetAreas: true },
         'kilchberg': { name: 'Kilchberg', areas: 'Zone A und B' },
+        'kriens': { name: 'Kriens', areas: 'nach Strasse', streetAreas: true },
         'langnau': { name: 'Langnau a. A.' },
         'lufingen': { name: 'Lufingen' },
+        'luzern': { name: 'Luzern', areas: 'nach Strasse', streetAreas: true, places: ['Littau', 'Reussbühl'] },
+        'malters': { name: 'Malters', areas: 'nach Strasse', streetAreas: true },
+        'meggen': { name: 'Meggen' },
+        'meierskappel': { name: 'Meierskappel' },
         'oberembrach': { name: 'Oberembrach', areas: 'Dorf und Höfe/Weiler (nur Kehricht und Sperrgut)' },
         'oberengstringen': { name: 'Oberengstringen' },
         'oberrieden': { name: 'Oberrieden' },
@@ -44,22 +60,28 @@
         'pfaeffikon': { name: 'Pfäffikon ZH', areas: 'Sammelkreise 1–3' },
         'richterswil': { name: 'Richterswil', areas: 'Zone A und B' },
         'riehen': { name: 'Riehen', areas: 'Zone 1 und 2' },
+        'root': { name: 'Root', areas: 'Root und Honau', places: ['Honau'] },
+        'rothenburg': { name: 'Rothenburg', areas: 'nach Strasse', streetAreas: true },
         'rueschlikon': { name: 'Rüschlikon', areas: 'Zone A und B' },
         'schlieren': { name: 'Schlieren', areas: 'West und Ost' },
         'schoefflisdorf': { name: 'Schöfflisdorf' },
+        'schwarzenberg': { name: 'Schwarzenberg' },
         'schwerzenbach': { name: 'Schwerzenbach' },
         'seon': { name: 'Seon' },
         'staefa': { name: 'Stäfa' },
         'stgallen': { name: 'St. Gallen', areas: 'Gebiete A–K, L Ost und L West' },
         'thalwil': { name: 'Thalwil', areas: 'Zone A–C' },
+        'udligenswil': { name: 'Udligenswil' },
         'uetikon': { name: 'Uetikon am See' },
         'unterengstringen': { name: 'Unterengstringen' },
         'urdorf': { name: 'Urdorf', areas: 'Ost und West' },
         'uster': { name: 'Uster', areas: 'Kehrichtkreise 1–4' },
+        'vitznau': { name: 'Vitznau' },
         'volketswil': { name: 'Volketswil', areas: 'Abfuhrkreise 1–4' },
         'waedenswil': { name: 'Wädenswil', areas: 'Zone A–D' },
         'wallisellen': { name: 'Wallisellen', areas: 'Gebiet Blau und Gelb' },
         'wangen-bruttisellen': { name: 'Wangen-Brüttisellen' },
+        'weggis': { name: 'Weggis' },
         'wetzikon': { name: 'Wetzikon', areas: 'Kreise 1–4' },
         'wiesendangen': { name: 'Wiesendangen', areas: 'Dorf und Aussenwachten' },
         'wil-zh': { name: 'Wil ZH' },
@@ -92,7 +114,8 @@
     var api = apiBase();
     var state = {
         regions: [],
-        areas: [],
+        areas: [],             // areas of the region (lower case, as in the URL)
+        areaNames: {},         // area (lower case) -> name as returned by the API, e.g. «Haldenstrasse 4-34 gerade»
         areasStatus: 'idle',   // idle | loading | ok | error (request for the areas of the region)
         region: '',
         area: '',
@@ -175,17 +198,11 @@
 
     function bindEvents() {
         bindCombo();
+        bindAreaCombo();
         bindMap();
         Array.prototype.forEach.call(document.querySelectorAll('[data-locate]'), function (btn) {
             if (!navigator.geolocation) { btn.hidden = true; return; }
             btn.addEventListener('click', function () { locate(btn); });
-        });
-        $('area').addEventListener('change', function (e) {
-            state.area = e.target.value;
-            state.pdfArea = '';
-            writeSelection();
-            renderAreas();
-            loadEntries();
         });
         $('pdf-area').addEventListener('change', function (e) {
             state.pdfArea = e.target.value;
@@ -260,6 +277,7 @@
         state.entries = [];
         state.available = [];
         state.areas = [];
+        state.areaNames = {};
         state.areasStatus = region ? 'loading' : 'idle';
         writeSelection();
         renderAreas();
@@ -276,6 +294,11 @@
                 if (token !== loadToken) { return; }
                 state.areasStatus = 'ok';
                 state.areas = uniqueAreas(areas);
+                state.areaNames = {};
+                areas.forEach(function (a) {
+                    var key = String(a).toLowerCase();
+                    if (!state.areaNames[key]) { state.areaNames[key] = String(a); }
+                });
                 if (state.area && state.areas.indexOf(state.area) < 0) {
                     state.area = '';
                 }
@@ -297,8 +320,10 @@
 
     function loadEntries() {
         updateVisibility();
-        // without a chosen area the entries of all areas are shown
-        if (!state.region || state.areasStatus !== 'ok') {
+        // without a chosen area the entries of all areas are shown (except for streets, see needsArea)
+        if (!state.region || state.areasStatus !== 'ok' || needsArea()) {
+            state.entries = [];
+            state.available = [];
             return;
         }
         var params = new URLSearchParams({ region: state.region, lang: 'de', sort: 'date', limit: '5000' });
@@ -386,7 +411,7 @@
     function updateVisibility() {
         var hasRegion = !!state.region;
         var areasOk = state.areasStatus === 'ok';
-        var ready = hasRegion && areasOk;
+        var ready = hasRegion && areasOk && !needsArea();
         $('area-field').hidden = !hasRegion;
         $('types-field').hidden = !ready || !state.available.length;
         $('results-content').hidden = !ready;
@@ -399,6 +424,10 @@
         } else if (state.areasStatus === 'loading') {
             empty.querySelector('h3').textContent = 'Gebiete werden geladen …';
             empty.querySelector('p').textContent = 'Einen Moment bitte.';
+        } else if (areasOk && needsArea()) {
+            empty.querySelector('h3').textContent = 'Wähle deine Strasse';
+            empty.querySelector('p').textContent = 'In ' + regionName(state.region) +
+                ' hängen die Abfuhrtermine von der Strasse ab, teilweise auch von der Hausnummer.';
         } else if (state.areasStatus === 'error') {
             empty.querySelector('h3').textContent = 'Keine Verbindung zum OpenERZ-API';
             empty.querySelector('p').textContent = 'Die Gebiete von ' + regionName(state.region) +
@@ -432,37 +461,173 @@
     }
 
     function renderAreas() {
-        var select = $('area');
-        var selectBox = $('area-field').querySelector('.select');
-        select.disabled = false;
+        var combo = $('area-combo');
+        var input = $('area-input');
+        input.disabled = false;
+        $('area-label').textContent = streetAreas() ? 'Strasse' : (zipAreas() ? 'Postleitzahl' : 'Gebiet');
+        input.placeholder = streetAreas() ? 'Strasse suchen …' : (zipAreas() ? 'PLZ suchen …' : 'Gebiet suchen …');
+        $('area-toggle').setAttribute('aria-label', streetAreas() ? 'Alle Strassen anzeigen' : 'Alle Gebiete anzeigen');
         if (state.areasStatus === 'loading') {
-            selectBox.hidden = false;
-            select.innerHTML = '<option value="">Gebiete werden geladen …</option>';
-            select.disabled = true;
+            combo.hidden = false;
+            closeAreaCombo();
+            input.value = '';
+            input.placeholder = 'Gebiete werden geladen …';
+            input.disabled = true;
             $('area-hint').textContent = '';
             return;
         }
         if (state.areasStatus === 'error') {
-            selectBox.hidden = true;
+            combo.hidden = true;
             $('area-hint').textContent = 'Die Gebiete konnten nicht geladen werden.';
             return;
         }
         if (!state.areas.length) {
-            $('area-field').querySelector('.select').hidden = true;
+            combo.hidden = true;
             $('area-hint').textContent = 'Für ' + regionName(state.region) + ' gibt es keine Aufteilung in Gebiete.';
             return;
         }
-        $('area-field').querySelector('.select').hidden = false;
-        var options = '<option value="">' + (zipAreas() ? 'Alle Postleitzahlen' : 'Alle Gebiete') + '</option>';
-        state.areas.forEach(function (a) {
-            options += '<option value="' + esc(a) + '">' + esc(areaLabel(a)) + '</option>';
-        });
-        select.innerHTML = options;
-        select.value = state.area;
+        combo.hidden = false;
+        syncAreaCombo(true);
         var info = REGIONS[state.region] && REGIONS[state.region].areas;
+        if (streetAreas()) {
+            $('area-hint').textContent = state.area ? '' : 'Tippe den Namen deiner Strasse ein. ' +
+                'Ist eine Strasse aufgeteilt, wähle den Abschnitt mit deiner Hausnummer.';
+            return;
+        }
         $('area-hint').textContent = (info ? 'Aufteilung: ' + info + '. ' : '') + (allAreas() ?
             'Angezeigt werden die Termine aller ' + (zipAreas() ? 'Postleitzahlen' : 'Gebiete') + '. Wähle ' + areaNoun() +
             ', um nur deine Termine zu sehen.' : '');
+    }
+
+    /* ---------------- Area search (combobox) ---------------- */
+
+    var areaCombo = { items: [], active: -1, open: false };
+
+    function allAreasLabel() { return zipAreas() ? 'Alle Postleitzahlen' : 'Alle Gebiete'; }
+
+    // the options of the area combobox: «all areas» (not for streets) and the areas matching the text
+    function areaItems(text) {
+        var query = norm(text);
+        var items = [];
+        if (!streetAreas() && !query) {
+            items.push({ value: '', label: allAreasLabel(), score: -1 });
+        }
+        state.areas.forEach(function (a, i) {
+            var label = areaLabel(a);
+            var score = query ? nameScore(query, norm(label)) : 0;
+            if (score < 0 && query) {
+                // «Zürich» is found with «zur…» and «zuer…» (see matchScore)
+                score = matchScore(query, label);
+            }
+            if (score >= 0) { items.push({ value: a, label: label, score: score, index: i }); }
+        });
+        // best matches first, otherwise in the order of the areas
+        return items.sort(function (a, b) { return a.score - b.score || (a.index || 0) - (b.index || 0); });
+    }
+
+    function bindAreaCombo() {
+        var input = $('area-input');
+        input.addEventListener('click', function () { openAreaCombo(true); });
+        input.addEventListener('input', function () { openAreaCombo(false); });
+        input.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                e.preventDefault();
+                if (!areaCombo.open) { openAreaCombo(true); return; }
+                moveAreaActive(e.key === 'ArrowDown' ? 1 : -1);
+            } else if (e.key === 'Enter') {
+                e.preventDefault();
+                if (areaCombo.open && areaCombo.items.length) {
+                    pickArea(areaCombo.items[areaCombo.active >= 0 ? areaCombo.active : 0]);
+                }
+            } else if (e.key === 'Escape') {
+                if (areaCombo.open) { e.preventDefault(); }
+                closeAreaCombo();
+                syncAreaCombo(true);
+            }
+        });
+        input.addEventListener('blur', function () {
+            setTimeout(function () {
+                if (document.activeElement !== input) { closeAreaCombo(); syncAreaCombo(); }
+            }, 150);
+        });
+        $('area-toggle').addEventListener('click', function () {
+            if (areaCombo.open) { closeAreaCombo(); return; }
+            input.focus();
+            openAreaCombo(true);
+        });
+        // mousedown instead of click: fires before the input loses focus
+        $('area-list').addEventListener('mousedown', function (e) {
+            var li = e.target.closest('[data-index]');
+            if (!li) { return; }
+            e.preventDefault();
+            pickArea(areaCombo.items[+li.getAttribute('data-index')]);
+        });
+    }
+
+    function openAreaCombo(showAll) {
+        var input = $('area-input');
+        if (input.disabled) { return; }
+        var text = showAll && input.value === areaInputValue() ? '' : input.value;
+        areaCombo.items = areaItems(text);
+        areaCombo.active = -1;
+        areaCombo.open = true;
+        var list = $('area-list');
+        if (!areaCombo.items.length) {
+            list.innerHTML = '<li class="combo__empty" role="presentation">' +
+                (streetAreas() ? 'Keine Strasse gefunden' : 'Kein Gebiet gefunden') + '</li>';
+        } else {
+            list.innerHTML = areaCombo.items.map(function (item, i) {
+                return '<li role="option" id="area-opt-' + i + '" data-index="' + i + '" class="combo__option"' +
+                    ' aria-selected="' + (item.value === state.area) + '"><span>' + esc(item.label) + '</span></li>';
+            }).join('');
+        }
+        list.hidden = false;
+        input.setAttribute('aria-expanded', 'true');
+        input.removeAttribute('aria-activedescendant');
+        var selected = list.querySelector('[aria-selected="true"]');
+        if (selected) { selected.scrollIntoView({ block: 'nearest' }); }
+    }
+
+    function closeAreaCombo() {
+        areaCombo.open = false;
+        $('area-list').hidden = true;
+        $('area-input').setAttribute('aria-expanded', 'false');
+        $('area-input').removeAttribute('aria-activedescendant');
+    }
+
+    function moveAreaActive(step) {
+        if (!areaCombo.items.length) { return; }
+        areaCombo.active = (areaCombo.active + step + areaCombo.items.length) % areaCombo.items.length;
+        Array.prototype.forEach.call($('area-list').children, function (li, i) {
+            li.classList.toggle('combo__option--active', i === areaCombo.active);
+        });
+        var el = $('area-opt-' + areaCombo.active);
+        $('area-input').setAttribute('aria-activedescendant', el.id);
+        el.scrollIntoView({ block: 'nearest' });
+    }
+
+    function pickArea(item) {
+        closeAreaCombo();
+        if (item.value !== state.area) {
+            state.area = item.value;
+            state.pdfArea = '';
+            writeSelection();
+            renderAreas();
+            loadEntries();
+        }
+        syncAreaCombo(true);
+    }
+
+    function areaInputValue() {
+        if (state.area) { return areaLabel(state.area); }
+        return streetAreas() ? '' : allAreasLabel();
+    }
+
+    function syncAreaCombo(force) {
+        var input = $('area-input');
+        if (input && (force || document.activeElement !== input)) {
+            input.value = areaInputValue();
+        }
     }
 
     function renderTypes() {
@@ -708,7 +873,7 @@
     // the PDF has room for a second area (e.g. the Ökibus tour in Dübendorf)
     function renderPdfArea() {
         var others = state.areas.filter(function (a) { return a !== state.area; });
-        $('pdf-area-field').hidden = !state.area || !others.length;
+        $('pdf-area-field').hidden = !state.area || !others.length || streetAreas();
         if (others.indexOf(state.pdfArea) < 0) { state.pdfArea = ''; }
         $('pdf-area').innerHTML = '<option value="">– kein zweites Gebiet –</option>' + others.map(function (a) {
             return '<option value="' + esc(a) + '"' + (a === state.pdfArea ? ' selected' : '') + '>' +
@@ -1303,6 +1468,9 @@
     function areaLabel(area) {
         if (REGIONS[state.region] && REGIONS[state.region].zipAreas) { return 'PLZ ' + area; }
         if (/^[a-z0-9]{1,2}$/i.test(area)) { return 'Gebiet ' + area.toUpperCase(); }
+        // names with capitals as in the data, e.g. «Haldenstrasse 4-34 gerade» or «Honau»
+        var name = state.areaNames[String(area).toLowerCase()];
+        if (name && name !== name.toLowerCase()) { return name; }
         return area.split(/(\s|-)/).map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join('');
     }
 
@@ -1334,7 +1502,10 @@
 
     function allAreas() { return state.areas.length > 1 && !state.area; }
     function zipAreas() { return !!(REGIONS[state.region] && REGIONS[state.region].zipAreas); }
-    function areaNoun() { return zipAreas() ? 'deine Postleitzahl' : 'dein Gebiet'; }
+    // the areas are streets (e.g. Luzern): too many to show all of them, the street has to be chosen
+    function streetAreas() { return !!(REGIONS[state.region] && REGIONS[state.region].streetAreas); }
+    function needsArea() { return streetAreas() && state.areas.length > 0 && !state.area; }
+    function areaNoun() { return zipAreas() ? 'deine Postleitzahl' : (streetAreas() ? 'deine Strasse' : 'dein Gebiet'); }
 
     function areaShort(area) {
         if (zipAreas()) { return area; }
