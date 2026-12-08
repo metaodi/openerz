@@ -89,6 +89,9 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   Christbaum 11.4×12.2, Sammelstelle offen 10.5×10.5; Papier/Karton steht als Text «P+K», Sonderabfall als «s».
   Ein gemeinsamer Parser (z.B. mit pdfplumber) könnte damit alle Gemeinden des Bezirks abdecken.
   Einzelne Gemeinden publizieren eigene Layouts (Stallikon: Textliste pro Monat).
+- **WordPress-Entsorgungskalender** (Gossau ZH, Fischenthal): Die Kategorie `/evt-kategorie/entsorgungskalender/` liefert
+  direkt ein ICS (`text/calendar`, `PRODID:GEMEINDE-GOSSAU:TERMINE-Entsorgungskalender`, wöchentliche Abfuhren als RRULE).
+  Der Feed enthält nur kommende Termine. `csv/gossau-zh/gossau-zh.py` liest dieses Format bereits.
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
 - **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
   und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`
