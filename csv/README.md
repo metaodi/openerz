@@ -29,8 +29,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `horgen`
     - `kilchberg`
     - `langnau`
+    - `lufingen`
+    - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
+    - `opfikon`
     - `richterswil`
     - `riehen`
     - `rueschlikon`
@@ -98,8 +101,11 @@ The collection stations must be available as CSV with the following structure:
     - `horgen`
     - `kilchberg`
     - `langnau`
+    - `lufingen`
+    - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
+    - `opfikon`
     - `richterswil`
     - `riehen`
     - `rueschlikon`
@@ -343,7 +349,28 @@ Only waste and bulky goods differ between the areas (`1`, `2`, `3` and `4`), all
 Schwerzenbach publishes [ICS files per year](https://www.schwerzenbach.ch/dienstleistungen/umwelt-und-bauen/recycling-und-entsorgung/digitaler-abfallkalender-1/) (one for all collections and one per waste type).
 The script [`schwerzenbach.py`](https://github.com/metaodi/openerz/blob/main/csv/schwerzenbach/schwerzenbach.py) reads the links to the files for all collections («für digitalen Kalender») from this page.
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil and Schwerzenbach
+### Lufingen
+
+Lufingen lists the collections of organic waste, paper, cardboard, metal, incombustibles (Grubengut) and special waste in a [table on the municipality website](https://www.lufingen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+Waste and bulky goods (every Monday) are generated from rules in the config file [`lufingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/lufingen.yml), based on the [regular collection](https://www.lufingen.ch/_rte/regelmaessigeranlass/519) on the municipality website.
+The replacement dates for holidays 2027 follow the pattern of the table and must be checked when the Abfallkalender 2027 is published.
+
+### Oberembrach
+
+Oberembrach lists the collections of organic waste, paper and cardboard, the chipping service and special waste in a [table on the municipality website](https://www.oberembrach.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+Waste and bulky goods are generated from rules in the config file [`oberembrach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberembrach.yml), based on the [Abfallkalender 2027](https://www.oberembrach.ch/online-schalter/160201/download):
+every Monday in the village (area `Dorf`), on Monday of odd calendar weeks in the hamlets and farms (area `Weiler`).
+
+### Opfikon
+
+Opfikon lists the collections of paper, cardboard, the chipping service and special waste in a [table on the municipality website](https://www.opfikon.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+Cardboard is collected additionally in Glattpark, so the cardboard dates are split into the areas `glattpark` and `stadt` (rest of the city).
+Waste and bulky goods (every Thursday) and organic waste (every Wednesday) are generated from rules in the config file [`opfikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/opfikon.yml), based on the [Entsorgungskalender 2027](https://www.opfikon.ch/_doc/7380352).
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Lufingen, Oberembrach and Opfikon
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

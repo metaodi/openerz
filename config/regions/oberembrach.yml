@@ -1,0 +1,57 @@
+region: oberembrach
+zip: 8425
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/oberembrach.csv
+
+# Grüngut, Papier und Karton, Häckselaktion und Sonderabfall kommen aus der Tabelle
+# https://www.oberembrach.ch/abfalldaten (oberembrach.py).
+# Kehricht und Sperrgut gemäss Abfallkalender 2027 (https://www.oberembrach.ch/online-schalter/160201/download):
+# im Dorf jeden Montag, in den Höfen/Weilern am Montag in den ungeraden Kalenderwochen.
+# Fällt ein Feiertag auf einen Montag, findet die Abfuhr am Dienstag statt.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  special: ~
+
+  waste:
+    - area: Dorf
+      schedule:
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: Weiler
+      schedule:
+        # ungerade Kalenderwochen (KW 53 und KW 1 folgen direkt aufeinander)
+        - 2026-12-14
+        - 2026-12-28
+        - every other Monday from 2027-01-04 until 2027-12-31
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+
+  bulky_goods:
+    - area: Dorf
+      schedule:
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: Weiler
+      schedule:
+        - 2026-12-14
+        - 2026-12-28
+        - every other Monday from 2027-01-04 until 2027-12-31
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+      exclude:
+        - 2027-03-29 # Ostermontag

@@ -1,0 +1,37 @@
+region: opfikon
+zip: 8152
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/opfikon.csv
+
+# Papier, Karton, Häckseldienst und Sonderabfall kommen aus der Tabelle https://www.opfikon.ch/abfalldaten (opfikon.py).
+# Karton wird im Glattpark zusätzlich gesammelt (Gebiete `glattpark` und `stadt`, nur für Karton).
+# Die wöchentlichen Abfuhren stammen aus dem Entsorgungskalender 2027 (https://www.opfikon.ch/_doc/7380352):
+# Hauskehricht und Sperrgut jeden Donnerstag, Grüngut jeden Mittwoch.
+# Verschiebedaten 2027: Hauskehricht/Sperrgut von Auffahrt (6.5.) auf Freitag, 7.5.2027.
+collections:
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  organic:
+    - schedule:
+        - weekly every Wednesday

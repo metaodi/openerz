@@ -21,7 +21,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `schwerzenbach` (Schwerzenbach) based on the ICS files published by the municipality
 - New region `galgenen` (Galgenen SZ) based on rules from the waste information on the municipality website and the Entsorgungsmerkblätter 2026/2027 (areas `galgenen`, `hinterberg` and `vorderberg`)
 - New regions `riehen` (Riehen, areas `1` and `2`) and `bettingen` (Bettingen, area 2 of Riehen) based on the ICS files published by Riehen, completing the canton of Basel-Stadt
-- Collection stations for `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `riehen` and `bettingen`
+- New regions `lufingen` (Lufingen), `oberembrach` (Oberembrach, areas `Dorf` and `Weiler` for waste and bulky goods) and `opfikon` (Opfikon, areas `glattpark` and `stadt` for cardboard) based on the collection tables on the municipality websites and rules for the weekly collections
+- Collection stations for `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `riehen`, `bettingen`, `lufingen`, `oberembrach` and `opfikon`
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
 - New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
 - News section on the website (with RSS feed) to announce new data and new municipalities
