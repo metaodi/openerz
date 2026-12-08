@@ -173,8 +173,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(50);
-            response.result.result.length.should.equal(50);
+            response.result._metadata.total_count.should.equal(52);
+            response.result.result.length.should.equal(52);
             response.result.result.should.deepEqual([
                 'adliswil',
                 'basel',
@@ -210,6 +210,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schwerzenbach',
                 'seon',
                 'staefa',
+                'stallikon',
                 'stgallen',
                 'thalwil',
                 'uetikon',
@@ -220,6 +221,7 @@ describe('make sure the server is running (test.api)', function() {
                 'waedenswil',
                 'wallisellen',
                 'wangen-bruttisellen',
+                'wettswil',
                 'wetzikon',
                 'wiesendangen',
                 'wil-zh',

@@ -1,0 +1,52 @@
+region: stallikon
+zip: 8143
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Stallikon (Bezirk Affoltern, mit Sellenbüren und Gamlikon), Abfallwesen über das Dienstleistungscenter Amt (DILECA).
+# Quelle: Abfallkalender 2027
+# https://www.stallikon.ch/public/upload/assets/6700/Stallikon_Abfallkalender_2027.pdf
+collections:
+  # Hauskehricht jeden Donnerstag, Auffahrt (6.5.) wird am Samstag 8.5. abgeholt.
+  # Sperrige Gegenstände mit Sperrgutmarke werden mit dem Kehricht mitgenommen.
+  waste:
+    - schedule: &kehricht
+        - weekly every Thursday
+        - 2027-05-08 # Ersatzdatum für Auffahrt
+      exclude: &kehricht_exclude
+        - 2027-05-06 # Auffahrt
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *kehricht_exclude
+
+  # Grüngut am Mittwoch: von März bis November wöchentlich, sonst alle 14 Tage.
+  # Christbäume werden an den ersten beiden Grünabfuhren im Januar mitgenommen.
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - every Wednesday from 2027-03-01 until 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+
+  # Papier und Karton werden alle zwei Monate am Freitag getrennt gesammelt
+  paper:
+    - schedule: &papier
+        - 2027-01-08
+        - 2027-03-05
+        - 2027-05-14
+        - 2027-07-09
+        - 2027-09-10
+        - 2027-11-12
+
+  cardboard:
+    - schedule: *papier
+
+  special:
+    - schedule:
+        - 2027-01-23
+      description: "Sammelstelle Püntenstrasse, 08.00 - 11.30 Uhr"

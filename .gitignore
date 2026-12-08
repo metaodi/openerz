@@ -54,6 +54,8 @@ csv/**/*.ics
 !csv/dachsen/dachsen_stationen.csv
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv
 !csv/henggart/henggart_stationen.csv
+!csv/stallikon/stallikon_stationen.csv
+!csv/wettswil/wettswil_stationen.csv
 
 # Quarto website (docs/)
 docs/_site/

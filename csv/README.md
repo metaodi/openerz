@@ -48,6 +48,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schwerzenbach`
     - `seon`
     - `staefa`
+    - `stallikon`
     - `stgallen`
     - `thalwil`
     - `uetikon`
@@ -58,6 +59,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `waedenswil`
     - `wallisellen`
     - `wangen-bruttisellen`
+    - `wettswil`
     - `wetzikon`
     - `wiesendangen`
     - `wil-zh`
@@ -127,6 +129,7 @@ The collection stations must be available as CSV with the following structure:
     - `schwerzenbach`
     - `seon`
     - `staefa`
+    - `stallikon`
     - `stgallen`
     - `thalwil`
     - `uetikon`
@@ -137,6 +140,7 @@ The collection stations must be available as CSV with the following structure:
     - `waedenswil`
     - `wallisellen`
     - `wangen-bruttisellen`
+    - `wettswil`
     - `wetzikon`
     - `wiesendangen`
     - `wil-zh`
@@ -437,7 +441,18 @@ Henggart lists the collections of organic waste, paper and cardboard, the chippi
 The table only contains collections from today on, older entries are kept from the cache. Place and time of the special waste collection are read from the detail page of the event.
 The script to generate the CSV is `henggart.py`. Waste and bulky goods (every Wednesday, collected by the [KEWY](https://kewy.ch/kehricht/)) are generated from rules in the config file [`henggart.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/henggart.yml).
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel and Henggart
+### Stallikon
+
+Stallikon publishes a yearly [Abfallkalender as PDF](https://www.stallikon.ch/public/upload/assets/6700/Stallikon_Abfallkalender_2027.pdf) with the collection dates per month as text.
+The data is transferred manually into rules in the config file [`stallikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/stallikon.yml).
+The waste management of the district of Affoltern is organised by the [Dienstleistungscenter Amt (DILECA)](https://www.dileca.ch/abfall.php).
+
+### Wettswil am Albis
+
+Wettswil am Albis publishes a yearly [Abfall-Kalender as PDF](https://www.wettswil.ch/public/upload/assets/10070/Abfallkalender%202027.pdf) (same layout as the calendars of the [DILECA](https://www.dileca.ch/abfall.php)).
+The data is transferred manually into rules in the config file [`wettswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wettswil.yml).
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon and Wettswil am Albis
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

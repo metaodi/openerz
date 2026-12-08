@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"stallikon",8143,"Sammelstelle Püntenstrasse",True,True,True,True,"Glas, Alu/Stahlblech, Altmetall, Textilien und Schuhe, Altöl; Püntenstrasse, Stallikon"
+"stallikon",8143,"Sammelstelle Sellenbüren",False,True,True,True,"Glas, Alu/Stahlblech, Textilien und Schuhe; Sellenbüren"
+"stallikon",8143,"Sammelstelle Buchenegg",False,True,False,False,"Glas; Parkplatz Buchenegg"
