@@ -2,9 +2,10 @@ region: seon
 name: Seon
 canton: AG
 bfs: 4209
-# Bezirk Lenzburg: Fronleichnam, Mariä Himmelfahrt und Allerheiligen sind keine Feiertage
-# (gelten nur in den katholischen Bezirken des Aargaus; Seon sammelt z.B. Kehricht an Fronleichnam)
-holidays_except: [Fronleichnam, Mariä Himmelfahrt, Allerheiligen]
+# Feiertage im Bezirk Lenzburg: ohne Fronleichnam, Mariä Himmelfahrt und Allerheiligen, die im Aargau nur in den
+# katholischen Bezirken gelten (Seon sammelt z.B. Kehricht an Fronleichnam)
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

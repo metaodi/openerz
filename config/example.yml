@@ -6,7 +6,8 @@ bfs: 9999                  # BFS-Nummer der Gemeinde (research/gemeinden.csv)
 area_label: Zone A und B   # optional: kurze Beschreibung der Gebiete für die Webseite
 # area_type: street        # optional: Gebiete sind Strassen (street) oder Postleitzahlen (zip)
 # places: [Oberdorf]       # optional: Dörfer der Gemeinde, die die Suche der Webseite finden soll
-# holidays_except: [Fronleichnam]  # optional: Feiertage des Kantons, die hier nicht gelten (z.B. Bezirke im Aargau)
+# holidays: [Neujahr, Karfreitag, …]  # optional: Feiertage der Region (Namen aus config/holidays.yml),
+#                                     # ersetzt die Liste des Kantons (z.B. Bezirke im Aargau)
 zip: 9999
 status: todo
 

@@ -30,7 +30,7 @@ describe('PDF calendar (test.pdf)', function() {
             should(result['2027-05-01']).be.undefined();
         });
 
-        it('should skip the holidays in holidays_except of the region', function() {
+        it('should use the holidays of the region config instead of the canton', function() {
             var seon = holidays.holidays(2027, 'seon', 'de');
             seon['2027-01-02'].should.equal('Berchtoldstag');
             should(seon['2027-05-27']).be.undefined();  // Fronleichnam

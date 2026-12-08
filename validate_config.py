@@ -38,9 +38,9 @@ try:
         missing = [k for k in parse_config.REQUIRED_METADATA if k not in config]
         if missing:
             raise Exception(f"{config_path}: missing {', '.join(missing)} (metadata of the region)")
-        unknown = set(config.get('holidays_except', [])) - holiday_names
+        unknown = set(config.get('holidays', [])) - holiday_names
         if unknown:
-            raise Exception(f"{config_path}: unknown holidays in holidays_except: {', '.join(sorted(unknown))}")
+            raise Exception(f"{config_path}: unknown holidays: {', '.join(sorted(unknown))} (see config/holidays.yml)")
         if config['region'] != config_path.stem:
             raise Exception(f"{config_path}: region must be named like the file ({config_path.stem})")
 
