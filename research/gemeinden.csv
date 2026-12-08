@@ -27,6 +27,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 1069,Weggis,LU,Luzern-Land,4707,6353 6354 6356,weggis,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 1103,Sursee,LU,Sursee,11029,6210,sursee,integriert,https://www.sursee.ch/abfallsammlung,html+pdf,i-web,GALL,"Tabelle /abfallsammlung (nicht /abfalldaten), Kehricht ab 2027 Stadt jede Woche, Aussentour alle 2 Wochen (Strassen unbekannt, mit Kalender 2027 prüfen); Kehricht Dez. 2026 als Regel gemäss Entsorgungskalender 2026 (PDF auf heyzine)"
 3203,St. Gallen,SG,St. Gallen,78863,9000 9008 9010 9011 9012 9014 9015 9016 9030 9037 9042 9300,stgallen,integriert,,,,,
+2939,Schaffhausen,SH,Schaffhausen,38964,8200 8203 8207 8208 8212 8222 8231,schaffhausen,integriert,,,,,
 1322,Freienbach,SZ,Höfe,17028,8640 8806 8807 8808 8832,freienbach,integriert,,,,,
 1323,Wollerau,SZ,Höfe,7596,8806 8832 8833 8834,wollerau,integriert,,,,,
 1342,Galgenen,SZ,March,5463,8853 8854,galgenen,integriert,,,,,

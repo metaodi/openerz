@@ -77,7 +77,8 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
   - **GOViS**: Dienstleistungen A-Z, `/public/upload/assets/…`, Ereignis-iCalendar;
   - **entsorglos.swiss** (Bezirk Horgen, Unterengstringen): `https://<gemeinde>.entsorglos.swiss/calendar.ics`,
     oft nur als Widget (`widget.js`) auf der Gemeindeseite sichtbar; neue Gemeinden in `zimmerberg.py` ergänzen;
-  - **anthrazit-App** (`m.<gemeinde>.ch`, z.B. Schlieren): ICS pro Kategorie unter `/appl/ical.php?apid=<id>`;
+  - **anthrazit-App** (`m.<gemeinde>.ch`, z.B. Schlieren, Schaffhausen): ICS pro Kategorie unter `/appl/ical.php?apid=<id>`;
+    das ICS enthält auch ausgefallene Feiertags-Termine, nur die HTML-Seite markiert sie (siehe `schaffhausen.py`), Server drosselt mit 429;
   - **REAL-Abfallkalender** (Kanton Luzern, `csv/real/real.py`): ICS pro Tour, Tour pro Strasse über `?gemid=&strid=`;
   - **recycling-map.ch**: Sammelstellen schweizweit (`/api/collection-points/data`, Gemeinde nur auf der Detailseite);
   - **Contao**, **eventfrog.ch**.

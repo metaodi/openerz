@@ -95,9 +95,11 @@ def write_cache(path, rows):
 
 
 def area_changes(old_rows, new_rows):
-    """Return (added, removed, changed) areas of the mapping area -> tour."""
-    old = {(r["region"], r["area"]): r["tour"] for r in old_rows}
-    new = {(r["region"], r["area"]): r["tour"] for r in new_rows}
+    """Return (added, removed, changed) areas of the mapping area -> tour(s)."""
+    old, new = {}, {}
+    for rows, tours in ((old_rows, old), (new_rows, new)):
+        for r in rows:
+            tours.setdefault((r["region"], r["area"]), set()).add(r["tour"])
     added = new.keys() - old.keys()
     removed = old.keys() - new.keys()
     changed = {k for k in old.keys() & new.keys() if old[k] != new[k]}
