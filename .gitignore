@@ -14,6 +14,7 @@ csv/**/*.ics
 !csv/birmensdorf/birmensdorf_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
 !csv/embrach/embrach_stationen.csv
+!csv/freienbach/freienbach_stationen.csv
 !csv/galgenen/galgenen_stationen.csv
 !csv/glattfelden/glattfelden_stationen.csv
 !csv/gossau-zh/gossau-zh_stationen.csv
@@ -27,6 +28,7 @@ csv/**/*.ics
 !csv/oberengstringen/oberengstringen_stationen.csv
 !csv/oberrieden/oberrieden_stationen.csv
 !csv/opfikon/opfikon_stationen.csv
+!csv/pfaeffikon/pfaeffikon_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
 !csv/riehen/riehen_stationen.csv
 !csv/rueschlikon/rueschlikon_stationen.csv
@@ -46,6 +48,7 @@ csv/**/*.ics
 !csv/wetzikon/wetzikon_stationen.csv
 !csv/wiesendangen/wiesendangen_stationen.csv
 !csv/wil-zh/wil-zh_stationen.csv
+!csv/wollerau/wollerau_stationen.csv
 !csv/winterthur/winterthur_stationen.csv
 
 # Quarto website (docs/)

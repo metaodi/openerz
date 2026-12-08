@@ -1,0 +1,18 @@
+region: pfaeffikon
+zip: 8330
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/pfaeffikon.csv
+
+# Alle Abfuhren kommen aus den Google-Kalendern der Gemeindewerke Pfäffikon (https://www.gwpzh.ch/kalender, pfaeffikon.py).
+# Kehricht/Sperrgut und Grüngut haben eigene Tage pro Sammelkreis (1, 2 und 3), die übrigen gelten für die ganze Gemeinde.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  special: ~
+  chipping_service: ~
