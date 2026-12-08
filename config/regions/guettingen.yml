@@ -1,0 +1,34 @@
+region: guettingen
+name: Güttingen
+canton: TG
+bfs: 4656
+zip: 8594
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Güttingen (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Guettingen_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Keine Papier- und Kartonsammlung mehr (Entsorgungsstelle beim Werkhof, Moosweg 10).
+# Keine Grünabfuhr (RAZ Hefenhofen, Grüngutdeponie Hornbach); Häckseldienst gemäss Voranzeige.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-27 # Ersatzdatum für Karfreitag
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

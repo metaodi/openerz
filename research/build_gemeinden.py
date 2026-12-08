@@ -45,9 +45,6 @@ RESEARCH_COLUMNS = [
 ]
 COLUMNS = BASE_COLUMNS + RESEARCH_COLUMNS
 
-# Regionen, deren Name nicht direkt einem Gemeindenamen entspricht
-
-
 def slug(name):
     name = name.split(" (")[0].lower()
     for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue")):

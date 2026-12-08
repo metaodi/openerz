@@ -55,6 +55,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New output format `pdf` for the calendar endpoint (`/api/calendar.pdf` or `Accept: application/pdf`): a printable calendar (A4 landscape, two pages per year) with a symbol for every waste type (colored badges), weekends and public holidays highlighted, OpenERZ logo and colors. The `region` parameter is required for this format (see #186)
 - Website: download the calendar of the current selection as PDF (one button per year), optionally with a second area
 - The `area` parameter of the calendar endpoint can be repeated to get the entries of several areas (e.g. `area=2&area=oekibus-dienstag`). The PDF format supports at most two areas, shown in two symbol columns side by side.
+- New regions for the 70 municipalities of the Verband KVA Thurgau (cantons of Thurgau and Schaffhausen, e.g. `frauenfeld`, `kreuzlingen`, `weinfelden`, `arbon`, `amriswil`, `romanshorn`, `stein-am-rhein`) based on rules from the Entsorgungspläne 2027 (PDF), with areas where the waste or organic collection differs within the municipality
 
 ### Changed
 - PDF calendar: the holidays follow the canton of the region for all regions (before, only Basel, St. Gallen and Seon had their own canton, all other regions used the holidays of the Canton of Zurich)
@@ -78,6 +79,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Website: a failed request for the areas of a municipality is no longer shown as "no areas" (e.g. "Für Thalwil gibt es keine Aufteilung in Gebiete"), instead an error with a retry button is shown
 - The API is now deployed to fly.io when the API code, dependencies or Docker image change on main (before only data changes triggered a deploy)
 - ICS export no longer fails for entries with a waste type that is missing in `config/waste_types.yml`
+- Website: the navigation links (e.g. "Gemeinden") now scroll to the right section on mobile. With a selected municipality the links reloaded the page and the calendar loading afterwards pushed the section down, so one landed in the middle of the calendar. The mobile menu is now closed after a click and the selection stays in the URL.
 
 ## [10.0.0] - 2026-12-06
 ### Added

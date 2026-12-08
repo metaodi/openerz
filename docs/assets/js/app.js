@@ -73,6 +73,7 @@
         if (!$('filters')) { return; }
         readSelection();
         bindEvents();
+        bindAnchors();
         loadRegions().then(function () {
             if (state.region) {
                 selectRegion(state.region, true);
@@ -162,6 +163,85 @@
         $('copy-url').addEventListener('click', copyUrl);
         $('retry').addEventListener('click', function () { selectRegion(state.region, true); });
         $('sub-url').addEventListener('focus', function (e) { e.target.select(); });
+    }
+
+    /* ---------------- Anchors ---------------- */
+
+    // The navbar links point to «./index.html#gemeinden». Once a region is selected the URL carries
+    // «?region=…», so the browser would reload the page instead of scrolling. After a reload (or when
+    // coming from another page) the calendar, map and region list are filled asynchronously and push
+    // the section down, and Quarto's Safari workaround (scrollTo(0, 1) → scrollTo(0, 0)) resets the
+    // position on iOS. Handle same-page anchors here and keep the target aligned while the page settles.
+    var anchorGuard = null;
+
+    function bindAnchors() {
+        document.addEventListener('click', function (e) {
+            if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) { return; }
+            var link = e.target.closest && e.target.closest('a[href*="#"]');
+            if (!link || link.target === '_blank') { return; }
+            var url = new URL(link.href, location.href);
+            if (url.origin !== location.origin || samePath(url.pathname) !== samePath(location.pathname)) { return; }
+            var target = url.hash.length > 1 && document.getElementById(decodeURIComponent(url.hash.slice(1)));
+            if (!target) { return; }
+            e.preventDefault();
+            closeNavbar();
+            history.pushState(null, '', location.pathname + location.search + url.hash);
+            alignTo(target);
+        });
+        window.addEventListener('popstate', function () {
+            var target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+            if (target) { alignTo(target); }
+        });
+        var initial = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (initial) { alignTo(initial); }
+    }
+
+    function samePath(path) {
+        return path.replace(/index\.html$/, '');
+    }
+
+    function closeNavbar() {
+        var menu = document.getElementById('navbarCollapse');
+        var toggler = document.querySelector('.navbar-toggler');
+        // the toggler also unfreezes Quarto's headroom (frozen while the menu is open)
+        if (menu && toggler && menu.classList.contains('show')) { toggler.click(); }
+    }
+
+    function scrollToTarget(target) {
+        // jump without the smooth scrolling from the CSS, so repeated corrections don't fight each other
+        var root = document.documentElement;
+        var previous = root.style.scrollBehavior;
+        root.style.scrollBehavior = 'auto';
+        target.scrollIntoView({ block: 'start' });
+        root.style.scrollBehavior = previous;
+    }
+
+    // Scroll to the target and keep it there while content above it changes (async data, closing menu),
+    // until the user scrolls or interacts or a few seconds have passed.
+    function alignTo(target) {
+        if (anchorGuard) { anchorGuard.stop(); }
+        var offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+        var start = Date.now();
+        var frame = null;
+        var events = ['wheel', 'touchstart', 'keydown', 'mousedown'];
+        var guard = {
+            stop: function () {
+                if (frame) { cancelAnimationFrame(frame); }
+                events.forEach(function (name) { window.removeEventListener(name, guard.stop, true); });
+                if (anchorGuard === guard) { anchorGuard = null; }
+            }
+        };
+        function check() {
+            if (Date.now() - start > 5000) { guard.stop(); return; }
+            var top = target.getBoundingClientRect().top;
+            var atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 1;
+            if (Math.abs(top - offset) > 2 && !(atBottom && top > offset)) { scrollToTarget(target); }
+            frame = requestAnimationFrame(check);
+        }
+        events.forEach(function (name) { window.addEventListener(name, guard.stop, { capture: true, passive: true }); });
+        anchorGuard = guard;
+        scrollToTarget(target);
+        frame = requestAnimationFrame(check);
     }
 
     /* ---------------- API ---------------- */

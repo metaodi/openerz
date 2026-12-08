@@ -1,0 +1,53 @@
+region: stettfurt
+name: Stettfurt
+canton: TG
+bfs: 4606
+zip: 9507
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Stettfurt (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Stettfurt_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Kehricht: Gebührensäcke jederzeit in die Unterflurcontainer, 800-Liter-Container werden am Donnerstag geleert.
+# Papier und Karton: Sammlung durch die Männerriege, gebündelt bis 8.00 Uhr bereitstellen.
+# Keine Grünabfuhr (Kompostplatz bei der Badi). Kunststoffsammlung jeden 2. Mittwoch an den UFC-Sammelstellen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+      description: nur 800-Liter-Container
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-05-22
+        - 2027-09-18
+
+  cardboard:
+    - schedule:
+        - 2027-01-09
+        - 2027-05-22
+        - 2027-09-18
+
+  chipping_service:
+    - schedule:
+        - 2027-03-31
+        - 2027-10-27
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

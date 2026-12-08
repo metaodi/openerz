@@ -1,0 +1,71 @@
+region: kesswil
+name: Kesswil
+canton: TG
+bfs: 4426
+zip: 8593
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kesswil (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Kesswil_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Papier und Karton separat gebündelt, Sammlungen durch die Vereine.
+# Grünabfuhr in der Regel am Montag alle 14 Tage während der Vegetationszeit.
+# Häckseldienst nach Bedarf (Schellenberg Gartenpflege).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-27 # Ersatzdatum für Karfreitag
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: Christbaumsammlung
+    - schedule:
+        - 2027-03-15
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+
+  paper:
+    - schedule:
+        - 2027-03-13
+        - 2027-09-04
+
+  cardboard:
+    - schedule:
+        - 2027-03-13
+        - 2027-09-04
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

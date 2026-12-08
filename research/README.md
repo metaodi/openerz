@@ -96,6 +96,17 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
 - **REAL** (Recycling Entsorgung Abwasser Luzern, 22 Gemeinden): Der Abfallkalender auf `real-luzern.ch/abfall/abfallkalender/`
   liefert ein ICS pro Tour und Jahr (`?abfk_calendar_download=1&calendar[tourId]=…`). Grössere Gemeinden wählen die Tour
   über die Strasse (`?gemid=<id>&strid=<id>`), siehe `csv/real/real.py`. Die Sammelstellen stehen auf recycling-map.ch.
+- **KVA Thurgau** (Verband KVA Thurgau, `kvatg.ch`, TYPO3): publiziert unter `/fuer-private/entsorgungsplaene/`
+  den Entsorgungsplan für 70 Verbandsgemeinden (66 im Thurgau, dazu Buch, Hemishofen, Ramsen und Stein am Rhein SH):
+  `/fileadmin/user_upload/Entsorgung/Entsorgungsplane_<jahr>/<Gemeinde>_EP_<jahr>_KVA_Web.pdf`
+  (Umlaute als ae/oe/ue, Bindestrich teils als `_`, z.B. `Pfyn_Dettighofen`; die 2027er-PDFs waren Anfang Dezember 2026 online).
+  Alle PDFs haben dasselbe InDesign-Layout auf einer Seite: Kehricht als Wochentag («Abfuhrtag <Gemeinde>: Dienstag»,
+  bei rund 50 Gemeinden per Text auslesbar), Papier, Karton und Grüngut als Tabellen mit einer Spalte pro Monat
+  (mehrere Zeilen bei Gebieten/Zonen, z.B. Weinfelden Grünabfuhr Nord/Süd, Frauenfeld und Kreuzlingen mit Zonenplänen).
+  Ein gemeinsamer Parser (pdfplumber, Monat über die x-Position) könnte den ganzen Verband abdecken.
+  Die Feiertagsverschiebungen für Kehricht stehen nicht im Plan, sondern in separaten PDFs pro Feiertag
+  (`/fileadmin/user_upload/www.kvatg.ch/PDF_s_KVA/Ausfallregelung_Feiertage/`, nach Sammeltour und Gemeinde).
+  Nicht dabei sind die Gemeinden im Bezirk Münchwilen (Aadorf, Sirnach, Wängi usw.) sowie Horn.
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
 - **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
   und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`

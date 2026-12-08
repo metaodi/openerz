@@ -1,0 +1,53 @@
+region: neunforn
+name: Neunforn
+canton: TG
+bfs: 4601
+zip: 8525
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Neunforn (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Neunforn_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Papier am Sammeltag bis 13.00 Uhr bereitstellen. Karton erst am Sammeltag bereitstellen
+# (Abgabeort: Hofplatz Bachstrasse 10, Oberneunforn, und Rampe Lagerhaus, Niederneunforn).
+# Keine Grünabfuhr (Gemeindekompost in der Kiesgrube Oberneunforn).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+
+  paper:
+    - schedule:
+        - 2027-04-20
+        - 2027-10-26
+
+  cardboard:
+    - schedule:
+        - 2027-01-14
+        - 2027-03-18
+        - 2027-06-17
+        - 2027-09-09
+
+  chipping_service:
+    - schedule:
+        - 2027-04-09
+        - 2027-11-05
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag
