@@ -77,6 +77,7 @@ csv/**/*.ics
 !csv/wil-zh/wil-zh_stationen.csv
 !csv/winterthur/winterthur_stationen.csv
 !csv/wollerau/wollerau_stationen.csv
+!csv/zollikon/zollikon_stationen.csv
 
 # Quarto website (docs/)
 docs/_site/

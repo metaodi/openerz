@@ -87,6 +87,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wil-zh`
     - `winterthur`
     - `wollerau`
+    - `zollikon`
     - `zurich`
 2. `zip`, sometimes a zip code is given
     - `8038`
@@ -189,6 +190,7 @@ The collection stations must be available as CSV with the following structure:
     - `wil-zh`
     - `winterthur`
     - `wollerau`
+    - `zollikon`
     - `zurich`
 2. `zip`, zip code where the station is located
     - `8815`
@@ -501,7 +503,13 @@ Rifferswil publishes a yearly [Entsorgungskalender as PDF](https://www.rifferswi
 The data is transferred manually into rules in the config file [`rifferswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rifferswil.yml).
 Places and times of the collection points are taken from the [waste page of the municipality](https://www.rifferswil.ch/abfallentsorgung).
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis and Rifferswil
+### Zollikon
+
+Zollikon publishes a yearly [Entsorgungskalender as PDF](https://www.zollikon.ch/_docn/6410276/Entsorgungskalender_2026.pdf) (the file name says 2026, but it contains the calendar 2027)
+with the rules per waste type and a year overview. The data is transferred manually into rules in the config file [`zollikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zollikon.yml).
+The dates of the mobile collection points in Zollikerberg (Sennhof and First) are available as waste type `mobile`, the stations are taken from the map of collection points in the PDF.
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil and Zollikon
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
