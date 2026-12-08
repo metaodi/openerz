@@ -16,6 +16,10 @@ The dates are read from the HTML page and not from the iCalendar of the tour: th
 also contains cancelled dates (e.g. Easter Monday), only the page marks them ("findet ... nicht statt").
 The page only lists future dates, older dates are kept from the cache.
 
+The Kartonsammlung Altstadt (every Thursday, on holidays the day before) has no dates in the app,
+they are generated as tour `cardboard-altstadt` for the streets of Hauskehricht Tour 6 (Altstadt).
+The holidays are taken from the exceptions of the tours.
+
 Output:
   - csv/schaffhausen/schaffhausen.csv        calendar per street
   - csv/schaffhausen/schaffhausen_tours.csv  calendar per tour (compared with the cache)
@@ -27,7 +31,7 @@ import re
 import html
 import logging
 import time
-from datetime import date
+from datetime import date, timedelta
 
 import requests
 
@@ -70,10 +74,19 @@ categories = {
     '425274297': 'cardboard',   # Kartonsammlung Quartiere
     '1780443521': 'metal',      # Altmetall
 }
+# Kartonsammlung Altstadt: every Thursday at the collection points of the Altstadt (Hauskehricht Tour 6),
+# on holidays the day before. The page has no dates, they are generated from this rule.
+ALTSTADT_CARDBOARD_PAGE = '772863702'
+ALTSTADT_CARDBOARD_TOUR = 'cardboard-altstadt'
+ALTSTADT_TOUR = 'waste-6'
+ALTSTADT_DESCRIPTION = 'Sammelpunkte Altstadt, 06.00 bis 09.30 Uhr'
 # pages for the whole city (without tours)
 city_pages = {
     '1517432886': 'special',    # Giftsammlung
 }
+
+# holidays without collections, from the exceptions of the tours ("findet ... am 06.05.2027 nicht statt")
+holidays = set()
 
 MONTHS = {
     'Jan': 1, 'Feb': 2, 'Mär': 3, 'Apr': 4, 'Mai': 5, 'Jun': 6,
@@ -148,6 +161,7 @@ def dates(text, title):
             cancelled = re.search(rf'am {day} nicht statt', note)
             replacement = re.search(rf'{day} nachgeholt', note)
             if cancelled and not replacement:
+                holidays.add(col_date)
                 continue
         result.append(col_date)
     return result
@@ -160,15 +174,15 @@ def area_name(entry):
     """
     entry = re.sub(r'\s*Bereitstellen:.*', '', entry)
     # name and details are separated by two spaces
-    name, _, details = re.sub(r'^(&nbsp;|\s)+', '', entry).partition('  ')
-    name = html.unescape(name).strip()
-    # e.g. "Im Freien55"
-    name = re.sub(r'(?<=[a-zäöü])(\d)', r' \1', name)
-    numbers = re.match(r'\s*(\d+\s*-\s*\d+)', details)
+    entry = html.unescape(re.sub(r'^(&nbsp;|\s)+', '', entry)).strip()
+    # house numbers, e.g. "Bachstieg 1 - 8 Unten ," or "Fulachstrasse  4 - 82 ab Emmersbergstrasse bis Ebnatweg"
+    numbers = re.match(r'(\D+?)\s*(\d+)\s*-\s*(\d+)\b', entry)
     if numbers:
-        name += ' ' + numbers.group(1)
-    # e.g. "Grubenstieg 1 - 18" -> "Grubenstieg 1-18"
-    return re.sub(r'(\d+)\s*-\s*(\d+)', r'\1-\2', name)
+        return f"{numbers.group(1).strip()} {numbers.group(2)}-{numbers.group(3)}"
+    # otherwise name and details are separated by two spaces
+    name = entry.partition('  ')[0].strip()
+    # e.g. "Im Freien55"
+    return re.sub(r'(?<=[a-zäöü])(\d)', r' \1', name)
 
 
 def streets(text):
@@ -178,7 +192,27 @@ def streets(text):
     return [area_name(e) for e in re.findall(r"fa-road ' ></span></span>(.*?)</div>", text[start:], re.S)]
 
 
-def row(area, waste_type, col_date):
+def altstadt_cardboard(text, start, end):
+    """
+    Dates of the Kartonsammlung Altstadt between start and end (inclusive): every Thursday,
+    on holidays the day before ("Fällt der Donnerstag auf einen Feiertag, findet die Sammlung bereits am Vortag statt").
+    """
+    text = clean(text)
+    if 'Jeden Donnerstag' not in text or 'am Vortag' not in text:
+        raise ValueError(f"Rule of the Kartonsammlung Altstadt changed: {text[:500]}")
+    result = []
+    day = start + timedelta(days=(3 - start.weekday()) % 7)
+    while day <= end:
+        if day in holidays:
+            log.info(f"Kartonsammlung Altstadt: {day} is a holiday, collection on {day - timedelta(days=1)}")
+            result.append(day - timedelta(days=1))
+        else:
+            result.append(day)
+        day += timedelta(days=7)
+    return result
+
+
+def row(area, waste_type, col_date, description=''):
     return {
         'region': REGION,
         'zip': ZIP,
@@ -186,7 +220,7 @@ def row(area, waste_type, col_date):
         'station': '',
         'waste_type': waste_type,
         'col_date': col_date.isoformat(),
-        'description': '',
+        'description': description,
     }
 
 
@@ -235,6 +269,16 @@ try:
     incomplete = sorted(a for a, t in tours_per_area.items() if len(t) != len(categories))
     if incomplete:
         raise ValueError(f"Streets without a tour of every waste type: {incomplete}")
+
+    # the holidays are only known as far as the dates of the tours go
+    altstadt_dates = sorted(date.fromisoformat(r['col_date']) for r in tour_rows if r['area'] == ALTSTADT_TOUR)
+    cardboard_dates = altstadt_cardboard(page(ALTSTADT_CARDBOARD_PAGE, HOME), altstadt_dates[0], altstadt_dates[-1])
+    log.info(f"Kartonsammlung Altstadt: {len(cardboard_dates)} dates")
+    tour_rows.extend(row(ALTSTADT_CARDBOARD_TOUR, 'cardboard', d, ALTSTADT_DESCRIPTION) for d in cardboard_dates)
+    area_rows.extend(
+        {'region': REGION, 'area': r['area'], 'tour': ALTSTADT_CARDBOARD_TOUR}
+        for r in list(area_rows) if r['tour'] == ALTSTADT_TOUR
+    )
 
     for apid, waste_type in city_pages.items():
         text = page(apid, HOME)

@@ -533,7 +533,9 @@ The script [`schaffhausen.py`](https://github.com/metaodi/openerz/blob/main/csv/
 the iCalendar of a tour (`/appl/ical.php?apid=<tour>`) also contains cancelled dates (e.g. Easter Monday), only the page marks them as exceptions.
 As in the REAL regions the calendar is cached per tour (`area` = tour id, e.g. `waste-6` or `metal-mo`) and the mapping street -> tours separately (`cache/schaffhausen_areas.csv`),
 each street belongs to one tour per waste type. The pages only list future dates, older dates are kept from the cache.
-The Giftsammlung (`special`) is valid for the whole city. The weekly Kartonsammlung in the Altstadt (Thursday at collection points) is not included.
+The Giftsammlung (`special`) is valid for the whole city.
+The Kartonsammlung Altstadt (every Thursday at the collection points of the Altstadt, on holidays the day before) has no dates in the app:
+the script generates them as tour `cardboard-altstadt` for the streets of Hauskehricht Tour 6 (Altstadt), the holidays are taken from the exceptions of the other tours.
 
 The stations are the [Sammelstellen](https://m.stadt-schaffhausen.ch/index.php?apid=1493269045&apparentid=917954978) of the app (oil, glass and cans/alu per collection point, maintained manually in `schaffhausen_stationen.csv`).
 
