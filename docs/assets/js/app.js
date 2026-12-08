@@ -102,6 +102,7 @@
         'wil-zh': { name: 'Wil ZH' },
         'winterthur': { name: 'Winterthur', areas: 'A + B (Altstadt) und Tour 1–9' },
         'wollerau': { name: 'Wollerau' },
+        'zollikon': { name: 'Zollikon' },
         'zurich': { name: 'Zürich', areas: 'nach Postleitzahl', zipAreas: true }
     };
 

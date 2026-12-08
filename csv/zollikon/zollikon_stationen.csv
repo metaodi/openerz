@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"zollikon",8702,"Hauptsammelstelle Zollikon",True,True,True,True,"Dachslerenstrasse 15, 8702 Zollikon (beim Gewerbezentrum); Di und Do 13.30 - 16.30 Uhr, Sa 09.00 - 12.00 Uhr"
+"zollikon",8702,"Alterssiedlung Rebwiesstrasse",False,True,True,False,"Rebwiesstrasse, 8702 Zollikon"
+"zollikon",8702,"Parkplatz beim Coop",False,True,True,False,"Coop Zollikon, 8702 Zollikon"
+"zollikon",8702,"Bahnhof Zollikon",False,True,True,True,"Bahnhof, 8702 Zollikon"
+"zollikon",8125,"Magazin Sennhofweg",True,True,True,True,"Sennhofweg, 8125 Zollikerberg"
+"zollikon",8125,"Mobile Sammelstelle Sennhof",True,True,True,True,"Magazin Sennhofweg, 8125 Zollikerberg; an einzelnen Samstagen 09.00 - 12.00 Uhr (siehe Kalender)"
+"zollikon",8125,"Mobile Sammelstelle First",False,True,True,False,"Vorplatz Depot First, 8125 Zollikerberg; an einzelnen Samstagen 09.00 - 12.00 Uhr (siehe Kalender)"

@@ -86,6 +86,7 @@ csv/**/*.ics
 !csv/wald-zh/wald-zh_stationen.csv
 !csv/hinwil/hinwil_stationen.csv
 !csv/wollerau/wollerau_stationen.csv
+!csv/zollikon/zollikon_stationen.csv
 !csv/wettingen/wettingen_stationen.csv
 
 # Quarto website (docs/)

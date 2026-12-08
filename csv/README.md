@@ -90,6 +90,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wil-zh`
     - `winterthur`
     - `wollerau`
+    - `zollikon`
     - `zurich`
 2. `zip`, sometimes a zip code is given
     - `8038`
@@ -195,6 +196,7 @@ The collection stations must be available as CSV with the following structure:
     - `wil-zh`
     - `winterthur`
     - `wollerau`
+    - `zollikon`
     - `zurich`
 2. `zip`, zip code where the station is located
     - `8815`
@@ -520,13 +522,19 @@ The table only contains collections from today on, older entries are kept from t
 The script to generate the CSV is `hinwil.py`. Waste, bulky goods and the chipping service are generated from rules in the config file [`hinwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hinwil.yml), based on the [Abfallplan 2027](https://www.hinwil.ch/_doc/7389289).
 Each waste type uses its own division of the municipality; the areas `dorf`, `berg`, `aussenrum` and `industrie` follow the cardboard Kreise, organic waste is only split into Dorf and Berg (incl. Industrie).
 
+### Zollikon
+
+Zollikon publishes a yearly [Entsorgungskalender as PDF](https://www.zollikon.ch/_docn/6410276/Entsorgungskalender_2026.pdf) (the file name says 2026, but it contains the calendar 2027)
+with the rules per waste type and a year overview. The data is transferred manually into rules in the config file [`zollikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zollikon.yml).
+The dates of the mobile collection points in Zollikerberg (Sennhof and First) are available as waste type `mobile`, the stations are taken from the map of collection points in the PDF.
+
 ### Wettingen
 
 Wettingen publishes a yearly [Entsorgungskalender as PDF](https://www.wettingen.ch/_docn/3384614/2022_Entsorgungskalender_Web.pdf) (despite the file name, it contains the dates of the current year).
 The data is transferred manually into rules in the config file [`wettingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wettingen.yml).
 Waste and bulky goods are collected once a week, either on Tuesday or on Thursday depending on the address (areas `dienstag` and `donnerstag`).
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil and Wettingen
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon and Wettingen
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
