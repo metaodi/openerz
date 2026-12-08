@@ -22,8 +22,10 @@
         'bassersdorf': { name: 'Bassersdorf' },
         'bettingen': { name: 'Bettingen' },
         'birmensdorf': { name: 'Birmensdorf' },
+        'dachsen': { name: 'Dachsen' },
         'duebendorf': { name: 'Dübendorf', areas: 'Kehrichtkreise 1–4' },
         'embrach': { name: 'Embrach', areas: 'Ost und West' },
+        'feuerthalen': { name: 'Feuerthalen', places: ['Langwiesen'] },
         'freienbach': {
             name: 'Freienbach', areas: 'Pfäffikon / Hurden und Wilen / Bäch / Freienbach',
             places: ['Pfäffikon SZ', 'Hurden', 'Bäch', 'Wilen bei Wollerau']

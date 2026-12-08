@@ -1,0 +1,86 @@
+region: dachsen
+zip: 8447
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+
+# Dachsen (Bezirk Andelfingen), Kehricht über die Kehrichtorganisation Wyland (KEWY).
+# Quelle: Entsorgungskalender 2026 und 2027 (https://www.dachsen.ch/abfall)
+# https://www.dachsen.ch/_doc/6512387 (2026), https://www.dachsen.ch/_doc/7386691 (2027)
+# Verschiebungen der Kehrichtabfuhr: auch https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf
+collections:
+  # Hauskehricht jeden Freitag, Sperrgut mit Sperrgutmarken wird mit dem Kehricht mitgenommen
+  waste:
+    - schedule: &kehricht
+        - every Friday from 2026-01-01 until 2027-12-31
+        - 2026-01-05 # Ersatzdatum für Berchtoldstag
+        - 2026-04-02 # Ersatzdatum für Karfreitag
+        - 2026-04-30 # Ersatzdatum für Tag der Arbeit
+        - 2026-12-24 # Ersatzdatum für Weihnachten
+        - 2026-12-31 # Ersatzdatum für Neujahr 2027
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+      exclude: &kehricht_exclude
+        - 2026-01-02 # Berchtoldstag
+        - 2026-04-03 # Karfreitag
+        - 2026-05-01 # Tag der Arbeit
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *kehricht_exclude
+
+  # Grüngut am Donnerstag gemäss Merkblatt "Bioabfälle" im Entsorgungskalender:
+  # März bis November wöchentlich, Dezember bis Februar alle zwei Wochen
+  organic:
+    - schedule:
+        - 2026-01-15
+        - 2027-01-07
+      description: "Christbaum-Tour"
+    - schedule:
+        - 2026-01-29
+        - 2026-02-12
+        - 2026-02-26
+        - every Thursday from 2026-03-01 until 2026-11-30
+        - 2026-05-15 # Ersatzdatum für Auffahrt (Freitag)
+        - 2026-12-03
+        - 2026-12-17
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - every Thursday from 2027-03-01 until 2027-11-30
+        - 2027-05-10 # Ersatzdatum für Auffahrt (Montag)
+        - 2027-12-09
+        - 2027-12-23
+      exclude:
+        - 2026-05-14 # Auffahrt
+        - 2027-05-06 # Auffahrt
+
+  # Altpapier: Sammlungen durch die Primarschule (Dienstag) und die Pfadi Laufen (Samstag)
+  paper:
+    - schedule:
+        - 2026-03-24
+        - 2026-07-04
+        - 2026-11-03
+        - 2027-03-23
+        - 2027-07-10
+        - 2027-11-09
+
+  # Häckseltouren durch die Gemeindearbeiter
+  chipping_service:
+    - schedule:
+        - 2026-03-10
+        - 2026-04-07
+        - 2026-09-22
+        - 2026-10-27
+        - 2027-03-09
+        - 2027-04-06
+        - 2027-09-21
+        - 2027-10-26
+
+  special:
+    - schedule:
+        - 2026-10-30
+        - 2027-10-21
+      description: "Entrümpelungsaktion für Sonderabfälle, Sammelstelle Buechbrunnen, 08.00 - 11.30 Uhr"
