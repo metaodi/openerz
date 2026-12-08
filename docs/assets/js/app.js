@@ -22,6 +22,7 @@
         'birmensdorf': { name: 'Birmensdorf' },
         'duebendorf': { name: 'Dübendorf', areas: 'Kehrichtkreise 1–4' },
         'embrach': { name: 'Embrach', areas: 'Ost und West' },
+        'galgenen': { name: 'Galgenen', areas: 'Galgenen, Hinterberg und Vorderberg' },
         'glattfelden': { name: 'Glattfelden' },
         'gossau-zh': { name: 'Gossau ZH', areas: 'Dorf und Aussenwachten' },
         'hochfelden': { name: 'Hochfelden' },
