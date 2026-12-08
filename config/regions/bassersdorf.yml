@@ -15,10 +15,7 @@ collections:
   organic:
     - schedule:
         - weekly every Monday
-        - 2026-04-08 # Ersatzdatum für Ostermontag
-        - 2026-05-27 # Ersatzdatum für Pfingstmontag
-        - 2027-03-31 # Ersatzdatum für Ostermontag
-        - 2027-05-19 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next wednesday
 
   bulky_goods:
     - schedule:

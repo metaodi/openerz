@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - The metadata of a region (`name`, `canton`, `bfs`, `area_label`, `area_type`, `places`) is part of its config file; the website, the PDF calendar and the rule editor use it instead of separate lists
 - Public holidays of all cantons in `config/holidays.yml`, used by the PDF calendar (canton from the region config) and the rule editor
 - Keyword `holidays` in `exclude` of a region config (top-level or per collection): excludes all holidays of the region, so the holiday dates no longer have to be updated every year. All configs that listed the holidays use it now (same dates as before), the rule editor writes it by default
+- `holiday_replacement` per collection of a region config: replacement dates for collections on an excluded holiday as rule (`next day`, `previous friday`, `none`, …), fixed date or per holiday (name or date). 83 collections use it instead of explicit replacement dates (same dates as before); the rule editor offers a choice per waste type
 - New region `staefa` (Stäfa) based on the ICS file published by the municipality
 - New region `uetikon` (Uetikon am See) based on the collection table on the municipality website and rules for the weekly collections
 - New region `wallisellen` (Wallisellen) based on the collection table on the municipality website (areas `Blau` and `Gelb`)

@@ -130,7 +130,10 @@ Workflows "Check for new data" nehmen). Danach `end_date` aufs Zieljahr setzen u
      der Config – gilt für jedes Jahr, muss also nicht nachgeführt werden). Prüfen, dass laut Kalender wirklich
      an allen diesen Feiertagen nichts gesammelt wird; sonst `holidays` in der Config anpassen oder das Schlüsselwort
      nur bei einzelnen Sammlungen verwenden. Weitere Ausfalltage als Datum mit Kommentar ergänzen.
-   - Ersatzdaten (verschobene Abfuhren) explizit in den jeweiligen `schedule` aufnehmen.
+   - Ersatzdaten (verschobene Abfuhren) mit `holiday_replacement` der Sammlung beschreiben (z.B. `next day`,
+     abweichende Feiertage per Name oder Datum, siehe `config/example.yml`). Prüfen, dass die erzeugten Ersatztermine
+     des Zieljahres dem Kalender entsprechen: Feste Daten aus dem Vorjahr (Schlüssel = Datum) gelten nicht weiter,
+     die Regel kann im neuen Jahr anders ausfallen. Einzelfälle als Datum im `schedule` oder mit Datum als Schlüssel.
 3. Generieren und prüfen:
    ```bash
    uv run validate_config.py

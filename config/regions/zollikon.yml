@@ -46,7 +46,7 @@ collections:
   cardboard:
     - schedule:
         - every first Friday of the month
-        - 2027-01-08 # Ersatzdatum für Neujahr
+      holiday_replacement: next friday
 
   metal:
     - schedule:

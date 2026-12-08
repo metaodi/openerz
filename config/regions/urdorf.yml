@@ -31,9 +31,9 @@ collections:
     - area: West
       schedule:
         - weekly every Friday
-        - 2026-12-24 # Ersatzdatum für Weihnachten
-        - 2026-12-29 # Ersatzdatum für Neujahr
-        - 2027-03-25 # Ersatzdatum für Karfreitag (prüfen)
+      holiday_replacement:
+        default: previous day
+        Neujahr: previous tuesday
       exclude:
         - 2026-12-25 # Weihnachten
         - 2027-01-01 # Neujahr
@@ -46,9 +46,9 @@ collections:
     - area: West
       schedule:
         - weekly every Friday
-        - 2026-12-24 # Ersatzdatum für Weihnachten
-        - 2026-12-29 # Ersatzdatum für Neujahr
-        - 2027-03-25 # Ersatzdatum für Karfreitag (prüfen)
+      holiday_replacement:
+        default: previous day
+        Neujahr: previous tuesday
       exclude:
         - 2026-12-25 # Weihnachten
         - 2027-01-01 # Neujahr
@@ -57,7 +57,7 @@ collections:
   organic:
     - schedule:
         - weekly every Thursday
-        - 2027-05-08 # Ersatzdatum für Auffahrt (prüfen)
+      holiday_replacement: next saturday
       exclude:
         - 2027-05-06 # Auffahrt
 

@@ -19,8 +19,7 @@ collections:
   waste:
     - schedule:
         - weekly every Monday
-        - 2027-03-30 # Ersatzdatum für Ostermontag
-        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next day
 
   paper:
     - area: "Bürglen, Istighofen"

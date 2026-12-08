@@ -15,21 +15,21 @@ collections:
   waste:
     - schedule:
         - every Thursday
-        - 2027-05-07 # anstelle Auffahrt
+      holiday_replacement: next day
       exclude:
         - 2027-05-06 # Auffahrt
 
   bulky_goods:
     - schedule:
         - every Thursday
-        - 2027-05-07 # anstelle Auffahrt
+      holiday_replacement: next day
       exclude:
         - 2027-05-06 # Auffahrt
 
   organic:
     - schedule:
         - every Thursday
-        - 2027-05-05 # anstelle Auffahrt
+      holiday_replacement: previous day
       exclude:
         - 2027-05-06 # Auffahrt
 

@@ -152,8 +152,41 @@
     function newCollection(type) {
         return {
             id: nextId++, type: type, area: '', station: '', description: '', zip: '',
-            locked: false, rules: [newRule('weekly')], exclude: ''
+            locked: false, rules: [newRule('weekly')], exclude: '',
+            // holiday_replacement: '' (none), a rule like 'next day', or 'custom' (mapping from the config)
+            replacement: '', replacementMap: null
         };
+    }
+
+    // choices for holiday_replacement (the rules of openerzpy/parse/parse_config.py)
+    var REPLACEMENTS = [['', 'kein Ersatz'], ['next day', 'am nächsten Tag'], ['previous day', 'am Tag davor']];
+    ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'].forEach(function (w, i) {
+        REPLACEMENTS.push(['next ' + w, 'am nächsten ' + WEEKDAYS[i]]);
+    });
+    ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'].forEach(function (w, i) {
+        REPLACEMENTS.push(['previous ' + w, 'am ' + WEEKDAYS[i] + ' davor']);
+    });
+
+    function replacementOptions(c) {
+        var opts = REPLACEMENTS.slice();
+        if (c.replacementMap) { opts.push(['custom', 'eigene Zuordnung (aus der Config)']); }
+        if (c.replacement && c.replacement !== 'custom' &&
+            !opts.some(function (o) { return o[0] === c.replacement; })) {
+            opts.push([c.replacement, c.replacement]);  // e.g. a fixed date for all holidays
+        }
+        return opts.map(function (o) {
+            return '<option value="' + esc(o[0]) + '"' + (o[0] === c.replacement ? ' selected' : '') + '>' + esc(o[1]) + '</option>';
+        }).join('');
+    }
+
+    function replacementLines(c) {
+        if (c.replacement === 'custom' && c.replacementMap) {
+            return ['holiday_replacement:'].concat(Object.keys(c.replacementMap).map(function (k) {
+                var name = /^\d{4}-\d{2}-\d{2}$/.test(k) && knownHolidays[k] ? knownHolidays[k].name : '';
+                return '  ' + yamlStr(k) + ': ' + yamlStr(String(c.replacementMap[k])) + comment(name);
+            }));
+        }
+        return c.replacement && c.replacement !== 'custom' ? ['holiday_replacement: ' + yamlStr(c.replacement)] : [];
     }
     function newRule(kind) {
         return {
@@ -294,6 +327,7 @@
                 if (/^\d{4}$/.test(c.zip)) { item('zip: ' + c.zip); }
                 item('schedule:');
                 scheduleLines(c).forEach(function (l) { out.push('        - ' + l); });
+                replacementLines(c).forEach(function (l) { out.push('      ' + l); });
                 var ex = parseLines(c.exclude, true).items;
                 if (ex.length) {
                     out.push('      exclude:');
@@ -350,6 +384,13 @@
                 col.station = c.station || '';
                 col.description = c.description || '';
                 col.zip = c.zip ? String(c.zip) : '';
+                var hr = c.holiday_replacement;
+                if (hr && typeof hr === 'object') {
+                    col.replacement = 'custom';
+                    col.replacementMap = hr;
+                } else {
+                    col.replacement = hr ? String(hr) : '';
+                }
                 col.rules = [];
                 var dates = [];
                 (c.schedule || []).forEach(function (entry) {
@@ -548,6 +589,9 @@
                 '<button type="button" class="oe-btn oe-btn--ghost oe-btn--small" data-action="add-rule">+ Regel</button>' +
                 '<button type="button" class="oe-btn oe-btn--ghost oe-btn--small" data-action="add-dates">+ Einzelne Daten</button>' +
                 '</div>' +
+                '<div class="field ed-col__replacement"><label>Ersatztermin, wenn die Abfuhr auf einen Feiertag fällt</label>' +
+                '<div class="select select--small"><select data-col-field="replacement">' + replacementOptions(c) + '</select></div>' +
+                '<p class="hint">Sonntage und Feiertage werden übersprungen. Einzelne abweichende Ersatzdaten trägst du als Datum ein.</p></div>' +
                 '<details class="ed-col__more"' + (c.exclude || c.station || c.description ? ' open' : '') + '>' +
                 '<summary>Ausnahmen und weitere Angaben</summary>' +
                 '<div class="field"><label>Ausnahmen nur für diese Abfallart</label>' +

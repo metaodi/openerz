@@ -24,9 +24,7 @@ collections:
   waste:
     - schedule:
         - weekly every Friday
-        - 2026-12-24 # Ersatzdatum für Weihnachten
-        - 2026-12-31 # Ersatzdatum für Neujahr
-        - 2027-03-25 # Ersatzdatum für Karfreitag
+      holiday_replacement: previous day
       exclude:
         - 2026-12-25 # Weihnachten
         - 2027-01-01 # Neujahr
@@ -35,9 +33,7 @@ collections:
   bulky_goods:
     - schedule:
         - weekly every Friday
-        - 2026-12-24 # Ersatzdatum für Weihnachten
-        - 2026-12-31 # Ersatzdatum für Neujahr
-        - 2027-03-25 # Ersatzdatum für Karfreitag
+      holiday_replacement: previous day
       exclude:
         - 2026-12-25 # Weihnachten
         - 2027-01-01 # Neujahr

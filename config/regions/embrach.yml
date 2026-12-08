@@ -44,8 +44,7 @@ collections:
         - every other Monday in Jan and Feb starting jan 12th
         - every Monday from feb 26th until December
         - every other Monday in Dec
-        - 2026-04-08 # Ersatzdatum für Ostermontag
-        - 2026-05-27 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next wednesday
 
   metal:
     - schedule:

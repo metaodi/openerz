@@ -19,7 +19,8 @@ collections:
   waste:
     - schedule:
         - weekly every Friday
-        - 2027-03-27 # Ersatzdatum für Karfreitag
+      holiday_replacement:
+        Karfreitag: next day
       description: nur 800-Liter-Container
 
   paper:

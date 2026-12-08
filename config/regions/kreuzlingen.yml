@@ -24,16 +24,16 @@ collections:
     - area: Süd
       schedule:
         - weekly every Monday
-        - 2027-03-30 # Ersatzdatum für Ostermontag
-        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next day
     - area: Nord-Ost
       schedule:
         - weekly every Thursday
-        - 2027-05-07 # Ersatzdatum für Auffahrt
+      holiday_replacement: next day
     - area: Zentrum
       schedule:
         - weekly every Friday
-        - 2027-03-27 # Ersatzdatum für Karfreitag
+      holiday_replacement:
+        Karfreitag: next day
 
   organic:
     - area: Grüngut Bernrain

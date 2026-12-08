@@ -26,7 +26,8 @@ collections:
     - area: Nord-Ost
       schedule:
         - weekly every Friday
-        - 2027-03-27 # Ersatzdatum für Karfreitag
+      holiday_replacement:
+        Karfreitag: next day
     - area: Erzenholz
       schedule:
         - weekly every Wednesday

@@ -32,20 +32,11 @@ collections:
     - area: hinterberg
       schedule:
         - weekly every Monday
-        - 2026-04-09 # Ersatzdatum für Ostermontag (prüfen)
-        - 2026-05-28 # Ersatzdatum für Pfingstmontag (prüfen)
-        - 2027-04-01 # Ersatzdatum für Ostermontag (prüfen)
-        - 2027-05-20 # Ersatzdatum für Pfingstmontag (prüfen)
-        - 2027-11-04 # Ersatzdatum für Allerheiligen (prüfen)
+      holiday_replacement: next thursday
     - area: vorderberg
       schedule:
         - weekly every Thursday
-        - 2026-01-05 # Ersatzdatum für Neujahr (prüfen)
-        - 2026-03-23 # Ersatzdatum für Josefstag (prüfen)
-        - 2026-05-18 # Ersatzdatum für Auffahrt (prüfen)
-        - 2026-06-08 # Ersatzdatum für Fronleichnam (prüfen)
-        - 2027-05-10 # Ersatzdatum für Auffahrt (prüfen)
-        - 2027-05-31 # Ersatzdatum für Fronleichnam (prüfen)
+      holiday_replacement: next monday
 
   bulky_goods:
     - area: galgenen
@@ -55,20 +46,11 @@ collections:
     - area: hinterberg
       schedule:
         - weekly every Monday
-        - 2026-04-09 # Ersatzdatum für Ostermontag (prüfen)
-        - 2026-05-28 # Ersatzdatum für Pfingstmontag (prüfen)
-        - 2027-04-01 # Ersatzdatum für Ostermontag (prüfen)
-        - 2027-05-20 # Ersatzdatum für Pfingstmontag (prüfen)
-        - 2027-11-04 # Ersatzdatum für Allerheiligen (prüfen)
+      holiday_replacement: next thursday
     - area: vorderberg
       schedule:
         - weekly every Thursday
-        - 2026-01-05 # Ersatzdatum für Neujahr (prüfen)
-        - 2026-03-23 # Ersatzdatum für Josefstag (prüfen)
-        - 2026-05-18 # Ersatzdatum für Auffahrt (prüfen)
-        - 2026-06-08 # Ersatzdatum für Fronleichnam (prüfen)
-        - 2027-05-10 # Ersatzdatum für Auffahrt (prüfen)
-        - 2027-05-31 # Ersatzdatum für Fronleichnam (prüfen)
+      holiday_replacement: next monday
 
   organic:
     - schedule:

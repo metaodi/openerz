@@ -27,8 +27,7 @@ collections:
     - area: Dorf
       schedule:
         - weekly every Monday
-        - 2027-03-30 # Ersatzdatum für Ostermontag
-        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next day
       exclude:
         - 2027-03-29 # Ostermontag
         - 2027-05-17 # Pfingstmontag
@@ -38,7 +37,7 @@ collections:
         - 2026-12-14
         - 2026-12-28
         - every other Monday from 2027-01-04 until 2027-12-31
-        - 2027-03-30 # Ersatzdatum für Ostermontag
+      holiday_replacement: next day
       exclude:
         - 2027-03-29 # Ostermontag
 
@@ -46,8 +45,7 @@ collections:
     - area: Dorf
       schedule:
         - weekly every Monday
-        - 2027-03-30 # Ersatzdatum für Ostermontag
-        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next day
       exclude:
         - 2027-03-29 # Ostermontag
         - 2027-05-17 # Pfingstmontag
@@ -56,6 +54,6 @@ collections:
         - 2026-12-14
         - 2026-12-28
         - every other Monday from 2027-01-04 until 2027-12-31
-        - 2027-03-30 # Ersatzdatum für Ostermontag
+      holiday_replacement: next day
       exclude:
         - 2027-03-29 # Ostermontag

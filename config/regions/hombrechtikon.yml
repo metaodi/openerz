@@ -11,14 +11,12 @@ collections:
   waste:
     - schedule:
         - weekly every Thursday
-        - 2026-01-03 # Ersatzdatum für Neujahr, Donnerstag
-        - 2026-05-16 # Ersatzdatum für Auffahrt
+      holiday_replacement: next saturday
 
   bulky_goods:
     - schedule:
         - weekly every Thursday
-        - 2026-01-03 # Ersatzdatum für Neujahr, Donnerstag
-        - 2026-05-16 # Ersatzdatum für Auffahrt
+      holiday_replacement: next saturday
   
   organic:
     - schedule:

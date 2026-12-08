@@ -43,6 +43,10 @@ try:
         if config['region'] != config_path.stem:
             raise Exception(f"{config_path}: region must be named like the file ({config_path.stem})")
 
+        errors = parse_config.check_holiday_replacements(config)
+        if errors:
+            raise Exception(f"{config_path}: " + "; ".join(errors))
+
         # generate events
         for event in parse_config.generate_events(config_path, verbose=True):
             log.debug(pformat(event))

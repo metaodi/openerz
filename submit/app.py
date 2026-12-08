@@ -34,7 +34,7 @@ import yaml
 from flask import Flask, jsonify, request
 from schema import SchemaError
 
-from openerzpy.parse.parse_config import generate_events, load_config
+from openerzpy.parse.parse_config import check_holiday_replacements, generate_events, load_config
 from submit.github import DryRunGitHub, GitHub, GitHubError
 from submit.holidays import CANTONS, holidays
 from submit.integrate import IntegrationError, add_changelog_entry, add_region_to_api_test
@@ -229,7 +229,10 @@ def _events(config):
         yaml.safe_dump(config, f, allow_unicode=True)
         path = f.name
     try:
-        load_config(path)  # schema errors before generating anything
+        validated = load_config(path)  # schema errors before generating anything
+        errors = check_holiday_replacements(validated)
+        if errors:
+            raise ConfigError("Fehler bei den Ersatzterminen (holiday_replacement): " + "; ".join(errors))
         events = []
         for e in generate_events(path):
             events.append({"date": e["col_date"], "waste_type": e["waste_type"], "area": e["area"]})

@@ -43,14 +43,11 @@ collections:
       - every 2 weeks on Monday starting 2026-01-05 until 2026-02-28
       - every Monday starting 2026-03-01 until 2026-11-30
       - every 2 weeks on Monday starting 2026-12-14 until 2026-12-31
-      - 2026-04-08 # Ersatzdatum für Ostermontag
-      - 2026-05-27 # Ersatzdatum für Pfingstmontag
       # 2027
       - every 2 weeks on Monday starting 2027-01-04 until 2027-02-28
       - every Monday starting 2027-03-01 until 2027-11-30
       - every 2 weeks on Monday starting 2027-12-06 until 2027-12-31
-      - 2027-03-31 # Ersatzdatum für Ostermontag
-      - 2027-05-19 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next wednesday
   paper:
     - schedule:
       # 2026
@@ -82,8 +79,9 @@ collections:
   waste:
     - schedule:
       - weekly every Thursday starting jan 8th
-      - 2026-05-13 # Ersatzdatum für Auffahrt
-      - 2027-05-07 # Ersatzdatum für Auffahrt
+      holiday_replacement:
+        default: next day
+        2026-05-14: 2026-05-13 # Auffahrt
 
 exclude:
   - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)

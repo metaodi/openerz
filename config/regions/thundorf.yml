@@ -19,7 +19,7 @@ collections:
   waste:
     - schedule:
         - weekly every Thursday
-        - 2027-05-07 # Ersatzdatum für Auffahrt
+      holiday_replacement: next day
 
   paper:
     - schedule:

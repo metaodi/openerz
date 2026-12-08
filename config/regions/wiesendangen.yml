@@ -12,14 +12,12 @@ collections:
   waste:
     - schedule:
         - weekly every Thursday
-        - 2026-01-03 # Ersatzdatum für Neujahr
-        - 2026-05-16 # Ersatzdatum für Auffahrt
+      holiday_replacement: next saturday
 
   bulky_goods:
     - schedule:
         - weekly every Thursday
-        - 2026-01-03 # Ersatzdatum für Neujahr
-        - 2026-05-16 # Ersatzdatum für Auffahrt
+      holiday_replacement: next saturday
 
   organic:
     - area: Dorf
@@ -27,7 +25,8 @@ collections:
       schedule:
         - weekly every Thursday
         # Ersatzdatum für Neujahr 2026: Dienstag, 30. Dezember 2025
-        - 2026-05-15 # Ersatzdatum für Auffahrt
+      holiday_replacement:
+        Auffahrt: next day
     - area: Aussenwachten
       description: "Oberbertschikon, Bewangen, Buch, Gündlikon, Liebensberg, Menzengrüt, Meisberg, Sammelsgrüt, Stegen, Wallikon, Zünikon"
       schedule:

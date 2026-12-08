@@ -19,8 +19,7 @@ collections:
     - area: Donnerstag
       schedule:
         - every Thursday from 2027-01-01 until 2027-12-31
-        - 2027-05-08 # Ersatzdatum für Auffahrt
-        - 2027-05-29 # Ersatzdatum für Fronleichnam
+      holiday_replacement: next saturday
       exclude:
         - 2027-05-06 # Auffahrt
         - 2027-05-27 # Fronleichnam
@@ -32,8 +31,7 @@ collections:
     - area: Donnerstag
       schedule:
         - every Thursday from 2027-01-01 until 2027-12-31
-        - 2027-05-08 # Ersatzdatum für Auffahrt
-        - 2027-05-29 # Ersatzdatum für Fronleichnam
+      holiday_replacement: next saturday
       exclude:
         - 2027-05-06 # Auffahrt
         - 2027-05-27 # Fronleichnam

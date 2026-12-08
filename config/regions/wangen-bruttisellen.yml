@@ -22,8 +22,7 @@ collections:
         - every 1st and 3rd Monday in Feb
         - weekly every Monday from March until December
         - every 1st and 3rd Monday in Dec
-        - 2026-04-07 # Ersatzdatum für Ostermontag
-        - 2026-05-26 # Ersatzdatum für Pfingstmontag
+      holiday_replacement: next day
       exclude:
         - 2026-11-30 # gemäss Abfallkalender 2026 bereits alle zwei Wochen
 
