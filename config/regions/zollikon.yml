@@ -1,0 +1,128 @@
+region: zollikon
+zip: 8702
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Zollikon (Bezirk Meilen), mit Zollikerberg (PLZ 8125).
+# Quelle: Entsorgungskalender 2027 (Dateiname trotzdem Entsorgungskalender_2026.pdf)
+# https://www.zollikon.ch/_docn/6410276/Entsorgungskalender_2026.pdf
+collections:
+  # Hauskehricht jeden Montag und Donnerstag, keine Abfuhr an Feiertagen (keine Ersatzdaten)
+  waste:
+    - schedule: &kehricht
+        - every Monday
+        - every Thursday
+
+  # Sperrgut mit Gebührenmarken zusammen mit dem Hauskehricht
+  bulky_goods:
+    - schedule: *kehricht
+
+  # Grüngut jeden Mittwoch, im Januar gratis Christbaumabfuhr, ab September gratis Laubabfuhr
+  organic:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-01-31
+      description: "Grüngut und gratis Christbaumabfuhr"
+    - schedule:
+        - every Wednesday from 2027-02-01 until 2027-08-31
+    - schedule:
+        - every Wednesday from 2027-09-01 until 2027-12-31
+      description: "Grüngut und gratis Laubabfuhr (nur in Laubsäcken mit Griffen)"
+
+  # Altpapier am Samstag durch Vereine
+  paper:
+    - schedule:
+        - 2027-01-16 # Pfadi Morgestärn
+        - 2027-03-13 # Turnverein Zollikon
+        - 2027-05-22 # Schützenverein / Feuerwehrverein
+        - 2027-07-10 # Musikverein Harmonie
+        - 2027-09-11 # Maitlipfadi
+        - 2027-11-20 # Sportclub Zollikon
+
+  # Karton am ersten Freitag des Monats
+  cardboard:
+    - schedule:
+        - every first Friday of the month
+        - 2027-01-08 # Ersatzdatum für Neujahr
+
+  metal:
+    - schedule:
+        - 2027-01-14
+        - 2027-04-22
+        - 2027-07-01
+        - 2027-10-21
+
+  # Häckseldienst des Maschinenrings (Anmeldung nötig)
+  chipping_service:
+    - schedule:
+        - 2027-03-18
+        - 2027-11-11
+      description: "Häckseldienst Maschinenring Mittelland AG, Anmeldung über www.haeckseldienst.ch oder 044 525 05 60"
+
+  # Sonderabfalltage in Zollikon (weitere Daten in Küsnacht und Zumikon)
+  special:
+    - schedule:
+        - 2027-04-22
+        - 2027-09-02
+      station: "Hauptsammelstelle Zollikon, Dachslerenstrasse 15"
+      description: "Sonderabfallsammlung, 13.30 - 16.30 Uhr"
+    - schedule:
+        - 2027-11-06
+      station: "Magazin Sennhofweg, Zollikerberg"
+      description: "Sonderabfallsammlung, 08.00 - 11.30 Uhr"
+
+  # Mobile Sammelstellen Zollikerberg, Samstag 09.00 - 12.00 Uhr, alle Abfallkategorien wie die Hauptsammelstelle
+  mobile:
+    - schedule:
+        - 2027-01-09
+        - 2027-01-23
+        - 2027-02-06
+        - 2027-02-20
+        - 2027-03-06
+        - 2027-03-20
+        - 2027-04-10
+        - 2027-04-24
+        - 2027-05-08
+        - 2027-05-22
+        - 2027-06-05
+        - 2027-06-19
+        - 2027-07-03
+        - 2027-07-17
+        - 2027-08-14
+        - 2027-09-04
+        - 2027-09-18
+        - 2027-10-02
+        - 2027-10-30
+        - 2027-11-06
+        - 2027-11-20
+        - 2027-12-04
+        - 2027-12-18
+      station: "Mobile Sammelstelle Sennhof, Magazin Sennhofweg, Zollikerberg"
+      description: "09.00 - 12.00 Uhr"
+    - schedule:
+        - 2027-01-16
+        - 2027-02-13
+        - 2027-03-13
+        - 2027-04-17
+        - 2027-05-15
+        - 2027-06-12
+        - 2027-07-31
+        - 2027-08-28
+        - 2027-09-11
+        - 2027-10-16
+        - 2027-11-13
+        - 2027-12-11
+      station: "Mobile Sammelstelle First, Vorplatz Depot First, Zollikerberg"
+      description: "09.00 - 12.00 Uhr"
+
+exclude:
+  - 2027-01-01 # Neujahr, Freitag
+  - 2027-01-02 # Berchtoldstag, Samstag
+  - 2027-03-26 # Karfreitag, Freitag
+  - 2027-03-29 # Ostermontag, Montag
+  - 2027-05-01 # 1. Mai, Samstag
+  - 2027-05-06 # Auffahrt, Donnerstag
+  - 2027-05-17 # Pfingstmontag, Montag
+  - 2027-08-01 # 1. August, Sonntag
+  - 2027-12-25 # Weihnachten, Samstag
+  - 2027-12-26 # Stephanstag, Sonntag

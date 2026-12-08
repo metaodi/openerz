@@ -173,8 +173,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(76);
-            response.result.result.length.should.equal(76);
+            response.result._metadata.total_count.should.equal(77);
+            response.result.result.length.should.equal(77);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -251,6 +251,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wil-zh',
                 'winterthur',
                 'wollerau',
+                'zollikon',
                 'zurich'
             ]);
         });
