@@ -1,0 +1,70 @@
+region: pfyn
+zip: 8505
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Pfyn (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Pfyn_Dettighofen_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Kehricht: Abfuhr in Pfyn und Dettighofen nur für registrierte Haushalt- und Gewerbecontainer (Mittwoch),
+# Gebührensäcke in die Unterflurcontainer.
+# Karton: Abgabe im Werkhof Pfyn, jeden Mittwoch 7.00–12.00 Uhr (ausser an Feiertagen).
+# Grünabfuhr in Roll-Abfallbehältern und Containern.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: nur registrierte Haushalt- und Gewerbecontainer
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: Christbaumabfuhr
+    - schedule:
+        - 2027-02-19
+        - 2027-03-12
+        - 2027-03-25
+        - 2027-04-09
+        - 2027-04-23
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-06-04
+        - 2027-06-18
+        - 2027-07-02
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-10-22
+        - 2027-11-05
+        - 2027-11-19
+        - 2027-12-03
+
+  paper:
+    - area: Pfyn
+      schedule:
+        - 2027-03-20
+        - 2027-09-11
+    - area: Dettighofen
+      schedule:
+        - 2027-02-27
+        - 2027-08-07
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

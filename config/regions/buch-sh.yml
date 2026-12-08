@@ -1,0 +1,72 @@
+region: buch-sh
+zip: 8263
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Buch (Kanton Schaffhausen), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Buch_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Papier: Sammelstellen am Strassenrand. Karton: TIT Imhof AG.
+# Grünabfuhr meist am Samstag (siehe auch www.buch-sh.ch); der 7.6. und der 2.8.2027 sind Montage
+# (so im Entsorgungsplan, prüfen). Der 1.5.2027 ist im Plan gestrichen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+
+  organic:
+    - schedule:
+        - 2027-01-23
+        - 2027-03-06
+        - 2027-03-20
+        - 2027-04-03
+        - 2027-04-10
+        - 2027-04-17
+        - 2027-04-24
+        - 2027-05-08
+        - 2027-05-15
+        - 2027-05-22
+        - 2027-05-29
+        - 2027-06-07
+        - 2027-06-12
+        - 2027-06-19
+        - 2027-06-26
+        - 2027-07-03
+        - 2027-07-10
+        - 2027-07-17
+        - 2027-07-24
+        - 2027-08-02
+        - 2027-08-07
+        - 2027-08-14
+        - 2027-08-21
+        - 2027-08-28
+        - 2027-09-04
+        - 2027-09-11
+        - 2027-09-18
+        - 2027-09-25
+        - 2027-10-02
+        - 2027-10-23
+        - 2027-11-06
+        - 2027-11-27
+
+  paper:
+    - schedule:
+        - 2027-05-11
+        - 2027-11-02
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

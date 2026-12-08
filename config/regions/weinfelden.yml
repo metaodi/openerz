@@ -1,0 +1,98 @@
+region: weinfelden
+zip: 8570
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Weinfelden (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Weinfelden_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Papier bis 7.00 Uhr bereitstellen, Karton beim RAZ oder bei Huber Umweltlogistik AG (keine Kartonsammlung).
+# Gartenabfälle bis 7.00 Uhr an den rosa Kehrichtsammelpunkten bereitstellen (grüne Route, Süd und Nord).
+# Häckseldienst eingestellt.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-08
+        - 2027-07-03
+        - 2027-09-04
+        - 2027-11-06
+
+  organic:
+    - area: Süd
+      schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+    - area: Nord
+      schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-05 # Verschiebedatum (Auffahrt)
+        - 2027-05-20
+        - 2027-06-03
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag

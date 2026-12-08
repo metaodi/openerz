@@ -16,92 +16,162 @@ The calendar must be available as CSV with the following structure to ensure the
 1. `region`, region/municipality of the waste collection
     - `adligenswil`
     - `adliswil`
+    - `affeltrangen`
+    - `altnau`
+    - `amlikon-bissegg`
+    - `amriswil`
+    - `arbon`
     - `baar`
+    - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
+    - `berg-tg`
+    - `berlingen`
     - `bettingen`
     - `birmensdorf`
+    - `birwinken`
+    - `bischofszell`
+    - `bottighofen`
     - `buch-am-irchel`
+    - `buch-sh`
     - `buchrain`
+    - `buerglen-tg`
+    - `bussnang`
     - `cham`
     - `dachsen`
     - `dierikon`
+    - `diessenhofen`
     - `dietwil`
+    - `dozwil`
     - `duebendorf`
     - `ebikon`
+    - `egnach`
     - `embrach`
     - `emmen`
+    - `erlen`
+    - `ermatingen`
+    - `eschenz`
+    - `felben-wellhausen`
     - `feuerthalen`
+    - `frauenfeld`
     - `freienbach`
+    - `gachnang`
     - `galgenen`
     - `gisikon`
     - `glattfelden`
     - `gossau-zh`
+    - `gottlieben`
     - `greppen`
+    - `guettingen`
+    - `hauptwil-gottshaus`
+    - `hefenhofen`
+    - `hemishofen`
     - `henggart`
+    - `herdern`
     - `hinwil`
     - `hochfelden`
+    - `hohentannen`
     - `hombrechtikon`
+    - `homburg`
     - `horgen`
     - `horw`
     - `huenenberg`
+    - `huettlingen`
+    - `huettwilen`
     - `inwil`
+    - `kemmental`
+    - `kesswil`
     - `kilchberg`
+    - `kradolf-schoenenberg`
+    - `kreuzlingen`
     - `kriens`
     - `langnau`
+    - `langrickenbach`
+    - `lengwil`
+    - `lommis`
     - `lufingen`
     - `luzern`
+    - `maerstetten`
     - `malters`
+    - `mammern`
+    - `matzingen`
     - `meggen`
     - `meierskappel`
     - `menzingen`
+    - `muellheim`
+    - `muensterlingen`
     - `neuheim`
+    - `neunforn`
     - `oberaegeri`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
     - `opfikon`
     - `pfaeffikon`
+    - `pfyn`
+    - `ramsen`
+    - `raperswilen`
     - `richterswil`
     - `riehen`
     - `rifferswil`
     - `risch`
+    - `roggwil-tg`
+    - `romanshorn`
     - `root`
     - `rothenburg`
     - `rueschlikon`
+    - `salenstein`
+    - `salmsach`
     - `schaffhausen`
+    - `schlatt-tg`
     - `schlieren`
     - `schoefflisdorf`
+    - `schoenholzerswilen`
     - `schwarzenberg`
     - `schwerzenbach`
     - `seon`
+    - `sommeri`
     - `staefa`
     - `stallikon`
+    - `steckborn`
+    - `stein-am-rhein`
     - `steinhausen`
+    - `stettfurt`
     - `stgallen`
+    - `sulgen`
     - `sursee`
+    - `taegerwilen`
     - `thalwil`
+    - `thundorf`
     - `udligenswil`
+    - `uesslingen-buch`
     - `uetikon`
     - `unteraegeri`
     - `unterengstringen`
     - `urdorf`
     - `uster`
+    - `uttwil`
     - `vitznau`
     - `volketswil`
     - `waedenswil`
+    - `waeldi`
+    - `wagenhausen`
     - `walchwil`
     - `wald-zh`
     - `wallisellen`
     - `wangen-bruttisellen`
+    - `warth-weiningen`
     - `weggis`
+    - `weinfelden`
     - `wettingen`
     - `wettswil`
     - `wetzikon`
     - `wiesendangen`
+    - `wigoltingen`
     - `wil-zh`
     - `winterthur`
     - `wollerau`
+    - `zihlschlacht-sitterdorf`
     - `zollikon`
     - `zug`
     - `zurich`
@@ -583,6 +653,17 @@ The dates of the mobile collection points in Zollikerberg (Sennhof and First) ar
 Wettingen publishes a yearly [Entsorgungskalender as PDF](https://www.wettingen.ch/_docn/3384614/2022_Entsorgungskalender_Web.pdf) (despite the file name, it contains the dates of the current year).
 The data is transferred manually into rules in the config file [`wettingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wettingen.yml).
 Waste and bulky goods are collected once a week, either on Tuesday or on Thursday depending on the address (areas `dienstag` and `donnerstag`).
+
+### KVA Thurgau
+
+The [Verband KVA Thurgau](https://www.kvatg.ch/) collects the waste in 70 municipalities of the cantons of Thurgau and Schaffhausen
+and publishes a yearly [Entsorgungsplan per municipality](https://www.kvatg.ch/fuer-private/entsorgungsplaene/)
+(PDF, `https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_<jahr>/<Gemeinde>_EP_<jahr>_KVA_Web.pdf`).
+The data is transferred manually into rules in one config file per municipality (e.g. [`frauenfeld.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/frauenfeld.yml)):
+the weekly waste collection (Kehricht, per area if the municipality has several collection days), paper, cardboard, organic waste and chipping service.
+Collections on public holidays are moved according to the [Vor- und Nachholregelung](https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/) of the KVA
+(e.g. Karfreitag → Saturday, Ostermontag → Tuesday). Municipalities with the same name as in other cantons get a suffix (`berg-tg`, `buerglen-tg`, `roggwil-tg`, `schlatt-tg`, `buch-sh`).
+The Entsorgungspläne contain no structured list of collection points, so there are no stations for these regions yet.
 
 ### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon and Wettingen
 
