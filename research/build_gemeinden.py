@@ -8,6 +8,7 @@ Die Recherche-Spalten (quelle_url, format, ...) werden bei einem erneuten Lauf
 beibehalten, nur die Stammdaten werden neu geschrieben.
 
 Aufruf: uv run research/build_gemeinden.py [KANTON ...]   (Standard: ZH)
+Integrierte Regionen werden immer aufgenommen, auch aus anderen Kantonen.
 """
 
 import csv
@@ -45,7 +46,7 @@ RESEARCH_COLUMNS = [
 COLUMNS = BASE_COLUMNS + RESEARCH_COLUMNS
 
 # Regionen, deren Name nicht direkt einem Gemeindenamen entspricht
-REGION_BFS = {"gossau-zh": 115, "langnau": 136, "uetikon": 159, "wald-zh": 120, "wangen-bruttisellen": 200, "wettswil": 14, "wil-zh": 71, "zurich": 261}
+REGION_BFS = {"stgallen": 3203, "gossau-zh": 115, "langnau": 136, "uetikon": 159, "wald-zh": 120, "wangen-bruttisellen": 200, "wettswil": 14, "wil-zh": 71, "zurich": 261}
 
 
 def slug(name):
@@ -122,7 +123,8 @@ def main():
     out = []
     for bfs, name, _, bezirk, einwohner in munis:
         kanton = canton_of.get(bfs)
-        if kanton not in cantons and bfs not in existing:
+        # integrated regions are always listed, other municipalities only for the given cantons
+        if kanton not in cantons and bfs not in existing and bfs not in region_by_bfs:
             continue
         row = {c: "" for c in COLUMNS}
         row.update(existing.get(bfs, {}))
