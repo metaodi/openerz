@@ -32,7 +32,7 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 | Typ | Regionen | Quelle |
 |---|---|---|
 | Open Data CSV | zurich, basel, stgallen | Jahres-URL (Zürich: Jahr aus `start_date`/`end_date` der Config) bzw. Gesamt-Datensatz |
-| ICS-Skript | uster, duebendorf, gossau-zh, wetzikon, winterthur, zimmerberg (9 Gemeinden + unterengstringen), staefa, hochfelden, schlieren | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern (staefa und hochfelden lesen die ICS-Links selbst von der Gemeindeseite) |
+| ICS-Skript | uster, duebendorf, gossau-zh, wetzikon, winterthur, zimmerberg (9 Gemeinden + unterengstringen), staefa, hochfelden, schlieren, volketswil, schwerzenbach | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern (staefa, hochfelden, volketswil und schwerzenbach lesen die ICS-Links selbst von der Gemeindeseite) |
 | i-web-Tabelle (+ Regeln) | uetikon, wallisellen, schoefflisdorf, oberengstringen, birmensdorf, urdorf | Termine aus `/abfalldaten` bzw. `/sammeltage` (nur ab heute, ältere aus dem Cache via `cache.merge_with_cache`); bei uetikon und schoefflisdorf Wochenregeln (Kehricht, Sperrgut, Grüngut, Feiertage) in der Config jährlich gemäss Entsorgungskalender nachführen. Bei schoefflisdorf kommt Grüngut aus Tabelle (Winter) und Regel (Sommer): Die Regel-Daten dürfen die Tabellen-Daten nicht überschneiden |
 | Regel-Config | bassersdorf, embrach, galgenen, glattfelden, hombrechtikon, seon, wangen-bruttisellen, wiesendangen, wil-zh | Abfallkalender (PDF/Website) der Gemeinde, manuell in YAML-Regeln übertragen |
 

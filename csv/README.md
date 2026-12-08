@@ -34,6 +34,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rueschlikon`
     - `schlieren`
     - `schoefflisdorf`
+    - `schwerzenbach`
     - `seon`
     - `staefa`
     - `stgallen`
@@ -42,6 +43,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `unterengstringen`
     - `urdorf`
     - `uster`
+    - `volketswil`
     - `waedenswil`
     - `wallisellen`
     - `wangen-bruttisellen`
@@ -99,6 +101,7 @@ The collection stations must be available as CSV with the following structure:
     - `rueschlikon`
     - `schlieren`
     - `schoefflisdorf`
+    - `schwerzenbach`
     - `seon`
     - `staefa`
     - `stgallen`
@@ -107,6 +110,7 @@ The collection stations must be available as CSV with the following structure:
     - `unterengstringen`
     - `urdorf`
     - `uster`
+    - `volketswil`
     - `waedenswil`
     - `wallisellen`
     - `wangen-bruttisellen`
@@ -313,7 +317,18 @@ Urdorf lists the collections of paper and cardboard, metal and special waste in 
 The table only contains collections from today on, older entries are kept from the cache.
 Waste and bulky goods (area `Ost` every Tuesday, area `West` every Friday), organic waste (every Thursday) and the cardboard container (Wednesday of odd weeks) are generated from rules in the config file [`urdorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/urdorf.yml), based on the [Abfallkalender 2026](https://www.urdorf.ch/_docn/6363257/Abfallkalender_2026.pdf).
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf and Urdorf
+### Volketswil
+
+Volketswil publishes [ICS files per year and Abfuhrkreis](https://www.volketswil.ch/alltag-und-gesellschaft/abfall-und-recycling.html/401) (Abfuhrkreis 1, 2 and 3+4).
+The script [`volketswil.py`](https://github.com/metaodi/openerz/blob/main/csv/volketswil/volketswil.py) reads the links to the `*_Abfuhrkreis*.ics` files from this page.
+Only waste and bulky goods differ between the areas (`1`, `2`, `3` and `4`), all other collections are the same in the whole municipality (empty area).
+
+### Schwerzenbach
+
+Schwerzenbach publishes [ICS files per year](https://www.schwerzenbach.ch/dienstleistungen/umwelt-und-bauen/recycling-und-entsorgung/digitaler-abfallkalender-1/) (one for all collections and one per waste type).
+The script [`schwerzenbach.py`](https://github.com/metaodi/openerz/blob/main/csv/schwerzenbach/schwerzenbach.py) reads the links to the files for all collections («für digitalen Kalender») from this page.
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil and Schwerzenbach
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

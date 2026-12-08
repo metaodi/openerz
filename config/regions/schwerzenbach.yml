@@ -1,0 +1,19 @@
+region: schwerzenbach
+zip: 8603
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/schwerzenbach.csv
+
+# Alle Abfuhren kommen aus den ICS-Dateien des digitalen Abfallkalenders (schwerzenbach.py).
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  incombustibles: ~
+  special: ~
+  chipping_service: ~
