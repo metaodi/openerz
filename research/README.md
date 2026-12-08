@@ -15,7 +15,8 @@ uv run research/build_gemeinden.py ZH AG    # weitere Kantone hinzufügen
 ```
 
 Ein erneuter Lauf aktualisiert nur die Stammdaten. Die Recherche-Spalten bleiben erhalten.
-Gemeinden mit einer Config in `config/regions/` werden automatisch als `integriert` markiert.
+Gemeinden mit einer Config in `config/regions/` werden automatisch als `integriert` markiert und immer aufgenommen,
+auch wenn ihr Kanton nicht angegeben ist (z.B. die REAL-Gemeinden im Kanton Luzern).
 
 | Spalte | Inhalt |
 |---|---|
@@ -82,6 +83,9 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (z.B. Andelfingen Di, Humlikon Mo, Adlikon Mi), die Feiertagsverschiebungen stehen jährlich in
   `/wp-content/uploads/Verschiebung-<jahr>.pdf`. Damit ist Kehricht für jede KEWY-Gemeinde als Regel-Config abbildbar,
   die übrigen Abfallarten (Grüngut, Papier, Häckseldienst) organisiert jede Gemeinde selbst.
+- **REAL** (Recycling Entsorgung Abwasser Luzern, 22 Gemeinden): Der Abfallkalender auf `real-luzern.ch/abfall/abfallkalender/`
+  liefert ein ICS pro Tour und Jahr (`?abfk_calendar_download=1&calendar[tourId]=…`). Grössere Gemeinden wählen die Tour
+  über die Strasse (`?gemid=<id>&strid=<id>`), siehe `csv/real/real.py`. Die Sammelstellen stehen auf recycling-map.ch.
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
 - **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
   und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`

@@ -59,7 +59,7 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
    - `docs/assets/js/app.js`: `REGIONS`, mit Gebieten falls vorhanden;
    - `CHANGELOG.md`: unter Unreleased → Added;
    - Tabelle der Regionstypen im Skill `.claude/skills/jahresupdate/SKILL.md`;
-   - `research/gemeinden.csv` neu erzeugen (`uv run research/build_gemeinden.py`). Weicht der Slug vom Gemeindenamen ab,
+   - `research/gemeinden.csv` neu erzeugen (`uv run research/build_gemeinden.py`, integrierte Gemeinden aller Kantone werden automatisch aufgenommen). Weicht der Slug vom Gemeindenamen ab,
      `REGION_BFS` in `research/build_gemeinden.py` ergänzen.
 4. **News**: Gibt es in `docs/news/` einen Entwurf (`draft: true`), diesen ergänzen statt einen neuen Beitrag anzulegen.
 5. **Prüfen**:
