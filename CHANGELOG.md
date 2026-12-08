@@ -75,6 +75,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Website: a failed request for the areas of a municipality is no longer shown as "no areas" (e.g. "Für Thalwil gibt es keine Aufteilung in Gebiete"), instead an error with a retry button is shown
 - The API is now deployed to fly.io when the API code, dependencies or Docker image change on main (before only data changes triggered a deploy)
 - ICS export no longer fails for entries with a waste type that is missing in `config/waste_types.yml`
+- Website: the navigation links (e.g. "Gemeinden") now scroll to the right section on mobile. With a selected municipality the links reloaded the page and the calendar loading afterwards pushed the section down, so one landed in the middle of the calendar. The mobile menu is now closed after a click and the selection stays in the URL.
 
 ## [10.0.0] - 2026-12-06
 ### Added
