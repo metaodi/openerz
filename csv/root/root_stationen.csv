@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"root",6037,"Agrola Oberfeld",False,True,True,False,"Oberfeld, 6037 Root"
+"root",6038,"Honau (Aldi) Gewerbestrasse",False,True,True,True,"Gewerbestrasse, 6038 Honau"
+"root",6037,"Turnhalle Widmermatte Schulstrasse 18",False,True,True,False,"Schulstrasse 18, 6037 Root"
+"root",6037,"Ökihof Perlenstrasse 13",True,True,True,True,"Perlenstrasse 13, 6037 Root"

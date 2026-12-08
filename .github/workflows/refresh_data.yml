@@ -27,7 +27,11 @@ jobs:
       - name: List region scripts
         id: list
         run: |
-          scripts=$(for script in csv/*/*.py; do basename "$script" .py; done | jq -R . | jq -sc .)
+          # only csv/<name>/<name>.py (other scripts, e.g. csv/real/real_stationen.py, are run manually)
+          scripts=$(for script in csv/*/*.py; do
+            name=$(basename "$script" .py)
+            if [ "$script" = "csv/$name/$name.py" ]; then echo "$name"; fi
+          done | jq -R . | jq -sc .)
           echo "$scripts"
           echo "scripts=$scripts" >> "$GITHUB_OUTPUT"
 
@@ -63,14 +67,17 @@ jobs:
         run: uv run "csv/$REGION/$REGION.py"
 
       - name: Collect calendar CSVs
-        # some scripts write several regions (e.g. zimmerberg), collect all csv/<region>/<region>.csv
+        # some scripts write several regions (e.g. zimmerberg, real), collect all csv/<region>/<region>.csv,
+        # for regions with a mapping of the areas also <region>_tours.csv and <region>_areas.csv (see compare_data.py)
         run: |
           mkdir -p out
           for f in csv/*/*.csv; do
             region=$(basename "$(dirname "$f")")
-            if [ "$f" = "csv/$region/$region.csv" ]; then
-              cp --parents "$f" out/
-            fi
+            case "$f" in
+              "csv/$region/$region.csv"|"csv/$region/${region}_tours.csv"|"csv/$region/${region}_areas.csv")
+                cp --parents "$f" out/
+                ;;
+            esac
           done
           find out -type f
 

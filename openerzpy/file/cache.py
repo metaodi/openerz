@@ -78,3 +78,58 @@ def merge_with_cache(config, new_rows, key_fields=('area', 'waste_type', 'col_da
             unique_rows.setdefault(tuple(row.get(k) or '' for k in key_fields), row)
     log.info(f"Keep {len(unique_rows)} of {len(output_rows)} entries between {start} and {end} (exclusive)")
     return list(unique_rows.values())
+
+
+AREAS_HEADER = ['region', 'area', 'tour']
+
+
+def load_rows(path):
+    """Load the rows of a CSV file (path relative to the repository root or absolute)."""
+    loc = path if os.path.isabs(path) else os.path.join(__location__, '..', '..', path)
+    with open(loc, encoding='utf-8', newline='') as f:
+        return list(csv.DictReader(f))
+
+
+def write_areas(path, rows):
+    """
+    Write the mapping area -> tour of a region in a stable format (sorted, all values quoted).
+
+    Regions with many areas (e.g. streets) cache their calendar per tour (`area` = tour) and
+    this mapping separately (config `cache: areas`), see expand_areas().
+    """
+    unique = {}
+    for r in rows:
+        unique.setdefault((r['region'], r['area']), r)
+    out = sorted(unique.values(), key=lambda r: (r['region'], r['area'].lower(), r['area']))
+    with open(path, 'w', encoding='utf-8', newline='') as f:
+        writer = csv.DictWriter(f, fieldnames=AREAS_HEADER, quoting=csv.QUOTE_ALL, extrasaction='ignore')
+        writer.writeheader()
+        for r in out:
+            writer.writerow({k: r.get(k) or '' for k in AREAS_HEADER})
+
+
+def expand_areas(tour_rows, area_rows):
+    """
+    Return the calendar rows per area: each row of a tour is repeated for every area of that tour.
+
+    `tour_rows` are calendar rows whose `area` is the tour, `area_rows` the mapping (region, area, tour).
+    Rows without area are valid for the whole region and are kept as they are.
+    Tours without area are dropped (with a warning).
+    """
+    areas_of = {}
+    for r in area_rows:
+        areas_of.setdefault((r['region'], r['tour']), []).append(r['area'])
+    output = []
+    missing = set()
+    for row in tour_rows:
+        if not row.get('area'):
+            output.append(row)
+            continue
+        areas = areas_of.get((row['region'], row['area']))
+        if not areas:
+            missing.add((row['region'], row['area']))
+            continue
+        output.extend(dict(row, area=area) for area in areas)
+    for region, tour in sorted(missing):
+        log.warning(f"{region}: tour {tour} has no area, its entries are dropped")
+    return output
