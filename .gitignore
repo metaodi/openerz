@@ -56,6 +56,7 @@ csv/**/*.ics
 !csv/henggart/henggart_stationen.csv
 !csv/stallikon/stallikon_stationen.csv
 !csv/wettswil/wettswil_stationen.csv
+!csv/rifferswil/rifferswil_stationen.csv
 
 # Quarto website (docs/)
 docs/_site/

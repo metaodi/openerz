@@ -48,6 +48,7 @@
         'pfaeffikon': { name: 'Pfäffikon ZH', areas: 'Sammelkreise 1–3' },
         'richterswil': { name: 'Richterswil', areas: 'Zone A und B' },
         'riehen': { name: 'Riehen', areas: 'Zone 1 und 2' },
+        'rifferswil': { name: 'Rifferswil' },
         'rueschlikon': { name: 'Rüschlikon', areas: 'Zone A und B' },
         'schlieren': { name: 'Schlieren', areas: 'West und Ost' },
         'schoefflisdorf': { name: 'Schöfflisdorf' },

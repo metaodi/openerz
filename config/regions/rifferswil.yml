@@ -1,0 +1,43 @@
+region: rifferswil
+zip: 8911
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rifferswil (Bezirk Affoltern), Abfallwesen über das Dienstleistungscenter Amt (DILECA).
+# Quelle: Entsorgungskalender 2027 (Scan, Termine als Symbole im Jahresraster)
+# https://www.rifferswil.ch/_docn/7377244/Entsorgungskalender_2027_WEB.pdf
+# Sammelstellen und Zeiten: https://www.rifferswil.ch/abfallentsorgung
+collections:
+  # Kehricht jeden Montag. Ostermontag (29.3.) wird am Dienstag 30.3.,
+  # Pfingstmontag (17.5.) am Dienstag 18.5. abgeholt.
+  waste:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  # Grüngut laut Kalender 2027 das ganze Jahr alle 14 Tage am Donnerstag (Start 7.1.).
+  # Christbäume werden am 7.1. mitgenommen.
+  organic:
+    - schedule:
+        - every 2 weeks on Thursday starting 2027-01-07 until 2027-12-31
+
+  bulky_goods:
+    - schedule:
+        - 2027-03-12
+        - 2027-09-10
+
+  # Altmetall- und Elektrogerätesammlung
+  metal:
+    - schedule:
+        - 2027-03-13
+      description: "Altmetall und Elektrogeräte, Schulhausplatz Primarschule, 08.00 - 11.30 Uhr"
+
+  special:
+    - schedule:
+        - 2027-09-08
+      description: "Parkplatz gegenüber Primarschulhaus, 08.00 - 10.00 Uhr"
