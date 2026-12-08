@@ -29,7 +29,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New regions `buch-am-irchel` (Buch am Irchel, based on rules from the waste calendar 2027) and `henggart` (Henggart, based on the collection table on the municipality website and rules for the weekly collections) in the district of Andelfingen
 - New regions `stallikon` (Stallikon) and `wettswil` (Wettswil am Albis) based on rules from the waste calendars 2027 (PDF), the first municipalities of the district of Affoltern
 - New region `rifferswil` (Rifferswil) based on rules from the waste calendar 2027 (scanned PDF)
-- Collection stations for `wollerau`, `freienbach`, `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `pfaeffikon`, `riehen`, `bettingen`, `lufingen`, `oberembrach`, `opfikon`, `feuerthalen`, `dachsen`, `buch-am-irchel`, `henggart`, `stallikon`, `wettswil` and `rifferswil`
+- New regions `wald-zh` (Wald ZH, areas `1` and `2`) and `hinwil` (Hinwil, areas `dorf`, `berg`, `aussenrum` and `industrie`) based on the collection tables on the municipality websites and rules from the waste calendars 2027, the first municipalities of the district of Hinwil besides Gossau ZH and Wetzikon
+- Collection stations for `wollerau`, `freienbach`, `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `pfaeffikon`, `riehen`, `bettingen`, `lufingen`, `oberembrach`, `opfikon`, `feuerthalen`, `dachsen`, `buch-am-irchel`, `henggart`, `stallikon`, `wettswil`, `rifferswil`, `wald-zh` and `hinwil`
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
 - Form "Gemeinde vorschlagen" on the website (`docs/mitmachen.qmd`): suggest a missing municipality with a link to its waste calendar (or a description of the rules if it is not online), without a GitHub account
 - Submit service (`submit/`, own fly.io app `openerz-submit`): creates the GitHub issues for the form and offers `/preview` to validate a region config and list its dates (for the upcoming config editor, see #147)
@@ -57,6 +58,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
 
 ### Fixed
+- Numeric areas are no longer written as floats (e.g. `1.0` instead of `1`) when a region also has entries without area: `sort_csv.py` now reads the area as text. This affected the areas of `volketswil` and `pfaeffikon` (the API returned `1.0` etc., `area=1` only matched the entries without area)
 - Config parser: the `exclude` dates of a collection no longer also apply to all later collections of the same region if the config has a top-level `exclude` (the per-collection dates were added to the shared top-level list). `exclude: null` at the top level is handled as well. The generated data of the current configs does not change.
 - Website: a failed request for the areas of a municipality is no longer shown as "no areas" (e.g. "Für Thalwil gibt es keine Aufteilung in Gebiete"), instead an error with a retry button is shown
 - The API is now deployed to fly.io when the API code, dependencies or Docker image change on main (before only data changes triggered a deploy)

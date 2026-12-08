@@ -35,6 +35,10 @@
         'glattfelden': { name: 'Glattfelden' },
         'gossau-zh': { name: 'Gossau ZH', areas: 'Dorf und Aussenwachten' },
         'henggart': { name: 'Henggart' },
+        'hinwil': {
+            name: 'Hinwil', areas: 'Dorf, Berg, Aussenrum und Industrie (je nach Abfallart anders eingeteilt)',
+            places: ['Wernetshausen', 'Girenbad', 'Ringwil', 'Hadlikon', 'Bossikon', 'Erlosen']
+        },
         'hochfelden': { name: 'Hochfelden' },
         'hombrechtikon': { name: 'Hombrechtikon' },
         'horgen': { name: 'Horgen', areas: 'Zone A–D' },
@@ -64,6 +68,7 @@
         'uster': { name: 'Uster', areas: 'Kehrichtkreise 1–4' },
         'volketswil': { name: 'Volketswil', areas: 'Abfuhrkreise 1–4' },
         'waedenswil': { name: 'Wädenswil', areas: 'Zone A–D' },
+        'wald-zh': { name: 'Wald ZH', areas: 'Kreis I und II', places: ['Laupen', 'Gibswil'] },
         'wallisellen': { name: 'Wallisellen', areas: 'Gebiet Blau und Gelb' },
         'wangen-bruttisellen': { name: 'Wangen-Brüttisellen' },
         'wettswil': { name: 'Wettswil am Albis' },

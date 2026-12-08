@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"wald-zh",8636,"Hauptsammelstelle Schützenstrasse",True,True,True,True,"Schützenstrasse 2, Wald; Mo-Fr 13:30 - 18:30 Uhr, Sa 9:00 - 15:00 Uhr"
+"wald-zh",8636,"Sammelstelle Windegg",False,True,True,True,"Friedhofstrasse, Wald"
+"wald-zh",8636,"Sammelstelle Bahnhof Nord",False,True,True,True,"Nordholzstrasse, Wald"
+"wald-zh",8637,"Sammelstelle Laupen",False,True,True,True,"Mürtschenstrasse, Laupen"
+"wald-zh",8636,"Sammelstelle Ried",False,True,True,True,"Tösstalstrasse, Wald"
