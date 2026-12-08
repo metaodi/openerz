@@ -29,6 +29,8 @@ import logging
 import time
 from datetime import date
 
+import requests
+
 from openerzpy import download as dl
 from openerzpy import csv_file
 from openerzpy import cache
@@ -82,10 +84,19 @@ WEEKDAYS = {
 }
 
 
-def page(apid, parent):
-    text = dl.download(f"{BASE_URL}/index.php?apid={apid}&apparentid={parent}")
-    time.sleep(DELAY)
-    return text
+def page(apid, parent, attempts=5):
+    url = f"{BASE_URL}/index.php?apid={apid}&apparentid={parent}"
+    for attempt in range(1, attempts + 1):
+        try:
+            text = dl.download(url)
+            time.sleep(DELAY)
+            return text
+        except requests.exceptions.RequestException as e:
+            if attempt == attempts:
+                raise
+            # the server blocks for a while after too many requests (429)
+            log.warning(f"Download of {url} failed ({e}), retry in {30 * attempt}s")
+            time.sleep(30 * attempt)
 
 
 def clean(text):
@@ -131,7 +142,12 @@ def dates(text, title):
         if note:
             note = clean(note.group(1))
             log.info(f"{title} {col_date}: {note}")
-            if 'nicht statt' in note and col_date.strftime('%d.%m.%Y') in note:
+            day = re.escape(col_date.strftime('%d.%m.%Y'))
+            # some replacement dates are wrongly described as cancelled, e.g. "findet ... am 27.03.2027
+            # nicht statt. Sie wird am Samstag 27.03.2027 nachgeholt.": keep dates that are replacements
+            cancelled = re.search(rf'am {day} nicht statt', note)
+            replacement = re.search(rf'{day} nachgeholt', note)
+            if cancelled and not replacement:
                 continue
         result.append(col_date)
     return result
@@ -150,15 +166,16 @@ def area_name(entry):
     name = re.sub(r'(?<=[a-zäöü])(\d)', r' \1', name)
     numbers = re.match(r'\s*(\d+\s*-\s*\d+)', details)
     if numbers:
-        name += ' ' + re.sub(r'\s', '', numbers.group(1))
-    return name
+        name += ' ' + numbers.group(1)
+    # e.g. "Grubenstieg 1 - 18" -> "Grubenstieg 1-18"
+    return re.sub(r'(\d+)\s*-\s*(\d+)', r'\1-\2', name)
 
 
 def streets(text):
-    m = re.search(r"<div id='streets'(.*?)</div></div></div>", text, re.S)
-    if not m:
+    start = text.find("<div id='streets'")
+    if start < 0:
         return []
-    return [area_name(e) for e in re.findall(r"fa-road ' ></span></span>(.*?)</div>", m.group(1), re.S)]
+    return [area_name(e) for e in re.findall(r"fa-road ' ></span></span>(.*?)</div>", text[start:], re.S)]
 
 
 def row(area, waste_type, col_date):
