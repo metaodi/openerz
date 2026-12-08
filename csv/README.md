@@ -14,23 +14,38 @@ There are two entities needed for each municipality:
 The calendar must be available as CSV with the following structure to ensure the seamless import in the database:
 
 1. `region`, region/municipality of the waste collection
+    - `adligenswil`
     - `adliswil`
     - `basel`
     - `bassersdorf`
     - `bettingen`
     - `birmensdorf`
+    - `buchrain`
+    - `dierikon`
+    - `dietwil`
     - `duebendorf`
+    - `ebikon`
     - `embrach`
+    - `emmen`
     - `freienbach`
     - `galgenen`
+    - `gisikon`
     - `glattfelden`
     - `gossau-zh`
+    - `greppen`
     - `hochfelden`
     - `hombrechtikon`
     - `horgen`
+    - `horw`
+    - `inwil`
     - `kilchberg`
+    - `kriens`
     - `langnau`
     - `lufingen`
+    - `luzern`
+    - `malters`
+    - `meggen`
+    - `meierskappel`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
@@ -38,22 +53,28 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pfaeffikon`
     - `richterswil`
     - `riehen`
+    - `root`
+    - `rothenburg`
     - `rueschlikon`
     - `schlieren`
     - `schoefflisdorf`
+    - `schwarzenberg`
     - `schwerzenbach`
     - `seon`
     - `staefa`
     - `stgallen`
     - `thalwil`
+    - `udligenswil`
     - `uetikon`
     - `unterengstringen`
     - `urdorf`
     - `uster`
+    - `vitznau`
     - `volketswil`
     - `waedenswil`
     - `wallisellen`
     - `wangen-bruttisellen`
+    - `weggis`
     - `wetzikon`
     - `wiesendangen`
     - `wil-zh`
@@ -89,23 +110,37 @@ The calendar must be available as CSV with the following structure to ensure the
 The collection stations must be available as CSV with the following structure:
 
 1. `region`
+    - `adligenswil`
     - `adliswil`
     - `basel`
     - `bassersdorf`
     - `bettingen`
     - `birmensdorf`
+    - `buchrain`
+    - `dierikon`
+    - `dietwil`
     - `duebendorf`
+    - `ebikon`
     - `embrach`
+    - `emmen`
     - `freienbach`
     - `galgenen`
+    - `gisikon`
     - `glattfelden`
     - `gossau-zh`
     - `hochfelden`
     - `hombrechtikon`
     - `horgen`
+    - `horw`
+    - `inwil`
     - `kilchberg`
+    - `kriens`
     - `langnau`
     - `lufingen`
+    - `luzern`
+    - `malters`
+    - `meggen`
+    - `meierskappel`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
@@ -113,22 +148,28 @@ The collection stations must be available as CSV with the following structure:
     - `pfaeffikon`
     - `richterswil`
     - `riehen`
+    - `root`
+    - `rothenburg`
     - `rueschlikon`
     - `schlieren`
     - `schoefflisdorf`
+    - `schwarzenberg`
     - `schwerzenbach`
     - `seon`
     - `staefa`
     - `stgallen`
     - `thalwil`
+    - `udligenswil`
     - `uetikon`
     - `unterengstringen`
     - `urdorf`
     - `uster`
+    - `vitznau`
     - `volketswil`
     - `waedenswil`
     - `wallisellen`
     - `wangen-bruttisellen`
+    - `weggis`
     - `wetzikon`
     - `wiesendangen`
     - `wil-zh`
@@ -409,3 +450,18 @@ The stations are listed on the [GWP website](https://www.gwpzh.ch/abfall/wertsto
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
+
+### REAL (Recycling Entsorgung Abwasser Luzern)
+
+The 22 member municipalities of [REAL](https://real-luzern.ch/) publish their collection dates in the [REAL-Abfallkalender](https://real-luzern.ch/abfall/abfallkalender/).
+The script [`real.py`](https://github.com/metaodi/openerz/blob/main/csv/real/real.py) downloads the calendar of each tour as ICS
+(`?abfk_calendar_download=1&calendar[tourId]=<tour>&calendar[year]=<year>&calendar[format]=ics` plus one parameter per waste type) and writes 21 regions:
+Adligenswil, Buchrain, Dierikon, Dietwil, Ebikon, Emmen, Gisikon, Greppen, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Root (with Honau as area), Rothenburg, Schwarzenberg, Udligenswil, Vitznau and Weggis.
+
+Most municipalities have a single tour. In Horw, Inwil, Kriens, Luzern, Malters and Rothenburg the tour depends on the street (some streets are split by house numbers, e.g. `Haldenstrasse 4-34 gerade`),
+so the street is the `area`. The tour of each street is read from the calendar page (`?gemid=<municipality>&strid=<street>`).
+To keep the cache small, these regions cache the calendar per tour (`cache: calendar`, `area` = tour id) and the mapping street -> tour separately (`cache: areas`, `cache/<region>_areas.csv`).
+`csv/<region>/<region>.csv` (one row per street) is generated from both, the refresh workflow compares `<region>_tours.csv` and `<region>_areas.csv` with the cache (see `compare_data.py`).
+
+The stations are taken from [recycling-map.ch](https://recycling-map.ch/), which REAL refers to for its collection points, with the script `real_stationen.py` (run manually).
+According to the [Merkblatt Ökihöfe](https://real-luzern.ch/wp-content/uploads/2025/06/Merkblatt_Oekihoefe_REAL_2025.pdf) all Ökihöfe and the Recyclingcenter Ibach take oil, glass, metal and textiles.

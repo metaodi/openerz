@@ -26,6 +26,8 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
   bereits stimmt, reicht es also, diesen PR zu prüfen und zu mergen (bzw. den Workflow manuell zu starten).
 - `zimmerberg.py` erzeugt die CSVs für adliswil, horgen, kilchberg, langnau, oberrieden, richterswil,
   rueschlikon, thalwil, waedenswil und unterengstringen (Quelle `https://<gemeinde>.entsorglos.swiss/calendar.ics`).
+- `real.py` erzeugt die CSVs der 21 REAL-Regionen (Kanton Luzern, Quelle REAL-Abfallkalender, ICS pro Tour und Jahr).
+  Neue Jahre erscheinen automatisch im Jahres-Dropdown von real-luzern.ch; der Refresh-Workflow erkennt sie.
 
 ## Regionstypen
 
@@ -34,6 +36,7 @@ Zieljahr = nächstes Jahr, ausser der User sagt etwas anderes.
 | Open Data CSV | zurich, basel, stgallen | Jahres-URL (Zürich: Jahr aus `start_date`/`end_date` der Config) bzw. Gesamt-Datensatz |
 | ICS-Skript | uster, duebendorf, gossau-zh, wetzikon, winterthur, zimmerberg (9 Gemeinden + unterengstringen), staefa, hochfelden, schlieren, volketswil, schwerzenbach, pfaeffikon, riehen (+ bettingen), wollerau | ICS-URLs im `source`-Dict des Skripts; können jährlich ändern (staefa, hochfelden, volketswil und schwerzenbach lesen die ICS-Links selbst von der Gemeindeseite, wollerau die Google-Kalender-Links, pfaeffikon die Google-Kalender-IDs von gwpzh.ch/kalender; bei wollerau stehen die Termine 2026 als Regeln in der Config; riehen baut die URL pro Jahr und Zone aus `start_date`/`end_date`, Bettingen = Zone 2) |
 | i-web-Tabelle (+ Regeln) | uetikon, wallisellen, schoefflisdorf, oberengstringen, birmensdorf, urdorf, freienbach, lufingen, oberembrach, opfikon | Termine aus `/abfalldaten` bzw. `/sammeltage` (nur ab heute, ältere aus dem Cache via `cache.merge_with_cache`); bei uetikon, schoefflisdorf, lufingen, oberembrach und opfikon Wochenregeln (Kehricht, Sperrgut, Grüngut, Feiertage) in der Config jährlich gemäss Entsorgungskalender nachführen. Bei schoefflisdorf kommt Grüngut aus Tabelle (Winter) und Regel (Sommer): Die Regel-Daten dürfen die Tabellen-Daten nicht überschneiden. Bei freienbach Kehricht/Sperrgut jeden Dienstag als Regel, Feiertage ausschliessen (Nachholtage kommen aus der Tabelle) |
+| ICS pro Tour + Strassen (REAL) | real (adligenswil, buchrain, dierikon, dietwil, ebikon, emmen, gisikon, greppen, horw, inwil, kriens, luzern, malters, meggen, meierskappel, root, rothenburg, schwarzenberg, udligenswil, vitznau, weggis) | `real.py` lädt pro Tour und Jahr ein ICS von real-luzern.ch. In horw, inwil, kriens, luzern, malters und rothenburg ist die Strasse das Gebiet: Cache pro Tour (`cache: calendar`, `area` = Tour) plus Zuordnung Strasse -> Tour (`cache: areas`), daraus entsteht die CSV pro Strasse. Neue Jahre: nur `end_date` der Configs erweitern und den Refresh-PR prüfen (meldet auch geänderte Strassen) |
 | Regel-Config | bassersdorf, embrach, galgenen, glattfelden, hombrechtikon, seon, wangen-bruttisellen, wiesendangen, wil-zh | Abfallkalender (PDF/Website) der Gemeinde, manuell in YAML-Regeln übertragen |
 
 Beim Start immer `uv run status_config.py` bzw. `check_coverage.py` laufen lassen, um den aktuellen Stand zu sehen;

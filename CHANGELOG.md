@@ -26,6 +26,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `freienbach` (Freienbach SZ, with Pfäffikon, Wilen, Bäch and Hurden) based on the collection table on the municipality website and a rule for the weekly waste collection (areas `wilen-baech-freienbach` and `pfaeffikon-hurden` for paper)
 - New regions `lufingen` (Lufingen), `oberembrach` (Oberembrach, areas `Dorf` and `Weiler` for waste and bulky goods) and `opfikon` (Opfikon, areas `glattpark` and `stadt` for cardboard) based on the collection tables on the municipality websites and rules for the weekly collections
 - Collection stations for `wollerau`, `freienbach`, `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `pfaeffikon`, `riehen`, `bettingen`, `lufingen`, `oberembrach` and `opfikon`
+- New regions of the municipalities of REAL (Recycling Entsorgung Abwasser Luzern) based on the ICS files of the REAL-Abfallkalender: `adligenswil`, `buchrain`, `dierikon`, `dietwil`, `ebikon`, `emmen`, `gisikon`, `greppen`, `horw`, `inwil`, `kriens`, `luzern`, `malters`, `meggen`, `meierskappel`, `root` (areas `Root` and `Honau`), `rothenburg`, `schwarzenberg`, `udligenswil`, `vitznau` and `weggis`. In `horw`, `inwil`, `kriens`, `luzern`, `malters` and `rothenburg` the area is the street (some streets split by house numbers, e.g. `Haldenstrasse 4-34 gerade`)
+- Collection stations of the REAL municipalities (Ökihöfe and Wertstoffsammelstellen from recycling-map.ch)
+- New cache type `cache: areas` for regions with many areas (e.g. streets): the calendar is cached per tour and the mapping area -> tour separately, `compare_data.py` and the refresh workflow compare both
+- Website: the area is chosen with a searchable dropdown (like the municipality); for regions with streets as areas, the street has to be chosen
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
 - Form "Gemeinde vorschlagen" on the website (`docs/mitmachen.qmd`): suggest a missing municipality with a link to its waste calendar (or a description of the rules if it is not online), without a GitHub account
 - Submit service (`submit/`, own fly.io app `openerz-submit`): creates the GitHub issues for the form and offers `/preview` to validate a region config and list its dates (for the upcoming config editor, see #147)
@@ -53,6 +57,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
 
 ### Fixed
+- `generate_csvs.sh` deletes all calendar CSVs before running the scripts, so a script that writes several regions (e.g. `zimmerberg.py`, `real.py`) no longer has its output of later regions deleted
+- Refresh workflow: only `csv/<name>/<name>.py` are run as region scripts
 - Config parser: the `exclude` dates of a collection no longer also apply to all later collections of the same region if the config has a top-level `exclude` (the per-collection dates were added to the shared top-level list). `exclude: null` at the top level is handled as well. The generated data of the current configs does not change.
 - Website: a failed request for the areas of a municipality is no longer shown as "no areas" (e.g. "Für Thalwil gibt es keine Aufteilung in Gebiete"), instead an error with a retry button is shown
 - The API is now deployed to fly.io when the API code, dependencies or Docker image change on main (before only data changes triggered a deploy)
