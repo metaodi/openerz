@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"pfaeffikon",8330,"Schanz",True,True,True,True,"Hauptsammelstelle im Industriegebiet Schanz (Schneider Umweltservice AG)"
+"pfaeffikon",8330,"Frohwies",False,True,True,False,"Wertstoffsammelstelle Frohwies"
+"pfaeffikon",8330,"Hermatswil",False,True,True,False,"Wertstoffsammelstelle Hermatswil"
+"pfaeffikon",8330,"Matten",False,True,True,True,"Wertstoffsammelstelle Matten"
+"pfaeffikon",8330,"Mettlen",False,True,True,True,"Wertstoffsammelstelle Mettlen"
+"pfaeffikon",8331,"Auslikon",False,True,True,True,"Wertstoffsammelstelle Auslikon"
+"pfaeffikon",8330,"Schäracker",False,True,True,True,"Wertstoffsammelstelle Schäracker"
