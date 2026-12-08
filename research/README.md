@@ -73,6 +73,9 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (Altendorf, Galgenen, Lachen, Siebnen, Tuggen, Wangen usw.) nur die nächsten Sondersammlungen als HTML, ohne ICS oder API.
   Nützlich sind die dort verlinkten Merkblätter pro Gemeinde (`/media/<jahr>/<monat>/<ortschaft>-…-<jahr>.pdf`),
   die oft früher online sind als auf der Gemeinde-Website. Kehricht folgt einer Wochenregel (Galgenen: `config/regions/galgenen.yml`).
+- **Google Calendar**: Wollerau publiziert pro Abfallart einen öffentlichen Google-Kalender. Die Links «In Google Kalender abonnieren»
+  (`https://calendar.google.com/calendar/u/0?cid=<base64>`) enthalten die Kalender-ID base64-kodiert, das ICS liegt unter
+  `https://calendar.google.com/calendar/ical/<Kalender-ID>/public/basic.ics` (mit RRULE, EXDATE und RECURRENCE-ID).
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
 - **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
   und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`

@@ -21,6 +21,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `birmensdorf`
     - `duebendorf`
     - `embrach`
+    - `freienbach`
     - `galgenen`
     - `glattfelden`
     - `gossau-zh`
@@ -54,6 +55,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wiesendangen`
     - `wil-zh`
     - `winterthur`
+    - `wollerau`
     - `zurich`
 2. `zip`, sometimes a zip code is given
     - `8038`
@@ -91,6 +93,7 @@ The collection stations must be available as CSV with the following structure:
     - `birmensdorf`
     - `duebendorf`
     - `embrach`
+    - `freienbach`
     - `galgenen`
     - `glattfelden`
     - `gossau-zh`
@@ -124,6 +127,7 @@ The collection stations must be available as CSV with the following structure:
     - `wiesendangen`
     - `wil-zh`
     - `winterthur`
+    - `wollerau`
     - `zurich`
 2. `zip`, zip code where the station is located
     - `8815`
@@ -275,6 +279,26 @@ The information is taken from the [municipality website](https://www.seon.ch/ver
 Stäfa publishes an [ICS file per year on the municipality website](https://www.staefa.ch/verwaltung/gemeindeverwaltung/dienstleistungen-a-z.html/339/egov_service/754).
 The script [`staefa.py`](https://github.com/metaodi/openerz/blob/main/csv/staefa/staefa.py) reads the links to the ICS files from this page.
 
+### Wollerau
+
+Wollerau (canton of Schwyz, district of Höfe) publishes the collections as public Google calendars, one per waste type
+(waste and bulky goods, organic waste, cardboard, paper, chipping service), linked on the page [«Recycling und Entsorgung»](https://www.wollerau.ch/leben-in-wollerau/77323).
+The script [`wollerau.py`](https://github.com/metaodi/openerz/blob/main/csv/wollerau/wollerau.py) reads the calendar IDs from the links («In Google Kalender abonnieren», base64 encoded in the parameter `cid`)
+and downloads the ICS files (`https://calendar.google.com/calendar/ical/<id>/public/basic.ics`, with recurring events).
+The Google calendars start on 31.12.2026, the dates of 2026 are rules in the config file [`wollerau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wollerau.yml),
+based on the [Entsorgungs- und Recyclingkalender 2026](https://www.wollerau.ch/_docn/6414941/Entsorgungs-_und_Recyclingkalender_2026.pdf).
+The stations (Werkhof Fürti and the Aussensammelstellen) are listed on the same page and in the PDF calendar.
+
+### Freienbach
+
+Freienbach (canton of Schwyz, district of Höfe, with the villages Pfäffikon, Freienbach, Wilen, Bäch and Hurden) lists the collections of organic waste, cardboard, paper,
+chipping service and the replacement dates of the waste collection in a [table on the municipality website](https://www.freienbach.ch/sammelstellenentsorgunglist) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+Paper is collected in two areas (`wilen-baech-freienbach` and `pfaeffikon-hurden`), all other collections are the same in the whole municipality.
+Waste and bulky goods are collected every Tuesday (rule in the config file [`freienbach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/freienbach.yml));
+if Tuesday is a public holiday, the municipality publishes a replacement date («Nachholtag») in the table, the holiday must be excluded in the config.
+The stations are [published](https://www.freienbach.ch/freienbach/aktuelles/sammelstellenentsorgung/sammelstellen) as well (one detail page per collection point).
+
 ### Uetikon am See
 
 Uetikon am See lists the collections of paper, cardboard, metal and special waste in a [table on the municipality website](https://www.uetikonamsee.ch/abfalldaten) (i-web, JSON in the attribute `data-entities`, parsed with `openerzpy.parse_iweb`).
@@ -345,16 +369,16 @@ Only waste and bulky goods differ between the areas (`1`, `2`, `3` and `4`), all
 Schwerzenbach publishes [ICS files per year](https://www.schwerzenbach.ch/dienstleistungen/umwelt-und-bauen/recycling-und-entsorgung/digitaler-abfallkalender-1/) (one for all collections and one per waste type).
 The script [`schwerzenbach.py`](https://github.com/metaodi/openerz/blob/main/csv/schwerzenbach/schwerzenbach.py) reads the links to the files for all collections («für digitalen Kalender») from this page.
 
-### Pfäffikon
+### Pfäffikon ZH
 
-The collection dates of Pfäffikon ZH are published by the Gemeindewerke Pfäffikon (GWP) as [public Google calendars](https://www.gwpzh.ch/kalender), one per waste type or area (Sammelkreis).
+The collection dates of Pfäffikon ZH (not to be confused with the village Pfäffikon SZ, which belongs to Freienbach) are published by the Gemeindewerke Pfäffikon (GWP) as [public Google calendars](https://www.gwpzh.ch/kalender), one per waste type or area (Sammelkreis).
 The script [`pfaeffikon.py`](https://github.com/metaodi/openerz/blob/main/csv/pfaeffikon/pfaeffikon.py) reads the calendar IDs from this page and downloads the ICS files
 (`https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`).
 Waste and bulky goods (area `1` and areas `2`+`3`) and organic waste (areas `1`, `2` and `3`) differ per area, the area is taken from the calendar name.
 All other collections are the same in the whole municipality. Organic waste is not collected on public holidays.
 The stations are listed on the [GWP website](https://www.gwpzh.ch/abfall/wertstoffsammelstellen).
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil and Schwerzenbach
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau and Freienbach
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

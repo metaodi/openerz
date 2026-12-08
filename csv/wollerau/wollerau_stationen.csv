@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"wollerau",8832,"Hauptsammelstelle Werkhof Fürti",True,True,True,True,"Werkhof Fürti, 8832 Wollerau"
+"wollerau",8832,"Aussensammelstelle Riedmatt",False,True,True,True,"Riedmatt, 8832 Wollerau"
+"wollerau",8832,"Aussensammelstelle Parkhaus Dorf",False,True,True,True,"Parkhaus Dorf, 8832 Wollerau"
+"wollerau",8832,"Aussensammelstelle Sportplatz Roos",False,True,True,True,"Sportplatz Roos, 8832 Wollerau"
