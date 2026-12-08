@@ -1,4 +1,9 @@
 region: freienbach
+name: Freienbach
+canton: SZ
+bfs: 1322
+area_label: Pfäffikon / Hurden und Wilen / Bäch / Freienbach
+places: [Pfäffikon SZ, Hurden, Bäch, Wilen bei Wollerau]
 zip: 8808
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-08

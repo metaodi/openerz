@@ -15,98 +15,13 @@
     var AREA_CHIPS_MAX = 12; // more areas (or streets) are chosen with a search field
     var STORAGE_KEY = 'openerz:selection';
 
-    // Display names and area hints of the regions (key = value of the `region` parameter).
-    // Regions returned by the API but missing here are still shown with a generated name.
-    // `places`: villages of the municipality that the search should find as well (e.g. «Pfäffikon SZ»).
-    // `streetAreas`: the areas are streets (e.g. Luzern), the street has to be chosen to see the dates.
-    var REGIONS = {
-        'adligenswil': { name: 'Adligenswil' },
-        'adliswil': { name: 'Adliswil' },
-        'basel': { name: 'Basel', areas: 'Zone A–H' },
-        'bassersdorf': { name: 'Bassersdorf' },
-        'bettingen': { name: 'Bettingen' },
-        'birmensdorf': { name: 'Birmensdorf' },
-        'buch-am-irchel': { name: 'Buch am Irchel' },
-        'buchrain': { name: 'Buchrain' },
-        'dachsen': { name: 'Dachsen' },
-        'dierikon': { name: 'Dierikon' },
-        'dietwil': { name: 'Dietwil' },
-        'duebendorf': { name: 'Dübendorf', areas: 'Kehrichtkreise 1–4' },
-        'ebikon': { name: 'Ebikon' },
-        'embrach': { name: 'Embrach', areas: 'Ost und West' },
-        'emmen': { name: 'Emmen', places: ['Emmenbrücke'] },
-        'feuerthalen': { name: 'Feuerthalen', places: ['Langwiesen'] },
-        'freienbach': {
-            name: 'Freienbach', areas: 'Pfäffikon / Hurden und Wilen / Bäch / Freienbach',
-            places: ['Pfäffikon SZ', 'Hurden', 'Bäch', 'Wilen bei Wollerau']
-        },
-        'galgenen': { name: 'Galgenen', areas: 'Galgenen, Hinterberg und Vorderberg' },
-        'gisikon': { name: 'Gisikon' },
-        'glattfelden': { name: 'Glattfelden' },
-        'gossau-zh': { name: 'Gossau ZH', areas: 'Dorf und Aussenwachten' },
-        'greppen': { name: 'Greppen' },
-        'henggart': { name: 'Henggart' },
-        'hinwil': {
-            name: 'Hinwil', areas: 'Dorf, Berg, Aussenrum und Industrie (je nach Abfallart anders eingeteilt)',
-            places: ['Wernetshausen', 'Girenbad', 'Ringwil', 'Hadlikon', 'Bossikon', 'Erlosen']
-        },
-        'hochfelden': { name: 'Hochfelden' },
-        'hombrechtikon': { name: 'Hombrechtikon' },
-        'horgen': { name: 'Horgen', areas: 'Zone A–D' },
-        'horw': { name: 'Horw', areas: 'nach Strasse', streetAreas: true },
-        'inwil': { name: 'Inwil', areas: 'nach Strasse', streetAreas: true },
-        'kilchberg': { name: 'Kilchberg', areas: 'Zone A und B' },
-        'kriens': { name: 'Kriens', areas: 'nach Strasse', streetAreas: true },
-        'langnau': { name: 'Langnau a. A.' },
-        'lufingen': { name: 'Lufingen' },
-        'luzern': { name: 'Luzern', areas: 'nach Strasse', streetAreas: true, places: ['Littau', 'Reussbühl'] },
-        'malters': { name: 'Malters', areas: 'nach Strasse', streetAreas: true },
-        'meggen': { name: 'Meggen' },
-        'meierskappel': { name: 'Meierskappel' },
-        'oberembrach': { name: 'Oberembrach', areas: 'Dorf und Höfe/Weiler (nur Kehricht und Sperrgut)' },
-        'oberengstringen': { name: 'Oberengstringen' },
-        'oberrieden': { name: 'Oberrieden' },
-        'opfikon': { name: 'Opfikon', areas: 'Glattpark und übrige Stadt (nur Karton)' },
-        'pfaeffikon': { name: 'Pfäffikon ZH', areas: 'Sammelkreise 1–3' },
-        'richterswil': { name: 'Richterswil', areas: 'Zone A und B' },
-        'riehen': { name: 'Riehen', areas: 'Zone 1 und 2' },
-        'rifferswil': { name: 'Rifferswil' },
-        'root': { name: 'Root', areas: 'Root und Honau', places: ['Honau'] },
-        'rothenburg': { name: 'Rothenburg', areas: 'nach Strasse', streetAreas: true },
-        'rueschlikon': { name: 'Rüschlikon', areas: 'Zone A und B' },
-        'schaffhausen': { name: 'Schaffhausen', areas: 'nach Strasse', streetAreas: true, places: ['Hemmental', 'Herblingen', 'Buchthalen'] },
-        'schlieren': { name: 'Schlieren', areas: 'West und Ost' },
-        'schoefflisdorf': { name: 'Schöfflisdorf' },
-        'schwarzenberg': { name: 'Schwarzenberg' },
-        'schwerzenbach': { name: 'Schwerzenbach' },
-        'seon': { name: 'Seon' },
-        'staefa': { name: 'Stäfa' },
-        'stallikon': { name: 'Stallikon', places: ['Sellenbüren', 'Gamlikon'] },
-        'stgallen': { name: 'St. Gallen', areas: 'Gebiete A–K, L Ost und L West' },
-        'sursee': { name: 'Sursee', areas: 'Stadt und Aussentour (nur Kehricht und Sperrgut)' },
-        'thalwil': { name: 'Thalwil', areas: 'Zone A–C' },
-        'udligenswil': { name: 'Udligenswil' },
-        'uetikon': { name: 'Uetikon am See' },
-        'unterengstringen': { name: 'Unterengstringen' },
-        'urdorf': { name: 'Urdorf', areas: 'Ost und West' },
-        'uster': { name: 'Uster', areas: 'Kehrichtkreise 1–4' },
-        'vitznau': { name: 'Vitznau' },
-        'volketswil': { name: 'Volketswil', areas: 'Abfuhrkreise 1–4' },
-        'waedenswil': { name: 'Wädenswil', areas: 'Zone A–D' },
-        'wald-zh': { name: 'Wald ZH', areas: 'Kreis I und II', places: ['Laupen', 'Gibswil'] },
-        'wallisellen': { name: 'Wallisellen', areas: 'Gebiet Blau und Gelb' },
-        'wangen-bruttisellen': { name: 'Wangen-Brüttisellen' },
-        'weggis': { name: 'Weggis' },
-        'wettingen': { name: 'Wettingen', areas: 'Dienstag und Donnerstag (nur Kehricht und Sperrgut)' },
-        'wettswil': { name: 'Wettswil am Albis' },
-        'wetzikon': { name: 'Wetzikon', areas: 'Kreise 1–4' },
-        'wiesendangen': { name: 'Wiesendangen', areas: 'Dorf und Aussenwachten' },
-        'wil-zh': { name: 'Wil ZH' },
-        'winterthur': { name: 'Winterthur', areas: 'A + B (Altstadt) und Tour 1–9' },
-        'wollerau': { name: 'Wollerau' },
-        'zollikon': { name: 'Zollikon' },
-        'zurich': { name: 'Zürich', areas: 'nach Postleitzahl', zipAreas: true }
-    };
+    // Display names and area hints of the regions (key = value of the `region` parameter),
+    // loaded from /api/regions.json (metadata in config/regions/<region>.yml):
+    // `name`, `areas`: description of the areas, `places`: villages of the municipality that the search
+    // should find as well (e.g. «Pfäffikon SZ»), `streetAreas`: the areas are streets (e.g. Luzern),
+    // the street has to be chosen to see the dates, `zipAreas`: the areas are zip codes (Zürich).
+    // Regions missing here are still shown with a generated name.
+    var REGIONS = {};
 
     // Waste types in display order (key = value of the `types` parameter)
     var TYPES = {
@@ -260,10 +175,28 @@
         });
     }
 
+    function regionEntry(r) {
+        return {
+            name: r.name || r.region,
+            canton: r.canton,
+            areas: r.area_label,
+            places: r.places || [],
+            streetAreas: r.area_type === 'street',
+            zipAreas: r.area_type === 'zip'
+        };
+    }
+
     function loadRegions() {
-        return getJSON('/api/parameter/regions')
-            .then(function (data) { return data.result; })
-            .catch(function () { return Object.keys(REGIONS); })
+        return getJSON('/api/regions.json')
+            .then(function (data) {
+                data.result.forEach(function (r) { REGIONS[r.region] = regionEntry(r); });
+                return Object.keys(REGIONS);
+            })
+            // older API without metadata: only the keys, names are generated
+            .catch(function () {
+                return getJSON('/api/parameter/regions').then(function (data) { return data.result; });
+            })
+            .catch(function () { return []; })
             .then(function (regions) {
                 state.regions = regions.slice().sort(function (a, b) {
                     return regionName(a).localeCompare(regionName(b), 'de');

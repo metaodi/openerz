@@ -29,6 +29,14 @@ describe('PDF calendar (test.pdf)', function() {
             result['2027-11-01'].should.equal('All Saints\' Day');
             should(result['2027-05-01']).be.undefined();
         });
+
+        it('should take the canton from the config of the region', function() {
+            holidays.canton('luzern').should.equal('LU');
+            holidays.canton('unknown').should.equal('ZH');
+            var result = holidays.holidays(2027, 'luzern', 'de');
+            result['2027-12-08'].should.equal('Mariä Empfängnis');
+            should(result['2027-05-01']).be.undefined();
+        });
     });
 
     describe('years', function() {
@@ -39,6 +47,15 @@ describe('PDF calendar (test.pdf)', function() {
 
         it('should use start/end if there are no entries', function() {
             pdf.years([], { start: '2030-01-01', end: '2030-06-30' }).should.deepEqual([2030]);
+        });
+    });
+
+    describe('region name', function() {
+        it('should use the name of the region config', function() {
+            pdf.regionName('langnau').should.equal('Langnau a. A.');
+            pdf.regionName('stgallen').should.equal('St. Gallen');
+            pdf.regionName('unknown-town').should.equal('Unknown-town');
+            pdf.regionName('').should.equal('OpenERZ');
         });
     });
 

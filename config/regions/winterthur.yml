@@ -1,4 +1,8 @@
 region: winterthur
+name: Winterthur
+canton: ZH
+bfs: 230
+area_label: A + B (Altstadt) und Tour 1–9
 start_date: 2026-01-01
 end_date: 2027-12-31
 zip: 8400

@@ -26,8 +26,8 @@ Diese Datei wird nicht mitgerendert.
 
 ## Neue Gemeinde
 
-Die Liste der Gemeinden kommt aus dem API. Für den schönen Namen und die Beschreibung der Gebiete
-den Eintrag in `REGIONS` in `assets/js/app.js` ergänzen.
+Die Gemeinden kommen mit Namen, Beschreibung der Gebiete und Dörfern aus dem API (`/api/regions.json`),
+gepflegt werden sie in den Configs `config/regions/<region>.yml`.
 
 Auf der Karte und in der Suche erscheint eine neue Gemeinde automatisch als verfügbar, sobald das API sie
 liefert und ihr Regionsname dem Gemeindenamen entspricht (z.B. `staefa` für Stäfa). Weicht der Name ab

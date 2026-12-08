@@ -1,4 +1,7 @@
 region: wettswil
+name: Wettswil am Albis
+canton: ZH
+bfs: 14
 zip: 8907
 start_date: 2027-01-01
 end_date: 2027-12-31

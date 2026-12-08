@@ -32,6 +32,12 @@ try:
         # validate config
         config = parse_config.load_config(config_path)
 
+        missing = [k for k in parse_config.REQUIRED_METADATA if k not in config]
+        if missing:
+            raise Exception(f"{config_path}: missing {', '.join(missing)} (metadata of the region)")
+        if config['region'] != config_path.stem:
+            raise Exception(f"{config_path}: region must be named like the file ({config_path.stem})")
+
         # generate events
         for event in parse_config.generate_events(config_path, verbose=True):
             log.debug(pformat(event))

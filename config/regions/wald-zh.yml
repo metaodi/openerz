@@ -1,4 +1,9 @@
 region: wald-zh
+name: Wald ZH
+canton: ZH
+bfs: 120
+area_label: Kreis I und II
+places: [Laupen, Gibswil]
 zip: 8636
 start_date: 2027-01-01
 end_date: 2027-12-31

@@ -1,4 +1,8 @@
 region: emmen
+name: Emmen
+canton: LU
+bfs: 1024
+places: [Emmenbrücke]
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

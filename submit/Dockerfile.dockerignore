@@ -4,6 +4,7 @@
 !setup.py
 !openerzpy/
 !config/waste_types.yml
+!config/holidays.yml
 !config/regions/
 !research/gemeinden.csv
 !submit/

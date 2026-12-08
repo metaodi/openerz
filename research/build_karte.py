@@ -13,7 +13,7 @@ Jede Gemeinde erhält den OpenERZ-Regionsnamen, unter dem sie integriert wäre
 Ob eine Region tatsächlich verfügbar ist, entscheidet die Webseite zur Laufzeit
 anhand von /api/parameter/regions. Die Dateien müssen also nur neu erzeugt werden,
 wenn sich Gemeindegrenzen ändern (Fusionen) oder der Name einer neuen Region nicht
-dem Gemeindenamen entspricht (dann REGION_BFS in build_gemeinden.py ergänzen).
+dem Gemeindenamen entspricht (die Zuordnung kommt aus `bfs` der Region-Config).
 
 Aufruf: uv run --with shapely --with requests --with pyyaml research/build_karte.py
 """
@@ -30,7 +30,7 @@ import requests
 from shapely import wkb
 from shapely.geometry import MultiPolygon
 
-from build_gemeinden import REGION_BFS, latest_boundaries_url, load_plz, load_regions, slug
+from build_gemeinden import latest_boundaries_url, load_plz, load_regions, region_bfs, slug
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(HERE, "..", "docs", "assets", "karte")
@@ -105,7 +105,7 @@ def merge(rows):
 def assign_regions(muni_info, canton_abbr):
     """Regionsname pro Gemeinde. Gleichnamige Gemeinden (z.B. Kilchberg ZH/BL) erhalten
     das Kantonskürzel als Zusatz, ausser es ist die Gemeinde einer bestehenden Region."""
-    region_of = {v: k for k, v in REGION_BFS.items()}
+    region_of = {v: k for k, v in region_bfs().items()}
     by_slug = {}
     for bfs, (name, _) in muni_info.items():
         by_slug.setdefault(slug(name), []).append(bfs)

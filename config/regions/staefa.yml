@@ -1,4 +1,7 @@
 region: staefa
+name: Stäfa
+canton: ZH
+bfs: 158
 zip: 8712
 start_date: 2026-01-01
 end_date: 2026-12-31

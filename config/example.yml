@@ -1,4 +1,11 @@
 region: example-town
+# Metadaten der Region (Webseite, PDF-Kalender, Feiertage), Pflicht: name, canton, bfs
+name: Example-Town         # Anzeigename, z.B. "Langnau a. A."
+canton: ZH                 # Kantonskürzel, bestimmt die Feiertage (config/holidays.yml)
+bfs: 9999                  # BFS-Nummer der Gemeinde (research/gemeinden.csv)
+area_label: Zone A und B   # optional: kurze Beschreibung der Gebiete für die Webseite
+# area_type: street        # optional: Gebiete sind Strassen (street) oder Postleitzahlen (zip)
+# places: [Oberdorf]       # optional: Dörfer der Gemeinde, die die Suche der Webseite finden soll
 zip: 9999
 status: todo
 

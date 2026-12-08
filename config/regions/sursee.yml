@@ -1,4 +1,8 @@
 region: sursee
+name: Sursee
+canton: LU
+bfs: 1103
+area_label: Stadt und Aussentour (nur Kehricht und Sperrgut)
 zip: 6210
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01

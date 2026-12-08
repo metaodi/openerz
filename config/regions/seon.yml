@@ -1,4 +1,7 @@
 region: seon
+name: Seon
+canton: AG
+bfs: 4209
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

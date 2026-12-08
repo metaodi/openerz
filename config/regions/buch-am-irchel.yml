@@ -1,4 +1,7 @@
 region: buch-am-irchel
+name: Buch am Irchel
+canton: ZH
+bfs: 24
 zip: 8414
 start_date: 2027-01-01
 end_date: 2027-12-31

@@ -1,4 +1,8 @@
 region: horgen
+name: Horgen
+canton: ZH
+bfs: 295
+area_label: Zone A–D
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

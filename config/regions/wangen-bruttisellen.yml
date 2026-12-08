@@ -1,4 +1,7 @@
 region: wangen-bruttisellen
+name: Wangen-Brüttisellen
+canton: ZH
+bfs: 200
 zip: 8306
 start_date: 2026-01-01
 end_date: 2026-12-31

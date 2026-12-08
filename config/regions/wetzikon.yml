@@ -1,4 +1,8 @@
 region: wetzikon
+name: Wetzikon
+canton: ZH
+bfs: 121
+area_label: Kreise 1–4
 start_date: 2026-01-01
 end_date: 2026-12-31
 zip: 8620

@@ -1,4 +1,8 @@
 region: urdorf
+name: Urdorf
+canton: ZH
+bfs: 250
+area_label: Ost und West
 zip: 8902
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01

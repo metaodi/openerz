@@ -1,4 +1,7 @@
 region: meierskappel
+name: Meierskappel
+canton: LU
+bfs: 1064
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

@@ -20,6 +20,7 @@ RUN uv sync --locked --no-dev --extra submit --no-install-project
 
 COPY openerzpy ./openerzpy
 COPY config/waste_types.yml ./config/waste_types.yml
+COPY config/holidays.yml ./config/holidays.yml
 COPY config/regions ./config/regions
 COPY research/gemeinden.csv ./research/gemeinden.csv
 COPY submit ./submit

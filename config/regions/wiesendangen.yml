@@ -1,4 +1,8 @@
 region: wiesendangen
+name: Wiesendangen
+canton: ZH
+bfs: 298
+area_label: Dorf und Aussenwachten
 zip: 8542
 start_date: 2026-01-01
 end_date: 2026-12-31

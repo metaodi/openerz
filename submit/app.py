@@ -37,8 +37,7 @@ from schema import SchemaError
 from openerzpy.parse.parse_config import generate_events, load_config
 from submit.github import DryRunGitHub, GitHub, GitHubError
 from submit.holidays import CANTONS, holidays
-from submit.integrate import (IntegrationError, add_changelog_entry, add_region_to_api_test,
-                              add_region_to_website)
+from submit.integrate import IntegrationError, add_changelog_entry, add_region_to_api_test
 
 log = logging.getLogger(__name__)
 
@@ -165,10 +164,13 @@ def load_gemeinden(root):
     gemeinden = []
     known_regions = set()
     editable = {}
+    configs = {}
     for config in glob.glob(os.path.join(root, "config", "regions", "*.yml")):
         with open(config, encoding="utf-8") as f:
             data = yaml.safe_load(f) or {}
-        editable[os.path.splitext(os.path.basename(config))[0]] = config_editable(data)
+        region = os.path.splitext(os.path.basename(config))[0]
+        editable[region] = config_editable(data)
+        configs[region] = data
     path = os.path.join(root, "research", "gemeinden.csv")
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
@@ -177,6 +179,7 @@ def load_gemeinden(root):
                     "name": row["gemeinde"],
                     "kanton": row["kanton"],
                     "plz": row["plz"],
+                    "bfs": int(row["bfs_nr"]) if row["bfs_nr"] else None,
                     "status": row["status"] or "offen",
                     "region": row["openerz_region"] or None,
                     "quelle_url": row["quelle_url"] or None,
@@ -188,8 +191,10 @@ def load_gemeinden(root):
     for config in sorted(glob.glob(os.path.join(root, "config", "regions", "*.yml"))):
         region = os.path.splitext(os.path.basename(config))[0]
         if region not in known_regions:
+            data = configs.get(region, {})
             gemeinden.append({
-                "name": region.replace("-", " ").title(), "kanton": "", "plz": "",
+                "name": data.get("name") or region.replace("-", " ").title(),
+                "kanton": data.get("canton") or "", "plz": "", "bfs": data.get("bfs"),
                 "status": "integriert", "region": region, "quelle_url": None,
                 "editierbar": editable.get(region, False),
             })
@@ -424,7 +429,7 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
         known = next((g for g in gemeinden if g["region"] == region), None)
         return jsonify({
             "region": region,
-            "name": known["name"] if known else region,
+            "name": config.get("name") or (known["name"] if known else region),
             "editierbar": config_editable(config),
             "config": jsonable(config),
             "kommentare": items,
@@ -576,7 +581,6 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
         gemeinde = one_line(data.get("gemeinde") if isinstance(data.get("gemeinde"), str) else "", 80)
         if len(gemeinde) < 2:
             return error("Bitte gib den Namen der Gemeinde an.", field="gemeinde")
-        areas = one_line(data.get("gebiete") if isinstance(data.get("gebiete"), str) else "", 120)
         source_url = one_line(data.get("quelle_url") if isinstance(data.get("quelle_url"), str) else "", 500)
         if source_url and not re.match(r"^https?://[^\s/]+\.[^\s]+$", source_url):
             return error("Der Link muss mit http:// oder https:// beginnen.", field="quelle_url")
@@ -611,6 +615,8 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
                 raise ConfigError("Der Regel-Editor erstellt nur Configs ohne cache.")
             if config.get("status") != "done":
                 raise ConfigError("Die Config braucht status: done.")
+            if not config.get("name") or not config.get("canton"):
+                raise ConfigError("Die Config braucht den Namen (name) und den Kanton (canton) der Gemeinde.")
             events, excluded = evaluate_config(config)
             if not events:
                 raise ConfigError("Die Regeln ergeben keine Termine.")
@@ -638,8 +644,6 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
             steps = [
                 ("test/test.api.js", "Region in `test/test.api.js` ergänzt (Anzahl und Liste)",
                  lambda t: add_region_to_api_test(t, region)),
-                ("docs/assets/js/app.js", "Name in `REGIONS` der Webseite ergänzt (`docs/assets/js/app.js`)",
-                 lambda t: add_region_to_website(t, region, gemeinde, areas or None)),
                 ("CHANGELOG.md", "Eintrag im `CHANGELOG.md`",
                  lambda t: add_changelog_entry(
                      t, f"New region `{region}` ({gemeinde}) based on rules entered in the rule editor of the website")),

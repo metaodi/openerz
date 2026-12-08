@@ -1,4 +1,8 @@
 region: galgenen
+name: Galgenen
+canton: SZ
+bfs: 1342
+area_label: "Galgenen, Hinterberg und Vorderberg"
 zip: 8854
 start_date: 2026-01-01
 end_date: 2027-12-31

@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New endpoint `/api/regions.json` with the metadata of all regions (name, canton, BFS number, description of the areas)
+- The metadata of a region (`name`, `canton`, `bfs`, `area_label`, `area_type`, `places`) is part of its config file; the website, the PDF calendar and the rule editor use it instead of separate lists
+- Public holidays of all cantons in `config/holidays.yml`, used by the PDF calendar (canton from the region config) and the rule editor
 - New region `staefa` (Stäfa) based on the ICS file published by the municipality
 - New region `uetikon` (Uetikon am See) based on the collection table on the municipality website and rules for the weekly collections
 - New region `wallisellen` (Wallisellen) based on the collection table on the municipality website (areas `Blau` and `Gelb`)
@@ -54,6 +57,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - The `area` parameter of the calendar endpoint can be repeated to get the entries of several areas (e.g. `area=2&area=oekibus-dienstag`). The PDF format supports at most two areas, shown in two symbol columns side by side.
 
 ### Changed
+- PDF calendar: the holidays follow the canton of the region for all regions (before, only Basel, St. Gallen and Seon had their own canton, all other regions used the holidays of the Canton of Zurich)
 - Website: several areas can be selected (chips; for streets and long lists of areas a search field that adds the chosen areas as chips), e.g. for municipalities that divide waste and organic waste differently. The calendar subscription contains the dates of all selected areas, the PDF takes one or two selected areas (replaces the separate field for a second area in the PDF)
 - The stations of `basel` no longer contain the collection points of Riehen and Bettingen, they are part of the new regions
 - The default `limit` of the calendar endpoint is now 10000 for ICS (was 500), so a subscribed calendar contains all entries. JSON keeps the default of 500. An explicit `limit` parameter is still respected.

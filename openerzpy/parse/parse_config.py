@@ -30,6 +30,13 @@ __location__ = os.path.realpath(
 )
 
 
+CANTONS = [
+    "AG", "AI", "AR", "BE", "BL", "BS", "FR", "GE", "GL", "GR", "JU", "LU", "NE", "NW",
+    "OW", "SG", "SH", "SO", "SZ", "TG", "TI", "UR", "VD", "VS", "ZG", "ZH",
+]
+REQUIRED_METADATA = ["name", "canton", "bfs"]
+
+
 def generate_events(config_path, verbose=False):
     if verbose:
         log.setLevel(logging.DEBUG)
@@ -96,6 +103,16 @@ def load_config(config_path):
              ], None)
         },
         Optional("zip"): And(Use(int), lambda n: 1000 <= n <= 9999),
+        # metadata of the region (website, PDF, research), required by validate_config.py
+        Optional("name"): And(str, len),
+        Optional("canton"): And(str, Use(str.upper), lambda c: c in CANTONS),
+        Optional("bfs"): And(int, lambda n: 1 <= n <= 9999),
+        # short description of the areas on the website, e.g. "Zone A–D"
+        Optional("area_label"): And(str, len),
+        # street: the areas are streets, zip: the areas are zip codes (the website asks for them)
+        Optional("area_type"): Or("street", "zip"),
+        # villages of the municipality the search of the website should find as well
+        Optional("places"): [And(str, len)],
         Optional("exclude"): Or([Or(str, And(date, Use(lambda n: n.isoformat())))], None),
         Optional("cache"): {
             Optional("calendar"): And(str, len),

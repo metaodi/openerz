@@ -1,4 +1,8 @@
 region: stgallen
+name: St. Gallen
+canton: SG
+bfs: 3203
+area_label: "Gebiete A–K, L Ost und L West"
 start_date: 2026-01-01
 end_date: 2027-06-30
 status: done

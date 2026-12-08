@@ -140,6 +140,8 @@
         return {
             mode: 'neu', loaded: null, name: '', region: '', regionTouched: false, zip: '', kanton: 'ZH',
             start: year + '-01-01', end: year + '-12-31', areas: '', notes: [], cache: null,
+            // further metadata of the region that the editor keeps as it is (bfs, area_type, places)
+            meta: {},
             collections: [], holidays: {}, loadedYears: [], exclude: '',
             url: '', note: '', rolle: '', person: ''
         };
@@ -238,6 +240,17 @@
         var out = [];
         state.notes.forEach(function (n) { out.push('#' + (n ? ' ' + n : '')); });
         out.push('region: ' + yamlStr(state.region || 'neue-gemeinde'));
+        // metadata of the region (website, PDF calendar, holidays)
+        out.push('name: ' + yamlStr(state.name.trim() || state.region || 'Neue Gemeinde'));
+        out.push('canton: ' + state.kanton);
+        var meta = state.meta || {};  // drafts saved before the metadata existed
+        var bfs = meta.bfs || bfsOf(state.name, state.kanton);
+        if (bfs) { out.push('bfs: ' + bfs); }
+        if ((state.areas || '').trim()) { out.push('area_label: ' + yamlStr(state.areas.trim())); }
+        if (meta.area_type) { out.push('area_type: ' + meta.area_type); }
+        if (meta.places && meta.places.length) {
+            out.push('places: ' + JSON.stringify(meta.places));
+        }
         if (/^\d{4}$/.test(state.zip)) { out.push('zip: ' + state.zip); }
         out.push('start_date: ' + state.start);
         out.push('end_date: ' + state.end);
@@ -298,7 +311,10 @@
         s.regionTouched = true;
         s.zip = cfg.zip ? String(cfg.zip) : '';
         var g = findGemeinde(data.region);
-        s.kanton = (g && g.kanton) || 'ZH';
+        s.name = cfg.name || data.name;
+        s.kanton = cfg.canton || (g && g.kanton) || 'ZH';
+        s.areas = cfg.area_label || '';
+        ['bfs', 'area_type', 'places'].forEach(function (k) { if (cfg[k]) { s.meta[k] = cfg[k]; } });
         s.start = String(cfg.start_date);
         s.end = String(cfg.end_date);
         s.notes = data.notizen || [];
@@ -355,6 +371,15 @@
         });
         s.exclude = linesText(rest);
         return s;
+    }
+
+    // BFS number of the municipality with this name (and canton), from the research list
+    function bfsOf(name, kanton) {
+        var matches = gemeinden.filter(function (g) { return g.name === String(name).trim() && g.bfs; });
+        if (matches.length > 1) {
+            matches = matches.filter(function (g) { return g.kanton === kanton; });
+        }
+        return matches.length === 1 ? matches[0].bfs : null;
     }
 
     function findGemeinde(region) {
@@ -518,7 +543,6 @@
     function renderFields() {
         document.querySelector('input[name="ed-mode"][value="' + state.mode + '"]').checked = true;
         $('ed-load-field').hidden = state.mode !== 'aendern';
-        $('ed-areas-field').hidden = state.mode === 'aendern';
         $('ed-name').value = state.name;
         $('ed-region').value = state.region;
         $('ed-region').readOnly = state.mode === 'aendern';
@@ -678,6 +702,16 @@
         if (f === 'name' && state.mode === 'neu' && !state.regionTouched) {
             state.region = slugify(state.name);
             $('ed-region').value = state.region;
+        }
+        if (f === 'name' && state.mode === 'neu') {
+            // known municipality: take over its canton (holidays)
+            var known = gemeinden.filter(function (g) { return g.name === state.name.trim() && g.kanton; });
+            if (known.length === 1 && known[0].kanton !== state.kanton) {
+                state.kanton = known[0].kanton;
+                $('ed-kanton').value = state.kanton;
+                state.holidays = {};
+                loadHolidays();
+            }
         }
         if (f === 'region') {
             state.regionTouched = true;

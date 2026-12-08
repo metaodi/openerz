@@ -1,4 +1,7 @@
 region: bassersdorf
+name: Bassersdorf
+canton: ZH
+bfs: 52
 zip: 8303
 start_date: 2026-01-01
 end_date: 2027-12-31

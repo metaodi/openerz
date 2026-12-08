@@ -1,4 +1,7 @@
 region: dachsen
+name: Dachsen
+canton: ZH
+bfs: 25
 zip: 8447
 start_date: 2026-01-01
 end_date: 2027-12-31

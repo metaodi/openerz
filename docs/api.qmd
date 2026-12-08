@@ -46,7 +46,8 @@ https://openerz.metaodi.ch/api/calendar.json?region=horgen&area=b&types=paper&ty
 | `/api/calendar.ics` | Termine als iCal-Kalender zum Abonnieren |
 | `/api/calendar.json` | Termine als JSON, z.B. für Apps und Webseiten |
 | `/api/calendar.pdf` | Jahreskalender zum Ausdrucken (A4 quer, mit Symbolen), benötigt `region` |
-| `/api/parameter/regions` | Alle verfügbaren Gemeinden |
+| `/api/regions.json` | Alle Gemeinden mit Name, Kanton, BFS-Nummer und Beschreibung der Gebiete |
+| `/api/parameter/regions` | Alle verfügbaren Gemeinden (nur die Werte für `region`) |
 | `/api/parameter/areas?region=…` | Gebiete einer Gemeinde |
 | `/api/parameter/types?region=…` | Abfallarten einer Gemeinde |
 | `/api/stations.json` | Sammelstellen (Glas, Metall, Öl, Textilien) |

@@ -141,8 +141,8 @@ Workflows "Check for new data" nehmen). Danach `end_date` aufs Zieljahr setzen u
 
 ### 4. Abschluss
 
-- Dokumentation nachführen, falls sich Gemeinden/Typen geändert haben (`REGIONS`/`TYPES` in
-  `docs/assets/js/app.js`, `csv/README.md`, `test/test.api.js`). Für neue Gemeinden gilt die Checkliste in `CLAUDE.md`.
+- Dokumentation nachführen, falls sich Gemeinden/Typen geändert haben (Metadaten `name`/`area_label`/`area_type`
+  in der Region-Config, `TYPES` in `docs/assets/js/app.js`, `csv/README.md`, `test/test.api.js`). Für neue Gemeinden gilt die Checkliste in `CLAUDE.md`.
 - Stationen: Jede Region sollte `csv/<region>/<region>_stationen.csv` haben (mit Ausnahme in `.gitignore`).
   Stimmen die Sammelstellen laut neuem Abfallkalender noch (neue/aufgehobene Standorte)?
   Fehlt die Datei, ergänzen (siehe `CLAUDE.md`).

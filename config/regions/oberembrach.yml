@@ -1,4 +1,8 @@
 region: oberembrach
+name: Oberembrach
+canton: ZH
+bfs: 65
+area_label: Dorf und Höfe/Weiler (nur Kehricht und Sperrgut)
 zip: 8425
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01

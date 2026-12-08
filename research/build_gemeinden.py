@@ -46,7 +46,6 @@ RESEARCH_COLUMNS = [
 COLUMNS = BASE_COLUMNS + RESEARCH_COLUMNS
 
 # Regionen, deren Name nicht direkt einem Gemeindenamen entspricht
-REGION_BFS = {"stgallen": 3203, "gossau-zh": 115, "langnau": 136, "uetikon": 159, "wald-zh": 120, "wangen-bruttisellen": 200, "wettswil": 14, "wil-zh": 71, "zurich": 261}
 
 
 def slug(name):
@@ -101,6 +100,11 @@ def load_regions():
     return regions
 
 
+def region_bfs():
+    """Region -> BFS number of the municipality (`bfs` in the region config)."""
+    return {region: cfg["bfs"] for region, cfg in load_regions().items() if cfg.get("bfs")}
+
+
 def main():
     cantons = sys.argv[1:] or ["ZH"]
     plz, canton_of = load_plz()
@@ -111,7 +115,7 @@ def main():
     region_by_bfs = {}
     by_slug = {slug(m[1]): m[0] for m in munis}
     for region in regions:
-        bfs = REGION_BFS.get(region) or by_slug.get(region)
+        bfs = regions[region].get("bfs") or by_slug.get(region)
         if bfs:
             region_by_bfs[bfs] = region
 

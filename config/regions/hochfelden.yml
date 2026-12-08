@@ -1,4 +1,7 @@
 region: hochfelden
+name: Hochfelden
+canton: ZH
+bfs: 59
 zip: 8182
 # ICS-Dateien gibt es erst ab 2027 (2026 nur als PDF)
 start_date: 2027-01-01

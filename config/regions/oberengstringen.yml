@@ -1,4 +1,7 @@
 region: oberengstringen
+name: Oberengstringen
+canton: ZH
+bfs: 245
 zip: 8102
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01

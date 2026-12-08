@@ -1,4 +1,8 @@
 region: wettingen
+name: Wettingen
+canton: AG
+bfs: 4045
+area_label: Dienstag und Donnerstag (nur Kehricht und Sperrgut)
 zip: 5430
 start_date: 2027-01-01
 end_date: 2027-12-31

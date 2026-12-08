@@ -1,4 +1,7 @@
 region: henggart
+name: Henggart
+canton: ZH
+bfs: 31
 zip: 8444
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01

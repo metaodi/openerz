@@ -1,4 +1,7 @@
 region: lufingen
+name: Lufingen
+canton: ZH
+bfs: 63
 zip: 8426
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01

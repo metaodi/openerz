@@ -1,4 +1,7 @@
 region: schoefflisdorf
+name: Schöfflisdorf
+canton: ZH
+bfs: 99
 zip: 8165
 # Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
 start_date: 2026-12-01

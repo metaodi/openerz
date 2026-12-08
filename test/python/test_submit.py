@@ -160,6 +160,8 @@ if __name__ == "__main__":
 
 NEW_CONFIG = textwrap.dedent("""\
     region: testhausen
+    name: Testhausen
+    canton: ZH
     zip: 9999
     start_date: 2027-01-01
     end_date: 2027-12-31
@@ -209,20 +211,26 @@ class EditorTest(unittest.TestCase):
         self.assertIn({"date": "2027-03-30", "waste_type": "waste", "area": ""}, data["events"])
 
     def test_new_region(self):
-        r = self.pr(gebiete="")
+        r = self.pr()
         self.assertEqual(r.status_code, 200, r.get_json())
         files = self.github.branches[self.github.pulls[0]["head"]]
         config = files["config/regions/testhausen.yml"]
         self.assertTrue(config.startswith("# Testhausen: erfasst mit dem Regel-Editor"))
         self.assertIn("# Quelle: https://www.testhausen.ch/abfall.pdf", config)
         self.assertIn("'testhausen',", files["test/test.api.js"])
-        self.assertIn("'testhausen': { name: 'Testhausen' }", files["docs/assets/js/app.js"])
+        self.assertIn("name: Testhausen", config)
+        self.assertNotIn("docs/assets/js/app.js", files)
         self.assertIn("New region `testhausen` (Testhausen)", files["CHANGELOG.md"])
         pull = self.github.pulls[0]
         self.assertEqual(pull["title"], "Neue Gemeinde: Testhausen (Regel-Editor)")
         self.assertEqual(pull["labels"], ["neue-gemeinde"])
         self.assertIn("- [x] Region in `test/test.api.js` ergänzt", pull["body"])
         self.assertIn("2027-03-29 `waste`", pull["body"])
+
+    def test_new_region_needs_name_and_canton(self):
+        r = self.pr(yaml=NEW_CONFIG.replace("canton: ZH\n", ""))
+        self.assertEqual(r.status_code, 422)
+        self.assertIn("canton", r.get_json()["error"])
 
     def test_new_region_must_not_exist(self):
         r = self.pr(yaml=NEW_CONFIG.replace("region: testhausen", "region: embrach"))

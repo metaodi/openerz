@@ -1,4 +1,7 @@
 region: rifferswil
+name: Rifferswil
+canton: ZH
+bfs: 12
 zip: 8911
 start_date: 2027-01-01
 end_date: 2027-12-31
