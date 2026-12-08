@@ -50,6 +50,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New output format `pdf` for the calendar endpoint (`/api/calendar.pdf` or `Accept: application/pdf`): a printable calendar (A4 landscape, two pages per year) with a symbol for every waste type (colored badges), weekends and public holidays highlighted, OpenERZ logo and colors. The `region` parameter is required for this format (see #186)
 - Website: download the calendar of the current selection as PDF (one button per year), optionally with a second area
 - The `area` parameter of the calendar endpoint can be repeated to get the entries of several areas (e.g. `area=2&area=oekibus-dienstag`). The PDF format supports at most two areas, shown in two symbol columns side by side.
+- New regions for the 70 municipalities of the Verband KVA Thurgau (cantons of Thurgau and Schaffhausen, e.g. `frauenfeld`, `kreuzlingen`, `weinfelden`, `arbon`, `amriswil`, `romanshorn`, `stein-am-rhein`) based on rules from the Entsorgungspläne 2027 (PDF), with areas where the waste or organic collection differs within the municipality
 
 ### Changed
 - Website: several areas can be selected (chips; for streets and long lists of areas a search field that adds the chosen areas as chips), e.g. for municipalities that divide waste and organic waste differently. The calendar subscription contains the dates of all selected areas, the PDF takes one or two selected areas (replaces the separate field for a second area in the PDF)

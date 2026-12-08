@@ -1,0 +1,125 @@
+region: kreuzlingen
+zip: 8280
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kreuzlingen (Kanton Thurgau), Kehrichtabfuhr durch den Verband KVA Thurgau.
+# Quelle: Entsorgungsplan 2027 der KVA Thurgau
+# https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Kreuzlingen_EP_2027_KVA_Web.pdf
+# Kehricht: Ersatzdaten gemäss Vor- und Nachholregelung 2027 der KVA Thurgau
+# (https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/).
+# Kehricht in drei Abfuhrgebieten (Abfuhrplan Kehricht der Stadt, www.kreuzlingen.ch/entsorgung):
+# Süd am Montag, Nord und Ost am Donnerstag, Zentrum am Freitag.
+# Grüngut in vier Gebieten (Zonenplan Grünabfuhr): Bernrain am Dienstag, Ost am Mittwoch, Süd am Donnerstag,
+# Nord am Freitag; ab Anfang März bis Ende November wöchentlich. An Feiertagen findet keine Abfuhr statt.
+# Papier und Karton getrennt gebündelt, Sammlung durch die Kreuzlinger Vereine.
+# Kleinsperrgut mit Sperrgutmarke; Metall: separate Strassensammlung am 21./22.4.2027.
+collections:
+  waste:
+    - area: Süd
+      schedule:
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+    - area: Nord-Ost
+      schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+    - area: Zentrum
+      schedule:
+        - weekly every Friday
+        - 2027-03-27 # Ersatzdatum für Karfreitag
+
+  organic:
+    - area: Grüngut Bernrain
+      schedule:
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-12-07
+        - 2027-12-21
+    - area: Grüngut Ost
+      schedule:
+        - every Wednesday from 2027-03-03 until 2027-11-30
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-12-01
+        - 2027-12-08
+        - 2027-12-22
+    - area: Grüngut Süd
+      schedule:
+        - every Thursday from 2027-03-04 until 2027-11-30
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-12-02
+        - 2027-12-09
+        - 2027-12-23
+    - area: Grüngut Nord
+      schedule:
+        - every Friday from 2027-03-05 until 2027-11-30
+        - 2027-01-15
+        - 2027-01-29
+        - 2027-02-12
+        - 2027-02-26
+        - 2027-12-03
+        - 2027-12-10
+        - 2027-12-24
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-02-13
+        - 2027-03-20
+        - 2027-04-24
+        - 2027-05-29
+        - 2027-07-10
+        - 2027-08-21
+        - 2027-09-25
+        - 2027-10-30
+        - 2027-12-04
+
+  cardboard:
+    - schedule:
+        - 2027-01-09
+        - 2027-02-13
+        - 2027-03-20
+        - 2027-04-24
+        - 2027-05-29
+        - 2027-07-10
+        - 2027-08-21
+        - 2027-09-25
+        - 2027-10-30
+        - 2027-12-04
+
+  bulky_goods:
+    - schedule:
+        - 2027-01-05
+        - 2027-04-13
+        - 2027-07-06
+        - 2027-10-05
+      description: Kleinsperrgut mit Sperrgutmarke
+
+  metal:
+    - schedule:
+        - 2027-04-21
+        - 2027-04-22
+
+# Feiertage 2027
+exclude:
+  - 2027-01-01 # Neujahr
+  - 2027-01-02 # Berchtoldstag
+  - 2027-03-26 # Karfreitag
+  - 2027-03-29 # Ostermontag
+  - 2027-05-01 # Tag der Arbeit
+  - 2027-05-06 # Auffahrt
+  - 2027-05-17 # Pfingstmontag
+  - 2027-08-01 # Bundesfeier
+  - 2027-12-25 # Weihnachten
+  - 2027-12-26 # Stephanstag
