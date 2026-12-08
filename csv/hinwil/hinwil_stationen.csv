@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"hinwil",8340,"Wertstoff-Sammelstelle Steigbreite",True,True,True,True,"Steigbreitestrasse 14, Hinwil; Di-Fr 09.00 - 12.00 und 14.00 - 18.30 Uhr, Sa 08.00 - 16.00 Uhr"
+"hinwil",8340,"Sammelstelle Wihalde",False,True,True,False,"Glas, Aluminium und Weissblech; Wihaldenstrasse, Hinwil"
+"hinwil",8340,"Sammelstelle Hüssenbüel Sportanlage",False,True,True,False,"Glas, Aluminium und Weissblech; Walderstrasse 60, Hinwil"

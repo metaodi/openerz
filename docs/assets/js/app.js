@@ -11,6 +11,8 @@
 
     var DEFAULT_API = 'https://openerz.metaodi.ch';
     var LIST_PAGE = 20;
+    var PDF_MAX_AREAS = 2;  // see MAX_AREAS in lib/pdf.js
+    var AREA_CHIPS_MAX = 12; // more areas (or streets) are chosen with a search field
     var STORAGE_KEY = 'openerz:selection';
 
     // Display names and area hints of the regions (key = value of the `region` parameter).
@@ -44,6 +46,10 @@
         'gossau-zh': { name: 'Gossau ZH', areas: 'Dorf und Aussenwachten' },
         'greppen': { name: 'Greppen' },
         'henggart': { name: 'Henggart' },
+        'hinwil': {
+            name: 'Hinwil', areas: 'Dorf, Berg, Aussenrum und Industrie (je nach Abfallart anders eingeteilt)',
+            places: ['Wernetshausen', 'Girenbad', 'Ringwil', 'Hadlikon', 'Bossikon', 'Erlosen']
+        },
         'hochfelden': { name: 'Hochfelden' },
         'hombrechtikon': { name: 'Hombrechtikon' },
         'horgen': { name: 'Horgen', areas: 'Zone A–D' },
@@ -85,6 +91,7 @@
         'vitznau': { name: 'Vitznau' },
         'volketswil': { name: 'Volketswil', areas: 'Abfuhrkreise 1–4' },
         'waedenswil': { name: 'Wädenswil', areas: 'Zone A–D' },
+        'wald-zh': { name: 'Wald ZH', areas: 'Kreis I und II', places: ['Laupen', 'Gibswil'] },
         'wallisellen': { name: 'Wallisellen', areas: 'Gebiet Blau und Gelb' },
         'wangen-bruttisellen': { name: 'Wangen-Brüttisellen' },
         'weggis': { name: 'Weggis' },
@@ -126,7 +133,7 @@
         areaNames: {},         // area (lower case) -> name as returned by the API, e.g. «Haldenstrasse 4-34 gerade»
         areasStatus: 'idle',   // idle | loading | ok | error (request for the areas of the region)
         region: '',
-        area: '',
+        area: [],              // selected areas (lowercase, sorted), empty = all areas
         types: null,           // null = all types, otherwise a Set of selected types
         available: [],         // types present in the loaded data
         entries: [],           // all entries of region/area
@@ -134,8 +141,7 @@
         showPast: false,
         listLimit: LIST_PAGE,
         month: startOfMonth(today()),
-        selectedDay: null,
-        pdfArea: ''            // optional second area in the PDF
+        selectedDay: null
     };
     var cache = {};
     var loadToken = 0;
@@ -181,7 +187,7 @@
             } catch (e) { /* ignore */ }
         }
         state.region = params.get('region') || '';
-        state.area = (params.get('area') || '').toLowerCase();
+        state.area = uniqueAreas(params.getAll('area').filter(Boolean));
         var types = params.getAll('types');
         state.types = types.length ? new Set(types) : null;
         state.view = params.get('view') === 'month' ? 'month' : 'list';
@@ -192,7 +198,7 @@
         var apiOverride = new URLSearchParams(location.search).get('api');
         if (apiOverride) { params.set('api', apiOverride); }
         if (state.region) { params.set('region', state.region); }
-        if (state.area) { params.set('area', state.area); }
+        state.area.forEach(function (a) { params.append('area', a); });
         if (state.types) {
             sortTypes(Array.from(state.types)).forEach(function (t) { params.append('types', t); });
         }
@@ -212,10 +218,7 @@
             if (!navigator.geolocation) { btn.hidden = true; return; }
             btn.addEventListener('click', function () { locate(btn); });
         });
-        $('pdf-area').addEventListener('change', function (e) {
-            state.pdfArea = e.target.value;
-            renderSubscribe();
-        });
+        $('areas-all').addEventListener('click', function () { setAreas([]); });
         $('types-all').addEventListener('click', function () {
             state.types = null;
             onTypesChanged();
@@ -268,8 +271,7 @@
 
     // user picked a region (search, map, list, location): start with a fresh filter
     function chooseRegion(region) {
-        state.area = '';
-        state.pdfArea = '';
+        state.area = [];
         state.types = null;
         selectRegion(region, false);
     }
@@ -280,7 +282,7 @@
         syncCombo();
         highlightMap();
         if (!keepSelection) {
-            state.area = '';
+            state.area = [];
         }
         state.entries = [];
         state.available = [];
@@ -307,11 +309,9 @@
                     var key = String(a).toLowerCase();
                     if (!state.areaNames[key]) { state.areaNames[key] = String(a); }
                 });
-                if (state.area && state.areas.indexOf(state.area) < 0) {
-                    state.area = '';
-                }
+                state.area = state.area.filter(function (a) { return state.areas.indexOf(a) >= 0; });
                 if (state.areas.length === 1) {
-                    state.area = state.areas[0];
+                    state.area = state.areas.slice();
                 }
                 renderAreas();
                 writeSelection();
@@ -335,7 +335,7 @@
             return;
         }
         var params = new URLSearchParams({ region: state.region, lang: 'de', sort: 'date', limit: '5000' });
-        if (state.area) { params.set('area', state.area); }
+        state.area.forEach(function (a) { params.append('area', a); });
         var key = params.toString();
         var token = ++loadToken;
 
@@ -471,17 +471,24 @@
     function renderAreas() {
         var combo = $('area-combo');
         var input = $('area-input');
+        var chips = $('areas');
+        var search = areaSearch();
+        chips.innerHTML = '';
+        $('areas-all').hidden = true;
         input.disabled = false;
         $('area-label').textContent = streetAreas() ? 'Strasse' : (zipAreas() ? 'Postleitzahl' : 'Gebiet');
+        $('areas-all').textContent = zipAreas() ? 'Alle Postleitzahlen' : (streetAreas() ? 'Auswahl aufheben' : 'Alle Gebiete');
         input.placeholder = streetAreas() ? 'Strasse suchen …' : (zipAreas() ? 'PLZ suchen …' : 'Gebiet suchen …');
+        if (state.area.length && search) {
+            input.placeholder = streetAreas() ? 'Weitere Strasse hinzufügen …' :
+                (zipAreas() ? 'Weitere PLZ hinzufügen …' : 'Weiteres Gebiet hinzufügen …');
+        }
         $('area-toggle').setAttribute('aria-label', streetAreas() ? 'Alle Strassen anzeigen' : 'Alle Gebiete anzeigen');
         if (state.areasStatus === 'loading') {
-            combo.hidden = false;
+            combo.hidden = true;
             closeAreaCombo();
             input.value = '';
-            input.placeholder = 'Gebiete werden geladen …';
-            input.disabled = true;
-            $('area-hint').textContent = '';
+            $('area-hint').textContent = 'Gebiete werden geladen …';
             return;
         }
         if (state.areasStatus === 'error') {
@@ -494,32 +501,61 @@
             $('area-hint').textContent = 'Für ' + regionName(state.region) + ' gibt es keine Aufteilung in Gebiete.';
             return;
         }
-        combo.hidden = false;
+        combo.hidden = !search;
+        // few areas: one chip per area; with the search field: one chip per chosen area (click removes it)
+        (search ? state.area : state.areas).forEach(function (area) {
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'chip chip--area' + (search ? ' chip--remove' : '');
+            btn.setAttribute('aria-pressed', state.area.indexOf(area) >= 0 ? 'true' : 'false');
+            btn.textContent = areaLabel(area);
+            if (search) { btn.setAttribute('aria-label', areaLabel(area) + ' entfernen'); }
+            btn.addEventListener('click', function () { toggleArea(area); });
+            chips.appendChild(btn);
+        });
+        chips.hidden = !chips.children.length;
+        $('areas-all').hidden = !state.area.length || state.areas.length < 2;
         syncAreaCombo(true);
         var info = REGIONS[state.region] && REGIONS[state.region].areas;
         if (streetAreas()) {
-            $('area-hint').textContent = state.area ? '' : 'Tippe den Namen deiner Strasse ein. ' +
+            $('area-hint').textContent = state.area.length ? '' : 'Tippe den Namen deiner Strasse ein. ' +
                 'Ist eine Strasse aufgeteilt, wähle den Abschnitt mit deiner Hausnummer.';
             return;
         }
-        $('area-hint').textContent = (info ? 'Aufteilung: ' + info + '. ' : '') + (allAreas() ?
-            'Angezeigt werden die Termine aller ' + (zipAreas() ? 'Postleitzahlen' : 'Gebiete') + '. Wähle ' + areaNoun() +
-            ', um nur deine Termine zu sehen.' : '');
+        var hint = info ? 'Aufteilung: ' + info + '. ' : '';
+        if (allAreas()) {
+            hint += 'Angezeigt werden die Termine aller ' + (zipAreas() ? 'Postleitzahlen' : 'Gebiete') + '. Wähle ' +
+                areaNoun() + ', um nur deine Termine zu sehen' +
+                (zipAreas() ? '.' : ' (auch mehrere, z.B. wenn Kehricht und Grüngut verschieden eingeteilt sind).');
+        }
+        $('area-hint').textContent = hint;
+    }
+
+    // streets and long lists of areas are chosen with a search field instead of chips
+    function areaSearch() { return streetAreas() || state.areas.length > AREA_CHIPS_MAX; }
+
+    function toggleArea(area) {
+        var selected = state.area.slice();
+        var i = selected.indexOf(area);
+        if (i >= 0) { selected.splice(i, 1); } else { selected.push(area); }
+        setAreas(selected);
+    }
+
+    function setAreas(areas) {
+        state.area = uniqueAreas(areas);
+        writeSelection();
+        renderAreas();
+        loadEntries();
     }
 
     /* ---------------- Area search (combobox) ---------------- */
 
     var areaCombo = { items: [], active: -1, open: false };
 
-    function allAreasLabel() { return zipAreas() ? 'Alle Postleitzahlen' : 'Alle Gebiete'; }
-
-    // the options of the area combobox: «all areas» (not for streets) and the areas matching the text
+    // the options of the area combobox: the areas matching the text (picking one adds or removes it)
     function areaItems(text) {
         var query = norm(text);
         var items = [];
-        if (!streetAreas() && !query) {
-            items.push({ value: '', label: allAreasLabel(), score: -1 });
-        }
         state.areas.forEach(function (a, i) {
             var label = areaLabel(a);
             var score = query ? nameScore(query, norm(label)) : 0;
@@ -575,7 +611,7 @@
     function openAreaCombo(showAll) {
         var input = $('area-input');
         if (input.disabled) { return; }
-        var text = showAll && input.value === areaInputValue() ? '' : input.value;
+        var text = showAll ? '' : input.value;
         areaCombo.items = areaItems(text);
         areaCombo.active = -1;
         areaCombo.open = true;
@@ -586,7 +622,7 @@
         } else {
             list.innerHTML = areaCombo.items.map(function (item, i) {
                 return '<li role="option" id="area-opt-' + i + '" data-index="' + i + '" class="combo__option"' +
-                    ' aria-selected="' + (item.value === state.area) + '"><span>' + esc(item.label) + '</span></li>';
+                    ' aria-selected="' + (state.area.indexOf(item.value) >= 0) + '"><span>' + esc(item.label) + '</span></li>';
             }).join('');
         }
         list.hidden = false;
@@ -616,25 +652,15 @@
 
     function pickArea(item) {
         closeAreaCombo();
-        if (item.value !== state.area) {
-            state.area = item.value;
-            state.pdfArea = '';
-            writeSelection();
-            renderAreas();
-            loadEntries();
-        }
-        syncAreaCombo(true);
+        $('area-input').value = '';
+        toggleArea(item.value);
     }
 
-    function areaInputValue() {
-        if (state.area) { return areaLabel(state.area); }
-        return streetAreas() ? '' : allAreasLabel();
-    }
-
+    // the search field is empty, the chosen areas are shown as chips below it
     function syncAreaCombo(force) {
         var input = $('area-input');
         if (input && (force || document.activeElement !== input)) {
-            input.value = areaInputValue();
+            input.value = '';
         }
     }
 
@@ -848,7 +874,7 @@
         });
 
         var parts = [regionName(state.region)];
-        if (state.area) { parts.push(areaLabel(state.area)); }
+        if (state.area.length) { parts.push(state.area.map(areaLabel).join(', ')); }
         if (allAreas()) { parts.push(zipAreas() ? 'alle Postleitzahlen' : 'alle Gebiete'); }
         var typeText = !state.types ? 'alle Abfallarten' :
             (state.types.size ? sortTypes(Array.from(state.types)).map(typeName).join(', ') : 'keine Abfallart gewählt');
@@ -864,10 +890,20 @@
             .filter(function (y) { return /^\d{4}$/.test(y); })
             .sort();
         $('print').hidden = !years.length;
+        var hint = $('pdf-hint');
+        var noun = zipAreas() ? 'Postleitzahlen' : (streetAreas() ? 'Strassen' : 'Gebiete');
+        // the PDF has room for at most two areas and does not mark the area of a collection
         if (allAreas()) {
-            // the PDF has room for at most two areas and does not mark the area of a collection
-            $('pdf-links').innerHTML = '<small class="muted">Für das PDF wähle oben ' + areaNoun() + '.</small>';
-            $('pdf-area-field').hidden = true;
+            $('pdf-links').innerHTML = '<small class="muted">Für das PDF wähle oben ' +
+                (zipAreas() ? 'eine oder zwei Postleitzahlen' : 'ein oder zwei Gebiete') + '.</small>';
+            hint.hidden = true;
+            return;
+        }
+        if (state.area.length > PDF_MAX_AREAS) {
+            $('pdf-links').innerHTML = '<small class="muted">Im PDF können lediglich ' + PDF_MAX_AREAS + ' ' + noun +
+                ' angezeigt werden, du hast ' + state.area.length + ' gewählt. Wähle oben höchstens ' + PDF_MAX_AREAS +
+                ' aus, um das PDF herunterzuladen.</small>';
+            hint.hidden = true;
             return;
         }
         $('pdf-links').innerHTML = years.map(function (year) {
@@ -875,18 +911,8 @@
                 (disabled ? ' aria-disabled="true" tabindex="-1"' : '') + ' download>' +
                 '<span aria-hidden="true">⤓</span> PDF ' + esc(year) + '</a>';
         }).join('');
-        renderPdfArea();
-    }
-
-    // the PDF has room for a second area (e.g. the Ökibus tour in Dübendorf)
-    function renderPdfArea() {
-        var others = state.areas.filter(function (a) { return a !== state.area; });
-        $('pdf-area-field').hidden = !state.area || !others.length || streetAreas();
-        if (others.indexOf(state.pdfArea) < 0) { state.pdfArea = ''; }
-        $('pdf-area').innerHTML = '<option value="">– kein zweites Gebiet –</option>' + others.map(function (a) {
-            return '<option value="' + esc(a) + '"' + (a === state.pdfArea ? ' selected' : '') + '>' +
-                esc(areaLabel(a)) + '</option>';
-        }).join('');
+        // the PDF has room for a second area (e.g. the Ökibus tour in Dübendorf)
+        hint.hidden = state.area.length !== 1 || state.areas.length < 2 || streetAreas();
     }
 
     function renderApiExample() {
@@ -906,7 +932,7 @@
     function calendarUrl(format) {
         var params = new URLSearchParams();
         params.set('region', state.region);
-        if (state.area) { params.set('area', state.area); }
+        state.area.forEach(function (a) { params.append('area', a); });
         if (state.types) {
             sortTypes(Array.from(state.types)).forEach(function (t) { params.append('types', t); });
         }
@@ -915,13 +941,11 @@
     }
 
     function pdfUrl(year) {
-        var url = calendarUrl('pdf') + '&start=' + year + '-01-01&end=' + year + '-12-31';
-        if (state.pdfArea) { url += '&area=' + encodeURIComponent(state.pdfArea); }
-        return url;
+        return calendarUrl('pdf') + '&start=' + year + '-01-01&end=' + year + '-12-31';
     }
 
     function calendarName() {
-        return 'Abfuhr ' + regionName(state.region) + (state.area ? ' (' + areaLabel(state.area) + ')' : '');
+        return 'Abfuhr ' + regionName(state.region) + (state.area.length ? ' (' + state.area.map(areaLabel).join(', ') + ')' : '');
     }
 
     function copyUrl() {
@@ -1500,19 +1524,23 @@
             esc(typeName(type)) + suffix + '</span>';
     }
 
-    // the areas a collection on this day applies to, if not all areas are shown anyway
+    // the areas a collection on this day applies to, if several areas are shown and it does not apply to all of them
     function areasOf(entries, type) {
-        if (!allAreas()) { return null; }
-        var areas = uniqueAreas(entries.filter(function (e) { return e.waste_type === type; })
-            .map(function (e) { return e.area; }));
-        return areas.length < state.areas.length ? areas : null;
+        var shown = state.area.length ? state.area : state.areas;
+        if (shown.length < 2) { return null; }
+        var areas = entries.filter(function (e) { return e.waste_type === type; })
+            .map(function (e) { return e.area; });
+        // an entry without area applies to the whole region
+        if (areas.some(function (a) { return !a; })) { return null; }
+        areas = uniqueAreas(areas);
+        return areas.length < shown.length ? areas : null;
     }
 
-    function allAreas() { return state.areas.length > 1 && !state.area; }
+    function allAreas() { return state.areas.length > 1 && !state.area.length; }
     function zipAreas() { return !!(REGIONS[state.region] && REGIONS[state.region].zipAreas); }
     // the areas are streets (e.g. Luzern): too many to show all of them, the street has to be chosen
     function streetAreas() { return !!(REGIONS[state.region] && REGIONS[state.region].streetAreas); }
-    function needsArea() { return streetAreas() && state.areas.length > 0 && !state.area; }
+    function needsArea() { return streetAreas() && state.areas.length > 0 && !state.area.length; }
     function areaNoun() { return zipAreas() ? 'deine Postleitzahl' : (streetAreas() ? 'deine Strasse' : 'dein Gebiet'); }
 
     function areaShort(area) {

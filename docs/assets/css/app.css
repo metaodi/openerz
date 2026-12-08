@@ -204,6 +204,12 @@ select:disabled { opacity: .6; cursor: default; }
 }
 .chip[aria-pressed="true"] .chip__dot { background: var(--c); }
 .chip:hover { border-color: var(--c); }
+/* Area chips: plain labels without colour dot */
+.chip--area { --c: var(--primary); padding: .45rem .75rem; }
+/* chosen areas below the search field (streets, long lists): click removes the area */
+.chip--remove::after { content: '×'; margin-left: .45rem; font-size: 1.05em; line-height: 1; color: var(--muted); }
+.combo:not([hidden]) + .chips { margin-top: .6rem; }
+#area-list .combo__option[aria-selected="true"] span::after { content: ' ✓'; color: var(--primary); }
 
 /* Type colors */
 .t-waste            { --c: #475569; }
@@ -385,8 +391,7 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 .print__text small { color: var(--muted); font-size: .8rem; }
 .print__links { display: flex; flex-wrap: wrap; gap: .5rem; }
 .print__links a[aria-disabled="true"] { pointer-events: none; opacity: .45; }
-.print__area { flex: 1 1 100%; display: grid; gap: .35rem; max-width: 26rem; }
-.print__area[hidden] { display: none; }
+.print > .hint { flex: 1 1 100%; margin: 0; }
 .select--small select { padding-top: .45rem; padding-bottom: .45rem; font-size: .9rem; }
 .copy-field { display: flex; gap: .5rem; }
 .copy-field input { font-family: var(--mono); font-size: .85rem; min-width: 0; }

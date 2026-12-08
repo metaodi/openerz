@@ -49,7 +49,8 @@ try:
         sys.exit(0)
 
     # read CSV in dataframe
-    df = pd.read_csv(input_path)
+    # area as text: numeric areas (e.g. "1") would become floats ("1.0") if some rows have no area
+    df = pd.read_csv(input_path, dtype={'area': str})
 
     # sort the dataframe
     columns = [c.strip() for c in column.split(',')]

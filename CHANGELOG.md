@@ -29,8 +29,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New regions `buch-am-irchel` (Buch am Irchel, based on rules from the waste calendar 2027) and `henggart` (Henggart, based on the collection table on the municipality website and rules for the weekly collections) in the district of Andelfingen
 - New regions `stallikon` (Stallikon) and `wettswil` (Wettswil am Albis) based on rules from the waste calendars 2027 (PDF), the first municipalities of the district of Affoltern
 - New region `rifferswil` (Rifferswil) based on rules from the waste calendar 2027 (scanned PDF)
+- New regions `wald-zh` (Wald ZH, areas `1` and `2`) and `hinwil` (Hinwil, areas `dorf`, `berg`, `aussenrum` and `industrie`) based on the collection tables on the municipality websites and rules from the waste calendars 2027, the first municipalities of the district of Hinwil besides Gossau ZH and Wetzikon
 - New region `zollikon` (Zollikon, with Zollikerberg) based on rules from the waste calendar 2027 (PDF), including the dates of the mobile collection points (`mobile`)
-- Collection stations for `wollerau`, `freienbach`, `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `pfaeffikon`, `riehen`, `bettingen`, `lufingen`, `oberembrach`, `opfikon`, `feuerthalen`, `dachsen`, `buch-am-irchel`, `henggart`, `stallikon`, `wettswil`, `rifferswil` and `zollikon`
+- Collection stations for `wollerau`, `freienbach`, `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `pfaeffikon`, `riehen`, `bettingen`, `lufingen`, `oberembrach`, `opfikon`, `feuerthalen`, `dachsen`, `buch-am-irchel`, `henggart`, `stallikon`, `wettswil`, `rifferswil`, `wald-zh`, `hinwil` and `zollikon`
 - New regions of the municipalities of REAL (Recycling Entsorgung Abwasser Luzern) based on the ICS files of the REAL-Abfallkalender: `adligenswil`, `buchrain`, `dierikon`, `dietwil`, `ebikon`, `emmen`, `gisikon`, `greppen`, `horw`, `inwil`, `kriens`, `luzern`, `malters`, `meggen`, `meierskappel`, `root` (areas `Root` and `Honau`), `rothenburg`, `schwarzenberg`, `udligenswil`, `vitznau` and `weggis`. In `horw`, `inwil`, `kriens`, `luzern`, `malters` and `rothenburg` the area is the street (some streets split by house numbers, e.g. `Haldenstrasse 4-34 gerade`)
 - Collection stations of the REAL municipalities (Ökihöfe and Wertstoffsammelstellen from recycling-map.ch)
 - New cache type `cache: areas` for regions with many areas (e.g. streets): the calendar is cached per tour and the mapping area -> tour separately, `compare_data.py` and the refresh workflow compare both
@@ -50,6 +51,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - The `area` parameter of the calendar endpoint can be repeated to get the entries of several areas (e.g. `area=2&area=oekibus-dienstag`). The PDF format supports at most two areas, shown in two symbol columns side by side.
 
 ### Changed
+- Website: several areas can be selected (chips; for streets and long lists of areas a search field that adds the chosen areas as chips), e.g. for municipalities that divide waste and organic waste differently. The calendar subscription contains the dates of all selected areas, the PDF takes one or two selected areas (replaces the separate field for a second area in the PDF)
 - The stations of `basel` no longer contain the collection points of Riehen and Bettingen, they are part of the new regions
 - The default `limit` of the calendar endpoint is now 10000 for ICS (was 500), so a subscribed calendar contains all entries. JSON keeps the default of 500. An explicit `limit` parameter is still respected.
 - Wiesendangen: fix 2026 data (no organic waste collection on 2026-01-03)
@@ -62,6 +64,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
 
 ### Fixed
+- Numeric areas are no longer written as floats (e.g. `1.0` instead of `1`) when a region also has entries without area: `sort_csv.py` now reads the area as text. This affected the areas of `volketswil` and `pfaeffikon` (the API returned `1.0` etc., `area=1` only matched the entries without area)
 - `generate_csvs.sh` deletes all calendar CSVs before running the scripts, so a script that writes several regions (e.g. `zimmerberg.py`, `real.py`) no longer has its output of later regions deleted
 - Refresh workflow: only `csv/<name>/<name>.py` are run as region scripts
 - Config parser: the `exclude` dates of a collection no longer also apply to all later collections of the same region if the config has a top-level `exclude` (the per-collection dates were added to the shared top-level list). `exclude: null` at the top level is handled as well. The generated data of the current configs does not change.

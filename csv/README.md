@@ -37,6 +37,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gossau-zh`
     - `greppen`
     - `henggart`
+    - `hinwil`
     - `hochfelden`
     - `hombrechtikon`
     - `horgen`
@@ -78,6 +79,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `vitznau`
     - `volketswil`
     - `waedenswil`
+    - `wald-zh`
     - `wallisellen`
     - `wangen-bruttisellen`
     - `weggis`
@@ -140,6 +142,7 @@ The collection stations must be available as CSV with the following structure:
     - `glattfelden`
     - `gossau-zh`
     - `henggart`
+    - `hinwil`
     - `hochfelden`
     - `hombrechtikon`
     - `horgen`
@@ -181,6 +184,7 @@ The collection stations must be available as CSV with the following structure:
     - `vitznau`
     - `volketswil`
     - `waedenswil`
+    - `wald-zh`
     - `wallisellen`
     - `wangen-bruttisellen`
     - `weggis`
@@ -503,13 +507,26 @@ Rifferswil publishes a yearly [Entsorgungskalender as PDF](https://www.rifferswi
 The data is transferred manually into rules in the config file [`rifferswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rifferswil.yml).
 Places and times of the collection points are taken from the [waste page of the municipality](https://www.rifferswil.ch/abfallentsorgung).
 
+### Wald ZH
+
+Wald ZH lists the collections of paper, cardboard, Christmas trees, the chipping service and special waste in a [table on the municipality website](https://www.wald-zh.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache. Place and time of the special waste collection are read from the detail page of the event.
+The script to generate the CSV is `wald-zh.py`. Waste, bulky goods and organic waste are collected per Kreis (areas `1` and `2`) and generated from rules in the config file [`wald-zh.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wald-zh.yml), based on the [Recyclingkalender 2027](https://www.wald-zh.ch/_doc/7367023).
+
+### Hinwil
+
+Hinwil lists the collections of organic waste and cardboard (per Kreis), paper and Christmas trees in a [table on the municipality website](https://www.hinwil.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+The script to generate the CSV is `hinwil.py`. Waste, bulky goods and the chipping service are generated from rules in the config file [`hinwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hinwil.yml), based on the [Abfallplan 2027](https://www.hinwil.ch/_doc/7389289).
+Each waste type uses its own division of the municipality; the areas `dorf`, `berg`, `aussenrum` and `industrie` follow the cardboard Kreise, organic waste is only split into Dorf and Berg (incl. Industrie).
+
 ### Zollikon
 
 Zollikon publishes a yearly [Entsorgungskalender as PDF](https://www.zollikon.ch/_docn/6410276/Entsorgungskalender_2026.pdf) (the file name says 2026, but it contains the calendar 2027)
 with the rules per waste type and a year overview. The data is transferred manually into rules in the config file [`zollikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zollikon.yml).
 The dates of the mobile collection points in Zollikerberg (Sennhof and First) are available as waste type `mobile`, the stations are taken from the map of collection points in the PDF.
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil and Zollikon
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil and Zollikon
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
