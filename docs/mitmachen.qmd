@@ -1,0 +1,103 @@
+---
+pagetitle: "Gemeinde vorschlagen – OpenERZ"
+description: "Deine Gemeinde fehlt in OpenERZ? Sag uns, wo ihre Abfuhrtermine publiziert sind – ganz ohne Konto."
+page-layout: custom
+anchor-sections: false
+---
+
+```{=html}
+<section class="oe-section" id="vorschlagen" aria-labelledby="vorschlagen-title">
+  <div class="oe-container oe-container--narrow">
+    <div class="oe-section__head">
+      <p class="eyebrow">Mitmachen</p>
+      <h1 id="vorschlagen-title">Gemeinde vorschlagen</h1>
+      <p class="lead">Deine Gemeinde fehlt? Sag uns, wo sie ihre Abfuhrtermine publiziert. Ein Link zum Abfallkalender genügt – ein Konto brauchst du nicht.</p>
+    </div>
+
+    <ol class="mm-steps" aria-label="So geht es weiter">
+      <li><span class="step-num">1</span><div><strong>Du meldest die Quelle</strong><p>Einen Link – oder die Regeln, wenn der Kalender nicht online ist.</p></div></li>
+      <li><span class="step-num">2</span><div><strong>Wir prüfen sie</strong><p>Deine Meldung erscheint öffentlich als Issue auf GitHub.</p></div></li>
+      <li><span class="step-num">3</span><div><strong>Die Gemeinde kommt dazu</strong><p>Neue Gemeinden kündigen wir in den <a href="news.html">News</a> an.</p></div></li>
+    </ol>
+
+    <div class="mm-notice" id="mm-offline" role="status" hidden>
+      Das Formular ist im Moment nicht erreichbar. Du kannst deinen Vorschlag direkt
+      <a href="https://github.com/metaodi/openerz/issues/new?template=neue-gemeinde.yml" id="mm-offline-link" rel="noopener">auf GitHub erfassen</a>
+      (dafür brauchst du ein GitHub-Konto).
+    </div>
+
+    <form class="oe-card mm-form" id="mm-form" novalidate data-api="https://openerz-submit.fly.dev">
+      <div class="field">
+        <label for="mm-gemeinde">Gemeinde <span class="mm-req" aria-hidden="true">*</span></label>
+        <input id="mm-gemeinde" name="gemeinde" type="text" list="mm-gemeinden" autocomplete="off" required maxlength="80" placeholder="z.B. Bülach">
+        <datalist id="mm-gemeinden"></datalist>
+        <p class="hint" id="mm-gemeinde-status" aria-live="polite"></p>
+      </div>
+
+      <fieldset class="field mm-fieldset">
+        <legend class="label">Wie publiziert deine Gemeinde die Termine?</legend>
+        <div class="mm-options" id="mm-quelle-typ">
+          <label class="mm-option"><input type="radio" name="quelle_typ" value="ics"><span><strong>Kalender-Abo / ICS</strong><small>Termine zum Abonnieren oder als .ics-Datei</small></span></label>
+          <label class="mm-option"><input type="radio" name="quelle_typ" value="pdf"><span><strong>PDF</strong><small>Abfallkalender oder Merkblatt auf der Webseite der Gemeinde</small></span></label>
+          <label class="mm-option"><input type="radio" name="quelle_typ" value="html"><span><strong>Webseite</strong><small>Tabelle oder Liste mit Terminen</small></span></label>
+          <label class="mm-option"><input type="radio" name="quelle_typ" value="app"><span><strong>App / Online-Dienst</strong><small>z.B. entsorglos oder eine Gemeinde-App</small></span></label>
+          <label class="mm-option"><input type="radio" name="quelle_typ" value="papier"><span><strong>Nicht online</strong><small>Nur gedruckt – ich beschreibe die Regeln</small></span></label>
+          <label class="mm-option"><input type="radio" name="quelle_typ" value="unbekannt" checked><span><strong>Weiss nicht</strong><small>Ich habe nur einen Link</small></span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="mm-url">Link zur Quelle</label>
+        <input id="mm-url" name="quelle_url" type="url" inputmode="url" maxlength="500" placeholder="https://www.meine-gemeinde.ch/abfall">
+        <p class="hint" id="mm-url-hint">Zum Abfallkalender, zur ICS-Datei oder zur Abfallseite der Gemeinde.</p>
+      </div>
+
+      <div class="field">
+        <label for="mm-bemerkung" id="mm-bemerkung-label">Bemerkung <span class="muted">(optional)</span></label>
+        <textarea id="mm-bemerkung" name="bemerkung" rows="4" maxlength="3000" placeholder="z.B. Die Gemeinde ist in zwei Gebiete aufgeteilt. Der Kalender für nächstes Jahr erscheint jeweils im Dezember."></textarea>
+      </div>
+
+      <div class="mm-row">
+        <div class="field">
+          <label for="mm-rolle">Ich bin … <span class="muted">(optional)</span></label>
+          <div class="select">
+            <select id="mm-rolle" name="rolle">
+              <option value="">keine Angabe</option>
+              <option value="einwohner">Einwohner/in</option>
+              <option value="gemeinde">bei der Gemeindeverwaltung</option>
+              <option value="andere">andere</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="mm-name">Name oder Kürzel <span class="muted">(optional, öffentlich)</span></label>
+          <input id="mm-name" name="name" type="text" maxlength="80" autocomplete="off">
+        </div>
+      </div>
+
+      <!-- Honeypot: für Menschen unsichtbar -->
+      <div class="mm-hp" aria-hidden="true">
+        <label for="mm-website">Website</label>
+        <input id="mm-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div id="mm-captcha"></div>
+
+      <p class="mm-error" id="mm-error" role="alert" hidden></p>
+
+      <div class="mm-actions">
+        <button type="submit" class="oe-btn oe-btn--primary oe-btn--lg" id="mm-submit">Vorschlag senden</button>
+        <p class="hint">Deine Meldung wird öffentlich als <a href="https://github.com/metaodi/openerz/issues?q=label%3Aneue-gemeinde" rel="noopener">Issue auf GitHub</a> sichtbar. Wir speichern keine weiteren Daten.</p>
+      </div>
+    </form>
+
+    <div class="oe-card mm-done" id="mm-done" tabindex="-1" hidden>
+      <h2>Danke!</h2>
+      <p id="mm-done-text">Dein Vorschlag ist angekommen.</p>
+      <p><a class="oe-btn oe-btn--ghost" href="mitmachen.html">Weitere Gemeinde vorschlagen</a></p>
+    </div>
+  </div>
+</section>
+
+<script src="assets/js/mitmachen.js" defer></script>
+```

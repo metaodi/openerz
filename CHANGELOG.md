@@ -27,6 +27,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New regions `lufingen` (Lufingen), `oberembrach` (Oberembrach, areas `Dorf` and `Weiler` for waste and bulky goods) and `opfikon` (Opfikon, areas `glattpark` and `stadt` for cardboard) based on the collection tables on the municipality websites and rules for the weekly collections
 - Collection stations for `wollerau`, `freienbach`, `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `pfaeffikon`, `riehen`, `bettingen`, `lufingen`, `oberembrach` and `opfikon`
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
+- Form "Gemeinde vorschlagen" on the website (`docs/mitmachen.qmd`): suggest a missing municipality with a link to its waste calendar (or a description of the rules if it is not online), without a GitHub account
+- Submit service (`submit/`, own fly.io app `openerz-submit`): creates the GitHub issues for the form and offers `/preview` to validate a region config and list its dates (for the upcoming config editor, see #147)
+- Issue form `neue-gemeinde.yml` to suggest a municipality on GitHub
 - New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
 - News section on the website (with RSS feed) to announce new data and new municipalities
 - GitHub workflow to build the website and deploy it to GitHub Pages

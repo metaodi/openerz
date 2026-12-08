@@ -563,3 +563,40 @@ body.quarto-dark .navbar-logo { filter: invert(1); }
 @media (max-width: 991.98px) {
   #quarto-header .navbar-nav .nav-link[href$="api.html"] { display: inline-block; margin: .25rem 0; }
 }
+
+/* ---------- Mitmachen: Gemeinde vorschlagen ---------- */
+.mm-steps { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; }
+.mm-steps li { display: flex; gap: .75rem; align-items: flex-start; padding: .9rem 1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.mm-steps p { margin: .15rem 0 0; color: var(--muted); font-size: .9rem; }
+@media (max-width: 720px) { .mm-steps { grid-template-columns: 1fr; } }
+
+.mm-form { display: grid; gap: 1.4rem; }
+.mm-form input[type="url"], .mm-form textarea {
+  width: 100%; font: inherit; color: var(--text);
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .7rem .9rem;
+}
+.mm-form textarea { resize: vertical; min-height: 6rem; }
+.mm-form input[type="file"] { font: inherit; color: var(--muted); }
+.mm-form [aria-invalid="true"] { border-color: var(--danger); }
+.mm-req { color: var(--danger); }
+.mm-fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.mm-fieldset legend { margin-bottom: .4rem; padding: 0; }
+.mm-options { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .5rem; }
+.mm-option {
+  display: flex; gap: .6rem; align-items: flex-start; cursor: pointer;
+  border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .7rem .8rem; background: var(--surface-2);
+}
+.mm-option:hover { border-color: color-mix(in srgb, var(--primary) 40%, var(--border)); }
+.mm-option:has(input:checked) { border-color: var(--primary); background: var(--primary-soft); }
+.mm-option input { margin-top: .25rem; accent-color: var(--primary); }
+.mm-option span { display: grid; gap: .1rem; }
+.mm-option small { color: var(--muted); font-size: .8rem; line-height: 1.35; }
+.mm-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 600px) { .mm-row { grid-template-columns: 1fr; } }
+.mm-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.mm-actions { display: grid; gap: .75rem; justify-items: start; }
+.mm-error, .mm-notice { margin: 0; padding: .75rem 1rem; border-radius: var(--radius-sm); }
+.mm-error { color: var(--danger); background: color-mix(in srgb, var(--danger) 10%, transparent); }
+.mm-notice { margin-bottom: 1.25rem; background: var(--primary-soft); }
+.mm-status--ok { color: var(--ok); }
+.mm-done h2 { margin-top: 0; }
