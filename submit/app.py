@@ -95,9 +95,13 @@ def one_line(value, max_len):
 
 
 def neutralize(text):
-    """Keep user text from pinging people or closing issues when shown in an issue."""
-    text = text.replace("@", "@​")
-    return re.sub(r"(?i)\b(close[sd]?|fix(e[sd])?|resolve[sd]?)(\s+#)", r"\1​\3", text)
+    """
+    Keep user text from pinging people, closing issues or cross-referencing other issues
+    when shown in an issue (a zero-width space breaks GitHub's autolinks).
+    """
+    text = text.replace("@", "@\u200b")
+    text = re.sub(r"#(?=\d)", "#\u200b", text)
+    return re.sub(r"(?i)\bGH-(?=\d)", "GH-\u200b", text)
 
 
 def quote(text):

@@ -150,6 +150,8 @@ class MiscTest(SubmitTestCase):
         self.assertEqual(slugify("Wil (ZH)"), "wil-zh")
         self.assertNotIn("@metaodi", neutralize("hallo @metaodi"))
         self.assertNotIn("fixes #1", neutralize("fixes #1"))
+        self.assertNotIn("#12", neutralize("siehe #12 und metaodi/openerz#12"))
+        self.assertNotIn("GH-12", neutralize("siehe GH-12"))
 
 
 if __name__ == "__main__":
