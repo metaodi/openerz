@@ -100,6 +100,8 @@ def load_config(config_path):
         Optional("cache"): {
             Optional("calendar"): And(str, len),
             Optional("station"): And(str, len),
+            # mapping area -> tour, if `calendar` contains the entries per tour (see cache.expand_areas)
+            Optional("areas"): And(str, len),
         },
     })
 

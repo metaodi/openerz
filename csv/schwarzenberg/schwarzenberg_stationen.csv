@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"schwarzenberg",6103,"Dorf Kirchweg 1",True,True,True,True,"Kirchweg 1, 6103 Schwarzenberg LU"
+"schwarzenberg",6103,"Lifelen",False,True,True,False,"Lifelen, 6103 Schwarzenberg LU"
+"schwarzenberg",6013,"Parkplatz Fuchsbühl",False,True,True,True,"Fuchsbühl, 6013 Eigenthal"
