@@ -82,6 +82,13 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (z.B. Andelfingen Di, Humlikon Mo, Adlikon Mi), die Feiertagsverschiebungen stehen jährlich in
   `/wp-content/uploads/Verschiebung-<jahr>.pdf`. Damit ist Kehricht für jede KEWY-Gemeinde als Regel-Config abbildbar,
   die übrigen Abfallarten (Grüngut, Papier, Häckseldienst) organisiert jede Gemeinde selbst.
+- **DILECA** (Dienstleistungscenter Amt, `dileca.ch`): Abfallamt der 14 Gemeinden im Bezirk Affoltern.
+  Unter `https://www.dileca.ch/uploads_abfallkalender/<Gemeinde> - <Jahr>.pdf` liegt pro Gemeinde ein Jahreskalender
+  (Raster mit einer Zeile pro Tag, sechs Monate pro Spalte; die 2026er-PDFs erschienen am 10.12.2025).
+  Die Abfallarten sind Symbole (Bilder), unterscheidbar an der Grösse: Kehricht 6.4×8.8, Grüngut ca. 11×11,
+  Christbaum 11.4×12.2, Sammelstelle offen 10.5×10.5; Papier/Karton steht als Text «P+K», Sonderabfall als «s».
+  Ein gemeinsamer Parser (z.B. mit pdfplumber) könnte damit alle Gemeinden des Bezirks abdecken.
+  Einzelne Gemeinden publizieren eigene Layouts (Stallikon: Textliste pro Monat).
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
 - **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
   und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`
