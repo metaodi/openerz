@@ -14,6 +14,7 @@ csv/**/*.ics
 !csv/birmensdorf/birmensdorf_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
 !csv/embrach/embrach_stationen.csv
+!csv/galgenen/galgenen_stationen.csv
 !csv/glattfelden/glattfelden_stationen.csv
 !csv/gossau-zh/gossau-zh_stationen.csv
 !csv/hochfelden/hochfelden_stationen.csv
@@ -28,6 +29,7 @@ csv/**/*.ics
 !csv/rueschlikon/rueschlikon_stationen.csv
 !csv/schlieren/schlieren_stationen.csv
 !csv/schoefflisdorf/schoefflisdorf_stationen.csv
+!csv/schwerzenbach/schwerzenbach_stationen.csv
 !csv/seon/seon_stationen.csv
 !csv/staefa/staefa_stationen.csv
 !csv/thalwil/thalwil_stationen.csv
@@ -35,6 +37,7 @@ csv/**/*.ics
 !csv/unterengstringen/unterengstringen_stationen.csv
 !csv/urdorf/urdorf_stationen.csv
 !csv/uster/uster_stationen.csv
+!csv/volketswil/volketswil_stationen.csv
 !csv/waedenswil/waedenswil_stationen.csv
 !csv/wallisellen/wallisellen_stationen.csv
 !csv/wetzikon/wetzikon_stationen.csv
