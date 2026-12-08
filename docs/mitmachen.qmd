@@ -87,7 +87,7 @@ anchor-sections: false
 
       <div class="mm-actions">
         <button type="submit" class="oe-btn oe-btn--primary oe-btn--lg" id="mm-submit">Vorschlag senden</button>
-        <p class="hint">Deine Meldung wird öffentlich als <a href="https://github.com/metaodi/openerz/issues?q=label%3A%22neue+Gemeinde%22" rel="noopener">Issue auf GitHub</a> sichtbar. Wir speichern keine weiteren Daten.</p>
+        <p class="hint">Deine Meldung wird öffentlich als <a href="https://github.com/metaodi/openerz/issues?q=label%3Aneue-gemeinde" rel="noopener">Issue auf GitHub</a> sichtbar. Wir speichern keine weiteren Daten.</p>
       </div>
     </form>
 

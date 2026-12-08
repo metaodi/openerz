@@ -154,7 +154,7 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
     allowed_origins = env_list(
         "SUBMIT_ALLOWED_ORIGINS", "https://metaodi.ch,http://localhost:4200,http://127.0.0.1:4200"
     )
-    labels = env_list("SUBMIT_LABELS", "neue Gemeinde")
+    labels = env_list("SUBMIT_LABELS", "neue-gemeinde")
     turnstile_site_key = os.environ.get("TURNSTILE_SITE_KEY", "")
     turnstile_secret = os.environ.get("TURNSTILE_SECRET_KEY", "")
     gemeinden = load_gemeinden(root)

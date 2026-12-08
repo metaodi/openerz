@@ -79,7 +79,7 @@ class IssueTest(SubmitTestCase):
         self.assertIn("https://www.testhausen.ch/abfall", issue["body"])
         self.assertIn("> Grüngut nur im Sommer.", issue["body"])
         self.assertIn("Gemeindeverwaltung", issue["body"])
-        self.assertEqual(issue["labels"], ["neue Gemeinde"])
+        self.assertEqual(issue["labels"], ["neue-gemeinde"])
 
     def test_known_municipality_gets_research_status(self):
         r = self.issue(gemeinde="Bülach")

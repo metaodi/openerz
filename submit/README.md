@@ -11,7 +11,7 @@ Kleiner Dienst hinter dem Formular [«Gemeinde vorschlagen»](https://metaodi.ch
 | `POST /preview` | Region-Config (YAML, Feld `yaml`) validieren und Termine zurückgeben |
 | `POST /issue` | Vorschlag als GitHub-Issue erfassen (Formular) |
 
-Der Dienst **merged nie etwas**. Er legt nur Issues an (Label `neue Gemeinde`).
+Der Dienst **merged nie etwas**. Er legt nur Issues an (Label `neue-gemeinde`).
 Dateien lassen sich bewusst nicht hochladen: Ein PDF-Kalender muss auf der Webseite der Gemeinde verlinkt sein.
 Ist der Kalender nicht online, beschreibt man im Formular die Regeln (später im Config-Editor).
 
@@ -45,7 +45,7 @@ Tests: `uv run python -m unittest discover -s test/python`
 | `SUBMIT_DRY_RUN` | – | `1`: nichts schreiben, nur loggen (automatisch ohne Zugangsdaten) |
 | `SUBMIT_REPO` | `metaodi/openerz` | |
 | `SUBMIT_ALLOWED_ORIGINS` | `https://metaodi.ch` + localhost | kommagetrennt |
-| `SUBMIT_LABELS` | `neue Gemeinde` | kommagetrennt |
+| `SUBMIT_LABELS` | `neue-gemeinde` | kommagetrennt |
 | `SUBMIT_ISSUES_PER_HOUR` | `5` | pro IP |
 | `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | – | optionales Captcha (Secret) |
 
@@ -61,7 +61,7 @@ Tests: `uv run python -m unittest discover -s test/python`
 
    Danach einen **Private Key** erzeugen und die **App ID** notieren.
    Die App installieren (*Install App* → *Only select repositories* → `metaodi/openerz`).
-2. Das **Label** `neue Gemeinde` im Repository anlegen.
+2. Das **Label** `neue-gemeinde` muss im Repository existieren (ist bereits angelegt).
 3. **fly-App** anlegen und Secrets setzen:
 
    ```bash

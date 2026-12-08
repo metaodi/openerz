@@ -1,7 +1,7 @@
 name: Neue Gemeinde vorschlagen
 description: Deine Gemeinde fehlt in OpenERZ? Sag uns, wo ihre Abfuhrtermine publiziert sind.
 title: "Neue Gemeinde: "
-labels: ["neue Gemeinde"]
+labels: ["neue-gemeinde"]
 body:
   - type: markdown
     attributes:
