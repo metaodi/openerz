@@ -173,8 +173,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(150);
-            response.result.result.length.should.equal(150);
+            response.result._metadata.total_count.should.equal(161);
+            response.result.result.length.should.equal(161);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -183,6 +183,7 @@ describe('make sure the server is running (test.api)', function() {
                 'amlikon-bissegg',
                 'amriswil',
                 'arbon',
+                'baar',
                 'basadingen-schlattingen',
                 'basel',
                 'bassersdorf',
@@ -198,6 +199,7 @@ describe('make sure the server is running (test.api)', function() {
                 'buchrain',
                 'buerglen-tg',
                 'bussnang',
+                'cham',
                 'dachsen',
                 'dierikon',
                 'diessenhofen',
@@ -235,6 +237,7 @@ describe('make sure the server is running (test.api)', function() {
                 'homburg',
                 'horgen',
                 'horw',
+                'huenenberg',
                 'huettlingen',
                 'huettwilen',
                 'inwil',
@@ -256,9 +259,12 @@ describe('make sure the server is running (test.api)', function() {
                 'matzingen',
                 'meggen',
                 'meierskappel',
+                'menzingen',
                 'muellheim',
                 'muensterlingen',
+                'neuheim',
                 'neunforn',
+                'oberaegeri',
                 'oberembrach',
                 'oberengstringen',
                 'oberrieden',
@@ -270,6 +276,7 @@ describe('make sure the server is running (test.api)', function() {
                 'richterswil',
                 'riehen',
                 'rifferswil',
+                'risch',
                 'roggwil-tg',
                 'romanshorn',
                 'root',
@@ -290,6 +297,7 @@ describe('make sure the server is running (test.api)', function() {
                 'stallikon',
                 'steckborn',
                 'stein-am-rhein',
+                'steinhausen',
                 'stettfurt',
                 'stgallen',
                 'sulgen',
@@ -300,6 +308,7 @@ describe('make sure the server is running (test.api)', function() {
                 'udligenswil',
                 'uesslingen-buch',
                 'uetikon',
+                'unteraegeri',
                 'unterengstringen',
                 'urdorf',
                 'uster',
@@ -309,6 +318,7 @@ describe('make sure the server is running (test.api)', function() {
                 'waedenswil',
                 'waeldi',
                 'wagenhausen',
+                'walchwil',
                 'wald-zh',
                 'wallisellen',
                 'wangen-bruttisellen',
@@ -325,6 +335,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wollerau',
                 'zihlschlacht-sitterdorf',
                 'zollikon',
+                'zug',
                 'zurich'
             ]);
         });

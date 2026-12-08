@@ -1,0 +1,15 @@
+region: oberaegeri
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/oberaegeri.csv
+  areas: cache/oberaegeri_areas.csv
+
+collections:
+  bulky_goods: ~
+  chipping_service: ~
+  organic: ~
+  paper: ~
+  special: ~
+  waste: ~

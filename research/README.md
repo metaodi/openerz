@@ -96,6 +96,10 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
 - **REAL** (Recycling Entsorgung Abwasser Luzern, 22 Gemeinden): Der Abfallkalender auf `real-luzern.ch/abfall/abfallkalender/`
   liefert ein ICS pro Tour und Jahr (`?abfk_calendar_download=1&calendar[tourId]=…`). Grössere Gemeinden wählen die Tour
   über die Strasse (`?gemid=<id>&strid=<id>`), siehe `csv/real/real.py`. Die Sammelstellen stehen auf recycling-map.ch.
+- **ZEBA-Sammelkalender** (Kanton Zug, alle 11 Gemeinden): `www.zeba.sammelkalender.ch` (auf zebazug.ch als IFrame) hat eine
+  JSON-API: Gemeinden, Sammelgebiete, Adressen -> Sammelgebiet, Termine pro Sammelgebiet und Jahr. Adressen mit Unterflurcontainer
+  haben keine Kehricht-Strassensammlung (`ausnahmeMeldung_desktop.php` pro Adresse), siehe `csv/zeba/zeba.py`.
+  Die Plattform `sammelkalender.ch` gibt es evtl. auch für andere Verbände (Subdomain pro Kunde).
 - **KVA Thurgau** (Verband KVA Thurgau, `kvatg.ch`, TYPO3): publiziert unter `/fuer-private/entsorgungsplaene/`
   den Entsorgungsplan für 70 Verbandsgemeinden (66 im Thurgau, dazu Buch, Hemishofen, Ramsen und Stein am Rhein SH):
   `/fileadmin/user_upload/Entsorgung/Entsorgungsplane_<jahr>/<Gemeinde>_EP_<jahr>_KVA_Web.pdf`

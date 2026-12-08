@@ -21,6 +21,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `amlikon-bissegg`
     - `amriswil`
     - `arbon`
+    - `baar`
     - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
@@ -36,6 +37,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buchrain`
     - `buerglen-tg`
     - `bussnang`
+    - `cham`
     - `dachsen`
     - `dierikon`
     - `diessenhofen`
@@ -73,6 +75,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `homburg`
     - `horgen`
     - `horw`
+    - `huenenberg`
     - `huettlingen`
     - `huettwilen`
     - `inwil`
@@ -94,9 +97,12 @@ The calendar must be available as CSV with the following structure to ensure the
     - `matzingen`
     - `meggen`
     - `meierskappel`
+    - `menzingen`
     - `muellheim`
     - `muensterlingen`
+    - `neuheim`
     - `neunforn`
+    - `oberaegeri`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
@@ -108,6 +114,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `richterswil`
     - `riehen`
     - `rifferswil`
+    - `risch`
     - `roggwil-tg`
     - `romanshorn`
     - `root`
@@ -128,6 +135,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `stallikon`
     - `steckborn`
     - `stein-am-rhein`
+    - `steinhausen`
     - `stettfurt`
     - `stgallen`
     - `sulgen`
@@ -138,6 +146,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `udligenswil`
     - `uesslingen-buch`
     - `uetikon`
+    - `unteraegeri`
     - `unterengstringen`
     - `urdorf`
     - `uster`
@@ -147,6 +156,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `waedenswil`
     - `waeldi`
     - `wagenhausen`
+    - `walchwil`
     - `wald-zh`
     - `wallisellen`
     - `wangen-bruttisellen`
@@ -163,6 +173,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wollerau`
     - `zihlschlacht-sitterdorf`
     - `zollikon`
+    - `zug`
     - `zurich`
 2. `zip`, sometimes a zip code is given
     - `8038`
@@ -195,12 +206,14 @@ The collection stations must be available as CSV with the following structure:
 1. `region`
     - `adligenswil`
     - `adliswil`
+    - `baar`
     - `basel`
     - `bassersdorf`
     - `bettingen`
     - `birmensdorf`
     - `buch-am-irchel`
     - `buchrain`
+    - `cham`
     - `dachsen`
     - `dierikon`
     - `dietwil`
@@ -220,6 +233,7 @@ The collection stations must be available as CSV with the following structure:
     - `hombrechtikon`
     - `horgen`
     - `horw`
+    - `huenenberg`
     - `inwil`
     - `kilchberg`
     - `kriens`
@@ -229,6 +243,9 @@ The collection stations must be available as CSV with the following structure:
     - `malters`
     - `meggen`
     - `meierskappel`
+    - `menzingen`
+    - `neuheim`
+    - `oberaegeri`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
@@ -237,6 +254,7 @@ The collection stations must be available as CSV with the following structure:
     - `richterswil`
     - `riehen`
     - `rifferswil`
+    - `risch`
     - `root`
     - `rothenburg`
     - `rueschlikon`
@@ -248,17 +266,20 @@ The collection stations must be available as CSV with the following structure:
     - `seon`
     - `staefa`
     - `stallikon`
+    - `steinhausen`
     - `stgallen`
     - `sursee`
     - `thalwil`
     - `udligenswil`
     - `uetikon`
+    - `unteraegeri`
     - `unterengstringen`
     - `urdorf`
     - `uster`
     - `vitznau`
     - `volketswil`
     - `waedenswil`
+    - `walchwil`
     - `wald-zh`
     - `wallisellen`
     - `wangen-bruttisellen`
@@ -271,6 +292,7 @@ The collection stations must be available as CSV with the following structure:
     - `winterthur`
     - `wollerau`
     - `zollikon`
+    - `zug`
     - `zurich`
 2. `zip`, zip code where the station is located
     - `8815`
@@ -662,3 +684,21 @@ To keep the cache small, these regions cache the calendar per tour (`cache: cale
 
 The stations are taken from [recycling-map.ch](https://recycling-map.ch/), which REAL refers to for its collection points, with the script `real_stationen.py` (run manually).
 According to the [Merkblatt Ökihöfe](https://real-luzern.ch/wp-content/uploads/2025/06/Merkblatt_Oekihoefe_REAL_2025.pdf) all Ökihöfe and the Recyclingcenter Ibach take oil, glass, metal and textiles.
+
+### ZEBA (Kanton Zug)
+
+The 11 municipalities of the canton of Zug publish their collection dates in the [Sammelkalender of ZEBA](https://www.zebazug.ch/entsorgen/daten/sammelkalender)
+(Zweckverband der Zuger Einwohnergemeinden für die Bewirtschaftung von Abfällen), the app [zeba.sammelkalender.ch](https://www.zeba.sammelkalender.ch/) with a JSON API.
+The script [`zeba.py`](https://github.com/metaodi/openerz/blob/main/csv/zeba/zeba.py) writes 11 regions:
+Baar, Cham, Hünenberg, Menzingen, Neuheim, Oberägeri, Risch, Steinhausen, Unterägeri, Walchwil and Zug.
+
+Each address belongs to a collection area (Sammelgebiet, `kunden_WANN_auswahl_form.php?optGem=<id>&fuerStr=1`), the dates of an area
+are read per year from `kunden_sammlung_ausw_cont.php?nGem=<id>&nSage=<area>&jahr1=<year>`.
+Addresses with an underground container (Unterflurcontainer, `ausnahmeMeldung_desktop.php?nSage=<area>&nStr=<address>`) have no street collection of waste.
+The tour is therefore the Sammelgebiet with or without waste (`<id>` and `<id>-ufc`) and the `area` is the street,
+split by house numbers where the addresses of a street belong to different tours (e.g. `Altgasse 30-42a gerade`).
+As for REAL, the calendar is cached per tour (`cache: calendar`) and the mapping street -> tour separately (`cache: areas`).
+Ökimobil (mobile collection of special waste) is mapped to `special`, Häckseldienst to `chipping_service`, Sperrgut to `bulky_goods`.
+
+The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `zeba_stationen.py` (run manually).
+The list is incomplete: ZEBA shows all Quartiersammelstellen only in the map of [geodatenonline](https://go.geodatenonline.ch/zeba/).

@@ -1,0 +1,12 @@
+region: huenenberg
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/huenenberg.csv
+  areas: cache/huenenberg_areas.csv
+
+collections:
+  chipping_service: ~
+  organic: ~
+  waste: ~
