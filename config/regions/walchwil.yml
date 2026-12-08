@@ -1,0 +1,17 @@
+region: walchwil
+name: Walchwil
+canton: ZG
+bfs: 1710
+area_label: nach Strasse
+area_type: street
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/walchwil.csv
+  areas: cache/walchwil_areas.csv
+
+collections:
+  organic: ~
+  paper: ~
+  waste: ~

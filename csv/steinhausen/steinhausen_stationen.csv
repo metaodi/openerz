@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"steinhausen",6312,"bei Einkaufszentrum Zugerland Hinterbergstrasse 40",False,True,True,True,"Hinterbergstrasse 40, 6312 Steinhausen"
+"steinhausen",6312,"Feldheim Schulhausstrasse",False,True,False,False,"Schulhausstrasse, 6312 Steinhausen"
+"steinhausen",6312,"Parkplatz Friedhof Erli Grabenackerstrasse",False,True,False,False,"Grabenackerstrasse, 6312 Steinhausen"
+"steinhausen",6312,"Ökihof Sennweidstrasse 2",True,True,True,True,"Sennweidstrasse 2, 6312 Steinhausen"

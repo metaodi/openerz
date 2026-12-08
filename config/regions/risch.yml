@@ -1,0 +1,19 @@
+region: risch
+name: Risch
+canton: ZG
+bfs: 1707
+area_label: nach Strasse
+area_type: street
+places: [Rotkreuz, Buonas, Holzhäusern]
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/risch.csv
+  areas: cache/risch_areas.csv
+
+collections:
+  chipping_service: ~
+  organic: ~
+  paper: ~
+  waste: ~

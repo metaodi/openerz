@@ -1,0 +1,20 @@
+region: unteraegeri
+name: Unterägeri
+canton: ZG
+bfs: 1709
+area_label: nach Strasse
+area_type: street
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/unteraegeri.csv
+  areas: cache/unteraegeri_areas.csv
+
+collections:
+  bulky_goods: ~
+  chipping_service: ~
+  organic: ~
+  paper: ~
+  special: ~
+  waste: ~

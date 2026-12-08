@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"baar",6319,"Dienstgebäude Winzrüti",False,True,True,True,"Winzrüti, 6319 Allenwinden"
+"baar",6340,"GGZ Recycling Service Baar Altgasse 46b",False,False,False,True,"Altgasse 46b, 6340 Baar"
+"baar",6340,"Sammelstelle Inwil",False,True,False,True,"Inwil, 6340 Baar"
+"baar",6340,"Sammelstelle Oberdorf Oberdorfstrasse",False,True,True,False,"Oberdorfstrasse, 6340 Baar"
+"baar",6340,"Sammelstelle Schutzengel Schutzengelstrasse",False,True,False,False,"Schutzengelstrasse, 6340 Baar"
+"baar",6340,"Sammelstelle Sternmatt Sternmattstrasse",False,True,False,True,"Sternmattstrasse, 6340 Baar"
+"baar",6340,"Ökihof Altgasse (Twerenbold) Altgasse 40",True,True,True,True,"Altgasse 40, 6340 Baar"
