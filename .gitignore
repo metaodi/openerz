@@ -76,6 +76,15 @@ csv/**/*.ics
 !csv/wiesendangen/wiesendangen_stationen.csv
 !csv/wil-zh/wil-zh_stationen.csv
 !csv/winterthur/winterthur_stationen.csv
+!csv/feuerthalen/feuerthalen_stationen.csv
+!csv/dachsen/dachsen_stationen.csv
+!csv/buch-am-irchel/buch-am-irchel_stationen.csv
+!csv/henggart/henggart_stationen.csv
+!csv/stallikon/stallikon_stationen.csv
+!csv/wettswil/wettswil_stationen.csv
+!csv/rifferswil/rifferswil_stationen.csv
+!csv/wald-zh/wald-zh_stationen.csv
+!csv/hinwil/hinwil_stationen.csv
 !csv/wollerau/wollerau_stationen.csv
 
 # Quarto website (docs/)

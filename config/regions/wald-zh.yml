@@ -1,0 +1,58 @@
+region: wald-zh
+zip: 8636
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/wald-zh.csv
+
+# Wald ZH (Bezirk Hinwil, mit Laupen und Gibswil). Kehricht, Sperrgut und Grüngut nach Kreis I und II
+# (Einteilung nach Strassen auf https://www.wald-zh.ch/abfalldaten und im Recyclingkalender).
+# Papier, Karton, Christbäume, Häckseldienst und Sonderabfall kommen aus der Tabelle
+# https://www.wald-zh.ch/abfalldaten (wald-zh.py), sie gelten für beide Kreise.
+# Quelle für die Regeln: Recyclingkalender 2027 (https://www.wald-zh.ch/_doc/7367023).
+collections:
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  special: ~
+
+  # Kehricht und Sperrgut: Kreis I jeden Montag, Kreis II jeden Donnerstag.
+  # Ausnahmen: Kreis I Dienstag 30.3. (Ostermontag) und 18.5. (Pfingstmontag), Kreis II Freitag 7.5. (Auffahrt).
+  waste:
+    - area: "1"
+      schedule: &kreis1
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude: &kreis1_exclude
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: "2"
+      schedule: &kreis2
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+      exclude: &kreis2_exclude
+        - 2027-05-06 # Auffahrt
+
+  bulky_goods:
+    - area: "1"
+      schedule: *kreis1
+      exclude: *kreis1_exclude
+    - area: "2"
+      schedule: *kreis2
+      exclude: *kreis2_exclude
+
+  # Grüngutabfuhr am Freitag im 2-Wochen-Rhythmus (kostenpflichtig, Kreis II mit Anmeldung).
+  # Kreis I: Karfreitag (26.3.) wird am Mittwoch 24.3. abgeholt.
+  # Die Christbaumabfuhr (8.1., beide Kreise) kommt aus der Tabelle.
+  organic:
+    - area: "1"
+      schedule:
+        - 2027-02-26
+        - 2027-03-12
+        - 2027-03-24 # Ersatzdatum für Karfreitag
+        - every other Friday from 2027-04-09 until 2027-12-03
+    - area: "2"
+      schedule:
+        - every other Friday from 2027-03-05 until 2027-12-10

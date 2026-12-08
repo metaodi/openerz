@@ -1,0 +1,72 @@
+region: hinwil
+zip: 8340
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/hinwil.csv
+
+# Hinwil (Bezirk Hinwil, mit Wernetshausen, Girenbad, Ringwil, Hadlikon, Bossikon und Erlosen).
+# Grüngut, Karton, Papier und Christbaumsammlung kommen aus der Tabelle https://www.hinwil.ch/abfalldaten (hinwil.py).
+# Kehricht, Sperrgut und Häckseldienst gemäss Abfallplan 2027 (https://www.hinwil.ch/_doc/7389289).
+#
+# Gebiete wie im Abfallplan (jede Abfallart ist etwas anders eingeteilt):
+# - dorf: Hinwil Dorf (bis und mit In der Mühle) inkl. Gewerbe Heuweidli, Kemptnerstrasse, Fabrikstrasse
+# - berg: Ringwilerstrasse, Alpenblick, Laufenrain, Langenrain, Ringwil, Girenbad, Unterbach, Wernetshausen
+#   (Kehricht am Mittwochnachmittag gilt für Wernetshausen, Bernegg, Girenbad, Ringwil, Unterbach und die Höfe;
+#   Ringwilerstrasse, Alpenblick, Laufenrain und Langenrain haben Kehricht wie das Dorf)
+# - aussenrum: Hadlikon, Oberhof, Betzholz, Rotenstein, Bossikon, Erlosen (Kehricht wie das Dorf, Grüngut:
+#   Erlosen und Bossikon wie das Dorf, Hadlikon und Betzholz wie Berg)
+# - industrie: Zürichstrasse, Unterfeld, Wässeristrasse, Studbach, Wildbach (Grüngut wie Berg)
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+
+  # Kehricht und Sperrgut, keine Ersatzdaten für die Ausfalltage
+  waste:
+    - area: dorf
+      schedule: &dorf
+        - weekly every Monday
+        - weekly every Thursday
+      exclude: &dorf_exclude
+        - 2027-03-29 # Ostermontag
+        - 2027-05-06 # Auffahrt
+        - 2027-05-17 # Pfingstmontag
+    - area: aussenrum
+      schedule: *dorf
+      exclude: *dorf_exclude
+    - area: berg
+      schedule: &berg
+        - weekly every Wednesday
+      description: &berg_description "Mittwochnachmittag"
+    - area: industrie
+      schedule: &industrie
+        - weekly every Tuesday
+        - weekly every Friday
+      exclude: &industrie_exclude
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  bulky_goods:
+    - area: dorf
+      schedule: *dorf
+      exclude: *dorf_exclude
+    - area: aussenrum
+      schedule: *dorf
+      exclude: *dorf_exclude
+    - area: berg
+      schedule: *berg
+      description: *berg_description
+    - area: industrie
+      schedule: *industrie
+      exclude: *industrie_exclude
+
+  # Häckseltouren (auf Anfrage, kostenpflichtig, Anmeldung über haeckseldienst.ch)
+  chipping_service:
+    - schedule:
+        - 2027-03-18
+        - 2027-05-13
+        - 2027-10-07
+        - 2027-11-18
+      description: "auf Anfrage, Anmeldung über www.haeckseldienst.ch"

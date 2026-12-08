@@ -173,8 +173,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(74);
-            response.result.result.length.should.equal(74);
+            response.result._metadata.total_count.should.equal(76);
+            response.result.result.length.should.equal(76);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -199,6 +199,7 @@ describe('make sure the server is running (test.api)', function() {
                 'gossau-zh',
                 'greppen',
                 'henggart',
+                'hinwil',
                 'hochfelden',
                 'hombrechtikon',
                 'horgen',
@@ -240,6 +241,7 @@ describe('make sure the server is running (test.api)', function() {
                 'vitznau',
                 'volketswil',
                 'waedenswil',
+                'wald-zh',
                 'wallisellen',
                 'wangen-bruttisellen',
                 'weggis',
