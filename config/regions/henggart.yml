@@ -1,0 +1,30 @@
+region: henggart
+zip: 8444
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/henggart.csv
+
+# Henggart (Bezirk Andelfingen), Kehricht über die Kehrichtorganisation Wyland (KEWY).
+# Grüngut, Papier und Karton, Häckselgut und Sonderabfall kommen aus der Tabelle
+# https://www.henggart.ch/abfalldaten (henggart.py). Grüngut wird am Dienstag alle zwei Wochen abgeholt
+# (2027 ohne Abfuhr am 9.2., gemäss Tabelle).
+# Kehricht und Sperrgut werden jeden Mittwoch abgeholt (https://www.henggart.ch/_rte/regelmaessigeranlass/468),
+# Verschiebedaten gemäss Abfallmerkblatt 2026 keine (https://www.henggart.ch/_doc/1040792);
+# auch die KEWY verschiebt 2027 keine Abfuhr am Mittwoch (https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf).
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
