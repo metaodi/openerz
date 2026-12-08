@@ -701,10 +701,17 @@
             .sort();
         $('print').hidden = !years.length;
         var hint = $('pdf-hint');
-        if (allAreas() || state.area.length > PDF_MAX_AREAS) {
-            // the PDF has room for at most two areas and does not mark the area of a collection
+        // the PDF has room for at most two areas and does not mark the area of a collection
+        if (allAreas()) {
             $('pdf-links').innerHTML = '<small class="muted">Für das PDF wähle oben ' +
                 (zipAreas() ? 'eine oder zwei Postleitzahlen' : 'ein oder zwei Gebiete') + '.</small>';
+            hint.hidden = true;
+            return;
+        }
+        if (state.area.length > PDF_MAX_AREAS) {
+            $('pdf-links').innerHTML = '<small class="muted">Im PDF können lediglich ' + PDF_MAX_AREAS + ' ' +
+                (zipAreas() ? 'Postleitzahlen' : 'Gebiete') + ' angezeigt werden, du hast ' + state.area.length +
+                ' gewählt. Wähle oben höchstens ' + PDF_MAX_AREAS + ' aus, um das PDF herunterzuladen.</small>';
             hint.hidden = true;
             return;
         }
