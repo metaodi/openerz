@@ -23,8 +23,11 @@ csv/**/*.ics
 !csv/horgen/horgen_stationen.csv
 !csv/kilchberg/kilchberg_stationen.csv
 !csv/langnau/langnau_stationen.csv
+!csv/lufingen/lufingen_stationen.csv
+!csv/oberembrach/oberembrach_stationen.csv
 !csv/oberengstringen/oberengstringen_stationen.csv
 !csv/oberrieden/oberrieden_stationen.csv
+!csv/opfikon/opfikon_stationen.csv
 !csv/pfaeffikon/pfaeffikon_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
 !csv/riehen/riehen_stationen.csv
