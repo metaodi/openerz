@@ -173,8 +173,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(148);
-            response.result.result.length.should.equal(148);
+            response.result._metadata.total_count.should.equal(150);
+            response.result.result.length.should.equal(150);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -277,6 +277,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rueschlikon',
                 'salenstein',
                 'salmsach',
+                'schaffhausen',
                 'schlatt-tg',
                 'schlieren',
                 'schoefflisdorf',
@@ -292,6 +293,7 @@ describe('make sure the server is running (test.api)', function() {
                 'stettfurt',
                 'stgallen',
                 'sulgen',
+                'sursee',
                 'taegerwilen',
                 'thalwil',
                 'thundorf',

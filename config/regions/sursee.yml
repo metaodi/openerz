@@ -1,0 +1,56 @@
+region: sursee
+zip: 6210
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/sursee.csv
+
+# Grüngut, Christbäume, Häckseldienst, Papier und Karton sowie Kehricht ab 2027 kommen aus der Tabelle
+# https://www.sursee.ch/abfallsammlung (sursee.py).
+# Ab 2027 wird der Kehricht in der Stadt jeden Donnerstag abgeholt, in der Aussentour alle zwei Wochen
+# (Zeilen "Kehrichtabfuhr" und "Kehrichtabfuhr + Aussentour"). Die Strassen der Aussentour sind nicht publiziert.
+# Die Gebiete Stadt und Aussentour sind vorläufig: prüfen, sobald der Entsorgungskalender 2027 publiziert ist.
+# Im Dezember 2026 fehlt der Kehricht in der Tabelle. Gemäss Entsorgungskalender 2026
+# (https://www.sursee.ch/publikationen/594803) wird er 2026 überall jeden Donnerstag abgeholt
+# (bei Feiertagen am Freitag), Kleines Sperrgut zusammen mit dem Kehricht.
+# Kehricht und Sperrgut kommen deshalb aus Regel und Tabelle (source_types in sursee.py):
+# Die Regel darf nur Daten im Dezember 2026 enthalten.
+collections:
+  organic: ~
+  chipping_service: ~
+  paper: ~
+  cardboard: ~
+
+  waste:
+    - area: Stadt
+      schedule:
+        - 2026-12-03
+        - 2026-12-10
+        - 2026-12-17
+        - 2026-12-24
+        - 2026-12-31
+    - area: Aussentour
+      schedule:
+        - 2026-12-03
+        - 2026-12-10
+        - 2026-12-17
+        - 2026-12-24
+        - 2026-12-31
+
+  bulky_goods:
+    - area: Stadt
+      schedule:
+        - 2026-12-03
+        - 2026-12-10
+        - 2026-12-17
+        - 2026-12-24
+        - 2026-12-31
+    - area: Aussentour
+      schedule:
+        - 2026-12-03
+        - 2026-12-10
+        - 2026-12-17
+        - 2026-12-24
+        - 2026-12-31

@@ -115,6 +115,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rueschlikon`
     - `salenstein`
     - `salmsach`
+    - `schaffhausen`
     - `schlatt-tg`
     - `schlieren`
     - `schoefflisdorf`
@@ -130,6 +131,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `stettfurt`
     - `stgallen`
     - `sulgen`
+    - `sursee`
     - `taegerwilen`
     - `thalwil`
     - `thundorf`
@@ -238,6 +240,7 @@ The collection stations must be available as CSV with the following structure:
     - `root`
     - `rothenburg`
     - `rueschlikon`
+    - `schaffhausen`
     - `schlieren`
     - `schoefflisdorf`
     - `schwarzenberg`
@@ -246,6 +249,7 @@ The collection stations must be available as CSV with the following structure:
     - `staefa`
     - `stallikon`
     - `stgallen`
+    - `sursee`
     - `thalwil`
     - `udligenswil`
     - `uetikon`
@@ -450,6 +454,15 @@ Wallisellen lists all collections in a [table on the municipality website](https
 The table only contains collections from today on, older entries are kept from the cache.
 Bulky goods are collected together with the waste.
 
+### Sursee
+
+Sursee (canton of Lucerne, member of GALL) lists all collections in a [table on the municipality website](https://www.sursee.ch/abfallsammlung) (i-web, parsed with `openerzpy.parse_iweb`; the page is `/abfallsammlung`, not `/abfalldaten`).
+The table only contains collections from today on, older entries are kept from the cache.
+From 2027, the waste collection alternates between "Kehrichtabfuhr" and "Kehrichtabfuhr + Aussentour": the area `stadt` is served every Thursday, the area `aussentour` every other Thursday.
+The streets of the Aussentour are not published, the areas have to be checked once the Entsorgungskalender 2027 is published.
+In December 2026 the waste collection is missing in the table, it is generated from a rule in [`sursee.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/sursee.yml) based on the [Entsorgungskalender 2026](https://www.sursee.ch/publikationen/594803) (every Thursday).
+Bulky goods are collected together with the waste, paper and cardboard together.
+
 ### Hochfelden
 
 Hochfelden publishes [ICS files per year](https://hochfelden.ch/verwaltung/dienstleistungen/dienstleistungen-details/abfallkalender) (one for all collections and one per waste type).
@@ -591,6 +604,21 @@ Hinwil lists the collections of organic waste and cardboard (per Kreis), paper a
 The table only contains collections from today on, older entries are kept from the cache.
 The script to generate the CSV is `hinwil.py`. Waste, bulky goods and the chipping service are generated from rules in the config file [`hinwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hinwil.yml), based on the [Abfallplan 2027](https://www.hinwil.ch/_doc/7389289).
 Each waste type uses its own division of the municipality; the areas `dorf`, `berg`, `aussenrum` and `industrie` follow the cardboard Kreise, organic waste is only split into Dorf and Berg (incl. Industrie).
+
+### Schaffhausen
+
+The city of Schaffhausen publishes its Abfallkalender in the [anthrazit app](https://m.stadt-schaffhausen.ch/index.php?apid=917954978) (like Winterthur and Schlieren).
+Each waste type has its own tours: Hauskehricht and Grünabfall (Tour 1 to 12), Papier (Tour 1 to 5), Karton and Altmetall (one tour per weekday).
+The page of a tour lists its dates and its streets (some streets are split by house numbers, e.g. `Alpenstrasse 1-115`), so the street is the `area`.
+The script [`schaffhausen.py`](https://github.com/metaodi/openerz/blob/main/csv/schaffhausen/schaffhausen.py) reads the dates and streets from the HTML page of each tour:
+the iCalendar of a tour (`/appl/ical.php?apid=<tour>`) also contains cancelled dates (e.g. Easter Monday), only the page marks them as exceptions.
+As in the REAL regions the calendar is cached per tour (`area` = tour id, e.g. `waste-6` or `metal-mo`) and the mapping street -> tours separately (`cache/schaffhausen_areas.csv`),
+each street belongs to one tour per waste type. The pages only list future dates, older dates are kept from the cache.
+The Giftsammlung (`special`) is valid for the whole city.
+The Kartonsammlung Altstadt (every Thursday at the collection points of the Altstadt, on holidays the day before) has no dates in the app:
+the script generates them as tour `cardboard-altstadt` for the streets of Hauskehricht Tour 6 (Altstadt), the holidays are taken from the exceptions of the other tours.
+
+The stations are the [Sammelstellen](https://m.stadt-schaffhausen.ch/index.php?apid=1493269045&apparentid=917954978) of the app (oil, glass and cans/alu per collection point, maintained manually in `schaffhausen_stationen.csv`).
 
 ### Zollikon
 

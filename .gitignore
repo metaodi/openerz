@@ -53,6 +53,7 @@ csv/**/*.ics
 !csv/root/root_stationen.csv
 !csv/rothenburg/rothenburg_stationen.csv
 !csv/rueschlikon/rueschlikon_stationen.csv
+!csv/schaffhausen/schaffhausen_stationen.csv
 !csv/schlieren/schlieren_stationen.csv
 !csv/schoefflisdorf/schoefflisdorf_stationen.csv
 !csv/schwarzenberg/schwarzenberg_stationen.csv
@@ -88,6 +89,7 @@ csv/**/*.ics
 !csv/wollerau/wollerau_stationen.csv
 !csv/zollikon/zollikon_stationen.csv
 !csv/wettingen/wettingen_stationen.csv
+!csv/sursee/sursee_stationen.csv
 
 # Quarto website (docs/)
 docs/_site/

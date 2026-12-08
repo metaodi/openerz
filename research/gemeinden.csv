@@ -25,6 +25,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 1067,Udligenswil,LU,Luzern-Land,2475,6044,udligenswil,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 1068,Vitznau,LU,Luzern-Land,1476,6354 6356,vitznau,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 1069,Weggis,LU,Luzern-Land,4707,6353 6354 6356,weggis,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
+1103,Sursee,LU,Sursee,11029,6210,sursee,integriert,https://www.sursee.ch/abfallsammlung,html+pdf,i-web,GALL,"Tabelle /abfallsammlung (nicht /abfalldaten), Kehricht ab 2027 Stadt jede Woche, Aussentour alle 2 Wochen (Strassen unbekannt, mit Kalender 2027 prüfen); Kehricht Dez. 2026 als Regel gemäss Entsorgungskalender 2026 (PDF auf heyzine)"
 3203,St. Gallen,SG,St. Gallen,78863,9000 9008 9010 9011 9012 9014 9015 9016 9030 9037 9042 9300,stgallen,integriert,,,,,
 2901,Gächlingen,SH,Oberklettgau,1029,8214 8225 8226,,offen,,,,,
 2903,Löhningen,SH,Oberklettgau,1642,8223 8224,,offen,,,,,
@@ -40,7 +41,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 2936,Merishausen,SH,Schaffhausen,905,8232,,offen,,,,,
 2937,Neuhausen am Rheinfall,SH,Schaffhausen,11834,8200 8212,,offen,,,,,
 2938,Rüdlingen,SH,Schaffhausen,815,8455,,offen,,,,,
-2939,Schaffhausen,SH,Schaffhausen,38964,8200 8203 8207 8208 8212 8222 8231,,offen,,,,,
+2939,Schaffhausen,SH,Schaffhausen,38964,8200 8203 8207 8208 8212 8222 8231,schaffhausen,integriert,,,,,
 2951,Beggingen,SH,Schleitheim,485,8226 8228,,offen,,,,,
 2952,Schleitheim,SH,Schleitheim,1845,8226,,offen,,,,,
 2953,Siblingen,SH,Schleitheim,888,8225,,offen,,,,,
