@@ -15,6 +15,7 @@
 
     // Display names and area hints of the regions (key = value of the `region` parameter).
     // Regions returned by the API but missing here are still shown with a generated name.
+    // `places`: villages of the municipality that the search should find as well (e.g. «Pfäffikon SZ»).
     var REGIONS = {
         'adliswil': { name: 'Adliswil' },
         'basel': { name: 'Basel', areas: 'Zone A–H' },
@@ -23,6 +24,10 @@
         'birmensdorf': { name: 'Birmensdorf' },
         'duebendorf': { name: 'Dübendorf', areas: 'Kehrichtkreise 1–4' },
         'embrach': { name: 'Embrach', areas: 'Ost und West' },
+        'freienbach': {
+            name: 'Freienbach', areas: 'Pfäffikon / Hurden und Wilen / Bäch / Freienbach',
+            places: ['Pfäffikon SZ', 'Hurden', 'Bäch', 'Wilen bei Wollerau']
+        },
         'galgenen': { name: 'Galgenen', areas: 'Galgenen, Hinterberg und Vorderberg' },
         'glattfelden': { name: 'Glattfelden' },
         'gossau-zh': { name: 'Gossau ZH', areas: 'Dorf und Aussenwachten' },
@@ -55,6 +60,7 @@
         'wiesendangen': { name: 'Wiesendangen', areas: 'Dorf und Aussenwachten' },
         'wil-zh': { name: 'Wil ZH' },
         'winterthur': { name: 'Winterthur', areas: 'A + B (Altstadt) und Tour 1–9' },
+        'wollerau': { name: 'Wollerau' },
         'zurich': { name: 'Zürich', areas: 'nach Postleitzahl', zipAreas: true }
     };
 
@@ -843,6 +849,7 @@
             var m = municipalityOf(r);
             var score = query ? matchScore(query, regionName(r), m && m[3]) : 0;
             if (score < 0 && m && query) { score = matchScore(query, m[0], m[3]); }
+            if (score < 0 && query) { score = placeScore(query, r); }
             if (score < 0) { return; }
             seen[r] = true;
             // municipalities with data always come first
@@ -861,6 +868,15 @@
             items = items.concat(others.slice(0, 8));
         }
         return items.sort(byScore);
+    }
+
+    // best score of the villages (`places`) of a region, -1 if none matches
+    function placeScore(query, region) {
+        var places = (REGIONS[region] && REGIONS[region].places) || [];
+        return places.reduce(function (best, place) {
+            var score = matchScore(query, place);
+            return score >= 0 && (best < 0 || score < best) ? score : best;
+        }, -1);
     }
 
     function byScore(a, b) {
