@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"neuheim",6345,"Poststrasse",False,True,False,False,"Poststrasse, 6345 Neuheim"
+"neuheim",6345,"Ökihof Neuhofstrasse 78",True,True,True,True,"Neuhofstrasse 78, 6345 Neuheim"

@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of the 11 municipalities of the canton of Zug based on the JSON API of the ZEBA Sammelkalender: `baar`, `cham`, `huenenberg`, `menzingen`, `neuheim`, `oberaegeri`, `risch`, `steinhausen`, `unteraegeri`, `walchwil` and `zug`. The area is the street (split by house numbers where needed), addresses with an underground container (Unterflurcontainer) have no waste collection. Collection stations from recycling-map.ch
 - New region `staefa` (Stäfa) based on the ICS file published by the municipality
 - New region `uetikon` (Uetikon am See) based on the collection table on the municipality website and rules for the weekly collections
 - New region `wallisellen` (Wallisellen) based on the collection table on the municipality website (areas `Blau` and `Gelb`)

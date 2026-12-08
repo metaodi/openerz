@@ -93,3 +93,14 @@ csv/**/*.ics
 docs/_site/
 docs/.quarto/
 docs/**/*.quarto_ipynb
+!csv/baar/baar_stationen.csv
+!csv/cham/cham_stationen.csv
+!csv/huenenberg/huenenberg_stationen.csv
+!csv/menzingen/menzingen_stationen.csv
+!csv/neuheim/neuheim_stationen.csv
+!csv/oberaegeri/oberaegeri_stationen.csv
+!csv/risch/risch_stationen.csv
+!csv/steinhausen/steinhausen_stationen.csv
+!csv/unteraegeri/unteraegeri_stationen.csv
+!csv/walchwil/walchwil_stationen.csv
+!csv/zug/zug_stationen.csv

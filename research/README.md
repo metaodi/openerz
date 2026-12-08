@@ -96,6 +96,10 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
 - **REAL** (Recycling Entsorgung Abwasser Luzern, 22 Gemeinden): Der Abfallkalender auf `real-luzern.ch/abfall/abfallkalender/`
   liefert ein ICS pro Tour und Jahr (`?abfk_calendar_download=1&calendar[tourId]=…`). Grössere Gemeinden wählen die Tour
   über die Strasse (`?gemid=<id>&strid=<id>`), siehe `csv/real/real.py`. Die Sammelstellen stehen auf recycling-map.ch.
+- **ZEBA-Sammelkalender** (Kanton Zug, alle 11 Gemeinden): `www.zeba.sammelkalender.ch` (auf zebazug.ch als IFrame) hat eine
+  JSON-API: Gemeinden, Sammelgebiete, Adressen -> Sammelgebiet, Termine pro Sammelgebiet und Jahr. Adressen mit Unterflurcontainer
+  haben keine Kehricht-Strassensammlung (`ausnahmeMeldung_desktop.php` pro Adresse), siehe `csv/zeba/zeba.py`.
+  Die Plattform `sammelkalender.ch` gibt es evtl. auch für andere Verbände (Subdomain pro Kunde).
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
 - **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
   und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`

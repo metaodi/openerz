@@ -173,17 +173,19 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(78);
-            response.result.result.length.should.equal(78);
+            response.result._metadata.total_count.should.equal(89);
+            response.result.result.length.should.equal(89);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
+                'baar',
                 'basel',
                 'bassersdorf',
                 'bettingen',
                 'birmensdorf',
                 'buch-am-irchel',
                 'buchrain',
+                'cham',
                 'dachsen',
                 'dierikon',
                 'dietwil',
@@ -204,6 +206,7 @@ describe('make sure the server is running (test.api)', function() {
                 'hombrechtikon',
                 'horgen',
                 'horw',
+                'huenenberg',
                 'inwil',
                 'kilchberg',
                 'kriens',
@@ -213,6 +216,9 @@ describe('make sure the server is running (test.api)', function() {
                 'malters',
                 'meggen',
                 'meierskappel',
+                'menzingen',
+                'neuheim',
+                'oberaegeri',
                 'oberembrach',
                 'oberengstringen',
                 'oberrieden',
@@ -221,6 +227,7 @@ describe('make sure the server is running (test.api)', function() {
                 'richterswil',
                 'riehen',
                 'rifferswil',
+                'risch',
                 'root',
                 'rothenburg',
                 'rueschlikon',
@@ -231,16 +238,19 @@ describe('make sure the server is running (test.api)', function() {
                 'seon',
                 'staefa',
                 'stallikon',
+                'steinhausen',
                 'stgallen',
                 'thalwil',
                 'udligenswil',
                 'uetikon',
+                'unteraegeri',
                 'unterengstringen',
                 'urdorf',
                 'uster',
                 'vitznau',
                 'volketswil',
                 'waedenswil',
+                'walchwil',
                 'wald-zh',
                 'wallisellen',
                 'wangen-bruttisellen',
@@ -253,6 +263,7 @@ describe('make sure the server is running (test.api)', function() {
                 'winterthur',
                 'wollerau',
                 'zollikon',
+                'zug',
                 'zurich'
             ]);
         });
