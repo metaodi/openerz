@@ -52,7 +52,7 @@ class WriteAreasTest(unittest.TestCase):
         fd, path = tempfile.mkstemp(suffix=".csv")
         os.close(fd)
         try:
-            cache.write_areas(path, [mapping("Weg", "2"), mapping("allee", "1"), mapping("Weg", "3")])
+            cache.write_areas(path, [mapping("Weg", "2"), mapping("allee", "1"), mapping("Weg", "2")])
             with open(path, encoding="utf-8") as f:
                 lines = f.read().splitlines()
             self.assertEqual(lines, [
@@ -63,6 +63,37 @@ class WriteAreasTest(unittest.TestCase):
             self.assertEqual(cache.load_rows(path)[1], mapping("Weg", "2"))
         finally:
             os.remove(path)
+
+
+class MultipleToursTest(unittest.TestCase):
+    """An area can belong to several tours, e.g. one per waste type (Schaffhausen)."""
+
+    def test_expand_area_with_several_tours(self):
+        tours = [row("waste-1", "2026-01-05"), row("paper-2", "2026-01-06", waste_type="paper")]
+        areas = [mapping("Weg", "waste-1"), mapping("Weg", "paper-2"), mapping("Gasse", "waste-1")]
+        result = cache.expand_areas(tours, areas)
+        self.assertEqual(
+            sorted((r["area"], r["waste_type"]) for r in result),
+            [("Gasse", "waste"), ("Weg", "paper"), ("Weg", "waste")],
+        )
+
+    def test_write_keeps_all_tours_of_an_area(self):
+        fd, path = tempfile.mkstemp(suffix=".csv")
+        os.close(fd)
+        try:
+            cache.write_areas(path, [mapping("Weg", "waste-1"), mapping("Weg", "paper-2")])
+            self.assertEqual(
+                [(r["area"], r["tour"]) for r in cache.load_rows(path)],
+                [("Weg", "paper-2"), ("Weg", "waste-1")],
+            )
+        finally:
+            os.remove(path)
+
+    def test_area_changes_with_several_tours(self):
+        old = [mapping("A", "waste-1"), mapping("A", "paper-1"), mapping("B", "waste-1")]
+        new = [mapping("A", "paper-1"), mapping("A", "waste-1"), mapping("B", "waste-2")]
+        added, removed, moved = compare_data.area_changes(old, new)
+        self.assertEqual((added, removed, moved), (set(), set(), {("testregion", "B")}))
 
 
 class AreaChangesTest(unittest.TestCase):
