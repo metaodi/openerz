@@ -74,6 +74,7 @@
         'root': { name: 'Root', areas: 'Root und Honau', places: ['Honau'] },
         'rothenburg': { name: 'Rothenburg', areas: 'nach Strasse', streetAreas: true },
         'rueschlikon': { name: 'Rüschlikon', areas: 'Zone A und B' },
+        'schaffhausen': { name: 'Schaffhausen', areas: 'nach Strasse', streetAreas: true, places: ['Hemmental', 'Herblingen', 'Buchthalen'] },
         'schlieren': { name: 'Schlieren', areas: 'West und Ost' },
         'schoefflisdorf': { name: 'Schöfflisdorf' },
         'schwarzenberg': { name: 'Schwarzenberg' },

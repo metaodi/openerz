@@ -96,11 +96,12 @@ def write_areas(path, rows):
 
     Regions with many areas (e.g. streets) cache their calendar per tour (`area` = tour) and
     this mapping separately (config `cache: areas`), see expand_areas().
+    An area can belong to several tours, e.g. one tour per waste type (Schaffhausen).
     """
     unique = {}
     for r in rows:
-        unique.setdefault((r['region'], r['area']), r)
-    out = sorted(unique.values(), key=lambda r: (r['region'], r['area'].lower(), r['area']))
+        unique.setdefault((r['region'], r['area'], r['tour']), r)
+    out = sorted(unique.values(), key=lambda r: (r['region'], r['area'].lower(), r['area'], r['tour']))
     with open(path, 'w', encoding='utf-8', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=AREAS_HEADER, quoting=csv.QUOTE_ALL, extrasaction='ignore')
         writer.writeheader()
