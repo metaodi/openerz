@@ -1,0 +1,33 @@
+# fly.io configuration of the submit service (form "Gemeinde vorschlagen" on the website).
+# Deploy from the repository root (the image needs openerzpy/, config/ and research/):
+#   flyctl deploy . --config submit/fly.toml --dockerfile submit/Dockerfile \
+#     --ignorefile submit/Dockerfile.dockerignore --ha=false
+# Secrets (flyctl secrets set --config submit/fly.toml ...): see submit/README.md
+
+app = 'openerz-submit'
+primary_region = 'fra'
+
+[env]
+  SUBMIT_REPO = 'metaodi/openerz'
+  SUBMIT_ALLOWED_ORIGINS = 'https://metaodi.ch'
+  SUBMIT_LABELS = 'neue Gemeinde'
+  SUBMIT_UPLOAD_BRANCH = 'community-uploads'
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = 'stop'
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    interval = '30s'
+    timeout = '5s'
+    grace_period = '15s'
+    method = 'GET'
+    path = '/isalive'
+
+[[vm]]
+  size = 'shared-cpu-1x'
+  memory = '256mb'
+  cpus = 1

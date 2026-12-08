@@ -282,7 +282,7 @@ Manuell: *Ablage → Neues Kalenderabonnement* → URL einfügen. [Hilfe von App
     </div>
     <h3 class="region-grid__title">Alle Gemeinden mit Daten</h3>
     <ul class="region-grid" id="region-grid"></ul>
-    <p class="muted small">Deine Gemeinde fehlt? <a href="https://github.com/metaodi/openerz/issues/new" rel="noopener">Erstelle ein Issue auf GitHub</a> – idealerweise mit einem Link zum offiziellen Abfallkalender.</p>
+    <p class="muted small">Deine Gemeinde fehlt? <a href="mitmachen.html">Schlag sie vor</a> – ein Link zum offiziellen Abfallkalender genügt.</p>
   </div>
 </section>
 
@@ -336,6 +336,11 @@ Das steht im Abfallkalender oder auf der Webseite deiner Gemeinde. In Zürich en
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
 ## Kann ich den Kalender ausdrucken?
 Ja. Unter «Diesen Kalender abonnieren» gibt es für jedes Jahr ein PDF (A4 quer, zwei Seiten pro Jahr) mit deiner Auswahl an Gemeinde, Gebiet und Abfallarten. Optional kannst du ein zweites Gebiet hinzufügen (z.B. die Ökibus-Tour in Dübendorf), es erscheint dann in einer eigenen Spalte. Jede Abfallart hat ein eigenes Symbol, Wochenenden und Feiertage sind farbig hinterlegt.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Meine Gemeinde fehlt.
+[Schlag sie vor](mitmachen.qmd)! Ein Link zum Abfallkalender oder das PDF genügt, ein Konto brauchst du dafür nicht.
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}

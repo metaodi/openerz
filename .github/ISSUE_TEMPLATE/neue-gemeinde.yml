@@ -1,0 +1,40 @@
+name: Neue Gemeinde vorschlagen
+description: Deine Gemeinde fehlt in OpenERZ? Sag uns, wo ihre Abfuhrtermine publiziert sind.
+title: "Neue Gemeinde: "
+labels: ["neue Gemeinde"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deinen Vorschlag! Ohne GitHub-Konto geht es auch über das Formular auf
+        [metaodi.ch/openerz/mitmachen](https://metaodi.ch/openerz/mitmachen.html).
+  - type: input
+    id: gemeinde
+    attributes:
+      label: Gemeinde
+      placeholder: z.B. Bülach
+    validations:
+      required: true
+  - type: dropdown
+    id: quelle_typ
+    attributes:
+      label: Wie publiziert die Gemeinde die Termine?
+      options:
+        - Kalender-Abo oder ICS-Datei
+        - PDF (Abfallkalender, Merkblatt)
+        - Webseite mit Terminen
+        - App oder Online-Dienst (z.B. entsorglos, anthrazit)
+        - weiss nicht
+    validations:
+      required: true
+  - type: input
+    id: quelle_url
+    attributes:
+      label: Link zur Quelle
+      description: Link zum Abfallkalender, zur ICS-Datei oder zur Seite der Gemeinde.
+      placeholder: https://
+  - type: textarea
+    id: bemerkung
+    attributes:
+      label: Bemerkung
+      description: Gibt es mehrere Gebiete? Ist der Kalender für das nächste Jahr schon publiziert? Ein PDF kannst du hier auch anhängen.
