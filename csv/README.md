@@ -32,6 +32,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `langnau`
     - `oberengstringen`
     - `oberrieden`
+    - `pfaeffikon`
     - `richterswil`
     - `riehen`
     - `rueschlikon`
@@ -103,6 +104,7 @@ The collection stations must be available as CSV with the following structure:
     - `langnau`
     - `oberengstringen`
     - `oberrieden`
+    - `pfaeffikon`
     - `richterswil`
     - `riehen`
     - `rueschlikon`
@@ -366,6 +368,15 @@ Only waste and bulky goods differ between the areas (`1`, `2`, `3` and `4`), all
 
 Schwerzenbach publishes [ICS files per year](https://www.schwerzenbach.ch/dienstleistungen/umwelt-und-bauen/recycling-und-entsorgung/digitaler-abfallkalender-1/) (one for all collections and one per waste type).
 The script [`schwerzenbach.py`](https://github.com/metaodi/openerz/blob/main/csv/schwerzenbach/schwerzenbach.py) reads the links to the files for all collections («für digitalen Kalender») from this page.
+
+### Pfäffikon ZH
+
+The collection dates of Pfäffikon ZH (not to be confused with the village Pfäffikon SZ, which belongs to Freienbach) are published by the Gemeindewerke Pfäffikon (GWP) as [public Google calendars](https://www.gwpzh.ch/kalender), one per waste type or area (Sammelkreis).
+The script [`pfaeffikon.py`](https://github.com/metaodi/openerz/blob/main/csv/pfaeffikon/pfaeffikon.py) reads the calendar IDs from this page and downloads the ICS files
+(`https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`).
+Waste and bulky goods (area `1` and areas `2`+`3`) and organic waste (areas `1`, `2` and `3`) differ per area, the area is taken from the calendar name.
+All other collections are the same in the whole municipality. Organic waste is not collected on public holidays.
+The stations are listed on the [GWP website](https://www.gwpzh.ch/abfall/wertstoffsammelstellen).
 
 ### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau and Freienbach
 

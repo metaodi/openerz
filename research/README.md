@@ -77,5 +77,8 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (`https://calendar.google.com/calendar/u/0?cid=<base64>`) enthalten die Kalender-ID base64-kodiert, das ICS liegt unter
   `https://calendar.google.com/calendar/ical/<Kalender-ID>/public/basic.ics` (mit RRULE, EXDATE und RECURRENCE-ID).
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
+- **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
+  und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`
+  (die IDs stehen in den Links `calendar/u/0/embed?src=<id>@group.calendar.google.com` auf der Seite `/kalender`).
 - **TYPO3**: Schwerzenbach legt ICS-Dateien pro Jahr (gesamt und pro Abfallart) unter
   `/fileadmin/user_upload/Abfall_und_Entsorgung/digitaler_Abfallkalender_<jahr>/` ab.

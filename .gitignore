@@ -25,6 +25,7 @@ csv/**/*.ics
 !csv/langnau/langnau_stationen.csv
 !csv/oberengstringen/oberengstringen_stationen.csv
 !csv/oberrieden/oberrieden_stationen.csv
+!csv/pfaeffikon/pfaeffikon_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
 !csv/riehen/riehen_stationen.csv
 !csv/rueschlikon/rueschlikon_stationen.csv

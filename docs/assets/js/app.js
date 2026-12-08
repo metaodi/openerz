@@ -38,6 +38,7 @@
         'langnau': { name: 'Langnau a. A.' },
         'oberengstringen': { name: 'Oberengstringen' },
         'oberrieden': { name: 'Oberrieden' },
+        'pfaeffikon': { name: 'Pfäffikon ZH', areas: 'Sammelkreise 1–3' },
         'richterswil': { name: 'Richterswil', areas: 'Zone A und B' },
         'riehen': { name: 'Riehen', areas: 'Zone 1 und 2' },
         'rueschlikon': { name: 'Rüschlikon', areas: 'Zone A und B' },
