@@ -167,7 +167,7 @@ body.quarto-dark .brand img { filter: invert(1) hue-rotate(180deg); }
   .filters { position: static; }
 }
 
-.field { display: grid; gap: .4rem; }
+.field { display: grid; gap: .4rem; align-content: start; }
 .field > label, .label { font-weight: 600; font-size: .9rem; }
 .field__label-row { display: flex; justify-content: space-between; align-items: center; }
 .hint { font-size: .85rem; color: var(--muted); margin: 0; }
@@ -634,7 +634,7 @@ body.oe-editor #quarto-header .navbar-nav .nav-link[href$="mitmachen.html"],
   font: inherit; color: var(--text); background: var(--surface-2); border: 1px solid var(--border);
   border-radius: var(--radius-sm); padding: .45rem .6rem;
 }
-.ed input[type="url"], .ed textarea { width: 100%; padding: .7rem .9rem; }
+.ed input[type="url"], .ed textarea, .ed-grid input[type="date"] { width: 100%; padding: .7rem .9rem; }
 .ed textarea { resize: vertical; }
 .ed input[readonly] { opacity: .7; }
 .ed-link { background: none; border: 0; padding: 0; color: var(--primary); font: inherit; text-decoration: underline; cursor: pointer; }
