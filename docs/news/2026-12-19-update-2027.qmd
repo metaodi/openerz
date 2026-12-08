@@ -8,7 +8,7 @@ draft: true
 
 ## Neue Gemeinden
 
-OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im Limmattal, im Glattal, im Zürcher Oberland und erstmals im Kanton Schwyz: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf**, **Unterengstringen**, **Schlieren**, **Oberengstringen**, **Birmensdorf**, **Urdorf**, **Volketswil**, **Schwerzenbach**, **Pfäffikon ZH**, **Galgenen**, **Wollerau** und **Freienbach** verfügbar.
+OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im Limmattal, im Glattal, im Zürcher Oberland, erstmals im Zürcher Weinland und erstmals im Kanton Schwyz: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf**, **Unterengstringen**, **Schlieren**, **Oberengstringen**, **Birmensdorf**, **Urdorf**, **Volketswil**, **Schwerzenbach**, **Pfäffikon ZH**, **Feuerthalen**, **Dachsen**, **Galgenen**, **Wollerau** und **Freienbach** verfügbar.
 
 Mit Wollerau und Freienbach (mit Pfäffikon SZ, Wilen, Bäch und Hurden) ist das linke Zürichseeufer jetzt von Zürich bis Hurden komplett.
 
@@ -31,6 +31,8 @@ Ausserdem ist der Kanton Basel-Stadt jetzt komplett: Zu Basel kommen **Riehen** 
 | Volketswil | Kehricht, Grüngut, Altpapier, Karton, Metall, Grubengut, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Schwerzenbach | Kehricht, Grüngut, Altpapier, Karton, Metall, Deponiegut, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Pfäffikon ZH | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
+| Feuerthalen | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall | 31.12.2027 |
+| Dachsen | Kehricht, Grüngut, Altpapier, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Galgenen | Kehricht, Grüngut, Altpapier, Karton, Sperrgut | 31.12.2027 |
 | Wollerau | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Häckseldienst | 31.12.2027 |
 | Freienbach | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Häckseldienst | 31.12.2027 |

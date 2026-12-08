@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"feuerthalen",8245,"Werkhof Stadtweg",True,True,True,True,"Werkhof Feuerthalen, Feldstrasse 132 (Eingang über Stadtweg)"
+"feuerthalen",8245,"Parkplatz Polizei",False,True,False,False,"Parkplatz Polizei, Feuerthalen"

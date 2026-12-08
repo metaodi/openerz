@@ -24,7 +24,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New regions `riehen` (Riehen, areas `1` and `2`) and `bettingen` (Bettingen, area 2 of Riehen) based on the ICS files published by Riehen, completing the canton of Basel-Stadt
 - New region `wollerau` (Wollerau SZ) based on the Google calendars published by the municipality (2026 from rules based on the PDF calendar)
 - New region `freienbach` (Freienbach SZ, with Pfäffikon, Wilen, Bäch and Hurden) based on the collection table on the municipality website and a rule for the weekly waste collection (areas `wilen-baech-freienbach` and `pfaeffikon-hurden` for paper)
-- Collection stations for `wollerau`, `freienbach`, `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `pfaeffikon`, `riehen` and `bettingen`
+- New regions `feuerthalen` (Feuerthalen, with Langwiesen) and `dachsen` (Dachsen) based on rules from the waste calendars 2026/2027 (PDF), the first municipalities of the district of Andelfingen
+- Collection stations for `wollerau`, `freienbach`, `galgenen`, `staefa`, `uetikon`, `wallisellen`, `hochfelden`, `glattfelden`, `wil-zh`, `schoefflisdorf`, `unterengstringen`, `schlieren`, `oberengstringen`, `birmensdorf`, `urdorf`, `volketswil`, `schwerzenbach`, `pfaeffikon`, `feuerthalen`, `dachsen`, `riehen` and `bettingen`
 - Research list of all municipalities of the canton of Zurich (`research/gemeinden.csv`)
 - New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
 - News section on the website (with RSS feed) to announce new data and new municipalities

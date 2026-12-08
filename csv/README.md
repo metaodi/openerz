@@ -19,8 +19,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bassersdorf`
     - `bettingen`
     - `birmensdorf`
+    - `dachsen`
     - `duebendorf`
     - `embrach`
+    - `feuerthalen`
     - `freienbach`
     - `galgenen`
     - `glattfelden`
@@ -91,8 +93,10 @@ The collection stations must be available as CSV with the following structure:
     - `bassersdorf`
     - `bettingen`
     - `birmensdorf`
+    - `dachsen`
     - `duebendorf`
     - `embrach`
+    - `feuerthalen`
     - `freienbach`
     - `galgenen`
     - `glattfelden`
@@ -378,7 +382,19 @@ Waste and bulky goods (area `1` and areas `2`+`3`) and organic waste (areas `1`,
 All other collections are the same in the whole municipality. Organic waste is not collected on public holidays.
 The stations are listed on the [GWP website](https://www.gwpzh.ch/abfall/wertstoffsammelstellen).
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau and Freienbach
+### Feuerthalen
+
+Feuerthalen publishes a yearly Abfallkalender as PDF ([2026](https://www.feuerthalen.ch/public/upload/assets/1864/Abfallkalender%202026.pdf), [2027](https://www.feuerthalen.ch/public/upload/assets/1953/Abfallkalender%202027.pdf)) in the [online counter](https://www.feuerthalen.ch/verwaltung/online-schalter.html/384/l/de/product/7).
+The data is transferred manually into rules in the config file [`feuerthalen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/feuerthalen.yml).
+Unlike the other municipalities of the district of Andelfingen, Feuerthalen is not a member of the Kehrichtorganisation Wyland (KEWY).
+
+### Dachsen
+
+Dachsen publishes a yearly Entsorgungskalender as PDF ([2026](https://www.dachsen.ch/_doc/6512387), [2027](https://www.dachsen.ch/_doc/7386691)) on the [municipality website](https://www.dachsen.ch/abfall), including a leaflet with all dates of the organic waste collection.
+The data is transferred manually into rules in the config file [`dachsen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/dachsen.yml).
+Waste and bulky goods are collected by the [Kehrichtorganisation Wyland (KEWY)](https://kewy.ch/kehricht/), which also publishes the replacement dates for public holidays.
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Feuerthalen and Dachsen
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
