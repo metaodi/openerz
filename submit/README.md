@@ -1,23 +1,33 @@
 # Submit-Service
 
-Kleiner Dienst hinter dem Formular [«Gemeinde vorschlagen»](https://metaodi.ch/openerz/mitmachen.html)
-(`docs/mitmachen.qmd`). Er läuft als eigene fly.io-App `openerz-submit`, getrennt vom read-only API.
+Kleiner Dienst hinter der Seite [«Gemeinde hinzufügen/ändern»](https://metaodi.ch/openerz/mitmachen.html)
+(`docs/mitmachen.qmd`) und dem [Regel-Editor](https://metaodi.ch/openerz/editor.html) (`docs/editor.qmd`). Er läuft als eigene fly.io-App `openerz-submit`, getrennt vom read-only API.
 
 | Endpoint | Zweck |
 |---|---|
 | `GET /isalive` | Health-Check |
 | `GET /config` | Einstellungen fürs Formular (Captcha-Site-Key, Arten der Quelle) |
 | `GET /gemeinden` | Gemeinden mit Status aus `research/gemeinden.csv` und `config/regions/` |
-| `POST /preview` | Region-Config (YAML, Feld `yaml`) validieren und Termine zurückgeben |
+| `POST /preview` | Region-Config (YAML, Feld `yaml`) validieren, Termine und durch Ausnahmen entfallene Termine zurückgeben |
 | `POST /issue` | Vorschlag als GitHub-Issue erfassen (Formular) |
+| `GET /feiertage?jahr=2027&kanton=ZH` | Feiertage für den Regel-Editor (`default`: im Kanton vorausgewählt) |
+| `GET /regionen/<region>` | aktuelle Config einer Region von GitHub (`main`), mit Kommentaren, für den Regel-Editor |
+| `POST /pr` | Pull Request aus dem Regel-Editor: neue Region (`modus: neu`) oder geänderte Regeln (`modus: aendern`) |
 
-Der Dienst **merged nie etwas**. Er legt nur Issues an (Label `neue-gemeinde`).
+Der Dienst **merged nie etwas**. Er legt nur Issues und Pull Requests an:
+
+- Issues aus dem Formular, mit dem Label `neue-gemeinde`;
+- PRs aus dem Regel-Editor auf Branches `community/<region>-<id>`:
+  - eine neue Region bekommt die Config und die mechanischen Schritte der Checkliste
+    (`test/test.api.js`, `REGIONS` in `docs/assets/js/app.js`, `CHANGELOG.md`), Label `neue-gemeinde`;
+  - eine Änderung ersetzt nur die Config (Label `data-update`). Abfallarten aus der Datenquelle (`~`) und `cache`
+    lassen sich nicht ändern, reine Skript-Regionen gar nicht. Der PR listet neue und entfallene Termine auf.
 Dateien lassen sich bewusst nicht hochladen: Ein PDF-Kalender muss auf der Webseite der Gemeinde verlinkt sein.
 Ist der Kalender nicht online, beschreibt man im Formular die Regeln (später im Config-Editor).
 
 Schutz vor Missbrauch:
 
-- Rate-Limit: 5 Meldungen pro Stunde und IP, 60 Vorschauen pro Minute;
+- Rate-Limit pro IP: 5 Meldungen und 3 Pull Requests pro Stunde, 60 Vorschauen pro Minute;
 - Honeypot-Feld;
 - Anfragen max. 64 KB;
 - CORS nur für `SUBMIT_ALLOWED_ORIGINS`;
@@ -45,7 +55,10 @@ Tests: `uv run python -m unittest discover -s test/python`
 | `SUBMIT_DRY_RUN` | – | `1`: nichts schreiben, nur loggen (automatisch ohne Zugangsdaten) |
 | `SUBMIT_REPO` | `metaodi/openerz` | |
 | `SUBMIT_ALLOWED_ORIGINS` | `https://metaodi.ch` + localhost | kommagetrennt |
-| `SUBMIT_LABELS` | `neue-gemeinde` | kommagetrennt |
+| `SUBMIT_LABELS` | `neue-gemeinde` | Labels neuer Gemeinden (Issues und PRs), kommagetrennt |
+| `SUBMIT_UPDATE_LABELS` | `data-update` | Labels von PRs, die eine Region ändern |
+| `SUBMIT_BASE_BRANCH` | `main` | |
+| `SUBMIT_PULLS_PER_HOUR` | `3` | pro IP |
 | `SUBMIT_ISSUES_PER_HOUR` | `5` | pro IP |
 | `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | – | optionales Captcha (Secret) |
 
@@ -55,8 +68,9 @@ Tests: `uv run python -m unittest discover -s test/python`
    - Name z.B. «OpenERZ Bot», Homepage `https://metaodi.ch/openerz/`;
    - Webhook: *Active* ausschalten;
    - Repository permissions:
-     - *Issues*: Read and write (genügt für das Formular);
-     - für den Config-Editor kommen später *Contents* und *Pull requests* (Read and write) dazu;
+     - *Issues*: Read and write (Formular, Labels);
+     - *Contents*: Read and write (Branch mit der Config für den Regel-Editor);
+     - *Pull requests*: Read and write (PR aus dem Regel-Editor);
    - *Only on this account*.
 
    Danach einen **Private Key** erzeugen und die **App ID** notieren.

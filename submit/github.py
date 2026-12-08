@@ -5,7 +5,9 @@ Authenticates as a GitHub App (preferred: short-lived tokens, issues appear as t
 or with a static token (for local tests). Only the calls the service needs are implemented.
 """
 
+import base64
 import logging
+import os
 import threading
 import time
 from datetime import datetime
@@ -94,14 +96,81 @@ class GitHub:
         return {"number": data["number"], "url": data["html_url"]}
 
 
+    def get_file(self, path, ref):
+        """Text of a file on branch `ref`, None if it does not exist."""
+        r = self.request("GET", f"/repos/{self.repo}/contents/{path}", params={"ref": ref})
+        if r.status_code == 404:
+            return None
+        self._check(r)
+        return base64.b64decode(r.json()["content"]).decode("utf-8")
+
+    def create_branch_with_files(self, branch, base, files, message):
+        """Create `branch` from `base` with one commit that writes `files` (path => text)."""
+        r = self.request("GET", f"/repos/{self.repo}/git/ref/heads/{base}")
+        self._check(r)
+        base_sha = r.json()["object"]["sha"]
+        r = self.request("GET", f"/repos/{self.repo}/git/commits/{base_sha}")
+        self._check(r)
+        base_tree = r.json()["tree"]["sha"]
+        r = self.request("POST", f"/repos/{self.repo}/git/trees", json={
+            "base_tree": base_tree,
+            "tree": [
+                {"path": path, "mode": "100644", "type": "blob", "content": content}
+                for path, content in files.items()
+            ],
+        })
+        self._check(r)
+        r = self.request("POST", f"/repos/{self.repo}/git/commits", json={
+            "message": message, "tree": r.json()["sha"], "parents": [base_sha],
+        })
+        self._check(r)
+        r = self.request("POST", f"/repos/{self.repo}/git/refs", json={
+            "ref": f"refs/heads/{branch}", "sha": r.json()["sha"],
+        })
+        self._check(r)
+
+    def create_pull(self, title, body, head, base, labels=()):
+        r = self.request("POST", f"/repos/{self.repo}/pulls", json={
+            "title": title, "body": body, "head": head, "base": base, "maintainer_can_modify": True,
+        })
+        self._check(r)
+        data = r.json()
+        if labels:
+            r = self.request("POST", f"/repos/{self.repo}/issues/{data['number']}/labels",
+                             json={"labels": list(labels)})
+            self._check(r)
+        return {"number": data["number"], "url": data["html_url"]}
+
+
 class DryRunGitHub:
     """Logs instead of writing to GitHub (local development, no credentials)."""
 
-    def __init__(self, repo):
+    def __init__(self, repo, root=None):
         self.repo = repo
+        self.root = root
         self.issues = []
+        self.branches = {}
+        self.pulls = []
 
     def create_issue(self, title, body, labels=()):
         self.issues.append({"title": title, "body": body, "labels": list(labels)})
         log.info("DRY RUN: issue %r (labels %s)\n%s", title, list(labels), body)
         return {"number": 0, "url": f"https://github.com/{self.repo}/issues/new"}
+
+    def get_file(self, path, ref):
+        if not self.root:
+            return None
+        full = os.path.join(self.root, path)
+        if not os.path.exists(full):
+            return None
+        with open(full, encoding="utf-8") as f:
+            return f.read()
+
+    def create_branch_with_files(self, branch, base, files, message):
+        self.branches[branch] = dict(files)
+        log.info("DRY RUN: branch %s from %s with %s", branch, base, sorted(files))
+
+    def create_pull(self, title, body, head, base, labels=()):
+        self.pulls.append({"title": title, "body": body, "head": head, "base": base, "labels": list(labels)})
+        log.info("DRY RUN: pull request %r (%s -> %s)\n%s", title, head, base, body)
+        return {"number": 0, "url": f"https://github.com/{self.repo}/pulls"}

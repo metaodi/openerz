@@ -18,7 +18,8 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
 - Änderungen an `cache/` oder `config/regions/` auf `main` lösen das Deployment auf fly.io aus.
 - Der Workflow `refresh_data.yml` lädt alle Skript-Regionen neu und schlägt Cache-Updates als PR vor.
 - `submit/` ist ein eigener Python-Dienst (fly-App `openerz-submit`) für das Formular `docs/mitmachen.qmd`.
-  Er erstellt Issues und hat `/preview` für Regel-Configs. Doku in `submit/README.md`.
+  Er erstellt Issues und für den Regel-Editor `docs/editor.qmd` Pull Requests (`community/*`). Doku in `submit/README.md`.
+  PRs aus dem Editor schreiben die Config neu: Kommentare stehen danach oben in der Datei.
 
 ## Befehle
 

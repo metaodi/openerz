@@ -30,6 +30,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Form "Gemeinde vorschlagen" on the website (`docs/mitmachen.qmd`): suggest a missing municipality with a link to its waste calendar (or a description of the rules if it is not online), without a GitHub account
 - Submit service (`submit/`, own fly.io app `openerz-submit`): creates the GitHub issues for the form and offers `/preview` to validate a region config and list its dates (for the upcoming config editor, see #147)
 - Issue form `neue-gemeinde.yml` to suggest a municipality on GitHub
+- Rule editor on the website (`docs/editor.qmd`): enter the collection rules of a new municipality or load and change the rules of an existing one (e.g. for the next year), with a preview of all dates (holidays per canton, replacement dates, changes compared to the current data). The submit service creates a pull request with the config (and for new regions the test, website and changelog entries) (see #147)
+- Website: «Gemeinde hinzufügen/ändern» as button in the navigation
 - New explainer website (https://metaodi.ch/openerz/), built with Quarto: show the dates as list or month calendar, filter by municipality, area and waste type, and subscribe to the calendar with these filters (Apple, Google, Outlook)
 - News section on the website (with RSS feed) to announce new data and new municipalities
 - GitHub workflow to build the website and deploy it to GitHub Pages

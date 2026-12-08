@@ -7,8 +7,11 @@ Endpoints:
   GET  /gemeinden  known municipalities and their status (from research/gemeinden.csv)
   POST /preview    validate a region config (YAML) and return the generated dates
   POST /issue      create a GitHub issue for a new municipality
+  GET  /feiertage  public holidays of a year and canton (?jahr=2027&kanton=ZH), for the rule editor
+  GET  /regionen/<region>  current config of a region (from GitHub), for the rule editor
+  POST /pr         create a pull request with a new or changed region config from the rule editor
 
-The service never merges anything: it only creates issues. There are no file uploads: a PDF
+The service never merges anything: it only creates issues and pull requests (on branches community/*). There are no file uploads: a PDF
 calendar must be linked on the website of the municipality, otherwise the rules are described.
 See submit/README.md for the configuration.
 """
@@ -22,7 +25,8 @@ import tempfile
 import threading
 import time
 import unicodedata
-from collections import defaultdict, deque
+import uuid
+from collections import Counter, defaultdict, deque
 from datetime import date
 
 import requests
@@ -32,6 +36,9 @@ from schema import SchemaError
 
 from openerzpy.parse.parse_config import generate_events, load_config
 from submit.github import DryRunGitHub, GitHub, GitHubError
+from submit.holidays import CANTONS, holidays
+from submit.integrate import (IntegrationError, add_changelog_entry, add_region_to_api_test,
+                              add_region_to_website)
 
 log = logging.getLogger(__name__)
 
@@ -108,9 +115,60 @@ def quote(text):
     return "\n".join("> " + line for line in neutralize(text).splitlines()) or "> –"
 
 
+def config_editable(config):
+    """The rule editor can change a config if it has rules (or no data source script at all)."""
+    collections = config.get("collections") or {}
+    return "cache" not in config or any(collections.values())
+
+
+def jsonable(value):
+    if isinstance(value, dict):
+        return {str(k): jsonable(v) for k, v in value.items()}
+    if isinstance(value, list):
+        return [jsonable(v) for v in value]
+    if isinstance(value, date):
+        return value.isoformat()
+    return value
+
+
+ITEM_COMMENT_RE = re.compile(r"^\s*-\s*(?P<value>[^#\n]*?)\s+#\s?(?P<comment>.*)$")
+LINE_COMMENT_RE = re.compile(r"^\s*#\s?(?P<comment>.*)$")
+
+
+def config_comments(text):
+    """
+    Comments of a config: `items` maps a list item (date or rule) to its trailing comment
+    (e.g. «2027-03-27 # Ersatzdatum für Karfreitag»), `notes` are the full-line comments.
+    """
+    items, notes = {}, []
+    for line in text.splitlines():
+        m = ITEM_COMMENT_RE.match(line)
+        if m:
+            items[m.group("value").strip().strip("'\"")] = m.group("comment").strip()
+            continue
+        m = LINE_COMMENT_RE.match(line)
+        if m and m.group("comment").strip():
+            notes.append(m.group("comment").rstrip())
+    return items, notes
+
+
+def diff_events(old, new):
+    old_keys = Counter((e["date"], e["waste_type"], e["area"]) for e in old)
+    new_keys = Counter((e["date"], e["waste_type"], e["area"]) for e in new)
+    as_dicts = lambda keys: [  # noqa: E731
+        {"date": d, "waste_type": t, "area": a} for (d, t, a) in sorted(keys.elements())
+    ]
+    return as_dicts(new_keys - old_keys), as_dicts(old_keys - new_keys)
+
+
 def load_gemeinden(root):
     gemeinden = []
     known_regions = set()
+    editable = {}
+    for config in glob.glob(os.path.join(root, "config", "regions", "*.yml")):
+        with open(config, encoding="utf-8") as f:
+            data = yaml.safe_load(f) or {}
+        editable[os.path.splitext(os.path.basename(config))[0]] = config_editable(data)
     path = os.path.join(root, "research", "gemeinden.csv")
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
@@ -122,6 +180,7 @@ def load_gemeinden(root):
                     "status": row["status"] or "offen",
                     "region": row["openerz_region"] or None,
                     "quelle_url": row["quelle_url"] or None,
+                    "editierbar": editable.get(row["openerz_region"], False),
                 })
                 if row["openerz_region"]:
                     known_regions.add(row["openerz_region"])
@@ -132,21 +191,112 @@ def load_gemeinden(root):
             gemeinden.append({
                 "name": region.replace("-", " ").title(), "kanton": "", "plz": "",
                 "status": "integriert", "region": region, "quelle_url": None,
+                "editierbar": editable.get(region, False),
             })
     return gemeinden
+
+
+class ConfigError(Exception):
+    def __init__(self, message, status=422):
+        super().__init__(message)
+        self.status = status
+
+
+def parse_config_text(text):
+    if not isinstance(text, str) or not text.strip():
+        raise ConfigError("Feld 'yaml' fehlt.", 400)
+    if len(text.encode("utf-8")) > MAX_PREVIEW_BYTES:
+        raise ConfigError("Die Konfiguration ist zu gross.", 400)
+    try:
+        aliases = sum(1 for t in yaml.scan(text) if isinstance(t, yaml.AliasToken))
+        if aliases > 50:
+            raise ConfigError("Zu viele YAML-Aliase.", 400)
+        config = yaml.safe_load(text)
+    except yaml.YAMLError as e:
+        raise ConfigError(f"Ungültiges YAML: {e}")
+    if not isinstance(config, dict):
+        raise ConfigError("Die Konfiguration muss ein YAML-Objekt sein.")
+    return config
+
+
+def _events(config):
+    with tempfile.NamedTemporaryFile("w", suffix=".yml", encoding="utf-8", delete=False) as f:
+        yaml.safe_dump(config, f, allow_unicode=True)
+        path = f.name
+    try:
+        load_config(path)  # schema errors before generating anything
+        events = []
+        for e in generate_events(path):
+            events.append({"date": e["col_date"], "waste_type": e["waste_type"], "area": e["area"]})
+            if len(events) > MAX_PREVIEW_EVENTS:
+                raise ConfigError("Die Regeln ergeben zu viele Termine.")
+    except SchemaError as e:
+        raise ConfigError(f"Die Konfiguration ist ungültig: {e}")
+    except (ValueError, TypeError, KeyError, AttributeError) as e:
+        raise ConfigError(f"Fehler in den Regeln: {e}")
+    finally:
+        os.unlink(path)
+    return sorted(events, key=lambda e: (e["date"], e["waste_type"], e["area"]))
+
+
+def evaluate_config(config):
+    """
+    Validate a config (dict) and generate its dates.
+    Returns (events, excluded): `excluded` are the dates that the rules would produce,
+    but that are removed by an exclusion (e.g. a holiday), so the user can add a replacement date.
+    """
+    config = dict(config)
+    config.setdefault("region", "vorschau")
+    try:
+        start = date.fromisoformat(str(config.get("start_date")))
+        end = date.fromisoformat(str(config.get("end_date")))
+    except ValueError:
+        raise ConfigError("start_date und end_date müssen Daten im Format JJJJ-MM-TT sein.")
+    if end < start or (end - start).days > MAX_PREVIEW_DAYS:
+        raise ConfigError("Der Zeitraum darf höchstens zwei Jahre umfassen.")
+    collections = config.get("collections")
+    if not isinstance(collections, dict) or not collections:
+        raise ConfigError("Die Konfiguration enthält keine Abfallarten (collections).")
+    rules = sum(
+        len(c.get("schedule") or []) + len(c.get("exclude") or [])
+        for cs in collections.values() if isinstance(cs, list)
+        for c in cs if isinstance(c, dict)
+    ) + len(config.get("exclude") or [])
+    if rules > MAX_PREVIEW_RULES:
+        raise ConfigError("Zu viele Regeln.")
+
+    events = _events(config)
+
+    # the same rules without any exclusion: the difference are the excluded dates
+    unexcluded = dict(config, exclude=None, collections={
+        waste_type: [dict(c, exclude=None) for c in cs] if isinstance(cs, list) else cs
+        for waste_type, cs in collections.items()
+    })
+    remaining = Counter((e["date"], e["waste_type"], e["area"]) for e in events)
+    excluded = []
+    for e in _events(unexcluded):
+        key = (e["date"], e["waste_type"], e["area"])
+        if remaining[key]:
+            remaining[key] -= 1
+        else:
+            excluded.append(e)
+    return events, excluded
+
+
+REGION_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
 def make_github():
     repo = os.environ.get("SUBMIT_REPO", "metaodi/openerz")
     if os.environ.get("SUBMIT_DRY_RUN", "").lower() in ("1", "true", "yes"):
-        return DryRunGitHub(repo)
+        return DryRunGitHub(repo, root=ROOT)
     app_id = os.environ.get("GITHUB_APP_ID")
     key = os.environ.get("GITHUB_APP_PRIVATE_KEY", "").replace("\\n", "\n")
     token = os.environ.get("SUBMIT_GITHUB_TOKEN")
     if (app_id and key) or token:
         return GitHub(repo, app_id=app_id, private_key=key or None, token=token)
     log.warning("No GitHub credentials configured: running in dry-run mode")
-    return DryRunGitHub(repo)
+    return DryRunGitHub(repo, root=ROOT)
 
 
 def create_app(github=None, root=ROOT, verify_captcha=None):
@@ -159,6 +309,7 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
         "SUBMIT_ALLOWED_ORIGINS", "https://metaodi.ch,http://localhost:4200,http://127.0.0.1:4200"
     )
     labels = env_list("SUBMIT_LABELS", "neue-gemeinde")
+    update_labels = env_list("SUBMIT_UPDATE_LABELS", "data-update")
     turnstile_site_key = os.environ.get("TURNSTILE_SITE_KEY", "")
     turnstile_secret = os.environ.get("TURNSTILE_SECRET_KEY", "")
     gemeinden = load_gemeinden(root)
@@ -166,6 +317,8 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
 
     issue_limit = RateLimiter(int(os.environ.get("SUBMIT_ISSUES_PER_HOUR", "5")), 3600)
     preview_limit = RateLimiter(60, 60)
+    pr_limit = RateLimiter(int(os.environ.get("SUBMIT_PULLS_PER_HOUR", "3")), 3600)
+    base_branch = os.environ.get("SUBMIT_BASE_BRANCH", "main")
 
     def client_ip():
         # fly.io sets Fly-Client-IP, the connection itself comes from the proxy
@@ -234,55 +387,49 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
         if not preview_limit.allow(client_ip()):
             return error("Zu viele Anfragen, bitte warte einen Moment.", 429)
         data = request.get_json(silent=True) or {}
-        text = data.get("yaml")
-        if not isinstance(text, str) or not text.strip():
-            return error("Feld 'yaml' fehlt.")
-        if len(text.encode("utf-8")) > MAX_PREVIEW_BYTES:
-            return error("Die Konfiguration ist zu gross.")
         try:
-            aliases = sum(1 for t in yaml.scan(text) if isinstance(t, yaml.AliasToken))
-            if aliases > 50:
-                return error("Zu viele YAML-Aliase.")
-            config = yaml.safe_load(text)
-        except yaml.YAMLError as e:
-            return error(f"Ungültiges YAML: {e}", 422)
-        if not isinstance(config, dict):
-            return error("Die Konfiguration muss ein YAML-Objekt sein.", 422)
+            events, excluded = evaluate_config(parse_config_text(data.get("yaml")))
+        except ConfigError as e:
+            return error(str(e), e.status)
+        return jsonify({"ok": True, "count": len(events), "events": events, "excluded": excluded})
 
-        config.setdefault("region", "vorschau")
+    @app.get("/feiertage")
+    def feiertage():
         try:
-            start = date.fromisoformat(str(config.get("start_date")))
-            end = date.fromisoformat(str(config.get("end_date")))
+            year = int(request.args.get("jahr", ""))
         except ValueError:
-            return error("start_date und end_date müssen Daten im Format JJJJ-MM-TT sein.", 422)
-        if end < start or (end - start).days > MAX_PREVIEW_DAYS:
-            return error("Der Zeitraum darf höchstens zwei Jahre umfassen.", 422)
-        rules = sum(
-            len(c.get("schedule") or []) + len(c.get("exclude") or [])
-            for cs in (config.get("collections") or {}).values() if isinstance(cs, list)
-            for c in cs if isinstance(c, dict)
-        ) + len(config.get("exclude") or [])
-        if rules > MAX_PREVIEW_RULES:
-            return error("Zu viele Regeln.", 422)
+            return error("Parameter 'jahr' fehlt.")
+        if not 2000 <= year <= 2100:
+            return error("Ungültiges Jahr.")
+        canton = (request.args.get("kanton") or "ZH").upper()
+        if canton not in CANTONS:
+            return error("Unbekannter Kanton.")
+        response = jsonify(holidays(year, canton))
+        response.headers["Cache-Control"] = "public, max-age=86400"
+        return response
 
-        with tempfile.NamedTemporaryFile("w", suffix=".yml", encoding="utf-8", delete=False) as f:
-            yaml.safe_dump(config, f, allow_unicode=True)
-            path = f.name
+    @app.get("/regionen/<region>")
+    def get_region(region):
+        if not REGION_RE.match(region) or len(region) > 40:
+            return error("Ungültiger Name der Region.", 404)
         try:
-            load_config(path)  # schema errors before generating anything
-            events = []
-            for e in generate_events(path):
-                events.append({"date": e["col_date"], "waste_type": e["waste_type"], "area": e["area"]})
-                if len(events) > MAX_PREVIEW_EVENTS:
-                    return error("Die Regeln ergeben zu viele Termine.", 422)
-        except SchemaError as e:
-            return error(f"Die Konfiguration ist ungültig: {e}", 422)
-        except (ValueError, TypeError, KeyError) as e:
-            return error(f"Fehler in den Regeln: {e}", 422)
-        finally:
-            os.unlink(path)
-        events.sort(key=lambda e: (e["date"], e["waste_type"], e["area"]))
-        return jsonify({"ok": True, "count": len(events), "events": events})
+            text = gh.get_file(f"config/regions/{region}.yml", base_branch)
+        except (GitHubError, requests.RequestException):
+            log.exception("Loading the config failed")
+            return error("Die Config konnte nicht geladen werden.", 502)
+        if text is None:
+            return error(f"Die Region «{region}» gibt es nicht.", 404)
+        config = yaml.safe_load(text) or {}
+        items, notes = config_comments(text)
+        known = next((g for g in gemeinden if g["region"] == region), None)
+        return jsonify({
+            "region": region,
+            "name": known["name"] if known else region,
+            "editierbar": config_editable(config),
+            "config": jsonable(config),
+            "kommentare": items,
+            "notizen": notes,
+        })
 
     @app.post("/issue")
     def create_issue():
@@ -366,7 +513,239 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
 
         return jsonify({"ok": True, "issue": issue, "status": known["status"] if known else None})
 
+    def update_pull(region, path, gemeinde, text, config, events, excluded,
+                    source_url, note, name, role, issue_nr):
+        try:
+            current_text = gh.get_file(path, base_branch)
+        except (GitHubError, requests.RequestException):
+            log.exception("Loading the config failed")
+            return error("Die bestehende Config konnte nicht geladen werden.", 502)
+        if current_text is None:
+            return error(f"Die Region «{region}» gibt es nicht.", 404, "region")
+        current = yaml.safe_load(current_text) or {}
+        if not config_editable(current):
+            return error("Diese Gemeinde wird automatisch aus ihrer Datenquelle geladen.", 409, "region")
+        if config.get("cache") != current.get("cache"):
+            return error("Die Angaben zum Cache (cache) dürfen nicht geändert werden.", 422, "yaml")
+        locked = [t for t, cs in (current.get("collections") or {}).items() if not cs]
+        changed = [t for t in locked if (config.get("collections") or {}).get(t, "fehlt") is not None]
+        if changed:
+            return error(
+                "Diese Abfallarten kommen aus der Datenquelle und lassen sich nicht ändern: " + ", ".join(changed),
+                422, "yaml",
+            )
+        try:
+            old_events, _ = evaluate_config(current)
+        except ConfigError:
+            old_events = []
+        added, removed = diff_events(old_events, events)
+        if not added and not removed and text.strip() == current_text.strip():
+            return error("Es gibt keine Änderungen.", 422, "yaml")
+        if not pr_limit.allow(client_ip()):
+            return error("Zu viele Vorschläge in kurzer Zeit. Bitte versuche es später nochmals.", 429)
+
+        body = update_body(
+            gemeinde=gemeinde, region=region, config=config, events=events, excluded=excluded,
+            added=added, removed=removed, has_cache="cache" in config,
+            source_url=source_url, note=note, name=name, role=role, issue_nr=issue_nr,
+        )
+        branch = f"community/{region}-{uuid.uuid4().hex[:6]}"
+        try:
+            gh.create_branch_with_files(
+                branch, base_branch, {path: text.strip() + "\n"}, f"Regeln von {gemeinde} ändern (Regel-Editor)",
+            )
+            pull = gh.create_pull(f"Gemeinde ändern: {gemeinde} (Regel-Editor)", body, branch, base_branch,
+                                  update_labels)
+        except (GitHubError, requests.RequestException):
+            log.exception("Creating the pull request failed")
+            return error("Der Vorschlag konnte nicht gespeichert werden. Bitte versuche es später nochmals.", 502)
+        return jsonify({"ok": True, "pull": pull, "count": len(events),
+                        "added": len(added), "removed": len(removed)})
+
+    @app.post("/pr")
+    def create_pull():
+        data = request.get_json(silent=True) or {}
+        if data.get("website"):
+            log.info("Honeypot triggered from %s", client_ip())
+            return jsonify({"ok": True, "pull": None})
+        if not preview_limit.allow(client_ip()):
+            return error("Zu viele Anfragen, bitte warte einen Moment.", 429)
+        if not check_captcha(data.get("captcha")):
+            return error("Die Spam-Prüfung ist fehlgeschlagen. Bitte lade die Seite neu.", 400, "captcha")
+
+        gemeinde = one_line(data.get("gemeinde") if isinstance(data.get("gemeinde"), str) else "", 80)
+        if len(gemeinde) < 2:
+            return error("Bitte gib den Namen der Gemeinde an.", field="gemeinde")
+        areas = one_line(data.get("gebiete") if isinstance(data.get("gebiete"), str) else "", 120)
+        source_url = one_line(data.get("quelle_url") if isinstance(data.get("quelle_url"), str) else "", 500)
+        if source_url and not re.match(r"^https?://[^\s/]+\.[^\s]+$", source_url):
+            return error("Der Link muss mit http:// oder https:// beginnen.", field="quelle_url")
+        note = (data.get("bemerkung") if isinstance(data.get("bemerkung"), str) else "").strip()[:3000]
+        if not source_url and len(note) < 10:
+            return error(
+                "Bitte gib den Link zur Quelle an (z.B. das PDF auf der Webseite der Gemeinde) "
+                "oder beschreibe, woher die Regeln stammen.",
+                field="quelle_url",
+            )
+        name = one_line(data.get("name") if isinstance(data.get("name"), str) else "", 80)
+        role = data.get("rolle") or ""
+        if role and role not in ROLES:
+            return error("Unbekannte Rolle.", field="rolle")
+        issue_nr = data.get("issue")
+        if issue_nr not in (None, ""):
+            try:
+                issue_nr = int(issue_nr)
+            except (TypeError, ValueError):
+                return error("Die Issue-Nummer muss eine Zahl sein.", field="issue")
+        else:
+            issue_nr = None
+
+        update = data.get("modus") == "aendern"
+        text = data.get("yaml")
+        try:
+            config = parse_config_text(text)
+            region = config.get("region")
+            if not isinstance(region, str) or not REGION_RE.match(region) or len(region) > 40:
+                raise ConfigError("Der Name der Region (region) darf nur Kleinbuchstaben, Ziffern und - enthalten.")
+            if "cache" in config and not update:
+                raise ConfigError("Der Regel-Editor erstellt nur Configs ohne cache.")
+            if config.get("status") != "done":
+                raise ConfigError("Die Config braucht status: done.")
+            events, excluded = evaluate_config(config)
+            if not events:
+                raise ConfigError("Die Regeln ergeben keine Termine.")
+        except ConfigError as e:
+            return error(str(e), e.status, "yaml")
+
+        path = f"config/regions/{region}.yml"
+        if update:
+            return update_pull(region, path, gemeinde, text, config, events, excluded,
+                               source_url, note, name, role, issue_nr)
+        try:
+            if gh.get_file(path, base_branch) is not None:
+                return error(
+                    f"Die Region «{region}» gibt es schon. Der Editor kann bisher nur neue Gemeinden erfassen.",
+                    409, "region",
+                )
+            if not pr_limit.allow(client_ip()):
+                return error("Zu viele Vorschläge in kurzer Zeit. Bitte versuche es später nochmals.", 429)
+            header = [
+                f"# {gemeinde}: erfasst mit dem Regel-Editor auf der OpenERZ-Webseite",
+                f"# Quelle: {source_url}" if source_url else "# Quelle: siehe Pull Request",
+            ]
+            files = {path: "\n".join(header) + "\n" + text.strip() + "\n"}
+            done, open_steps = [], []
+            steps = [
+                ("test/test.api.js", "Region in `test/test.api.js` ergänzt (Anzahl und Liste)",
+                 lambda t: add_region_to_api_test(t, region)),
+                ("docs/assets/js/app.js", "Name in `REGIONS` der Webseite ergänzt (`docs/assets/js/app.js`)",
+                 lambda t: add_region_to_website(t, region, gemeinde, areas or None)),
+                ("CHANGELOG.md", "Eintrag im `CHANGELOG.md`",
+                 lambda t: add_changelog_entry(
+                     t, f"New region `{region}` ({gemeinde}) based on rules entered in the rule editor of the website")),
+            ]
+            for file_path, label, edit in steps:
+                current = gh.get_file(file_path, base_branch)
+                try:
+                    if current is None:
+                        raise IntegrationError(f"{file_path} nicht gefunden")
+                    files[file_path] = edit(current)
+                    done.append(label)
+                except IntegrationError as e:
+                    log.warning("Integration step skipped: %s", e)
+                    open_steps.append(f"{label} – automatisch nicht möglich: {e}")
+
+            body = pull_body(
+                gemeinde=gemeinde, region=region, config=config, events=events, excluded=excluded,
+                source_url=source_url, note=note, name=name, role=role, issue_nr=issue_nr,
+                done=done, open_steps=open_steps,
+            )
+            branch = f"community/{region}-{uuid.uuid4().hex[:6]}"
+            gh.create_branch_with_files(branch, base_branch, files, f"Neue Gemeinde {gemeinde} (Regel-Editor)")
+            pull = gh.create_pull(f"Neue Gemeinde: {gemeinde} (Regel-Editor)", body, branch, base_branch, labels)
+        except (GitHubError, requests.RequestException):
+            log.exception("Creating the pull request failed")
+            return error("Der Vorschlag konnte nicht gespeichert werden. Bitte versuche es später nochmals.", 502)
+
+        return jsonify({"ok": True, "pull": pull, "count": len(events)})
+
     return app
+
+
+def body_head(gemeinde, region, config, source_url, note, name, role, issue_nr):
+    lines = [
+        "_Dieser Vorschlag wurde mit dem Regel-Editor auf der OpenERZ-Webseite erfasst._",
+        "",
+        f"**Gemeinde:** {neutralize(gemeinde)} (Region `{region}`)",
+        f"**Quelle:** {neutralize(source_url) if source_url else '–'}",
+        f"**Zeitraum:** {config.get('start_date')} bis {config.get('end_date')}",
+    ]
+    if role or name:
+        who = ROLES.get(role, "")
+        if name:
+            who = f"{who} ({neutralize(name)})" if who else neutralize(name)
+        lines.append(f"**Erfasst von:** {who}")
+    if issue_nr:
+        lines.append(f"**Gehört zu:** #{issue_nr}")
+    if note:
+        lines += ["", "### Bemerkung", "", quote(note)]
+    return lines
+
+
+def event_line(e):
+    return f"- {e['date']} `{e['waste_type']}`" + (f" (Gebiet `{e['area']}`)" if e["area"] else "")
+
+
+def details(summary, events, limit=200):
+    if not events:
+        return []
+    lines = ["", f"<details><summary>{summary} ({len(events)})</summary>", ""]
+    lines += [event_line(e) for e in events[:limit]]
+    if len(events) > limit:
+        lines.append(f"- … und {len(events) - limit} weitere")
+    return lines + ["", "</details>"]
+
+
+def type_table(events):
+    per_type = Counter(e["waste_type"] for e in events)
+    return ["| Abfallart | Termine |", "|---|---|"] + [f"| `{t}` | {n} |" for t, n in sorted(per_type.items())]
+
+
+def update_body(gemeinde, region, config, events, excluded, added, removed, has_cache,
+                source_url, note, name, role, issue_nr):
+    lines = body_head(gemeinde, region, config, source_url, note, name, role, issue_nr)
+    lines += ["", "### Änderungen", "", f"{len(added)} neue und {len(removed)} entfallene Regel-Termine."]
+    lines += details("Neue Termine", added)
+    lines += details("Entfallene Termine", removed)
+    lines += ["", "### Termine aus den Regeln", ""] + type_table(events)
+    lines += details("Durch Ausnahmen (z.B. Feiertage) entfallene Termine", excluded)
+    lines += ["", "### Checkliste", "", "- [ ] Regeln, Feiertage und Ersatzdaten gegen die Quelle prüfen"]
+    if has_cache:
+        lines.append("- [ ] Die Region hat auch Daten aus einem Skript (`cache`): keine doppelten Termine")
+    lines += [
+        "- [ ] Kommentare in der Config prüfen (der Editor schreibt die Datei neu)",
+        "- [ ] `CHANGELOG.md` und ggf. News",
+    ]
+    return "\n".join(lines)
+
+
+def pull_body(gemeinde, region, config, events, excluded, source_url, note, name, role, issue_nr,
+              done, open_steps):
+    lines = body_head(gemeinde, region, config, source_url, note, name, role, issue_nr)
+    lines += ["", "### Termine", ""] + type_table(events)
+    lines += details("Durch Ausnahmen (z.B. Feiertage) entfallene Termine", excluded)
+    lines += ["", "### Checkliste", ""]
+    lines += [f"- [x] {d}" for d in done]
+    lines += [f"- [ ] {s}" for s in open_steps]
+    lines += [
+        "- [ ] Regeln, Feiertage und Ersatzdaten gegen die Quelle prüfen",
+        "- [ ] `csv/README.md`: Regionslisten und Abschnitt zur Quelle",
+        "- [ ] Tabelle der Regionstypen in `.claude/skills/jahresupdate/SKILL.md`",
+        "- [ ] `research/gemeinden.csv` neu erzeugen",
+        "- [ ] Stationen (`csv/<region>/<region>_stationen.csv` und `.gitignore`)",
+        "- [ ] News-Beitrag",
+    ]
+    return "\n".join(lines)
 
 
 if __name__ == "__main__":

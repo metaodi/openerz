@@ -1,0 +1,178 @@
+---
+pagetitle: "Regel-Editor – OpenERZ"
+description: "Abfuhrregeln einer Gemeinde erfassen oder ändern, mit Vorschau aller Termine – als Vorschlag für OpenERZ."
+page-layout: custom
+anchor-sections: false
+---
+
+```{=html}
+<section class="oe-section ed" id="editor" aria-labelledby="editor-title" data-api="https://openerz-submit.fly.dev">
+  <div class="oe-container">
+    <div class="oe-section__head">
+      <p class="eyebrow"><a href="mitmachen.html">Gemeinde hinzufügen/ändern</a></p>
+      <h1 id="editor-title">Regel-Editor</h1>
+      <p class="lead">Erfasse die Abfuhrregeln einer Gemeinde – z.B. «Kehricht jeden Dienstag» – und prüfe alle Termine in der Vorschau. Daraus entsteht ein Vorschlag (Pull Request), den wir prüfen, bevor er online geht.</p>
+    </div>
+
+    <div class="mm-notice" id="ed-offline" role="status" hidden>
+      Der Regel-Editor ist im Moment nicht erreichbar. Bitte versuche es später nochmals oder
+      <a href="mitmachen.html#melden">melde die Gemeinde über das Formular</a>.
+    </div>
+    <div class="mm-notice" id="ed-draft" role="status" hidden>
+      Du hast einen nicht abgeschickten Entwurf<span id="ed-draft-name"></span>.
+      <button type="button" class="oe-btn oe-btn--small oe-btn--primary" id="ed-draft-restore">Entwurf laden</button>
+      <button type="button" class="oe-btn oe-btn--small oe-btn--ghost" id="ed-draft-discard">Verwerfen</button>
+    </div>
+
+    <div class="ed-layout">
+      <form class="ed-main" id="ed-form" novalidate onsubmit="return false">
+
+        <!-- 1. Gemeinde -->
+        <fieldset class="oe-card ed-card" id="laden">
+          <legend class="ed-legend"><span class="step-num">1</span> Gemeinde</legend>
+          <div class="ed-mode" role="radiogroup" aria-label="Was möchtest du tun?">
+            <label class="mm-option"><input type="radio" name="ed-mode" value="neu" checked><span><strong>Neue Gemeinde</strong><small>Die Gemeinde fehlt in OpenERZ</small></span></label>
+            <label class="mm-option"><input type="radio" name="ed-mode" value="aendern"><span><strong>Bestehende Gemeinde ändern</strong><small>Regeln laden und anpassen, z.B. fürs neue Jahr</small></span></label>
+          </div>
+
+          <div class="field" id="ed-load-field" hidden>
+            <label for="ed-load">Gemeinde laden</label>
+            <div class="select">
+              <select id="ed-load"><option value="">Gemeinde wählen …</option></select>
+            </div>
+            <p class="hint" id="ed-load-hint">Gemeinden, deren Termine automatisch aus einer Datenquelle stammen, lassen sich hier nicht ändern. Fehler bei diesen Gemeinden bitte <a href="mitmachen.html#melden">melden</a>.</p>
+          </div>
+
+          <div class="ed-grid">
+            <div class="field">
+              <label for="ed-name">Name der Gemeinde <span class="mm-req" aria-hidden="true">*</span></label>
+              <input id="ed-name" type="text" list="ed-gemeinden" maxlength="80" autocomplete="off" placeholder="z.B. Bülach" data-field="name">
+              <datalist id="ed-gemeinden"></datalist>
+            </div>
+            <div class="field">
+              <label for="ed-region">Kürzel (Region)</label>
+              <input id="ed-region" type="text" maxlength="40" autocomplete="off" spellcheck="false" placeholder="z.B. buelach" data-field="region">
+              <p class="hint">Kleinbuchstaben, Ziffern und Bindestriche. Wird im API verwendet.</p>
+            </div>
+            <div class="field">
+              <label for="ed-zip">Postleitzahl</label>
+              <input id="ed-zip" type="text" inputmode="numeric" maxlength="4" placeholder="z.B. 8180" data-field="zip">
+            </div>
+            <div class="field">
+              <label for="ed-kanton">Kanton</label>
+              <div class="select"><select id="ed-kanton" data-field="kanton"></select></div>
+              <p class="hint">Bestimmt die vorgeschlagenen Feiertage.</p>
+            </div>
+            <div class="field">
+              <label for="ed-start">Gültig von</label>
+              <input id="ed-start" type="date" data-field="start">
+            </div>
+            <div class="field">
+              <label for="ed-end">bis</label>
+              <input id="ed-end" type="date" data-field="end">
+              <p class="hint" id="ed-years"></p>
+            </div>
+            <div class="field ed-grid__wide" id="ed-areas-field">
+              <label for="ed-areas">Gebiete <span class="muted">(optional)</span></label>
+              <input id="ed-areas" type="text" maxlength="120" placeholder="z.B. Ost und West" data-field="areas">
+              <p class="hint">Falls die Gemeinde in Gebiete oder Zonen aufgeteilt ist: kurze Beschreibung für die Webseite. Das Gebiet selbst erfasst du bei der Abfallart.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- 2. Abfallarten -->
+        <fieldset class="oe-card ed-card">
+          <legend class="ed-legend"><span class="step-num">2</span> Abfallarten und Regeln</legend>
+          <p class="hint">Füge für jede Abfallart die Regeln hinzu. Ist die Gemeinde in Gebiete aufgeteilt, erfasse die Abfallart einmal pro Gebiet.</p>
+          <div id="ed-collections" class="ed-collections"></div>
+          <div class="ed-add">
+            <div class="select select--small"><select id="ed-add-type" aria-label="Abfallart"></select></div>
+            <button type="button" class="oe-btn oe-btn--ghost oe-btn--small" id="ed-add">+ Abfallart hinzufügen</button>
+          </div>
+        </fieldset>
+
+        <!-- 3. Feiertage -->
+        <fieldset class="oe-card ed-card">
+          <legend class="ed-legend"><span class="step-num">3</span> Feiertage und Ausnahmen</legend>
+          <p class="hint">An diesen Tagen fällt die Abfuhr für alle Abfallarten aus. Gibt es ein Ersatzdatum, zeigt die Vorschau einen Knopf dafür.</p>
+          <div id="ed-holidays" class="ed-holidays"></div>
+          <div class="field">
+            <label for="ed-exclude">Weitere Ausnahmen <span class="muted">(optional)</span></label>
+            <textarea id="ed-exclude" rows="3" data-field="exclude" placeholder="Ein Datum pro Zeile, z.B.&#10;24.12.2027 Heiligabend"></textarea>
+            <p class="hint ed-line-errors" data-errors="exclude"></p>
+          </div>
+        </fieldset>
+
+        <!-- 4. Quelle und Absenden -->
+        <fieldset class="oe-card ed-card">
+          <legend class="ed-legend"><span class="step-num">4</span> Quelle und Absenden</legend>
+          <div class="field">
+            <label for="ed-url">Link zur Quelle</label>
+            <input id="ed-url" type="url" maxlength="500" placeholder="https://www.meine-gemeinde.ch/abfallkalender.pdf" data-field="url">
+            <p class="hint">Zum Beispiel das PDF des Abfallkalenders auf der Webseite der Gemeinde.</p>
+          </div>
+          <div class="field">
+            <label for="ed-note">Bemerkung</label>
+            <textarea id="ed-note" rows="3" maxlength="3000" data-field="note" placeholder="Woher stammen die Regeln? Gibt es Besonderheiten?"></textarea>
+            <p class="hint">Ohne Link: Beschreibe hier, woher die Regeln stammen (z.B. «gedruckter Abfallkalender 2027»).</p>
+          </div>
+          <div class="mm-row">
+            <div class="field">
+              <label for="ed-rolle">Ich bin … <span class="muted">(optional)</span></label>
+              <div class="select">
+                <select id="ed-rolle" data-field="rolle">
+                  <option value="">keine Angabe</option>
+                  <option value="einwohner">Einwohner/in</option>
+                  <option value="gemeinde">bei der Gemeindeverwaltung</option>
+                  <option value="andere">andere</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="ed-person">Name oder Kürzel <span class="muted">(optional, öffentlich)</span></label>
+              <input id="ed-person" type="text" maxlength="80" autocomplete="off" data-field="person">
+            </div>
+          </div>
+          <div class="mm-hp" aria-hidden="true">
+            <label for="ed-website">Website</label>
+            <input id="ed-website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div id="ed-captcha"></div>
+
+          <details class="ed-yaml">
+            <summary>Konfiguration (YAML) anzeigen</summary>
+            <pre><code id="ed-yaml"></code></pre>
+            <button type="button" class="oe-btn oe-btn--ghost oe-btn--small" id="ed-copy">Kopieren</button>
+          </details>
+
+          <p class="mm-error" id="ed-error" role="alert" hidden></p>
+          <div class="mm-actions">
+            <button type="button" class="oe-btn oe-btn--primary oe-btn--lg" id="ed-submit">Vorschlag senden</button>
+            <p class="hint">Dein Vorschlag wird öffentlich als <a href="https://github.com/metaodi/openerz/pulls" rel="noopener">Pull Request auf GitHub</a> sichtbar. Wir prüfen ihn, bevor er online geht.</p>
+          </div>
+        </fieldset>
+
+        <div class="oe-card mm-done" id="ed-done" tabindex="-1" hidden>
+          <h2>Danke!</h2>
+          <p id="ed-done-text">Dein Vorschlag ist angekommen.</p>
+          <p><a class="oe-btn oe-btn--ghost" href="editor.html">Weitere Gemeinde erfassen</a></p>
+        </div>
+      </form>
+
+      <!-- Vorschau -->
+      <div class="oe-card ed-preview" id="ed-preview" role="complementary" aria-labelledby="ed-preview-title" aria-live="polite">
+        <div class="ed-preview__head">
+          <h2 id="ed-preview-title">Vorschau</h2>
+          <span class="hint" id="ed-preview-state"></span>
+        </div>
+        <p class="mm-error" id="ed-preview-error" hidden></p>
+        <div id="ed-summary" class="ed-summary"></div>
+        <div id="ed-excluded"></div>
+        <div id="ed-months" class="ed-months"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="assets/js/editor.js" defer></script>
+```

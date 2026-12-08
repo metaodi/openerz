@@ -78,11 +78,17 @@
         statusEl.appendChild(document.createTextNode(g.name + ' ' + STATUS_TEXT[g.status]));
         if (g.status === 'integriert' && g.region) {
             statusEl.className = 'hint mm-status--ok';
-            var a = document.createElement('a');
-            a.href = 'index.html?region=' + encodeURIComponent(g.region) + '#termine';
-            a.textContent = 'Zu den Terminen';
-            statusEl.appendChild(document.createTextNode(' '));
-            statusEl.appendChild(a);
+            var links = [['index.html?region=' + encodeURIComponent(g.region) + '#termine', 'Zu den Terminen']];
+            if (g.editierbar) {
+                links.push(['editor.html?region=' + encodeURIComponent(g.region), 'Regeln ändern']);
+            }
+            links.forEach(function (l) {
+                var a = document.createElement('a');
+                a.href = l[0];
+                a.textContent = l[1];
+                statusEl.appendChild(document.createTextNode(' '));
+                statusEl.appendChild(a);
+            });
         }
     }
 

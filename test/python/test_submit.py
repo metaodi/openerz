@@ -156,3 +156,117 @@ class MiscTest(SubmitTestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+NEW_CONFIG = textwrap.dedent("""\
+    region: testhausen
+    zip: 9999
+    start_date: 2027-01-01
+    end_date: 2027-12-31
+    status: done
+
+    collections:
+      waste:
+        - schedule:
+            - weekly every Monday
+            - 2027-03-30 # Ersatz für Ostermontag
+      paper:
+        - schedule:
+            - every first Saturday of the month
+
+    exclude:
+      - 2027-03-29 # Ostermontag
+    """)
+
+
+class EditorTest(unittest.TestCase):
+    def setUp(self):
+        import os
+        self.root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        self.github = DryRunGitHub("metaodi/openerz", root=self.root)
+        app = create_app(github=self.github, root=self.root, verify_captcha=lambda token: True)
+        app.testing = True
+        self.client = app.test_client()
+
+    def pr(self, ip="10.0.0.9", **fields):
+        data = {"gemeinde": "Testhausen", "yaml": NEW_CONFIG, "quelle_url": "https://www.testhausen.ch/abfall.pdf"}
+        data.update(fields)
+        return self.client.post("/pr", json=data, headers={"Fly-Client-IP": ip})
+
+    def test_holidays(self):
+        data = self.client.get("/feiertage?jahr=2027&kanton=ZH").get_json()
+        by_name = {h["name"]: h for h in data}
+        self.assertEqual(by_name["Ostermontag"]["date"], "2027-03-29")
+        self.assertTrue(by_name["Berchtoldstag"]["default"])
+        self.assertFalse(by_name["Fronleichnam"]["default"])
+        sz = {h["name"]: h for h in self.client.get("/feiertage?jahr=2027&kanton=SZ").get_json()}
+        self.assertTrue(sz["Fronleichnam"]["default"])
+        self.assertEqual(self.client.get("/feiertage?jahr=2027&kanton=XX").status_code, 400)
+
+    def test_preview_lists_excluded_dates(self):
+        data = self.client.post("/preview", json={"yaml": NEW_CONFIG}).get_json()
+        self.assertEqual(data["excluded"], [{"date": "2027-03-29", "waste_type": "waste", "area": ""}])
+        self.assertIn({"date": "2027-03-30", "waste_type": "waste", "area": ""}, data["events"])
+
+    def test_new_region(self):
+        r = self.pr(gebiete="")
+        self.assertEqual(r.status_code, 200, r.get_json())
+        files = self.github.branches[self.github.pulls[0]["head"]]
+        config = files["config/regions/testhausen.yml"]
+        self.assertTrue(config.startswith("# Testhausen: erfasst mit dem Regel-Editor"))
+        self.assertIn("# Quelle: https://www.testhausen.ch/abfall.pdf", config)
+        self.assertIn("'testhausen',", files["test/test.api.js"])
+        self.assertIn("'testhausen': { name: 'Testhausen' }", files["docs/assets/js/app.js"])
+        self.assertIn("New region `testhausen` (Testhausen)", files["CHANGELOG.md"])
+        pull = self.github.pulls[0]
+        self.assertEqual(pull["title"], "Neue Gemeinde: Testhausen (Regel-Editor)")
+        self.assertEqual(pull["labels"], ["neue-gemeinde"])
+        self.assertIn("- [x] Region in `test/test.api.js` ergänzt", pull["body"])
+        self.assertIn("2027-03-29 `waste`", pull["body"])
+
+    def test_new_region_must_not_exist(self):
+        r = self.pr(yaml=NEW_CONFIG.replace("region: testhausen", "region: embrach"))
+        self.assertEqual(r.status_code, 409)
+        self.assertEqual(self.github.pulls, [])
+
+    def test_new_region_validation(self):
+        self.assertEqual(self.pr(yaml=NEW_CONFIG.replace("status: done", "status: todo")).status_code, 422)
+        self.assertEqual(self.pr(yaml=NEW_CONFIG.replace("region: testhausen", "region: Test Hausen")).status_code, 422)
+        self.assertEqual(self.pr(yaml="region: testhausen\ncache:\n  calendar: x\n").status_code, 422)
+        self.assertEqual(self.pr(quelle_url="").get_json()["field"], "quelle_url")
+        # validation errors do not count for the rate limit (3 pull requests per hour)
+        for _ in range(3):
+            self.assertEqual(self.pr().status_code, 200)
+        self.assertEqual(self.pr().status_code, 429)
+        self.assertEqual(len(self.github.pulls), 3)
+
+    def test_load_region(self):
+        data = self.client.get("/regionen/embrach").get_json()
+        self.assertTrue(data["editierbar"])
+        self.assertEqual(data["config"]["region"], "embrach")
+        self.assertIsInstance(data["config"]["start_date"], str)
+        self.assertFalse(self.client.get("/regionen/adliswil").get_json()["editierbar"])
+        self.assertEqual(self.client.get("/regionen/gibtsnicht").status_code, 404)
+        self.assertEqual(self.client.get("/regionen/..%2Fpackage").status_code, 404)
+
+    def test_update_region(self):
+        with open(f"{self.root}/config/regions/embrach.yml", encoding="utf-8") as f:
+            text = f.read()
+        r = self.pr(gemeinde="Embrach", yaml=text, modus="aendern")
+        self.assertEqual(r.status_code, 422, r.get_json())  # no change
+        changed = text.replace("\nexclude:\n", "\nexclude:\n  - 2026-07-07 # Test\n", 1)
+        self.assertNotEqual(changed, text)
+        r = self.pr(gemeinde="Embrach", yaml=changed, modus="aendern", ip="10.0.0.10")
+        self.assertEqual(r.status_code, 200, r.get_json())
+        self.assertGreater(r.get_json()["removed"], 0)
+        pull = self.github.pulls[0]
+        self.assertEqual(pull["title"], "Gemeinde ändern: Embrach (Regel-Editor)")
+        self.assertEqual(list(self.github.branches[pull["head"]]), ["config/regions/embrach.yml"])
+        self.assertIn("Entfallene Termine", pull["body"])
+
+    def test_update_keeps_cache_and_locked_types(self):
+        with open(f"{self.root}/config/regions/uetikon.yml", encoding="utf-8") as f:
+            text = f.read()
+        r = self.pr(gemeinde="Uetikon", yaml=text.replace("cache/uetikon.csv", "cache/x.csv"), modus="aendern")
+        self.assertEqual(r.status_code, 422)
+        self.assertIn("cache", r.get_json()["error"])

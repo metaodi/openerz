@@ -37,11 +37,11 @@ jobs:
 
       # Browser cachen Dateien von GitHub Pages 10 Minuten. Damit nach einem Deployment nicht
       # die neue Seite mit dem alten Skript/Stil läuft, hängen wir die Commit-ID als Version an.
-      - name: Add version to app.js, mitmachen.js and app.css (cache busting)
+      - name: Add version to the scripts (app.js, mitmachen.js, editor.js) and app.css (cache busting)
         run: |
           find docs/_site -name '*.html' -exec sed -i -E \
-            "s#(assets/(js/(app|mitmachen)\.js|css/app\.css))\"#\1?v=${GITHUB_SHA::8}\"#g" {} +
-          grep -rhoE 'assets/(js/(app|mitmachen)\.js|css/app\.css)\?v=[0-9a-f]+' docs/_site | sort | uniq -c
+            "s#(assets/(js/(app|mitmachen|editor)\.js|css/app\.css))\"#\1?v=${GITHUB_SHA::8}\"#g" {} +
+          grep -rhoE 'assets/(js/(app|mitmachen|editor)\.js|css/app\.css)\?v=[0-9a-f]+' docs/_site | sort | uniq -c
 
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
