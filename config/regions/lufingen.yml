@@ -1,0 +1,42 @@
+region: lufingen
+zip: 8426
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/lufingen.csv
+
+# Grüngut, Altpapier, Karton, Metall, Grubengut und Sonderabfall kommen aus der Tabelle
+# https://www.lufingen.ch/abfalldaten (lufingen.py).
+# Kehricht und Sperrgut werden jeden Montag abgeholt (https://www.lufingen.ch/_rte/regelmaessigeranlass/519),
+# an Feiertagen verschoben. Der Abfallkalender 2027 ist noch nicht publiziert
+# (2026: https://www.lufingen.ch/online-schalter/60475/download).
+# Die Tabelle verschiebt die Kartonsammlung von Ostermontag 2027 auf Dienstag, 30.3.2027;
+# die Kehrichtabfuhr an Ostermontag und Pfingstmontag 2027 ist nach diesem Muster eingetragen.
+# Prüfen, sobald der Abfallkalender 2027 publiziert ist.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  incombustibles: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag

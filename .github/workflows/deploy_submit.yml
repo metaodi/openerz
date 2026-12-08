@@ -1,0 +1,53 @@
+name: Deploy submit service to fly.io
+
+# Deploys the submit service (submit/, form "Gemeinde vorschlagen" on the website) as its own fly app.
+# The image contains research/gemeinden.csv and the region configs (status of each municipality),
+# so changes to these also trigger a deployment.
+#
+# Required secret: FLY_API_TOKEN_SUBMIT (deploy token of the app openerz-submit,
+# `flyctl tokens create deploy -a openerz-submit`)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'submit/**'
+      - 'openerzpy/**'
+      - 'config/**'
+      - 'research/gemeinden.csv'
+      - 'pyproject.toml'
+      - 'uv.lock'
+      - '.github/workflows/deploy_submit.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-submit
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Run tests
+        run: |
+          uv sync --locked --all-extras --dev
+          uv run python -m unittest discover -s test/python
+
+      - uses: superfly/flyctl-actions/setup-flyctl@v1
+
+      - name: Deploy
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN_SUBMIT }}
+        run: >-
+          flyctl deploy . --remote-only --ha=false
+          --config submit/fly.toml
+          --dockerfile submit/Dockerfile
+          --ignorefile submit/Dockerfile.dockerignore

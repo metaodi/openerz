@@ -30,6 +30,8 @@ website:
         text: Gemeinden
       - href: news.qmd
         text: News
+      - href: mitmachen.qmd
+        text: Gemeinde hinzufügen/ändern
       - href: api.qmd
         text: API
     right:

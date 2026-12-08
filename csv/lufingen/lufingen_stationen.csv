@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"lufingen",8426,"Lufingen, Werkgebäude",True,False,False,False,"Mülistrasse 11, beim Werkgebäude"
+"lufingen",8426,"Lufingen, Aspstrasse",False,True,True,True,"Aspstrasse 2"
+"lufingen",8426,"Augwil, Vordermarchlen",False,True,True,True,"Augwilerstrasse"

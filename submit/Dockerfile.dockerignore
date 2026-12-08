@@ -1,0 +1,11 @@
+*
+!pyproject.toml
+!uv.lock
+!setup.py
+!openerzpy/
+!config/waste_types.yml
+!config/regions/
+!research/gemeinden.csv
+!submit/
+**/__pycache__
+submit/fly.toml
