@@ -76,6 +76,12 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
 - **Google Calendar**: Wollerau publiziert pro Abfallart einen öffentlichen Google-Kalender. Die Links «In Google Kalender abonnieren»
   (`https://calendar.google.com/calendar/u/0?cid=<base64>`) enthalten die Kalender-ID base64-kodiert, das ICS liegt unter
   `https://calendar.google.com/calendar/ical/<Kalender-ID>/public/basic.ics` (mit RRULE, EXDATE und RECURRENCE-ID).
+- **KEWY** (Zweckverband Kehrichtorganisation Wyland, `kewy.ch`, WordPress): sammelt Kehricht und Sperrgut für
+  18 der 20 Gemeinden im Bezirk Andelfingen (alle ausser Feuerthalen und Flurlingen). Der Tourenplan
+  (`/wp-content/uploads/Tourenplan-Kehrichtabfuhr.pdf`) legt einen Wochentag pro Gemeinde bzw. Ortsteil fest
+  (z.B. Andelfingen Di, Humlikon Mo, Adlikon Mi), die Feiertagsverschiebungen stehen jährlich in
+  `/wp-content/uploads/Verschiebung-<jahr>.pdf`. Damit ist Kehricht für jede KEWY-Gemeinde als Regel-Config abbildbar,
+  die übrigen Abfallarten (Grüngut, Papier, Häckseldienst) organisiert jede Gemeinde selbst.
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
 - **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
   und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`
