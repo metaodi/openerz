@@ -7,6 +7,7 @@ import sys
 from pprint import pformat
 from openerzpy.parse import parse_config
 import pathlib
+import yaml
 
 __location__ = os.path.realpath(
     os.path.join(
@@ -27,6 +28,8 @@ logging.captureWarnings(True)
 
 try:
     regions = {}
+    with open(os.path.join(__location__, 'config', 'holidays.yml'), encoding='utf-8') as f:
+        holiday_names = {h['name'] for h in yaml.safe_load(f)['holidays']}
     directory = os.path.join(__location__, 'config', 'regions')
     for config_path in pathlib.Path(directory).glob('*.yml'):
         # validate config
@@ -35,6 +38,9 @@ try:
         missing = [k for k in parse_config.REQUIRED_METADATA if k not in config]
         if missing:
             raise Exception(f"{config_path}: missing {', '.join(missing)} (metadata of the region)")
+        unknown = set(config.get('holidays_except', [])) - holiday_names
+        if unknown:
+            raise Exception(f"{config_path}: unknown holidays in holidays_except: {', '.join(sorted(unknown))}")
         if config['region'] != config_path.stem:
             raise Exception(f"{config_path}: region must be named like the file ({config_path.stem})")
 

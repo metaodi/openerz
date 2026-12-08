@@ -140,7 +140,7 @@
         return {
             mode: 'neu', loaded: null, name: '', region: '', regionTouched: false, zip: '', kanton: 'ZH',
             start: year + '-01-01', end: year + '-12-31', areas: '', notes: [], cache: null,
-            // further metadata of the region that the editor keeps as it is (bfs, area_type, places)
+            // further metadata of the region that the editor keeps as it is (bfs, area_type, places, holidays_except)
             meta: {},
             collections: [], holidays: {}, loadedYears: [], exclude: '',
             url: '', note: '', rolle: '', person: ''
@@ -251,6 +251,9 @@
         if (meta.places && meta.places.length) {
             out.push('places: ' + JSON.stringify(meta.places));
         }
+        if (meta.holidays_except && meta.holidays_except.length) {
+            out.push('holidays_except: ' + JSON.stringify(meta.holidays_except));
+        }
         if (/^\d{4}$/.test(state.zip)) { out.push('zip: ' + state.zip); }
         out.push('start_date: ' + state.start);
         out.push('end_date: ' + state.end);
@@ -314,7 +317,7 @@
         s.name = cfg.name || data.name;
         s.kanton = cfg.canton || (g && g.kanton) || 'ZH';
         s.areas = cfg.area_label || '';
-        ['bfs', 'area_type', 'places'].forEach(function (k) { if (cfg[k]) { s.meta[k] = cfg[k]; } });
+        ['bfs', 'area_type', 'places', 'holidays_except'].forEach(function (k) { if (cfg[k]) { s.meta[k] = cfg[k]; } });
         s.start = String(cfg.start_date);
         s.end = String(cfg.end_date);
         s.notes = data.notizen || [];

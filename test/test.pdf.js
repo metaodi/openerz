@@ -30,6 +30,14 @@ describe('PDF calendar (test.pdf)', function() {
             should(result['2027-05-01']).be.undefined();
         });
 
+        it('should skip the holidays in holidays_except of the region', function() {
+            var seon = holidays.holidays(2027, 'seon', 'de');
+            seon['2027-01-02'].should.equal('Berchtoldstag');
+            should(seon['2027-05-27']).be.undefined();  // Fronleichnam
+            should(seon['2027-11-01']).be.undefined();  // Allerheiligen
+            holidays.holidays(2027, 'wettingen', 'de')['2027-05-27'].should.equal('Fronleichnam');
+        });
+
         it('should take the canton from the config of the region', function() {
             holidays.canton('luzern').should.equal('LU');
             holidays.canton('unknown').should.equal('ZH');

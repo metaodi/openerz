@@ -113,6 +113,9 @@ def load_config(config_path):
         Optional("area_type"): Or("street", "zip"),
         # villages of the municipality the search of the website should find as well
         Optional("places"): [And(str, len)],
+        # holidays of the canton (config/holidays.yml) that do not apply to this region,
+        # e.g. Fronleichnam in the reformed districts of Aargau
+        Optional("holidays_except"): [And(str, len)],
         Optional("exclude"): Or([Or(str, And(date, Use(lambda n: n.isoformat())))], None),
         Optional("cache"): {
             Optional("calendar"): And(str, len),

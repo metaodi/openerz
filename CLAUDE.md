@@ -9,8 +9,9 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
 - Die Config enthält auch die Metadaten der Region (Pflicht: `name`, `canton`, `bfs`; optional `area_label`,
   `area_type: street|zip`, `places`). API (`/api/regions.json`), Webseite, PDF-Kalender, Editor und
   `research/build_*.py` lesen sie von dort; es gibt keine separaten Listen mehr in `app.js` oder `lib/`.
-- Feiertage pro Kanton stehen in `config/holidays.yml` (PDF-Kalender und Regel-Editor). Welche Termine an
-  Feiertagen ausfallen, steht weiterhin in `exclude` der Region-Config.
+- Feiertage pro Kanton stehen in `config/holidays.yml` (PDF-Kalender und Regel-Editor). Gilt ein Feiertag des Kantons
+  in einer Region nicht (z.B. Fronleichnam in den reformierten Bezirken des Aargaus), steht er in `holidays_except`
+  der Region-Config. Welche Termine an Feiertagen ausfallen, steht weiterhin in `exclude`.
 - `generate_csvs.sh` führt zuerst `csv/<region>/<region>.py` aus (falls vorhanden).
   Danach hängt es für jede Config mit `status: done` die Termine aus den Regeln an (`generate_from_config.py`).
   Kommt eine Abfallart aus Skript **und** Regel, dürfen sich die Daten nicht überschneiden, sonst entstehen Duplikate.
