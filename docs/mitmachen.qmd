@@ -1,6 +1,6 @@
 ---
-pagetitle: "Gemeinde vorschlagen – OpenERZ"
-description: "Deine Gemeinde fehlt in OpenERZ? Sag uns, wo ihre Abfuhrtermine publiziert sind – ganz ohne Konto."
+pagetitle: "Gemeinde hinzufügen oder ändern – OpenERZ"
+description: "Deine Gemeinde fehlt in OpenERZ oder ihre Termine stimmen nicht? Melde die Quelle oder erfasse die Regeln selbst – ganz ohne Konto."
 page-layout: custom
 anchor-sections: false
 ---
@@ -10,15 +10,36 @@ anchor-sections: false
   <div class="oe-container oe-container--narrow">
     <div class="oe-section__head">
       <p class="eyebrow">Mitmachen</p>
-      <h1 id="vorschlagen-title">Gemeinde vorschlagen</h1>
-      <p class="lead">Deine Gemeinde fehlt? Sag uns, wo sie ihre Abfuhrtermine publiziert. Ein Link zum Abfallkalender genügt – ein Konto brauchst du nicht.</p>
+      <h1 id="vorschlagen-title">Gemeinde hinzufügen oder ändern</h1>
+      <p class="lead">Deine Gemeinde fehlt oder ihre Termine stimmen nicht? Hilf mit – ein Konto brauchst du nicht. Alle Vorschläge prüfen wir, bevor sie online gehen.</p>
     </div>
 
-    <ol class="mm-steps" aria-label="So geht es weiter">
-      <li><span class="step-num">1</span><div><strong>Du meldest die Quelle</strong><p>Einen Link – oder die Regeln, wenn der Kalender nicht online ist.</p></div></li>
-      <li><span class="step-num">2</span><div><strong>Wir prüfen sie</strong><p>Deine Meldung erscheint öffentlich als Issue auf GitHub.</p></div></li>
-      <li><span class="step-num">3</span><div><strong>Die Gemeinde kommt dazu</strong><p>Neue Gemeinden kündigen wir in den <a href="news.html">News</a> an.</p></div></li>
-    </ol>
+    <ul class="mm-paths" aria-label="Wie möchtest du helfen?">
+      <li>
+        <a class="mm-path" href="#melden">
+          <strong>Gemeinde melden</strong>
+          <span>Du kennst die Quelle: ein Kalender-Abo, ein PDF oder eine Webseite der Gemeinde. Ein Link genügt.</span>
+          <span class="mm-path__cta">Zum Formular ↓</span>
+        </a>
+      </li>
+      <li>
+        <a class="mm-path" href="editor.html">
+          <strong>Regeln erfassen</strong>
+          <span>Du kennst die Abfuhrregeln, z.B. aus dem gedruckten Abfallkalender: «Kehricht jeden Dienstag».</span>
+          <span class="mm-path__cta">Zum Regel-Editor →</span>
+        </a>
+      </li>
+      <li>
+        <a class="mm-path" href="editor.html#laden">
+          <strong>Gemeinde ändern</strong>
+          <span>Die Termine einer Gemeinde stimmen nicht oder der Kalender fürs neue Jahr ist da.</span>
+          <span class="mm-path__cta">Regeln laden und ändern →</span>
+        </a>
+      </li>
+    </ul>
+
+    <h2 class="mm-form-title" id="melden">Gemeinde melden</h2>
+    <p class="muted">Deine Meldung erscheint öffentlich als Issue auf GitHub. Neue Gemeinden kündigen wir in den <a href="news.html">News</a> an.</p>
 
     <div class="mm-notice" id="mm-offline" role="status" hidden>
       Das Formular ist im Moment nicht erreichbar. Du kannst deinen Vorschlag direkt
@@ -41,7 +62,7 @@ anchor-sections: false
           <label class="mm-option"><input type="radio" name="quelle_typ" value="pdf"><span><strong>PDF</strong><small>Abfallkalender oder Merkblatt auf der Webseite der Gemeinde</small></span></label>
           <label class="mm-option"><input type="radio" name="quelle_typ" value="html"><span><strong>Webseite</strong><small>Tabelle oder Liste mit Terminen</small></span></label>
           <label class="mm-option"><input type="radio" name="quelle_typ" value="app"><span><strong>App / Online-Dienst</strong><small>z.B. entsorglos oder eine Gemeinde-App</small></span></label>
-          <label class="mm-option"><input type="radio" name="quelle_typ" value="papier"><span><strong>Nicht online</strong><small>Nur gedruckt – ich beschreibe die Regeln</small></span></label>
+          <label class="mm-option"><input type="radio" name="quelle_typ" value="papier"><span><strong>Nicht online</strong><small>Nur gedruckt – ich beschreibe die Regeln oder erfasse sie im <a href="editor.html">Regel-Editor</a></small></span></label>
           <label class="mm-option"><input type="radio" name="quelle_typ" value="unbekannt" checked><span><strong>Weiss nicht</strong><small>Ich habe nur einen Link</small></span></label>
         </div>
       </fieldset>
@@ -94,7 +115,7 @@ anchor-sections: false
     <div class="oe-card mm-done" id="mm-done" tabindex="-1" hidden>
       <h2>Danke!</h2>
       <p id="mm-done-text">Dein Vorschlag ist angekommen.</p>
-      <p><a class="oe-btn oe-btn--ghost" href="mitmachen.html">Weitere Gemeinde vorschlagen</a></p>
+      <p><a class="oe-btn oe-btn--ghost" href="mitmachen.html#melden">Weitere Gemeinde melden</a> <a class="oe-btn oe-btn--ghost" href="editor.html">Regeln erfassen</a></p>
     </div>
   </div>
 </section>
