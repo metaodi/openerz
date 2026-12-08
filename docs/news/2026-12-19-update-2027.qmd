@@ -10,6 +10,8 @@ draft: true
 
 OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im Limmattal, im Glattal und erstmals im Kanton Schwyz: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf**, **Unterengstringen**, **Schlieren**, **Oberengstringen**, **Birmensdorf**, **Urdorf**, **Volketswil**, **Schwerzenbach** und **Galgenen** verfügbar.
 
+Ausserdem ist der Kanton Basel-Stadt jetzt komplett: Zu Basel kommen **Riehen** und **Bettingen** dazu.
+
 | Gemeinde | Abfallarten | Daten bis |
 |----------|-------------|-----------|
 | Stäfa | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall | 31.12.2026 |
@@ -27,10 +29,12 @@ OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im
 | Volketswil | Kehricht, Grüngut, Altpapier, Karton, Metall, Grubengut, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Schwerzenbach | Kehricht, Grüngut, Altpapier, Karton, Metall, Deponiegut, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Galgenen | Kehricht, Grüngut, Altpapier, Karton, Sperrgut | 31.12.2027 |
+| Riehen | Kehricht, Grüngut, Altpapier, Karton, Sperrgut | 31.12.2027 |
+| Bettingen | Kehricht, Grüngut, Altpapier, Karton, Sperrgut | 31.12.2027 |
 
-**Wallisellen** ist in die Gebiete *Blau* und *Gelb* aufgeteilt, **Schlieren** und **Urdorf** in *West* und *Ost*, **Volketswil** in die Abfuhrkreise *1* bis *4* (nur Kehricht und Sperrgut), **Galgenen** in *Galgenen* (Dorf und Siebnen-Galgenen), *Hinterberg* (mit Stöckli) und *Vorderberg* – bitte beim Abonnieren das eigene Gebiet wählen. Die anderen Gemeinden sind nicht in Gebiete aufgeteilt – Gemeinde wählen, Abfallarten auswählen und abonnieren, fertig.
+**Wallisellen** ist in die Gebiete *Blau* und *Gelb* aufgeteilt, **Schlieren** und **Urdorf** in *West* und *Ost*, **Volketswil** in die Abfuhrkreise *1* bis *4* (nur Kehricht und Sperrgut), **Galgenen** in *Galgenen* (Dorf und Siebnen-Galgenen), *Hinterberg* (mit Stöckli) und *Vorderberg*, **Riehen** in *Zone 1* und *Zone 2* – bitte beim Abonnieren das eigene Gebiet wählen. Die anderen Gemeinden sind nicht in Gebiete aufgeteilt – Gemeinde wählen, Abfallarten auswählen und abonnieren, fertig.
 
-Für **Stäfa** folgen die Termine für 2027, sobald die Gemeinde ihren neuen Kalender publiziert hat. In **Uetikon am See** basieren die wöchentlichen Abfuhren 2027 (Kehricht, Sperrgut, Grüngut) auf dem Muster des aktuellen Entsorgungskalenders und werden geprüft, sobald der Kalender 2027 erscheint. Für **Hochfelden** und **Volketswil** sind erst die Termine ab 2027 verfügbar. **Unterengstringen** publiziert jeweils die Termine für die nächsten zwölf Monate, die weiteren Termine werden laufend ergänzt. In **Urdorf** und **Birmensdorf** werden die Ersatzdaten an Feiertagen 2027 geprüft bzw. ergänzt, sobald die Abfallkalender 2027 erscheinen.
+Für **Stäfa** folgen die Termine für 2027, sobald die Gemeinde ihren neuen Kalender publiziert hat. In **Uetikon am See** basieren die wöchentlichen Abfuhren 2027 (Kehricht, Sperrgut, Grüngut) auf dem Muster des aktuellen Entsorgungskalenders und werden geprüft, sobald der Kalender 2027 erscheint. Für **Hochfelden** und **Volketswil** sind erst die Termine ab 2027 verfügbar. **Unterengstringen** publiziert jeweils die Termine für die nächsten zwölf Monate, die weiteren Termine werden laufend ergänzt. Die Abfuhren in **Bettingen** übernimmt der Werkhof Riehen, die Termine entsprechen der Zone 2 von Riehen. In **Urdorf** und **Birmensdorf** werden die Ersatzdaten an Feiertagen 2027 geprüft bzw. ergänzt, sobald die Abfallkalender 2027 erscheinen.
 
 ## Update für Gemeinden
 
