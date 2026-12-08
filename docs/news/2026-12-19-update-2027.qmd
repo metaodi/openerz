@@ -8,7 +8,7 @@ draft: true
 
 ## Neue Gemeinden
 
-OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im Limmattal, im Glattal, im Zürcher Oberland, erstmals im Zürcher Weinland und erstmals im Kanton Schwyz: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf**, **Unterengstringen**, **Schlieren**, **Oberengstringen**, **Birmensdorf**, **Urdorf**, **Volketswil**, **Schwerzenbach**, **Pfäffikon ZH**, **Lufingen**, **Oberembrach**, **Opfikon**, **Feuerthalen**, **Dachsen**, **Galgenen**, **Wollerau** und **Freienbach** verfügbar.
+OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im Limmattal, im Glattal, im Zürcher Oberland, erstmals im Zürcher Weinland und erstmals im Kanton Schwyz: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf**, **Unterengstringen**, **Schlieren**, **Oberengstringen**, **Birmensdorf**, **Urdorf**, **Volketswil**, **Schwerzenbach**, **Pfäffikon ZH**, **Lufingen**, **Oberembrach**, **Opfikon**, **Feuerthalen**, **Dachsen**, **Buch am Irchel**, **Henggart**, **Galgenen**, **Wollerau** und **Freienbach** verfügbar.
 
 Mit Wollerau und Freienbach (mit Pfäffikon SZ, Wilen, Bäch und Hurden) ist das linke Zürichseeufer jetzt von Zürich bis Hurden komplett.
 
@@ -36,6 +36,8 @@ Ausserdem ist der Kanton Basel-Stadt jetzt komplett: Zu Basel kommen **Riehen** 
 | Pfäffikon ZH | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Feuerthalen | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall | 31.12.2027 |
 | Dachsen | Kehricht, Grüngut, Altpapier, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
+| Buch am Irchel | Kehricht, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
+| Henggart | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Galgenen | Kehricht, Grüngut, Altpapier, Karton, Sperrgut | 31.12.2027 |
 | Wollerau | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Häckseldienst | 31.12.2027 |
 | Freienbach | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Häckseldienst | 31.12.2027 |
@@ -44,7 +46,7 @@ Ausserdem ist der Kanton Basel-Stadt jetzt komplett: Zu Basel kommen **Riehen** 
 
 **Wallisellen** ist in die Gebiete *Blau* und *Gelb* aufgeteilt, **Schlieren** und **Urdorf** in *West* und *Ost*, **Volketswil** in die Abfuhrkreise *1* bis *4* (nur Kehricht und Sperrgut), **Pfäffikon ZH** in die Sammelkreise *1* bis *3* (Kehricht, Sperrgut und Grüngut), **Galgenen** in *Galgenen* (Dorf und Siebnen-Galgenen), *Hinterberg* (mit Stöckli) und *Vorderberg*, **Riehen** in *Zone 1* und *Zone 2*, **Oberembrach** in *Dorf* und *Weiler* (nur Kehricht und Sperrgut), **Opfikon** in *Glattpark* und *Stadt* (nur Karton, im Glattpark gibt es zusätzliche Sammlungen), **Freienbach** beim Altpapier in *Pfäffikon / Hurden* und *Wilen, Bäch, Freienbach* – bitte beim Abonnieren das eigene Gebiet wählen. Die anderen Gemeinden sind nicht in Gebiete aufgeteilt – Gemeinde wählen, Abfallarten auswählen und abonnieren, fertig.
 
-Für **Stäfa** folgen die Termine für 2027, sobald die Gemeinde ihren neuen Kalender publiziert hat. In **Uetikon am See** basieren die wöchentlichen Abfuhren 2027 (Kehricht, Sperrgut, Grüngut) auf dem Muster des aktuellen Entsorgungskalenders und werden geprüft, sobald der Kalender 2027 erscheint. Für **Hochfelden** und **Volketswil** sind erst die Termine ab 2027 verfügbar, für **Freienbach** die Termine ab Dezember 2026. **Unterengstringen** publiziert jeweils die Termine für die nächsten zwölf Monate, die weiteren Termine werden laufend ergänzt. Die Abfuhren in **Bettingen** übernimmt der Werkhof Riehen, die Termine entsprechen der Zone 2 von Riehen. In **Urdorf**, **Birmensdorf** und **Lufingen** werden die Ersatzdaten an Feiertagen 2027 geprüft bzw. ergänzt, sobald die Abfallkalender 2027 erscheinen.
+Für **Stäfa** folgen die Termine für 2027, sobald die Gemeinde ihren neuen Kalender publiziert hat. In **Uetikon am See** basieren die wöchentlichen Abfuhren 2027 (Kehricht, Sperrgut, Grüngut) auf dem Muster des aktuellen Entsorgungskalenders und werden geprüft, sobald der Kalender 2027 erscheint. Für **Hochfelden**, **Volketswil** und **Buch am Irchel** sind erst die Termine ab 2027 verfügbar, für **Freienbach** und **Henggart** die Termine ab Dezember 2026. **Unterengstringen** publiziert jeweils die Termine für die nächsten zwölf Monate, die weiteren Termine werden laufend ergänzt. Die Abfuhren in **Bettingen** übernimmt der Werkhof Riehen, die Termine entsprechen der Zone 2 von Riehen. In **Urdorf**, **Birmensdorf** und **Lufingen** werden die Ersatzdaten an Feiertagen 2027 geprüft bzw. ergänzt, sobald die Abfallkalender 2027 erscheinen.
 
 ## Update für Gemeinden
 

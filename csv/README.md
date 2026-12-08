@@ -19,6 +19,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bassersdorf`
     - `bettingen`
     - `birmensdorf`
+    - `buch-am-irchel`
     - `dachsen`
     - `duebendorf`
     - `embrach`
@@ -27,6 +28,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `galgenen`
     - `glattfelden`
     - `gossau-zh`
+    - `henggart`
     - `hochfelden`
     - `hombrechtikon`
     - `horgen`
@@ -96,6 +98,7 @@ The collection stations must be available as CSV with the following structure:
     - `bassersdorf`
     - `bettingen`
     - `birmensdorf`
+    - `buch-am-irchel`
     - `dachsen`
     - `duebendorf`
     - `embrach`
@@ -104,6 +107,7 @@ The collection stations must be available as CSV with the following structure:
     - `galgenen`
     - `glattfelden`
     - `gossau-zh`
+    - `henggart`
     - `hochfelden`
     - `hombrechtikon`
     - `horgen`
@@ -421,7 +425,19 @@ Dachsen publishes a yearly Entsorgungskalender as PDF ([2026](https://www.dachse
 The data is transferred manually into rules in the config file [`dachsen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/dachsen.yml).
 Waste and bulky goods are collected by the [Kehrichtorganisation Wyland (KEWY)](https://kewy.ch/kehricht/), which also publishes the replacement dates for public holidays.
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen and Dachsen
+### Buch am Irchel
+
+Buch am Irchel publishes a yearly [Abfallkalender as PDF](https://www.buchamirchel.ch/_doc/1044511) and the dates of the paper, chipping service and special waste collections in the [rule texts on the municipality website](https://www.buchamirchel.ch/abfalldaten) (i-web).
+The data is transferred manually into rules in the config file [`buch-am-irchel.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buch-am-irchel.yml).
+Waste and bulky goods are collected by the [Kehrichtorganisation Wyland (KEWY)](https://kewy.ch/kehricht/).
+
+### Henggart
+
+Henggart lists the collections of organic waste, paper and cardboard, the chipping service and special waste in a [table on the municipality website](https://www.henggart.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache. Place and time of the special waste collection are read from the detail page of the event.
+The script to generate the CSV is `henggart.py`. Waste and bulky goods (every Wednesday, collected by the [KEWY](https://kewy.ch/kehricht/)) are generated from rules in the config file [`henggart.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/henggart.yml).
+
+### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel and Henggart
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
