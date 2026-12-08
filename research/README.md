@@ -74,5 +74,8 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   Nützlich sind die dort verlinkten Merkblätter pro Gemeinde (`/media/<jahr>/<monat>/<ortschaft>-…-<jahr>.pdf`),
   die oft früher online sind als auf der Gemeinde-Website. Kehricht folgt einer Wochenregel (Galgenen: `config/regions/galgenen.yml`).
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
+- **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
+  und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`
+  (die IDs stehen in den Links `calendar/u/0/embed?src=<id>@group.calendar.google.com` auf der Seite `/kalender`).
 - **TYPO3**: Schwerzenbach legt ICS-Dateien pro Jahr (gesamt und pro Abfallart) unter
   `/fileadmin/user_upload/Abfall_und_Entsorgung/digitaler_Abfallkalender_<jahr>/` ab.

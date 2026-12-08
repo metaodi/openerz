@@ -104,14 +104,14 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 159,Uetikon am See,ZH,Meilen,6663,8707,uetikon,integriert,https://www.uetikonamsee.ch/abfalldaten,html+pdf,i-web,,"i-web-Tabelle icmsTable-abfallsammlung (JSON in data-entities) mit Einzeldaten, 2027 bereits online, keine Abfallkreise; gleiches Format wie Dübendorf; PDF 2026: https://www.uetikonamsee.ch/_doc/6471407"
 160,Zumikon,ZH,Meilen,5754,8126,,recherchiert,https://www.zumikon.ch/_doc/6456584,pdf,i-web,,PDF 2026
 161,Zollikon,ZH,Meilen,13584,8125 8702,,recherchiert,https://www.zollikon.ch/_docn/6410276/Entsorgungskalender_2026.pdf,pdf,i-web,,"PDF 2026; Termine auch auf localcities.ch (https://www.localcities.ch/de/entsorgung/zollikon/477, per JavaScript geladen)"
-172,Fehraltorf,ZH,Pfäffikon,6883,8308 8320,,offen,,,,,
-173,Hittnau,ZH,Pfäffikon,3970,8335,,offen,,,,,
-176,Lindau,ZH,Pfäffikon,5871,8310 8312 8315 8317,,offen,,,,,
-177,Pfäffikon,ZH,Pfäffikon,12750,8330 8331 8623,,offen,,,,,
-178,Russikon,ZH,Pfäffikon,4634,8322 8332,,offen,,,,,
-180,Weisslingen,ZH,Pfäffikon,3496,8308 8484 8486,,offen,,,,,
-181,Wila,ZH,Pfäffikon,2113,8492 8493,,offen,,,,,
-182,Wildberg,ZH,Pfäffikon,1013,8322 8488 8489,,offen,,,,,
+172,Fehraltorf,ZH,Pfäffikon,6883,8308 8320,,recherchiert,https://www.fehraltorf.ch/_docn/7393015/Entsorgungsplan_2027.pdf,pdf,i-web,,"Entsorgungsplan 2027 als PDF (Sonderabfallmobil 23.3. und 12.10.2027); i-web-Regeltexte: Kehricht Di, Grüngut Mi; als Regel-Config machbar"
+173,Hittnau,ZH,Pfäffikon,3970,8335,,recherchiert,https://www.hittnau.ch/_docn/6424160/Abfallkalender_2026.pdf,pdf,i-web,,"Abfallkalender 2026 als PDF (/abfallkalender); i-web-Tabelle nur mit nächster Karton-, Papier- und Grüngutsammlung; Kehricht/Sperrgut jeden Montag; 2027 noch nicht publiziert"
+176,Lindau,ZH,Pfäffikon,5871,8310 8312 8315 8317,,recherchiert,https://www.lindau.ch/_docn/7352212/Abfallkalender_2027.pdf,html+pdf,i-web,,"Abfallkalender 2027 als PDF; Kehricht/Sperrgut grundsätzlich jeden Mittwoch; i-web-Tabelle nur mit den Terminen der nächsten Wochen (Kehricht, Grüngut, Papier und Karton)"
+177,Pfäffikon,ZH,Pfäffikon,12750,8330 8331 8623,,kandidat,https://www.gwpzh.ch/kalender,ics+pdf,Webflow (Gemeindewerke),Gemeindewerke Pfäffikon (GWP),"Abfall über die Gemeindewerke (gwpzh.ch, nicht pfaeffikon.ch, WordPress); 8 öffentliche Google-Kalender (ICS unter calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics) mit Terminen 2019-2027: Kehricht/Sperrgut Sammelkreis 1 bzw. 2+3, Grüngut Sammelkreis 1, 2, 3 (inkl. Häckseldienst, Kompostabgabe), Altpapier, Karton, Sonderabfall/Bring- und Holtag; Entsorgungsplan 2026 als PDF"
+178,Russikon,ZH,Pfäffikon,4634,8322 8332,,recherchiert,https://www.russikon.ch/_docn/6268258/Abfallkalender_Russikon_2026.pdf,pdf,i-web,,Abfallkalender 2026 als PDF; Kehricht/Sperrgut jeden Freitag; 2027 noch nicht publiziert
+180,Weisslingen,ZH,Pfäffikon,3496,8308 8484 8486,,recherchiert,https://www.weisslingen.ch/abfallsammlung,html,i-web,,"Regeltexte auf /abfallsammlung mit Ausnahmen 2026: Kehricht/Sperrgut jeden Freitag, Grüngut jeden Donnerstag (Winter alle zwei Wochen); Christbaumabfuhr 7.1.2027; Daten 2027 noch nicht publiziert"
+181,Wila,ZH,Pfäffikon,2113,8492 8493,,recherchiert,https://www.wila.ch/public/upload/assets/2963/GemWila_Entsorgungskalender26.pdf,pdf,GOViS,,"Entsorgungskalender 2026 als PDF (Dienstleistungen A-Z, service/463); 2027 noch nicht publiziert"
+182,Wildberg,ZH,Pfäffikon,1013,8322 8488 8489,,recherchiert,https://www.wildberg.ch/abfalldaten,html,i-web,,"i-web-Regeltexte mit Daten 2026 (Grüngut, Karton viermal, Papier viermal); Kehricht/Sperrgut jeden Mittwoch; Daten 2027 noch nicht publiziert"
 191,Dübendorf,ZH,Uster,32571,8044 8051 8600 8603,duebendorf,integriert,,,,,
 192,Egg,ZH,Uster,8815,8127 8132 8133,,recherchiert,https://www.egg.ch/_docn/6437477/Abfallkalender_2026.pdf,pdf,i-web,,"Abfallkalender 2026 als PDF (/entsorgung/93397); i-web-Tabelle nur mit Christbaumsammlung, keine Regeltexte; 2027 noch nicht publiziert"
 193,Fällanden,ZH,Uster,9637,8117 8118 8121,,kandidat,https://www.faellanden.ch/abfalldaten,html+pdf,i-web,,"i-web-Tabelle mit Einzeldaten bis 12.2027 (Grobmetall, Karton, Häckselservice, Sonderabfall); Regeltexte: Kehricht/Sperrgut jeden Freitag (Karfreitag: Donnerstag), Grüngut März-Nov. jeden Dienstag, Dez.-Feb. jeden zweiten Dienstag, Papier i.d.R. letzter Samstag im Monat; Abfallkalender 2026 als PDF (_doc/6606329), 2027 noch nicht publiziert; zurückgestellt: Papier hat Einzeldaten mit Gebieten (z.B. «Papier MGF, OVB»), deshalb erst mit dem Abfallkalender 2027 integrierbar"
@@ -156,6 +156,6 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 293,Wädenswil,ZH,Horgen,25704,8804 8820 8824 8825,waedenswil,integriert,,,,,
 294,Elgg,ZH,Winterthur,5175,8353 8354 8355 8523,,offen,,,,,
 295,Horgen,ZH,Horgen,24549,6340 8135 8810 8815 8816,horgen,integriert,,,,,
-296,Illnau-Effretikon,ZH,Pfäffikon,17756,8307 8308 8314 8482 8483,,offen,,,,,
-297,Bauma,ZH,Pfäffikon,5112,8493 8494 8499,,offen,,,,,
+296,Illnau-Effretikon,ZH,Pfäffikon,17756,8307 8308 8314 8482 8483,,kandidat,https://www.ilef.ch/abfalldaten,html+pdf,i-web,,"i-web-Tabelle mit Einzeldaten bis 12.2027 (Karton, Altpapier, Kompostabgabe, Bring- und Holtag), Gartenabraum nur Dez. 2026; Regeltexte: Kehricht/Sperrgut Kreis 1 Mo, Kreise 2+4 Mi, Kreis 3 Do; Gartenabraum Kreise 1+4 Di, Kreise 2+3 Mo (Jan., Feb., Dez. alle zwei Wochen); Feiertage «in der Agenda»; Abfallkalender 2026 als PDF (_doc/6451601), 2027 noch nicht publiziert"
+297,Bauma,ZH,Pfäffikon,5112,8493 8494 8499,,recherchiert,https://www.bauma.ch/_docn/6515201/Recyclingkalender_2026.pdf,pdf,i-web,,Recyclingkalender 2026 als PDF; i-web-Tabellen leer; 2027 noch nicht publiziert
 298,Wiesendangen,ZH,Winterthur,6798,8542 8543 8544 8546,wiesendangen,integriert,,,,,
