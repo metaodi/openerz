@@ -1,0 +1,67 @@
+region: nuerensdorf
+name: Nürensdorf
+canton: ZH
+bfs: 64
+places: [Oberwil, Breite]
+zip: 8309
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 (https://www.nuerensdorf.ch/public/upload/assets/3779/Abfallkalender%202027.pdf)
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      # Auffahrt (Do 6.5.2027): Abfuhr am Mittwoch 5. Mai
+      holiday_replacement: previous day
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+
+  organic:
+    - schedule:
+        - 2027-01-14
+      description: Grüngut und Christbaumabfuhr (gratis)
+    - schedule:
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - weekly every Thursday from 2027-03-01 until 2027-11-30
+        - 2027-12-09
+        - 2027-12-23
+      holiday_replacement: previous day
+
+  chipping_service:
+    - schedule:
+        - 2027-04-12
+        - 2027-04-13
+        - 2027-04-14
+        - 2027-04-15
+        - 2027-11-01
+        - 2027-11-02
+        - 2027-11-03
+        - 2027-11-04
+      description: Häcksel-Service (Anmeldung gemäss Flyer)
+
+  paper:
+    - schedule: &papier
+        - 2027-01-09
+        - 2027-03-13
+        - 2027-05-22
+        - 2027-07-10
+        - 2027-09-18
+        - 2027-11-20
+
+  cardboard:
+    - schedule: *papier
+
+  special:
+    - schedule:
+        - 2027-09-03
+      description: Sonderabfallsammlung, 08.00-11.30 Uhr
+
+exclude:
+  - holidays

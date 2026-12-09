@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"nuerensdorf",8309,"Sammelstelle Nürensdorf",True,True,True,True,"Eigentalstrasse, 8309 Nürensdorf"
+"nuerensdorf",8309,"Sammelstelle Oberwil",False,True,True,True,"Breitenloostrasse, 8309 Oberwil"
+"nuerensdorf",8309,"Sammelstelle Breite",False,True,True,False,"Hitzenbachstrasse, 8309 Breite"
