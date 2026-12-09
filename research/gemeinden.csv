@@ -2,6 +2,31 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 4045,Wettingen,AG,Baden,21856,5430,wettingen,integriert,,,,,
 4209,Seon,AG,Lenzburg,5652,5703,seon,integriert,,,,,
 4231,Dietwil,AG,Muri,1417,6034 6042,dietwil,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
+3101,Appenzell,AI,,6096,9050 9056,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,"Innerer Landesteil (Bezirke Appenzell, Schwende-Rüte, Schlatt-Haslen, Gonten); Gebiete = Ortsteile; ICS der A-Region-App"
+3102,Gonten,AI,,1474,9050 9108,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,Teil der Region appenzell (Innerer Landesteil der A-Region)
+3104,Schlatt-Haslen,AI,,1119,9050 9052 9053 9054 9055 9056 9108,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,Teil der Region appenzell (Innerer Landesteil der A-Region)
+3111,Oberegg,AI,,1936,9413 9427 9428 9442 9450,,offen,,,,,Nicht in der A-Region-App gelistet; Quelle noch offen
+3112,Schwende-Rüte,AI,,6108,9050 9057 9058 9107 9108 9467,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,Teil der Region appenzell (Innerer Landesteil der A-Region)
+3001,Herisau,AR,Hinterland,15943,9100 9112 9200,herisau,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3002,Hundwil,AR,Hinterland,965,9063 9064 9107 9108,hundwil,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3003,Schönengrund,AR,Hinterland,557,9105 9107,schoenengrund,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3004,Schwellbrunn,AR,Hinterland,1556,9100 9103 9105 9113,schwellbrunn,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3005,Stein (AR),AR,Hinterland,1497,9014 9063,stein-ar,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3006,Urnäsch,AR,Hinterland,2373,9103 9104 9107,urnaesch,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3007,Waldstatt,AR,Hinterland,1867,9100 9103 9104,waldstatt,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3021,Bühler,AR,Mittelland,1934,9043 9055,buehler,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3022,Gais,AR,Mittelland,3134,9043 9055 9056 9450,gais,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3023,Speicher,AR,Mittelland,4502,9037 9042,speicher,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3024,Teufen (AR),AR,Mittelland,6522,9012 9042 9052 9053 9055 9062,teufen,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3025,Trogen,AR,Mittelland,1877,9043,trogen,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3031,Grub (AR),AR,Vorderland,986,9035 9038,grub-ar,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3032,Heiden,AR,Vorderland,4383,9036 9038 9410 9413 9427,heiden,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3033,Lutzenberg,AR,Vorderland,1321,9405 9426 9427,lutzenberg,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3034,Rehetobel,AR,Vorderland,1714,9034 9037 9038,rehetobel,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3035,Reute (AR),AR,Vorderland,703,9411 9437,,offen,,,,,Nicht Teil der A-Region (App listet die Gemeinde nicht); Quelle noch offen
+3036,Wald (AR),AR,Vorderland,929,9043 9044,wald-ar,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3037,Walzenhausen,AR,Vorderland,2054,9427 9428,,offen,,,,,Nicht Teil der A-Region (App listet die Gemeinde nicht); Quelle noch offen
+3038,Wolfhalden,AR,Vorderland,1888,9410 9425 9427 9428,wolfhalden,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
 2701,Basel,BS,,177571,4001 4031 4051 4052 4053 4054 4055 4056 4057 4058 4059,basel,integriert,https://data.bs.ch/explore/dataset/100096/,api,data.bs.ch,,Abfuhrtermine und Recyclingstationen als Open Data (data.bs.ch); Abfuhrzonen A–H
 2702,Bettingen,BS,,1279,4126,bettingen,integriert,https://www.bs.ch/bettingen/leben-und-mobilitaet/abfall,ics+pdf,bs.ch,Werkhof Riehen,"Werkhof Riehen entsorgt für Bettingen, Bettingen gehört zur Abfallzone 2 von Riehen (Daten aus den ICS von Riehen); www.bettingen.ch aus der Cloud nicht erreichbar, Website unter bs.ch/bettingen"
 2703,Riehen,BS,,22534,4058 4125,riehen,integriert,https://www.riehen.ch/abfallwirtschaft/abfallkalender/,ics+pdf,Weblication,Werkhof Riehen,"ICS pro Jahr und Zone (Abfallkalender-<Jahr>-Zone-<1|2>.ics), wiederkehrende Termine mit Ausnahmen (teilweise ohne SUMMARY); Sperrgut mit Kehricht, Karton mit Papier"
@@ -26,7 +51,81 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 1068,Vitznau,LU,Luzern-Land,1476,6354 6356,vitznau,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 1069,Weggis,LU,Luzern-Land,4707,6353 6354 6356,weggis,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 1103,Sursee,LU,Sursee,11029,6210,sursee,integriert,https://www.sursee.ch/abfallsammlung,html+pdf,i-web,GALL,"Tabelle /abfallsammlung (nicht /abfalldaten), Kehricht ab 2027 Stadt jede Woche, Aussentour alle 2 Wochen (Strassen unbekannt, mit Kalender 2027 prüfen); Kehricht Dez. 2026 als Regel gemäss Entsorgungskalender 2026 (PDF auf heyzine)"
+3201,Häggenschwil,SG,St. Gallen,1426,9308 9312 9315,haeggenschwil,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3202,Muolen,SG,St. Gallen,1265,8580 9220 9308 9313,muolen,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
 3203,St. Gallen,SG,St. Gallen,78863,9000 9008 9010 9011 9012 9014 9015 9016 9030 9037 9042 9300,stgallen,integriert,,,,,
+3204,Wittenbach,SG,St. Gallen,10142,9008 9300 9308,wittenbach,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3211,Berg (SG),SG,Rorschach,1033,9300 9305 9306,berg-sg,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3212,Eggersriet,SG,St. Gallen,2434,9034 9035 9036 9037 9405,eggersriet,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3213,Goldach,SG,Rorschach,9783,9400 9403,goldach,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3214,Mörschwil,SG,Rorschach,3671,9327 9402,moerschwil,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3215,Rorschach,SG,Rorschach,10274,9400,rorschach,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3216,Rorschacherberg,SG,Rorschach,7716,9404 9405 9422,rorschacherberg,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3217,Steinach,SG,Rorschach,3581,9305 9323,,recherchiert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,"In der A-Region-App gelistet, aber ohne Kategorien (Stand 12/2026); neu prüfen"
+3218,Tübach,SG,Rorschach,1602,9326 9327,tuebach,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3219,Untereggen,SG,Rorschach,1035,9033 9404,untereggen,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3231,Au (SG),SG,Rheintal,8628,9434 9435,,offen,,,,,
+3232,Balgach,SG,Rheintal,5210,9435 9436 9445,,offen,,,,,
+3233,Berneck,SG,Rheintal,4008,9411 9434 9435 9442,,offen,,,,,
+3234,Diepoldsau,SG,Rheintal,6939,9436 9443 9444,,offen,,,,,
+3235,Rheineck,SG,Rheintal,3514,9424 9425 9426,,offen,,,,,
+3236,St. Margrethen,SG,Rheintal,6718,9424 9428 9430,,offen,,,,,
+3237,Thal,SG,Rorschach,7137,9404 9422 9423 9425,thal,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3238,Widnau,SG,Rheintal,10409,9435 9443,,offen,,,,,
+3251,Altstätten,SG,Rheintal,12581,9043 9058 9450 9452 9453 9463 9464,,offen,,,,,
+3252,Eichberg,SG,Rheintal,1617,9452 9453,,offen,,,,,
+3253,Marbach (SG),SG,Rheintal,2169,9437,,offen,,,,,
+3254,Oberriet (SG),SG,Rheintal,9373,9436 9451 9462 9463,,offen,,,,,
+3255,Rebstein,SG,Rheintal,5077,9437 9445,,offen,,,,,
+3256,Rüthi (SG),SG,Rheintal,2633,9463 9464,,offen,,,,,
+3271,Buchs (SG),SG,Werdenberg,14038,9469 9470,,offen,,,,,
+3272,Gams,SG,Werdenberg,3728,9473 9658,,offen,,,,,
+3273,Grabs,SG,Werdenberg,7488,9469 9470 9472 9658,,offen,,,,,
+3274,Sennwald,SG,Werdenberg,6332,9465 9466 9467 9468 9469 9473,,offen,,,,,
+3275,Sevelen,SG,Werdenberg,5411,9470 9475 9476,,offen,,,,,
+3276,Wartau,SG,Werdenberg,5595,7320 9476 9477 9478 9479,,offen,,,,,
+3291,Bad Ragaz,SG,Sarganserland,6872,7310 7317,,offen,,,,,
+3292,Flums,SG,Sarganserland,5400,8888 8890 8892 8893 8894 8895 8896 8897 8898,,offen,,,,,
+3293,Mels,SG,Sarganserland,9581,7325 7326 8886 8887 8888 8889,,offen,,,,,
+3294,Pfäfers,SG,Sarganserland,1624,7312 7313 7314 7315 7317,,offen,,,,,
+3295,Quarten,SG,Sarganserland,3105,8877 8878 8882 8883 8884 8885 8896 8898,,offen,,,,,
+3296,Sargans,SG,Sarganserland,6615,7320 8888,,offen,,,,,
+3297,Vilters-Wangs,SG,Sarganserland,5121,7323 7324,,offen,,,,,
+3298,Walenstadt,SG,Sarganserland,5926,8878 8880 8881 8890 8892 8893 8896,,offen,,,,,
+3311,Amden,SG,See-Gaster,1901,8872 8873,,offen,,,,,
+3312,Benken (SG),SG,See-Gaster,3073,8717 8863,,offen,,,,,
+3313,Kaltbrunn,SG,See-Gaster,5099,8717 8722,,offen,,,,,
+3315,Schänis,SG,See-Gaster,4172,8718 8722 8723 8866,,offen,,,,,
+3316,Weesen,SG,See-Gaster,1898,8872,,offen,,,,,
+3338,Schmerikon,SG,See-Gaster,4150,8716 8730,,offen,,,,,
+3339,Uznach,SG,See-Gaster,7038,8716 8725 8730,,offen,,,,,
+3340,Rapperswil-Jona,SG,See-Gaster,28779,8630 8633 8640 8645 8646 8714 8715 8734,,offen,,,,,
+3341,Gommiswald,SG,See-Gaster,5718,8725 8726 8730 8737 8738 8739,,offen,,,,,
+3342,Eschenbach (SG),SG,See-Gaster,10266,8636 8637 8638 8725 8727 8732 8733 8734 8735,,offen,,,,,
+3352,Ebnat-Kappel,SG,Toggenburg,5323,9633 9642 9643,,offen,,,,,
+3359,Wildhaus-Alt St. Johann,SG,Toggenburg,2601,9107 9656 9657 9658,,offen,,,,,
+3360,Nesslau,SG,Toggenburg,3890,9107 9633 9643 9650 9651 9652 9655,,offen,,,,,
+3374,Lichtensteig,SG,Toggenburg,2141,9620,,offen,,,,,
+3379,Wattwil,SG,Toggenburg,9165,8726 9615 9620 9622 9630 9631 9633 9642,,offen,,,,,
+3392,Kirchberg (SG),SG,Toggenburg,9791,8376 9500 9532 9533 9534 9601 9602 9613,,offen,,,,,
+3393,Lütisburg,SG,Toggenburg,1646,9123 9243 9601 9602 9604 9608,,offen,,,,,
+3394,Mosnang,SG,Toggenburg,2981,8376 8496 9601 9607 9612 9613 9614 9615 9630,,offen,,,,,
+3395,Bütschwil-Ganterschwil,SG,Toggenburg,5336,9601 9606 9608 9614 9615 9620 9621,,offen,,,,,
+3396,Neckertal,SG,Toggenburg,6420,9103 9105 9107 9113 9114 9115 9116 9122 9123 9125 9126 9127 9620 9621 9630 9633,,offen,,,,,
+3401,Degersheim,SG,Wil,4216,9113 9116 9230,,offen,,,,,
+3402,Flawil,SG,Wil,10632,9113 9200 9230 9231,,offen,,,,,
+3405,Jonschwil,SG,Wil,3992,9242 9243 9532 9536 9604,,offen,,,,,
+3407,Oberuzwil,SG,Wil,6743,9230 9240 9242 9244 9248 9604,,offen,,,,,
+3408,Uzwil,SG,Wil,14570,9240 9242 9244 9247 9249 9536,,offen,,,,,
+3422,Niederbüren,SG,Wil,1529,9200 9203 9246,,offen,,,,,
+3423,Niederhelfenschwil,SG,Wil,3290,9223 9245 9524 9525 9526 9527,,offen,,,,,
+3424,Oberbüren,SG,Wil,4726,9203 9230 9240 9245,,offen,,,,,
+3426,Zuzwil (SG),SG,Wil,5033,9500 9515 9523 9524,,offen,,,,,
+3427,Wil (SG),SG,Wil,25176,9500 9512 9514 9524 9536 9543 9552,,offen,,,,,
+3441,Andwil (SG),SG,St. Gallen,2144,9204 9212,andwil,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3442,Gaiserwald,SG,St. Gallen,8714,9030 9032 9300,gaiserwald,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
+3443,Gossau (SG),SG,St. Gallen,18633,9015 9030 9100 9200 9204 9212,,offen,,,,,
+3444,Waldkirch,SG,St. Gallen,3576,9032 9204 9205 9213 9246 9300 9304,waldkirch,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
 2901,Gächlingen,SH,Oberklettgau,1029,8214 8225 8226,,offen,,,,,
 2903,Löhningen,SH,Oberklettgau,1642,8223 8224,,offen,,,,,
 2904,Neunkirch,SH,Oberklettgau,2660,8213 8217 8223 8224,,offen,,,,,
@@ -60,7 +159,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 4406,Dozwil,TG,Arbon,732,8582,dozwil,integriert,https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Dozwil_EP_2027_KVA_Web.pdf,pdf,,KVA Thurgau,"Entsorgungsplan 2027 der KVA Thurgau (einheitliches Layout, Monatstabellen Papier/Karton/Grüngut); Kehricht Freitag"
 4411,Egnach,TG,Arbon,5180,9314 9315 9322,egnach,integriert,https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Egnach_EP_2027_KVA_Web.pdf,pdf,,KVA Thurgau,"Entsorgungsplan 2027 der KVA Thurgau (einheitliches Layout, Monatstabellen Papier/Karton/Grüngut); Kehricht-Wochentag nicht automatisch erkannt (Zonen/Sonderfall, im PDF prüfen)"
 4416,Hefenhofen,TG,Arbon,1340,8580,hefenhofen,integriert,https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Hefenhofen_EP_2027_KVA_Web.pdf,pdf,,KVA Thurgau,"Entsorgungsplan 2027 der KVA Thurgau (einheitliches Layout, Monatstabellen Papier/Karton/Grüngut); Kehricht Mittwoch"
-4421,Horn,TG,Arbon,3165,9326,,offen,,,,,
+4421,Horn,TG,Arbon,3165,9326,horn,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,ICS pro Kategorie/Teilgebiet der A-Region-App (csv/a-region/a-region.py)
 4426,Kesswil,TG,Arbon,1005,8593,kesswil,integriert,https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Kesswil_EP_2027_KVA_Web.pdf,pdf,,KVA Thurgau,"Entsorgungsplan 2027 der KVA Thurgau (einheitliches Layout, Monatstabellen Papier/Karton/Grüngut); Kehricht Freitag"
 4431,Roggwil (TG),TG,Arbon,3452,9306 9308 9315 9320 9325,roggwil-tg,integriert,https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Roggwil_EP_2027_KVA_Web.pdf,pdf,,KVA Thurgau,"Entsorgungsplan 2027 der KVA Thurgau (einheitliches Layout, Monatstabellen Papier/Karton/Grüngut); Kehricht-Wochentag nicht automatisch erkannt (Zonen/Sonderfall, im PDF prüfen)"
 4436,Romanshorn,TG,Arbon,11945,8590,romanshorn,integriert,https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Romanshorn_EP_2027_KVA_Web.pdf,pdf,,KVA Thurgau,"Entsorgungsplan 2027 der KVA Thurgau (einheitliches Layout, Monatstabellen Papier/Karton/Grüngut); Kehricht Donnerstag"

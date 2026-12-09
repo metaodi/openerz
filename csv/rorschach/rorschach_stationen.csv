@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"rorschach",9400,"Bauamts-Werkhof Löwenstrasse 52",False,True,True,False,"Löwenstrasse 52, 9400 Rorschach"
+"rorschach",9400,"Bei Franklinstrasse 23",False,True,False,False,"Franklinstrasse 23, 9400 Rorschach"
+"rorschach",9400,"bei Restaurant alte Oeli Promenadenstrasse 33",False,True,False,False,"Promenadenstrasse 33, 9400 Rorschach"
+"rorschach",9400,"Curti-Parkplatz Mariabergstrasse",False,True,True,False,"Mariabergstrasse, 9400 Rorschach"
+"rorschach",9400,"Langmoosstrasse",False,True,False,False,"Langmoosstrasse, 9400 Rorschach"
+"rorschach",9400,"Löwenstrasse / Stadelstrasse",False,True,False,False,"Stadelstrasse, 9400 Rorschach"
+"rorschach",9400,"Wachsbleiche Wachsbleichestrasse",False,True,False,False,"Wachsbleichestrasse, 9400 Rorschach"

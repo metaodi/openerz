@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"appenzell",9050,"Beim Mehrzweckgebäude Pöppelstrasse 14",False,True,True,True,"Pöppelstrasse 14, 9050 Appenzell Steinegg"
+"appenzell",9050,"Brauereiparkplatz Brauereiplatz",False,True,True,True,"Brauereiplatz, 9050 Appenzell"
+"appenzell",9054,"Sammelstelle Haslen",False,True,True,True,"9054 Haslen AI"
+"appenzell",9108,"zwischen Bahnübergängen Gontenstrasse",False,True,True,True,"Gontenstrasse, 9108 Gonten"
+"appenzell",9050,"Ökohof Mettlenstrasse 21",True,True,True,True,"Mettlenstrasse 21, 9050 Appenzell"
