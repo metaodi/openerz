@@ -1,0 +1,70 @@
+region: elsau
+name: Elsau
+canton: ZH
+bfs: 219
+zip: 8352
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/elsau.csv
+
+# Elsau (Bezirk Winterthur, mit Räterschen, Rümikon, Schottikon, Tollhausen u.a.).
+# Altpapier und Karton, Häckseldienst und Sonderabfall kommen aus der Tabelle https://www.elsau.ch/abfalldaten (elsau.py).
+# Kehricht und Sperrgut (mit Sperrgutmarken) jeden Freitag gemäss Abfallkalender 2027
+# (https://www.elsau.ch/_docn/7358281/Abfallkalender_2027.pdf). An Feiertagen am nächsten Werktag,
+# wie in der Tabelle: 28.12.2026 (Weihnachten/Stephanstag), 4.1.2027 (Neujahr/Berchtoldstag), Sa 27.3.2027 (Karfreitag).
+# Die Grünabfuhr (Mittwoch) hat kein festes Muster (Jan., Feb., Dez. monatlich, März bis Aug. alle zwei Wochen,
+# Sept. bis Nov. 3–4× pro Monat); die Daten stammen aus dem Abfallkalender 2027, der Dezember 2026 aus dem
+# Abfallkalender 2026 (https://www.elsau.ch/_doc/6268231).
+collections:
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      holiday_replacement: next day
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      holiday_replacement: next day
+
+  organic:
+    - schedule:
+        - 2026-12-09
+        - 2027-01-13
+        - 2027-02-17
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-09-29
+        - 2027-10-06
+        - 2027-10-13
+        - 2027-10-20
+        - 2027-10-27
+        - 2027-11-03
+        - 2027-11-10
+        - 2027-11-17
+        - 2027-11-24
+        - 2027-12-15

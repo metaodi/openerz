@@ -20,6 +20,7 @@ csv/**/*.ics
 !csv/dietwil/dietwil_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
 !csv/ebikon/ebikon_stationen.csv
+!csv/elsau/elsau_stationen.csv
 !csv/embrach/embrach_stationen.csv
 !csv/emmen/emmen_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv

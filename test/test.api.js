@@ -194,8 +194,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(163);
-            response.result.result.length.should.equal(163);
+            response.result._metadata.total_count.should.equal(164);
+            response.result.result.length.should.equal(164);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -229,6 +229,7 @@ describe('make sure the server is running (test.api)', function() {
                 'duebendorf',
                 'ebikon',
                 'egnach',
+                'elsau',
                 'embrach',
                 'emmen',
                 'erlen',
