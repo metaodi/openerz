@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"seuzach",8472,"Hauptsammelstelle Werkhof",True,True,True,True,"Glas, Altmetall, Aluminium, Altöl, Papier, Karton, Kleider, Sonderabfälle; Mo-Fr 07.30-12.00 und 13.30-17.00 Uhr, Sa 09.00-12.00 Uhr; Strehlgasse 5"
+"seuzach",8472,"Sammelstelle Obstgarten",False,True,True,True,"Glas, Aluminium, Kleider; Obstgartenstrasse"
+"seuzach",8472,"Sammelstelle Vitaparcours",False,True,False,False,"Glas; Herbstackerstrasse"
+"seuzach",8472,"Sammelstelle Lindeneggplatz",False,True,True,True,"Glas, Aluminium, Kleider; Schaffhauserstrasse 77, Oberohringen"

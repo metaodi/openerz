@@ -131,6 +131,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schwarzenberg`
     - `schwerzenbach`
     - `seon`
+    - `seuzach`
     - `sommeri`
     - `staefa`
     - `stallikon`
@@ -266,6 +267,7 @@ The collection stations must be available as CSV with the following structure:
     - `schwarzenberg`
     - `schwerzenbach`
     - `seon`
+    - `seuzach`
     - `staefa`
     - `stallikon`
     - `steinhausen`
@@ -546,6 +548,13 @@ Rickenbach ZH lists all collections (waste, organic waste, paper and cardboard, 
 The script [`rickenbach-zh.py`](https://github.com/metaodi/openerz/blob/main/csv/rickenbach-zh/rickenbach-zh.py) reads the list from the HTML page; it only contains collections from today on, older entries are kept from the cache.
 Bulky goods are collected with the waste, paper and cardboard on the same day.
 The stations are taken from the [Merkblatt Abfallwesen 2027](https://www.rickenbach-zh.ch/de/verwaltung/dokumente/dokumente/Gesundheit-Umwelt/Merkblatt-Abfallwesen-2027.pdf).
+
+### Seuzach
+
+Seuzach lists the collections of paper and cardboard, the chipping service, special waste and the single dates of the organic waste collection (winter months, restart in March, replacement dates for holidays) in a [table on the municipality website](https://www.seuzach.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+Waste and bulky goods (every Tuesday) and the weekly organic waste collection (every Monday from March to November) are generated from rules in the config file [`seuzach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/seuzach.yml), based on the [Recyclingkalender 2027](https://www.seuzach.ch/_docn/7389679/Recyclingkalender_2027.pdf).
+The stations are taken from the [collection points on the municipality website](https://www.seuzach.ch/abfallorte).
 
 ### Schwerzenbach
 
