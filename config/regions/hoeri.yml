@@ -1,0 +1,48 @@
+region: hoeri
+name: Höri
+canton: ZH
+bfs: 60
+zip: 8181
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Abfallkalender 2027: https://www.hoeri.ch/public/upload/assets/992/Abfallkalender%202027.pdf
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      # Ostermontag (29.03.) und Pfingstmontag (17.05.): Abfuhr am Dienstag
+      holiday_replacement: next day
+      exclude: [holidays]
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - weekly every Tuesday from 2027-03-01 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      exclude: ~
+
+  paper:
+    - schedule:
+        - 2027-03-06
+        - 2027-05-29
+        - 2027-08-21
+        - 2027-10-30
+
+  chipping_service:
+    - schedule:
+        - 2027-02-22
+        - 2027-04-12
+        - 2027-10-04
+        - 2027-11-08
+      station: "Zentrale Entsorgungsstelle, Junkergasse / Feldwiesstrasse, 8181 Höri"
+
+  special:
+    - schedule:
+        - 2027-11-03
+      station: "Zentrale Entsorgungsstelle, Junkergasse / Feldwiesstrasse, 8181 Höri"
