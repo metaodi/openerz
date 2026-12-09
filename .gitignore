@@ -13,6 +13,7 @@ csv/**/*.ics
 !csv/bassersdorf/bassersdorf_stationen.csv
 !csv/bettingen/bettingen_stationen.csv
 !csv/birmensdorf/birmensdorf_stationen.csv
+!csv/buelach/buelach_stationen.csv
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv
 !csv/buchrain/buchrain_stationen.csv
 !csv/dachsen/dachsen_stationen.csv
