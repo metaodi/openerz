@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"herrliberg",8704,"Langacker",True,True,True,True,"Langackerstrasse 199, 8704 Herrliberg"
+"herrliberg",8704,"Parkplatz Siedlung Humrigen",True,True,True,True,"Humrigenstrasse 40, Herrliberg"
+"herrliberg",8704,"Parkplatz Post",False,True,True,False,"Forchstrasse 16, 8704 Herrliberg"
+"herrliberg",8706,"Rotholz Meilen",True,True,True,True,"Seestrasse 1015, 8706 Meilen (bediente Sammelstelle Schneider Umweltservice AG, auch für Herrliberg); Mo-Fr 8-12 und 14-17 Uhr, Sa 8-16 Uhr"
