@@ -120,7 +120,9 @@ def replacement_date(spec, holiday, blocked):
 def holiday_replacements(config, collection, scheduled, remaining, start_date, end_date):
     """
     Replacement dates (`holiday_replacement` of a collection) for the scheduled dates
-    that were removed by an exclusion and are holidays of the region.
+    that were removed by an exclusion and are holidays of the region, as (date, fixed) tuples.
+    `fixed` is True for a date given explicitly in the config: it always applies, even if it is
+    excluded itself (e.g. Saturday 2.1. as replacement for Neujahr, although Berchtoldstag is excluded).
     """
     spec = collection.get("holiday_replacement")
     if spec is None:
@@ -131,9 +133,10 @@ def holiday_replacements(config, collection, scheduled, remaining, start_date, e
     for day in sorted(scheduled - remaining):
         if day not in holidays:
             continue
-        replacement = replacement_date(replacement_spec(spec, day, holidays[day]), day, holidays)
+        day_spec = replacement_spec(spec, day, holidays[day])
+        replacement = replacement_date(day_spec, day, holidays)
         if replacement:
-            result.append(replacement)
+            result.append((replacement, as_date(day_spec) is not None))
     return result
 
 
@@ -206,17 +209,24 @@ def generate_events(config_path, verbose=False):
 
             # replacement dates for the collections that fall on an excluded holiday
             remaining = {d.date() for d in ruleset.between(start_date, end_date, inc=True)}
-            for replacement in holiday_replacements(config, collection, scheduled, remaining, start_date, end_date):
+            # replacements from a rule are subject to the excludes, explicit dates always apply
+            fixed_dates = set()
+            for replacement, fixed in holiday_replacements(config, collection, scheduled, remaining, start_date, end_date):
                 log.debug(f"Adding holiday replacement {replacement}")
-                ruleset.rdate(datetime.combine(replacement, datetime.min.time()))
+                if fixed:
+                    if start_date.date() <= replacement <= end_date.date():
+                        fixed_dates.add(replacement)
+                else:
+                    ruleset.rdate(datetime.combine(replacement, datetime.min.time()))
 
-            for col_date in ruleset.between(start_date, end_date, inc=True):
+            col_dates = {d.date() for d in ruleset.between(start_date, end_date, inc=True)} | fixed_dates
+            for col_date in sorted(col_dates):
                 yield {
                     'region': region,
                     'area': area,
                     'zip': zip_code,
                     'station': station,
-                    'col_date': col_date.date().isoformat(),
+                    'col_date': col_date.isoformat(),
                     'waste_type': waste_type,
                     'description': description,
                 }

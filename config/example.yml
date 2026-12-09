@@ -30,7 +30,7 @@ collections:
         default: next day
         Karfreitag: previous day
         2024-12-26: none          # Stephanstag 2024: kein Ersatz
-        2024-05-09: 2024-05-08    # Auffahrt 2024: fester Ersatztermin
+        2024-05-09: 2024-05-08    # Auffahrt 2024: fester Ersatztermin (gilt immer, auch wenn er selbst ausgeschlossen ist)
       exclude: ~
   
   organic:

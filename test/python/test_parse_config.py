@@ -165,6 +165,19 @@ class HolidayReplacementTest(unittest.TestCase):
         self.assertIn('2027-05-18', dates)
         self.assertNotIn('2027-03-30', dates)  # Ostermontag without replacement
 
+    def test_fixed_date_applies_even_if_excluded(self):
+        # Neujahr (Friday) -> Saturday 2.1., although Berchtoldstag is excluded as holiday
+        dates = self.dates(weekday="Friday", replacement="{default: next day, Neujahr: 2027-01-02}")
+        self.assertNotIn('2027-01-01', dates)
+        self.assertIn('2027-01-02', dates)
+        self.assertIn('2027-03-27', dates)  # Karfreitag -> next day (rule)
+
+    def test_rule_skips_excluded_holidays(self):
+        # with a rule, the replacement for Neujahr skips Berchtoldstag and Sunday
+        dates = self.dates(weekday="Friday", replacement="next day")
+        self.assertNotIn('2027-01-02', dates)
+        self.assertIn('2027-01-04', dates)
+
     def test_only_holidays_get_a_replacement(self):
         # 2027-03-22 is excluded, but no holiday: no replacement on 2027-03-23
         dates = self.dates(extra=", 2027-03-22")

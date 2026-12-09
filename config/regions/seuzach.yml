@@ -1,0 +1,39 @@
+region: seuzach
+name: Seuzach
+canton: ZH
+bfs: 227
+zip: 8472
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/seuzach.csv
+
+# Seuzach (Bezirk Winterthur, mit Oberohringen und Unterohringen).
+# Papier und Karton, Häckseldienst, Sonderabfall und die einzelnen Grünabfuhr-Termine (Januar, Februar, Dezember,
+# Wiederaufnahme am 1.3., Ersatzdaten) kommen aus der Tabelle https://www.seuzach.ch/abfalldaten (seuzach.py).
+# Die wöchentlichen Abfuhren stammen aus dem Recyclingkalender 2027 (https://www.seuzach.ch/_docn/7389679/Recyclingkalender_2027.pdf):
+# Kehricht und Sperrgut (mit Sperrgutmarken) jeden Dienstag; 2027 fällt kein Feiertag auf einen Dienstag.
+# Grünabfuhr März bis November jeden Montag (1.3. bis 29.11.2027). An Feiertagen wird sie auf Mittwoch bzw. Freitag
+# verschoben (2027: Ostermontag -> Mi 31.3., Pfingstmontag -> Fr 14.5.); die Ersatzdaten stehen in der Tabelle.
+# Die Regel beginnt erst am 8.3., weil der 1.3. als «wöchentliche Wiederaufnahme» in der Tabelle steht.
+collections:
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - every Monday from 2027-03-08 until 2027-11-29
+      exclude:
+        - holidays

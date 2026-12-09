@@ -1,0 +1,123 @@
+region: zell
+name: Zell ZH
+canton: ZH
+bfs: 231
+area_label: Zell, Lettenberg/Obere Rüti und Garten/Schooren (Kehricht und Grünabfuhr)
+places: [Kollbrunn, Rikon, Rämismühle, Langenhard]
+zip: 8486
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Recyclingkalender 2027 der Gemeinde Zell (Kollbrunn, Ober-/Unterlangenhard, Rikon, Rämismühle, Zell):
+# https://www.zell.ch/_docn/7374817/Recyclingkalender_2027.pdf
+# Zusammenfassung der Sammeltage: https://www.zell.ch/_docn/7374781/Recyclingkalender_2027,_Zusammenfassung_Daten_Sammeltage.pdf
+#
+# Gebiete: «Zell» ist das ganze Gemeindegebiet ausser den Weilern Lettenberg, Obere Rüti, Garten und Schooren.
+# Kehricht und Sperrgut jeden Freitag, in Lettenberg, Schooren, Garten und Obere Rüti nur jeden 2. Freitag
+# (ungerade Kalenderwochen; der 1.1.2027 liegt in KW 53). Fällt der Freitag auf einen Feiertag,
+# wird die Sammlung auf Samstag verschoben (2.1. und 27.3.2027; der 2.1. ist als festes Ersatzdatum eingetragen,
+# weil eine Regel den Berchtoldstag überspringen würde).
+# Die Unterflurcontainer werden zusätzlich jeden Dienstag geleert (nicht erfasst).
+# Grünabfuhr am Montag: 4./18.1., 1./15.2., März bis November jeden Montag, 6./20.12.; an Feiertagen am Dienstag.
+# Nicht in Garten und Schooren; Lettenberg/Obere Rüti von April bis Oktober nur alle 2 Wochen (ungerade Wochen).
+# Papier und Karton werden ab 2027 nicht mehr an der Strasse gesammelt (nur Wertstoffsammelstelle Schöntal).
+collections:
+  waste:
+    - area: Zell
+      schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: next day
+        Neujahr: 2027-01-02
+    - area: Lettenberg / Obere Rüti
+      schedule:
+        - 2027-01-01
+        - every other Friday from 2027-01-08 until 2027-12-31
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: next day
+        Neujahr: 2027-01-02
+    - area: Garten / Schooren
+      schedule:
+        - 2027-01-01
+        - every other Friday from 2027-01-08 until 2027-12-31
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: next day
+        Neujahr: 2027-01-02
+
+  bulky_goods:
+    - area: Zell
+      schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: next day
+        Neujahr: 2027-01-02
+    - area: Lettenberg / Obere Rüti
+      schedule:
+        - 2027-01-01
+        - every other Friday from 2027-01-08 until 2027-12-31
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: next day
+        Neujahr: 2027-01-02
+    - area: Garten / Schooren
+      schedule:
+        - 2027-01-01
+        - every other Friday from 2027-01-08 until 2027-12-31
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: next day
+        Neujahr: 2027-01-02
+
+  organic:
+    - area: Zell
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - every Monday from 2027-03-01 until 2027-11-29
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - holidays
+      holiday_replacement: next day
+    - area: Lettenberg / Obere Rüti
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - every Monday from 2027-03-01 until 2027-03-31
+        - every other Monday from 2027-04-12 until 2027-10-31
+        - every Monday from 2027-11-01 until 2027-11-29
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - holidays
+      holiday_replacement: next day
+
+  chipping_service:
+    - schedule:
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+
+  special:
+    - schedule:
+        - 2027-04-15
+      description: "Werkhof Schöntal, 08.00 - 11.30 Uhr"
