@@ -1,0 +1,65 @@
+region: dietlikon
+name: Dietlikon
+canton: ZH
+bfs: 54
+zip: 8305
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.dietlikon.ch/infrastruktur-wirtschaft/arbeit/abfall-recycling/abfallsammlungen.html/324 (GOViS)
+# und Recyclingkalender 2026 (PDF, Muster der Verschiebungen)
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - every other Wednesday in Jan and Feb starting jan 6th
+        - weekly every Wednesday from March 3rd until November 24th
+        - 2027-12-08
+        - 2027-12-22
+
+  paper:
+    # 1. Samstag im Monat (Vereine); fällt er auf einen Feiertag, folgt der nächste Samstag
+    # (Recyclingkalender 2026: Ausnahmen Januar, April, Mai und August, jeweils der 2. Samstag)
+    - schedule:
+        - every first Saturday of the month
+      holiday_replacement: next saturday
+
+  cardboard:
+    - schedule:
+        - every 2nd and 4th Friday of the month
+      # Karfreitag 2027 ist der 4. Freitag im März. Verschiebung nicht publiziert: angenommen wie
+      # Weihnachten 2026 (Fr 25.12. -> Mi 30.12.) auf den Mittwoch der Folgewoche
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-31
+
+  metal:
+    - schedule:
+        - 2027-04-15
+        - 2027-10-21
+      station: "Werkhof Hofwiesen, Hofwiesenstrasse 32, 8305 Dietlikon"
+
+  special:
+    - schedule:
+        - 2027-04-16
+        - 2027-10-15
+      station: "Riedenerstrasse 4, 8305 Dietlikon (vis-à-vis Restaurant Rätli)"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-22
+        - 2027-04-12
+        - 2027-09-27
+        - 2027-10-18
+
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)

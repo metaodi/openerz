@@ -18,6 +18,7 @@ csv/**/*.ics
 !csv/buchrain/buchrain_stationen.csv
 !csv/dachsen/dachsen_stationen.csv
 !csv/dierikon/dierikon_stationen.csv
+!csv/dietlikon/dietlikon_stationen.csv
 !csv/dietwil/dietwil_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
 !csv/ebikon/ebikon_stationen.csv
