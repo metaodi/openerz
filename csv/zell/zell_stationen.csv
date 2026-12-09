@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"zell",8486,"Wertstoffsammelstelle Werkhof Schöntal",True,True,True,True,"Glas, Metall, Aluminium/Büchsen, Speise- und Mineralöl, Papier, Karton, Textilien und Schuhe, Styropor, Nespresso-Kapseln, Batterien; Mi 17.00-19.00 Uhr, Sa 09.00-12.00 Uhr; Schöntalstrasse 10, Rikon"
+"zell",8483,"Sammelstelle Kollbrunn Bahnhof",False,True,True,True,"Glas, Aluminium/Büchsen, Textilien; werktags 07.00-20.00 Uhr"
+"zell",8486,"Sammelstelle Rämismühle",False,True,True,True,"Glas, Aluminium/Büchsen, Textilien; werktags 07.00-20.00 Uhr; Alte Tösstalstrasse"
+"zell",8486,"Sammelstelle Rikon Bahnhof",False,False,False,True,"Textilien und Schuhe; werktags 07.00-20.00 Uhr"

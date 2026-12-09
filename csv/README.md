@@ -174,6 +174,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wil-zh`
     - `winterthur`
     - `wollerau`
+    - `zell`
     - `zihlschlacht-sitterdorf`
     - `zollikon`
     - `zug`
@@ -297,6 +298,7 @@ The collection stations must be available as CSV with the following structure:
     - `wil-zh`
     - `winterthur`
     - `wollerau`
+    - `zell`
     - `zollikon`
     - `zug`
     - `zurich`
@@ -668,6 +670,14 @@ The Kartonsammlung Altstadt (every Thursday at the collection points of the Alts
 the script generates them as tour `cardboard-altstadt` for the streets of Hauskehricht Tour 6 (Altstadt), the holidays are taken from the exceptions of the other tours.
 
 The stations are the [Sammelstellen](https://m.stadt-schaffhausen.ch/index.php?apid=1493269045&apparentid=917954978) of the app (oil, glass and cans/alu per collection point, maintained manually in `schaffhausen_stationen.csv`).
+
+### Zell ZH
+
+Zell publishes a yearly [Recyclingkalender as PDF](https://www.zell.ch/_docn/7374817/Recyclingkalender_2027.pdf) with a [summary of the collection dates](https://www.zell.ch/_docn/7374781/Recyclingkalender_2027,_Zusammenfassung_Daten_Sammeltage.pdf).
+The data is transferred manually into rules in the config file [`zell.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zell.yml).
+Waste and bulky goods are collected every Friday, in the hamlets Lettenberg, Obere Rüti, Garten and Schooren only in odd weeks; there is no organic waste collection in Garten and Schooren, and only every two weeks from April to October in Lettenberg and Obere Rüti.
+This gives the areas `zell`, `lettenberg / obere rüti` and `garten / schooren`. Since 2027, paper and cardboard are no longer collected at the roadside.
+The stations are taken from the PDF and the [collection points on the municipality website](https://www.zell.ch/abfallorte).
 
 ### Zollikon
 

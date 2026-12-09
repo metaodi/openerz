@@ -90,6 +90,7 @@ csv/**/*.ics
 !csv/wald-zh/wald-zh_stationen.csv
 !csv/hinwil/hinwil_stationen.csv
 !csv/wollerau/wollerau_stationen.csv
+!csv/zell/zell_stationen.csv
 !csv/zollikon/zollikon_stationen.csv
 !csv/wettingen/wettingen_stationen.csv
 !csv/sursee/sursee_stationen.csv
