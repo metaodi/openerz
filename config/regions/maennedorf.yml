@@ -1,0 +1,44 @@
+region: maennedorf
+name: Männedorf
+canton: ZH
+bfs: 155
+zip: 8708
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst am 9.12.2026)
+start_date: 2026-12-11
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/maennedorf.csv
+
+# Papier, Karton, Altmetall, Sonderabfall, Laub und Christbäume kommen aus der Tabelle https://www.maennedorf.ch/abfalldaten
+# (maennedorf.py). Laub (November/Dezember) und Christbäume (Januar) werden mit der Grüngutabfuhr mitgenommen
+# und stehen deshalb als Grüngut (organic) in der Tabelle.
+# Die regelmässigen Abfuhren stammen aus dem Entsorgung & Recycling Kalender 2027 (https://www.maennedorf.ch/_doc/7401481):
+# Hauskehricht und Sperrgut jeden Donnerstag (Auffahrt 6.5.: am Freitag 7.5.), Grüngut jeden Mittwoch von März bis Oktober.
+# Im Januar, Februar und Dezember wird Grüngut nur alle zwei Wochen abgeholt (Mi 13.1., 27.1., 10.2., 24.2.; 1.12., 15.12., 29.12.),
+# im November wöchentlich: November und Dezember stehen als Laubsammlung in der Tabelle.
+collections:
+  paper: ~
+  cardboard: ~
+  metal: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  organic:
+    - schedule:
+        - 2027-02-10
+        - 2027-02-24
+        - every Wednesday from 2027-03-03 until 2027-10-27

@@ -41,6 +41,7 @@ csv/**/*.ics
 !csv/lufingen/lufingen_stationen.csv
 !csv/luzern/luzern_stationen.csv
 !csv/malters/malters_stationen.csv
+!csv/maennedorf/maennedorf_stationen.csv
 !csv/meggen/meggen_stationen.csv
 !csv/meierskappel/meierskappel_stationen.csv
 !csv/oberembrach/oberembrach_stationen.csv
