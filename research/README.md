@@ -124,3 +124,31 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (die IDs stehen in den Links `calendar/u/0/embed?src=<id>@group.calendar.google.com` auf der Seite `/kalender`).
 - **TYPO3**: Schwerzenbach legt ICS-Dateien pro Jahr (gesamt und pro Abfallart) unter
   `/fileadmin/user_upload/Abfall_und_Entsorgung/digitaler_Abfallkalender_<jahr>/` ab.
+
+## Kanton Basel-Landschaft (Stand 2026-12-09)
+
+Recherche per Websuche (PDFs nicht geöffnet); alle 86 Gemeinden stehen in `gemeinden.csv`.
+
+- **Kein gemeinsames Portal, keine ICS-Quelle:** Die Abfuhrdaten stehen pro Gemeinde, fast immer als PDF.
+  Einzige i-web-Gemeinde ist Liestal (`/abfalldaten`, `/abfallorte`), dort aber nur Regeltexte, der Kalender ist ein PDF.
+- **Kalender 2027** ist am 2026-12-09 für keine Gemeinde publiziert. Die Funde sind 2026 oder älter.
+  Erneut prüfen, sobald die Kalender erscheinen (Januar 2027), dann Worker starten.
+- **Gemeinsame Kalender/Entsorger** (PDF, Gemeinden mit eigenen Seiten pro Gemeinde):
+  - **OBAV** (Oberbaselbieter Abfallverband, Zweckverband, obav.ch): Gemeinschaftskalender auf
+    `rickenbach-bl.ch/images/OBAV/Abfallkalender_2026.pdf` (u.a. Böckten, Gelterkinden, Ormalingen, Rünenberg, Wenslingen,
+    Zeglingen, Tecknau). Seit Ende 2025 neuer Sammler (Ausschreibung), Name unbekannt.
+  - **GAF** (abfall-gaf.ch): Buus, Wintersingen, Arisdorf, Augst, evtl. Maisprach; GAF-App.
+  - **AGSE** (Autogesellschaft Sissach-Eptingen, agse.ch): Bezirk Waldenburg (Niederdorf, Eptingen, Diegten, Bennwil, Titterten,
+    Waldenburg) und Wittinsburg; Kalender pro Gemeinde im selben Layout.
+  - **KELSAG** (Liesberg): Entsorger im Laufental.
+- **`baselland.ch`** hostet rund 15 Gemeinden (`/politik-und-behorden/gemeinden/<name>`, Dateien über `bl-api.webcloud7.ch`).
+  Die Seite antwortet automatisierten Abrufen mit 403, der Zugriff wird nicht umgangen.
+- **Plattformen** (aus URL-Mustern abgeleitet, unsicher): Weblication (`/wAssets`: Allschwil, Bottmingen, Therwil, Gelterkinden),
+  GOViS (`/public/upload/assets`: Laufen, Binningen, Schönenbuch, Ziefen, Biel-Benken), Drupal (`/sites/default/files`: Buus,
+  Ormalingen, Rothenfluh, Niederdorf, Bennwil, Diegten), WordPress (Rümlingen, Langenbruck).
+- **Möglicher Ansatzpunkt:** Arlesheim und Reinach nutzen dasselbe Weblication-Muster wie Rickenbach ZH
+  (`/de/abfallwirtschaft/abfallkalender/`, siehe oben), dort gibt es ICS pro Termin. Für Arlesheim/Reinach ungeprüft.
+- **Ohne Quelle** (Domain/Kalender nicht gefunden): u.a. Pratteln, Muttenz, Münchenstein, Birsfelden, Oberwil, Pfeffingen,
+  Bubendorf, Sissach und die meisten Laufentaler Gemeinden; gezielte Suche bzw. Direktprüfung nötig.
+- Freigegebene Hosts in der Cloud-Umgebung (Auswahl): `baselland.ch`, `liestal.ch`, `reinach-bl.ch`, `allschwil.ch`, `www.binningen.ch`,
+  `www.therwil.ch`, `www.bottmingen.ch`, `www.ruemlingen.ch`; für weitere Gemeinden zuerst die Domain belegen und freigeben lassen.
