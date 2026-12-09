@@ -21,6 +21,7 @@ csv/**/*.ics
 !csv/dietlikon/dietlikon_stationen.csv
 !csv/dietwil/dietwil_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
+!csv/dulliken/dulliken_stationen.csv
 !csv/ebikon/ebikon_stationen.csv
 !csv/elsau/elsau_stationen.csv
 !csv/embrach/embrach_stationen.csv
