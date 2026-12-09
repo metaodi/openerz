@@ -1,0 +1,58 @@
+region: rorbas
+name: Rorbas
+canton: ZH
+bfs: 68
+zip: 8427
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 der Gemeinde Rorbas (PDF), Lienhart Transporte AG
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      # Karfreitag 2027: Abfuhr am Donnerstag, 25.3. (der 31.12.2026 fuer Neujahr liegt vor dem Zeitraum)
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-25
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-25
+
+  organic:
+    - schedule:
+        - every other Wednesday in Jan and Feb starting jan 6th
+        - weekly every Wednesday from March 3rd until December 1st
+        - 2027-12-15
+        - 2027-12-29
+
+  cardboard:
+    - schedule:
+        - every third Friday of the month
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-04-10
+        - 2027-07-10
+        - 2027-10-09
+
+  chipping_service:
+    - schedule:
+        - 2027-03-10
+        - 2027-10-27
+      # Reservetage: 11.3. und 28.10.
+
+  special:
+    - schedule:
+        - 2027-10-14
+      station: "Werkhof, Tössstrasse 28, 8427 Rorbas"
+
+exclude:
+  - holidays
