@@ -195,7 +195,7 @@ describe('make sure the server is running (test.api)', function() {
             });
             response.statusCode.should.equal(200);
             response.result._metadata.total_count.should.equal(203);
-            response.result.result.length.should.equal(208);
+            response.result.result.length.should.equal(209);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -229,6 +229,7 @@ describe('make sure the server is running (test.api)', function() {
                 'dachsen',
                 'dierikon',
                 'diessenhofen',
+                'dietlikon',
                 'dietwil',
                 'dozwil',
                 'duebendorf',

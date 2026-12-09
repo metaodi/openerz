@@ -8,7 +8,7 @@ draft: true
 
 ## Neue Gemeinden
 
-OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im Limmattal, im Glattal, im Zürcher Oberland, erstmals im Zürcher Weinland, erstmals im Säuliamt und erstmals im Kanton Schwyz: Neu sind die Abfuhrtermine von **Stäfa**, **Erlenbach**, **Herrliberg**, **Männedorf**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf**, **Unterengstringen**, **Schlieren**, **Oberengstringen**, **Birmensdorf**, **Urdorf**, **Volketswil**, **Schwerzenbach**, **Pfäffikon ZH**, **Lufingen**, **Oberembrach**, **Opfikon**, **Feuerthalen**, **Dachsen**, **Buch am Irchel**, **Henggart**, **Stallikon**, **Wettswil am Albis**, **Rifferswil**, **Wald ZH**, **Hinwil**, **Zollikon**, **Rickenbach ZH**, **Seuzach**, **Elsau**, **Zell ZH**, **Galgenen**, **Wollerau** und **Freienbach** verfügbar. Im Kanton Aargau kommt zu Seon neu **Wettingen** dazu. Im Zürcher Unterland kommen **Bülach** (Gebiete Ost und West), **Höri**, **Nürensdorf**, **Rorbas** und **Kloten** dazu.
+OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im Limmattal, im Glattal, im Zürcher Oberland, erstmals im Zürcher Weinland, erstmals im Säuliamt und erstmals im Kanton Schwyz: Neu sind die Abfuhrtermine von **Stäfa**, **Erlenbach**, **Herrliberg**, **Männedorf**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf**, **Unterengstringen**, **Schlieren**, **Oberengstringen**, **Birmensdorf**, **Urdorf**, **Volketswil**, **Schwerzenbach**, **Pfäffikon ZH**, **Lufingen**, **Oberembrach**, **Opfikon**, **Feuerthalen**, **Dachsen**, **Buch am Irchel**, **Henggart**, **Stallikon**, **Wettswil am Albis**, **Rifferswil**, **Wald ZH**, **Hinwil**, **Zollikon**, **Rickenbach ZH**, **Seuzach**, **Elsau**, **Zell ZH**, **Galgenen**, **Wollerau** und **Freienbach** verfügbar. Im Kanton Aargau kommt zu Seon neu **Wettingen** dazu. Im Zürcher Unterland kommen **Bülach** (Gebiete Ost und West), **Dietlikon**, **Höri**, **Nürensdorf**, **Rorbas** und **Kloten** dazu.
 
 Mit Wollerau und Freienbach (mit Pfäffikon SZ, Wilen, Bäch und Hurden) ist das linke Zürichseeufer jetzt von Zürich bis Hurden komplett.
 
@@ -36,6 +36,7 @@ Neu sind auch **Appenzell Ausserrhoden**, **Appenzell Innerrhoden** und Gemeinde
 | Glattfelden | Kehricht, Grüngut, Altpapier, Sperrgut, Sonderabfall | 31.12.2027 |
 | Wil ZH | Kehricht, Grüngut, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Bülach | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
+| Dietlikon | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Höri | Kehricht, Grüngut, Altpapier, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Nürensdorf | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Rorbas | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
