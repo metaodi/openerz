@@ -1,0 +1,95 @@
+region: erlenbach
+name: Erlenbach
+canton: ZH
+bfs: 151
+zip: 8703
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Erlenbach ZH (Bezirk Meilen)
+# Quelle: Abfallkalender 2027
+# https://www.erlenbach.ch/wp-content/uploads/2021/11/Abfallkalender_web_2027.pdf
+# (Seite: https://www.erlenbach.ch/de/dienstleistungen/entsorgung/)
+collections:
+  # Kehricht und Sperrgut jeden Montag. Am 29. März (Ostermontag), 17. Mai (Pfingstmontag) und
+  # 6. September fällt die Sammlung aus und wird am darauffolgenden Mittwoch nachgeholt.
+  waste:
+    - schedule: &kehricht
+        - weekly every Monday
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-09-08
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-09-06
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-09-06
+
+  # Grüngut jeden Mittwoch (Christbaumabfuhr 6., 13., 20., 27. Januar, Laubabfuhr Oktober bis Dezember).
+  # Am 29. Dezember fällt die Sammlung aus und wird nicht nachgeholt.
+  organic:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-01-31
+      description: "Grüngut und gratis Christbaumabfuhr"
+      exclude:
+        - 2027-12-29
+    - schedule:
+        - every Wednesday from 2027-02-01 until 2027-09-30
+      exclude:
+        - 2027-12-29
+    - schedule:
+        - every Wednesday from 2027-10-01 until 2027-12-31
+      description: "Grüngut und gratis Laubabfuhr"
+      exclude:
+        - 2027-12-29
+
+  # Papier und Karton jeweils am Freitag
+  paper:
+    - schedule:
+        - 2027-01-29
+        - 2027-03-19
+        - 2027-05-28
+        - 2027-07-23
+        - 2027-09-24
+        - 2027-11-26
+
+  cardboard:
+    - schedule:
+        - 2027-01-22
+        - 2027-03-12
+        - 2027-05-21
+        - 2027-07-16
+        - 2027-09-17
+        - 2027-11-19
+
+  # Häckseldienst Donnerstag/Freitag, Anmeldung bis 2 Wochen vorher bei Bachmann + Rimensberger, 8700 Küsnacht
+  # (office@bachmann-rimensberger.ch). Bei Schneefall verschiebt sich der Termin im November auf den 25./26. November.
+  chipping_service:
+    - schedule:
+        - 2027-03-18
+        - 2027-03-19
+        - 2027-04-29
+        - 2027-04-30
+        - 2027-10-14
+        - 2027-10-15
+        - 2027-11-18
+        - 2027-11-19
+      description: "Häckseldienst, Anmeldung bis 2 Wochen vorher bei Bachmann + Rimensberger (office@bachmann-rimensberger.ch)"
+
+  # Sonderabfallmobil in Erlenbach, Parkplatz Schifflände, 08.00 - 11.30 Uhr
+  special:
+    - schedule:
+        - 2027-01-30
+        - 2027-05-07
+        - 2027-11-11
+      station: "Parkplatz Schifflände"
+      description: "Sonderabfallmobil, 08.00 - 11.30 Uhr"
+
+exclude: ~

@@ -23,6 +23,7 @@ csv/**/*.ics
 !csv/elsau/elsau_stationen.csv
 !csv/embrach/embrach_stationen.csv
 !csv/emmen/emmen_stationen.csv
+!csv/erlenbach/erlenbach_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv
 !csv/freienbach/freienbach_stationen.csv
 !csv/galgenen/galgenen_stationen.csv

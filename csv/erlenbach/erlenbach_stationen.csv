@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"erlenbach",8700,"Wertstoffsammelstelle Küsnacht-Erlenbach",True,True,True,True,"Gartenstrasse 2f, 8700 Küsnacht; Mo, Di, Do, Fr 9.00 - 12.00 / 14.00 - 17.00 Uhr, Mi 9.00 - 12.00 / 14.00 - 19.00 Uhr, Sa 8.00 - 16.00 Uhr"
+"erlenbach",8703,"Bahnhof SBB",False,True,True,True,"Bahnhof Erlenbach, 8703 Erlenbach; nur an Werktagen 7.00 - 12.00 und 13.00 - 20.00 Uhr"
+"erlenbach",8703,"Erlenhöhe",False,True,True,False,"Kappelistrasse, 8703 Erlenbach; nur an Werktagen 7.00 - 12.00 und 13.00 - 20.00 Uhr"
+"erlenbach",8703,"Erlibacherhof",False,True,True,False,"Erlengutstrasse, 8703 Erlenbach; nur an Werktagen 7.00 - 12.00 und 13.00 - 20.00 Uhr"
+"erlenbach",8703,"Wanne",False,True,True,False,"Wannenstrasse, 8703 Erlenbach; nur an Werktagen 7.00 - 12.00 und 13.00 - 20.00 Uhr"
