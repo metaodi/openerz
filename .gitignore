@@ -33,6 +33,7 @@ csv/**/*.ics
 !csv/gossau-zh/gossau-zh_stationen.csv
 !csv/henggart/henggart_stationen.csv
 !csv/hochfelden/hochfelden_stationen.csv
+!csv/hoeri/hoeri_stationen.csv
 !csv/hombrechtikon/hombrechtikon_stationen.csv
 !csv/horgen/horgen_stationen.csv
 !csv/horw/horw_stationen.csv
