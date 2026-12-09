@@ -107,6 +107,7 @@ docs/**/*.quarto_ipynb
 !csv/huenenberg/huenenberg_stationen.csv
 !csv/menzingen/menzingen_stationen.csv
 !csv/neuheim/neuheim_stationen.csv
+!csv/nuerensdorf/nuerensdorf_stationen.csv
 !csv/oberaegeri/oberaegeri_stationen.csv
 !csv/risch/risch_stationen.csv
 !csv/steinhausen/steinhausen_stationen.csv
