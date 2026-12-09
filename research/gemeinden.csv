@@ -42,19 +42,19 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 2773,Reinach (BL),BL,Arlesheim,20690,4144 4153,,recherchiert,https://www.reinach-bl.ch/de/verwaltung/dokumente/dokumente/abfall-umwelt-mobilitaet/abfall/Abfallkalender-2026.pdf,pdf,,,"Zonen Ost/West; laut Website auch App/Push. Seite erreichbar. 2027 nicht publiziert. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2774,Schönenbuch,BL,Arlesheim,1494,4124,,recherchiert,https://www.schoenenbuch.ch/public/upload/assets/1335/Abfallkalender%202026.pdf?fp=1,pdf,GOViS,,"2027 nicht publiziert. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2775,Therwil,BL,Arlesheim,10125,4106 4153,,recherchiert,https://www.therwil.ch/wAssets/Entsorgungskalender-2026-_def.pdf,pdf,Weblication,,"Ost/West getrennt; 2027 nicht publiziert. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2781,Blauen,BL,Laufen,707,4223,,offen,,,,,
-2782,Brislach,BL,Laufen,1772,4225 4242,,offen,,,,,
-2783,Burg im Leimental,BL,Laufen,286,4117,,offen,,,,,
-2784,Dittingen,BL,Laufen,740,4243,,offen,,,,,
-2785,Duggingen,BL,Laufen,1621,4202,,offen,,,,,
-2786,Grellingen,BL,Laufen,1958,4203,,offen,,,,,
+2781,Blauen,BL,Laufen,707,4223,,offen,,,,,"Laufental, vermutlich KELSAG. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2782,Brislach,BL,Laufen,1772,4225 4242,,offen,,,,,"Laufental, vermutlich KELSAG. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2783,Burg im Leimental,BL,Laufen,286,4117,,offen,,,,,"Nur Veranstaltungsseite auf baselland.ch (kantonal gehostet, 403). Gehört vermutlich nicht zum KELSAG-Gebiet. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2784,Dittingen,BL,Laufen,740,4243,,offen,,,,,"Nur localcities.ch (Drittquelle). Laufental, vermutlich KELSAG. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2785,Duggingen,BL,Laufen,1621,4202,,offen,,,,,"Laufental, vermutlich KELSAG. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2786,Grellingen,BL,Laufen,1958,4203,,offen,,,,,"Laufental, vermutlich KELSAG. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2787,Laufen,BL,Laufen,6054,4242 4246 4252,,recherchiert,https://www.laufen-bl.ch/public/upload/assets/3271/Entsorgungsmerkblatt%202026%20neu.pdf,pdf,GOViS,KELSAG,"Entsorgungsmerkblatt 2026; Grüngut Haus-zu-Haus montags. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2788,Liesberg,BL,Laufen,1105,4253 4254,,offen,,,,,
+2788,Liesberg,BL,Laufen,1105,4253 4254,,offen,,,,,"Nur localcities.ch (Drittquelle); KELSAG hat Sitz in Liesberg (kelsag.ch). Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2789,Nenzlingen,BL,Laufen,468,4224,,recherchiert,https://www.baselland.ch/politik-und-behorden/gemeinden/nenzlingen,pdf,baselland.ch (webcloud7),KELSAG,"Kantonal gehostet; baselland.ch liefert 403 für automatische Abrufe. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2790,Roggenburg,BL,Laufen,246,2814 4245,,offen,,,,,
+2790,Roggenburg,BL,Laufen,246,2814 4245,,offen,,,,,"Laufental, vermutlich KELSAG. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2791,Röschenz,BL,Laufen,1941,4244,,offen,https://www.roeschenz.ch,pdf,,,"Nur Kalender 2023 gefunden. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2792,Wahlen,BL,Laufen,1592,4246,,offen,,,,,
-2793,Zwingen,BL,Laufen,2848,4222 4242,,offen,,,,,
+2792,Wahlen,BL,Laufen,1592,4246,,offen,,,,,"Laufental, vermutlich KELSAG. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2793,Zwingen,BL,Laufen,2848,4222 4242,,offen,,,,,"Laufental, vermutlich KELSAG. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2821,Arisdorf,BL,Liestal,1734,4305 4422,,recherchiert,https://www.baselland.ch/politik-und-behorden/gemeinden/arisdorf/verwaltung/abfallwesen,pdf,baselland.ch (webcloud7),GAF,"Kantonal gehostet (403 bei Abruf); GAF-App erwähnt. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2822,Augst,BL,Liestal,1087,4133 4302 4303,,recherchiert,https://www.baselland.ch/politik-und-behorden/gemeinden/augst,pdf,baselland.ch (webcloud7),GAF,"Kalender 2026 PDF. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2823,Bubendorf,BL,Liestal,4534,4410 4416,,offen,,,,,"Domain/Kalender nicht gefunden. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
@@ -69,18 +69,18 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 2832,Ramlinsburg,BL,Liestal,732,4433,,recherchiert,https://www.baselland.ch/politik-und-behorden/gemeinden/ramlinsburg,pdf,baselland.ch (webcloud7),,"Nur 2025 gefunden. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2833,Seltisberg,BL,Liestal,1316,4411 4412,,offen,https://www.seltisberg.ch,,Drupal,,"Kein Kalender gefunden. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2834,Ziefen,BL,Liestal,1708,4417,,recherchiert,https://www.ziefen.ch/public/upload/assets/1094/Entsorgungsdaten.pdf?fp=7,pdf,GOViS,,"Entsorgungsdaten 2026; 2027 nicht publiziert. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2841,Anwil,BL,Sissach,547,4469,,offen,,,,,
+2841,Anwil,BL,Sissach,547,4469,,offen,,,,,"Vermutlich OBAV (unbelegt). Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2842,Böckten,BL,Sissach,857,4450 4461,,offen,,,GOViS,OBAV,"Eigener Kalender nicht gefunden; evtl. im OBAV-Kalender. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2843,Buckten,BL,Sissach,715,4444 4445 4446 4447,,offen,,,,,
+2843,Buckten,BL,Sissach,715,4444 4445 4446 4447,,offen,,,,,"Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2844,Buus,BL,Sissach,1134,4462 4463,,recherchiert,https://www.buus.ch/sites/default/files/service-2026/Buus_Kalender_2026.pdf,pdf,Drupal,GAF,"GAF-Gemeinschaftskalender. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2845,Diepflingen,BL,Sissach,835,4442,,offen,https://www.baselland.ch/politik-und-behorden/gemeinden/diepflingen/gemeindeverwaltung/abfallwesen,html+pdf,baselland.ch,,"Kantonal gehostet (403). Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2846,Gelterkinden,BL,Sissach,6458,4444 4460,,recherchiert,https://www.gelterkinden.ch/wAssets/docs/dokumente/Abfallkalender.pdf,pdf,Weblication,OBAV,"Jahr unklar. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2847,Häfelfingen,BL,Sissach,246,4445 4448,,offen,,,,,
-2848,Hemmiken,BL,Sissach,263,4316 4465 4466,,offen,,,,,
-2849,Itingen,BL,Sissach,2473,4450 4452,,offen,,,,,
-2850,Känerkinden,BL,Sissach,532,4447,,offen,,,,,
-2851,Kilchberg (BL),BL,Sissach,182,4493 4496,,offen,,,,,
-2852,Läufelfingen,BL,Sissach,1415,4446 4448 4458 4634,,offen,,,,,
+2847,Häfelfingen,BL,Sissach,246,4445 4448,,offen,,,,,"Oberes Homburgertal, evtl. nicht OBAV. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2848,Hemmiken,BL,Sissach,263,4316 4465 4466,,offen,,,,,"Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2849,Itingen,BL,Sissach,2473,4450 4452,,offen,,,,,"Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2850,Känerkinden,BL,Sissach,532,4447,,offen,,,,,"Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2851,Kilchberg (BL),BL,Sissach,182,4493 4496,,offen,,,,,"Oberes Homburgertal, evtl. nicht OBAV. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2852,Läufelfingen,BL,Sissach,1415,4446 4448 4458 4634,,offen,,,,,"Oberes Homburgertal, evtl. nicht OBAV. Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2853,Maisprach,BL,Sissach,956,4451 4464,,offen,,,baselland.ch,GAF?,"Evtl. GAF. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2854,Nusshof,BL,Sissach,277,4453,,offen,https://www.baselland.ch/politik-und-behorden/gemeinden/nusshof/gemeindeverwaltung/abfallwesen,html,baselland.ch,,"Kantonal gehostet (403); Eptinger Entsorgungen AG. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2855,Oltingen,BL,Sissach,526,4494,,offen,,pdf,baselland.ch,,"Nur Mitteilungsblatt. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
@@ -89,15 +89,15 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 2858,Rothenfluh,BL,Sissach,809,4467,,recherchiert,https://rothenfluh.ch/sites/default/files/2025-12/Termine%20Abfallkalender%202026.pdf,pdf,Drupal,,"Kehricht donnerstags. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2859,Rümlingen,BL,Sissach,438,4444,,recherchiert,https://www.ruemlingen.ch/wp-content/uploads/2026/01/Entsorgungsdaten-Ruemlingen-2026.pdf,pdf,WordPress,,"Kehricht 14-täglich dienstags. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2860,Rünenberg,BL,Sissach,794,4445 4497,,offen,,pdf,Drupal,OBAV,"Im OBAV-Kalender gelistet. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2861,Sissach,BL,Sissach,6894,4450,,offen,,,,,
+2861,Sissach,BL,Sissach,6894,4450,,offen,,,,,"sissach.ch nicht belegt; REWAG Entsorgung AG Sissach (Sperrgut). Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2862,Tecknau,BL,Sissach,817,4492,,offen,https://tecknau.ch,,Drupal,OBAV,"Kehrichtkalender nicht gefunden. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2863,Tenniken,BL,Sissach,938,4443 4456,,offen,,,,,
-2864,Thürnen,BL,Sissach,1459,4441 4450,,offen,,,,,
+2863,Tenniken,BL,Sissach,938,4443 4456,,offen,,,,,"Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
+2864,Thürnen,BL,Sissach,1459,4441 4450,,offen,,,,,"Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2865,Wenslingen,BL,Sissach,712,4493 4495,,offen,,pdf,Drupal,OBAV,"Evtl. im OBAV-Kalender. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2866,Wintersingen,BL,Sissach,602,4451,,recherchiert,https://wintersingen.ch,pdf,Drupal,GAF,"Nur 2025 gefunden. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2867,Wittinsburg,BL,Sissach,449,4442 4443 4444,,recherchiert,https://www.wittinsburg.ch/sites/default/files/service-2026/AGSE%20Termine%20Wittinsburg%202026.pdf,pdf,Drupal,AGSE,"AGSE-Termine 2026. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2868,Zeglingen,BL,Sissach,519,4495,,offen,,,,OBAV,"Evtl. im OBAV-Kalender. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
-2869,Zunzgen,BL,Sissach,2790,4455,,offen,,,,,
+2869,Zunzgen,BL,Sissach,2790,4455,,offen,,,,,"Recherche 2026-12-09 (nur Websuche): Domain/Kalender nicht gefunden, direkte Prüfung nötig."
 2881,Arboldswil,BL,Waldenburg,608,4424 4425,,offen,,,,,"Evtl. gemeinsam mit Titterten. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2882,Bennwil,BL,Waldenburg,677,4431 4434 4457,,recherchiert,https://www.bennwil.ch/verwaltung/online-schalter,pdf,Drupal,AGSE,"Kalender 2026 auf Online-Schalter verlinkt. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
 2883,Bretzwil,BL,Waldenburg,736,4207,,recherchiert,https://bretzwil.ch,html+pdf,,,"Seite /de/entsorgung-und-umwelt/hauskehricht/. Recherche 2026-12-09 (nur Websuche, PDFs nicht geöffnet)."
