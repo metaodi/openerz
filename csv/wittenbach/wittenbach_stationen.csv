@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"wittenbach",9300,"Bruggwiesen",False,True,True,False,"Bruggwiesen, 9300 Wittenbach"
+"wittenbach",9300,"Entsorgungsplatz Werkhof Hofenstrasse 3",True,True,True,True,"Hofenstrasse 3, 9300 Wittenbach"
+"wittenbach",9300,"Ödenhof Ödenhofstrasse",False,True,False,False,"Ödenhofstrasse, 9300 Wittenbach"

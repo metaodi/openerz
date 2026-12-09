@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"waldkirch",9304,"Depot Bernhardzell Dickenweg",False,True,True,True,"Dickenweg, 9304 Bernhardzell"
+"waldkirch",9205,"Sammelstelle bei Werkhof Bernhardzellerstrasse 59",False,True,True,True,"Bernhardzellerstrasse 59, 9205 Waldkirch"
+"waldkirch",9205,"Werkhof Bernhardzellerstrasse 59",True,False,True,False,"Bernhardzellerstrasse 59, 9205 Waldkirch"

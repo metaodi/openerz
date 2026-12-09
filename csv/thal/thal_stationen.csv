@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"thal",9423,"Abwasserverband Mennstrasse",True,False,False,False,"Mennstrasse, 9423 Altenrhein"
+"thal",9422,"Bauamt Werkhof Hauptstrasse 70a",False,False,True,False,"Hauptstrasse 70a, 9422 Staad SG"
+"thal",9422,"bei Bauamt Thal Hauptstrasse 70a",True,True,True,True,"Hauptstrasse 70a, 9422 Staad SG"
+"thal",9425,"Bei Feuerwehrdepot Thal Rathausweg 1",True,True,True,True,"Rathausweg 1, 9425 Thal"
+"thal",9422,"Buechen bei der Sportanlage",False,True,True,True,"Buechen, 9422 Staad SG"
+"thal",9423,"Flughafenstrasse",False,True,True,True,"Flughafenstrasse, 9423 Altenrhein"

@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"goldach",9403,"Hafen Seepromenade",False,True,False,False,"Seepromenade, 9403 Goldach"
+"goldach",9403,"Parkplatz hinter Gemeindehaus Hauptstrasse 2",False,True,True,True,"Hauptstrasse 2, 9403 Goldach"
+"goldach",9403,"Parkplatz Wartegghalle Sankt Gallerstrasse",False,True,False,False,"Sankt Gallerstrasse, 9403 Goldach"
+"goldach",9403,"Rietli Rietbergstrasse",False,True,False,False,"Rietbergstrasse, 9403 Goldach"

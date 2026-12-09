@@ -241,44 +241,61 @@ The collection stations must be available as CSV with the following structure:
 1. `region`
     - `adligenswil`
     - `adliswil`
+    - `andwil`
+    - `appenzell`
     - `baar`
     - `basel`
     - `bassersdorf`
+    - `berg-sg`
     - `bettingen`
     - `birmensdorf`
     - `buch-am-irchel`
     - `buchrain`
+    - `buehler`
     - `cham`
     - `dachsen`
     - `dierikon`
     - `dietwil`
     - `duebendorf`
     - `ebikon`
+    - `eggersriet`
     - `embrach`
     - `emmen`
     - `feuerthalen`
     - `freienbach`
+    - `gais`
+    - `gaiserwald`
     - `galgenen`
     - `gisikon`
     - `glattfelden`
+    - `goldach`
     - `gossau-zh`
+    - `grub-ar`
+    - `haeggenschwil`
+    - `heiden`
     - `henggart`
+    - `herisau`
     - `hinwil`
     - `hochfelden`
     - `hombrechtikon`
     - `horgen`
+    - `horn`
     - `horw`
     - `huenenberg`
+    - `hundwil`
     - `inwil`
     - `kilchberg`
     - `kriens`
     - `langnau`
     - `lufingen`
+    - `lutzenberg`
     - `luzern`
     - `malters`
     - `meggen`
     - `meierskappel`
     - `menzingen`
+    - `moerschwil`
+    - `muolen`
     - `neuheim`
     - `oberaegeri`
     - `oberembrach`
@@ -286,36 +303,52 @@ The collection stations must be available as CSV with the following structure:
     - `oberrieden`
     - `opfikon`
     - `pfaeffikon`
+    - `rehetobel`
     - `richterswil`
     - `riehen`
     - `rifferswil`
     - `risch`
     - `root`
+    - `rorschach`
+    - `rorschacherberg`
     - `rothenburg`
     - `rueschlikon`
     - `schaffhausen`
     - `schlieren`
     - `schoefflisdorf`
+    - `schoenengrund`
     - `schwarzenberg`
+    - `schwellbrunn`
     - `schwerzenbach`
     - `seon`
+    - `speicher`
     - `staefa`
     - `stallikon`
+    - `stein-ar`
     - `steinhausen`
     - `stgallen`
     - `sursee`
+    - `teufen`
+    - `thal`
     - `thalwil`
+    - `trogen`
+    - `tuebach`
     - `udligenswil`
     - `uetikon`
     - `unteraegeri`
+    - `untereggen`
     - `unterengstringen`
     - `urdorf`
+    - `urnaesch`
     - `uster`
     - `vitznau`
     - `volketswil`
     - `waedenswil`
     - `walchwil`
+    - `wald-ar`
     - `wald-zh`
+    - `waldkirch`
+    - `waldstatt`
     - `wallisellen`
     - `wangen-bruttisellen`
     - `weggis`
@@ -325,6 +358,8 @@ The collection stations must be available as CSV with the following structure:
     - `wiesendangen`
     - `wil-zh`
     - `winterthur`
+    - `wittenbach`
+    - `wolfhalden`
     - `wollerau`
     - `zollikon`
     - `zug`
@@ -686,7 +721,10 @@ Every category of a municipality (or every sub area of a category) has an ICS fe
 Waste and bulky goods are collected together (Hauskehricht / Sperrgut), paper and cardboard together (except Waldkirch). Categories without a matching waste type (Christmas trees, textiles, electrical appliances, construction waste, ...) are not imported.
 If a category is split into areas (e.g. `Teilgebiet West` and `Teilgebiet Ost` in Teufen, the collection day in Herisau or the localities in Thal and Appenzell), the area is the `area`; categories for the whole municipality have no area.
 The feeds only contain dates from today on (the first dates of 2027 are already published), older dates are kept from the cache.
-Steinach has no categories in the app yet and is not included, in Gais the feeds of two areas have no dates yet. There are no stations for these regions yet.
+Steinach has no categories in the app yet and is not included, in Gais the feeds of two areas have no dates yet.
+
+The map of the app has no collection points (the category «Sammelstellen» is empty in all municipalities), the stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `a-region_stationen.py` (run manually).
+The municipal collection points with oil, glass, metal or textiles are assigned to the region by the community of the point. The list may be incomplete (e.g. the Giftsammelstelle in Trogen has none of these materials, Oberegg is not part of the regions).
 
 ### Zollikon
 
