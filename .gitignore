@@ -94,6 +94,7 @@ csv/**/*.ics
 !csv/zollikon/zollikon_stationen.csv
 !csv/wettingen/wettingen_stationen.csv
 !csv/sursee/sursee_stationen.csv
+!csv/herrliberg/herrliberg_stationen.csv
 
 # Quarto website (docs/)
 docs/_site/

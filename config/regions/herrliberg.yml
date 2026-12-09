@@ -1,0 +1,109 @@
+region: herrliberg
+name: Herrliberg
+canton: ZH
+bfs: 152
+zip: 8704
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Herrliberg (Bezirk Meilen), PLZ 8703 (Feldmeilen) und 8704.
+# Quelle: Entsorgung & Recycling, Kalender 2027
+# https://www.herrliberg.ch/public/upload/assets/5536/GemHerrliberg_Abfuhrplan_2027.pdf.pdf?fp=1
+# Die Termine stehen als farbige Tage im Kalender (Farben pro Abfallart gemäss Legende).
+# Nicht aufgenommen: Bring- und Holtag (Sa 2027-06-12, Parkplatz Post), Häckslerservice (nach Bedarf).
+collections:
+  # Kehricht und Sperrgut jeden Montag, auf Feiertage (Ostermontag, Pfingstmontag) folgt der Dienstag
+  waste:
+    - schedule: &kehricht
+        - every Monday
+      holiday_replacement: next day
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: next day
+
+  # Grüngut: Jan/Feb und Dez. nur alle 14 Tage (Christbaumabfuhr 13./27. Jan., 10. Feb.), sonst jeden Mittwoch
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-01-27
+      description: "Grüngut und gratis Christbaumabfuhr"
+    - schedule:
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+    - schedule:
+        - every Wednesday from 2027-03-01 until 2027-11-30
+
+  # Jeden letzten Freitag im Monat (ausser März: 19.3. wegen Karfreitag)
+  cardboard:
+    - schedule:
+        - 2027-01-29
+        - 2027-02-26
+        - 2027-03-19
+        - 2027-04-30
+        - 2027-05-28
+        - 2027-06-25
+        - 2027-07-30
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-10-29
+        - 2027-11-26
+        - 2027-12-31
+
+  # Altpapier am Samstag
+  paper:
+    - schedule:
+        - 2027-02-27
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-09-25
+        - 2027-11-27
+
+  # Metall am Freitag
+  metal:
+    - schedule:
+        - 2027-02-05
+        - 2027-06-04
+        - 2027-08-06
+        - 2027-11-05
+
+  special:
+    - schedule:
+        - 2027-01-30
+      station: "Parkplatz Schifflände, Erlenbach"
+      description: "Sonderabfallsammlung, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-03-16
+        - 2027-08-24
+        - 2027-11-19
+      station: "Dorfplatz, Meilen"
+      description: "Sonderabfallsammlung, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-05-07
+        - 2027-11-11
+      station: "Parkplatz Post, Herrliberg"
+      description: "Sonderabfallsammlung, 08.00 - 11.30 Uhr"
+
+  # Mobile Sammelstelle jeden 2. Samstag im Monat (Grubengut bis 25 kg, Fensterglas, Spiegel, Kleinbatterien, Kleingeräte, Kunststoff)
+  mobile:
+    - schedule:
+        - 2027-01-09
+        - 2027-02-13
+        - 2027-03-13
+        - 2027-04-10
+        - 2027-05-08
+        - 2027-06-12
+        - 2027-07-10
+        - 2027-08-14
+        - 2027-09-11
+        - 2027-10-09
+        - 2027-11-13
+        - 2027-12-11
+      station: "Mobile Sammelstelle, Herrliberg"
+
+exclude:
+  - holidays
