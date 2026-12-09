@@ -1,0 +1,23 @@
+region: buelach
+name: Bülach
+canton: ZH
+bfs: 53
+area_label: Gebiet Ost und West
+zip: 8180
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/buelach.csv
+
+# Alle Termine kommen aus den beiden Kalendern (Gebiet Ost und West) auf eventfrog.ch
+# (buelach.py), verlinkt auf https://www.buelach.ch/entsorgung-versorgung/69790.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  cardboard: ~
+  paper: ~
+  metal: ~
+  special: ~
+  chipping_service: ~
