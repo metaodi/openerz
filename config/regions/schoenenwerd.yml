@@ -1,0 +1,65 @@
+region: schoenenwerd
+name: Schönenwerd
+canton: SO
+bfs: 2583
+zip: 5012
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Schönenwerd (Bezirk Olten), Abfall- und Entsorgungskalender 2027 der UGK Schönenwerd (PDF, nur 2027 als PDF):
+# https://www.schoenenwerd.ch/_rtr/freieSeite_g96_entsorgungskalender (PDF: /_doc/7384933)
+# Die Termine stammen aus den Tageslisten des PDFs. Nicht aufgenommen: Sammelstellen ausserhalb der Gemeinde (entsorgBar Däniken).
+collections:
+  # Kehricht jeden Donnerstag (Gloor), auf Feiertage (Auffahrt, Fronleichnam) folgt der Freitag
+  waste:
+    - schedule:
+        - every Thursday
+      holiday_replacement: next day
+
+  # Grüngut am Montag: Jan.-Mitte März und ab Dezember alle 14 Tage, dazwischen wöchentlich.
+  # Fällt ein Feiertag auf den Montag (Ostermontag, Pfingstmontag, Allerheiligen), folgt der Dienstag.
+  # Der 11. und 25. Januar sowie der 27. Dezember sind Grüngut mit Weihnachtsbaum-Abfuhr.
+  organic:
+    - schedule:
+        - every other Monday from 2027-01-11 until 2027-03-08
+        - every Monday from 2027-03-15 until 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+        - 2027-12-27
+      holiday_replacement: next day
+
+  # Papier und Karton (Transport AG Aarau), Dienstag; im November Mittwoch (3.11.)
+  paper:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-09
+        - 2027-04-06
+        - 2027-04-27
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-03
+        - 2027-12-07
+      description: "Papier und Karton"
+
+  # Häckseldienst nur auf Anmeldung (Anmeldeschluss 17.3. bzw. 13.10.)
+  chipping_service:
+    - schedule:
+        - 2027-03-24
+        - 2027-10-20
+      description: "Nur auf Anmeldung (Bauverwaltung, Online-Schalter)"
+
+  # Hol- und Bringtag 2027 nur im Frühling, 9-12 Uhr, Warenannahme bis 11 Uhr
+  special:
+    - schedule:
+        - 2027-04-03
+      description: "Hol- und Bringtag, 9-12 Uhr"
+      station: "Recyclinghalle SRS, Stauwehrstrasse 40, 5012 Schönenwerd"
+
+# Auffahrt, Fronleichnam, Ostermontag, Pfingstmontag und Allerheiligen werden ersetzt (siehe oben)
+exclude:
+  - holidays
