@@ -112,6 +112,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ramsen`
     - `raperswilen`
     - `richterswil`
+    - `rickenbach-zh`
     - `riehen`
     - `rifferswil`
     - `risch`
@@ -252,6 +253,7 @@ The collection stations must be available as CSV with the following structure:
     - `opfikon`
     - `pfaeffikon`
     - `richterswil`
+    - `rickenbach-zh`
     - `riehen`
     - `rifferswil`
     - `risch`
@@ -537,6 +539,13 @@ Waste and bulky goods (area `Ost` every Tuesday, area `West` every Friday), orga
 Volketswil publishes [ICS files per year and Abfuhrkreis](https://www.volketswil.ch/alltag-und-gesellschaft/abfall-und-recycling.html/401) (Abfuhrkreis 1, 2 and 3+4).
 The script [`volketswil.py`](https://github.com/metaodi/openerz/blob/main/csv/volketswil/volketswil.py) reads the links to the `*_Abfuhrkreis*.ics` files from this page.
 Only waste and bulky goods differ between the areas (`1`, `2`, `3` and `4`), all other collections are the same in the whole municipality (empty area).
+
+### Rickenbach ZH
+
+Rickenbach ZH lists all collections (waste, organic waste, paper and cardboard, chipping service and special waste) in the [Abfallkalender on the municipality website](https://www.rickenbach-zh.ch/de/abfallwirtschaft/abfallkalender/) (CMS Weblication, one ICS file per entry).
+The script [`rickenbach-zh.py`](https://github.com/metaodi/openerz/blob/main/csv/rickenbach-zh/rickenbach-zh.py) reads the list from the HTML page; it only contains collections from today on, older entries are kept from the cache.
+Bulky goods are collected with the waste, paper and cardboard on the same day.
+The stations are taken from the [Merkblatt Abfallwesen 2027](https://www.rickenbach-zh.ch/de/verwaltung/dokumente/dokumente/Gesundheit-Umwelt/Merkblatt-Abfallwesen-2027.pdf).
 
 ### Schwerzenbach
 
