@@ -55,6 +55,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `embrach`
     - `emmen`
     - `erlen`
+    - `erlenbach`
     - `ermatingen`
     - `eschenz`
     - `felben-wellhausen`
@@ -81,6 +82,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `henggart`
     - `herdern`
     - `herisau`
+    - `herrliberg`
     - `hinwil`
     - `hochfelden`
     - `hohentannen`
@@ -107,6 +109,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lufingen`
     - `lutzenberg`
     - `luzern`
+    - `maennedorf`
     - `maerstetten`
     - `malters`
     - `mammern`
@@ -266,6 +269,7 @@ The collection stations must be available as CSV with the following structure:
     - `elsau`
     - `embrach`
     - `emmen`
+    - `erlenbach`
     - `feuerthalen`
     - `freienbach`
     - `gais`
@@ -280,6 +284,7 @@ The collection stations must be available as CSV with the following structure:
     - `heiden`
     - `henggart`
     - `herisau`
+    - `herrliberg`
     - `hinwil`
     - `hochfelden`
     - `hombrechtikon`
@@ -295,6 +300,7 @@ The collection stations must be available as CSV with the following structure:
     - `lufingen`
     - `lutzenberg`
     - `luzern`
+    - `maennedorf`
     - `malters`
     - `meggen`
     - `meierskappel`
@@ -548,6 +554,18 @@ Uetikon am See lists the collections of paper, cardboard, metal and special wast
 The table only contains collections from today on, older entries are kept from the cache.
 The weekly collections (waste, bulky goods, organic) are generated from rules in the config file [`uetikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/uetikon.yml), based on the [Entsorgungskalender](https://www.uetikonamsee.ch/entsorgungskalender).
 
+### Erlenbach
+
+Erlenbach publishes an [Abfallkalender](https://www.erlenbach.ch/de/dienstleistungen/entsorgung/) as PDF only (WordPress). The collections are generated from rules in the config file [`erlenbach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/erlenbach.yml) (waste and bulky goods on Monday, organic on Wednesday, paper, cardboard, chipping service and special waste as dates). The stations are taken from the same calendar.
+
+### Herrliberg
+
+Herrliberg publishes an [Abfuhrplan](https://www.herrliberg.ch/verwaltung/dienstleistungen-a-z.html/217/service/397) as PDF (GOViS, coloured calendar). The collections are generated from rules in the config file [`herrliberg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/herrliberg.yml). The stations (Langacker, Humrigen, Parkplatz Post and Rotholz in Meilen) are taken from the same PDF.
+
+### Männedorf
+
+Männedorf lists paper, cardboard, metal, special waste, leaves and Christmas trees in a [table on the municipality website](https://www.maennedorf.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`, only collections from today on, older entries are kept from the cache). Waste and bulky goods (Thursday) and organic (Wednesday) are generated from rules in the config file [`maennedorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/maennedorf.yml), based on the Entsorgungskalender 2027 (PDF). The stations come from [/abfallorte](https://www.maennedorf.ch/abfallorte).
+
 ### Wallisellen
 
 Wallisellen lists all collections in a [table on the municipality website](https://www.wallisellen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), split into the areas `Blau` and `Gelb`.
@@ -786,7 +804,7 @@ Collections on public holidays are moved according to the [Vor- und Nachholregel
 (e.g. Karfreitag → Saturday, Ostermontag → Tuesday). Municipalities with the same name as in other cantons get a suffix (`berg-tg`, `buerglen-tg`, `roggwil-tg`, `schlatt-tg`, `buch-sh`).
 The Entsorgungspläne contain no structured list of collection points, so there are no stations for these regions yet.
 
-### Stations of Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon and Wettingen
+### Stations of Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon and Wettingen
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
