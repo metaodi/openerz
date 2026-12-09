@@ -56,6 +56,7 @@ csv/**/*.ics
 !csv/pfaeffikon/pfaeffikon_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
 !csv/rickenbach-zh/rickenbach-zh_stationen.csv
+!csv/rickenbach-so/rickenbach-so_stationen.csv
 !csv/riehen/riehen_stationen.csv
 !csv/rifferswil/rifferswil_stationen.csv
 !csv/root/root_stationen.csv
