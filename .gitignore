@@ -154,3 +154,4 @@ docs/**/*.quarto_ipynb
 !csv/waldstatt/waldstatt_stationen.csv
 !csv/wittenbach/wittenbach_stationen.csv
 !csv/wolfhalden/wolfhalden_stationen.csv
+!csv/gunzgen/gunzgen_stationen.csv
