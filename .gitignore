@@ -20,6 +20,7 @@ csv/**/*.ics
 !csv/dietwil/dietwil_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
 !csv/ebikon/ebikon_stationen.csv
+!csv/elsau/elsau_stationen.csv
 !csv/embrach/embrach_stationen.csv
 !csv/emmen/emmen_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv
@@ -48,6 +49,7 @@ csv/**/*.ics
 !csv/opfikon/opfikon_stationen.csv
 !csv/pfaeffikon/pfaeffikon_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
+!csv/rickenbach-zh/rickenbach-zh_stationen.csv
 !csv/riehen/riehen_stationen.csv
 !csv/rifferswil/rifferswil_stationen.csv
 !csv/root/root_stationen.csv
@@ -59,6 +61,7 @@ csv/**/*.ics
 !csv/schwarzenberg/schwarzenberg_stationen.csv
 !csv/schwerzenbach/schwerzenbach_stationen.csv
 !csv/seon/seon_stationen.csv
+!csv/seuzach/seuzach_stationen.csv
 !csv/staefa/staefa_stationen.csv
 !csv/stallikon/stallikon_stationen.csv
 !csv/thalwil/thalwil_stationen.csv
@@ -87,6 +90,7 @@ csv/**/*.ics
 !csv/wald-zh/wald-zh_stationen.csv
 !csv/hinwil/hinwil_stationen.csv
 !csv/wollerau/wollerau_stationen.csv
+!csv/zell/zell_stationen.csv
 !csv/zollikon/zollikon_stationen.csv
 !csv/wettingen/wettingen_stationen.csv
 !csv/sursee/sursee_stationen.csv

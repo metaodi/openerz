@@ -59,10 +59,14 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (Spalte `wiewannwo`, z.B. «Jeden Mittwoch ab 07.00 Uhr»). Sie eignet sich als Grundlage für eine Regel-Config.
   Die Sammelstellen stehen unter `/abfallorte` (Tabelle `icmsTable-abfallstandortList`, Abfallarten auf der
   Detailseite `/_rte/abfallstandort/<id>`), Details zu einem Termin (z.B. Ort der Sonderabfallsammlung) unter `/_rte/anlass/<id>`.
+  Die Tabelle `regulaeresammlungen` hat die ID `regulaeresammlungen` (ohne Präfix `icmsTable-`); die vollständigen Regeltexte,
+  oft mit Einzeldaten des laufenden Jahres, stehen auf den Detailseiten `/_rte/regelmaessigeranlass/<id>` (z.B. Dättlikon, Zell).
 - **GOViS**: URLs der Form `…/dienstleistungen-a-z.html/<id>/service/<id>` und `/public/upload/assets/`.
   Einzelne Gemeinden legen dort ein ICS ab (z.B. Stäfa, Volketswil mit einer Datei pro Abfuhrkreis).
   Abfuhren, die als Ereignis im Gemeinde-Kalender stehen, lassen sich als iCalendar exportieren
   (`/route/core-iCalendar-generate/entityid/<id>/entitytypeid/320`, mit RRULE und EXDATE), z.B. Hüttikon.
+  Einige GOViS-Websites im Bezirk Winterthur (Altikon, Dinhard, Elgg, Hagenbuch, Turbenthal) antworten auf curl mit 403
+  (Sperre durch die Website selbst, nicht durch den Proxy) und lassen sich deshalb nicht automatisch auswerten.
 - **eventfrog.ch**: Veranstaltungsplattform, über die Bülach seine Entsorgungskalender als ICS publiziert
   (`https://eventfrog.ch/stream/de/eventgroup/<id>.ics`, eine Eventgruppe pro Gebiet).
 - **entsorglos.swiss**: Die Gemeinden im Bezirk Horgen und Unterengstringen binden ihren Kalender als Widget ein
@@ -112,6 +116,9 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (`/fileadmin/user_upload/www.kvatg.ch/PDF_s_KVA/Ausfallregelung_Feiertage/`, nach Sammeltour und Gemeinde).
   Nicht dabei sind die Gemeinden im Bezirk Münchwilen (Aadorf, Sirnach, Wängi usw.) sowie Horn.
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
+- **Weblication**: Rickenbach ZH hat einen Abfallkalender unter `/de/abfallwirtschaft/abfallkalender/` mit Einzeldaten
+  aller Abfallarten (Filter `?abfall_id=`); jeder Termin hat ein ICS unter `ical.php?i=<id>`, mehrere lassen sich mit
+  `ical.php?i[]=<id>&i[]=<id>…` zusammen abrufen (die Liste der IDs steht in einem Sammel-Link auf der Seite).
 - **Google Kalender**: Die Gemeindewerke Pfäffikon (gwpzh.ch) publizieren öffentliche Google-Kalender pro Abfallart
   und Sammelkreis; das ICS liegt unter `https://calendar.google.com/calendar/ical/<id>%40group.calendar.google.com/public/basic.ics`
   (die IDs stehen in den Links `calendar/u/0/embed?src=<id>@group.calendar.google.com` auf der Seite `/kalender`).

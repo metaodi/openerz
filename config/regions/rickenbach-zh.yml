@@ -1,0 +1,26 @@
+region: rickenbach-zh
+name: Rickenbach ZH
+canton: ZH
+bfs: 225
+zip: 8545
+# Der Abfallkalender auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/rickenbach-zh.csv
+
+# Rickenbach ZH (Bezirk Winterthur, mit Sulz). Alle Abfuhren kommen aus dem Abfallkalender auf der Website
+# https://www.rickenbach-zh.ch/de/abfallwirtschaft/abfallkalender/ (rickenbach-zh.py), inkl. der Feiertagsverschiebungen
+# der Kehrichtabfuhr (2027: Sa 27.3. statt Ostermontag, Sa 15.5. statt Pfingstmontag).
+# Kehricht und Sperrgut am Montag, Grüngut jeden 2. Dienstag, Papier und Karton am selben Samstag.
+# Merkblatt Abfallwesen 2027: https://www.rickenbach-zh.ch/de/verwaltung/dokumente/dokumente/Gesundheit-Umwelt/Merkblatt-Abfallwesen-2027.pdf
+# Das Merkblatt nennt zusätzlich eine Häckseltour am Sa 3.7.2027, die im Abfallkalender der Website fehlt.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  special: ~
+  chipping_service: ~

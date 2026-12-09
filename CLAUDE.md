@@ -15,7 +15,8 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
   für alle Feiertage der Region im Zeitraum, weitere Daten können dazukommen (z.B. `[holidays, 2027-10-02]`).
   Ersatztermine pro Sammlung mit `holiday_replacement` (Regel wie `next day`/`previous friday`/`none`, festes Datum,
   oder Zuordnung `default`/Feiertagsname/Feiertagsdatum, siehe `config/example.yml`); sie gelten nur für Termine, die
-  auf einen ausgeschlossenen Feiertag fallen, und überspringen Sonntage und Feiertage. Einzelne Ersatzdaten können
+  auf einen ausgeschlossenen Feiertag fallen. Regeln überspringen Sonntage und Feiertage, ein festes Datum gilt immer,
+  auch wenn es selbst ausgeschlossen ist (z.B. Sa 2.1. für Neujahr trotz Berchtoldstag). Einzelne Ersatzdaten können
   weiterhin explizit im `schedule` stehen.
 - `generate_csvs.sh` führt zuerst `csv/<region>/<region>.py` aus (falls vorhanden).
   Danach hängt es für jede Config mit `status: done` die Termine aus den Regeln an (`generate_from_config.py`).
