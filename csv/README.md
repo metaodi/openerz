@@ -20,11 +20,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `altnau`
     - `amlikon-bissegg`
     - `amriswil`
+    - `andwil`
+    - `appenzell`
     - `arbon`
     - `baar`
     - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
+    - `berg-sg`
     - `berg-tg`
     - `berlingen`
     - `bettingen`
@@ -35,6 +38,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buch-am-irchel`
     - `buch-sh`
     - `buchrain`
+    - `buehler`
     - `buerglen-tg`
     - `bussnang`
     - `cham`
@@ -45,6 +49,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dozwil`
     - `duebendorf`
     - `ebikon`
+    - `eggersriet`
     - `egnach`
     - `embrach`
     - `emmen`
@@ -56,28 +61,37 @@ The calendar must be available as CSV with the following structure to ensure the
     - `frauenfeld`
     - `freienbach`
     - `gachnang`
+    - `gais`
+    - `gaiserwald`
     - `galgenen`
     - `gisikon`
     - `glattfelden`
+    - `goldach`
     - `gossau-zh`
     - `gottlieben`
     - `greppen`
+    - `grub-ar`
     - `guettingen`
+    - `haeggenschwil`
     - `hauptwil-gottshaus`
     - `hefenhofen`
+    - `heiden`
     - `hemishofen`
     - `henggart`
     - `herdern`
+    - `herisau`
     - `hinwil`
     - `hochfelden`
     - `hohentannen`
     - `hombrechtikon`
     - `homburg`
     - `horgen`
+    - `horn`
     - `horw`
     - `huenenberg`
     - `huettlingen`
     - `huettwilen`
+    - `hundwil`
     - `inwil`
     - `kemmental`
     - `kesswil`
@@ -90,6 +104,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lengwil`
     - `lommis`
     - `lufingen`
+    - `lutzenberg`
     - `luzern`
     - `maerstetten`
     - `malters`
@@ -98,8 +113,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `meggen`
     - `meierskappel`
     - `menzingen`
+    - `moerschwil`
     - `muellheim`
     - `muensterlingen`
+    - `muolen`
     - `neuheim`
     - `neunforn`
     - `oberaegeri`
@@ -111,6 +128,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pfyn`
     - `ramsen`
     - `raperswilen`
+    - `rehetobel`
     - `richterswil`
     - `riehen`
     - `rifferswil`
@@ -118,6 +136,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `roggwil-tg`
     - `romanshorn`
     - `root`
+    - `rorschach`
+    - `rorschacherberg`
     - `rothenburg`
     - `rueschlikon`
     - `salenstein`
@@ -126,29 +146,39 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schlatt-tg`
     - `schlieren`
     - `schoefflisdorf`
+    - `schoenengrund`
     - `schoenholzerswilen`
     - `schwarzenberg`
+    - `schwellbrunn`
     - `schwerzenbach`
     - `seon`
     - `sommeri`
+    - `speicher`
     - `staefa`
     - `stallikon`
     - `steckborn`
     - `stein-am-rhein`
+    - `stein-ar`
     - `steinhausen`
     - `stettfurt`
     - `stgallen`
     - `sulgen`
     - `sursee`
     - `taegerwilen`
+    - `teufen`
+    - `thal`
     - `thalwil`
     - `thundorf`
+    - `trogen`
+    - `tuebach`
     - `udligenswil`
     - `uesslingen-buch`
     - `uetikon`
     - `unteraegeri`
+    - `untereggen`
     - `unterengstringen`
     - `urdorf`
+    - `urnaesch`
     - `uster`
     - `uttwil`
     - `vitznau`
@@ -157,7 +187,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `waeldi`
     - `wagenhausen`
     - `walchwil`
+    - `wald-ar`
     - `wald-zh`
+    - `waldkirch`
+    - `waldstatt`
     - `wallisellen`
     - `wangen-bruttisellen`
     - `warth-weiningen`
@@ -170,6 +203,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wigoltingen`
     - `wil-zh`
     - `winterthur`
+    - `wittenbach`
+    - `wolfhalden`
     - `wollerau`
     - `zihlschlacht-sitterdorf`
     - `zollikon`
@@ -641,6 +676,17 @@ The Kartonsammlung Altstadt (every Thursday at the collection points of the Alts
 the script generates them as tour `cardboard-altstadt` for the streets of Hauskehricht Tour 6 (Altstadt), the holidays are taken from the exceptions of the other tours.
 
 The stations are the [Sammelstellen](https://m.stadt-schaffhausen.ch/index.php?apid=1493269045&apparentid=917954978) of the app (oil, glass and cans/alu per collection point, maintained manually in `schaffhausen_stationen.csv`).
+
+### A-Region (Appenzell, St. Gallen)
+
+The [A-Region](https://www.a-region.ch) (Abfallregion St. Gallen-Rorschach-Appenzell) publishes the waste calendar of its municipalities in the [anthrazit app](https://www.a-region.ch/index.php?apid=13875680) (like Schaffhausen and Schlieren).
+The script [`a-region.py`](https://github.com/metaodi/openerz/blob/main/csv/a-region/a-region.py) writes the CSVs of 35 municipalities:
+the cantons of Appenzell Ausserrhoden (18 of 20 municipalities, Reute and Walzenhausen are not part of the A-Region), Appenzell Innerrhoden (`appenzell`, the Innerer Landesteil), St. Gallen (`andwil`, `berg-sg`, `eggersriet`, `gaiserwald`, `goldach`, `haeggenschwil`, `moerschwil`, `muolen`, `rorschach`, `rorschacherberg`, `thal`, `tuebach`, `untereggen`, `waldkirch`, `wittenbach`) and `horn` (Thurgau).
+Every category of a municipality (or every sub area of a category) has an ICS feed (`https://www.a-region.ch/appl/ical.php?apid=<id>`), the ids are listed in the script.
+Waste and bulky goods are collected together (Hauskehricht / Sperrgut), paper and cardboard together (except Waldkirch). Categories without a matching waste type (Christmas trees, textiles, electrical appliances, construction waste, ...) are not imported.
+If a category is split into areas (e.g. `Teilgebiet West` and `Teilgebiet Ost` in Teufen, the collection day in Herisau or the localities in Thal and Appenzell), the area is the `area`; categories for the whole municipality have no area.
+The feeds only contain dates from today on (the first dates of 2027 are already published), older dates are kept from the cache.
+Steinach has no categories in the app yet and is not included, in Gais the feeds of two areas have no dates yet. There are no stations for these regions yet.
 
 ### Zollikon
 

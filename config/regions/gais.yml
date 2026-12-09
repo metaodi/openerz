@@ -1,0 +1,19 @@
+region: gais
+name: Gais
+canton: AR
+bfs: 3022
+area_label: Gebiet
+zip: 9056
+# Die ICS-Feeds der A-Region-App enthalten nur Termine ab heute (erste Daten ab 09.12.2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/gais.csv
+
+# Gais: Abfallkalender der A-Region (Abfallregion St. Gallen-Rorschach-Appenzell), https://www.a-region.ch
+# Die Termine stammen aus den ICS-Feeds der A-Region-App, siehe csv/a-region/a-region.py.
+# Für die Gebiete «Hofgut, Schwäbrig, Gäbris, Steinleuten» und «Bernbrugg, Obergais» enthält die A-Region-App noch keine Termine.
+collections:
+  waste: ~
+  bulky_goods: ~

@@ -1,0 +1,20 @@
+region: waldstatt
+name: Waldstatt
+canton: AR
+bfs: 3007
+zip: 9104
+# Die ICS-Feeds der A-Region-App enthalten nur Termine ab heute (erste Daten ab 09.12.2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/waldstatt.csv
+
+# Waldstatt: Abfallkalender der A-Region (Abfallregion St. Gallen-Rorschach-Appenzell), https://www.a-region.ch
+# Die Termine stammen aus den ICS-Feeds der A-Region-App, siehe csv/a-region/a-region.py.
+collections:
+  waste: ~
+  bulky_goods: ~
+  metal: ~
+  special: ~
+  chipping_service: ~

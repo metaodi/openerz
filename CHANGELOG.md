@@ -20,6 +20,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `schoefflisdorf` (Schöfflisdorf) based on the collection table on the municipality website and rules for the weekly collections
 - New region `unterengstringen` (Unterengstringen) based on the ICS file of entsorglos.swiss (as for the municipalities of the district of Horgen)
 - New region `schlieren` (Schlieren) based on the ICS feeds of the municipality app (areas `West` and `Ost`)
+- New regions of 35 municipalities of the A-Region (Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen and Horn TG) based on the ICS feeds of the A-Region app: `andwil`, `appenzell`, `berg-sg`, `buehler`, `eggersriet`, `gais`, `gaiserwald`, `goldach`, `grub-ar`, `haeggenschwil`, `heiden`, `herisau`, `horn`, `hundwil`, `lutzenberg`, `moerschwil`, `muolen`, `rehetobel`, `rorschach`, `rorschacherberg`, `schoenengrund`, `schwellbrunn`, `speicher`, `stein-ar`, `teufen`, `thal`, `trogen`, `tuebach`, `untereggen`, `urnaesch`, `wald-ar`, `waldkirch`, `waldstatt`, `wittenbach`, `wolfhalden`
 - New region `oberengstringen` (Oberengstringen) based on the collection table on the municipality website and rules for the weekly collections
 - New region `birmensdorf` (Birmensdorf) based on the collection table on the municipality website and rules for the weekly collections
 - New region `urdorf` (Urdorf) based on the collection table on the municipality website and rules for the weekly collections (areas `Ost` and `West`)

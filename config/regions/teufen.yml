@@ -1,0 +1,23 @@
+region: teufen
+name: Teufen
+canton: AR
+bfs: 3024
+area_label: Teilgebiet
+zip: 9053
+# Die ICS-Feeds der A-Region-App enthalten nur Termine ab heute (erste Daten ab 09.12.2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/teufen.csv
+
+# Teufen: Abfallkalender der A-Region (Abfallregion St. Gallen-Rorschach-Appenzell), https://www.a-region.ch
+# Die Termine stammen aus den ICS-Feeds der A-Region-App, siehe csv/a-region/a-region.py.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  chipping_service: ~
