@@ -194,8 +194,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(200);
-            response.result.result.length.should.equal(200);
+            response.result._metadata.total_count.should.equal(203);
+            response.result.result.length.should.equal(203);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -238,6 +238,7 @@ describe('make sure the server is running (test.api)', function() {
                 'embrach',
                 'emmen',
                 'erlen',
+                'erlenbach',
                 'ermatingen',
                 'eschenz',
                 'felben-wellhausen',
@@ -264,6 +265,7 @@ describe('make sure the server is running (test.api)', function() {
                 'henggart',
                 'herdern',
                 'herisau',
+                'herrliberg',
                 'hinwil',
                 'hochfelden',
                 'hohentannen',
@@ -290,6 +292,7 @@ describe('make sure the server is running (test.api)', function() {
                 'lufingen',
                 'lutzenberg',
                 'luzern',
+                'maennedorf',
                 'maerstetten',
                 'malters',
                 'mammern',

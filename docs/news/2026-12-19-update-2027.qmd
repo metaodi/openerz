@@ -8,7 +8,7 @@ draft: true
 
 ## Neue Gemeinden
 
-OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im Limmattal, im Glattal, im Zürcher Oberland, erstmals im Zürcher Weinland, erstmals im Säuliamt und erstmals im Kanton Schwyz: Neu sind die Abfuhrtermine von **Stäfa**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf**, **Unterengstringen**, **Schlieren**, **Oberengstringen**, **Birmensdorf**, **Urdorf**, **Volketswil**, **Schwerzenbach**, **Pfäffikon ZH**, **Lufingen**, **Oberembrach**, **Opfikon**, **Feuerthalen**, **Dachsen**, **Buch am Irchel**, **Henggart**, **Stallikon**, **Wettswil am Albis**, **Rifferswil**, **Wald ZH**, **Hinwil**, **Zollikon**, **Rickenbach ZH**, **Seuzach**, **Elsau**, **Zell ZH**, **Galgenen**, **Wollerau** und **Freienbach** verfügbar. Im Kanton Aargau kommt zu Seon neu **Wettingen** dazu.
+OpenERZ wächst am rechten Zürichseeufer, im Zürcher Unterland, im Wehntal, im Limmattal, im Glattal, im Zürcher Oberland, erstmals im Zürcher Weinland, erstmals im Säuliamt und erstmals im Kanton Schwyz: Neu sind die Abfuhrtermine von **Stäfa**, **Erlenbach**, **Herrliberg**, **Männedorf**, **Uetikon am See**, **Wallisellen**, **Hochfelden**, **Glattfelden**, **Wil ZH**, **Schöfflisdorf**, **Unterengstringen**, **Schlieren**, **Oberengstringen**, **Birmensdorf**, **Urdorf**, **Volketswil**, **Schwerzenbach**, **Pfäffikon ZH**, **Lufingen**, **Oberembrach**, **Opfikon**, **Feuerthalen**, **Dachsen**, **Buch am Irchel**, **Henggart**, **Stallikon**, **Wettswil am Albis**, **Rifferswil**, **Wald ZH**, **Hinwil**, **Zollikon**, **Rickenbach ZH**, **Seuzach**, **Elsau**, **Zell ZH**, **Galgenen**, **Wollerau** und **Freienbach** verfügbar. Im Kanton Aargau kommt zu Seon neu **Wettingen** dazu.
 
 Mit Wollerau und Freienbach (mit Pfäffikon SZ, Wilen, Bäch und Hurden) ist das linke Zürichseeufer jetzt von Zürich bis Hurden komplett.
 
@@ -27,6 +27,9 @@ Neu sind auch **Appenzell Ausserrhoden**, **Appenzell Innerrhoden** und Gemeinde
 | Gemeinde | Abfallarten | Daten bis |
 |----------|-------------|-----------|
 | Stäfa | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall | 31.12.2026 |
+| Erlenbach | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
+| Herrliberg | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall, Mobile Sammelstelle | 31.12.2027 |
+| Männedorf | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall | 31.12.2027 |
 | Uetikon am See | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall | 31.12.2027 |
 | Wallisellen | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Hochfelden | Kehricht, Grüngut, Altpapier, Karton, Häckseldienst | 31.12.2027 |
