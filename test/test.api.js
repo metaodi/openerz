@@ -195,7 +195,7 @@ describe('make sure the server is running (test.api)', function() {
             });
             response.statusCode.should.equal(200);
             response.result._metadata.total_count.should.equal(203);
-            response.result.result.length.should.equal(207);
+            response.result.result.length.should.equal(208);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -222,6 +222,7 @@ describe('make sure the server is running (test.api)', function() {
                 'buch-sh',
                 'buchrain',
                 'buehler',
+                'buelach',
                 'buerglen-tg',
                 'bussnang',
                 'cham',

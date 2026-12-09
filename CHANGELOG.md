@@ -5,7 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
-- New regions `hoeri`, `kloten`, `nuerensdorf` and `rorbas` (district of Bülach, ZH) for 2027: rules from the PDF calendars, with collection stations
+- New regions `buelach`, `hoeri`, `kloten`, `nuerensdorf` and `rorbas` (district of Bülach, ZH) for 2027: rules from the PDF calendars, with collection stations
 - New regions `erlenbach`, `herrliberg` and `maennedorf` (district of Meilen, ZH) for 2027: rules from the PDF calendars (Erlenbach, Herrliberg) and the collection table plus rules (Männedorf), with collection stations
 - New endpoint `/api/regions.json` with the metadata of all regions (name, canton, BFS number, description of the areas)
 - The metadata of a region (`name`, `canton`, `bfs`, `area_label`, `area_type`, `places`) is part of its config file; the website, the PDF calendar and the rule editor use it instead of separate lists
