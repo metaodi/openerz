@@ -16,7 +16,8 @@ status: done
 # Gebiete: «Zell» ist das ganze Gemeindegebiet ausser den Weilern Lettenberg, Obere Rüti, Garten und Schooren.
 # Kehricht und Sperrgut jeden Freitag, in Lettenberg, Schooren, Garten und Obere Rüti nur jeden 2. Freitag
 # (ungerade Kalenderwochen; der 1.1.2027 liegt in KW 53). Fällt der Freitag auf einen Feiertag,
-# wird die Sammlung auf Samstag verschoben (2.1. und 27.3.2027).
+# wird die Sammlung auf Samstag verschoben (2.1. und 27.3.2027; der 2.1. ist als festes Ersatzdatum eingetragen,
+# weil eine Regel den Berchtoldstag überspringen würde).
 # Die Unterflurcontainer werden zusätzlich jeden Dienstag geleert (nicht erfasst).
 # Grünabfuhr am Montag: 4./18.1., 1./15.2., März bis November jeden Montag, 6./20.12.; an Feiertagen am Dienstag.
 # Nicht in Garten und Schooren; Lettenberg/Obere Rüti von April bis Oktober nur alle 2 Wochen (ungerade Wochen).
@@ -26,10 +27,8 @@ collections:
     - area: Zell
       schedule:
         - weekly every Friday
-      # nicht `holidays`: sonst entfernt der Ausschluss des Berchtoldstags auch den Ersatztermin am 2.1.
       exclude:
-        - 2027-01-01 # Neujahr
-        - 2027-03-26 # Karfreitag
+        - holidays
       holiday_replacement:
         default: next day
         Neujahr: 2027-01-02
@@ -37,10 +36,8 @@ collections:
       schedule:
         - 2027-01-01
         - every other Friday from 2027-01-08 until 2027-12-31
-      # nicht `holidays`: sonst entfernt der Ausschluss des Berchtoldstags auch den Ersatztermin am 2.1.
       exclude:
-        - 2027-01-01 # Neujahr
-        - 2027-03-26 # Karfreitag
+        - holidays
       holiday_replacement:
         default: next day
         Neujahr: 2027-01-02
@@ -48,10 +45,8 @@ collections:
       schedule:
         - 2027-01-01
         - every other Friday from 2027-01-08 until 2027-12-31
-      # nicht `holidays`: sonst entfernt der Ausschluss des Berchtoldstags auch den Ersatztermin am 2.1.
       exclude:
-        - 2027-01-01 # Neujahr
-        - 2027-03-26 # Karfreitag
+        - holidays
       holiday_replacement:
         default: next day
         Neujahr: 2027-01-02
@@ -60,10 +55,8 @@ collections:
     - area: Zell
       schedule:
         - weekly every Friday
-      # nicht `holidays`: sonst entfernt der Ausschluss des Berchtoldstags auch den Ersatztermin am 2.1.
       exclude:
-        - 2027-01-01 # Neujahr
-        - 2027-03-26 # Karfreitag
+        - holidays
       holiday_replacement:
         default: next day
         Neujahr: 2027-01-02
@@ -71,10 +64,8 @@ collections:
       schedule:
         - 2027-01-01
         - every other Friday from 2027-01-08 until 2027-12-31
-      # nicht `holidays`: sonst entfernt der Ausschluss des Berchtoldstags auch den Ersatztermin am 2.1.
       exclude:
-        - 2027-01-01 # Neujahr
-        - 2027-03-26 # Karfreitag
+        - holidays
       holiday_replacement:
         default: next day
         Neujahr: 2027-01-02
@@ -82,10 +73,8 @@ collections:
       schedule:
         - 2027-01-01
         - every other Friday from 2027-01-08 until 2027-12-31
-      # nicht `holidays`: sonst entfernt der Ausschluss des Berchtoldstags auch den Ersatztermin am 2.1.
       exclude:
-        - 2027-01-01 # Neujahr
-        - 2027-03-26 # Karfreitag
+        - holidays
       holiday_replacement:
         default: next day
         Neujahr: 2027-01-02
