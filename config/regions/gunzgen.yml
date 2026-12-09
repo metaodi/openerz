@@ -1,0 +1,36 @@
+region: gunzgen
+name: Gunzgen
+canton: SO
+bfs: 2578
+zip: 4617
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday from 2027-01-06 until 2027-12-29 # laut ICS auch an Mariä Empfängnis (8.12.)
+  paper:
+    - schedule:
+        - 2027-01-11
+        - 2027-03-22
+        - 2027-06-14
+        - 2027-09-13
+  cardboard:
+    - schedule:
+        - 2027-01-11
+        - 2027-03-22
+        - 2027-06-14
+        - 2027-09-13
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-09-13
+        - 2027-10-25
+  metal:
+    - schedule:
+        - 2027-11-06 # Alteisensammlung
+  special:
+    - schedule:
+        - 2027-11-06
