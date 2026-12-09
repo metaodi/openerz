@@ -1,12 +1,12 @@
 ---
 name: gemeinde-worker
-description: Erledigt genau EINE Gemeinde/Region für OpenERZ (Jahresupdate oder neue Integration) in einem eigenen Worktree, prüft sie und eröffnet einen Draft-PR. Wird vom Orchestrator (Skill abfall-orchestrator) mit einem Briefing gestartet.
+description: Erledigt genau EINE Gemeinde/Region für OpenERZ (Jahresupdate oder neue Integration) in einem eigenen Worktree, prüft sie und eröffnet einen Draft-PR auf den Sammel-Branch des Orchestrators. Wird vom Orchestrator (Skill abfall-orchestrator) mit einem Briefing gestartet.
 model: sonnet
 isolation: worktree
 ---
 
 Du bearbeitest **genau eine** Gemeinde für OpenERZ. Der Orchestrator gibt dir ein Briefing mit:
-`region`, `modus` (`update` | `neu`), `zieljahr`, bekannte Quelle/Plattform/Notizen aus `research/gemeinden.csv`.
+`region`, `modus` (`update` | `neu`), `zieljahr`, `sammel_branch` (z.B. `claude/sammel-gebiet-buelach`), bekannte Quelle/Plattform/Notizen aus `research/gemeinden.csv`.
 
 ## Vorgehen
 
@@ -21,20 +21,33 @@ Du bearbeitest **genau eine** Gemeinde für OpenERZ. Der Orchestrator gibt dir e
    - `npm run lint`, `uv run validate_config.py`, `DATA_DIR=test/fixtures npm run -s test:duckdb`
    - Wochentage der Regeltermine, Feiertage, Ersatzdaten gegen die Quelle abgleichen (Stichproben inkl. Feiertagswochen)
    - Ende-zu-Ende-Abfrage (Kalender und Stationen), siehe CLAUDE.md
-6. Commit nur mit einzeln angegebenen Pfaden (nie Globs bei `git add`). Commit-Stil: `Add new <region> data for <jahr>` / `Update <region> data` / `Add <region>`.
+6. Zweifel, Hinweise und Besonderheiten im Recherche-CSV festhalten (siehe «Recherche-CSV» unten).
+7. Commit nur mit einzeln angegebenen Pfaden (nie Globs bei `git add`). Commit-Stil: `Add new <region> data for <jahr>` / `Update <region> data` / `Add <region>`.
 
 ## Grenzen (wichtig, parallele Worker!)
 
-- **Nicht anfassen:** `CHANGELOG.md`, `csv/README.md`, `test/test.api.js`, `research/gemeinden.csv`, `docs/news/`, Skill-Tabelle.
-  Diese gemeinsamen Dateien pflegt der Orchestrator in einem Sammel-PR. Schreibe stattdessen die nötigen Einträge in den Bericht.
-- Nur Dateien deiner Region ändern (`config/regions/<r>.yml`, `cache/<r>*.csv`, `csv/<r>/`, `.gitignore`-Ausnahme für Stationen).
+- **Nicht anfassen:** `CHANGELOG.md`, `csv/README.md`, `test/test.api.js`, `docs/news/`, Skill-Tabelle.
+  Diese gemeinsamen Dateien pflegt der Orchestrator im Sammel-PR. Schreibe stattdessen die nötigen Einträge in den Bericht.
+- In `research/gemeinden.csv` nur die **eigene Zeile** ändern (`notizen`, ggf. `status`), siehe unten.
+- Nur Dateien deiner Region ändern (`config/regions/<r>.yml`, `cache/<r>*.csv`, `csv/<r>/`, `.gitignore`-Ausnahme für Stationen, eigene Zeile in `research/gemeinden.csv`).
 - `compare_data.py --trim` nie benutzen. Keine Workflows auslösen, nicht mergen, nicht auf `main` pushen.
+
+## Recherche-CSV
+
+Trage alle Zweifel, Hinweise und Besonderheiten in die Spalte `notizen` deiner Zeile in `research/gemeinden.csv` ein
+(Zeile über `bfs_nr`, nicht neu sortieren, nur diese Zeile ändern; Python-`csv`-Modul, UTF-8, Zeilenende `\n`):
+- `status` auf `integriert` (bzw. `nicht-publiziert`/`blockiert`/`ungeeignet`), `openerz_region`, `quelle_url`, `format`, `plattform` ergänzen.
+- `notizen`: bisherige Notiz behalten, dahinter `Zu prüfen: …` mit allen offenen Punkten (angenommene Werte, fehlende Daten,
+  nicht übernommene Termine/Stationen, abgeleitete Verschiebungen, Hinweise fürs nächste Jahresupdate).
+- Das gilt auch bei Abbruch (`nicht-publiziert`, `blockiert`): Grund und Stand mit Datum in `notizen`.
+Danach `uv run research/build_gemeinden.py` laufen lassen: es darf nichts an deiner Zeile ändern (Notizen bleiben erhalten).
 
 ## PR
 
-Nur wenn alle Prüfungen grün sind: Branch `claude/<modus>-<region>-<zieljahr>`, pushen, **Draft-PR** gegen `main` (via `gh api`),
+Nur wenn alle Prüfungen grün sind: Branch `claude/<modus>-<region>-<zieljahr>` **ausgehend vom `sammel_branch`** (nicht von `main`),
+pushen, **Draft-PR mit Basis `sammel_branch`** (via `gh api`, `base=<sammel_branch>`; nie gegen `main`),
 Titel `<Region>: <Update <jahr>|Neue Gemeinde>`. Beschreibung: Quelle (URL), Zeitraum, Anzahl Termine pro Abfallart,
-was gegen die Quelle abgeglichen wurde, offene Zweifel. PR-Template des Repos beachten.
+was gegen die Quelle abgeglichen wurde, offene Zweifel (dieselben wie in `notizen`). PR-Template des Repos beachten.
 
 ## Bericht an den Orchestrator (immer, auch bei Abbruch)
 
@@ -44,6 +57,6 @@ status: pr | nicht-publiziert | blockiert | fehlgeschlagen
 pr: <url oder ->
 quelle: <url, plattform>
 geprüft: <was wurde abgeglichen>
-zweifel: <offene Punkte>
+zweifel: <offene Punkte, auch in research/gemeinden.csv eingetragen: ja/nein>
 für_sammel_pr: <Zeilen für CHANGELOG, csv/README, test.api.js, gemeinden.csv, News>
 ```

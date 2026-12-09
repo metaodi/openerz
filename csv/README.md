@@ -39,12 +39,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buch-sh`
     - `buchrain`
     - `buehler`
+    - `buelach`
     - `buerglen-tg`
     - `bussnang`
     - `cham`
     - `dachsen`
     - `dierikon`
     - `diessenhofen`
+    - `dietlikon`
     - `dietwil`
     - `dozwil`
     - `duebendorf`
@@ -85,6 +87,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `herrliberg`
     - `hinwil`
     - `hochfelden`
+    - `hoeri`
     - `hohentannen`
     - `hombrechtikon`
     - `homburg`
@@ -99,6 +102,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kemmental`
     - `kesswil`
     - `kilchberg`
+    - `kloten`
     - `kradolf-schoenenberg`
     - `kreuzlingen`
     - `kriens`
@@ -123,6 +127,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muolen`
     - `neuheim`
     - `neunforn`
+    - `nuerensdorf`
     - `oberaegeri`
     - `oberembrach`
     - `oberengstringen`
@@ -141,6 +146,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `roggwil-tg`
     - `romanshorn`
     - `root`
+    - `rorbas`
     - `rorschach`
     - `rorschacherberg`
     - `rothenburg`
@@ -259,9 +265,11 @@ The collection stations must be available as CSV with the following structure:
     - `buch-am-irchel`
     - `buchrain`
     - `buehler`
+    - `buelach`
     - `cham`
     - `dachsen`
     - `dierikon`
+    - `dietlikon`
     - `dietwil`
     - `duebendorf`
     - `ebikon`
@@ -287,6 +295,7 @@ The collection stations must be available as CSV with the following structure:
     - `herrliberg`
     - `hinwil`
     - `hochfelden`
+    - `hoeri`
     - `hombrechtikon`
     - `horgen`
     - `horn`
@@ -295,6 +304,7 @@ The collection stations must be available as CSV with the following structure:
     - `hundwil`
     - `inwil`
     - `kilchberg`
+    - `kloten`
     - `kriens`
     - `langnau`
     - `lufingen`
@@ -308,6 +318,7 @@ The collection stations must be available as CSV with the following structure:
     - `moerschwil`
     - `muolen`
     - `neuheim`
+    - `nuerensdorf`
     - `oberaegeri`
     - `oberembrach`
     - `oberengstringen`
@@ -321,6 +332,7 @@ The collection stations must be available as CSV with the following structure:
     - `rifferswil`
     - `risch`
     - `root`
+    - `rorbas`
     - `rorschach`
     - `rorschacherberg`
     - `rothenburg`
@@ -596,6 +608,29 @@ The data is transferred manually into rules in the config file [`glattfelden.yml
 Wil ZH publishes a yearly [Entsorgungskalender as PDF](https://www.wil-zh.ch/_docn/7307710/Entsorgungskalender_2027.pdf).
 The data is transferred manually into rules in the config file [`wil-zh.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wil-zh.yml).
 
+### Höri, Nürensdorf, Rorbas and Kloten
+
+The municipalities of the district of Bülach publish a yearly waste calendar as PDF:
+[Höri](https://www.hoeri.ch/public/upload/assets/992/Abfallkalender%202027.pdf?fp=1),
+[Nürensdorf](https://www.nuerensdorf.ch/public/upload/assets/3779/Abfallkalender%202027.pdf?fp=1794989320017),
+[Rorbas](https://www.rorbas.ch/abfallbewirtschaftung) and
+[Kloten](https://www.kloten.ch/_doc/7393546) (brochure «Entsorgung + Recycling 2027», Nord and Süd).
+The data is transferred manually into rules in the config files
+[`hoeri.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hoeri.yml),
+[`nuerensdorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/nuerensdorf.yml),
+[`rorbas.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rorbas.yml) and
+[`kloten.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/kloten.yml).
+
+### Bülach
+
+Bülach publishes two ICS calendars (Ost and West) via [eventfrog.ch](https://www.buelach.ch/entsorgung-versorgung/69790); the parameter `addId=6663904187270590577` is needed to include paper, special waste and the chipping service.
+The script [`buelach.py`](https://github.com/metaodi/openerz/blob/main/csv/buelach/buelach.py) reads them. The stations come from the collection point plan in the [Entsorgungskalender](https://www.buelach.ch/_docn/6346172/Entsorgungskalender_2026.pdf).
+
+### Dietlikon
+
+Dietlikon lists the collections on a [website](https://www.dietlikon.ch/infrastruktur-wirtschaft/arbeit/abfall-recycling/abfallsammlungen.html/324) (GOViS) and publishes a yearly Recyclingkalender as PDF.
+The data is transferred manually into rules in the config file [`dietlikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/dietlikon.yml). The stations come from recycling-map.ch.
+
 ### Schöfflisdorf
 
 Schöfflisdorf lists the collections of organic waste (in winter), paper, cardboard, special waste and the chipping service in a [table on the municipality website](https://www.schoefflisdorf.ch/sammeltage) (i-web, parsed with `openerzpy.parse_iweb`).
@@ -804,7 +839,7 @@ Collections on public holidays are moved according to the [Vor- und Nachholregel
 (e.g. Karfreitag → Saturday, Ostermontag → Tuesday). Municipalities with the same name as in other cantons get a suffix (`berg-tg`, `buerglen-tg`, `roggwil-tg`, `schlatt-tg`, `buch-sh`).
 The Entsorgungspläne contain no structured list of collection points, so there are no stations for these regions yet.
 
-### Stations of Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon and Wettingen
+### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon and Wettingen
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

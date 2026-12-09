@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"hoeri",8181,"Zentrale Entsorgungsstelle",True,True,True,False,"Junkergasse / Feldwiesstrasse (Mo 17-18, Mi 14-16, Sa 9-11 Uhr)"
+"hoeri",8181,"Unterflursammelstelle Feldwies",False,True,False,True,"Junkergasse / Feldwiesstrasse"
+"hoeri",8181,"Unterflursammelstelle Gentert",False,True,False,False,"Gentertstrasse 21/23"

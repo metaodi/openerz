@@ -194,8 +194,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(203);
-            response.result.result.length.should.equal(203);
+            response.result._metadata.total_count.should.equal(209);
+            response.result.result.length.should.equal(209);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -222,12 +222,14 @@ describe('make sure the server is running (test.api)', function() {
                 'buch-sh',
                 'buchrain',
                 'buehler',
+                'buelach',
                 'buerglen-tg',
                 'bussnang',
                 'cham',
                 'dachsen',
                 'dierikon',
                 'diessenhofen',
+                'dietlikon',
                 'dietwil',
                 'dozwil',
                 'duebendorf',
@@ -268,6 +270,7 @@ describe('make sure the server is running (test.api)', function() {
                 'herrliberg',
                 'hinwil',
                 'hochfelden',
+                'hoeri',
                 'hohentannen',
                 'hombrechtikon',
                 'homburg',
@@ -282,6 +285,7 @@ describe('make sure the server is running (test.api)', function() {
                 'kemmental',
                 'kesswil',
                 'kilchberg',
+                'kloten',
                 'kradolf-schoenenberg',
                 'kreuzlingen',
                 'kriens',
@@ -306,6 +310,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muolen',
                 'neuheim',
                 'neunforn',
+                'nuerensdorf',
                 'oberaegeri',
                 'oberembrach',
                 'oberengstringen',
@@ -324,6 +329,7 @@ describe('make sure the server is running (test.api)', function() {
                 'roggwil-tg',
                 'romanshorn',
                 'root',
+                'rorbas',
                 'rorschach',
                 'rorschacherberg',
                 'rothenburg',

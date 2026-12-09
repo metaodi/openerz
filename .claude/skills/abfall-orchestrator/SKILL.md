@@ -10,8 +10,13 @@ Du koordinierst, du bearbeitest selbst keine Gemeinde. Die Arbeit machen Subagen
 
 Grundregeln:
 - Pro Lauf max. **3–6 Worker gleichzeitig** (in einer Nachricht mit mehreren Agent-Aufrufen starten, `subagent_type: gemeinde-worker`).
+- **Sammel-PR zuerst:** Vor dem ersten Worker den Sammel-Branch `claude/sammel-<modus>-<gebiet|jahr>` von `main` anlegen, pushen und
+  einen Draft-PR gegen `main` eröffnen. Alle Worker-PRs zeigen auf diesen Branch (Stack, `sammel_branch` im Briefing); in `main` landet
+  nur der Sammel-PR. Nachträglich umhängen geht mit `gh api -X PATCH repos/<repo>/pulls/<n> -f base=<sammel_branch>`.
 - Worker erstellen Draft-PRs, **nie mergen**, `main` deployt automatisch.
-- Gemeinsame Dateien (`CHANGELOG.md`, `csv/README.md`, `test/test.api.js`, `research/gemeinden.csv`, `docs/news/`, Skill-Tabelle)
+- **Zweifel, Hinweise, Besonderheiten** (auch «nicht publiziert», «blockiert», Stand mit Datum) stehen immer in `notizen` von `research/gemeinden.csv`;
+  Worker pflegen ihre eigene Zeile, der Orchestrator ergänzt die Gemeinden ohne Worker.
+- Gemeinsame Dateien (`CHANGELOG.md`, `csv/README.md`, `test/test.api.js`, `docs/news/`, Skill-Tabelle; `research/gemeinden.csv` nur die Zeile der jeweiligen Gemeinde durch den Worker)
   fasst nur der Orchestrator am Ende in **einem Sammel-PR** zusammen (sonst Merge-Konflikte).
 - Zu Beginn kurz mit dem User bestätigen: Modus, Gebiet bzw. Zieljahr, Anzahl Worker. Danach durchlaufen lassen.
 
@@ -55,6 +60,7 @@ Eingabe: Kanton oder Bezirk (z.B. «Bezirk Meilen», «Kanton Schaffhausen»).
 ## Worker-Briefing (Vorlage)
 
 ```
+sammel_branch: claude/sammel-<modus>-<gebiet|jahr>
 region: <region-key>   gemeinde: <Name> (BFS <nr>, <Kanton>, Bezirk <x>)
 modus: update|neu      zieljahr: <jahr>
 quelle: <url>  plattform: <…>  format: <…>  verband: <…>
@@ -67,9 +73,12 @@ Der Worker kennt `CLAUDE.md` und die Skills selbst; das Briefing nur knapp halte
 
 1. Berichte der Worker einsammeln. Pro Bericht plausibilisieren (Anzahl Termine, Zweifel). Bei `fehlgeschlagen`/`blockiert` entscheiden:
    Netzwerk beantragen und neu starten, anders angehen oder als offen markieren. Nicht blind wiederholen.
-2. **Sammel-PR** (Branch `claude/sammel-<modus>-<gebiet|jahr>`, Draft) mit den Zeilen aus `für_sammel_pr`:
+2. **Sammel-PR** (existiert seit dem Start, Draft) mit den Zeilen aus `für_sammel_pr` ergänzen:
    `CHANGELOG.md` (Unreleased), `csv/README.md`, `test/test.api.js` (nur bei neuen Regionen, Anzahl + sortierte Liste),
    `uv run research/build_gemeinden.py`, Skill-Tabelle, News-Entwurf (`draft: true`, bestehenden Entwurf ergänzen).
-   Hinweis in der Beschreibung: erst nach den Einzel-PRs mergen, Reihenfolge egal, Konflikte hier lösen.
+   Hinweis in der Beschreibung: erst die Einzel-PRs in den Sammel-Branch mergen (Reihenfolge egal, Konflikte z.B. in `.gitignore` dort lösen), dann den Sammel-PR nach `main`.
+   Nach den Merges: `git pull`, `npm ci`, `npm run lint`, `uv run validate_config.py`, `DATA_DIR=test/fixtures npm run -s test:duckdb`;
+   bei `test/test.api.js` **beide** Zahlen anpassen (`total_count` und `length`) und `uv run research/build_gemeinden.py` darf `research/gemeinden.csv` nicht mehr ändern.
+   Prüfen, dass jede Gemeinde Zweifel/Hinweise in `notizen` hat.
 3. Tracking aktualisieren (Issue #229 bzw. Update-Issue: Checkbox pro Gemeinde, PR-Links).
 4. **Übersicht an den User:** Tabelle Gemeinde | Status | PR | Zweifel, plus «noch offen» (nicht publiziert/blockiert/ungeeignet).

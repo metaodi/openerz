@@ -1,0 +1,102 @@
+region: kloten
+name: Kloten
+canton: ZH
+bfs: 62
+area_label: Kehricht Nord und Süd
+zip: 8302
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Broschüre «Entsorgung + Recycling 2027» der Stadt Kloten, Jahreskalender Seite 7
+# https://www.kloten.ch/_doc/7393546 (Seite https://www.kloten.ch/publikationen/418547)
+# Hauskehricht und Sperrgut: Tour Süd am Montag, Tour Nord am Dienstag (Tourenkarte Seite 8).
+# Fällt die Abfuhr der Tour Süd auf Ostermontag oder Pfingstmontag, wird am Samstag davor abgeholt.
+# Grüngut: jeden Donnerstag, an Auffahrt am Samstag danach. Papier und Karton: gemeinsame Sammlung am ersten Samstag.
+# Häckselservice (Eberhard Gartenbau, nur auf Anmeldung) und Sonderabfallmobil gemäss Seiten 4 und 10.
+collections:
+  waste:
+    - area: Süd
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-27
+        Pfingstmontag: 2027-05-15
+    - area: Nord
+      schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - area: Süd
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-27
+        Pfingstmontag: 2027-05-15
+    - area: Nord
+      schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-08
+
+  paper:
+    - schedule: &sammeltage
+        - 2027-01-09
+        - 2027-02-06
+        - 2027-03-06
+        - 2027-04-03
+        - 2027-05-08
+        - 2027-06-05
+        - 2027-07-03
+        - 2027-08-07
+        - 2027-09-04
+        - 2027-10-02
+        - 2027-11-06
+        - 2027-12-04
+
+  cardboard:
+    - schedule: *sammeltage
+
+  chipping_service:
+    - schedule:
+        - 2027-01-18
+        - 2027-01-19
+        - 2027-01-20
+        - 2027-01-21
+        - 2027-01-22
+        - 2027-02-22
+        - 2027-02-23
+        - 2027-02-24
+        - 2027-02-25
+        - 2027-02-26
+        - 2027-05-10
+        - 2027-05-11
+        - 2027-05-12
+        - 2027-05-13
+        - 2027-05-14
+        - 2027-09-06
+        - 2027-09-07
+        - 2027-09-08
+        - 2027-09-09
+        - 2027-09-10
+        - 2027-11-15
+        - 2027-11-16
+        - 2027-11-17
+        - 2027-11-18
+        - 2027-11-19
+
+  special:
+    - schedule:
+        - 2027-01-20
+        - 2027-04-07
+        - 2027-07-17
+        - 2027-10-20
+      description: "Sonderabfallmobil, Mi 15.00 bis 18.00 Uhr, Sa 9.00 bis 13.00 Uhr"
+      station: "Hauptsammelstelle, Römerweg, 8302 Kloten"
+
+exclude:
+  - holidays
