@@ -29,6 +29,7 @@
         'organic': 'Grüngut',
         'paper': 'Altpapier',
         'cardboard': 'Karton',
+        'plastic': 'Kunststoff',
         'metal': 'Metall',
         'incombustibles': 'Unbrennbares',
         'bulky_goods': 'Sperrgut',

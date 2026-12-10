@@ -1,0 +1,3 @@
+"region","zip","name","oil","metal","glass","textile","description"
+"gunzgen",4617,"Werkhof Gunzgen",True,True,True,True,"Altglas, Altöl, Aluminium, Weissblech, Textilien und Schuhe, Elektrogeräte, Sonderabfälle, Grünabfälle"
+"gunzgen",4617,"Allmend Gunzgen",True,True,False,False,"Altöl, Aluminium, Weissblech"

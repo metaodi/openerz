@@ -194,11 +194,12 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(210);
-            response.result.result.length.should.equal(210);
+            response.result._metadata.total_count.should.equal(224);
+            response.result.result.length.should.equal(224);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
+                'aesch-bl',
                 'affeltrangen',
                 'altnau',
                 'amlikon-bissegg',
@@ -228,12 +229,14 @@ describe('make sure the server is running (test.api)', function() {
                 'bussnang',
                 'cham',
                 'dachsen',
+                'daeniken',
                 'dierikon',
                 'diessenhofen',
                 'dietlikon',
                 'dietwil',
                 'dozwil',
                 'duebendorf',
+                'dulliken',
                 'ebikon',
                 'eggersriet',
                 'egnach',
@@ -248,6 +251,7 @@ describe('make sure the server is running (test.api)', function() {
                 'feuerthalen',
                 'frauenfeld',
                 'freienbach',
+                'fulenbach',
                 'gachnang',
                 'gais',
                 'gaiserwald',
@@ -260,6 +264,8 @@ describe('make sure the server is running (test.api)', function() {
                 'greppen',
                 'grub-ar',
                 'guettingen',
+                'gunzgen',
+                'haegendorf',
                 'haeggenschwil',
                 'hauptwil-gottshaus',
                 'hefenhofen',
@@ -283,6 +289,7 @@ describe('make sure the server is running (test.api)', function() {
                 'huettwilen',
                 'hundwil',
                 'inwil',
+                'kappel-so',
                 'kemmental',
                 'kesswil',
                 'kilchberg',
@@ -309,6 +316,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muellheim',
                 'muensterlingen',
                 'muolen',
+                'muttenz',
                 'neuheim',
                 'neunforn',
                 'nuerensdorf',
@@ -316,13 +324,17 @@ describe('make sure the server is running (test.api)', function() {
                 'oberembrach',
                 'oberengstringen',
                 'oberrieden',
+                'oberwil-bl',
+                'olten',
                 'opfikon',
                 'pfaeffikon',
+                'pfeffingen',
                 'pfyn',
                 'ramsen',
                 'raperswilen',
                 'rehetobel',
                 'richterswil',
+                'rickenbach-so',
                 'rickenbach-zh',
                 'riehen',
                 'rifferswil',
@@ -342,6 +354,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schlieren',
                 'schoefflisdorf',
                 'schoenengrund',
+                'schoenenwerd',
                 'schoenholzerswilen',
                 'schwarzenberg',
                 'schwellbrunn',
@@ -352,6 +365,7 @@ describe('make sure the server is running (test.api)', function() {
                 'speicher',
                 'staefa',
                 'stallikon',
+                'starrkirch-wil',
                 'steckborn',
                 'stein-am-rhein',
                 'stein-ar',
@@ -418,8 +432,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/types'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(12);
-            response.result.result.length.should.equal(12);
+            response.result._metadata.total_count.should.equal(13);
+            response.result.result.length.should.equal(13);
             response.result.result.should.deepEqual([
                 'bulky_goods',
                 'cardboard',
@@ -430,6 +444,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oekibus',
                 'organic',
                 'paper',
+                'plastic',
                 'special',
                 'textile',
                 'waste'

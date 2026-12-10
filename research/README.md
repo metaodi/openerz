@@ -125,7 +125,19 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
 - **TYPO3**: Schwerzenbach legt ICS-Dateien pro Jahr (gesamt und pro Abfallart) unter
   `/fileadmin/user_upload/Abfall_und_Entsorgung/digitaler_Abfallkalender_<jahr>/` ab.
 
-## Kanton Basel-Landschaft (Stand 2026-12-09)
+## Kanton Basel-Landschaft (Stand 2026-12-10)
+
+**Nachtrag 2026-12-10 (direkte Abrufe von einem lokalen Rechner, ohne Netzwerkfreigabe der Cloud):**
+
+- Die meisten Gemeindeseiten sind direkt erreichbar, auch viele unten als «ohne Quelle» geführte (u.a. Pratteln, Muttenz,
+  Münchenstein, Birsfelden, Bubendorf, Sissach). Viele nutzen i-web, nicht nur Liestal.
+- Termine 2027 stehen in der i-web-Tabelle `/abfalldaten` von Aesch, Muttenz, Oberwil und Pfeffingen.
+  Alle vier sind integriert.
+- `baselland.ch` lässt sich in einem normalen Browser (Claude in Chrome) öffnen (getestet mit Arisdorf).
+- 403 bei Ramlinsburg, Maisprach, Eptingen; Zertifikatsfehler unter `www.<name>.ch` u.a. bei Arisdorf, Augst, Giebenach,
+  Hersberg, Nenzlingen, Wahlen (vermutlich kantonal gehostet, ungeprüft).
+
+Die folgenden Befunde sind vom 2026-12-09.
 
 Recherche per Websuche (PDFs nicht geöffnet); alle 86 Gemeinden stehen in `gemeinden.csv`.
 
