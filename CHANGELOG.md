@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- The file name of the PDF calendar contains the year, e.g. `openerz-thalwil-a-2027.pdf`
 - New region `bern` (Stadt Bern, BE) for 2027 based on the ICS per address of bernentsorgung.glue.ch: the area is the street (13 zones, split by house numbers where needed), small combustible bulky goods for addresses with a collection point for household waste, with 44 collection stations
 - New regions `daeniken`, `dulliken`, `fulenbach`, `gunzgen`, `haegendorf`, `kappel-so`, `olten`, `rickenbach-so`, `schoenenwerd` and `starrkirch-wil` (district of Olten, SO) for 2027: collection tables of the municipality websites (Olten with the areas `Linke Aareseite` and `Rechte Aareseite`, Hägendorf, Starrkirch-Wil) and rules from the calendars, with collection stations
 - New waste type `plastic` (Kunststoff) for plastic collections, with PDF icon, labels and colour on the website
