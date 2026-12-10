@@ -194,8 +194,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(223);
-            response.result.result.length.should.equal(223);
+            response.result._metadata.total_count.should.equal(224);
+            response.result.result.length.should.equal(224);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -218,6 +218,7 @@ describe('make sure the server is running (test.api)', function() {
                 'birmensdorf',
                 'birwinken',
                 'bischofszell',
+                'bonstetten',
                 'bottighofen',
                 'buch-am-irchel',
                 'buch-sh',
