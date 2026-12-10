@@ -194,8 +194,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(232);
-            response.result.result.length.should.equal(232);
+            response.result._metadata.total_count.should.equal(233);
+            response.result.result.length.should.equal(233);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -261,6 +261,7 @@ describe('make sure the server is running (test.api)', function() {
                 'galgenen',
                 'gisikon',
                 'giswil',
+                'glarus',
                 'glattfelden',
                 'goldach',
                 'gossau-zh',
