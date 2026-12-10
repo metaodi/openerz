@@ -417,8 +417,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/types'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(12);
-            response.result.result.length.should.equal(12);
+            response.result._metadata.total_count.should.equal(13);
+            response.result.result.length.should.equal(13);
             response.result.result.should.deepEqual([
                 'bulky_goods',
                 'cardboard',
@@ -429,6 +429,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oekibus',
                 'organic',
                 'paper',
+                'plastic',
                 'special',
                 'textile',
                 'waste'
