@@ -214,6 +214,7 @@ describe('make sure the server is running (test.api)', function() {
                 'berg-sg',
                 'berg-tg',
                 'berlingen',
+                'bern',
                 'bettingen',
                 'birmensdorf',
                 'birwinken',
@@ -1103,7 +1104,7 @@ describe('make sure the server is running (test.api)', function() {
             });
             response.statusCode.should.equal(200);
             response.headers['content-type'].should.equal('application/pdf');
-            response.headers['content-disposition'].should.equal('attachment; filename="openerz-zurich-8038.pdf"');
+            response.headers['content-disposition'].should.equal('attachment; filename="openerz-zurich-8038-2023.pdf"');
             response.rawPayload.slice(0, 5).toString().should.equal('%PDF-');
             countPages(response.rawPayload).should.equal(2);
         });
@@ -1133,7 +1134,7 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/calendar.pdf?region=duebendorf&area=2&area=oekibus-dienstag&start=2024-01-01&end=2024-12-31'
             });
             response.statusCode.should.equal(200);
-            response.headers['content-disposition'].should.equal('attachment; filename="openerz-duebendorf-2-oekibus-dienstag.pdf"');
+            response.headers['content-disposition'].should.equal('attachment; filename="openerz-duebendorf-2-oekibus-dienstag-2024.pdf"');
             countPages(response.rawPayload).should.equal(2);
         });
 

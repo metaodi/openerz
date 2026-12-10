@@ -31,6 +31,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `berg-sg`
     - `berg-tg`
     - `berlingen`
+    - `bern`
     - `bettingen`
     - `birmensdorf`
     - `birwinken`
@@ -276,6 +277,7 @@ The collection stations must be available as CSV with the following structure:
     - `basel`
     - `bassersdorf`
     - `berg-sg`
+    - `bern`
     - `bettingen`
     - `birmensdorf`
     - `bonstetten`
@@ -446,6 +448,19 @@ The source files of the City of Zurich are [published on their Open Data Portal]
 The files from the City of Zurich are appended to the corresponding CSV.
 
 Use `zurich.py` to download the data.
+
+### Bern
+
+Entsorgung + Recycling Stadt Bern publishes the collection dates per address via [bernentsorgung.glue.ch](https://bernentsorgung.glue.ch/erb/web/index) (embedded on [bern.ch](https://www.bern.ch/themen/abfall/abfuhrdaten)).
+`searchAddress?query=` returns the addresses (with key and zone) for a prefix (at most 20 hits), `ical?key=` an ICS with weekly rules (`RRULE`) and the cancelled dates (`EXDATE`, holidays, Zibelemärit).
+
+`bern.py` enumerates all addresses by prefix search, loads one ICS per zone (all addresses of a zone have the same rules) and writes the calendar per zone (`area` = zone) plus the mapping street -> zone (`cache: areas`, as for `luzern`).
+Streets in several zones are split by house numbers (e.g. `Freiburgstrasse 164-176 gerade`).
+The zones correspond to the district A/B/C (household waste, paper) and the day of the green waste collection (1-5) of the [Entsorgungskalender](https://www.bern.ch/themen/abfall/abfuhrdaten).
+Addresses with a collection point for household waste (marked ■ or ■ ○ in the street directory) have their own zones without household waste (and paper): for them `bern.py` adds the small combustible bulky goods (`bulky_goods`) on the household waste days of the district.
+bern.ch blocks automated requests, the script only uses glue.ch.
+
+The stations are taken from the [list of Sammelstellen](https://www.bern.ch/themen/abfall/sammelstellen/sammelstellen-standorte) (glass, cans/aluminium/small metal), the coordinates from the [Google My Maps](https://www.google.com/maps/d/viewer?mid=1x-zeXNE7nGW9XqUnf80sYD40SLBh6fM) of the city and the zip codes from the swisstopo Ortschaftenverzeichnis. Oil and textiles are not listed.
 
 ### Basel
 
