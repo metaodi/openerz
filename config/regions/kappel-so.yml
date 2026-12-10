@@ -26,6 +26,10 @@ collections:
         - 2027-01-07 # Weihnachtsbäume (ohne Baumschmuck), Schulhausparkplatz, bis spätestens
       description: nur Weihnachtsbäume
     - schedule:
+        - 2027-01-25
+        - 2027-03-15
+      description: "nur auf Voranmeldung 079 545 35 62 SMS oder E-Mail an: fabian-studer@bluewin.ch"
+    - schedule:
         - every other Monday from 2027-04-12 until 2027-11-22
 
   paper:
