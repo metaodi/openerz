@@ -44,12 +44,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bussnang`
     - `cham`
     - `dachsen`
+    - `daeniken`
     - `dierikon`
     - `diessenhofen`
     - `dietlikon`
     - `dietwil`
     - `dozwil`
     - `duebendorf`
+    - `dulliken`
     - `ebikon`
     - `eggersriet`
     - `egnach`
@@ -64,6 +66,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `feuerthalen`
     - `frauenfeld`
     - `freienbach`
+    - `fulenbach`
     - `gachnang`
     - `gais`
     - `gaiserwald`
@@ -76,6 +79,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `greppen`
     - `grub-ar`
     - `guettingen`
+    - `gunzgen`
+    - `haegendorf`
     - `haeggenschwil`
     - `hauptwil-gottshaus`
     - `hefenhofen`
@@ -99,6 +104,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `huettwilen`
     - `hundwil`
     - `inwil`
+    - `kappel-so`
     - `kemmental`
     - `kesswil`
     - `kilchberg`
@@ -132,6 +138,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
+    - `olten`
     - `opfikon`
     - `pfaeffikon`
     - `pfyn`
@@ -139,6 +146,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `raperswilen`
     - `rehetobel`
     - `richterswil`
+    - `rickenbach-so`
     - `rickenbach-zh`
     - `riehen`
     - `rifferswil`
@@ -158,6 +166,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schlieren`
     - `schoefflisdorf`
     - `schoenengrund`
+    - `schoenenwerd`
     - `schoenholzerswilen`
     - `schwarzenberg`
     - `schwellbrunn`
@@ -168,6 +177,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `speicher`
     - `staefa`
     - `stallikon`
+    - `starrkirch-wil`
     - `steckborn`
     - `stein-am-rhein`
     - `stein-ar`
@@ -268,10 +278,12 @@ The collection stations must be available as CSV with the following structure:
     - `buelach`
     - `cham`
     - `dachsen`
+    - `daeniken`
     - `dierikon`
     - `dietlikon`
     - `dietwil`
     - `duebendorf`
+    - `dulliken`
     - `ebikon`
     - `eggersriet`
     - `elsau`
@@ -280,6 +292,7 @@ The collection stations must be available as CSV with the following structure:
     - `erlenbach`
     - `feuerthalen`
     - `freienbach`
+    - `fulenbach`
     - `gais`
     - `gaiserwald`
     - `galgenen`
@@ -288,6 +301,8 @@ The collection stations must be available as CSV with the following structure:
     - `goldach`
     - `gossau-zh`
     - `grub-ar`
+    - `gunzgen`
+    - `haegendorf`
     - `haeggenschwil`
     - `heiden`
     - `henggart`
@@ -303,6 +318,7 @@ The collection stations must be available as CSV with the following structure:
     - `huenenberg`
     - `hundwil`
     - `inwil`
+    - `kappel-so`
     - `kilchberg`
     - `kloten`
     - `kriens`
@@ -323,10 +339,12 @@ The collection stations must be available as CSV with the following structure:
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
+    - `olten`
     - `opfikon`
     - `pfaeffikon`
     - `rehetobel`
     - `richterswil`
+    - `rickenbach-so`
     - `rickenbach-zh`
     - `riehen`
     - `rifferswil`
@@ -341,6 +359,7 @@ The collection stations must be available as CSV with the following structure:
     - `schlieren`
     - `schoefflisdorf`
     - `schoenengrund`
+    - `schoenenwerd`
     - `schwarzenberg`
     - `schwellbrunn`
     - `schwerzenbach`
@@ -349,6 +368,7 @@ The collection stations must be available as CSV with the following structure:
     - `speicher`
     - `staefa`
     - `stallikon`
+    - `starrkirch-wil`
     - `stein-ar`
     - `steinhausen`
     - `stgallen`
@@ -583,6 +603,14 @@ Männedorf lists paper, cardboard, metal, special waste, leaves and Christmas tr
 Wallisellen lists all collections in a [table on the municipality website](https://www.wallisellen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), split into the areas `Blau` and `Gelb`.
 The table only contains collections from today on, older entries are kept from the cache.
 Bulky goods are collected together with the waste.
+
+### Olten, Hägendorf and Starrkirch-Wil
+
+Olten, Hägendorf and Starrkirch-Wil (canton of Solothurn, district of Olten) list their collections in a table on the municipality website (`/abfalldaten`, i-web, parsed with `openerzpy.parse_iweb`, only collections from today on, older entries are kept from the cache). Olten has the areas `Linke Aareseite` and `Rechte Aareseite`; its plastics collection is ignored (no matching waste type). In Starrkirch-Wil, waste and bulky goods are a weekly rule (Fridays); the plastics collection is ignored.
+
+### Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
+
+These municipalities of the district of Olten (canton of Solothurn) are maintained as rules (or fixed dates) in the config file, based on the waste calendar of the municipality: Gunzgen (ICS file on `/abfalldaten`), Schönenwerd, Däniken and Kappel (PDF calendar 2027), Dulliken (table on `/abfalldaten` and the rhythm on `/abfall`), Fulenbach (only waste, every Tuesday) and Rickenbach (single dates on the municipality website). The file links change with every upload, check the page for the current link.
 
 ### Sursee
 
@@ -839,7 +867,7 @@ Collections on public holidays are moved according to the [Vor- und Nachholregel
 (e.g. Karfreitag → Saturday, Ostermontag → Tuesday). Municipalities with the same name as in other cantons get a suffix (`berg-tg`, `buerglen-tg`, `roggwil-tg`, `schlatt-tg`, `buch-sh`).
 The Entsorgungspläne contain no structured list of collection points, so there are no stations for these regions yet.
 
-### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon and Wettingen
+### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

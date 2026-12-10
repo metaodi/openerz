@@ -1,0 +1,72 @@
+region: dulliken
+name: Dulliken
+canton: SO
+bfs: 2573
+zip: 4657
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.dulliken.ch/abfall (Regelmässige Abfuhr, Stand Dezember 2026) und
+# https://www.dulliken.ch/abfalldaten (Sammeltermine 2027, Tabelle).
+# Kehricht/Sperrgut jeden Dienstag (keine Ausfall-/Verschiebedaten 2026/2027).
+# Grünabfuhr montags: Dezember bis März nur alle zwei Wochen (Daten der Wintersaison 2026/2027),
+# ab 5. April bis 29. November 2027 wöchentlich. Der Rhythmus ab Dezember 2027 ist noch nicht publiziert.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - weekly every Monday from 2027-04-05 until 2027-11-29
+        - 2027-05-19 # Verschiebedatum für Pfingstmontag 17.5.
+        - 2027-11-03 # Verschiebedatum für Allerheiligen 1.11.
+      exclude:
+        - 2027-05-17 # Pfingstmontag
+        - 2027-11-01 # Allerheiligen
+
+  paper:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-08
+        - 2027-05-13
+        - 2027-06-10
+        - 2027-07-08
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-11
+        - 2027-12-09
+
+  chipping_service:
+    - schedule:
+        - 2027-01-09 # Weihnachtsbaumentsorgung, ab 08:00 Uhr
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-21
+        - 2027-06-23
+        - 2027-09-08
+        - 2027-10-13
+        - 2027-11-17
+
+  metal:
+    - schedule:
+        - 2027-04-14 # Alteisensammlung
+        - 2027-09-22
+
+  special:
+    - schedule:
+        - 2027-03-13 # Sonderabfallsammlung, 10-14 Uhr
