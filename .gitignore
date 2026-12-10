@@ -170,6 +170,9 @@ docs/**/*.quarto_ipynb
 !csv/kappel-so/kappel-so_stationen.csv
 !csv/gunzgen/gunzgen_stationen.csv
 !csv/bonstetten/bonstetten_stationen.csv
+!csv/ennetbuergen/ennetbuergen_stationen.csv
+!csv/hergiswil/hergiswil_stationen.csv
+!csv/ennetmoos/ennetmoos_stationen.csv
 !csv/stans/stans_stationen.csv
 !csv/stansstad/stansstad_stationen.csv
 !csv/oberdorf-nw/oberdorf-nw_stationen.csv

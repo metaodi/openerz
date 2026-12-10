@@ -1,0 +1,79 @@
+region: hergiswil
+name: Hergiswil NW
+canton: NW
+bfs: 1507
+zip: 6052
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.suibr.ch/wp-content/uploads/suibr-sammeldaten-2027-hergiswil.pdf
+# (Sammeldaten 2027, KehrichtVerwertungsVerband Nidwalden).
+# Kehricht: jeden Montag, bei einem Feiertag am nächsten Tag.
+# Grüngut (donnerstags) und Papier: einzelne Termine gemäss Datenblatt.
+# Häckseldienst nur nach Absprache (nicht erfasst).
+collections:
+  waste:
+    - description: Kehricht und Sperrgut (mit Gebührenmarken)
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - description: Sperrgut mit Gebührenmarken, zusammen mit dem Kehricht
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-05
+        - 2027-05-13
+        - 2027-05-20
+        - 2027-05-26
+        - 2027-06-03
+        - 2027-06-10
+        - 2027-06-17
+        - 2027-06-24
+        - 2027-07-01
+        - 2027-07-08
+        - 2027-07-15
+        - 2027-07-22
+        - 2027-07-29
+        - 2027-08-05
+        - 2027-08-12
+        - 2027-08-19
+        - 2027-08-26
+        - 2027-09-02
+        - 2027-09-09
+        - 2027-09-16
+        - 2027-09-23
+        - 2027-09-30
+        - 2027-10-07
+        - 2027-10-14
+        - 2027-10-21
+        - 2027-10-28
+        - 2027-11-04
+        - 2027-11-11
+        - 2027-11-18
+        - 2027-11-25
+        - 2027-12-16
+
+  paper:
+    - schedule:
+        - 2027-03-23
+        - 2027-06-22
+        - 2027-09-21
+        - 2027-12-02
