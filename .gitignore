@@ -29,6 +29,7 @@ csv/**/*.ics
 !csv/erlenbach/erlenbach_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv
 !csv/freienbach/freienbach_stationen.csv
+!csv/fulenbach/fulenbach_stationen.csv
 !csv/galgenen/galgenen_stationen.csv
 !csv/gisikon/gisikon_stationen.csv
 !csv/glattfelden/glattfelden_stationen.csv
