@@ -52,7 +52,7 @@ class PreviewTest(SubmitTestCase):
         self.assertEqual(data["count"], 5)
 
     def test_preview_invalid_waste_type(self):
-        r = self.client.post("/preview", json={"yaml": CONFIG.replace("paper:", "plastic:")})
+        r = self.client.post("/preview", json={"yaml": CONFIG.replace("paper:", "glass:")})
         self.assertEqual(r.status_code, 422)
         self.assertIn("ungültig", r.get_json()["error"])
 
