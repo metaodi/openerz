@@ -176,3 +176,4 @@ docs/**/*.quarto_ipynb
 !csv/lungern/lungern_stationen.csv
 !csv/sachseln/sachseln_stationen.csv
 !csv/sarnen/sarnen_stationen.csv
+!csv/bonstetten/bonstetten_stationen.csv
