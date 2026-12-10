@@ -80,6 +80,10 @@ csv/**/*.ics
 !csv/thalwil/thalwil_stationen.csv
 !csv/udligenswil/udligenswil_stationen.csv
 !csv/uetikon/uetikon_stationen.csv
+!csv/oberwil-bl/oberwil-bl_stationen.csv
+!csv/aesch-bl/aesch-bl_stationen.csv
+!csv/muttenz/muttenz_stationen.csv
+!csv/pfeffingen/pfeffingen_stationen.csv
 !csv/unterengstringen/unterengstringen_stationen.csv
 !csv/urdorf/urdorf_stationen.csv
 !csv/uster/uster_stationen.csv

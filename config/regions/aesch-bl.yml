@@ -1,0 +1,77 @@
+region: aesch-bl
+name: Aesch BL
+canton: BL
+bfs: 2761
+zip: 4147
+area_label: West/Ost/Hauptstrasse (Seite der Hauptstrasse)
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/aesch-bl.csv
+
+# Grüngut, Papier/Karton, Häckseldienst und Sperrgut/Metall kommen aus der Tabelle
+# https://www.aesch.bl.ch/abfalldaten (aesch-bl.py).
+# Kehricht und Kleinsperrgut gemäss Entsorgungsmerkblatt 2027 (https://www.aesch.bl.ch/_doc/7415719):
+# Dienstag westlich, Freitag östlich der Hauptstrasse, an der Hauptstrasse Dienstag und Freitag.
+# Karfreitag wird auf den 25.3.2027 vorverlegt. Für Neujahr ist kein Ersatz publiziert.
+# Dezember 2026 folgt denselben Wochentagen (Kalender 2026 nicht mehr publiziert), ohne Ersatz für den 25.12.
+# Das Sperrgut vom 24.11.2027 steht im Merkblatt, aber nicht in der Tabelle.
+collections:
+  paper: ~
+  cardboard: ~
+  organic: ~
+  chipping_service: ~
+
+  waste:
+    - area: west
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: ost
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+      exclude:
+        - holidays
+    - area: hauptstrasse
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: west
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: ost
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+      exclude:
+        - holidays
+    - area: hauptstrasse
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+      exclude:
+        - holidays
+    - description: Grobsperrgut und Metall
+      schedule:
+        - 2027-11-24
+
+  metal:
+    - description: Grobsperrgut und Metall
+      schedule:
+        - 2027-11-24

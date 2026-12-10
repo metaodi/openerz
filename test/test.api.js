@@ -194,11 +194,12 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(219);
-            response.result.result.length.should.equal(219);
+            response.result._metadata.total_count.should.equal(223);
+            response.result.result.length.should.equal(223);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
+                'aesch-bl',
                 'affeltrangen',
                 'altnau',
                 'amlikon-bissegg',
@@ -314,6 +315,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muellheim',
                 'muensterlingen',
                 'muolen',
+                'muttenz',
                 'neuheim',
                 'neunforn',
                 'nuerensdorf',
@@ -321,9 +323,11 @@ describe('make sure the server is running (test.api)', function() {
                 'oberembrach',
                 'oberengstringen',
                 'oberrieden',
+                'oberwil-bl',
                 'olten',
                 'opfikon',
                 'pfaeffikon',
+                'pfeffingen',
                 'pfyn',
                 'ramsen',
                 'raperswilen',
