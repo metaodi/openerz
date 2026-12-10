@@ -1,0 +1,19 @@
+region: fulenbach
+name: Fulenbach
+canton: SO
+bfs: 2575
+zip: 4629
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Fulenbach (Kanton Solothurn), i-web-Seite der Gemeinde.
+# Quelle: https://www.fulenbach.ch/_rte/regelmaessigeranlass/437
+# «Der Hauskehricht wird jeden Dienstag abgeführt.» (Hauskehricht, Karton und Sperrgut sind dort als Abfallarten
+# verknüpft, Termine nur für den Hauskehricht belegt). Auf einen Dienstag fällt 2027 kein Feiertag.
+# Nicht enthalten: Bioabfall (Flyer «Öffnungszeiten Sammelplatz» 2/2026: Juli bis November jeden Mittwoch,
+# zusätzlich 16.12.2026; Flyer für 2027 noch nicht publiziert), Papier, Häckselaktionen, Giftmobil (August 2027).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
