@@ -46,12 +46,11 @@ waste_type_map = {
     'Häckseln': ['chipping_service'],
     'Altmetall': ['metal'],
     'Weihnachtsbaum-Abfuhr': ['organic'],
+    'Kunststoffe': ['plastic'],
 }
 
 # Abfallarten ohne Entsprechung in OpenERZ
-ignored = [
-    'Kunststoffe',
-]
+ignored = []
 
 
 def rows_for_entry(name, col_date, entry):

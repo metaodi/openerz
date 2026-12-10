@@ -13,7 +13,7 @@ cache:
 
 # Alle Termine stammen aus der Tabelle https://www.olten.ch/abfalldaten (olten.py):
 # Kehricht/Sperrgut (linke Aareseite Dienstag, rechte Aareseite Mittwoch), Altpapier, Karton, Grünabfälle, Häckseln,
-# Altmetall und Christbaum-Abfuhr. Die Kunststoffsammlung hat keine Entsprechung und wird nicht übernommen.
+# Kunststoffe, Altmetall und Christbaum-Abfuhr.
 collections:
   waste: ~
   bulky_goods: ~
@@ -22,3 +22,4 @@ collections:
   organic: ~
   chipping_service: ~
   metal: ~
+  plastic: ~
