@@ -24,6 +24,16 @@ collections:
       exclude:
         - holidays
 
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Neujahr: 2027-01-04
+        Josefstag: 2027-03-20
+        Karfreitag: 2027-03-27
+      exclude:
+        - holidays
+
   organic:
     - schedule:
         - 2027-01-07

@@ -32,6 +32,20 @@ collections:
       exclude:
         - holidays
 
+  bulky_goods:
+    - area: stansstad
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+    - area: kehrsiten
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
   organic:
     - area: stansstad
       schedule:

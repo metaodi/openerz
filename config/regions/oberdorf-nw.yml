@@ -24,6 +24,15 @@ collections:
       exclude:
         - holidays
 
+  bulky_goods:
+    - description: Am 1. und 3. Mittwoch des Monats bis Aelpersmatt, sonst nur bis Flühler Wilgass
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement:
+        Mariä Empfängnis: 2027-12-09
+      exclude:
+        - holidays
+
   organic:
     - area: oberdorf
       schedule:
