@@ -1,0 +1,40 @@
+region: engelberg
+name: Engelberg
+canton: OW
+bfs: 1402
+area_label: Route 1 (Montag) oder Route 2 (Freitag)
+zip: 6390
+start_date: 2026-01-01
+# Der Kalender 2026 reicht bis Ende Januar 2027
+end_date: 2027-01-31
+status: done
+
+# Quelle: Kehrichtkalender 2026 des Entsorgungszweckverbandes Obwalden (EZV)
+# https://www.ezvow.ch/media/files/kehrichtabfuhr-2026-engelberg.pdf
+# Die einzelnen Daten sind Verschiebedaten (im Kalender gelb), die Ausnahmen Tage ohne Abfuhr.
+# Grüngut, Papier, Karton usw. werden nur an den Sammelstellen angenommen (keine Sammeltermine).
+# 25.9. (Bruder Klaus, Feiertag in OW) steht nicht in config/holidays.yml.
+collections:
+  waste:
+    - area: "Route 1"
+      schedule:
+        - weekly every Monday
+        - 2026-04-07 # Di, Verschiebedatum
+        - 2026-05-26 # Di, Verschiebedatum
+      exclude:
+        - 2026-04-06 # Feiertag
+        - 2026-05-25 # Feiertag
+    - area: "Route 2"
+      schedule:
+        - weekly every Friday
+        - 2026-01-03 # Sa, Verschiebedatum
+        - 2026-04-02 # Do, Verschiebedatum
+        - 2026-09-24 # Do, Verschiebedatum
+        - 2026-12-24 # Do, Verschiebedatum
+        - 2026-12-31 # Do, Verschiebedatum
+      exclude:
+        - 2026-01-02 # Feiertag
+        - 2026-04-03 # Feiertag
+        - 2026-09-25 # Feiertag
+        - 2026-12-25 # Feiertag
+        - 2027-01-01 # Feiertag

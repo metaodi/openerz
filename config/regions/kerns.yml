@@ -1,0 +1,25 @@
+region: kerns
+name: Kerns
+canton: OW
+bfs: 1404
+places: [Melchtal, Melchsee-Frutt, St. Niklausen]
+start_date: 2026-01-01
+# Der Kalender 2026 reicht bis Ende Januar 2027
+end_date: 2027-01-31
+status: done
+
+# Quelle: Kehrichtkalender 2026 des Entsorgungszweckverbandes Obwalden (EZV)
+# https://www.ezvow.ch/media/files/kehrichtabfuhr-2026-kerns.pdf
+# Die einzelnen Daten sind Verschiebedaten (im Kalender gelb), die Ausnahmen Tage ohne Abfuhr.
+# Grüngut, Papier, Karton usw. werden nur an den Sammelstellen angenommen (keine Sammeltermine).
+# 25.9. (Bruder Klaus, Feiertag in OW) steht nicht in config/holidays.yml.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2026-05-13 # Mi, Verschiebedatum
+        - 2026-06-03 # Mi, Verschiebedatum
+      exclude:
+        - 2026-01-01 # Feiertag
+        - 2026-05-14 # Feiertag
+        - 2026-06-04 # Feiertag
