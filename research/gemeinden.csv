@@ -536,6 +536,25 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 4941,Märstetten,TG,Weinfelden,3008,8560 8561,maerstetten,integriert,https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Maerstetten_EP_2027_KVA_Web.pdf,pdf,,KVA Thurgau,"Entsorgungsplan 2027 der KVA Thurgau (einheitliches Layout, Monatstabellen Papier/Karton/Grüngut); Kehricht Montag"
 4946,Weinfelden,TG,Weinfelden,12504,8570 8575,weinfelden,integriert,https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Weinfelden_EP_2027_KVA_Web.pdf,pdf,,KVA Thurgau,"Entsorgungsplan 2027 der KVA Thurgau (einheitliches Layout, Monatstabellen Papier/Karton/Grüngut); Kehricht Dienstag"
 4951,Wigoltingen,TG,Weinfelden,2640,8554 8556 8560 8564,wigoltingen,integriert,https://www.kvatg.ch/fileadmin/user_upload/Entsorgung/Entsorgungsplane_2027/Wigoltingen_EP_2027_KVA_Web.pdf,pdf,,KVA Thurgau,"Entsorgungsplan 2027 der KVA Thurgau (einheitliches Layout, Monatstabellen Papier/Karton/Grüngut); Kehricht Montag"
+1201,Altdorf (UR),UR,,10459,6460,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1202,Andermatt,UR,,1578,6490,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1203,Attinghausen,UR,,1787,6390 6468,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1205,Bürglen (UR),UR,,3901,6436 6460 6463 6464 6469,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1206,Erstfeld,UR,,3961,6472,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1207,Flüelen,UR,,2071,6454 6460,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1208,Göschenen,UR,,458,6487,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1209,Gurtnellen,UR,,487,6473 6474 6476 6482,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1210,Hospental,UR,,180,6493,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1211,Isenthal,UR,,459,6461,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1212,Realp,UR,,149,6491,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1213,Schattdorf,UR,,5501,6467 6469,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1214,Seedorf (UR),UR,,2058,6462 6466,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1215,Seelisberg,UR,,736,6377 6441,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1216,Silenen,UR,,2037,6472 6473 6474 6475 6476,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1217,Sisikon,UR,,395,6452,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1218,Spiringen,UR,,881,6464 8751,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1219,Unterschächen,UR,,746,6436 6465,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
+1220,Wassen,UR,,431,6484 6485,,kandidat,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10)
 1701,Baar,ZG,,25004,6300 6312 6314 6319 6340 6345,baar,integriert,https://www.zeba.sammelkalender.ch/,JSON,ZEBA-Sammelkalender,ZEBA,
 1702,Cham,ZG,,18273,6330 6331 6332,cham,integriert,https://www.zeba.sammelkalender.ch/,JSON,ZEBA-Sammelkalender,ZEBA,
 1703,Hünenberg,ZG,,8972,5642 6331 6332 6333,huenenberg,integriert,https://www.zeba.sammelkalender.ch/,JSON,ZEBA-Sammelkalender,ZEBA,
