@@ -1,0 +1,51 @@
+region: muttenz
+name: Muttenz
+canton: BL
+bfs: 2770
+zip: 4132
+area_label: Süd/Nord (Prattelerstrasse / St. Jakobs-Strasse)
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/muttenz.csv
+
+# Papier/Karton, Grüngut, Häckseldienst, Altmetall, Kunststoff und Weihnachtsbäume kommen aus der Tabelle
+# https://www.muttenz.ch/abfalldaten (muttenz.py).
+# Kehricht und Sperrgut gemäss Abfallkalender 2026 (https://www.muttenz.ch/_doc/6535742):
+# Dienstag südlich, Mittwoch nördlich von Prattelerstrasse / St. Jakobs-Strasse (inkl. der jeweiligen Strassenseite).
+# Ein Kalender 2027 war am 10.12.2026 nicht publiziert: prüfen, sobald er erscheint.
+# 2027 fällt kein Feiertag auf Dienstag oder Mittwoch.
+collections:
+  paper: ~
+  cardboard: ~
+  metal: ~
+  chipping_service: ~
+  plastic: ~
+
+  waste:
+    - area: sued
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: nord
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: sued
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: nord
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  organic: ~

@@ -29,6 +29,21 @@ cardboard:
   - offset
   - limit
   - lang
+plastic:
+  name: Plastic waste collection
+  type: plastic
+  description: Calendar of plastic waste collection
+  notes: Return the current calendar of the plastic waste collection (Kunststoff)
+  params:
+  - region
+  - zip
+  - area
+  - start
+  - end
+  - sort
+  - offset
+  - limit
+  - lang
 organic:
   name: Organic waste collection
   type: organic

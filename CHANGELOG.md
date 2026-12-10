@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `alpnach`, `engelberg`, `giswil`, `kerns`, `lungern`, `sachseln` and `sarnen` (canton of Obwalden) for 2026: waste collection as rules from the PDF calendars of the EZV Obwalden (until January 2027), with collection stations
+- New region `bonstetten` (Bonstetten, district of Affoltern, ZH) for 2027: collection table on the municipality website and a rule for the weekly waste collection, with collection stations
+- The file name of the PDF calendar contains the year, e.g. `openerz-thalwil-a-2027.pdf`
+- New region `bern` (Stadt Bern, BE) for 2027 based on the ICS per address of bernentsorgung.glue.ch: the area is the street (13 zones, split by house numbers where needed), small combustible bulky goods for addresses with a collection point for household waste, with 44 collection stations
+- New regions `daeniken`, `dulliken`, `fulenbach`, `gunzgen`, `haegendorf`, `kappel-so`, `olten`, `rickenbach-so`, `schoenenwerd` and `starrkirch-wil` (district of Olten, SO) for 2027: collection tables of the municipality websites (Olten with the areas `Linke Aareseite` and `Rechte Aareseite`, Hägendorf, Starrkirch-Wil) and rules from the calendars, with collection stations
+- New waste type `plastic` (Kunststoff) for plastic collections, with PDF icon, labels and colour on the website
+- New regions `aesch-bl`, `muttenz`, `oberwil-bl` and `pfeffingen` (canton of Basel-Landschaft) for 2027: collection tables on the municipality website and rules for the weekly collections, with collection stations
 - New regions `buelach`, `dietlikon`, `hoeri`, `kloten`, `nuerensdorf` and `rorbas` (district of Bülach, ZH) for 2027: rules from the PDF calendars, with collection stations
 - New regions `erlenbach`, `herrliberg` and `maennedorf` (district of Meilen, ZH) for 2027: rules from the PDF calendars (Erlenbach, Herrliberg) and the collection table plus rules (Männedorf), with collection stations
 - New endpoint `/api/regions.json` with the metadata of all regions (name, canton, BFS number, description of the areas)

@@ -194,12 +194,14 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(209);
-            response.result.result.length.should.equal(209);
+            response.result._metadata.total_count.should.equal(232);
+            response.result.result.length.should.equal(232);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
+                'aesch-bl',
                 'affeltrangen',
+                'alpnach',
                 'altnau',
                 'amlikon-bissegg',
                 'amriswil',
@@ -213,10 +215,12 @@ describe('make sure the server is running (test.api)', function() {
                 'berg-sg',
                 'berg-tg',
                 'berlingen',
+                'bern',
                 'bettingen',
                 'birmensdorf',
                 'birwinken',
                 'bischofszell',
+                'bonstetten',
                 'bottighofen',
                 'buch-am-irchel',
                 'buch-sh',
@@ -227,18 +231,21 @@ describe('make sure the server is running (test.api)', function() {
                 'bussnang',
                 'cham',
                 'dachsen',
+                'daeniken',
                 'dierikon',
                 'diessenhofen',
                 'dietlikon',
                 'dietwil',
                 'dozwil',
                 'duebendorf',
+                'dulliken',
                 'ebikon',
                 'eggersriet',
                 'egnach',
                 'elsau',
                 'embrach',
                 'emmen',
+                'engelberg',
                 'erlen',
                 'erlenbach',
                 'ermatingen',
@@ -247,11 +254,13 @@ describe('make sure the server is running (test.api)', function() {
                 'feuerthalen',
                 'frauenfeld',
                 'freienbach',
+                'fulenbach',
                 'gachnang',
                 'gais',
                 'gaiserwald',
                 'galgenen',
                 'gisikon',
+                'giswil',
                 'glattfelden',
                 'goldach',
                 'gossau-zh',
@@ -259,6 +268,8 @@ describe('make sure the server is running (test.api)', function() {
                 'greppen',
                 'grub-ar',
                 'guettingen',
+                'gunzgen',
+                'haegendorf',
                 'haeggenschwil',
                 'hauptwil-gottshaus',
                 'hefenhofen',
@@ -282,7 +293,9 @@ describe('make sure the server is running (test.api)', function() {
                 'huettwilen',
                 'hundwil',
                 'inwil',
+                'kappel-so',
                 'kemmental',
+                'kerns',
                 'kesswil',
                 'kilchberg',
                 'kloten',
@@ -294,6 +307,7 @@ describe('make sure the server is running (test.api)', function() {
                 'lengwil',
                 'lommis',
                 'lufingen',
+                'lungern',
                 'lutzenberg',
                 'luzern',
                 'maennedorf',
@@ -308,6 +322,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muellheim',
                 'muensterlingen',
                 'muolen',
+                'muttenz',
                 'neuheim',
                 'neunforn',
                 'nuerensdorf',
@@ -315,13 +330,17 @@ describe('make sure the server is running (test.api)', function() {
                 'oberembrach',
                 'oberengstringen',
                 'oberrieden',
+                'oberwil-bl',
+                'olten',
                 'opfikon',
                 'pfaeffikon',
+                'pfeffingen',
                 'pfyn',
                 'ramsen',
                 'raperswilen',
                 'rehetobel',
                 'richterswil',
+                'rickenbach-so',
                 'rickenbach-zh',
                 'riehen',
                 'rifferswil',
@@ -334,13 +353,16 @@ describe('make sure the server is running (test.api)', function() {
                 'rorschacherberg',
                 'rothenburg',
                 'rueschlikon',
+                'sachseln',
                 'salenstein',
                 'salmsach',
+                'sarnen',
                 'schaffhausen',
                 'schlatt-tg',
                 'schlieren',
                 'schoefflisdorf',
                 'schoenengrund',
+                'schoenenwerd',
                 'schoenholzerswilen',
                 'schwarzenberg',
                 'schwellbrunn',
@@ -351,6 +373,7 @@ describe('make sure the server is running (test.api)', function() {
                 'speicher',
                 'staefa',
                 'stallikon',
+                'starrkirch-wil',
                 'steckborn',
                 'stein-am-rhein',
                 'stein-ar',
@@ -417,8 +440,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/types'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(12);
-            response.result.result.length.should.equal(12);
+            response.result._metadata.total_count.should.equal(13);
+            response.result.result.length.should.equal(13);
             response.result.result.should.deepEqual([
                 'bulky_goods',
                 'cardboard',
@@ -429,6 +452,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oekibus',
                 'organic',
                 'paper',
+                'plastic',
                 'special',
                 'textile',
                 'waste'
@@ -1087,7 +1111,7 @@ describe('make sure the server is running (test.api)', function() {
             });
             response.statusCode.should.equal(200);
             response.headers['content-type'].should.equal('application/pdf');
-            response.headers['content-disposition'].should.equal('attachment; filename="openerz-zurich-8038.pdf"');
+            response.headers['content-disposition'].should.equal('attachment; filename="openerz-zurich-8038-2023.pdf"');
             response.rawPayload.slice(0, 5).toString().should.equal('%PDF-');
             countPages(response.rawPayload).should.equal(2);
         });
@@ -1117,7 +1141,7 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/calendar.pdf?region=duebendorf&area=2&area=oekibus-dienstag&start=2024-01-01&end=2024-12-31'
             });
             response.statusCode.should.equal(200);
-            response.headers['content-disposition'].should.equal('attachment; filename="openerz-duebendorf-2-oekibus-dienstag.pdf"');
+            response.headers['content-disposition'].should.equal('attachment; filename="openerz-duebendorf-2-oekibus-dienstag-2024.pdf"');
             countPages(response.rawPayload).should.equal(2);
         });
 

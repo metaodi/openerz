@@ -1,0 +1,25 @@
+region: olten
+name: Olten
+canton: SO
+bfs: 2581
+area_label: Linke und Rechte Aareseite
+zip: 4600
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/olten.csv
+
+# Alle Termine stammen aus der Tabelle https://www.olten.ch/abfalldaten (olten.py):
+# Kehricht/Sperrgut (linke Aareseite Dienstag, rechte Aareseite Mittwoch), Altpapier, Karton, Grünabfälle, Häckseln,
+# Kunststoffe, Altmetall und Christbaum-Abfuhr.
+collections:
+  waste: ~
+  bulky_goods: ~
+  paper: ~
+  cardboard: ~
+  organic: ~
+  chipping_service: ~
+  metal: ~
+  plastic: ~

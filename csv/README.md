@@ -16,7 +16,9 @@ The calendar must be available as CSV with the following structure to ensure the
 1. `region`, region/municipality of the waste collection
     - `adligenswil`
     - `adliswil`
+    - `aesch-bl`
     - `affeltrangen`
+    - `alpnach`
     - `altnau`
     - `amlikon-bissegg`
     - `amriswil`
@@ -30,10 +32,12 @@ The calendar must be available as CSV with the following structure to ensure the
     - `berg-sg`
     - `berg-tg`
     - `berlingen`
+    - `bern`
     - `bettingen`
     - `birmensdorf`
     - `birwinken`
     - `bischofszell`
+    - `bonstetten`
     - `bottighofen`
     - `buch-am-irchel`
     - `buch-sh`
@@ -44,18 +48,21 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bussnang`
     - `cham`
     - `dachsen`
+    - `daeniken`
     - `dierikon`
     - `diessenhofen`
     - `dietlikon`
     - `dietwil`
     - `dozwil`
     - `duebendorf`
+    - `dulliken`
     - `ebikon`
     - `eggersriet`
     - `egnach`
     - `elsau`
     - `embrach`
     - `emmen`
+    - `engelberg`
     - `erlen`
     - `erlenbach`
     - `ermatingen`
@@ -64,11 +71,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `feuerthalen`
     - `frauenfeld`
     - `freienbach`
+    - `fulenbach`
     - `gachnang`
     - `gais`
     - `gaiserwald`
     - `galgenen`
     - `gisikon`
+    - `giswil`
     - `glattfelden`
     - `goldach`
     - `gossau-zh`
@@ -76,6 +85,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `greppen`
     - `grub-ar`
     - `guettingen`
+    - `gunzgen`
+    - `haegendorf`
     - `haeggenschwil`
     - `hauptwil-gottshaus`
     - `hefenhofen`
@@ -99,7 +110,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `huettwilen`
     - `hundwil`
     - `inwil`
+    - `kappel-so`
     - `kemmental`
+    - `kerns`
     - `kesswil`
     - `kilchberg`
     - `kloten`
@@ -111,6 +124,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lengwil`
     - `lommis`
     - `lufingen`
+    - `lungern`
     - `lutzenberg`
     - `luzern`
     - `maennedorf`
@@ -125,6 +139,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muellheim`
     - `muensterlingen`
     - `muolen`
+    - `muttenz`
     - `neuheim`
     - `neunforn`
     - `nuerensdorf`
@@ -132,13 +147,17 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
+    - `oberwil-bl`
+    - `olten`
     - `opfikon`
     - `pfaeffikon`
+    - `pfeffingen`
     - `pfyn`
     - `ramsen`
     - `raperswilen`
     - `rehetobel`
     - `richterswil`
+    - `rickenbach-so`
     - `rickenbach-zh`
     - `riehen`
     - `rifferswil`
@@ -151,13 +170,16 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rorschacherberg`
     - `rothenburg`
     - `rueschlikon`
+    - `sachseln`
     - `salenstein`
     - `salmsach`
+    - `sarnen`
     - `schaffhausen`
     - `schlatt-tg`
     - `schlieren`
     - `schoefflisdorf`
     - `schoenengrund`
+    - `schoenenwerd`
     - `schoenholzerswilen`
     - `schwarzenberg`
     - `schwellbrunn`
@@ -168,6 +190,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `speicher`
     - `staefa`
     - `stallikon`
+    - `starrkirch-wil`
     - `steckborn`
     - `stein-am-rhein`
     - `stein-ar`
@@ -254,40 +277,51 @@ The collection stations must be available as CSV with the following structure:
 1. `region`
     - `adligenswil`
     - `adliswil`
+    - `aesch-bl`
+    - `alpnach`
     - `andwil`
     - `appenzell`
     - `baar`
     - `basel`
     - `bassersdorf`
     - `berg-sg`
+    - `bern`
     - `bettingen`
     - `birmensdorf`
+    - `bonstetten`
     - `buch-am-irchel`
     - `buchrain`
     - `buehler`
     - `buelach`
     - `cham`
     - `dachsen`
+    - `daeniken`
     - `dierikon`
     - `dietlikon`
     - `dietwil`
     - `duebendorf`
+    - `dulliken`
     - `ebikon`
     - `eggersriet`
     - `elsau`
     - `embrach`
     - `emmen`
+    - `engelberg`
     - `erlenbach`
     - `feuerthalen`
     - `freienbach`
+    - `fulenbach`
     - `gais`
     - `gaiserwald`
     - `galgenen`
     - `gisikon`
+    - `giswil`
     - `glattfelden`
     - `goldach`
     - `gossau-zh`
     - `grub-ar`
+    - `gunzgen`
+    - `haegendorf`
     - `haeggenschwil`
     - `heiden`
     - `henggart`
@@ -303,11 +337,14 @@ The collection stations must be available as CSV with the following structure:
     - `huenenberg`
     - `hundwil`
     - `inwil`
+    - `kappel-so`
+    - `kerns`
     - `kilchberg`
     - `kloten`
     - `kriens`
     - `langnau`
     - `lufingen`
+    - `lungern`
     - `lutzenberg`
     - `luzern`
     - `maennedorf`
@@ -317,16 +354,21 @@ The collection stations must be available as CSV with the following structure:
     - `menzingen`
     - `moerschwil`
     - `muolen`
+    - `muttenz`
     - `neuheim`
     - `nuerensdorf`
     - `oberaegeri`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
+    - `oberwil-bl`
+    - `olten`
     - `opfikon`
     - `pfaeffikon`
+    - `pfeffingen`
     - `rehetobel`
     - `richterswil`
+    - `rickenbach-so`
     - `rickenbach-zh`
     - `riehen`
     - `rifferswil`
@@ -337,10 +379,13 @@ The collection stations must be available as CSV with the following structure:
     - `rorschacherberg`
     - `rothenburg`
     - `rueschlikon`
+    - `sachseln`
+    - `sarnen`
     - `schaffhausen`
     - `schlieren`
     - `schoefflisdorf`
     - `schoenengrund`
+    - `schoenenwerd`
     - `schwarzenberg`
     - `schwellbrunn`
     - `schwerzenbach`
@@ -349,6 +394,7 @@ The collection stations must be available as CSV with the following structure:
     - `speicher`
     - `staefa`
     - `stallikon`
+    - `starrkirch-wil`
     - `stein-ar`
     - `steinhausen`
     - `stgallen`
@@ -416,6 +462,19 @@ The source files of the City of Zurich are [published on their Open Data Portal]
 The files from the City of Zurich are appended to the corresponding CSV.
 
 Use `zurich.py` to download the data.
+
+### Bern
+
+Entsorgung + Recycling Stadt Bern publishes the collection dates per address via [bernentsorgung.glue.ch](https://bernentsorgung.glue.ch/erb/web/index) (embedded on [bern.ch](https://www.bern.ch/themen/abfall/abfuhrdaten)).
+`searchAddress?query=` returns the addresses (with key and zone) for a prefix (at most 20 hits), `ical?key=` an ICS with weekly rules (`RRULE`) and the cancelled dates (`EXDATE`, holidays, Zibelemärit).
+
+`bern.py` enumerates all addresses by prefix search, loads one ICS per zone (all addresses of a zone have the same rules) and writes the calendar per zone (`area` = zone) plus the mapping street -> zone (`cache: areas`, as for `luzern`).
+Streets in several zones are split by house numbers (e.g. `Freiburgstrasse 164-176 gerade`).
+The zones correspond to the district A/B/C (household waste, paper) and the day of the green waste collection (1-5) of the [Entsorgungskalender](https://www.bern.ch/themen/abfall/abfuhrdaten).
+Addresses with a collection point for household waste (marked ■ or ■ ○ in the street directory) have their own zones without household waste (and paper): for them `bern.py` adds the small combustible bulky goods (`bulky_goods`) on the household waste days of the district.
+bern.ch blocks automated requests, the script only uses glue.ch.
+
+The stations are taken from the [list of Sammelstellen](https://www.bern.ch/themen/abfall/sammelstellen/sammelstellen-standorte) (glass, cans/aluminium/small metal), the coordinates from the [Google My Maps](https://www.google.com/maps/d/viewer?mid=1x-zeXNE7nGW9XqUnf80sYD40SLBh6fM) of the city and the zip codes from the swisstopo Ortschaftenverzeichnis. Oil and textiles are not listed.
 
 ### Basel
 
@@ -566,6 +625,28 @@ Uetikon am See lists the collections of paper, cardboard, metal and special wast
 The table only contains collections from today on, older entries are kept from the cache.
 The weekly collections (waste, bulky goods, organic) are generated from rules in the config file [`uetikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/uetikon.yml), based on the [Entsorgungskalender](https://www.uetikonamsee.ch/entsorgungskalender).
 
+### Oberwil (BL)
+
+Oberwil lists the collections of paper and cardboard (separately for the sides `ziegelei` and `bruderholz`), metal, bulky goods, chipping service, wood, Christmas trees, special waste and the replacement dates of the waste collection in a [table on the municipality website](https://www.oberwil.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+Waste (Monday for `ziegelei`, Friday for `bruderholz`) and organic waste (Thursday) are generated from rules in the config file [`oberwil-bl.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberwil-bl.yml), based on the [list of waste types](https://www.oberwil.ch/abfallarten).
+The stations are taken from the [list of collection points](https://www.oberwil.ch/abfallorte) (one detail page per collection point).
+
+### Muttenz
+
+Muttenz lists the collections of paper and cardboard (areas `sued` and `nord`), organic waste, chipping service, metal, plastic and Christmas trees in a [table on the municipality website](https://www.muttenz.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), older entries are kept from the cache.
+Waste and bulky goods (Tuesday for `sued`, Wednesday for `nord`) are generated from rules in the config file [`muttenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/muttenz.yml), based on the [Abfallkalender 2026](https://www.muttenz.ch/_doc/6535742). The stations are taken from the website and the calendar.
+
+### Pfeffingen
+
+Pfeffingen lists the collections of paper and cardboard, organic waste, chipping service, bulky goods and metal in a [table on the municipality website](https://www.pfeffingen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), older entries are kept from the cache.
+Waste (every Tuesday) and special waste are generated from rules in the config file [`pfeffingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/pfeffingen.yml), based on the [Entsorgungskalender 2027](https://www.pfeffingen.ch/_doc/7374979).
+
+### Aesch (BL)
+
+Aesch lists the collections of organic waste, paper and cardboard, chipping service, bulky goods and metal in a [table on the municipality website](https://www.aesch.bl.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), older entries are kept from the cache.
+Waste (areas `west`, `ost` and `hauptstrasse`) and one collection of bulky goods missing in the table are generated from rules in the config file [`aesch-bl.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/aesch-bl.yml), based on the [Entsorgungsmerkblatt 2027](https://www.aesch.bl.ch/_doc/7415719).
+
 ### Erlenbach
 
 Erlenbach publishes an [Abfallkalender](https://www.erlenbach.ch/de/dienstleistungen/entsorgung/) as PDF only (WordPress). The collections are generated from rules in the config file [`erlenbach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/erlenbach.yml) (waste and bulky goods on Monday, organic on Wednesday, paper, cardboard, chipping service and special waste as dates). The stations are taken from the same calendar.
@@ -583,6 +664,14 @@ Männedorf lists paper, cardboard, metal, special waste, leaves and Christmas tr
 Wallisellen lists all collections in a [table on the municipality website](https://www.wallisellen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), split into the areas `Blau` and `Gelb`.
 The table only contains collections from today on, older entries are kept from the cache.
 Bulky goods are collected together with the waste.
+
+### Olten, Hägendorf and Starrkirch-Wil
+
+Olten, Hägendorf and Starrkirch-Wil (canton of Solothurn, district of Olten) list their collections in a table on the municipality website (`/abfalldaten`, i-web, parsed with `openerzpy.parse_iweb`, only collections from today on, older entries are kept from the cache). Olten has the areas `Linke Aareseite` and `Rechte Aareseite`; its plastics collection (`Kunststoffe`) is mapped to the waste type `plastic`. In Starrkirch-Wil, waste and bulky goods are a weekly rule (Fridays); the plastics collection is ignored.
+
+### Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
+
+These municipalities of the district of Olten (canton of Solothurn) are maintained as rules (or fixed dates) in the config file, based on the waste calendar of the municipality: Gunzgen (ICS file on `/abfalldaten`), Schönenwerd, Däniken and Kappel (PDF calendar 2027), Dulliken (table on `/abfalldaten` and the rhythm on `/abfall`), Fulenbach (only waste, every Tuesday) and Rickenbach (single dates on the municipality website). The file links change with every upload, check the page for the current link.
 
 ### Sursee
 
@@ -760,6 +849,12 @@ The waste management of the district of Affoltern is organised by the [Dienstlei
 Wettswil am Albis publishes a yearly [Abfall-Kalender as PDF](https://www.wettswil.ch/public/upload/assets/10070/Abfallkalender%202027.pdf) (same layout as the calendars of the [DILECA](https://www.dileca.ch/abfall.php)).
 The data is transferred manually into rules in the config file [`wettswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wettswil.yml).
 
+### Bonstetten
+
+Bonstetten lists organic waste, paper, cardboard, Christmas trees and special waste in a [table on the municipality website](https://www.bonstetten.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The script to generate the CSV is `bonstetten.py`. The waste collection is generated from a rule in the config file [`bonstetten.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bonstetten.yml), based on the [Abfall-Kalender 2027](https://www.bonstetten.ch/_doc/7411492).
+Collection stations are taken from the [list on the municipality website](https://www.bonstetten.ch/abfallorte).
+
 ### Rifferswil
 
 Rifferswil publishes a yearly [Entsorgungskalender as PDF](https://www.rifferswil.ch/_docn/7377244/Entsorgungskalender_2027_WEB.pdf) (scanned, the dates are only shown as symbols in a year grid).
@@ -839,7 +934,7 @@ Collections on public holidays are moved according to the [Vor- und Nachholregel
 (e.g. Karfreitag → Saturday, Ostermontag → Tuesday). Municipalities with the same name as in other cantons get a suffix (`berg-tg`, `buerglen-tg`, `roggwil-tg`, `schlatt-tg`, `buch-sh`).
 The Entsorgungspläne contain no structured list of collection points, so there are no stations for these regions yet.
 
-### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon and Wettingen
+### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
@@ -876,3 +971,9 @@ As for REAL, the calendar is cached per tour (`cache: calendar`) and the mapping
 
 The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `zeba_stationen.py` (run manually).
 The list is incomplete: ZEBA shows all Quartiersammelstellen only in the map of [geodatenonline](https://go.geodatenonline.ch/zeba/).
+
+### Obwalden
+
+The household waste of the 7 municipalities of the canton of Obwalden (`alpnach`, `engelberg`, `giswil`, `kerns`, `lungern`, `sachseln` and `sarnen`) is collected by the [EZV Obwalden](https://www.ezvow.ch), which publishes one [PDF calendar per municipality](https://www.ezvow.ch/kehrichtabfuhrtage.html).
+The data is transferred manually into rules in the config files in `config/regions/`, including the replacement dates of the calendars.
+No dates for other kinds of waste were found, they are brought to the collection points. The stations are taken from the pages of the collection points on ezvow.ch.

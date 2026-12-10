@@ -68,9 +68,15 @@ describe('PDF calendar (test.pdf)', function() {
     });
 
     describe('file name', function() {
-        it('should contain region and area', function() {
-            pdf.fileName({ region: 'thalwil', area: 'A' }).should.equal('openerz-thalwil-a.pdf');
-            pdf.fileName({ region: 'basel' }).should.equal('openerz-basel.pdf');
+        it('should contain region, area and year', function() {
+            var docs = [{ col_date: '2027-01-05' }];
+            pdf.fileName(docs, { region: 'thalwil', area: 'A' }).should.equal('openerz-thalwil-a-2027.pdf');
+            pdf.fileName([], { region: 'basel', start: '2030-01-01', end: '2030-12-31' }).should.equal('openerz-basel-2030.pdf');
+        });
+
+        it('should contain the first and last year of several years', function() {
+            var docs = [{ col_date: '2026-12-29' }, { col_date: '2027-01-05' }];
+            pdf.fileName(docs, { region: 'basel' }).should.equal('openerz-basel-2026-2027.pdf');
         });
     });
 
@@ -82,8 +88,8 @@ describe('PDF calendar (test.pdf)', function() {
         });
 
         it('should use all areas in the file name', function() {
-            pdf.fileName({ region: 'duebendorf', area: ['2', 'oekibus-dienstag'] })
-                .should.equal('openerz-duebendorf-2-oekibus-dienstag.pdf');
+            pdf.fileName([{ col_date: '2027-01-05' }], { region: 'duebendorf', area: ['2', 'oekibus-dienstag'] })
+                .should.equal('openerz-duebendorf-2-oekibus-dienstag-2027.pdf');
         });
 
         it('should render a PDF with two areas', async function() {

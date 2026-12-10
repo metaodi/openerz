@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"daeniken",4658,"Sammelstelle Werkhof",False,True,True,False,"Löchlistrasse 3, 4658 Däniken"
+"daeniken",4658,"Katholische Kirche",False,False,False,True,"Josefstrasse 1, 4658 Däniken"
+"daeniken",4658,"entsorgBar Däniken",True,True,True,True,"Aarefeldstrasse 26, 4658 Däniken. Mo-Fr 07.30-11.45 und 13.00-17.00 Uhr, Sa 08.30-11.45 Uhr"

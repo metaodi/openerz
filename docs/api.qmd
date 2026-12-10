@@ -74,6 +74,7 @@ Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewäh
 | `organic` | Grüngut / Bioabfall |
 | `paper` | Altpapier |
 | `cardboard` | Karton |
+| `plastic` | Kunststoff |
 | `metal` | Metall / Grobmetall |
 | `incombustibles` | Unbrennbares / Grubengut |
 | `bulky_goods` | Sperrgut |
