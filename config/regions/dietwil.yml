@@ -2,6 +2,10 @@ region: dietwil
 name: Dietwil
 canton: AG
 bfs: 4231
+# Feiertage im Bezirk Muri: ohne Berchtoldstag, Ostermontag, Pfingstmontag und Stephanstag
+# (SECO, Feiertage Schweiz, Stand 12.12.2024)
+holidays: [Neujahr, Karfreitag, Ostersonntag, Auffahrt, Pfingstsonntag, Fronleichnam, Nationalfeiertag,
+           Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten]
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done
