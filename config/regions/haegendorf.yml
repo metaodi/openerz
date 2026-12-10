@@ -1,0 +1,22 @@
+region: haegendorf
+name: Hägendorf
+canton: SO
+bfs: 2579
+zip: 4614
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/haegendorf.csv
+
+# Alle Termine kommen aus der Tabelle https://www.haegendorf.ch/abfalldaten (haegendorf.py).
+# Die Kehrichtabfuhr (donnerstags, an Feiertagen am Folgetag) steht mit allen Verschiebungen in der Tabelle.
+collections:
+  waste: ~
+  organic: ~
+  chipping_service: ~
+  paper: ~
+  cardboard: ~
+  incombustibles: ~
+  special: ~

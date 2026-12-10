@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"haegendorf",4614,"Werkhof Hägendorf",False,True,True,True,"Solothurnerstrasse 23 (Unterflursammelstelle: Altglas, Aluminium, Weissblech, PET, Kleider)"
+"haegendorf",4614,"Mehrzweckplatz beim Coop",False,True,True,True,"Mehrzweckplatz beim Coop (Altglas, Aluminium, Weissblech, PET, Kleider)"
+"haegendorf",4614,"Annahmestelle Werkhof an Samstagen",True,False,True,False,"Solothurnerstrasse 23, jeden letzten Samstag im Monat 10.00-12.00 Uhr (Altöl, Alteisen)"

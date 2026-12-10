@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `daeniken`, `dulliken`, `fulenbach`, `gunzgen`, `haegendorf`, `kappel-so`, `olten`, `rickenbach-so`, `schoenenwerd` and `starrkirch-wil` (district of Olten, SO) for 2027: collection tables of the municipality websites (Olten with the areas `Linke Aareseite` and `Rechte Aareseite`, Hägendorf, Starrkirch-Wil) and rules from the calendars, with collection stations
 - New waste type `plastic` (Kunststoff) for plastic collections, with PDF icon, labels and colour on the website
 - New regions `aesch-bl`, `muttenz`, `oberwil-bl` and `pfeffingen` (canton of Basel-Landschaft) for 2027: collection tables on the municipality website and rules for the weekly collections, with collection stations
 - New regions `buelach`, `dietlikon`, `hoeri`, `kloten`, `nuerensdorf` and `rorbas` (district of Bülach, ZH) for 2027: rules from the PDF calendars, with collection stations

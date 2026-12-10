@@ -1,0 +1,53 @@
+region: kappel-so
+name: Kappel (SO)
+canton: SO
+bfs: 2580
+zip: 4616
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kappel (Kanton Solothurn), Abfallkalender 2027 (Stand Dezember 2026) der Ressourcenkommission.
+# Quelle: https://www.kappel-so.ch/download/download/Abfallkalender_2027_V9.pdf
+# Kehricht und Sperrgut: jeden Mittwoch (Gloor Transport AG), 2027 fällt kein Feiertag auf einen Mittwoch.
+# Grüngut (Fabian Studer): Montag, 14-tägig von 12.04. bis 22.11. (inkl. 30.08.).
+# Januar (25.01.) und März (15.03.) nur auf Voranmeldung, im Februar und Dezember keine Abfuhr: nicht erfasst.
+# Papier und Karton: nur drei Sammlungen (Gloor Transport AG), getrennt gebündelt bereitstellen.
+# Zusätzlich wöchentlich samstags 9-12 Uhr bei der Sammelstelle Werkhof (siehe Stationen).
+# Weihnachtsbäume: Deponie beim Schulhausparkplatz bis Do 07.01.2027.
+# Schadstoffmobil: Sa 30.10.2027, 13.30-16.00 Uhr, Schulhausparkplatz.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  organic:
+    - schedule:
+        - 2027-01-07 # Weihnachtsbäume (ohne Baumschmuck), Schulhausparkplatz, bis spätestens
+      description: nur Weihnachtsbäume
+    - schedule:
+        - 2027-01-25
+        - 2027-03-15
+      description: "nur auf Voranmeldung 079 545 35 62 SMS oder E-Mail an: fabian-studer@bluewin.ch"
+    - schedule:
+        - every other Monday from 2027-04-12 until 2027-11-22
+
+  paper:
+    - schedule:
+        - 2027-02-26
+        - 2027-07-02
+        - 2027-11-19
+
+  cardboard:
+    - schedule:
+        - 2027-02-26
+        - 2027-07-02
+        - 2027-11-19
+
+  special:
+    - schedule:
+        - 2027-10-30
+      description: Schadstoffmobil, 13.30-16.00 Uhr, Schulhausparkplatz
+
+exclude:
+  - holidays

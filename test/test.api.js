@@ -194,8 +194,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(213);
-            response.result.result.length.should.equal(213);
+            response.result._metadata.total_count.should.equal(223);
+            response.result.result.length.should.equal(223);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -228,12 +228,14 @@ describe('make sure the server is running (test.api)', function() {
                 'bussnang',
                 'cham',
                 'dachsen',
+                'daeniken',
                 'dierikon',
                 'diessenhofen',
                 'dietlikon',
                 'dietwil',
                 'dozwil',
                 'duebendorf',
+                'dulliken',
                 'ebikon',
                 'eggersriet',
                 'egnach',
@@ -248,6 +250,7 @@ describe('make sure the server is running (test.api)', function() {
                 'feuerthalen',
                 'frauenfeld',
                 'freienbach',
+                'fulenbach',
                 'gachnang',
                 'gais',
                 'gaiserwald',
@@ -260,6 +263,8 @@ describe('make sure the server is running (test.api)', function() {
                 'greppen',
                 'grub-ar',
                 'guettingen',
+                'gunzgen',
+                'haegendorf',
                 'haeggenschwil',
                 'hauptwil-gottshaus',
                 'hefenhofen',
@@ -283,6 +288,7 @@ describe('make sure the server is running (test.api)', function() {
                 'huettwilen',
                 'hundwil',
                 'inwil',
+                'kappel-so',
                 'kemmental',
                 'kesswil',
                 'kilchberg',
@@ -318,6 +324,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberengstringen',
                 'oberrieden',
                 'oberwil-bl',
+                'olten',
                 'opfikon',
                 'pfaeffikon',
                 'pfeffingen',
@@ -326,6 +333,7 @@ describe('make sure the server is running (test.api)', function() {
                 'raperswilen',
                 'rehetobel',
                 'richterswil',
+                'rickenbach-so',
                 'rickenbach-zh',
                 'riehen',
                 'rifferswil',
@@ -345,6 +353,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schlieren',
                 'schoefflisdorf',
                 'schoenengrund',
+                'schoenenwerd',
                 'schoenholzerswilen',
                 'schwarzenberg',
                 'schwellbrunn',
@@ -355,6 +364,7 @@ describe('make sure the server is running (test.api)', function() {
                 'speicher',
                 'staefa',
                 'stallikon',
+                'starrkirch-wil',
                 'steckborn',
                 'stein-am-rhein',
                 'stein-ar',

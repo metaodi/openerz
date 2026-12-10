@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"dulliken",4657,"Sammelstelle Parkplatz Bahnhofstrasse (vor Denner)",False,True,True,False,"Parkplatz Bahnhofstrasse (vor Denner)"
+"dulliken",4657,"Sammelstelle Grundstrasse",False,True,True,False,"Grundstrasse"
+"dulliken",4657,"Sammelstelle Lehmgrube",False,True,True,False,"Lehmgrubenstrasse"
+"dulliken",4657,"Sammelstelle Kreuzweg (Kindergarten)",False,True,False,False,"Kreuzweg (Kindergarten)"
+"dulliken",4657,"Sammelstelle Wilerweg",False,True,False,False,"Wilerweg"
+"dulliken",4657,"Textilsammelcontainer Eigenheimweg",False,False,False,True,"Eigenheimweg"
