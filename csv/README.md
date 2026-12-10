@@ -18,6 +18,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `adliswil`
     - `aesch-bl`
     - `affeltrangen`
+    - `alpnach`
     - `altnau`
     - `amlikon-bissegg`
     - `amriswil`
@@ -61,6 +62,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `elsau`
     - `embrach`
     - `emmen`
+    - `engelberg`
     - `erlen`
     - `erlenbach`
     - `ermatingen`
@@ -75,6 +77,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gaiserwald`
     - `galgenen`
     - `gisikon`
+    - `giswil`
     - `glattfelden`
     - `goldach`
     - `gossau-zh`
@@ -109,6 +112,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `inwil`
     - `kappel-so`
     - `kemmental`
+    - `kerns`
     - `kesswil`
     - `kilchberg`
     - `kloten`
@@ -120,6 +124,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lengwil`
     - `lommis`
     - `lufingen`
+    - `lungern`
     - `lutzenberg`
     - `luzern`
     - `maennedorf`
@@ -165,8 +170,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rorschacherberg`
     - `rothenburg`
     - `rueschlikon`
+    - `sachseln`
     - `salenstein`
     - `salmsach`
+    - `sarnen`
     - `schaffhausen`
     - `schlatt-tg`
     - `schlieren`
@@ -271,6 +278,7 @@ The collection stations must be available as CSV with the following structure:
     - `adligenswil`
     - `adliswil`
     - `aesch-bl`
+    - `alpnach`
     - `andwil`
     - `appenzell`
     - `baar`
@@ -298,6 +306,7 @@ The collection stations must be available as CSV with the following structure:
     - `elsau`
     - `embrach`
     - `emmen`
+    - `engelberg`
     - `erlenbach`
     - `feuerthalen`
     - `freienbach`
@@ -306,6 +315,7 @@ The collection stations must be available as CSV with the following structure:
     - `gaiserwald`
     - `galgenen`
     - `gisikon`
+    - `giswil`
     - `glattfelden`
     - `goldach`
     - `gossau-zh`
@@ -328,11 +338,13 @@ The collection stations must be available as CSV with the following structure:
     - `hundwil`
     - `inwil`
     - `kappel-so`
+    - `kerns`
     - `kilchberg`
     - `kloten`
     - `kriens`
     - `langnau`
     - `lufingen`
+    - `lungern`
     - `lutzenberg`
     - `luzern`
     - `maennedorf`
@@ -367,6 +379,8 @@ The collection stations must be available as CSV with the following structure:
     - `rorschacherberg`
     - `rothenburg`
     - `rueschlikon`
+    - `sachseln`
+    - `sarnen`
     - `schaffhausen`
     - `schlieren`
     - `schoefflisdorf`
@@ -957,3 +971,9 @@ As for REAL, the calendar is cached per tour (`cache: calendar`) and the mapping
 
 The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `zeba_stationen.py` (run manually).
 The list is incomplete: ZEBA shows all Quartiersammelstellen only in the map of [geodatenonline](https://go.geodatenonline.ch/zeba/).
+
+### Obwalden
+
+The household waste of the 7 municipalities of the canton of Obwalden (`alpnach`, `engelberg`, `giswil`, `kerns`, `lungern`, `sachseln` and `sarnen`) is collected by the [EZV Obwalden](https://www.ezvow.ch), which publishes one [PDF calendar per municipality](https://www.ezvow.ch/kehrichtabfuhrtage.html).
+The data is transferred manually into rules in the config files in `config/regions/`, including the replacement dates of the calendars.
+No dates for other kinds of waste were found, they are brought to the collection points. The stations are taken from the pages of the collection points on ezvow.ch.
