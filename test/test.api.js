@@ -219,6 +219,7 @@ describe('make sure the server is running (test.api)', function() {
                 'birmensdorf',
                 'birwinken',
                 'bischofszell',
+                'bonstetten',
                 'bottighofen',
                 'buch-am-irchel',
                 'buch-sh',

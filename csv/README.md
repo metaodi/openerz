@@ -36,6 +36,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `birmensdorf`
     - `birwinken`
     - `bischofszell`
+    - `bonstetten`
     - `bottighofen`
     - `buch-am-irchel`
     - `buch-sh`
@@ -279,6 +280,7 @@ The collection stations must be available as CSV with the following structure:
     - `bern`
     - `bettingen`
     - `birmensdorf`
+    - `bonstetten`
     - `buch-am-irchel`
     - `buchrain`
     - `buehler`
@@ -833,6 +835,12 @@ The waste management of the district of Affoltern is organised by the [Dienstlei
 Wettswil am Albis publishes a yearly [Abfall-Kalender as PDF](https://www.wettswil.ch/public/upload/assets/10070/Abfallkalender%202027.pdf) (same layout as the calendars of the [DILECA](https://www.dileca.ch/abfall.php)).
 The data is transferred manually into rules in the config file [`wettswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wettswil.yml).
 
+### Bonstetten
+
+Bonstetten lists organic waste, paper, cardboard, Christmas trees and special waste in a [table on the municipality website](https://www.bonstetten.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The script to generate the CSV is `bonstetten.py`. The waste collection is generated from a rule in the config file [`bonstetten.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bonstetten.yml), based on the [Abfall-Kalender 2027](https://www.bonstetten.ch/_doc/7411492).
+Collection stations are taken from the [list on the municipality website](https://www.bonstetten.ch/abfallorte).
+
 ### Rifferswil
 
 Rifferswil publishes a yearly [Entsorgungskalender as PDF](https://www.rifferswil.ch/_docn/7377244/Entsorgungskalender_2027_WEB.pdf) (scanned, the dates are only shown as symbols in a year grid).
@@ -912,7 +920,7 @@ Collections on public holidays are moved according to the [Vor- und Nachholregel
 (e.g. Karfreitag → Saturday, Ostermontag → Tuesday). Municipalities with the same name as in other cantons get a suffix (`berg-tg`, `buerglen-tg`, `roggwil-tg`, `schlatt-tg`, `buch-sh`).
 The Entsorgungspläne contain no structured list of collection points, so there are no stations for these regions yet.
 
-### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
+### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

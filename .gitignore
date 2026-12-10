@@ -169,3 +169,4 @@ docs/**/*.quarto_ipynb
 !csv/wolfhalden/wolfhalden_stationen.csv
 !csv/kappel-so/kappel-so_stationen.csv
 !csv/gunzgen/gunzgen_stationen.csv
+!csv/bonstetten/bonstetten_stationen.csv
