@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `alpnach`, `engelberg`, `giswil`, `kerns`, `lungern`, `sachseln` and `sarnen` (canton of Obwalden) for 2026: waste collection as rules from the PDF calendars of the EZV Obwalden (until January 2027), with collection stations
 - New region `bonstetten` (Bonstetten, district of Affoltern, ZH) for 2027: collection table on the municipality website and a rule for the weekly waste collection, with collection stations
 - The file name of the PDF calendar contains the year, e.g. `openerz-thalwil-a-2027.pdf`
 - New region `bern` (Stadt Bern, BE) for 2027 based on the ICS per address of bernentsorgung.glue.ch: the area is the street (13 zones, split by house numbers where needed), small combustible bulky goods for addresses with a collection point for household waste, with 44 collection stations

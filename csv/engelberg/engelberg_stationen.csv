@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"engelberg",6390,"Sammelstelle Wyden",True,True,True,True,"Wyden, Engelberg"
+"engelberg",6390,"Sammelstelle Klosterparkplatz",False,True,False,True,"Klosterparkplatz, Engelberg"
+"engelberg",6390,"Sammelstelle Heimat",False,True,False,True,"Heimat, Engelberg"
