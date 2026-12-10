@@ -194,8 +194,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(224);
-            response.result.result.length.should.equal(224);
+            response.result._metadata.total_count.should.equal(236);
+            response.result.result.length.should.equal(236);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -211,6 +211,7 @@ describe('make sure the server is running (test.api)', function() {
                 'basadingen-schlattingen',
                 'basel',
                 'bassersdorf',
+                'beckenried',
                 'berg-sg',
                 'berg-tg',
                 'berlingen',
@@ -227,10 +228,12 @@ describe('make sure the server is running (test.api)', function() {
                 'buehler',
                 'buelach',
                 'buerglen-tg',
+                'buochs',
                 'bussnang',
                 'cham',
                 'dachsen',
                 'daeniken',
+                'dallenwil',
                 'dierikon',
                 'diessenhofen',
                 'dietlikon',
@@ -244,6 +247,9 @@ describe('make sure the server is running (test.api)', function() {
                 'elsau',
                 'embrach',
                 'emmen',
+                'emmetten',
+                'ennetbuergen',
+                'ennetmoos',
                 'erlen',
                 'erlenbach',
                 'ermatingen',
@@ -274,6 +280,7 @@ describe('make sure the server is running (test.api)', function() {
                 'hemishofen',
                 'henggart',
                 'herdern',
+                'hergiswil',
                 'herisau',
                 'herrliberg',
                 'hinwil',
@@ -322,6 +329,7 @@ describe('make sure the server is running (test.api)', function() {
                 'neunforn',
                 'nuerensdorf',
                 'oberaegeri',
+                'oberdorf-nw',
                 'oberembrach',
                 'oberengstringen',
                 'oberrieden',
@@ -366,6 +374,8 @@ describe('make sure the server is running (test.api)', function() {
                 'speicher',
                 'staefa',
                 'stallikon',
+                'stans',
+                'stansstad',
                 'starrkirch-wil',
                 'steckborn',
                 'stein-am-rhein',
@@ -415,6 +425,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wil-zh',
                 'winterthur',
                 'wittenbach',
+                'wolfenschiessen',
                 'wolfhalden',
                 'wollerau',
                 'zell',

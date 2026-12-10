@@ -173,3 +173,11 @@ docs/**/*.quarto_ipynb
 !csv/ennetbuergen/ennetbuergen_stationen.csv
 !csv/hergiswil/hergiswil_stationen.csv
 !csv/ennetmoos/ennetmoos_stationen.csv
+!csv/stans/stans_stationen.csv
+!csv/stansstad/stansstad_stationen.csv
+!csv/oberdorf-nw/oberdorf-nw_stationen.csv
+!csv/beckenried/beckenried_stationen.csv
+!csv/buochs/buochs_stationen.csv
+!csv/emmetten/emmetten_stationen.csv
+!csv/dallenwil/dallenwil_stationen.csv
+!csv/wolfenschiessen/wolfenschiessen_stationen.csv

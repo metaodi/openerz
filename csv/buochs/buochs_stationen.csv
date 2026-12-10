@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"buochs",6374,"Sammelstelle Bürgerheimstrasse",True,True,True,True,"Bürgerheimstrasse 6, Buochs; Mo-Fr 08.00 - 18.30 Uhr, Sa 08.00 - 17.00 Uhr"
+"buochs",6374,"Sammelstelle Seefeld",False,True,True,False,"Glas und Blechdosen; Seefeld, Buochs; immer geöffnet"
+"buochs",6374,"Zimmermann Umweltlogistik AG",True,True,True,True,"Stanserstrasse 99, Buochs; Mo-Fr 07.00 - 12.00 und 13.00 - 17.30 Uhr, Sa 08.00 - 16.00 Uhr (nur Privatannahme)"
+"buochs",6374,"Coop Supermarkt",False,False,False,True,"Textilien und Schuhe; Nähseydi 6, Buochs; Laden-Öffnungszeiten"
+"buochs",6374,"Spar Supermarkt",False,False,False,True,"Textilien und Schuhe; Beckenriederstrasse 5, Buochs; Laden-Öffnungszeiten"
