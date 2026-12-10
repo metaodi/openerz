@@ -953,7 +953,8 @@ The [KehrichtVerwertungsVerband Nidwalden](https://www.suibr.ch/) (suibr.ch) pub
 The data is transferred manually into one rule config per municipality (e.g. [`stans.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/stans.yml)):
 Beckenried, Buochs, Dallenwil, Emmetten, Ennetbürgen, Ennetmoos, Hergiswil, Oberdorf (`oberdorf-nw`), Stans, Stansstad and Wolfenschiessen.
 Collection stations are taken from the [list of the association](https://www.suibr.ch/abfall/sammelstellen/), the temporary stations of Hergiswil from the [municipality website](https://www.hergiswil.ch/abfallorte).
-The online calendar of the association is not used, because the robots.txt of the provider excludes AI agents.
+The [online calendar](https://www.suibr.ch/online-services/sammelkalender/) of the association is not a data source of these configs. It was only used for a spot check of the 2027 dates (one street per municipality, plus Büren and Kehrsiten).
+It knows special areas per street (e.g. `Stans-wie-Ennetbürgen`, `Hergiswil-Berg`, `Oberdorf-Älplersmatt`) that are not part of the PDFs and therefore not covered yet.
 
 ### REAL (Recycling Entsorgung Abwasser Luzern)
 
