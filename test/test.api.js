@@ -194,13 +194,14 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(236);
-            response.result.result.length.should.equal(236);
+            response.result._metadata.total_count.should.equal(243);
+            response.result.result.length.should.equal(243);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
                 'aesch-bl',
                 'affeltrangen',
+                'alpnach',
                 'altnau',
                 'amlikon-bissegg',
                 'amriswil',
@@ -248,6 +249,7 @@ describe('make sure the server is running (test.api)', function() {
                 'embrach',
                 'emmen',
                 'emmetten',
+                'engelberg',
                 'ennetbuergen',
                 'ennetmoos',
                 'erlen',
@@ -264,6 +266,7 @@ describe('make sure the server is running (test.api)', function() {
                 'gaiserwald',
                 'galgenen',
                 'gisikon',
+                'giswil',
                 'glattfelden',
                 'goldach',
                 'gossau-zh',
@@ -299,6 +302,7 @@ describe('make sure the server is running (test.api)', function() {
                 'inwil',
                 'kappel-so',
                 'kemmental',
+                'kerns',
                 'kesswil',
                 'kilchberg',
                 'kloten',
@@ -310,6 +314,7 @@ describe('make sure the server is running (test.api)', function() {
                 'lengwil',
                 'lommis',
                 'lufingen',
+                'lungern',
                 'lutzenberg',
                 'luzern',
                 'maennedorf',
@@ -356,8 +361,10 @@ describe('make sure the server is running (test.api)', function() {
                 'rorschacherberg',
                 'rothenburg',
                 'rueschlikon',
+                'sachseln',
                 'salenstein',
                 'salmsach',
+                'sarnen',
                 'schaffhausen',
                 'schlatt-tg',
                 'schlieren',

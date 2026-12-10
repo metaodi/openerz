@@ -16,6 +16,8 @@ Ausserdem ist der Kanton Basel-Stadt jetzt komplett: Zu Basel kommen **Riehen** 
 
 Ebenfalls neu ist der Kanton Schaffhausen: Die Stadt **Schaffhausen** (mit Hemmental) ist mit allen Abfuhren (inklusive der wöchentlichen Kartonsammlung in der Altstadt) und den Sammelstellen dabei.
 
+Neu ist auch der Kanton Obwalden komplett dabei: **Alpnach**, **Engelberg**, **Giswil**, **Kerns**, **Lungern**, **Sachseln** und **Sarnen**, vorerst mit der Kehrichtabfuhr und den Sammelstellen. Die Termine stammen aus den Kalendern 2026 des [Entsorgungszweckverbands Obwalden](https://www.ezvow.ch/) und reichen bis Ende Januar 2027.
+
 Erstmals dabei ist auch der Kanton Solothurn, und zwar mit dem Bezirk Olten: **Olten** (mit den Gebieten *Linke Aareseite* und *Rechte Aareseite*), **Däniken**, **Dulliken**, **Fulenbach**, **Gunzgen**, **Hägendorf**, **Kappel**, **Rickenbach**, **Schönenwerd** und **Starrkirch-Wil**, jeweils mit den Sammelstellen. Bei Fulenbach ist vorerst nur die Kehrichtabfuhr (jeden Dienstag) enthalten.
 
 Und erstmals ist die Zentralschweiz dabei: Alle Gemeinden des Entsorgungsverbands [REAL](https://real-luzern.ch/) sind verfügbar – **Luzern**, **Adligenswil**, **Buchrain**, **Dierikon**, **Dietwil**, **Ebikon**, **Emmen**, **Gisikon**, **Greppen**, **Horw**, **Inwil**, **Kriens**, **Malters**, **Meggen**, **Meierskappel**, **Root** (mit Honau), **Rothenburg**, **Schwarzenberg**, **Udligenswil**, **Vitznau** und **Weggis**, jeweils mit den Ökihöfen und Wertstoffsammelstellen. Ebenfalls im Kanton Luzern neu ist **Sursee**.
@@ -34,6 +36,13 @@ Neu sind auch **Appenzell Ausserrhoden**, **Appenzell Innerrhoden** und Gemeinde
 
 | Gemeinde | Abfallarten | Daten bis |
 |----------|-------------|-----------|
+| Alpnach | Kehricht | 31.01.2027 |
+| Engelberg | Kehricht | 31.01.2027 |
+| Giswil | Kehricht | 31.01.2027 |
+| Kerns | Kehricht | 31.01.2027 |
+| Lungern | Kehricht | 31.01.2027 |
+| Sachseln | Kehricht | 31.01.2027 |
+| Sarnen | Kehricht | 31.01.2027 |
 | Stäfa | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall | 31.12.2026 |
 | Erlenbach | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Herrliberg | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall, Mobile Sammelstelle | 31.12.2027 |

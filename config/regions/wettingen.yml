@@ -2,6 +2,10 @@ region: wettingen
 name: Wettingen
 canton: AG
 bfs: 4045
+# Feiertage im Bezirk Baden (ohne Bergdietikon): ohne Berchtoldstag, Mariä Himmelfahrt, Allerheiligen und
+# Mariä Empfängnis (SECO, Feiertage Schweiz, Stand 12.12.2024)
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
 area_label: Dienstag und Donnerstag (nur Kehricht und Sperrgut)
 zip: 5430
 start_date: 2027-01-01

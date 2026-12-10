@@ -169,6 +169,13 @@ docs/**/*.quarto_ipynb
 !csv/wolfhalden/wolfhalden_stationen.csv
 !csv/kappel-so/kappel-so_stationen.csv
 !csv/gunzgen/gunzgen_stationen.csv
+!csv/alpnach/alpnach_stationen.csv
+!csv/engelberg/engelberg_stationen.csv
+!csv/giswil/giswil_stationen.csv
+!csv/kerns/kerns_stationen.csv
+!csv/lungern/lungern_stationen.csv
+!csv/sachseln/sachseln_stationen.csv
+!csv/sarnen/sarnen_stationen.csv
 !csv/bonstetten/bonstetten_stationen.csv
 !csv/ennetbuergen/ennetbuergen_stationen.csv
 !csv/hergiswil/hergiswil_stationen.csv
