@@ -17,6 +17,7 @@ csv/**/*.ics
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv
 !csv/buchrain/buchrain_stationen.csv
 !csv/dachsen/dachsen_stationen.csv
+!csv/daeniken/daeniken_stationen.csv
 !csv/dierikon/dierikon_stationen.csv
 !csv/dietlikon/dietlikon_stationen.csv
 !csv/dietwil/dietwil_stationen.csv

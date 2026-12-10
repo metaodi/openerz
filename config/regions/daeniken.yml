@@ -1,0 +1,59 @@
+region: daeniken
+name: Däniken
+canton: SO
+bfs: 2572
+zip: 4658
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Däniken (Kanton Solothurn), Recyclingkalender 2027
+# Quelle: https://www.daeniken.ch/_doc/7402090 (PDF), Besondere Sammeltermine: https://www.daeniken.ch/abfallsammlung
+# Kehricht (und Sperrgut): Freitag. Neujahr (Fr 1.1.) ohne Abfuhr, Karfreitag (Fr 26.3.) Abfuhr am Donnerstag 25.3.
+# Grünabfuhr: Dienstag, von Mitte März bis Ende November wöchentlich, sonst alle 14 Tage (Daten im PDF).
+# Papier/Karton: 6 Mittwoch-Sammlungen (Daten im PDF und in der Tabelle der Gemeinde).
+# Häckseldienst: nur mit Anmeldung (www.daeniken.ch/online-schalter / 062 288 77 33).
+# Sondermüllsammlung im Werkhof: alle zwei Jahre (PDF nennt als nächste Sammlung «April 2029», der Kalender 2027 aber den 3.4.2027).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - 2027-03-02
+        - weekly every Tuesday from 2027-03-16 until 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+
+  paper:
+    - schedule:
+        - 2027-02-17
+        - 2027-04-21
+        - 2027-06-16
+        - 2027-08-18
+        - 2027-10-20
+        - 2027-12-08
+
+  chipping_service:
+    - schedule:
+        - 2027-03-19
+        - 2027-06-11
+        - 2027-11-05
+      description: nur mit Anmeldung
+
+  special:
+    - schedule:
+        - 2027-04-03
+      station: "Sammelstelle Werkhof, Löchlistrasse 3, 4658 Däniken"
+
+# Feiertage 2027 (Kanton Solothurn)
+exclude:
+  - holidays
