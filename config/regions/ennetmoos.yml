@@ -1,0 +1,72 @@
+region: ennetmoos
+name: Ennetmoos
+canton: NW
+bfs: 1506
+zip: 6372
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.suibr.ch/wp-content/uploads/suibr-sammeldaten-2027-ennetmoos.pdf
+# (Sammeldaten 2027, KehrichtVerwertungsVerband Nidwalden).
+# Kehricht: jeden Mittwoch, bei einem Feiertag am nächsten Tag.
+# Grüngut: montags gemäss Datenblatt (Verschiebungen darin markiert).
+# Keine separate Papiersammlung, kein Häckseldienst.
+collections:
+  waste:
+    - description: Kehricht und Sperrgut (mit Gebührenmarken)
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-14
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-03
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-22
+        - 2027-11-29
+        - 2027-12-06
+
+  metal:
+    - station: Sammelstelle Eimatt 6 (beim Feuerwehrlokal), 6372 Ennetmoos
+      description: Metallsammlung von 9 bis 12 Uhr
+      schedule:
+        - 2027-04-24
+        - 2027-10-23
