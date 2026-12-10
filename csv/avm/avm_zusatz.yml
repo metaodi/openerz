@@ -1,0 +1,87 @@
+# Daten aus den Plänen des AVM, die im Online-Kalender (https://abfall.avm-gr.ch/) fehlen,
+# verwendet von csv/avm/avm.py. Jährlich nachführen (https://www.avm-gr.ch/).
+#
+# cardboard: Kartonabfuhrplan 2027. Im Online-Kalender fehlt 2027 der Karton für diese Ortschaften.
+#   Wird nur übernommen, wenn der Online-Kalender für Ortschaft und Jahr keinen Kartontermin enthält.
+#   https://www.avm-gr.ch/wp-content/uploads/2026/11/Kartonabfuhrplan-2027.pdf
+# special: Sonderabfallsammlung 2027 (Ort der Sammlung -> Ortschaften des Online-Kalenders derselben Gemeinde)
+#   https://www.avm-gr.ch/wp-content/uploads/2026/11/Sonderabfallsammlung-2027.pdf
+cardboard:
+  "Alvaneu-Bad":
+    [2027-02-03, 2027-04-01, 2027-06-10, 2027-08-05, 2027-10-14, 2027-12-09]
+  "Alvaneu-Dorf":
+    [2027-01-07, 2027-01-21, 2027-02-03, 2027-02-18, 2027-03-04, 2027-03-18, 2027-04-01, 2027-04-15, 2027-04-29, 2027-05-13, 2027-05-27, 2027-06-10, 2027-06-24, 2027-07-08, 2027-07-22, 2027-08-05, 2027-08-19, 2027-09-02, 2027-09-16, 2027-09-30, 2027-10-14, 2027-10-28, 2027-11-11, 2027-11-25, 2027-12-09, 2027-12-23]
+  "Alvaschein":
+    [2027-01-21, 2027-02-18, 2027-03-18, 2027-04-15, 2027-05-27, 2027-06-24, 2027-07-22, 2027-08-19, 2027-09-30, 2027-10-28, 2027-11-25, 2027-12-23]
+  "Brienz":
+    [2027-01-07, 2027-01-21, 2027-02-03, 2027-02-18, 2027-03-04, 2027-03-18, 2027-04-01, 2027-04-15, 2027-04-29, 2027-05-13, 2027-05-27, 2027-06-10, 2027-06-24, 2027-07-08, 2027-07-22, 2027-08-05, 2027-08-19, 2027-09-02, 2027-09-16, 2027-09-30, 2027-10-14, 2027-10-28, 2027-11-11, 2027-11-25, 2027-12-09, 2027-12-23]
+  "Domat/Ems":
+    [2027-01-21, 2027-04-22, 2027-07-22, 2027-10-21]
+  "Felsberg":
+    [2027-01-07, 2027-01-14, 2027-01-21, 2027-01-28, 2027-02-04, 2027-02-11, 2027-02-18, 2027-02-25, 2027-03-04, 2027-03-11, 2027-03-18, 2027-03-25, 2027-04-01, 2027-04-08, 2027-04-15, 2027-04-22, 2027-04-29, 2027-05-13, 2027-05-20, 2027-05-27, 2027-06-03, 2027-06-10, 2027-06-17, 2027-06-24, 2027-07-01, 2027-07-08, 2027-07-15, 2027-07-22, 2027-07-29, 2027-08-05, 2027-08-12, 2027-08-19, 2027-08-26, 2027-09-02, 2027-09-09, 2027-09-16, 2027-09-23, 2027-09-30, 2027-10-07, 2027-10-14, 2027-10-21, 2027-10-28, 2027-11-04, 2027-11-11, 2027-11-18, 2027-11-25, 2027-12-02, 2027-12-09, 2027-12-16, 2027-12-23, 2027-12-30]
+  "Mon":
+    [2027-01-21, 2027-02-18, 2027-03-18, 2027-04-29, 2027-05-27, 2027-06-24, 2027-07-22, 2027-08-19, 2027-09-30, 2027-10-28, 2027-11-25, 2027-12-23]
+  "Schmitten":
+    [2027-01-07, 2027-01-21, 2027-02-03, 2027-02-18, 2027-03-04, 2027-03-18, 2027-04-01, 2027-04-15, 2027-04-29, 2027-05-13, 2027-05-27, 2027-06-10, 2027-06-24, 2027-07-08, 2027-07-22, 2027-08-05, 2027-08-19, 2027-09-02, 2027-09-16, 2027-09-30, 2027-10-14, 2027-10-28, 2027-11-11, 2027-11-25, 2027-12-09, 2027-12-23]
+  "Stierva":
+    [2027-01-21, 2027-02-18, 2027-03-18, 2027-04-29, 2027-05-27, 2027-06-24, 2027-07-22, 2027-08-19, 2027-09-30, 2027-10-28, 2027-11-25, 2027-12-23]
+  "Surava":
+    [2027-01-07, 2027-01-21, 2027-02-03, 2027-02-18, 2027-03-04, 2027-03-18, 2027-04-01, 2027-04-15, 2027-04-29, 2027-05-13, 2027-05-27, 2027-06-10, 2027-06-24, 2027-07-08, 2027-07-22, 2027-08-05, 2027-08-19, 2027-09-02, 2027-09-16, 2027-09-30, 2027-10-14, 2027-10-28, 2027-11-11, 2027-11-25, 2027-12-09, 2027-12-23]
+  "Tiefencastel":
+    [2027-01-07, 2027-01-21, 2027-02-03, 2027-02-18, 2027-03-04, 2027-03-18, 2027-04-01, 2027-04-15, 2027-04-29, 2027-05-13, 2027-05-27, 2027-06-10, 2027-06-24, 2027-07-08, 2027-07-22, 2027-08-05, 2027-08-19, 2027-09-02, 2027-09-16, 2027-09-30, 2027-10-14, 2027-10-28, 2027-11-11, 2027-11-25, 2027-12-09, 2027-12-23]
+  "Vazerol":
+    [2027-01-07, 2027-01-21, 2027-02-03, 2027-02-18, 2027-03-04, 2027-03-18, 2027-04-01, 2027-04-15, 2027-04-29, 2027-05-13, 2027-05-27, 2027-06-10, 2027-06-24, 2027-07-08, 2027-07-22, 2027-08-05, 2027-08-19, 2027-09-02, 2027-09-16, 2027-09-30, 2027-10-14, 2027-10-28, 2027-11-11, 2027-11-25, 2027-12-09, 2027-12-23]
+special:
+  - {date: 2027-09-06, communities: ["Trin"], description: "Trin Mulin, EW Mulin: 09:00-09:30"}
+  - {date: 2027-09-06, communities: ["Trin"], description: "Trin Digg, Dorfplatz: 09:45-10:00"}
+  - {date: 2027-09-06, communities: ["Trin"], description: "Trin, Posthaltestelle Gemeindehaus: 10:15-11:00"}
+  - {date: 2027-09-06, communities: ["Tamins"], description: "Tamins, Werkhof: 11:15-12:00"}
+  - {date: 2027-09-06, communities: ["Domat/Ems"], description: "Domat/Ems, Recyclingplatz Plong Muling: 13:30-15:30"}
+  - {date: 2027-09-06, communities: ["Felsberg"], description: "Felsberg, Turnhalle: 15:45-16:45"}
+  - {date: 2027-09-07, communities: ["Bivio"], description: "Bivio, Neues Gemeindehaus / Werkhof: 09:15-09:45"}
+  - {date: 2027-09-07, communities: ["Sur"], description: "Sur, Tga Communabla: 10:00-10:15"}
+  - {date: 2027-09-07, communities: ["Tinizong-Rona"], description: "Rona, Kehrichtsammelstelle: 10:30-10:45"}
+  - {date: 2027-09-07, communities: ["Tinizong-Rona"], description: "Tinizong, Parkplatz gegenüber der Natura: 11:00-11:30"}
+  - {date: 2027-09-07, communities: ["Cunter"], description: "Cunter, Altes Feuerwehrlokal: 11:45-12:00"}
+  - {date: 2027-09-07, communities: ["Savognin"], description: "Savognin, Deponie Davos Fallung: 13:30-14:30"}
+  - {date: 2027-09-08, communities: ["Mutten"], description: "Mutten, Gemeindehaus: 09:00-09:15"}
+  - {date: 2027-09-08, communities: ["Tiefencastel"], description: "Tiefencastel, Werkhof Scaläratobel: 09:45-10:15"}
+  - {date: 2027-09-08, communities: ["Stierva"], description: "Stierva, Kehrichtsammelstelle: 10:30-11:00"}
+  - {date: 2027-09-08, communities: ["Riom-Parsonz"], description: "Riom, Parkplatz Mehrzweckhalle: 11:30-11:45"}
+  - {date: 2027-09-08, communities: ["Brienz", "Vazerol"], description: "Brienz/Brinzauls, Sammelstelle Vazerol: 13:30-13:45"}
+  - {date: 2027-09-08, communities: ["Lantsch/Lenz"], description: "Lantsch/Lenz, Werkhof: 14:00-14:30"}
+  - {date: 2027-09-09, communities: ["Schmitten"], description: "Schmitten, Gemeindemagazin: 09:15-09:45"}
+  - {date: 2027-09-09, communities: ["Alvaneu-Dorf", "Alvaneu-Bad"], description: "Alvaneu, Kehrichtsammelstelle: 10:00-10:45"}
+  - {date: 2027-09-09, communities: ["Bergün"], description: "Bergün, Kurhausgarten: 11:15-12:00"}
+  - {date: 2027-09-09, communities: ["Filisur"], description: "Filisur, Gemeindehaus: 13:30-14:00"}
+  - {date: 2027-09-09, communities: ["Surava"], description: "Surava, Kehrichtsammelstelle: 14:15-14:45"}
+  - {date: 2027-09-10, communities: ["Tschappina", "Obertschappina"], description: "Tschappina, Kehrichthütte Obertschappina: 09:00-09:15"}
+  - {date: 2027-09-10, communities: ["Urmein", "Oberurmein"], description: "Urmein, Gemeindehaus: 09:30-09:45"}
+  - {date: 2027-09-10, communities: ["Masein"], description: "Masein, Roter Platz: 10:00-10:15"}
+  - {date: 2027-09-10, communities: ["Tartar"], description: "Tartar, Parkplatz: 10:30-10:45"}
+  - {date: 2027-09-10, communities: ["Sarn"], description: "Sarn, Schulhaus Sarn: 11:00-11:15"}
+  - {date: 2027-09-10, communities: ["Präz"], description: "Präz, Kehrichtsammelstelle: 11:30-11:45"}
+  - {date: 2027-09-10, communities: ["Bonaduz", "Rhäzüns"], description: "Bonaduz/Rhäzüns, Werkhof Ratiras: 13:30-14:30"}
+  - {date: 2027-09-13, communities: ["Donat"], description: "Donat, Neuer Parkplatz: 09:30-09:45"}
+  - {date: 2027-09-13, communities: ["Donat"], description: "Pazen, Container: 10:00-10:15"}
+  - {date: 2027-09-13, communities: ["Casti-Wergenstein"], description: "Casti, Dorfplatz: 10:30-10:45"}
+  - {date: 2027-09-13, communities: ["Zillis"], description: "Zillis-Reischen, Postparkplatz: 11:15-11:45"}
+  - {date: 2027-09-13, communities: ["Rongellen"], description: "Rongellen, Kehrichtsammelstelle: 13:15-13:30"}
+  - {date: 2027-09-13, communities: ["Thusis"], description: "Thusis, Schulhaus Dorf: 13:45-14:45"}
+  - {date: 2027-09-14, communities: ["Hinterrhein"], description: "Hinterrhein, Parkplatz Wäschemli: 09:15-09:30"}
+  - {date: 2027-09-14, communities: ["Nufenen"], description: "Nufenen, Dorfplatz: 09:45-10:00"}
+  - {date: 2027-09-14, communities: ["Splügen"], description: "Splügen, Parkplatz Flütsch: 10:15-11:00"}
+  - {date: 2027-09-14, communities: ["Sufers"], description: "Sufers, Gemeindehaus: 11:15-11:30"}
+  - {date: 2027-09-14, communities: ["Avers"], description: "Avers-Cresta, Gemeindegarage: 13:30-14:00"}
+  - {date: 2027-09-14, communities: ["Ferrera"], description: "Innerferrera, Werkhof: 14:15-14:30"}
+  - {date: 2027-09-14, communities: ["Andeer"], description: "Andeer, Gemeindeplatz: 15:00-16:00"}
+  - {date: 2027-09-15, communities: ["Cazis"], description: "Cazis, Werkhof: 09:00-10:00"}
+  - {date: 2027-09-15, communities: ["Sils"], description: "Sils i. D., Werkhof: 10:15-10:45"}
+  - {date: 2027-09-15, communities: ["Scharans"], description: "Scharans, Gemeindeschopf: 11:00-11:30"}
+  - {date: 2027-09-15, communities: ["Fürstenau"], description: "Fürstenaubruck, Gemeindeschopf: 11:45-12:00"}
+  - {date: 2027-09-15, communities: ["Pratval"], description: "Pratval, Gemeindehaus: 13:30-14:00"}
+  - {date: 2027-09-15, communities: ["Rodels"], description: "Rodels, Feuerwehrhäuschen: 14:15-14:30"}
+  - {date: 2027-09-15, communities: ["Paspels"], description: "Paspels, Zivilschutzanlage: 14:45-15:00"}
+  - {date: 2027-09-16, communities: ["Feldis"], description: "Feldis, Schulhaus: 09:15-09:30"}
+  - {date: 2027-09-16, communities: ["Tomils"], description: "Tomils, Werkhof: 10:30-11:00"}
+  - {date: 2027-09-16, communities: ["Rothenbrunnen"], description: "Rothenbrunnen, Abfallsammelstelle Pro Graund 1: 11:15-11:45"}

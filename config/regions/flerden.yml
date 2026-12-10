@@ -1,0 +1,17 @@
+region: flerden
+name: "Flerden"
+canton: GR
+bfs: 3662
+zip: 7426
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/flerden.csv
+
+# Termine aus csv/avm/avm.py
+collections:
+  cardboard: ~
+  paper: ~
+  special: ~
+  waste: ~
