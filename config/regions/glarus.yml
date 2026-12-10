@@ -1,0 +1,101 @@
+region: glarus
+name: Glarus
+canton: GL
+bfs: 1632
+area_label: Ortsteil (Glarus, Netstal, Ennenda, Riedern)
+places: [Netstal, Ennenda, Riedern]
+zip: 8750
+start_date: 2026-01-01
+end_date: 2026-12-31
+status: done
+
+# Regeln gemäss Recycling-Kalender 2026 und Merkblatt Grüngutvignetten (Gemeinde Glarus, GOViS):
+# https://www.glarus.ch/verwaltung/bau-und-versorgung/unterhaltsdienst/entsorgung-copy-1.html/6405
+# https://www.glarus.ch/public/upload/assets/63449/Recycling%20Kalender_2026.pdf
+# https://www.glarus.ch/public/upload/assets/63450/Merkblatt%20Gr%C3%BCngutvignetten%20ab%202026.pdf
+# https://www.glarus.ch/public/upload/assets/63451/Merkblatt_Sperrgut_Batterien_Hecken_2026.pdf
+# Fällt eine Strassensammlung auf einen Feiertag, entfällt sie bzw. wird am nächsten offiziellen Sammeltag
+# abgeführt (Kehricht: Di und Fr, dadurch kein eigener Ersatztermin nötig).
+# 2027 ist noch nicht publiziert (Stand 10.12.2026): beim Jahresupdate 2027 nachführen
+# (Grüngut Dez-Feb 14-täglich, Sperrgut, Papier).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: none
+
+  # Sperrgut (nur brennbares Material), Abfuhrtage gemäss Merkblatt
+  bulky_goods:
+    - schedule:
+        - 2026-01-09
+        - 2026-04-17
+        - 2026-07-03
+        - 2026-10-09
+
+  # Grüngut: März bis November wöchentlich, Dezember bis Februar zweiwöchentlich (Daten im Merkblatt)
+  organic:
+    - area: glarus
+      schedule:
+        - every 1st and 3rd Wednesday in Jan
+        - every 1st and 3rd Wednesday in Feb
+        - weekly every Wednesday from March until 2026-11-30
+        - every 1st and 3rd Wednesday in Dec
+      holiday_replacement: none
+    - area: netstal
+      schedule:
+        - every 1st and 3rd Wednesday in Jan
+        - every 1st and 3rd Wednesday in Feb
+        - weekly every Wednesday from March until 2026-11-30
+        - every 1st and 3rd Wednesday in Dec
+      holiday_replacement: none
+    - area: ennenda
+      schedule:
+        - every 2nd and 4th Friday in Jan
+        - every 1st and 3rd Friday in Feb
+        - weekly every Friday from March until 2026-11-30
+        - every 1st and 3rd Friday in Dec
+      holiday_replacement: none
+    - area: riedern
+      schedule:
+        - every 2nd and 4th Friday in Jan
+        - every 1st and 3rd Friday in Feb
+        - weekly every Friday from March until 2026-11-30
+        - every 1st and 3rd Friday in Dec
+      holiday_replacement: none
+
+  # Altpapiersammlungen der Vereine (Papiersammlung 2026 auf der Rückseite des Recycling-Kalenders)
+  paper:
+    - area: netstal
+      schedule:
+        - 2026-01-17
+        - 2026-03-17
+        - 2026-06-13
+        - 2026-09-19
+        - 2026-12-12
+    - area: riedern
+      schedule:
+        - 2026-03-17
+        - 2026-04-25
+        - 2026-06-13
+        - 2026-09-26
+        - 2026-11-07
+    - area: glarus
+      schedule:
+        - 2026-01-17
+        - 2026-04-25
+        - 2026-06-13
+        - 2026-08-22
+        - 2026-09-26
+        - 2026-11-07
+    - area: ennenda
+      schedule:
+        - 2026-02-28
+        - 2026-04-25
+        - 2026-06-13
+        - 2026-09-19
+        - 2026-12-05
+
+# Feiertage im Kanton Glarus: keine Strassensammlung
+exclude:
+  - holidays
