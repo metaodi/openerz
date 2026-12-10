@@ -252,6 +252,46 @@ def street_areas(addresses):
     return mapping
 
 
+def bulky_goods_rows(tour_rows):
+    """
+    Return bulky goods rows for the zones without household waste.
+
+    Addresses marked with ■ or ■ ○ in the street directory of the Entsorgungskalender (zones like B4_1 or B4_3)
+    bring their household waste to a collection point, the ICS of these zones has no "Hauskehricht".
+    According to the legend of the calendar, small combustible bulky goods (brennbares Kleinsperrgut) are
+    still collected on the days of the district (first letter of the zone: A Mo/Do, B Di/Fr, C Mo/Di/Do/Fr),
+    i.e. on the household waste dates of the other zones of the district.
+    """
+    waste_dates = {}
+    for row in tour_rows:
+        if row['waste_type'] == 'waste':
+            waste_dates.setdefault(row['area'], set()).add(row['col_date'])
+    zones = {row['area'] for row in tour_rows}
+
+    rows = []
+    for zone in sorted(zones - set(waste_dates)):
+        district = zone[0]
+        candidates = [dates for z, dates in waste_dates.items() if z[0] == district]
+        if not candidates:
+            log.warning(f"Zone {zone}: no household waste dates in district {district}, no bulky goods")
+            continue
+        if any(dates != candidates[0] for dates in candidates):
+            log.warning(f"Zone {zone}: household waste dates differ within district {district}, use all of them")
+        dates = sorted(set().union(*candidates))
+        log.info(f"Zone {zone}: {len(dates)} bulky goods dates (district {district})")
+        for col_date in dates:
+            rows.append({
+                'region': REGION,
+                'zip': ZIP,
+                'area': zone,
+                'station': '',
+                'waste_type': 'bulky_goods',
+                'col_date': col_date,
+                'description': 'brennbares Kleinsperrgut',
+            })
+    return rows
+
+
 def generate_region_csv():
     config_path = os.path.join(__location__, "..", "..", "config", "regions", f"{REGION}.yml")
     config = parse_config.load_config(config_path)
@@ -300,6 +340,8 @@ def generate_region_csv():
                 'col_date': col_date,
                 'description': '',
             })
+
+    tour_rows += bulky_goods_rows(tour_rows)
 
     unique = {}
     for row in tour_rows:

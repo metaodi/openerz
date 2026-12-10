@@ -12,6 +12,7 @@ cache:
   areas: cache/bern_areas.csv
 
 collections:
+  bulky_goods: ~
   organic: ~
   paper: ~
   waste: ~
