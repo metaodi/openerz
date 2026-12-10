@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"kerns",6064,"Sammelstelle Gemeindehaus",True,True,True,True,"Gemeindehaus, Kerns"
+"kerns",6067,"Sammelstelle Säge",True,True,True,True,"Fruttstrasse, Säge, Melchtal"
+"kerns",6068,"Sammelstelle Melchsee-Frutt",False,True,True,False,"Melchsee-Frutt, Kehrichthalle Bergstation / alte Bergstation"

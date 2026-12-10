@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"sachseln",6072,"Sammelstelle Werkhof",True,True,True,True,"Werkhof, Sachseln"
+"sachseln",6073,"Sammelstelle MZG Flüeli-Ranft",False,True,True,False,"Mehrzweckgebäude, Flüeli-Ranft"

@@ -1,0 +1,63 @@
+region: alpnach
+name: Alpnach
+canton: OW
+bfs: 1401
+area_label: Gebiet (Mittwoch, Donnerstag, Freitag)
+places: [Alpnach Dorf, Alpnachstad]
+start_date: 2026-01-01
+# Der Kalender 2026 reicht bis Ende Januar 2027
+end_date: 2027-01-31
+status: done
+
+# Quelle: Kehrichtkalender 2026 des Entsorgungszweckverbandes Obwalden (EZV)
+# https://www.ezvow.ch/media/files/kehrichtabfuhr-2026-alpnach-zus.pdf
+# Die einzelnen Daten sind Verschiebedaten (im Kalender gelb), die Ausnahmen Tage ohne Abfuhr.
+# Grüngut, Papier, Karton usw. werden nur an den Sammelstellen angenommen (keine Sammeltermine).
+collections:
+  waste:
+    - area: "Kleine Schliere bis Alpnachstad"
+      schedule:
+        - weekly every Wednesday
+        - 2026-01-03 # Sa, Verschiebedatum
+        - 2026-04-10 # Fr, Verschiebedatum
+        - 2026-05-15 # Fr, Verschiebedatum
+        - 2026-05-29 # Fr, Verschiebedatum
+        - 2026-06-05 # Fr, Verschiebedatum
+        - 2026-12-11 # Fr, Verschiebedatum
+      exclude:
+        - 2026-04-08
+        - 2026-05-13
+        - 2026-05-27
+        - 2026-06-03
+        - 2026-12-09
+    - area: "Grenze Kägiswil bis grosse Schliere"
+      schedule:
+        - weekly every Thursday
+        - 2026-04-01 # Mi, Verschiebedatum
+        - 2026-05-13 # Mi, Verschiebedatum
+        - 2026-06-03 # Mi, Verschiebedatum
+        - 2026-09-23 # Mi, Verschiebedatum
+        - 2026-12-23 # Mi, Verschiebedatum
+        - 2026-12-30 # Mi, Verschiebedatum
+      exclude:
+        - 2026-01-01 # Feiertag
+        - 2026-04-02
+        - 2026-05-14 # Feiertag
+        - 2026-06-04 # Feiertag
+        - 2026-09-24
+        - 2026-12-24
+        - 2026-12-31
+    - area: "Zwischen grosser und kleiner Schliere"
+      schedule:
+        - weekly every Friday
+        - 2026-01-03 # Sa, Verschiebedatum
+        - 2026-04-01 # Mi, Verschiebedatum
+        - 2026-09-23 # Mi, Verschiebedatum
+        - 2026-12-23 # Mi, Verschiebedatum
+        - 2026-12-30 # Mi, Verschiebedatum
+      exclude:
+        - 2026-01-02 # Feiertag
+        - 2026-04-03 # Feiertag
+        - 2026-09-25 # Feiertag
+        - 2026-12-25 # Feiertag
+        - 2027-01-01 # Feiertag
