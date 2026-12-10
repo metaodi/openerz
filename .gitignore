@@ -170,3 +170,5 @@ docs/**/*.quarto_ipynb
 !csv/kappel-so/kappel-so_stationen.csv
 !csv/gunzgen/gunzgen_stationen.csv
 !csv/bonstetten/bonstetten_stationen.csv
+!csv/dallenwil/dallenwil_stationen.csv
+!csv/wolfenschiessen/wolfenschiessen_stationen.csv
