@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"stansstad",6362,"Altstoffsammelstelle Bürgenstockstrasse",True,True,True,True,"Öl, Glas, Blechdosen, Textilien und Schuhe; Mo–Fr 6–20, Sa 6–18 Uhr; Bürgenstockstrasse 16, Stansstad"
+"stansstad",6362,"Sammelstelle Dorfstrasse",True,True,True,True,"Öl, Glas, Alu, Blechdosen, Textilien und Schuhe; Mo–Fr 6–20, Sa 6–18 Uhr; Dorfstrasse 2, Stansstad"
+"stansstad",6363,"Parkplatz Widen",False,True,False,False,"Glas, immer geöffnet; Obbürgen"
+"stansstad",6363,"Fürigen (Hotel)",False,True,False,False,"Glas, immer geöffnet; Fürigen"
