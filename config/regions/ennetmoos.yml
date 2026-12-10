@@ -21,6 +21,14 @@ collections:
       exclude:
         - holidays
 
+  bulky_goods:
+    - description: Sperrgut mit Gebührenmarken, zusammen mit dem Kehricht
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
   organic:
     - schedule:
         - 2027-01-05
