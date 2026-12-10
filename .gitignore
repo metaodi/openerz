@@ -34,6 +34,7 @@ csv/**/*.ics
 !csv/gisikon/gisikon_stationen.csv
 !csv/glattfelden/glattfelden_stationen.csv
 !csv/gossau-zh/gossau-zh_stationen.csv
+!csv/haegendorf/haegendorf_stationen.csv
 !csv/henggart/henggart_stationen.csv
 !csv/hochfelden/hochfelden_stationen.csv
 !csv/hoeri/hoeri_stationen.csv
