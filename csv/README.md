@@ -606,7 +606,7 @@ Bulky goods are collected together with the waste.
 
 ### Olten, Hägendorf and Starrkirch-Wil
 
-Olten, Hägendorf and Starrkirch-Wil (canton of Solothurn, district of Olten) list their collections in a table on the municipality website (`/abfalldaten`, i-web, parsed with `openerzpy.parse_iweb`, only collections from today on, older entries are kept from the cache). Olten has the areas `Linke Aareseite` and `Rechte Aareseite`; its plastics collection is ignored (no matching waste type). In Starrkirch-Wil, waste and bulky goods are a weekly rule (Fridays); the plastics collection is ignored.
+Olten, Hägendorf and Starrkirch-Wil (canton of Solothurn, district of Olten) list their collections in a table on the municipality website (`/abfalldaten`, i-web, parsed with `openerzpy.parse_iweb`, only collections from today on, older entries are kept from the cache). Olten has the areas `Linke Aareseite` and `Rechte Aareseite`; its plastics collection (`Kunststoffe`) is mapped to the waste type `plastic`. In Starrkirch-Wil, waste and bulky goods are a weekly rule (Fridays); the plastics collection is ignored.
 
 ### Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
 
