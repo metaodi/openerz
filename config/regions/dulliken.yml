@@ -23,9 +23,6 @@ collections:
 
   organic:
     - schedule:
-        - 2027-01-09 # ab 08:00 Uhr
-      description: Weihnachtsbaumentsorgung
-    - schedule:
         - 2027-01-11
         - 2027-01-25
         - 2027-02-08
@@ -56,6 +53,7 @@ collections:
 
   chipping_service:
     - schedule:
+        - 2027-01-09 # Weihnachtsbaumentsorgung, ab 08:00 Uhr
         - 2027-02-10
         - 2027-03-10
         - 2027-04-21
