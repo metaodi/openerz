@@ -20,6 +20,8 @@ Und erstmals ist die Zentralschweiz dabei: Alle Gemeinden des Entsorgungsverband
 
 Ausserdem ist der **Kanton Zug** komplett dabei: Alle elf Gemeinden aus dem Sammelkalender der [ZEBA](https://www.zebazug.ch/) – **Baar**, **Cham**, **Hünenberg**, **Menzingen**, **Neuheim**, **Oberägeri**, **Risch** (mit Rotkreuz), **Steinhausen**, **Unterägeri**, **Walchwil** und **Zug**, jeweils mit den Ökihöfen und einigen Sammelstellen.
 
+Erstmals dabei ist auch der Kanton Basel-Landschaft, mit **Aesch** (West, Ost und Hauptstrasse), **Muttenz** (Süd und Nord), **Oberwil** (Seiten Ziegelei und Bruderholz) und **Pfeffingen**.
+
 Neu ist auch der Kanton Thurgau dabei: Alle 70 Gemeinden des [Verbands KVA Thurgau](https://www.kvatg.ch/) sind verfügbar, darunter **Frauenfeld**, **Kreuzlingen**, **Weinfelden**, **Arbon**, **Amriswil**, **Romanshorn**, **Bischofszell** und **Diessenhofen** sowie die Schaffhauser Gemeinden **Stein am Rhein**, **Ramsen**, **Hemishofen** und **Buch SH**. Die Termine stammen aus den Entsorgungsplänen 2027 der KVA Thurgau. Bei Feiertagen gelten die Ersatzdaten der KVA (z.B. Karfreitag → Samstag, Ostermontag → Dienstag).
 
 Neu sind auch **Appenzell Ausserrhoden**, **Appenzell Innerrhoden** und Gemeinden im Raum Rorschach und St. Gallen dabei: 35 Gemeinden der [A-Region](https://www.a-region.ch/) (Abfallregion St. Gallen-Rorschach-Appenzell), darunter **Herisau**, **Teufen**, **Heiden**, **Speicher**, **Gais**, **Trogen**, **Appenzell** (Innerer Landesteil), **Rorschach**, **Goldach**, **Wittenbach** und **Gaiserwald**. Die Termine stammen aus der Abfall-App der A-Region und reichen bis Ende 2027; wo eine Gemeinde mehrere Touren hat (z.B. Teufen West/Ost, Herisau nach Kehrichtabfuhr-Tag, Thal und Appenzell nach Ortsteil), wählt man das Gebiet.
@@ -29,6 +31,10 @@ Neu sind auch **Appenzell Ausserrhoden**, **Appenzell Innerrhoden** und Gemeinde
 | Stäfa | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall | 31.12.2026 |
 | Erlenbach | Kehricht, Grüngut, Altpapier, Karton, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Herrliberg | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall, Mobile Sammelstelle | 31.12.2027 |
+| Oberwil BL | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
+| Aesch BL | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Häckseldienst | 31.12.2027 |
+| Muttenz | Kehricht, Grüngut, Altpapier, Karton, Metall, Kunststoff, Sperrgut, Häckseldienst | 31.12.2027 |
+| Pfeffingen | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |
 | Männedorf | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall | 31.12.2027 |
 | Uetikon am See | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall | 31.12.2027 |
 | Wallisellen | Kehricht, Grüngut, Altpapier, Karton, Metall, Sperrgut, Sonderabfall, Häckseldienst | 31.12.2027 |

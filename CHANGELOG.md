@@ -6,6 +6,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ## [Unreleased][unreleased]
 ### Added
 - New waste type `plastic` (Kunststoff) for plastic collections, with PDF icon, labels and colour on the website
+- New regions `aesch-bl`, `muttenz`, `oberwil-bl` and `pfeffingen` (canton of Basel-Landschaft) for 2027: collection tables on the municipality website and rules for the weekly collections, with collection stations
 - New regions `buelach`, `dietlikon`, `hoeri`, `kloten`, `nuerensdorf` and `rorbas` (district of Bülach, ZH) for 2027: rules from the PDF calendars, with collection stations
 - New regions `erlenbach`, `herrliberg` and `maennedorf` (district of Meilen, ZH) for 2027: rules from the PDF calendars (Erlenbach, Herrliberg) and the collection table plus rules (Männedorf), with collection stations
 - New endpoint `/api/regions.json` with the metadata of all regions (name, canton, BFS number, description of the areas)

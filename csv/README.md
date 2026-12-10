@@ -16,6 +16,7 @@ The calendar must be available as CSV with the following structure to ensure the
 1. `region`, region/municipality of the waste collection
     - `adligenswil`
     - `adliswil`
+    - `aesch-bl`
     - `affeltrangen`
     - `altnau`
     - `amlikon-bissegg`
@@ -125,6 +126,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muellheim`
     - `muensterlingen`
     - `muolen`
+    - `muttenz`
     - `neuheim`
     - `neunforn`
     - `nuerensdorf`
@@ -132,8 +134,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
+    - `oberwil-bl`
     - `opfikon`
     - `pfaeffikon`
+    - `pfeffingen`
     - `pfyn`
     - `ramsen`
     - `raperswilen`
@@ -254,6 +258,7 @@ The collection stations must be available as CSV with the following structure:
 1. `region`
     - `adligenswil`
     - `adliswil`
+    - `aesch-bl`
     - `andwil`
     - `appenzell`
     - `baar`
@@ -317,14 +322,17 @@ The collection stations must be available as CSV with the following structure:
     - `menzingen`
     - `moerschwil`
     - `muolen`
+    - `muttenz`
     - `neuheim`
     - `nuerensdorf`
     - `oberaegeri`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
+    - `oberwil-bl`
     - `opfikon`
     - `pfaeffikon`
+    - `pfeffingen`
     - `rehetobel`
     - `richterswil`
     - `rickenbach-zh`
@@ -565,6 +573,28 @@ The stations are [published](https://www.freienbach.ch/freienbach/aktuelles/samm
 Uetikon am See lists the collections of paper, cardboard, metal and special waste in a [table on the municipality website](https://www.uetikonamsee.ch/abfalldaten) (i-web, JSON in the attribute `data-entities`, parsed with `openerzpy.parse_iweb`).
 The table only contains collections from today on, older entries are kept from the cache.
 The weekly collections (waste, bulky goods, organic) are generated from rules in the config file [`uetikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/uetikon.yml), based on the [Entsorgungskalender](https://www.uetikonamsee.ch/entsorgungskalender).
+
+### Oberwil (BL)
+
+Oberwil lists the collections of paper and cardboard (separately for the sides `ziegelei` and `bruderholz`), metal, bulky goods, chipping service, wood, Christmas trees, special waste and the replacement dates of the waste collection in a [table on the municipality website](https://www.oberwil.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
+The table only contains collections from today on, older entries are kept from the cache.
+Waste (Monday for `ziegelei`, Friday for `bruderholz`) and organic waste (Thursday) are generated from rules in the config file [`oberwil-bl.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberwil-bl.yml), based on the [list of waste types](https://www.oberwil.ch/abfallarten).
+The stations are taken from the [list of collection points](https://www.oberwil.ch/abfallorte) (one detail page per collection point).
+
+### Muttenz
+
+Muttenz lists the collections of paper and cardboard (areas `sued` and `nord`), organic waste, chipping service, metal, plastic and Christmas trees in a [table on the municipality website](https://www.muttenz.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), older entries are kept from the cache.
+Waste and bulky goods (Tuesday for `sued`, Wednesday for `nord`) are generated from rules in the config file [`muttenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/muttenz.yml), based on the [Abfallkalender 2026](https://www.muttenz.ch/_doc/6535742). The stations are taken from the website and the calendar.
+
+### Pfeffingen
+
+Pfeffingen lists the collections of paper and cardboard, organic waste, chipping service, bulky goods and metal in a [table on the municipality website](https://www.pfeffingen.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), older entries are kept from the cache.
+Waste (every Tuesday) and special waste are generated from rules in the config file [`pfeffingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/pfeffingen.yml), based on the [Entsorgungskalender 2027](https://www.pfeffingen.ch/_doc/7374979).
+
+### Aesch (BL)
+
+Aesch lists the collections of organic waste, paper and cardboard, chipping service, bulky goods and metal in a [table on the municipality website](https://www.aesch.bl.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`), older entries are kept from the cache.
+Waste (areas `west`, `ost` and `hauptstrasse`) and one collection of bulky goods missing in the table are generated from rules in the config file [`aesch-bl.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/aesch-bl.yml), based on the [Entsorgungsmerkblatt 2027](https://www.aesch.bl.ch/_doc/7415719).
 
 ### Erlenbach
 

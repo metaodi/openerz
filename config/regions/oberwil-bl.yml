@@ -1,0 +1,55 @@
+region: oberwil-bl
+name: Oberwil
+canton: BL
+bfs: 2771
+zip: 4104
+area_label: Seite Ziegelei/Bruderholz
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/oberwil-bl.csv
+
+# Papier/Karton, Metall, Grobsperrgut, Häckseldienst, verholztes Material, Weihnachtsbäume, Sonderabfall und
+# die Ersatzdaten der Kehrichtabfuhr kommen aus der Tabelle https://www.oberwil.ch/abfalldaten (oberwil-bl.py).
+# Die wöchentlichen Abfuhren stehen auf https://www.oberwil.ch/abfallarten:
+# Hauskehricht und Kleinsperrgut am Montag (Seite Ziegelei) bzw. Freitag (Seite Bruderholz),
+# Bioabfall jeden Donnerstag ("Ausnahmen siehe Abfallkalender").
+# Auffahrt (6.5.2027) ist beim Bioabfall ohne Ersatz ausgeschlossen: prüfen, sobald ein Ersatzdatum publiziert ist.
+collections:
+  paper: ~
+  cardboard: ~
+  metal: ~
+  chipping_service: ~
+  special: ~
+
+  waste:
+    - area: ziegelei
+      schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+    - area: bruderholz
+      schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: ziegelei
+      schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+    - area: bruderholz
+      schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - weekly every Thursday
+      exclude:
+        - holidays
