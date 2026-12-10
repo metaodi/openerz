@@ -1,0 +1,22 @@
+region: chur
+name: Chur
+canton: GR
+bfs: 3901
+area_label: nach Strasse
+area_type: street
+places: [Araschgen, Haldenstein, Maladers, Praden, Tschiertschen]
+start_date: 2027-01-01
+end_date: 2027-12-31
+zip: 7000
+status: done
+cache:
+  calendar: cache/chur.csv
+  areas: cache/chur_areas.csv
+
+# Quelle: Abfuhrplan 2027 (https://www.chur.ch/_doc/7415059) und Abfuhrplan nach Strasse
+# (https://www.chur.ch/abfallstrassenabschnitte), siehe csv/chur/chur.py.
+# Karton, Papier und kompostierbare Abfälle in drei Touren; Kehricht in Moloks (keine Sammeltermine).
+collections:
+  cardboard: ~
+  organic: ~
+  paper: ~
