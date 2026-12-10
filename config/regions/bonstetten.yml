@@ -1,0 +1,32 @@
+region: bonstetten
+name: Bonstetten
+canton: ZH
+bfs: 3
+zip: 8906
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/bonstetten.csv
+
+# Bonstetten (Bezirk Affoltern), Abfallwesen über das Dienstleistungscenter Amt (DILECA).
+# Grüngut, Christbäume, Papier, Karton und Sonderabfall kommen aus der Tabelle
+# https://www.bonstetten.ch/abfalldaten (bonstetten.py).
+# Der Hauskehricht stammt aus dem Abfall-Kalender 2027 (https://www.bonstetten.ch/_doc/7411492):
+# jeden Montag, nach Ostermontag und Pfingstmontag am Mittwoch.
+# Sperrgut wird nicht abgeholt, sondern an der Abfallsammelstelle Dorfstrasse abgegeben (nicht erfasst).
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-31 # Ostermontag
+        2027-05-17: 2027-05-19 # Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
