@@ -62,6 +62,10 @@ holidays:
     name_en: Assumption Day
     date: "08-15"
     cantons: [AI, FR, JU, LU, NW, OW, SZ, TI, UR, VS, ZG, AG, SO]
+  - name: Bruder Klaus
+    name_en: Saint Nicholas of Flüe
+    date: "09-25"
+    cantons: [OW]
   - name: Allerheiligen
     name_en: All Saints' Day
     date: "11-01"

@@ -13,7 +13,6 @@ status: done
 # https://www.ezvow.ch/media/files/kehrichtabfuhr-2026-engelberg.pdf
 # Die einzelnen Daten sind Verschiebedaten (im Kalender gelb), die Ausnahmen Tage ohne Abfuhr.
 # Grüngut, Papier, Karton usw. werden nur an den Sammelstellen angenommen (keine Sammeltermine).
-# 25.9. (Bruder Klaus, Feiertag in OW) steht nicht in config/holidays.yml.
 collections:
   waste:
     - area: "Route 1"
