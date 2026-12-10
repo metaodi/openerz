@@ -157,4 +157,5 @@ docs/**/*.quarto_ipynb
 !csv/waldstatt/waldstatt_stationen.csv
 !csv/wittenbach/wittenbach_stationen.csv
 !csv/wolfhalden/wolfhalden_stationen.csv
+!csv/kappel-so/kappel-so_stationen.csv
 !csv/gunzgen/gunzgen_stationen.csv
