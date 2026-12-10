@@ -1,0 +1,39 @@
+region: pfeffingen
+name: Pfeffingen
+canton: BL
+bfs: 2772
+zip: 4148
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/pfeffingen.csv
+
+# Papier/Karton, Grüngut, Häckseldienst, Grobsperrgut und Metall kommen aus der Tabelle
+# https://www.pfeffingen.ch/abfalldaten (pfeffingen.py).
+# Kehricht und Kleinsperrgut jeden Dienstag und die Sonderabfallsammlung gemäss
+# Entsorgungskalender 2027 (https://www.pfeffingen.ch/_doc/7374979).
+# 2027 fällt kein Feiertag auf einen Dienstag.
+collections:
+  paper: ~
+  cardboard: ~
+  metal: ~
+  organic: ~
+  chipping_service: ~
+
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  special:
+    - schedule:
+        - 2027-06-12
