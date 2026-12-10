@@ -28,6 +28,8 @@ Neu ist auch der Kanton Thurgau dabei: Alle 70 Gemeinden des [Verbands KVA Thurg
 
 Erstmals ist auch der Kanton Bern dabei: Die **Stadt Bern** ist mit Kehricht, Altpapier und Grüngut sowie 44 Sammelstellen verfügbar. Die Termine hängen von der Strasse ab, teilweise von der Hausnummer.
 
+Der **Kanton Nidwalden** ist komplett: **Beckenried**, **Buochs**, **Dallenwil**, **Emmetten**, **Ennetbürgen**, **Ennetmoos**, **Hergiswil**, **Oberdorf**, **Stans**, **Stansstad** und **Wolfenschiessen**, mit den Sammelstellen. Die Termine stammen aus den Sammeldaten 2027 des [Kehrichtverwertungsverbands Nidwalden](https://www.suibr.ch/). In **Stansstad** und **Oberdorf** hängen sie vom Gebiet ab.
+
 Neu sind auch **Appenzell Ausserrhoden**, **Appenzell Innerrhoden** und Gemeinden im Raum Rorschach und St. Gallen dabei: 35 Gemeinden der [A-Region](https://www.a-region.ch/) (Abfallregion St. Gallen-Rorschach-Appenzell), darunter **Herisau**, **Teufen**, **Heiden**, **Speicher**, **Gais**, **Trogen**, **Appenzell** (Innerer Landesteil), **Rorschach**, **Goldach**, **Wittenbach** und **Gaiserwald**. Die Termine stammen aus der Abfall-App der A-Region und reichen bis Ende 2027; wo eine Gemeinde mehrere Touren hat (z.B. Teufen West/Ost, Herisau nach Kehrichtabfuhr-Tag, Thal und Appenzell nach Ortsteil), wählt man das Gebiet.
 
 | Gemeinde | Abfallarten | Daten bis |
@@ -101,6 +103,17 @@ Neu sind auch **Appenzell Ausserrhoden**, **Appenzell Innerrhoden** und Gemeinde
 | Zug | Kehricht, Grüngut, Altpapier, Karton, Häckseldienst | 31.12.2027 |
 | Bern | Kehricht, Grüngut, Altpapier, Sperrgut | 31.12.2027 |
 | Gemeinden der KVA Thurgau (70) | Kehricht, je nach Gemeinde Grüngut, Altpapier, Karton, Häckseldienst | 31.12.2027 |
+| Beckenried | Kehricht, Grüngut, Sperrgut, Häckseldienst | 31.12.2027 |
+| Buochs | Kehricht, Grüngut, Sperrgut, Häckseldienst | 31.12.2027 |
+| Dallenwil | Kehricht, Grüngut, Sperrgut, Metall | 31.12.2027 |
+| Emmetten | Kehricht, Grüngut, Sperrgut, Metall | 31.12.2027 |
+| Ennetbürgen | Kehricht, Grüngut, Sperrgut | 31.12.2027 |
+| Ennetmoos | Kehricht, Grüngut, Sperrgut, Metall | 31.12.2027 |
+| Hergiswil | Kehricht, Grüngut, Sperrgut, Altpapier | 31.12.2027 |
+| Oberdorf NW | Kehricht, Grüngut, Sperrgut, Metall | 31.12.2027 |
+| Stans | Kehricht, Grüngut, Sperrgut, Altpapier | 31.12.2027 |
+| Stansstad | Kehricht, Grüngut, Sperrgut, Altpapier, Metall | 31.12.2027 |
+| Wolfenschiessen | Kehricht, Grüngut, Sperrgut | 31.12.2027 |
 
 **Wallisellen** ist in die Gebiete *Blau* und *Gelb* aufgeteilt, **Schlieren** und **Urdorf** in *West* und *Ost*, **Volketswil** in die Abfuhrkreise *1* bis *4* (nur Kehricht und Sperrgut), **Pfäffikon ZH** in die Sammelkreise *1* bis *3* (Kehricht, Sperrgut und Grüngut), **Galgenen** in *Galgenen* (Dorf und Siebnen-Galgenen), *Hinterberg* (mit Stöckli) und *Vorderberg*, **Riehen** in *Zone 1* und *Zone 2*, **Oberembrach** in *Dorf* und *Weiler* (nur Kehricht und Sperrgut), **Opfikon** in *Glattpark* und *Stadt* (nur Karton, im Glattpark gibt es zusätzliche Sammlungen), **Freienbach** beim Altpapier in *Pfäffikon / Hurden* und *Wilen, Bäch, Freienbach*, **Wald ZH** in *Kreis I* und *Kreis II* (Kehricht, Sperrgut und Grüngut), **Hinwil** in *Dorf*, *Berg*, *Aussenrum* und *Industrie* (jede Abfallart ist etwas anders eingeteilt, beim Grüngut gibt es nur Dorf und Berg), **Zell ZH** in *Zell* sowie die Weiler *Lettenberg / Obere Rüti* und *Garten / Schooren* (Kehricht nur alle zwei Wochen, Grünabfuhr seltener bzw. keine) – bitte beim Abonnieren das eigene Gebiet wählen. In **Luzern**, **Kriens**, **Horw**, **Inwil**, **Malters**, **Rothenburg**, **Schaffhausen** und **Bern** hängen die Termine von der Strasse ab, teilweise auch von der Hausnummer: Tippe deine Strasse einfach in das neue Suchfeld. **Root** ist in *Root* und *Honau* aufgeteilt. Auch in allen **Zuger Gemeinden** wird die Strasse gewählt: Die Termine hängen vom Sammelgebiet ab, und wo ein Unterflurcontainer steht, gibt es keine Kehricht-Abfuhr an der Strasse. In **Wettingen** werden Kehricht und Sperrgut je nach Gebiet am *Dienstag* oder am *Donnerstag* abgeholt. In **Sursee** wird der Kehricht ab 2027 in der *Stadt* jede Woche abgeholt, in der *Aussentour* alle zwei Wochen. In **Zollikon** sind die Samstage der mobilen Sammelstellen in Zollikerberg (Sennhof und First) als «Mobiler Recyclinghof» abonnierbar. Bei den Thurgauer Gemeinden sind u.a. **Frauenfeld** (Kehricht *Süd-West*, *Nord-Ost* und *Erzenholz*, Grüngut nach Wochentag-Zonen), **Kreuzlingen** (Kehricht *Süd*, *Nord-Ost* und *Zentrum*, Grüngut in vier Gebieten), **Weinfelden** und **Romanshorn** (Grüngut *Nord* und *Süd*) sowie **Arbon** (*Zone 1* und *Zone 2*) in Gebiete aufgeteilt. In **Egnach**, **Steckborn** und **Wagenhausen** gibt es keine Kehrichtabfuhr an der Strasse (Unterflurcontainer), hier sind nur die übrigen Sammlungen verfügbar. Die anderen Gemeinden sind nicht in Gebiete aufgeteilt – Gemeinde wählen, Abfallarten auswählen und abonnieren, fertig.
 
