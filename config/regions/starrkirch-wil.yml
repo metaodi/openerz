@@ -1,0 +1,45 @@
+region: starrkirch-wil
+name: Starrkirch-Wil
+canton: SO
+bfs: 2584
+zip: 4656
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst am 2026-12-09)
+start_date: 2026-12-09
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/starrkirch-wil.csv
+
+# Grüngut, Weihnachtsbäume, Papier und Karton, Häckselaktionen, Altmetall und Sondermüll kommen aus der Tabelle
+# https://www.starrkirch-wil.ch/abfalldaten (starrkirch-wil.py).
+# Kehricht- und Sperrgutabfuhr: jeden Freitag (https://www.starrkirch-wil.ch/_rte/regelmaessigeranlass/189).
+# Fällt der Freitag auf einen Feiertag, wird vorverlegt; die Ausnahmen stehen in der Tabelle:
+# Fr 25.12.2026 -> Mi 23.12., Fr 1.1.2027 -> Mi 30.12.2026, Karfreitag 26.3.2027 -> Do 25.3.
+# Die Kunststoff-Sammlung (monatlich) hat keine Abfallart in OpenERZ und wird nicht übernommen.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  metal: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude: [holidays]
+      holiday_replacement:
+        default: none
+        2026-12-25: 2026-12-23
+        2027-01-01: 2026-12-30
+        2027-03-26: 2027-03-25
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude: [holidays]
+      holiday_replacement:
+        default: none
+        2026-12-25: 2026-12-23
+        2027-01-01: 2026-12-30
+        2027-03-26: 2027-03-25

@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"starrkirch-wil",4656,"Parkplatz vis-à-vis Restaurant Rütli",False,True,True,True,"Walterhofstrasse, 4656 Starrkirch-Wil (Altglas, Aluminium, Weissblech, Textilien und Schuhe; kein PET)"
+"starrkirch-wil",4600,"Parkplatz Coop Wilerfeld",False,True,True,False,"Wilerweg, 4600 Olten (Altglas, Aluminium, Weissblech)"
+"starrkirch-wil",4656,"Werkhof",True,False,False,False,"Schulstrasse 21, 4656 Starrkirch-Wil (Altöl)"
