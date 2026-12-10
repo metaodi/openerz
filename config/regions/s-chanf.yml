@@ -1,0 +1,57 @@
+region: s-chanf
+name: S-chanf
+canton: GR
+bfs: 3788
+places: [Cinuos-chel]
+start_date: 2026-06-01
+# Die Sammelpläne laufen vom 1. Juni 2026 bis 31. Mai 2027
+end_date: 2027-05-31
+status: done
+
+# Quelle: Sammelpläne Hauskehricht, Papier und Karton 01.06.2026 - 31.05.2027 der Region Maloja (ABVO)
+# https://www.regio-maloja.ch/abfallbewirtschaftung
+# Die Daten sind die Abholungen der öffentlichen Sammelstellen/Moloks, aus den PDF-Rastern ausgelesen.
+# Karton wird nach Bedarf abgeholt (keine Termine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+        - 2026-12-24  # Thu, statt des Regeltags
+        - 2026-12-31  # Thu, statt des Regeltags
+        - 2027-03-25  # Thu, statt des Regeltags
+      description: "Leerung der Sammelstellen/Moloks"
+      exclude:
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  paper:
+    - schedule:
+        - 2026-06-11
+        - 2026-06-25
+        - 2026-07-09
+        - 2026-07-23
+        - 2026-08-06
+        - 2026-08-20
+        - 2026-09-03
+        - 2026-09-17
+        - 2026-10-01
+        - 2026-10-15
+        - 2026-10-29
+        - 2026-11-12
+        - 2026-11-26
+        - 2026-12-10
+        - 2026-12-23
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+      description: "Leerung der Sammelstellen/Moloks"
