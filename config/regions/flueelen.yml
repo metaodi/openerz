@@ -1,0 +1,16 @@
+region: flueelen
+name: Flüelen
+canton: UR
+bfs: 1207
+zip: 6454
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/flueelen.csv
+
+collections:
+  cardboard: ~
+  organic: ~
+  paper: ~
+  waste: ~
