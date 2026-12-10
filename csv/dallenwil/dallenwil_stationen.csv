@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"dallenwil",6383,"Sammelstelle Brandboden",True,True,True,True,"Altstoffsammelstelle: Öl, Glas, Blechdosen, Aluminium, Textilien und Schuhe; Mo-Fr 6.30-19.30 Uhr, Sa 8-17 Uhr; Brandbodenstrasse, 6383 Dallenwil"
+"dallenwil",6383,"Bahnhof Dallenwil",False,False,False,True,"Textilien und Schuhe, immer geöffnet; Bahnhof 1, 6383 Dallenwil"
+"dallenwil",6383,"Altstoffsammelstelle Wirzweli",False,True,True,False,"Glas, Aluminium-Verpackungen, immer geöffnet; Bergstation Wirzwelibahn, 6383 Dallenwil"
