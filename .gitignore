@@ -11,12 +11,14 @@ csv/**/*.ics
 !csv/adligenswil/adligenswil_stationen.csv
 !csv/adliswil/adliswil_stationen.csv
 !csv/bassersdorf/bassersdorf_stationen.csv
+!csv/beckenried/beckenried_stationen.csv
 !csv/bettingen/bettingen_stationen.csv
 !csv/bern/bern_stationen.csv
 !csv/birmensdorf/birmensdorf_stationen.csv
 !csv/buelach/buelach_stationen.csv
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv
 !csv/buchrain/buchrain_stationen.csv
+!csv/buochs/buochs_stationen.csv
 !csv/dachsen/dachsen_stationen.csv
 !csv/daeniken/daeniken_stationen.csv
 !csv/dierikon/dierikon_stationen.csv
@@ -28,6 +30,7 @@ csv/**/*.ics
 !csv/elsau/elsau_stationen.csv
 !csv/embrach/embrach_stationen.csv
 !csv/emmen/emmen_stationen.csv
+!csv/emmetten/emmetten_stationen.csv
 !csv/erlenbach/erlenbach_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv
 !csv/freienbach/freienbach_stationen.csv
