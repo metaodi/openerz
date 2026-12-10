@@ -145,6 +145,7 @@ docs/**/*.quarto_ipynb
 !csv/schwellbrunn/schwellbrunn_stationen.csv
 !csv/speicher/speicher_stationen.csv
 !csv/stein-ar/stein-ar_stationen.csv
+!csv/starrkirch-wil/starrkirch-wil_stationen.csv
 !csv/teufen/teufen_stationen.csv
 !csv/thal/thal_stationen.csv
 !csv/trogen/trogen_stationen.csv
