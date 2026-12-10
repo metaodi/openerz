@@ -21,6 +21,7 @@ csv/**/*.ics
 !csv/dietlikon/dietlikon_stationen.csv
 !csv/dietwil/dietwil_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
+!csv/dulliken/dulliken_stationen.csv
 !csv/ebikon/ebikon_stationen.csv
 !csv/elsau/elsau_stationen.csv
 !csv/embrach/embrach_stationen.csv
@@ -28,6 +29,7 @@ csv/**/*.ics
 !csv/erlenbach/erlenbach_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv
 !csv/freienbach/freienbach_stationen.csv
+!csv/fulenbach/fulenbach_stationen.csv
 !csv/galgenen/galgenen_stationen.csv
 !csv/gisikon/gisikon_stationen.csv
 !csv/glattfelden/glattfelden_stationen.csv
@@ -103,6 +105,7 @@ csv/**/*.ics
 !csv/wettingen/wettingen_stationen.csv
 !csv/sursee/sursee_stationen.csv
 !csv/herrliberg/herrliberg_stationen.csv
+!csv/schoenenwerd/schoenenwerd_stationen.csv
 
 # Quarto website (docs/)
 docs/_site/
@@ -144,6 +147,7 @@ docs/**/*.quarto_ipynb
 !csv/schwellbrunn/schwellbrunn_stationen.csv
 !csv/speicher/speicher_stationen.csv
 !csv/stein-ar/stein-ar_stationen.csv
+!csv/starrkirch-wil/starrkirch-wil_stationen.csv
 !csv/teufen/teufen_stationen.csv
 !csv/thal/thal_stationen.csv
 !csv/trogen/trogen_stationen.csv
@@ -155,3 +159,5 @@ docs/**/*.quarto_ipynb
 !csv/waldstatt/waldstatt_stationen.csv
 !csv/wittenbach/wittenbach_stationen.csv
 !csv/wolfhalden/wolfhalden_stationen.csv
+!csv/kappel-so/kappel-so_stationen.csv
+!csv/gunzgen/gunzgen_stationen.csv
