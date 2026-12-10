@@ -426,7 +426,8 @@ Entsorgung + Recycling Stadt Bern publishes the collection dates per address via
 
 `bern.py` enumerates all addresses by prefix search, loads one ICS per zone (all addresses of a zone have the same rules) and writes the calendar per zone (`area` = zone) plus the mapping street -> zone (`cache: areas`, as for `luzern`).
 Streets in several zones are split by house numbers (e.g. `Freiburgstrasse 164-176 gerade`).
-Some zones only have green waste (and paper), there is no household waste collection at the street.
+The zones correspond to the district A/B/C (household waste, paper) and the day of the green waste collection (1-5) of the [Entsorgungskalender](https://www.bern.ch/themen/abfall/abfuhrdaten).
+Addresses with a collection point for household waste (marked ■ or ■ ○ in the street directory) have their own zones without household waste (and paper): for them `bern.py` adds the small combustible bulky goods (`bulky_goods`) on the household waste days of the district.
 bern.ch blocks automated requests, the script only uses glue.ch.
 
 The stations are taken from the [list of Sammelstellen](https://www.bern.ch/themen/abfall/sammelstellen/sammelstellen-standorte) (glass, cans/aluminium/small metal), the coordinates from the [Google My Maps](https://www.google.com/maps/d/viewer?mid=1x-zeXNE7nGW9XqUnf80sYD40SLBh6fM) of the city and the zip codes from the swisstopo Ortschaftenverzeichnis. Oil and textiles are not listed.
