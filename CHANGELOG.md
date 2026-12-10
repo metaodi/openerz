@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of the 19 municipalities of the canton of Uri based on the JSON API of the ZAKU Sammelkalender: `altdorf-ur`, `andermatt`, `attinghausen`, `buerglen-ur`, `erstfeld`, `flueelen`, `goeschenen`, `gurtnellen`, `hospental`, `isenthal`, `realp`, `schattdorf`, `seedorf-ur`, `seelisberg`, `silenen`, `sisikon`, `spiringen`, `unterschaechen` and `wassen`. The area is the collection area (Sammelgebiet). Collection stations from recycling-map.ch
 - New regions `alpnach`, `engelberg`, `giswil`, `kerns`, `lungern`, `sachseln` and `sarnen` (canton of Obwalden) for 2026: waste collection as rules from the PDF calendars of the EZV Obwalden (until January 2027), with collection stations
 - New region `bonstetten` (Bonstetten, district of Affoltern, ZH) for 2027: collection table on the municipality website and a rule for the weekly waste collection, with collection stations
 - The file name of the PDF calendar contains the year, e.g. `openerz-thalwil-a-2027.pdf`
