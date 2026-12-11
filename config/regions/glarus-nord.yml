@@ -16,8 +16,8 @@ status: done
 # Ein Kalender für 2027 war im Dezember 2026 noch nicht publiziert: beim Jahresupdate 2027 start_date/end_date
 # verlängern und alle Daten (Wochentage, Papier, Grüngut-Zeitraum) nachführen.
 # Kehricht und Sperrgut (Sammeltour) wöchentlich am Wochentag des Ortsteils; Sperrgut mit Sperrgutmarken.
-# Fallen Strassensammlungen auf Feiertage, werden die Abfälle «am nächsten offiziellen Sammeltag» abgeführt;
-# angenommen wird hier der nächste Tag (nicht belegt, bei Gelegenheit prüfen).
+# Fallen Strassensammlungen auf Feiertage, werden die Abfälle «am nächsten offiziellen Sammeltag» abgeführt:
+# der Termin fällt aus (kein Ersatztermin), die Abfälle kommen mit der nächsten regulären Sammlung mit.
 # Grüngut: wöchentlich 16.3.-4.12.2026, im Januar/Februar je eine Sammlung in KW 2 und 7 (die Christbaumabfuhr
 # findet in KW 2 mit dem Grüngut statt). Papier: Einzeldaten pro Ortsteil, Obstalden «gemäss separater Anzeige»
 # (keine Daten), Filzbach und Mühlehorn ohne Strassensammlung (Sammelstelle).
@@ -31,73 +31,57 @@ collections:
       schedule:
         - weekly every Monday
         - weekly every Thursday
-      holiday_replacement: next day
     - area: Niederurnen
       schedule:
         - weekly every Tuesday
         - weekly every Friday
-      holiday_replacement: next day
     - area: Oberurnen
       schedule:
         - weekly every Monday
         - weekly every Thursday
-      holiday_replacement: next day
     - area: Näfels
       schedule:
         - weekly every Tuesday
         - weekly every Friday
-      holiday_replacement: next day
     - area: Mollis
       schedule:
         - weekly every Tuesday
         - weekly every Friday
-      holiday_replacement: next day
     - area: Filzbach
       schedule:
         - weekly every Wednesday
-      holiday_replacement: next day
     - area: Obstalden
       schedule:
         - weekly every Wednesday
-      holiday_replacement: next day
     - area: Mühlehorn
       schedule:
         - weekly every Wednesday
-      holiday_replacement: next day
 
   bulky_goods:
     - area: Bilten
       schedule:
         - weekly every Monday
-      holiday_replacement: next day
     - area: Niederurnen
       schedule:
         - weekly every Friday
-      holiday_replacement: next day
     - area: Oberurnen
       schedule:
         - weekly every Monday
-      holiday_replacement: next day
     - area: Näfels
       schedule:
         - weekly every Tuesday
-      holiday_replacement: next day
     - area: Mollis
       schedule:
         - weekly every Tuesday
-      holiday_replacement: next day
     - area: Filzbach
       schedule:
         - weekly every Wednesday
-      holiday_replacement: next day
     - area: Obstalden
       schedule:
         - weekly every Wednesday
-      holiday_replacement: next day
     - area: Mühlehorn
       schedule:
         - weekly every Wednesday
-      holiday_replacement: next day
 
   organic:
     - area: Bilten
@@ -105,49 +89,41 @@ collections:
         - 2026-01-05 # KW 2
         - 2026-02-09 # KW 7
         - every Monday from 2026-03-16 until 2026-12-04
-      holiday_replacement: next day
     - area: Niederurnen
       schedule:
         - 2026-01-06 # KW 2
         - 2026-02-10 # KW 7
         - every Tuesday from 2026-03-16 until 2026-12-04
-      holiday_replacement: next day
     - area: Oberurnen
       schedule:
         - 2026-01-08 # KW 2
         - 2026-02-12 # KW 7
         - every Thursday from 2026-03-16 until 2026-12-04
-      holiday_replacement: next day
     - area: Näfels
       schedule:
         - 2026-01-05 # KW 2
         - 2026-02-09 # KW 7
         - every Monday from 2026-03-16 until 2026-12-04
-      holiday_replacement: next day
     - area: Mollis
       schedule:
         - 2026-01-08 # KW 2
         - 2026-02-12 # KW 7
         - every Thursday from 2026-03-16 until 2026-12-04
-      holiday_replacement: next day
     - area: Filzbach
       schedule:
         - 2026-01-06 # KW 2
         - 2026-02-10 # KW 7
         - every Tuesday from 2026-03-16 until 2026-12-04
-      holiday_replacement: next day
     - area: Obstalden
       schedule:
         - 2026-01-06 # KW 2
         - 2026-02-10 # KW 7
         - every Tuesday from 2026-03-16 until 2026-12-04
-      holiday_replacement: next day
     - area: Mühlehorn
       schedule:
         - 2026-01-06 # KW 2
         - 2026-02-10 # KW 7
         - every Tuesday from 2026-03-16 until 2026-12-04
-      holiday_replacement: next day
 
   paper:
     - area: Bilten
