@@ -1,0 +1,18 @@
+region: wassen
+name: Wassen
+canton: UR
+bfs: 1220
+area_label: nach Sammelgebiet
+places: [Meien]
+zip: 6484
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/wassen.csv
+
+collections:
+  cardboard: ~
+  organic: ~
+  paper: ~
+  waste: ~

@@ -1,0 +1,17 @@
+region: hospental
+name: Hospental
+canton: UR
+bfs: 1210
+zip: 6493
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/hospental.csv
+
+collections:
+  cardboard: ~
+  metal: ~
+  organic: ~
+  paper: ~
+  waste: ~

@@ -1,0 +1,19 @@
+region: goeschenen
+name: Göschenen
+canton: UR
+bfs: 1208
+area_label: nach Sammelgebiet
+places: [Göscheneralp]
+zip: 6487
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/goeschenen.csv
+
+collections:
+  cardboard: ~
+  metal: ~
+  organic: ~
+  paper: ~
+  waste: ~

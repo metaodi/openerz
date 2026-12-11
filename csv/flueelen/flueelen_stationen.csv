@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"flueelen",6454,"Bei Altersheim Axenstrasse 60",False,False,False,True,"Axenstrasse 60, 6454 Flüelen"
+"flueelen",6454,"bei Lawil Gerüste AG Gotthardstrasse 34",True,True,True,True,"Gotthardstrasse 34, 6454 Flüelen"
+"flueelen",6454,"Buswendeplatz nördlich Gruonbach",True,True,True,False,"Gruonbach, 6454 Flüelen"
+"flueelen",6454,"Lidl Bahnhofstrasse 45",False,False,False,True,"Bahnhofstrasse 45, 6454 Flüelen"

@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"schattdorf",6467,"Dorfstrasse 16",True,True,True,True,"Dorfstrasse 16, 6467 Schattdorf"
+"schattdorf",6467,"Feuerwehrlokal Allmendstrasse",True,True,True,False,"Allmendstrasse, 6467 Schattdorf"
+"schattdorf",6467,"Gandrütti",False,True,True,False,"Gandrütti, 6467 Schattdorf"
+"schattdorf",6467,"Landi Umfahrungsstrasse 24",False,False,False,True,"Umfahrungsstrasse 24, 6467 Schattdorf"
+"schattdorf",6467,"Langgasse bei Rest. Mühle",False,True,True,False,"Langgasse, 6467 Schattdorf"
+"schattdorf",6467,"Tellpark Militärstrasse 9a",False,True,True,True,"Militärstrasse 9a, 6467 Schattdorf"

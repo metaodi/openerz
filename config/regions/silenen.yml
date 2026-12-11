@@ -1,0 +1,19 @@
+region: silenen
+name: Silenen
+canton: UR
+bfs: 1216
+area_label: nach Sammelgebiet
+places: [Amsteg, Bristen]
+zip: 6473
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/silenen.csv
+
+collections:
+  cardboard: ~
+  metal: ~
+  organic: ~
+  paper: ~
+  waste: ~

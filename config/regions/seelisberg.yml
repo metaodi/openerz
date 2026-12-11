@@ -1,0 +1,15 @@
+region: seelisberg
+name: Seelisberg
+canton: UR
+bfs: 1215
+zip: 6377
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/seelisberg.csv
+
+collections:
+  organic: ~
+  paper: ~
+  waste: ~
