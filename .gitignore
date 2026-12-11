@@ -189,3 +189,4 @@ docs/**/*.quarto_ipynb
 !csv/emmetten/emmetten_stationen.csv
 !csv/dallenwil/dallenwil_stationen.csv
 !csv/wolfenschiessen/wolfenschiessen_stationen.csv
+!csv/glarus-nord/glarus-nord_stationen.csv
