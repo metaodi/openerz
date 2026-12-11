@@ -177,6 +177,7 @@ docs/**/*.quarto_ipynb
 !csv/sachseln/sachseln_stationen.csv
 !csv/sarnen/sarnen_stationen.csv
 !csv/bonstetten/bonstetten_stationen.csv
+!csv/chur/chur_stationen.csv
 !csv/bever/bever_stationen.csv
 !csv/celerina/celerina_stationen.csv
 !csv/pontresina/pontresina_stationen.csv
