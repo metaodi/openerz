@@ -36,6 +36,8 @@ Neu sind auch **Appenzell Ausserrhoden**, **Appenzell Innerrhoden** und Gemeinde
 
 Erstmals dabei ist auch der **Kanton Uri**, und zwar komplett: Alle 19 Gemeinden des Verbands [ZAKU](https://www.zaku.ch/) – **Altdorf**, **Andermatt**, **Attinghausen**, **Bürglen**, **Erstfeld**, **Flüelen**, **Göschenen**, **Gurtnellen**, **Hospental**, **Isenthal**, **Realp**, **Schattdorf**, **Seedorf** (mit Bauen), **Seelisberg**, **Silenen**, **Sisikon**, **Spiringen** (mit dem Urnerboden), **Unterschächen** und **Wassen** – mit Abfuhrterminen 2026 und 2027 sowie den Sammelstellen. Wo eine Gemeinde mehrere Sammelgebiete hat, wählt man das Gebiet. Für 2027 fehlen in der Quelle noch die Kartonsammlung in Andermatt und Wassen, die Papiersammlung in Seelisberg und auf dem Urnerboden die Kehrichttermine ab November.
 
+Neu ist auch der Kanton Graubünden mit 46 Gemeinden dabei: **Chur** (die Termine hängen von der Strasse ab), **Landquart**, **Maienfeld**, **Samnaun** (vorerst nur Altpapier), 30 Gemeinden des Abfallverbands [AVM Mittelbünden](https://www.avm-gr.ch/) (u.a. **Domat/Ems**, **Thusis**, **Surses**, **Rheinwald** und **Bergün Filisur**) sowie alle 12 Gemeinden der [Region Maloja](https://www.regio-maloja.ch/) (u.a. **St. Moritz**, **Pontresina**, **Samedan** und **Bregaglia**). In der Region Maloja sind die Termine die Leerungen der Sammelstellen und reichen bis Ende Mai 2027.
+
 | Gemeinde | Abfallarten | Daten bis |
 |----------|-------------|-----------|
 | Alpnach | Kehricht | 31.01.2027 |
@@ -114,6 +116,12 @@ Erstmals dabei ist auch der **Kanton Uri**, und zwar komplett: Alle 19 Gemeinden
 | Zug | Kehricht, Grüngut, Altpapier, Karton, Häckseldienst | 31.12.2027 |
 | Bern | Kehricht, Grüngut, Altpapier, Sperrgut | 31.12.2027 |
 | Gemeinden der KVA Thurgau (70) | Kehricht, je nach Gemeinde Grüngut, Altpapier, Karton, Häckseldienst | 31.12.2027 |
+| Gemeinden des AVM (30) | Kehricht, je nach Ort Altpapier, Karton, Sonderabfall | 31.12.2027 |
+| Chur | Grüngut, Altpapier, Karton | 31.12.2027 |
+| Landquart | Kehricht, Grüngut, Altpapier, Karton, Sperrgut | 31.12.2027 |
+| Maienfeld | Kehricht (Gewerbe), Grüngut, Altpapier | 31.12.2027 |
+| Gemeinden der Region Maloja (12) | Kehricht, je nach Gemeinde Altpapier, Karton | 31.05.2027 |
+| Samnaun | Altpapier | 03.06.2027 |
 | Beckenried | Kehricht, Grüngut, Sperrgut, Häckseldienst | 31.12.2027 |
 | Buochs | Kehricht, Grüngut, Sperrgut, Häckseldienst | 31.12.2027 |
 | Dallenwil | Kehricht, Grüngut, Sperrgut, Metall | 31.12.2027 |

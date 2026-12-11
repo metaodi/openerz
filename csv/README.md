@@ -18,16 +18,19 @@ The calendar must be available as CSV with the following structure to ensure the
     - `adliswil`
     - `aesch-bl`
     - `affeltrangen`
+    - `albula-alvra`
     - `alpnach`
     - `altdorf-ur`
     - `altnau`
     - `amlikon-bissegg`
     - `amriswil`
+    - `andeer`
     - `andermatt`
     - `andwil`
     - `appenzell`
     - `arbon`
     - `attinghausen`
+    - `avers`
     - `baar`
     - `basadingen-schlattingen`
     - `basel`
@@ -35,14 +38,18 @@ The calendar must be available as CSV with the following structure to ensure the
     - `beckenried`
     - `berg-sg`
     - `berg-tg`
+    - `berguen-filisur`
     - `berlingen`
     - `bern`
     - `bettingen`
+    - `bever`
     - `birmensdorf`
     - `birwinken`
     - `bischofszell`
+    - `bonaduz`
     - `bonstetten`
     - `bottighofen`
+    - `bregaglia`
     - `buch-am-irchel`
     - `buch-sh`
     - `buchrain`
@@ -52,7 +59,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buerglen-ur`
     - `buochs`
     - `bussnang`
+    - `cazis`
+    - `celerina`
     - `cham`
+    - `chur`
     - `dachsen`
     - `daeniken`
     - `dallenwil`
@@ -60,6 +70,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `diessenhofen`
     - `dietlikon`
     - `dietwil`
+    - `domat-ems`
+    - `domleschg`
     - `dozwil`
     - `duebendorf`
     - `dulliken`
@@ -79,10 +91,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `erstfeld`
     - `eschenz`
     - `felben-wellhausen`
+    - `felsberg`
+    - `ferrera`
     - `feuerthalen`
+    - `flerden`
     - `flueelen`
     - `frauenfeld`
     - `freienbach`
+    - `fuerstenau`
     - `fulenbach`
     - `gachnang`
     - `gais`
@@ -139,18 +155,24 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kradolf-schoenenberg`
     - `kreuzlingen`
     - `kriens`
+    - `la-punt-chamues-ch`
+    - `landquart`
     - `langnau`
     - `langrickenbach`
+    - `lantsch-lenz`
     - `lengwil`
     - `lommis`
     - `lufingen`
     - `lungern`
     - `lutzenberg`
     - `luzern`
+    - `madulain`
     - `maennedorf`
     - `maerstetten`
+    - `maienfeld`
     - `malters`
     - `mammern`
+    - `masein`
     - `matzingen`
     - `meggen`
     - `meierskappel`
@@ -158,6 +180,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `moerschwil`
     - `muellheim`
     - `muensterlingen`
+    - `muntogna-da-schons`
     - `muolen`
     - `muttenz`
     - `neuheim`
@@ -174,10 +197,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pfaeffikon`
     - `pfeffingen`
     - `pfyn`
+    - `pontresina`
     - `ramsen`
     - `raperswilen`
     - `realp`
     - `rehetobel`
+    - `rhaezuens`
+    - `rheinwald`
     - `richterswil`
     - `rickenbach-so`
     - `rickenbach-zh`
@@ -186,20 +212,27 @@ The calendar must be available as CSV with the following structure to ensure the
     - `risch`
     - `roggwil-tg`
     - `romanshorn`
+    - `rongellen`
     - `root`
     - `rorbas`
     - `rorschach`
     - `rorschacherberg`
+    - `rothenbrunnen`
     - `rothenburg`
     - `rueschlikon`
+    - `s-chanf`
     - `sachseln`
     - `salenstein`
     - `salmsach`
+    - `samedan`
+    - `samnaun`
     - `sarnen`
     - `schaffhausen`
+    - `scharans`
     - `schattdorf`
     - `schlatt-tg`
     - `schlieren`
+    - `schmitten-gr`
     - `schoefflisdorf`
     - `schoenengrund`
     - `schoenenwerd`
@@ -212,10 +245,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `seon`
     - `seuzach`
     - `silenen`
+    - `sils-im-domleschg`
+    - `sils-im-engadin`
+    - `silvaplana`
     - `sisikon`
     - `sommeri`
     - `speicher`
     - `spiringen`
+    - `st-moritz`
     - `staefa`
     - `stallikon`
     - `stans`
@@ -227,14 +264,20 @@ The calendar must be available as CSV with the following structure to ensure the
     - `steinhausen`
     - `stettfurt`
     - `stgallen`
+    - `sufers`
     - `sulgen`
     - `sursee`
+    - `surses`
     - `taegerwilen`
+    - `tamins`
     - `teufen`
     - `thal`
     - `thalwil`
     - `thundorf`
+    - `thusis`
+    - `trin`
     - `trogen`
+    - `tschappina`
     - `tuebach`
     - `udligenswil`
     - `uesslingen-buch`
@@ -244,6 +287,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `unterengstringen`
     - `unterschaechen`
     - `urdorf`
+    - `urmein`
     - `urnaesch`
     - `uster`
     - `uttwil`
@@ -276,8 +320,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wollerau`
     - `zell`
     - `zihlschlacht-sitterdorf`
+    - `zillis-reischen`
     - `zollikon`
     - `zug`
+    - `zuoz`
     - `zurich`
 2. `zip`, sometimes a zip code is given
     - `8038`
@@ -313,6 +359,7 @@ The collection stations must be available as CSV with the following structure:
     - `aesch-bl`
     - `alpnach`
     - `altdorf-ur`
+    - `andeer`
     - `andermatt`
     - `andwil`
     - `appenzell`
@@ -324,6 +371,7 @@ The collection stations must be available as CSV with the following structure:
     - `berg-sg`
     - `bern`
     - `bettingen`
+    - `bever`
     - `birmensdorf`
     - `bonstetten`
     - `buch-am-irchel`
@@ -332,13 +380,17 @@ The collection stations must be available as CSV with the following structure:
     - `buelach`
     - `buerglen-ur`
     - `buochs`
+    - `cazis`
+    - `celerina`
     - `cham`
+    - `chur`
     - `dachsen`
     - `daeniken`
     - `dallenwil`
     - `dierikon`
     - `dietlikon`
     - `dietwil`
+    - `domleschg`
     - `duebendorf`
     - `dulliken`
     - `ebikon`
@@ -352,7 +404,9 @@ The collection stations must be available as CSV with the following structure:
     - `ennetmoos`
     - `erlenbach`
     - `erstfeld`
+    - `felsberg`
     - `feuerthalen`
+    - `flerden`
     - `flueelen`
     - `freienbach`
     - `fulenbach`
@@ -395,17 +449,22 @@ The collection stations must be available as CSV with the following structure:
     - `kilchberg`
     - `kloten`
     - `kriens`
+    - `la-punt-chamues-ch`
+    - `landquart`
     - `langnau`
     - `lufingen`
     - `lungern`
     - `lutzenberg`
     - `luzern`
     - `maennedorf`
+    - `maienfeld`
     - `malters`
+    - `masein`
     - `meggen`
     - `meierskappel`
     - `menzingen`
     - `moerschwil`
+    - `muntogna-da-schons`
     - `muolen`
     - `muttenz`
     - `neuheim`
@@ -420,6 +479,7 @@ The collection stations must be available as CSV with the following structure:
     - `opfikon`
     - `pfaeffikon`
     - `pfeffingen`
+    - `pontresina`
     - `realp`
     - `rehetobel`
     - `richterswil`
@@ -434,9 +494,12 @@ The collection stations must be available as CSV with the following structure:
     - `rorschacherberg`
     - `rothenburg`
     - `rueschlikon`
+    - `s-chanf`
     - `sachseln`
+    - `samnaun`
     - `sarnen`
     - `schaffhausen`
+    - `scharans`
     - `schattdorf`
     - `schlieren`
     - `schoefflisdorf`
@@ -450,9 +513,13 @@ The collection stations must be available as CSV with the following structure:
     - `seon`
     - `seuzach`
     - `silenen`
+    - `sils-im-domleschg`
+    - `sils-im-engadin`
+    - `silvaplana`
     - `sisikon`
     - `speicher`
     - `spiringen`
+    - `st-moritz`
     - `staefa`
     - `stallikon`
     - `stans`
@@ -465,6 +532,7 @@ The collection stations must be available as CSV with the following structure:
     - `teufen`
     - `thal`
     - `thalwil`
+    - `thusis`
     - `trogen`
     - `tuebach`
     - `udligenswil`
@@ -1073,3 +1141,34 @@ The list is incomplete: ZEBA shows all Quartiersammelstellen only in the map of 
 The household waste of the 7 municipalities of the canton of Obwalden (`alpnach`, `engelberg`, `giswil`, `kerns`, `lungern`, `sachseln` and `sarnen`) is collected by the [EZV Obwalden](https://www.ezvow.ch), which publishes one [PDF calendar per municipality](https://www.ezvow.ch/kehrichtabfuhrtage.html).
 The data is transferred manually into rules in the config files in `config/regions/`, including the replacement dates of the calendars.
 No dates for other kinds of waste were found, they are brought to the collection points. The stations are taken from the pages of the collection points on ezvow.ch.
+
+### Graubünden: AVM Mittelbünden
+
+`csv/avm/avm.py` reads the calendar of the [AVM](https://abfall.avm-gr.ch/) (waste, cardboard and paper) for 30 municipalities,
+the localities are the areas. The online calendar lacks the cardboard collection 2027 for some localities: `csv/avm/avm_zusatz.yml`
+adds it, together with the special waste collection, from the PDF plans of the AVM (to be updated by hand every year).
+Collection stations are taken from the leaflets and websites of the municipalities.
+
+### Graubünden: Region Maloja
+
+Rules from the joint collection plans (PDF) of the [Region Maloja](https://www.regio-maloja.ch/abfallbewirtschaftung),
+which run from June to May. Collection stations are taken from the websites of the municipalities.
+
+### Chur
+
+The dates are taken from the collection plan 2027 (PDF, https://www.chur.ch/_doc/7415059, in `csv/chur/chur.py`), the mapping
+street -> tour from https://www.chur.ch/abfallstrassenabschnitte. Collection stations from https://www.chur.ch/abfallorte and the plan.
+
+### Landquart
+
+Rules from the waste calendar 2027 (https://www.landquart.ch/dl/38301/), collection stations from the calendar and
+the leaflet https://www.landquart.ch/dl/1219/.
+
+### Maienfeld
+
+Rules from the preliminary version of the waste leaflet 2027, see https://www.maienfeld.ch/entsorgung.
+
+### Samnaun
+
+Paper collection from the table on https://www.samnaun.swiss/abfalldaten (`csv/samnaun/samnaun.py`),
+collection stations from https://www.samnaun.swiss/abfallorte.

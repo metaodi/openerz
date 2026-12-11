@@ -1,0 +1,17 @@
+region: tamins
+name: "Tamins"
+canton: GR
+bfs: 3733
+zip: 7015
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/tamins.csv
+
+# Termine aus csv/avm/avm.py
+collections:
+  cardboard: ~
+  paper: ~
+  special: ~
+  waste: ~

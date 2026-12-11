@@ -1,0 +1,52 @@
+region: bever
+name: Bever
+canton: GR
+bfs: 3781
+zip: 7502
+start_date: 2026-06-01
+# Die Sammelpläne laufen vom 1. Juni 2026 bis 31. Mai 2027
+end_date: 2027-05-31
+status: done
+
+# Quelle: Sammelpläne Hauskehricht, Papier und Karton 01.06.2026 - 31.05.2027 der Region Maloja (ABVO)
+# https://www.regio-maloja.ch/abfallbewirtschaftung
+# Die Daten sind die Abholungen der öffentlichen Sammelstellen/Moloks, aus den PDF-Rastern ausgelesen.
+# Karton wird nach Bedarf abgeholt (keine Termine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+        - 2026-12-24  # Thu, statt des Regeltags
+        - 2026-12-31  # Thu, statt des Regeltags
+        - 2027-03-25  # Thu, statt des Regeltags
+      description: "Leerung der Sammelstellen/Moloks"
+      exclude:
+        - 2026-11-06 # laut Plan keine Abholung
+        - 2026-11-13 # laut Plan keine Abholung
+        - 2026-11-20 # laut Plan keine Abholung
+        - 2026-11-27 # laut Plan keine Abholung
+        - 2026-12-04 # laut Plan keine Abholung
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+        - 2027-04-09 # laut Plan keine Abholung
+        - 2027-04-16 # laut Plan keine Abholung
+        - 2027-04-23 # laut Plan keine Abholung
+        - 2027-04-30 # laut Plan keine Abholung
+        - 2027-05-07 # laut Plan keine Abholung
+        - 2027-05-14 # laut Plan keine Abholung
+        - 2027-05-21 # laut Plan keine Abholung
+        - 2027-05-28 # laut Plan keine Abholung
+
+  paper:
+    - schedule:
+        - weekly every Thursday
+        - 2026-07-29  # Wed, statt des Regeltags
+        - 2026-12-23  # Wed, statt des Regeltags
+        - 2027-05-05  # Wed, statt des Regeltags
+      description: "Leerung der Sammelstellen/Moloks"
+      exclude:
+        - 2026-07-30 # laut Plan keine Abholung
+        - 2026-12-24 # laut Plan keine Abholung
+        - 2027-05-06 # Auffahrt

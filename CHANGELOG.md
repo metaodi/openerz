@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of 46 municipalities of the canton of Graubünden for 2027: the 30 municipalities of the AVM Mittelbünden (script `csv/avm/avm.py`), the 12 municipalities of the Region Maloja (rules from the joint collection plans, until May 2027), `chur` (areas are the streets), `landquart`, `maienfeld` and `samnaun` (paper only), partly with collection stations
 - New regions `glarus`, `glarus-nord` and `glarus-sued` (canton of Glarus) for 2026: rules from the recycling calendars and collection plans (PDF) of the municipalities (areas are the districts: 4 in Glarus, 8 in Glarus Nord, 16 in Glarus Süd), with collection stations. The calendars 2027 are not yet published
 - New regions `beckenried`, `buochs`, `dallenwil`, `emmetten`, `ennetbuergen`, `ennetmoos`, `hergiswil`, `oberdorf-nw`, `stans`, `stansstad` and `wolfenschiessen` (all municipalities of the canton of Nidwalden) for 2027: rules from the PDF calendars of the KehrichtVerwertungsVerband Nidwalden, with collection stations
 - New regions of the 19 municipalities of the canton of Uri based on the JSON API of the ZAKU Sammelkalender: `altdorf-ur`, `andermatt`, `attinghausen`, `buerglen-ur`, `erstfeld`, `flueelen`, `goeschenen`, `gurtnellen`, `hospental`, `isenthal`, `realp`, `schattdorf`, `seedorf-ur`, `seelisberg`, `silenen`, `sisikon`, `spiringen`, `unterschaechen` and `wassen`. The area is the collection area (Sammelgebiet). Collection stations from recycling-map.ch
