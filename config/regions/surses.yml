@@ -1,0 +1,19 @@
+region: surses
+name: "Surses"
+canton: GR
+bfs: 3543
+area_label: Ortschaften
+places: ["Bivio", "Cunter", "Marmorera", "Mulegns", "Riom-Parsonz", "Salouf", "Savognin", "Sur", "Tinizong-Rona"]
+zip: 7460
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/surses.csv
+
+# Termine aus csv/avm/avm.py
+collections:
+  cardboard: ~
+  paper: ~
+  special: ~
+  waste: ~

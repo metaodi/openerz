@@ -185,3 +185,16 @@ docs/**/*.quarto_ipynb
 !csv/sils-im-engadin/sils-im-engadin_stationen.csv
 !csv/silvaplana/silvaplana_stationen.csv
 !csv/st-moritz/st-moritz_stationen.csv
+!csv/landquart/landquart_stationen.csv
+!csv/samnaun/samnaun_stationen.csv
+!csv/andeer/andeer_stationen.csv
+!csv/cazis/cazis_stationen.csv
+!csv/domleschg/domleschg_stationen.csv
+!csv/felsberg/felsberg_stationen.csv
+!csv/flerden/flerden_stationen.csv
+!csv/masein/masein_stationen.csv
+!csv/muntogna-da-schons/muntogna-da-schons_stationen.csv
+!csv/scharans/scharans_stationen.csv
+!csv/sils-im-domleschg/sils-im-domleschg_stationen.csv
+!csv/thusis/thusis_stationen.csv
+!csv/maienfeld/maienfeld_stationen.csv
