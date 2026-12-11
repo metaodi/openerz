@@ -1,0 +1,27 @@
+name: Frage oder Rückmeldung
+description: Eine Frage, ein Problem, Feedback oder eine Idee zu OpenERZ.
+title: "Rückmeldung: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deine Rückmeldung! Ohne GitHub-Konto geht es auch über das Formular auf
+        [metaodi.ch/openerz/feedback](https://metaodi.ch/openerz/feedback.html).
+  - type: dropdown
+    id: art
+    attributes:
+      label: Worum geht es?
+      options: [Frage, Problem, Feedback, Idee, Sonstiges]
+    validations:
+      required: true
+  - type: input
+    id: gemeinde
+    attributes:
+      label: Gemeinde (optional)
+  - type: textarea
+    id: nachricht
+    attributes:
+      label: Nachricht
+    validations:
+      required: true

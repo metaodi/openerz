@@ -10,6 +10,7 @@ Kleiner Dienst hinter der Seite [«Gemeinde hinzufügen/ändern»](https://metao
 | `GET /gemeinden` | Gemeinden mit Status aus `research/gemeinden.csv` und `config/regions/` |
 | `POST /preview` | Region-Config (YAML, Feld `yaml`) validieren, Termine und durch Ausnahmen entfallene Termine zurückgeben |
 | `POST /issue` | Vorschlag als GitHub-Issue erfassen (Formular) |
+| `POST /feedback` | allgemeine Rückmeldung (Frage, Problem, Feedback, Idee) als GitHub-Issue erfassen (`docs/feedback.qmd`), Gemeinde optional |
 | `GET /feiertage?jahr=2027&kanton=ZH` | Feiertage für den Regel-Editor aus `config/holidays.yml` (`default`: im Kanton vorausgewählt) |
 | `GET /regionen/<region>` | aktuelle Config einer Region von GitHub (`main`), mit Kommentaren, für den Regel-Editor |
 | `POST /pr` | Pull Request aus dem Regel-Editor: neue Region (`modus: neu`) oder geänderte Regeln (`modus: aendern`) |
@@ -57,6 +58,7 @@ Tests: `uv run python -m unittest discover -s test/python`
 | `SUBMIT_REPO` | `metaodi/openerz` | |
 | `SUBMIT_ALLOWED_ORIGINS` | `https://metaodi.ch` + localhost | kommagetrennt |
 | `SUBMIT_LABELS` | `neue-gemeinde` | Labels neuer Gemeinden (Issues und PRs), kommagetrennt |
+| `SUBMIT_FEEDBACK_LABELS` | `feedback` | Labels der Rückmeldungen (dazu ein Label pro Art: `frage`, `problem`, …) |
 | `SUBMIT_UPDATE_LABELS` | `data-update` | Labels von PRs, die eine Region ändern |
 | `SUBMIT_BASE_BRANCH` | `main` | |
 | `SUBMIT_PULLS_PER_HOUR` | `3` | pro IP |

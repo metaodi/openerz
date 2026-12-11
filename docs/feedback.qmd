@@ -1,0 +1,87 @@
+---
+pagetitle: "Frage oder Rückmeldung – OpenERZ"
+description: "Eine Frage, ein Problem, Feedback oder eine Idee zu OpenERZ? Schreib uns – ganz ohne Konto."
+page-layout: custom
+anchor-sections: false
+---
+
+```{=html}
+<section class="oe-section" id="feedback" aria-labelledby="feedback-title">
+  <div class="oe-container oe-container--narrow">
+    <div class="oe-section__head">
+      <p class="eyebrow">Mitmachen</p>
+      <h1 id="feedback-title">Frage oder Rückmeldung</h1>
+      <p class="lead">Du hast eine Frage, ein Problem gefunden oder möchtest Feedback geben? Schreib uns – ein Konto brauchst du nicht. Möchtest du eine Gemeinde hinzufügen oder ändern? Dann geht es <a href="mitmachen.html">hier</a> weiter.</p>
+    </div>
+
+    <div class="mm-notice" id="fb-offline" role="status" hidden>
+      Das Formular ist im Moment nicht erreichbar. Du kannst deine Rückmeldung direkt
+      <a href="https://github.com/metaodi/openerz/issues/new?template=feedback.yml" rel="noopener">auf GitHub erfassen</a>
+      (dafür brauchst du ein GitHub-Konto).
+    </div>
+
+    <form class="oe-card mm-form" id="fb-form" novalidate data-api="https://openerz-submit.fly.dev">
+      <fieldset class="field mm-fieldset">
+        <legend class="label">Worum geht es? <span class="mm-req" aria-hidden="true">*</span></legend>
+        <div class="mm-options">
+          <label class="mm-option"><input type="radio" name="art" value="frage"><span><strong>Frage</strong><small>Ich verstehe etwas nicht oder suche eine Information</small></span></label>
+          <label class="mm-option"><input type="radio" name="art" value="problem"><span><strong>Problem</strong><small>Ein Termin, die Webseite oder die API stimmt nicht</small></span></label>
+          <label class="mm-option"><input type="radio" name="art" value="feedback"><span><strong>Feedback</strong><small>Lob, Kritik oder ein Eindruck</small></span></label>
+          <label class="mm-option"><input type="radio" name="art" value="idee"><span><strong>Idee</strong><small>Ein Wunsch oder Vorschlag</small></span></label>
+          <label class="mm-option"><input type="radio" name="art" value="sonstiges"><span><strong>Sonstiges</strong><small>Etwas anderes</small></span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="fb-gemeinde">Gemeinde <span class="muted">(optional)</span></label>
+        <input id="fb-gemeinde" name="gemeinde" type="text" list="fb-gemeinden" autocomplete="off" maxlength="80" placeholder="z.B. Bülach – auch Gemeinden, die es noch nicht gibt">
+        <datalist id="fb-gemeinden"></datalist>
+      </div>
+
+      <div class="field">
+        <label for="fb-nachricht">Nachricht <span class="mm-req" aria-hidden="true">*</span></label>
+        <textarea id="fb-nachricht" name="nachricht" rows="6" maxlength="3000" required placeholder="Was möchtest du uns mitteilen? Bei einem Problem: Welcher Termin oder welche Abfrage ist betroffen?"></textarea>
+      </div>
+
+      <div class="mm-row">
+        <div class="field">
+          <label for="fb-rolle">Ich bin … <span class="muted">(optional)</span></label>
+          <div class="select">
+            <select id="fb-rolle" name="rolle">
+              <option value="">keine Angabe</option>
+              <option value="einwohner">Einwohner/in</option>
+              <option value="gemeinde">bei der Gemeindeverwaltung</option>
+              <option value="andere">andere</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="fb-name">Name oder Kürzel <span class="muted">(optional, öffentlich)</span></label>
+          <input id="fb-name" name="name" type="text" maxlength="80" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="mm-hp" aria-hidden="true">
+        <label for="fb-website">Website</label>
+        <input id="fb-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div id="fb-captcha"></div>
+      <p class="mm-error" id="fb-error" role="alert" hidden></p>
+
+      <div class="mm-actions">
+        <button type="submit" class="oe-btn oe-btn--primary oe-btn--lg" id="fb-submit">Rückmeldung senden</button>
+        <p class="hint">Deine Rückmeldung wird öffentlich als <a href="https://github.com/metaodi/openerz/issues?q=label%3Afeedback" rel="noopener">Issue auf GitHub</a> sichtbar. Schreib deshalb keine persönlichen Daten wie E-Mail oder Telefonnummer hinein. Antworten geben wir als Kommentar im Issue.</p>
+      </div>
+    </form>
+
+    <div class="oe-card mm-done" id="fb-done" tabindex="-1" hidden>
+      <h2>Danke!</h2>
+      <p id="fb-done-text">Deine Rückmeldung ist angekommen.</p>
+      <p><a class="oe-btn oe-btn--ghost" href="feedback.html">Weitere Rückmeldung</a> <a class="oe-btn oe-btn--ghost" href="mitmachen.html">Gemeinde melden</a></p>
+    </div>
+  </div>
+</section>
+
+<script src="assets/js/feedback.js" defer></script>
+```
