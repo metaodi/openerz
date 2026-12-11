@@ -19,12 +19,15 @@ The calendar must be available as CSV with the following structure to ensure the
     - `aesch-bl`
     - `affeltrangen`
     - `alpnach`
+    - `altdorf-ur`
     - `altnau`
     - `amlikon-bissegg`
     - `amriswil`
+    - `andermatt`
     - `andwil`
     - `appenzell`
     - `arbon`
+    - `attinghausen`
     - `baar`
     - `basadingen-schlattingen`
     - `basel`
@@ -46,6 +49,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buehler`
     - `buelach`
     - `buerglen-tg`
+    - `buerglen-ur`
     - `buochs`
     - `bussnang`
     - `cham`
@@ -72,9 +76,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `erlen`
     - `erlenbach`
     - `ermatingen`
+    - `erstfeld`
     - `eschenz`
     - `felben-wellhausen`
     - `feuerthalen`
+    - `flueelen`
     - `frauenfeld`
     - `freienbach`
     - `fulenbach`
@@ -88,6 +94,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `glarus-nord`
     - `glarus-sued`
     - `glattfelden`
+    - `goeschenen`
     - `goldach`
     - `gossau-zh`
     - `gottlieben`
@@ -95,6 +102,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `grub-ar`
     - `guettingen`
     - `gunzgen`
+    - `gurtnellen`
     - `haegendorf`
     - `haeggenschwil`
     - `hauptwil-gottshaus`
@@ -115,11 +123,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `horgen`
     - `horn`
     - `horw`
+    - `hospental`
     - `huenenberg`
     - `huettlingen`
     - `huettwilen`
     - `hundwil`
     - `inwil`
+    - `isenthal`
     - `kappel-so`
     - `kemmental`
     - `kerns`
@@ -166,6 +176,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pfyn`
     - `ramsen`
     - `raperswilen`
+    - `realp`
     - `rehetobel`
     - `richterswil`
     - `rickenbach-so`
@@ -186,6 +197,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `salmsach`
     - `sarnen`
     - `schaffhausen`
+    - `schattdorf`
     - `schlatt-tg`
     - `schlieren`
     - `schoefflisdorf`
@@ -195,10 +207,15 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schwarzenberg`
     - `schwellbrunn`
     - `schwerzenbach`
+    - `seedorf-ur`
+    - `seelisberg`
     - `seon`
     - `seuzach`
+    - `silenen`
+    - `sisikon`
     - `sommeri`
     - `speicher`
+    - `spiringen`
     - `staefa`
     - `stallikon`
     - `stans`
@@ -225,6 +242,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `unteraegeri`
     - `untereggen`
     - `unterengstringen`
+    - `unterschaechen`
     - `urdorf`
     - `urnaesch`
     - `uster`
@@ -242,6 +260,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wallisellen`
     - `wangen-bruttisellen`
     - `warth-weiningen`
+    - `wassen`
     - `weggis`
     - `weinfelden`
     - `wettingen`
@@ -293,8 +312,11 @@ The collection stations must be available as CSV with the following structure:
     - `adliswil`
     - `aesch-bl`
     - `alpnach`
+    - `altdorf-ur`
+    - `andermatt`
     - `andwil`
     - `appenzell`
+    - `attinghausen`
     - `baar`
     - `basel`
     - `bassersdorf`
@@ -308,6 +330,7 @@ The collection stations must be available as CSV with the following structure:
     - `buchrain`
     - `buehler`
     - `buelach`
+    - `buerglen-ur`
     - `buochs`
     - `cham`
     - `dachsen`
@@ -328,7 +351,9 @@ The collection stations must be available as CSV with the following structure:
     - `ennetbuergen`
     - `ennetmoos`
     - `erlenbach`
+    - `erstfeld`
     - `feuerthalen`
+    - `flueelen`
     - `freienbach`
     - `fulenbach`
     - `gais`
@@ -340,10 +365,12 @@ The collection stations must be available as CSV with the following structure:
     - `glarus-nord`
     - `glarus-sued`
     - `glattfelden`
+    - `goeschenen`
     - `goldach`
     - `gossau-zh`
     - `grub-ar`
     - `gunzgen`
+    - `gurtnellen`
     - `haegendorf`
     - `haeggenschwil`
     - `heiden`
@@ -358,9 +385,11 @@ The collection stations must be available as CSV with the following structure:
     - `horgen`
     - `horn`
     - `horw`
+    - `hospental`
     - `huenenberg`
     - `hundwil`
     - `inwil`
+    - `isenthal`
     - `kappel-so`
     - `kerns`
     - `kilchberg`
@@ -391,6 +420,7 @@ The collection stations must be available as CSV with the following structure:
     - `opfikon`
     - `pfaeffikon`
     - `pfeffingen`
+    - `realp`
     - `rehetobel`
     - `richterswil`
     - `rickenbach-so`
@@ -407,6 +437,7 @@ The collection stations must be available as CSV with the following structure:
     - `sachseln`
     - `sarnen`
     - `schaffhausen`
+    - `schattdorf`
     - `schlieren`
     - `schoefflisdorf`
     - `schoenengrund`
@@ -414,9 +445,14 @@ The collection stations must be available as CSV with the following structure:
     - `schwarzenberg`
     - `schwellbrunn`
     - `schwerzenbach`
+    - `seedorf-ur`
+    - `seelisberg`
     - `seon`
     - `seuzach`
+    - `silenen`
+    - `sisikon`
     - `speicher`
+    - `spiringen`
     - `staefa`
     - `stallikon`
     - `stans`
@@ -436,6 +472,7 @@ The collection stations must be available as CSV with the following structure:
     - `unteraegeri`
     - `untereggen`
     - `unterengstringen`
+    - `unterschaechen`
     - `urdorf`
     - `urnaesch`
     - `uster`
@@ -449,6 +486,7 @@ The collection stations must be available as CSV with the following structure:
     - `waldstatt`
     - `wallisellen`
     - `wangen-bruttisellen`
+    - `wassen`
     - `weggis`
     - `wettingen`
     - `wettswil`
@@ -945,6 +983,12 @@ Steinach has no categories in the app yet and is not included, in Gais the feeds
 
 The map of the app has no collection points (the category «Sammelstellen» is empty in all municipalities), the stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `a-region_stationen.py` (run manually).
 The municipal collection points with oil, glass, metal or textiles are assigned to the region by the community of the point. The list may be incomplete (e.g. the Giftsammelstelle in Trogen has none of these materials, Oberegg is not part of the regions).
+
+### ZAKU (Kanton Uri)
+
+The 19 municipalities of the canton of Uri publish their collection dates in the [Sammelkalender of ZAKU](https://zaku.sammelkalender.ch/) with a JSON API.
+The script [`zaku.py`](https://github.com/metaodi/openerz/blob/main/csv/zaku/zaku.py) writes one region per municipality, the areas are the Sammelgebiete.
+The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `zaku_stationen.py` (run manually).
 
 ### Zell ZH
 

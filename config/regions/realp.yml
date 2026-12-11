@@ -1,0 +1,16 @@
+region: realp
+name: Realp
+canton: UR
+bfs: 1212
+zip: 6491
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/realp.csv
+
+collections:
+  cardboard: ~
+  organic: ~
+  paper: ~
+  waste: ~

@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"buerglen-ur",6463,"Aula Schulhausplatz",False,True,True,False,"Schulhausplatz, 6463 Bürglen"
+"buerglen-ur",6463,"Brügg",True,True,True,False,"Brügg, 6463 Bürglen"
+"buerglen-ur",6463,"EWA Kurve Klausenstrasse",False,True,True,False,"Klausenstrasse, 6463 Bürglen"
+"buerglen-ur",6463,"Klausenstrasse 165",False,False,False,True,"Klausenstrasse 165, 6463 Bürglen"
+"buerglen-ur",6463,"Urnertor Gotthardstrasse 67",False,True,False,False,"Gotthardstrasse 67, 6463 Bürglen"

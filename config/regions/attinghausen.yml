@@ -1,0 +1,16 @@
+region: attinghausen
+name: Attinghausen
+canton: UR
+bfs: 1203
+zip: 6468
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/attinghausen.csv
+
+collections:
+  cardboard: ~
+  organic: ~
+  paper: ~
+  waste: ~
