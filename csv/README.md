@@ -29,6 +29,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
+    - `beckenried`
     - `berg-sg`
     - `berg-tg`
     - `berlingen`
@@ -45,10 +46,12 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buehler`
     - `buelach`
     - `buerglen-tg`
+    - `buochs`
     - `bussnang`
     - `cham`
     - `dachsen`
     - `daeniken`
+    - `dallenwil`
     - `dierikon`
     - `diessenhofen`
     - `dietlikon`
@@ -62,7 +65,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `elsau`
     - `embrach`
     - `emmen`
+    - `emmetten`
     - `engelberg`
+    - `ennetbuergen`
+    - `ennetmoos`
     - `erlen`
     - `erlenbach`
     - `ermatingen`
@@ -95,6 +101,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `hemishofen`
     - `henggart`
     - `herdern`
+    - `hergiswil`
     - `herisau`
     - `herrliberg`
     - `hinwil`
@@ -145,6 +152,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `neunforn`
     - `nuerensdorf`
     - `oberaegeri`
+    - `oberdorf-nw`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
@@ -191,6 +199,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `speicher`
     - `staefa`
     - `stallikon`
+    - `stans`
+    - `stansstad`
     - `starrkirch-wil`
     - `steckborn`
     - `stein-am-rhein`
@@ -240,6 +250,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wil-zh`
     - `winterthur`
     - `wittenbach`
+    - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
     - `zell`
@@ -285,6 +296,7 @@ The collection stations must be available as CSV with the following structure:
     - `baar`
     - `basel`
     - `bassersdorf`
+    - `beckenried`
     - `berg-sg`
     - `bern`
     - `bettingen`
@@ -294,9 +306,11 @@ The collection stations must be available as CSV with the following structure:
     - `buchrain`
     - `buehler`
     - `buelach`
+    - `buochs`
     - `cham`
     - `dachsen`
     - `daeniken`
+    - `dallenwil`
     - `dierikon`
     - `dietlikon`
     - `dietwil`
@@ -307,7 +321,10 @@ The collection stations must be available as CSV with the following structure:
     - `elsau`
     - `embrach`
     - `emmen`
+    - `emmetten`
     - `engelberg`
+    - `ennetbuergen`
+    - `ennetmoos`
     - `erlenbach`
     - `feuerthalen`
     - `freienbach`
@@ -327,6 +344,7 @@ The collection stations must be available as CSV with the following structure:
     - `haeggenschwil`
     - `heiden`
     - `henggart`
+    - `hergiswil`
     - `herisau`
     - `herrliberg`
     - `hinwil`
@@ -360,6 +378,7 @@ The collection stations must be available as CSV with the following structure:
     - `neuheim`
     - `nuerensdorf`
     - `oberaegeri`
+    - `oberdorf-nw`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
@@ -396,6 +415,8 @@ The collection stations must be available as CSV with the following structure:
     - `speicher`
     - `staefa`
     - `stallikon`
+    - `stans`
+    - `stansstad`
     - `starrkirch-wil`
     - `stein-ar`
     - `steinhausen`
@@ -432,6 +453,7 @@ The collection stations must be available as CSV with the following structure:
     - `wil-zh`
     - `winterthur`
     - `wittenbach`
+    - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
     - `zell`
@@ -945,6 +967,15 @@ The Entsorgungspläne contain no structured list of collection points, so there 
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
+
+### Nidwalden (KVV)
+
+The [KehrichtVerwertungsVerband Nidwalden](https://www.suibr.ch/) (suibr.ch) publishes the [collection dates](https://www.suibr.ch/abfall/sammeldaten/) as one PDF per municipality and year.
+The data is transferred manually into one rule config per municipality (e.g. [`stans.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/stans.yml)):
+Beckenried, Buochs, Dallenwil, Emmetten, Ennetbürgen, Ennetmoos, Hergiswil, Oberdorf (`oberdorf-nw`), Stans, Stansstad and Wolfenschiessen.
+Collection stations are taken from the [list of the association](https://www.suibr.ch/abfall/sammelstellen/), the temporary stations of Hergiswil from the [municipality website](https://www.hergiswil.ch/abfallorte).
+The [online calendar](https://www.suibr.ch/online-services/sammelkalender/) of the association is not a data source of these configs. It was only used for a spot check of the 2027 dates (one street per municipality, plus Büren and Kehrsiten).
+It knows special areas per street (e.g. `Stans-wie-Ennetbürgen`, `Hergiswil-Berg`, `Oberdorf-Älplersmatt`) that are not part of the PDFs and therefore not covered yet.
 
 ### REAL (Recycling Entsorgung Abwasser Luzern)
 
