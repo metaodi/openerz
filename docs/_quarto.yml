@@ -32,11 +32,12 @@ website:
         text: News
       - href: mitmachen.qmd
         text: Gemeinde hinzufügen/ändern
-      - href: feedback.qmd
-        text: Feedback
       - href: api.qmd
         text: API
     right:
+      - icon: chat-left-text
+        href: feedback.html
+        aria-label: "Frage oder Rückmeldung"
       - icon: rss
         href: news.xml
         aria-label: "News als RSS-Feed"
@@ -46,6 +47,8 @@ website:
   page-footer:
     left: "Ein Projekt von Stefan Oderbolz · Logo: sigit milshtein, Noun Project (CC-BY 3.0)"
     right:
+      - text: "Frage oder Rückmeldung"
+        href: feedback.qmd
       - text: "GitHub"
         href: https://github.com/metaodi/openerz
       - text: "API-Dokumentation"

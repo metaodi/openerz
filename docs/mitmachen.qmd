@@ -36,9 +36,14 @@ anchor-sections: false
           <span class="mm-path__cta">Regeln laden und ändern →</span>
         </a>
       </li>
+      <li>
+        <a class="mm-path" href="feedback.html">
+          <strong>Frage oder Rückmeldung</strong>
+          <span>Du hast eine Frage, ein Problem gefunden, eine Idee oder möchtest uns etwas sagen.</span>
+          <span class="mm-path__cta">Zum Rückmeldeformular →</span>
+        </a>
+      </li>
     </ul>
-
-    <p class="muted">Eine Frage, ein Problem oder allgemeines Feedback? Dafür gibt es das <a href="feedback.html">Rückmeldeformular</a>.</p>
 
     <h2 class="mm-form-title" id="melden">Gemeinde melden</h2>
     <p class="muted">Deine Meldung erscheint öffentlich als Issue auf GitHub. Neue Gemeinden kündigen wir in den <a href="news.html">News</a> an.</p>

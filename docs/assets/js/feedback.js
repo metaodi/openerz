@@ -65,6 +65,18 @@
             if (!config) { $('fb-offline').hidden = false; }
         });
 
+    // prefill from the link, e.g. feedback.html?art=problem&gemeinde=Bülach&gebiet=Gebiet%20A
+    var params = new URLSearchParams(location.search);
+    var art = params.get('art');
+    Array.prototype.forEach.call(form.art, function (radio) { radio.checked = radio.value === art; });
+    if (params.get('gemeinde')) { form.gemeinde.value = params.get('gemeinde').slice(0, 80); }
+    if (params.get('gebiet') && !form.nachricht.value) {
+        form.nachricht.value = 'Gebiet: ' + params.get('gebiet').slice(0, 200) + '\n\n';
+    }
+    if (form.gemeinde.value && !form.nachricht.value) {
+        form.nachricht.placeholder = 'Welcher Termin stimmt nicht? Was steht im Abfallkalender der Gemeinde?';
+    }
+
     form.addEventListener('input', function (e) { e.target.removeAttribute('aria-invalid'); });
 
     form.addEventListener('submit', function (e) {
