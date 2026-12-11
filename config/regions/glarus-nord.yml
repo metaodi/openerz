@@ -1,0 +1,171 @@
+region: glarus-nord
+name: Glarus Nord
+canton: GL
+bfs: 1630
+area_label: Ortsteil
+places: [Ziegelbrücke, Kerenzerberg]
+zip: 8752
+start_date: 2026-01-01
+end_date: 2026-12-31
+status: done
+
+# Glarus Nord (Kanton Glarus, Zweckverband Abfallentsorgung Glarnerland, KVA Linth).
+# Quelle: Recycling-Kalender 2026, Seite «Abfuhrplan»
+# https://www.glarus-nord.ch/public/upload/assets/63549/GLN_Recycling-Kalender_2026_ES.pdf
+# Merkblatt Grüngutvignetten 2026: https://www.glarus-nord.ch/public/upload/assets/63562/Merkblatt_Gr%C3%BCngutabfuhr_2026.pdf
+# Ein Kalender für 2027 war im Dezember 2026 noch nicht publiziert: beim Jahresupdate 2027 start_date/end_date
+# verlängern und alle Daten (Wochentage, Papier, Grüngut-Zeitraum) nachführen.
+# Kehricht und Sperrgut (Sammeltour) wöchentlich am Wochentag des Ortsteils; Sperrgut mit Sperrgutmarken.
+# Fallen Strassensammlungen auf Feiertage, werden die Abfälle «am nächsten offiziellen Sammeltag» abgeführt:
+# der Termin fällt aus (kein Ersatztermin), die Abfälle kommen mit der nächsten regulären Sammlung mit.
+# Grüngut: wöchentlich 16.3.-4.12.2026, im Januar/Februar je eine Sammlung in KW 2 und 7 (die Christbaumabfuhr
+# findet in KW 2 mit dem Grüngut statt). Papier: Einzeldaten pro Ortsteil, Obstalden «gemäss separater Anzeige»
+# (keine Daten), Filzbach und Mühlehorn ohne Strassensammlung (Sammelstelle).
+exclude:
+  - holidays
+
+collections:
+
+  waste:
+    - area: Bilten
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+    - area: Niederurnen
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+    - area: Oberurnen
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+    - area: Näfels
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+    - area: Mollis
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+    - area: Filzbach
+      schedule:
+        - weekly every Wednesday
+    - area: Obstalden
+      schedule:
+        - weekly every Wednesday
+    - area: Mühlehorn
+      schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - area: Bilten
+      schedule:
+        - weekly every Monday
+    - area: Niederurnen
+      schedule:
+        - weekly every Friday
+    - area: Oberurnen
+      schedule:
+        - weekly every Monday
+    - area: Näfels
+      schedule:
+        - weekly every Tuesday
+    - area: Mollis
+      schedule:
+        - weekly every Tuesday
+    - area: Filzbach
+      schedule:
+        - weekly every Wednesday
+    - area: Obstalden
+      schedule:
+        - weekly every Wednesday
+    - area: Mühlehorn
+      schedule:
+        - weekly every Wednesday
+
+  organic:
+    - area: Bilten
+      schedule:
+        - 2026-01-05 # KW 2
+        - 2026-02-09 # KW 7
+        - every Monday from 2026-03-16 until 2026-12-04
+    - area: Niederurnen
+      schedule:
+        - 2026-01-06 # KW 2
+        - 2026-02-10 # KW 7
+        - every Tuesday from 2026-03-16 until 2026-12-04
+    - area: Oberurnen
+      schedule:
+        - 2026-01-08 # KW 2
+        - 2026-02-12 # KW 7
+        - every Thursday from 2026-03-16 until 2026-12-04
+    - area: Näfels
+      schedule:
+        - 2026-01-05 # KW 2
+        - 2026-02-09 # KW 7
+        - every Monday from 2026-03-16 until 2026-12-04
+    - area: Mollis
+      schedule:
+        - 2026-01-08 # KW 2
+        - 2026-02-12 # KW 7
+        - every Thursday from 2026-03-16 until 2026-12-04
+    - area: Filzbach
+      schedule:
+        - 2026-01-06 # KW 2
+        - 2026-02-10 # KW 7
+        - every Tuesday from 2026-03-16 until 2026-12-04
+    - area: Obstalden
+      schedule:
+        - 2026-01-06 # KW 2
+        - 2026-02-10 # KW 7
+        - every Tuesday from 2026-03-16 until 2026-12-04
+    - area: Mühlehorn
+      schedule:
+        - 2026-01-06 # KW 2
+        - 2026-02-10 # KW 7
+        - every Tuesday from 2026-03-16 until 2026-12-04
+
+  paper:
+    - area: Bilten
+      schedule:
+        - 2026-01-14
+        - 2026-03-11
+        - 2026-05-06
+        - 2026-07-04
+        - 2026-08-26
+        - 2026-11-14
+    - area: Niederurnen
+      schedule:
+        - 2026-02-07
+        - 2026-03-21
+        - 2026-04-25
+        - 2026-06-20
+        - 2026-08-15
+        - 2026-10-03
+        - 2026-11-07
+        - 2026-12-12
+    - area: Oberurnen
+      schedule:
+        - 2026-02-10
+        - 2026-04-28
+        - 2026-06-23
+        - 2026-08-25
+        - 2026-10-27
+        - 2026-12-15
+    - area: Näfels
+      schedule:
+        - 2026-01-10
+        - 2026-02-21
+        - 2026-03-28
+        - 2026-05-09
+        - 2026-06-20
+        - 2026-08-18
+        - 2026-09-26
+        - 2026-11-28
+    - area: Mollis
+      schedule:
+        - 2026-02-24
+        - 2026-04-28
+        - 2026-06-16
+        - 2026-08-25
+        - 2026-11-03

@@ -84,6 +84,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `galgenen`
     - `gisikon`
     - `giswil`
+    - `glarus`
+    - `glarus-nord`
+    - `glarus-sued`
     - `glattfelden`
     - `goldach`
     - `gossau-zh`
@@ -333,6 +336,9 @@ The collection stations must be available as CSV with the following structure:
     - `galgenen`
     - `gisikon`
     - `giswil`
+    - `glarus`
+    - `glarus-nord`
+    - `glarus-sued`
     - `glattfelden`
     - `goldach`
     - `gossau-zh`
@@ -709,6 +715,21 @@ Bulky goods are collected together with the waste, paper and cardboard together.
 Hochfelden publishes [ICS files per year](https://hochfelden.ch/verwaltung/dienstleistungen/dienstleistungen-details/abfallkalender) (one for all collections and one per waste type).
 The script [`hochfelden.py`](https://github.com/metaodi/openerz/blob/main/csv/hochfelden/hochfelden.py) reads the links to the `*Gesamt.ics` files from this page.
 
+### Glarus
+
+Glarus publishes the recycling calendar and leaflets (PDF) on the [municipality website](https://www.glarus.ch/verwaltung/bau-und-versorgung/unterhaltsdienst/entsorgung-copy-1.html/6405). Only the calendar 2026 is published (as of December 2026).
+The data is transferred manually into rules in the config file [`glarus.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glarus.yml); the areas are the districts (Glarus, Netstal, Ennenda, Riedern). The stations are the four municipal collection points.
+
+### Glarus Nord
+
+Glarus Nord publishes the [recycling calendar 2026](https://www.glarus-nord.ch/public/upload/assets/63549/GLN_Recycling-Kalender_2026_ES.pdf) (PDF with the collection plan per district) and a leaflet for the green waste collection. Stations: [municipality website](https://www.glarus-nord.ch/online-schalter/bau-und-umwelt/sammelstellen.html/7185).
+The data is transferred manually into rules in [`glarus-nord.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glarus-nord.yml) (2026 only).
+
+### Glarus Süd
+
+Glarus Süd publishes one collection plan 2026 (PDF) per area (Braunwald, Grosstal, Sernftal, Schwanden) on the [municipality website](https://www.glarus-sued.ch/onlineschalter/tiefbau-und-werke.html/3606).
+The data is transferred manually into rules in [`glarus-sued.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glarus-sued.yml) (2026 only, areas are the villages); the stations are read from the symbols of the plans.
+
 ### Glattfelden
 
 Glattfelden publishes the collection dates on the [municipality website](https://www.glattfelden.ch/politik-verwaltung/verwaltung/dienstleistungen-a-z.html/462/service/683) (text and PDF leaflets).
@@ -956,7 +977,7 @@ Collections on public holidays are moved according to the [Vor- und Nachholregel
 (e.g. Karfreitag → Saturday, Ostermontag → Tuesday). Municipalities with the same name as in other cantons get a suffix (`berg-tg`, `buerglen-tg`, `roggwil-tg`, `schlatt-tg`, `buch-sh`).
 The Entsorgungspläne contain no structured list of collection points, so there are no stations for these regions yet.
 
-### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
+### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glarus, Glarus Nord, Glarus Süd, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
