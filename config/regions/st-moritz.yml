@@ -1,0 +1,86 @@
+region: st-moritz
+name: St. Moritz
+canton: GR
+bfs: 3787
+area_label: Kehrichttour (Montag/Donnerstag, Dienstag/Freitag)
+start_date: 2026-06-01
+# Die Sammelpläne laufen vom 1. Juni 2026 bis 31. Mai 2027
+end_date: 2027-05-31
+status: done
+
+# Quelle: Sammelpläne Hauskehricht, Papier und Karton 01.06.2026 - 31.05.2027 der Region Maloja (ABVO)
+# https://www.regio-maloja.ch/abfallbewirtschaftung
+# Die Daten sind die Abholungen der öffentlichen Sammelstellen/Moloks, aus den PDF-Rastern ausgelesen.
+# Zwei Kehrichttouren (Montag/Donnerstag und Dienstag/Freitag). Strassen laut Recyclingkalender 2026 der Gemeinde
+# (https://www.gemeinde-stmoritz.ch/dienstleistungen/infrastruktur-umwelt/abfall-recycling):
+# Mo/Do: Fussgängerzone (Via Veglia), Via Brattas, Via Fullun, Salastrains, Via Tinus, Via Joh. Badrutt,
+#   Via Ruinatsch, Via Maistra, Via Veglia, Via Serlas, Via Grevas bis Molok Kantonspolizei, Hotels Bad,
+#   Via Alpina, Via Clavadatsch, Via Marguns, Randolins, Via Suvretta, Via Chasellas, Via Somplaz
+#   (Somplaz-Champfèr), Champfèr (Via Suot Chesas, Via Gunels), Via Dimlej, Via Signuria
+# Di/Fr: Fussgängerzone (Via Maistra), Via Somplaz, Via Laret, Via Dr. O. Bernhard, Fussgängerzone,
+#   Via Quadrellas, Via Stredas, Via Arona, Via Grevas ab Kreuzung Arona, Via Mezdi, Via Palüd,
+#   Via Chavallera, Via Aruons, Via dal Bagn, Via Salet, Via Chalavus, Via G. Segantini, Via Crasta,
+#   Via San Gian, Via Tegiatscha, Via da l Ova Cotschna, Plazza Rosatsch, Via Surpunt, Via Cuorta,
+#   Via Sela, Via Ludains, Hotels Bad
+# Nicht übernommen: Leerung nur der Moloks (Mittwoch) und die Kartontour am Mittwoch,
+# die nur 5-Sterne-Hotels betrifft.
+collections:
+  waste:
+    - area: "Tour Montag/Donnerstag"
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      description: "Leerung der Sammelstellen/Moloks"
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-06 # Auffahrt
+    - area: "Tour Dienstag/Freitag"
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      description: "Leerung der Sammelstellen/Moloks"
+      exclude:
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  paper:
+    - schedule:
+        - 2026-06-10
+        - 2026-06-24
+        - 2026-07-08
+        - 2026-07-22
+        - 2026-08-12
+        - 2026-08-26
+        - 2026-09-09
+        - 2026-09-23
+        - 2026-10-14
+        - 2026-10-28
+        - 2026-11-11
+        - 2026-11-25
+        - 2026-12-09
+        - 2026-12-23
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+      description: "Leerung der Sammelstellen/Moloks"
+
+  cardboard:
+    - schedule:
+        - weekly every Friday
+        - 2026-12-24  # Thu, statt des Regeltags
+        - 2026-12-31  # Thu, statt des Regeltags
+        - 2027-03-25  # Thu, statt des Regeltags
+      description: "Leerung der Sammelstellen/Moloks"
+      exclude:
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag

@@ -1,0 +1,19 @@
+region: tschappina
+name: "Tschappina"
+canton: GR
+bfs: 3669
+area_label: Ortschaften
+places: ["Obertschappina", "Tschappina"]
+zip: 7428
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/tschappina.csv
+
+# Termine aus csv/avm/avm.py
+collections:
+  cardboard: ~
+  paper: ~
+  special: ~
+  waste: ~

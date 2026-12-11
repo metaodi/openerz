@@ -1,0 +1,19 @@
+region: bregaglia
+name: Bregaglia
+canton: GR
+bfs: 3792
+places: [Maloja, Casaccia, Vicosoprano, Stampa, Bondo, Promontogno, Soglio, Castasegna]
+start_date: 2026-06-01
+# Die Sammelpläne laufen vom 1. Juni 2026 bis 31. Mai 2027
+end_date: 2027-05-31
+status: done
+
+# Quelle: Sammelpläne Hauskehricht, Papier und Karton 01.06.2026 - 31.05.2027 der Region Maloja (ABVO)
+# https://www.regio-maloja.ch/abfallbewirtschaftung
+# Die Daten sind die Abholungen der öffentlichen Sammelstellen/Moloks, aus den PDF-Rastern ausgelesen.
+# Papier und Karton werden im Bergell nach Bedarf abgeholt (keine Termine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Leerung der Sammelstellen/Moloks"

@@ -1,0 +1,17 @@
+region: samnaun
+name: Samnaun
+canton: GR
+bfs: 3752
+places: [Compatsch, Laret, Plan, Ravaisch, Samnaun-Dorf]
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/samnaun.csv
+
+# Die Altpapiersammlung (durch die Schule) stammt aus der Tabelle https://www.samnaun.swiss/abfalldaten (samnaun.py).
+# Kehricht und Karton: Die Kehrichthäuschen sind rund um die Uhr offen. Der Kehrichtplan der Gemeinde
+# (https://www.samnaun.swiss/_rte/publikation/40146) ist bisher nur für 2026 publiziert und nicht erfasst.
+collections:
+  paper: ~

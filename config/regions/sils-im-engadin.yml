@@ -1,0 +1,59 @@
+region: sils-im-engadin
+name: Sils im Engadin/Segl
+canton: GR
+bfs: 3789
+places: [Sils Maria, Sils Baselgia, Segl, Fex]
+start_date: 2026-06-01
+# Die Sammelpläne laufen vom 1. Juni 2026 bis 31. Mai 2027
+end_date: 2027-05-31
+status: done
+
+# Quelle: Sammelpläne Hauskehricht, Papier und Karton 01.06.2026 - 31.05.2027 der Region Maloja (ABVO)
+# https://www.regio-maloja.ch/abfallbewirtschaftung
+# Die Daten sind die Abholungen der öffentlichen Sammelstellen/Moloks, aus den PDF-Rastern ausgelesen.
+# Karton wird nach Bedarf abgeholt (keine Termine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+        - 2026-12-24  # Thu, statt des Regeltags
+        - 2026-12-31  # Thu, statt des Regeltags
+        - 2027-03-25  # Thu, statt des Regeltags
+      description: "Leerung der Sammelstellen/Moloks"
+      exclude:
+        - 2026-12-25 # Weihnachten
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  paper:
+    - schedule:
+        - weekly every Thursday
+        - 2026-06-24  # Wed, statt des Regeltags
+        - 2026-07-29  # Wed, statt des Regeltags
+        - 2026-08-26  # Wed, statt des Regeltags
+        - 2026-09-30  # Wed, statt des Regeltags
+        - 2026-10-28  # Wed, statt des Regeltags
+        - 2026-11-25  # Wed, statt des Regeltags
+        - 2026-12-23  # Wed, statt des Regeltags
+        - 2026-12-30  # Wed, statt des Regeltags
+        - 2027-01-27  # Wed, statt des Regeltags
+        - 2027-02-24  # Wed, statt des Regeltags
+        - 2027-03-31  # Wed, statt des Regeltags
+        - 2027-04-28  # Wed, statt des Regeltags
+        - 2027-05-05  # Wed, statt des Regeltags
+        - 2027-05-26  # Wed, statt des Regeltags
+      description: "Leerung der Sammelstellen/Moloks"
+      exclude:
+        - 2026-06-25 # laut Plan keine Abholung
+        - 2026-07-30 # laut Plan keine Abholung
+        - 2026-08-27 # laut Plan keine Abholung
+        - 2026-10-29 # laut Plan keine Abholung
+        - 2026-11-26 # laut Plan keine Abholung
+        - 2026-12-24 # laut Plan keine Abholung
+        - 2026-12-31 # laut Plan keine Abholung
+        - 2027-01-28 # laut Plan keine Abholung
+        - 2027-02-25 # laut Plan keine Abholung
+        - 2027-04-29 # laut Plan keine Abholung
+        - 2027-05-06 # Auffahrt
+        - 2027-05-27 # laut Plan keine Abholung
