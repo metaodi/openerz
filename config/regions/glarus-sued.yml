@@ -1,0 +1,226 @@
+region: glarus-sued
+name: Glarus Süd
+canton: GL
+bfs: 1631
+area_label: Ortschaft
+zip: 8762
+start_date: 2026-01-01
+end_date: 2026-12-31
+status: done
+
+# Glarus Süd (BFS 1631, Departement Tiefbau und Werke). Quelle: Abfuhrpläne 2026 als PDF pro Gebiet (Braunwald, Grosstal,
+# Sernftal, Schwanden), https://www.glarus-sued.ch/onlineschalter/tiefbau-und-werke.html/3606
+# https://www.glarus-sued.ch/public/upload/assets/39719/Abfuhrplan_Braunwald_2026.pdf
+# https://www.glarus-sued.ch/public/upload/assets/39720/Abfuhrplan_Grosstal_2026.pdf
+# https://www.glarus-sued.ch/public/upload/assets/39722/Abfuhrplan_Sernftal_2026.pdf
+# https://www.glarus-sued.ch/public/upload/assets/52267/Abfuhrplan_Schwanden_2026.pdf
+# Die Gebiete sind die Ortschaften der vier Pläne.
+# TODO Jahresupdate: Pläne 2027 sind noch nicht publiziert (Stand 11.12.2026); start_date/end_date, Termine und Ausnahmen nachführen.
+#
+# Hauskehricht (mit Sperrgut) wöchentlich, an Feiertagen keine Sammlung (der PDF-Plan schreibt «nach Möglichkeit
+# nachgeholt», ohne Datum, deshalb kein Ersatztermin). Grüngut «wird nicht vor- oder nachgeholt».
+# Nicht erfasst: Christbäume (Fridlisfeuer, Sammlung durch Schulkinder bzw. einzelne Daten in Schwanden, Mitlödi, Sool),
+# Kadaver, Neophyten, Sammelstellen MAXI/MINI (Öffnungszeiten).
+collections:
+  waste:
+    - area: Braunwald
+      schedule: &di
+        - weekly every Tuesday
+    - area: Luchsingen
+      schedule: &mi
+        - weekly every Wednesday
+    - area: Hätzingen
+      schedule: *mi
+    - area: Diesbach
+      schedule: *mi
+    - area: Betschwanden
+      schedule: *mi
+    - area: Rüti
+      schedule: *mi
+    - area: Linthal
+      schedule: *mi
+    - area: Elm
+      schedule: &mo
+        - weekly every Monday
+    - area: Matt
+      schedule: *mo
+    - area: Engi
+      schedule: *mo
+    - area: Schwanden
+      schedule: *di
+    - area: Mitlödi
+      schedule: &di_fr
+        - weekly every Tuesday
+        - weekly every Friday
+    - area: Haslen
+      schedule: *mi
+    - area: Nidfurn
+      schedule: *mi
+    - area: Leuggelbach
+      schedule: *mi
+    - area: Schwändi
+      schedule: *mo
+    - area: Sool
+      schedule: *mo
+
+  bulky_goods:
+    - area: Braunwald
+      schedule: *di
+    - area: Luchsingen
+      schedule: *mi
+    - area: Hätzingen
+      schedule: *mi
+    - area: Diesbach
+      schedule: *mi
+    - area: Betschwanden
+      schedule: *mi
+    - area: Rüti
+      schedule: *mi
+    - area: Linthal
+      schedule: *mi
+    - area: Elm
+      schedule: *mo
+    - area: Matt
+      schedule: *mo
+    - area: Engi
+      schedule: *mo
+    - area: Schwanden
+      schedule: *di
+    - area: Mitlödi
+      schedule: *di_fr
+    - area: Haslen
+      schedule: *mi
+    - area: Nidfurn
+      schedule: *mi
+    - area: Leuggelbach
+      schedule: *mi
+    - area: Schwändi
+      schedule: *mo
+    - area: Sool
+      schedule: *mo
+
+  # Grüngut: Braunwald nur an einzelnen Montagen, Grosstal und Sernftal dienstags (07.04.-10.11.),
+  # Gebiet Schwanden montags (13.04.-09.11.)
+  organic:
+    - area: Braunwald
+      schedule:
+        - 2026-05-04
+        - 2026-05-11
+        - 2026-09-21
+        - 2026-09-28
+        - 2026-10-05
+        - 2026-10-12
+        - 2026-10-19
+        - 2026-10-26
+    - area: Luchsingen
+      schedule: &gruen_di
+        - every Tuesday from 2026-04-07 until 2026-11-10
+    - area: Hätzingen
+      schedule: *gruen_di
+    - area: Diesbach
+      schedule: *gruen_di
+    - area: Betschwanden
+      schedule: *gruen_di
+    - area: Rüti
+      schedule: *gruen_di
+    - area: Linthal
+      schedule: *gruen_di
+    - area: Elm
+      schedule: *gruen_di
+    - area: Matt
+      schedule: *gruen_di
+    - area: Engi
+      schedule: *gruen_di
+    - area: Schwanden
+      schedule: &gruen_mo
+        - every Monday from 2026-04-13 until 2026-11-09
+    - area: Mitlödi
+      schedule: *gruen_mo
+    - area: Haslen
+      schedule: *gruen_mo
+    - area: Nidfurn
+      schedule: *gruen_mo
+    - area: Leuggelbach
+      schedule: *gruen_mo
+    - area: Schwändi
+      schedule: *gruen_mo
+    - area: Sool
+      schedule: *gruen_mo
+
+  # Altpapier (im Gebiet Sernftal «Altpapier und Karton»: der Karton wird am selben Tag eingesammelt)
+  paper:
+    - area: Braunwald
+      schedule:
+        - 2026-04-15
+        - 2026-08-05
+        - 2026-12-02
+    - area: Luchsingen
+      schedule: &papier_gt
+        - 2026-03-30
+        - 2026-09-28
+    - area: Hätzingen
+      schedule: *papier_gt
+    - area: Diesbach
+      schedule: *papier_gt
+    - area: Betschwanden
+      schedule: *papier_gt
+    - area: Linthal
+      schedule: *papier_gt
+    - area: Rüti
+      schedule: &papier_rueti
+        - 2026-04-25
+        - 2026-10-24
+    - area: Elm
+      schedule: &papier_elm
+        - 2026-03-20
+        - 2026-08-21
+        - 2026-12-04
+    - area: Matt
+      schedule: *papier_elm
+    - area: Engi
+      schedule: &papier_engi
+        - 2026-04-25
+        - 2026-10-03
+    - area: Schwanden
+      schedule:
+        - 2026-02-06
+        - 2026-05-01
+        - 2026-08-14
+        - 2026-11-06
+    - area: Mitlödi
+      schedule:
+        - 2026-02-21
+        - 2026-05-23
+        - 2026-08-15
+        - 2026-11-21
+    - area: Schwändi
+      schedule:
+        - 2026-04-24
+        - 2026-10-23
+    - area: Sool
+      schedule:
+        - 2026-04-25
+        - 2026-10-03
+    - area: Haslen
+      schedule: &papier_hnl
+        - 2026-02-14
+        - 2026-04-25
+        - 2026-06-27
+        - 2026-09-19
+        - 2026-11-21
+    - area: Nidfurn
+      schedule: *papier_hnl
+    - area: Leuggelbach
+      schedule: *papier_hnl
+
+  cardboard:
+    - area: Elm
+      schedule: *papier_elm
+    - area: Matt
+      schedule: *papier_elm
+    - area: Engi
+      schedule: *papier_engi
+
+# An Feiertagen findet keine Sammlung statt
+exclude:
+  - holidays
