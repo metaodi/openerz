@@ -1,0 +1,19 @@
+region: urmein
+name: "Urmein"
+canton: GR
+bfs: 3670
+area_label: Ortschaften
+places: ["Oberurmein", "Urmein"]
+zip: 7427
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/urmein.csv
+
+# Termine aus csv/avm/avm.py
+collections:
+  cardboard: ~
+  paper: ~
+  special: ~
+  waste: ~

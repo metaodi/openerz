@@ -1,0 +1,17 @@
+region: rhaezuens
+name: "Rhäzüns"
+canton: GR
+bfs: 3723
+zip: 7403
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/rhaezuens.csv
+
+# Termine aus csv/avm/avm.py
+collections:
+  cardboard: ~
+  paper: ~
+  special: ~
+  waste: ~

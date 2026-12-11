@@ -1,0 +1,19 @@
+region: cazis
+name: "Cazis"
+canton: GR
+bfs: 3661
+area_label: Ortschaften
+places: ["Cazis", "Präz", "Sarn", "Tartar"]
+zip: 7408
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/cazis.csv
+
+# Termine aus csv/avm/avm.py
+collections:
+  cardboard: ~
+  paper: ~
+  special: ~
+  waste: ~
