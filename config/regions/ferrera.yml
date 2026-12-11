@@ -1,0 +1,18 @@
+region: ferrera
+name: "Ferrera"
+canton: GR
+bfs: 3713
+places: ["Ausserferrera", "Innerferrera"]
+zip: 7444
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/ferrera.csv
+
+# Termine aus csv/avm/avm.py
+collections:
+  cardboard: ~
+  paper: ~
+  special: ~
+  waste: ~

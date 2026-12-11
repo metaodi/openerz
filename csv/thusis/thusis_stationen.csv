@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"thusis","7430","Sammelstelle Werkhof Übernolla","True","True","True","False","Übernollaweg 14, Thusis; Mo 8-12, Mi und Fr 8-12 und 13-20, Sa 8-17 Uhr"
+"thusis","7431","Mutten, Zentraler Sammelplatz","False","False","True","False","Dorfstrasse 8.1, Mutten"
+"thusis","7431","Mutten, Gemeindehaus","False","False","False","True","Dorfstrasse 87, Mutten"
+"thusis","7431","Mutten, Tunnelportal","True","True","False","False","Tunnelportal Richtung Mutten"
+"thusis","7430","Molok-Sammelstellen mit Glas und Dosen","False","True","True","False","Werkhof, Caznerwiesen, Schulweg, Lunapark (weitere nur Glas)"

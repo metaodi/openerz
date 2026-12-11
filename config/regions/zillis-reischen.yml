@@ -1,0 +1,18 @@
+region: zillis-reischen
+name: "Zillis-Reischen"
+canton: GR
+bfs: 3712
+places: ["Zillis"]
+zip: 7432
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/zillis-reischen.csv
+
+# Termine aus csv/avm/avm.py
+collections:
+  cardboard: ~
+  paper: ~
+  special: ~
+  waste: ~

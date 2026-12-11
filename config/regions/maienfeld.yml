@@ -1,0 +1,41 @@
+region: maienfeld
+name: Maienfeld
+canton: GR
+bfs: 3953
+zip: 7304
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallblatt 2027 der Stadt Maienfeld, Vorabversion (Vollausgabe mit Gebühren im Frühjahr 2027)
+# https://www.maienfeld.ch/_docn/7403935/Abfallblatt_A4_2027_Kurzversion_def_HP.pdf
+# Seite: https://www.maienfeld.ch/entsorgung
+# Hauskehricht: keine Abfuhr, Säcke jederzeit in die Halbuntergrundcontainer (Moloks).
+# Die Mittwochsabfuhr gilt nur für Container von Industrie, Gewerbe und Dienstleistungsbetrieben.
+# Karton, Glas, Metall usw. werden im Werthof angenommen (keine Sammeltermine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: nur Gewerbecontainer (Haushalte entsorgen in die Moloks)
+
+  organic:
+    # März bis November wöchentlich, Dezember bis Februar alle zwei Wochen (Einzeldaten)
+    - schedule:
+        - every Thursday from 2027-03-01 until 2027-11-30
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-12-09
+        - 2027-12-23
+      holiday_replacement:
+        Auffahrt: 2027-05-05      # Mi statt Do 06.05.
+      exclude:
+        - holidays
+
+  paper:
+    # Sammlung mit der Kreisschule
+    - schedule:
+        - 2027-04-12
+        - 2027-10-26
