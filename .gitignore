@@ -187,3 +187,4 @@ docs/**/*.quarto_ipynb
 !csv/scharans/scharans_stationen.csv
 !csv/sils-im-domleschg/sils-im-domleschg_stationen.csv
 !csv/thusis/thusis_stationen.csv
+!csv/maienfeld/maienfeld_stationen.csv
