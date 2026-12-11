@@ -177,6 +177,14 @@ docs/**/*.quarto_ipynb
 !csv/sachseln/sachseln_stationen.csv
 !csv/sarnen/sarnen_stationen.csv
 !csv/bonstetten/bonstetten_stationen.csv
+!csv/bever/bever_stationen.csv
+!csv/celerina/celerina_stationen.csv
+!csv/pontresina/pontresina_stationen.csv
+!csv/la-punt-chamues-ch/la-punt-chamues-ch_stationen.csv
+!csv/s-chanf/s-chanf_stationen.csv
+!csv/sils-im-engadin/sils-im-engadin_stationen.csv
+!csv/silvaplana/silvaplana_stationen.csv
+!csv/st-moritz/st-moritz_stationen.csv
 !csv/landquart/landquart_stationen.csv
 !csv/samnaun/samnaun_stationen.csv
 !csv/andeer/andeer_stationen.csv
