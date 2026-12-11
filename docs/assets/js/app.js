@@ -899,6 +899,16 @@
             '. Wird automatisch aktualisiert, sobald neue Termine (z.B. fürs nächste Jahr) verfügbar sind.' +
             (allAreas() ? ' Tipp: Wähle oben ' + areaNoun() + ', damit dein Kalender nur deine Termine enthält.' : '');
         renderApiExample();
+        renderReportLink();
+    }
+
+    // link to the feedback form, prefilled with the selected municipality
+    function renderReportLink() {
+        var link = $('report-link');
+        if (!link) { return; }
+        var params = new URLSearchParams({ art: 'problem', gemeinde: regionName(state.region) });
+        if (state.area.length) { params.set('gebiet', state.area.map(areaLabel).join(', ')); }
+        link.href = 'feedback.html?' + params.toString();
     }
 
     // one PDF download per year with collection dates

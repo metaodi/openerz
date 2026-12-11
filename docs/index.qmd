@@ -182,6 +182,7 @@ listing:
               <div class="day-detail" id="day-detail" aria-live="polite"></div>
             </div>
           </div>
+          <p class="hint report-hint">Stimmt ein Termin nicht? <a id="report-link" href="feedback.html?art=problem">Melde es uns</a> – massgebend sind immer die Angaben deiner Gemeinde.</p>
 
         </div>
       </div>
@@ -358,8 +359,8 @@ Gerne! Alle Daten sind frei über das [API](api.qmd) verfügbar – als JSON, IC
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
-## Ich habe einen Fehler gefunden.
-Danke! Bitte melde ihn auf [GitHub](https://github.com/metaodi/openerz/issues).
+## Ich habe einen Fehler gefunden oder eine Frage.
+Danke! Schreib uns über das [Rückmeldeformular](feedback.qmd) – ein Konto brauchst du nicht. Wer GitHub nutzt, kann auch direkt ein [Issue erfassen](https://github.com/metaodi/openerz/issues).
 :::
 ::::
 :::::

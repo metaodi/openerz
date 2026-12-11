@@ -576,8 +576,11 @@ body.oe-editor #quarto-header .navbar-nav .nav-link[href$="mitmachen.html"],
   #quarto-header .navbar-nav .nav-link[href$="api.html"] { display: inline-block; margin: .25rem 0; }
 }
 
+/* Link «Stimmt ein Termin nicht?» unter den Terminen */
+.report-hint { margin: .75rem 0 0; text-align: right; }
+
 /* ---------- Mitmachen: Gemeinde vorschlagen ---------- */
-.mm-paths { list-style: none; margin: 0 0 2.5rem; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; }
+.mm-paths { list-style: none; margin: 0 0 2.5rem; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
 .mm-path {
   display: grid; gap: .35rem; height: 100%; padding: 1rem 1.1rem; text-decoration: none; color: var(--text);
   border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow);

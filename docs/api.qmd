@@ -148,3 +148,4 @@ console.log(`Nächste Abfuhr: ${result[0].date} (${result[0].waste_type})`);
 Der gesamte Code ist [auf GitHub](https://github.com/metaodi/openerz) verfügbar (MIT-Lizenz).
 Alle Änderungen am API sind im [CHANGELOG](https://github.com/metaodi/openerz/blob/main/CHANGELOG.md) dokumentiert.
 Fehlt deine Gemeinde? [Erstelle ein Issue](https://github.com/metaodi/openerz/issues/new) – idealerweise mit einem Link zum offiziellen Abfallkalender.
+Fragen oder Probleme mit dem API? Schreib uns über das [Rückmeldeformular](feedback.qmd).
