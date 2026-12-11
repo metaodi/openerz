@@ -303,7 +303,7 @@ Manuell: *Ablage → Neues Kalenderabonnement* → URL einfügen. [Hilfe von App
           <p class="muted">Ein Chatbot für die Webseite der Stadt Zürich. Dank OpenERZ beantwortet er auch Fragen zu kommenden Entsorgungsterminen.</p>
         </div>
       </a>
-      <a class="oe-card example" href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/statistik-und-daten/open-government-data/anwendungen/anwendungen-2020/altpapier_bot.html" rel="noopener">
+      <a class="oe-card example" href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/statistik-und-daten/open-government-data/anwendungen/anwendungen-2020/altpapier-bot.html" rel="noopener">
         <img src="https://www.stadt-zuerich.ch/content/web/de/politik-und-verwaltung/statistik-und-daten/open-government-data/anwendungen/anwendungen-2020/altpapier_bot/_jcr_content/mainparsys/texttitleimage_89136/image.876.png/1600522212468.png" alt="Screenshot des Altpapier Bots" loading="lazy">
         <div>
           <h3>Altpapier Bot</h3>
