@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"stans",6370,"Sammelstelle Gemeindeparkplatz",False,True,True,True,"Glas, Blechdosen, Alu, Textilien und Schuhe, Metallmulde; Mo–Fr 7–18.30, Sa 8–18.30 Uhr (Glas täglich 7–22 Uhr); Robert-Durrer-Strasse, Stans"
+"stans",6370,"Einkaufscenter Länderpark",False,True,False,True,"Glas, Textilien und Schuhe, während der Laden-Öffnungszeiten; Bitzistrasse 2, Stans"
+"stans",6370,"Getränke Lussi AG",False,True,False,False,"Glas, während der Laden-Öffnungszeiten; Stansstaderstrasse 63, Stans"

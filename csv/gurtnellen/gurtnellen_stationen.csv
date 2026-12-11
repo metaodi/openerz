@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"gurtnellen",6482,"Gotthardstrasse",True,True,True,True,"Gotthardstrasse, 6482 Gurtnellen"
+"gurtnellen",6482,"Gurtnellen Berg Gurtnellenstrasse",False,True,True,False,"Gurtnellenstrasse, 6482 Gurtnellen"
+"gurtnellen",6482,"Intschi",False,True,True,False,"Intschi, 6482 Gurtnellen"

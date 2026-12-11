@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"glarus",8750,"Gemeindesammelstelle Glarus",True,True,True,True,"Altes Gaswerk, Glarus"
+"glarus",8754,"Gemeindesammelstelle Netstal",True,True,True,True,"Oberes Linthgüetli (alte Militärbaracken), Netstal"
+"glarus",8750,"Gemeindesammelstelle Riedern",True,True,True,True,"Fabrikstrasse (Umwelthüsli), Riedern"
+"glarus",8755,"Gemeindesammelstelle Ennenda",True,True,True,True,"Tschächlistrasse, Ennenda"

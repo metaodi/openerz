@@ -1,0 +1,17 @@
+region: unterschaechen
+name: Unterschächen
+canton: UR
+bfs: 1219
+zip: 6465
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/unterschaechen.csv
+
+collections:
+  cardboard: ~
+  metal: ~
+  organic: ~
+  paper: ~
+  waste: ~

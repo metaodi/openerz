@@ -20,18 +20,22 @@ The calendar must be available as CSV with the following structure to ensure the
     - `affeltrangen`
     - `albula-alvra`
     - `alpnach`
+    - `altdorf-ur`
     - `altnau`
     - `amlikon-bissegg`
     - `amriswil`
     - `andeer`
+    - `andermatt`
     - `andwil`
     - `appenzell`
     - `arbon`
+    - `attinghausen`
     - `avers`
     - `baar`
     - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
+    - `beckenried`
     - `berg-sg`
     - `berg-tg`
     - `berguen-filisur`
@@ -52,6 +56,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buehler`
     - `buelach`
     - `buerglen-tg`
+    - `buerglen-ur`
+    - `buochs`
     - `bussnang`
     - `cazis`
     - `celerina`
@@ -59,6 +65,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `chur`
     - `dachsen`
     - `daeniken`
+    - `dallenwil`
     - `dierikon`
     - `diessenhofen`
     - `dietlikon`
@@ -74,16 +81,21 @@ The calendar must be available as CSV with the following structure to ensure the
     - `elsau`
     - `embrach`
     - `emmen`
+    - `emmetten`
     - `engelberg`
+    - `ennetbuergen`
+    - `ennetmoos`
     - `erlen`
     - `erlenbach`
     - `ermatingen`
+    - `erstfeld`
     - `eschenz`
     - `felben-wellhausen`
     - `felsberg`
     - `ferrera`
     - `feuerthalen`
     - `flerden`
+    - `flueelen`
     - `frauenfeld`
     - `freienbach`
     - `fuerstenau`
@@ -94,7 +106,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `galgenen`
     - `gisikon`
     - `giswil`
+    - `glarus`
+    - `glarus-nord`
+    - `glarus-sued`
     - `glattfelden`
+    - `goeschenen`
     - `goldach`
     - `gossau-zh`
     - `gottlieben`
@@ -102,6 +118,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `grub-ar`
     - `guettingen`
     - `gunzgen`
+    - `gurtnellen`
     - `haegendorf`
     - `haeggenschwil`
     - `hauptwil-gottshaus`
@@ -110,6 +127,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `hemishofen`
     - `henggart`
     - `herdern`
+    - `hergiswil`
     - `herisau`
     - `herrliberg`
     - `hinwil`
@@ -121,11 +139,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `horgen`
     - `horn`
     - `horw`
+    - `hospental`
     - `huenenberg`
     - `huettlingen`
     - `huettwilen`
     - `hundwil`
     - `inwil`
+    - `isenthal`
     - `kappel-so`
     - `kemmental`
     - `kerns`
@@ -167,6 +187,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `neunforn`
     - `nuerensdorf`
     - `oberaegeri`
+    - `oberdorf-nw`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
@@ -179,6 +200,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pontresina`
     - `ramsen`
     - `raperswilen`
+    - `realp`
     - `rehetobel`
     - `rhaezuens`
     - `rheinwald`
@@ -207,6 +229,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sarnen`
     - `schaffhausen`
     - `scharans`
+    - `schattdorf`
     - `schlatt-tg`
     - `schlieren`
     - `schmitten-gr`
@@ -217,16 +240,23 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schwarzenberg`
     - `schwellbrunn`
     - `schwerzenbach`
+    - `seedorf-ur`
+    - `seelisberg`
     - `seon`
     - `seuzach`
+    - `silenen`
     - `sils-im-domleschg`
     - `sils-im-engadin`
     - `silvaplana`
+    - `sisikon`
     - `sommeri`
     - `speicher`
+    - `spiringen`
     - `st-moritz`
     - `staefa`
     - `stallikon`
+    - `stans`
+    - `stansstad`
     - `starrkirch-wil`
     - `steckborn`
     - `stein-am-rhein`
@@ -255,6 +285,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `unteraegeri`
     - `untereggen`
     - `unterengstringen`
+    - `unterschaechen`
     - `urdorf`
     - `urmein`
     - `urnaesch`
@@ -273,6 +304,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wallisellen`
     - `wangen-bruttisellen`
     - `warth-weiningen`
+    - `wassen`
     - `weggis`
     - `weinfelden`
     - `wettingen`
@@ -283,6 +315,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wil-zh`
     - `winterthur`
     - `wittenbach`
+    - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
     - `zell`
@@ -325,12 +358,16 @@ The collection stations must be available as CSV with the following structure:
     - `adliswil`
     - `aesch-bl`
     - `alpnach`
+    - `altdorf-ur`
     - `andeer`
+    - `andermatt`
     - `andwil`
     - `appenzell`
+    - `attinghausen`
     - `baar`
     - `basel`
     - `bassersdorf`
+    - `beckenried`
     - `berg-sg`
     - `bern`
     - `bettingen`
@@ -341,12 +378,15 @@ The collection stations must be available as CSV with the following structure:
     - `buchrain`
     - `buehler`
     - `buelach`
+    - `buerglen-ur`
+    - `buochs`
     - `cazis`
     - `celerina`
     - `cham`
     - `chur`
     - `dachsen`
     - `daeniken`
+    - `dallenwil`
     - `dierikon`
     - `dietlikon`
     - `dietwil`
@@ -358,11 +398,16 @@ The collection stations must be available as CSV with the following structure:
     - `elsau`
     - `embrach`
     - `emmen`
+    - `emmetten`
     - `engelberg`
+    - `ennetbuergen`
+    - `ennetmoos`
     - `erlenbach`
+    - `erstfeld`
     - `felsberg`
     - `feuerthalen`
     - `flerden`
+    - `flueelen`
     - `freienbach`
     - `fulenbach`
     - `gais`
@@ -370,15 +415,21 @@ The collection stations must be available as CSV with the following structure:
     - `galgenen`
     - `gisikon`
     - `giswil`
+    - `glarus`
+    - `glarus-nord`
+    - `glarus-sued`
     - `glattfelden`
+    - `goeschenen`
     - `goldach`
     - `gossau-zh`
     - `grub-ar`
     - `gunzgen`
+    - `gurtnellen`
     - `haegendorf`
     - `haeggenschwil`
     - `heiden`
     - `henggart`
+    - `hergiswil`
     - `herisau`
     - `herrliberg`
     - `hinwil`
@@ -388,9 +439,11 @@ The collection stations must be available as CSV with the following structure:
     - `horgen`
     - `horn`
     - `horw`
+    - `hospental`
     - `huenenberg`
     - `hundwil`
     - `inwil`
+    - `isenthal`
     - `kappel-so`
     - `kerns`
     - `kilchberg`
@@ -417,6 +470,7 @@ The collection stations must be available as CSV with the following structure:
     - `neuheim`
     - `nuerensdorf`
     - `oberaegeri`
+    - `oberdorf-nw`
     - `oberembrach`
     - `oberengstringen`
     - `oberrieden`
@@ -426,6 +480,7 @@ The collection stations must be available as CSV with the following structure:
     - `pfaeffikon`
     - `pfeffingen`
     - `pontresina`
+    - `realp`
     - `rehetobel`
     - `richterswil`
     - `rickenbach-so`
@@ -445,6 +500,7 @@ The collection stations must be available as CSV with the following structure:
     - `sarnen`
     - `schaffhausen`
     - `scharans`
+    - `schattdorf`
     - `schlieren`
     - `schoefflisdorf`
     - `schoenengrund`
@@ -452,15 +508,22 @@ The collection stations must be available as CSV with the following structure:
     - `schwarzenberg`
     - `schwellbrunn`
     - `schwerzenbach`
+    - `seedorf-ur`
+    - `seelisberg`
     - `seon`
     - `seuzach`
+    - `silenen`
     - `sils-im-domleschg`
     - `sils-im-engadin`
     - `silvaplana`
+    - `sisikon`
     - `speicher`
+    - `spiringen`
     - `st-moritz`
     - `staefa`
     - `stallikon`
+    - `stans`
+    - `stansstad`
     - `starrkirch-wil`
     - `stein-ar`
     - `steinhausen`
@@ -477,6 +540,7 @@ The collection stations must be available as CSV with the following structure:
     - `unteraegeri`
     - `untereggen`
     - `unterengstringen`
+    - `unterschaechen`
     - `urdorf`
     - `urnaesch`
     - `uster`
@@ -490,6 +554,7 @@ The collection stations must be available as CSV with the following structure:
     - `waldstatt`
     - `wallisellen`
     - `wangen-bruttisellen`
+    - `wassen`
     - `weggis`
     - `wettingen`
     - `wettswil`
@@ -498,6 +563,7 @@ The collection stations must be available as CSV with the following structure:
     - `wil-zh`
     - `winterthur`
     - `wittenbach`
+    - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
     - `zell`
@@ -755,6 +821,21 @@ Bulky goods are collected together with the waste, paper and cardboard together.
 Hochfelden publishes [ICS files per year](https://hochfelden.ch/verwaltung/dienstleistungen/dienstleistungen-details/abfallkalender) (one for all collections and one per waste type).
 The script [`hochfelden.py`](https://github.com/metaodi/openerz/blob/main/csv/hochfelden/hochfelden.py) reads the links to the `*Gesamt.ics` files from this page.
 
+### Glarus
+
+Glarus publishes the recycling calendar and leaflets (PDF) on the [municipality website](https://www.glarus.ch/verwaltung/bau-und-versorgung/unterhaltsdienst/entsorgung-copy-1.html/6405). Only the calendar 2026 is published (as of December 2026).
+The data is transferred manually into rules in the config file [`glarus.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glarus.yml); the areas are the districts (Glarus, Netstal, Ennenda, Riedern). The stations are the four municipal collection points.
+
+### Glarus Nord
+
+Glarus Nord publishes the [recycling calendar 2026](https://www.glarus-nord.ch/public/upload/assets/63549/GLN_Recycling-Kalender_2026_ES.pdf) (PDF with the collection plan per district) and a leaflet for the green waste collection. Stations: [municipality website](https://www.glarus-nord.ch/online-schalter/bau-und-umwelt/sammelstellen.html/7185).
+The data is transferred manually into rules in [`glarus-nord.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glarus-nord.yml) (2026 only).
+
+### Glarus Süd
+
+Glarus Süd publishes one collection plan 2026 (PDF) per area (Braunwald, Grosstal, Sernftal, Schwanden) on the [municipality website](https://www.glarus-sued.ch/onlineschalter/tiefbau-und-werke.html/3606).
+The data is transferred manually into rules in [`glarus-sued.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glarus-sued.yml) (2026 only, areas are the villages); the stations are read from the symbols of the plans.
+
 ### Glattfelden
 
 Glattfelden publishes the collection dates on the [municipality website](https://www.glattfelden.ch/politik-verwaltung/verwaltung/dienstleistungen-a-z.html/462/service/683) (text and PDF leaflets).
@@ -971,6 +1052,12 @@ Steinach has no categories in the app yet and is not included, in Gais the feeds
 The map of the app has no collection points (the category «Sammelstellen» is empty in all municipalities), the stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `a-region_stationen.py` (run manually).
 The municipal collection points with oil, glass, metal or textiles are assigned to the region by the community of the point. The list may be incomplete (e.g. the Giftsammelstelle in Trogen has none of these materials, Oberegg is not part of the regions).
 
+### ZAKU (Kanton Uri)
+
+The 19 municipalities of the canton of Uri publish their collection dates in the [Sammelkalender of ZAKU](https://zaku.sammelkalender.ch/) with a JSON API.
+The script [`zaku.py`](https://github.com/metaodi/openerz/blob/main/csv/zaku/zaku.py) writes one region per municipality, the areas are the Sammelgebiete.
+The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `zaku_stationen.py` (run manually).
+
 ### Zell ZH
 
 Zell publishes a yearly [Recyclingkalender as PDF](https://www.zell.ch/_docn/7374817/Recyclingkalender_2027.pdf) with a [summary of the collection dates](https://www.zell.ch/_docn/7374781/Recyclingkalender_2027,_Zusammenfassung_Daten_Sammeltage.pdf).
@@ -1002,10 +1089,19 @@ Collections on public holidays are moved according to the [Vor- und Nachholregel
 (e.g. Karfreitag → Saturday, Ostermontag → Tuesday). Municipalities with the same name as in other cantons get a suffix (`berg-tg`, `buerglen-tg`, `roggwil-tg`, `schlatt-tg`, `buch-sh`).
 The Entsorgungspläne contain no structured list of collection points, so there are no stations for these regions yet.
 
-### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
+### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glarus, Glarus Nord, Glarus Süd, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.
+
+### Nidwalden (KVV)
+
+The [KehrichtVerwertungsVerband Nidwalden](https://www.suibr.ch/) (suibr.ch) publishes the [collection dates](https://www.suibr.ch/abfall/sammeldaten/) as one PDF per municipality and year.
+The data is transferred manually into one rule config per municipality (e.g. [`stans.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/stans.yml)):
+Beckenried, Buochs, Dallenwil, Emmetten, Ennetbürgen, Ennetmoos, Hergiswil, Oberdorf (`oberdorf-nw`), Stans, Stansstad and Wolfenschiessen.
+Collection stations are taken from the [list of the association](https://www.suibr.ch/abfall/sammelstellen/), the temporary stations of Hergiswil from the [municipality website](https://www.hergiswil.ch/abfallorte).
+The [online calendar](https://www.suibr.ch/online-services/sammelkalender/) of the association is not a data source of these configs. It was only used for a spot check of the 2027 dates (one street per municipality, plus Büren and Kehrsiten).
+It knows special areas per street (e.g. `Stans-wie-Ennetbürgen`, `Hergiswil-Berg`, `Oberdorf-Älplersmatt`) that are not part of the PDFs and therefore not covered yet.
 
 ### REAL (Recycling Entsorgung Abwasser Luzern)
 

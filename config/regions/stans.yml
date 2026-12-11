@@ -1,0 +1,84 @@
+region: stans
+name: Stans
+canton: NW
+bfs: 1509
+zip: 6370
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Stans (Kanton Nidwalden), Abfallwesen über den KehrichtVerwertungsVerband Nidwalden (suibr.ch).
+# Quelle: Sammeldaten 2027
+# https://www.suibr.ch/wp-content/uploads/suibr-sammeldaten-2027-stans.pdf
+# Kehricht und Sperrgut freitags, Ersatz für die Freitags-Feiertage gemäss Quelle.
+# Metall und Inertstoff: ständige Mulde bei der Sammelstelle Gemeindeparkplatz (keine Termine).
+# Häckseldienst nach Absprache (keine Termine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Neujahr: 2027-01-04
+        Josefstag: 2027-03-20
+        Karfreitag: 2027-03-27
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Neujahr: 2027-01-04
+        Josefstag: 2027-03-20
+        Karfreitag: 2027-03-27
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-04-28
+        - 2027-05-05
+        - 2027-05-12
+        - 2027-05-19
+        - 2027-05-26
+        - 2027-06-02
+        - 2027-06-09
+        - 2027-06-16
+        - 2027-06-23
+        - 2027-06-30
+        - 2027-07-07
+        - 2027-07-14
+        - 2027-07-21
+        - 2027-07-28
+        - 2027-08-04
+        - 2027-08-11
+        - 2027-08-18
+        - 2027-08-25
+        - 2027-09-01
+        - 2027-09-08
+        - 2027-09-15
+        - 2027-09-22
+        - 2027-09-29
+        - 2027-10-06
+        - 2027-10-13
+        - 2027-10-20
+        - 2027-10-27
+        - 2027-11-03
+        - 2027-11-10
+        - 2027-11-17
+        - 2027-11-24
+        - 2027-12-15
+
+  paper:
+    - schedule:
+        - 2027-03-01
+        - 2027-05-11
+        - 2027-08-24
+        - 2027-12-02

@@ -1,0 +1,16 @@
+region: erstfeld
+name: Erstfeld
+canton: UR
+bfs: 1206
+zip: 6472
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/erstfeld.csv
+
+collections:
+  cardboard: ~
+  organic: ~
+  paper: ~
+  waste: ~

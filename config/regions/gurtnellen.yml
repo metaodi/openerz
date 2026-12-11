@@ -1,0 +1,16 @@
+region: gurtnellen
+name: Gurtnellen
+canton: UR
+bfs: 1209
+zip: 6482
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/gurtnellen.csv
+
+collections:
+  cardboard: ~
+  organic: ~
+  paper: ~
+  waste: ~
