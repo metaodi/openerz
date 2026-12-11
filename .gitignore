@@ -177,6 +177,7 @@ docs/**/*.quarto_ipynb
 !csv/sachseln/sachseln_stationen.csv
 !csv/sarnen/sarnen_stationen.csv
 !csv/bonstetten/bonstetten_stationen.csv
+!csv/landquart/landquart_stationen.csv
 !csv/samnaun/samnaun_stationen.csv
 !csv/andeer/andeer_stationen.csv
 !csv/cazis/cazis_stationen.csv

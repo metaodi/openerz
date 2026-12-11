@@ -1,0 +1,48 @@
+region: landquart
+name: Landquart
+canton: GR
+bfs: 3955
+places: [Igis, Mastrils]
+zip: 7302
+# ab 31.12.2026: Ersatztermin der Kehrichtabfuhr für Neujahr 2027
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Recycling- und Abfallkalender 2027 der Gemeinde Landquart (Igis, Landquart, Mastrils; alle am gleichen Tag)
+# https://www.landquart.ch/dl/38301/
+collections:
+  # Hauskehricht und Sperrgut: jeden Freitag; Neujahr -> Do 31.12.2026, Karfreitag -> Do 25.03.2027
+  waste:
+    - schedule: &kehricht
+        - every Friday from 2027-01-01 until 2027-12-31
+      holiday_replacement: previous day
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: previous day
+
+  # Grüngut: März bis November jeden Montag, Dezember bis Februar einmal monatlich.
+  # Ostermontag ohne Ersatz, Pfingstmontag -> Di 18.05.
+  organic:
+    - schedule:
+        - 2027-01-11
+      description: Christbäume
+    - schedule:
+        - 2027-01-18
+        - 2027-02-15
+        - every Monday from 2027-03-01 until 2027-11-29
+        - 2027-12-13
+      holiday_replacement:
+        Pfingstmontag: next day
+
+  cardboard:
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05 until 2027-12-21
+
+  paper:
+    - schedule:
+        - every 4 weeks on Tuesday starting 2027-01-12 until 2027-12-14
+
+exclude:
+  - holidays # Feiertage der Region (Kanton, siehe config/holidays.yml)
