@@ -69,6 +69,45 @@ class PreviewTest(SubmitTestCase):
         self.assertEqual(r.status_code, 422)
 
 
+class FeedbackTest(SubmitTestCase):
+    def feedback(self, ip="10.0.0.1", **fields):
+        data = {"art": "problem", "nachricht": "Der Kehricht-Termin vom 3. Mai stimmt nicht."}
+        data.update(fields)
+        return self.client.post("/feedback", data=data, headers={"Fly-Client-IP": ip},
+                                content_type="multipart/form-data")
+
+    def test_creates_issue_without_municipality(self):
+        r = self.feedback(art="frage", nachricht="Gibt es eine Alexa-Anbindung?")
+        self.assertTrue(r.get_json()["ok"])
+        issue = self.github.issues[0]
+        self.assertTrue(issue["title"].startswith("Frage – Gibt es"))
+        self.assertEqual(issue["labels"], ["feedback", "frage"])
+        self.assertIn("> Gibt es eine Alexa-Anbindung?", issue["body"])
+
+    def test_known_municipality(self):
+        r = self.feedback(gemeinde="Bülach", rolle="einwohner", name="Anna")
+        self.assertTrue(r.get_json()["ok"])
+        issue = self.github.issues[0]
+        self.assertIn("Problem: Bülach", issue["title"])
+        self.assertIn("Stand Recherche", issue["body"])
+        self.assertIn("Einwohner/in (Anna)", issue["body"])
+
+    def test_unknown_municipality_is_accepted(self):
+        r = self.feedback(gemeinde="Nirgendwo")
+        self.assertTrue(r.get_json()["ok"])
+        self.assertNotIn("Stand Recherche", self.github.issues[0]["body"])
+
+    def test_validation(self):
+        self.assertEqual(self.feedback(art="spam").status_code, 400)
+        self.assertEqual(self.feedback(nachricht="kurz").status_code, 400)
+        self.assertEqual(self.feedback(rolle="chef").status_code, 400)
+        self.assertEqual(self.github.issues, [])
+
+    def test_honeypot(self):
+        self.feedback(website="http://spam.example")
+        self.assertEqual(self.github.issues, [])
+
+
 class IssueTest(SubmitTestCase):
     def test_creates_issue(self):
         r = self.issue(bemerkung="Der Kalender ist auf Seite 2.\nGrüngut nur im Sommer.", rolle="gemeinde")

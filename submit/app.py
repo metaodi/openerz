@@ -58,6 +58,14 @@ ROLES = {
     "andere": "andere",
 }
 
+FEEDBACK_TYPES = {
+    "frage": "Frage",
+    "problem": "Problem",
+    "feedback": "Feedback",
+    "idee": "Idee",
+    "sonstiges": "Sonstiges",
+}
+
 MAX_REQUEST_BYTES = 64 * 1024
 MAX_PREVIEW_BYTES = 50 * 1024
 MAX_PREVIEW_DAYS = 2 * 366
@@ -317,6 +325,7 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
         "SUBMIT_ALLOWED_ORIGINS", "https://metaodi.ch,http://localhost:4200,http://127.0.0.1:4200"
     )
     labels = env_list("SUBMIT_LABELS", "neue-gemeinde")
+    feedback_labels = env_list("SUBMIT_FEEDBACK_LABELS", "feedback")
     update_labels = env_list("SUBMIT_UPDATE_LABELS", "data-update")
     turnstile_site_key = os.environ.get("TURNSTILE_SITE_KEY", "")
     turnstile_secret = os.environ.get("TURNSTILE_SECRET_KEY", "")
@@ -381,6 +390,7 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
             "turnstile_site_key": turnstile_site_key or None,
             "source_types": SOURCE_TYPES,
             "roles": ROLES,
+            "feedback_types": FEEDBACK_TYPES,
             "dry_run": isinstance(gh, DryRunGitHub),
         })
 
@@ -520,6 +530,56 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
             return error("Die Meldung konnte nicht gespeichert werden. Bitte versuche es später nochmals.", 502)
 
         return jsonify({"ok": True, "issue": issue, "status": known["status"] if known else None})
+
+    @app.post("/feedback")
+    def create_feedback():
+        form = request.form
+        if form.get("website"):
+            log.info("Honeypot triggered from %s", client_ip())
+            return jsonify({"ok": True, "issue": None})
+        if not issue_limit.allow(client_ip()):
+            return error("Zu viele Meldungen in kurzer Zeit. Bitte versuche es später nochmals.", 429)
+        if not check_captcha(form.get("cf-turnstile-response")):
+            return error("Die Spam-Prüfung ist fehlgeschlagen. Bitte lade die Seite neu.", 400, "captcha")
+
+        kind = form.get("art") or ""
+        if kind not in FEEDBACK_TYPES:
+            return error("Bitte wähle die Art der Rückmeldung.", field="art")
+        message = (form.get("nachricht") or "").strip()[:3000]
+        if len(message) < 10:
+            return error("Bitte schreibe etwas mehr, damit wir deine Rückmeldung verstehen.", field="nachricht")
+        gemeinde = one_line(form.get("gemeinde"), 80)
+        role = form.get("rolle") or ""
+        if role and role not in ROLES:
+            return error("Unbekannte Rolle.", field="rolle")
+        name = one_line(form.get("name"), 80)
+        known = gemeinden_by_name.get(gemeinde.lower()) if gemeinde else None
+
+        try:
+            lines = [
+                "_Diese Rückmeldung wurde über das Formular auf der OpenERZ-Webseite erfasst._",
+                "",
+                f"**Art:** {FEEDBACK_TYPES[kind]}",
+                f"**Gemeinde:** {neutralize(gemeinde) if gemeinde else '–'}",
+            ]
+            if role:
+                lines.append(f"**Gemeldet von:** {ROLES[role]}" + (f" ({neutralize(name)})" if name else ""))
+            elif name:
+                lines.append(f"**Gemeldet von:** {neutralize(name)}")
+            lines += ["", "### Nachricht", "", quote(message), ""]
+            if known:
+                lines += ["### Stand Recherche", "", f"- Status in `research/gemeinden.csv`: `{known['status']}`"]
+                if known.get("region"):
+                    lines.append(f"- Region: `{known['region']}`")
+                lines.append("")
+            title = FEEDBACK_TYPES[kind] + (f": {neutralize(gemeinde)}" if gemeinde else "")
+            title += " – " + neutralize(one_line(message, 60))
+            issue = gh.create_issue(title, "\n".join(lines), feedback_labels + [kind])
+        except (GitHubError, requests.RequestException):
+            log.exception("Creating the feedback issue failed")
+            return error("Die Rückmeldung konnte nicht gespeichert werden. Bitte versuche es später nochmals.", 502)
+
+        return jsonify({"ok": True, "issue": issue})
 
     def update_pull(region, path, gemeinde, text, config, events, excluded,
                     source_url, note, name, role, issue_nr):
