@@ -1,3 +1,4 @@
+# Quelle 2027: Entsorgungsplan Wiesendangen 2027, https://www.wiesendangen.ch/_doc/7403866 (Seite https://www.wiesendangen.ch/abfall)
 region: wiesendangen
 name: Wiesendangen
 canton: ZH
@@ -5,7 +6,7 @@ bfs: 298
 area_label: Dorf und Aussenwachten
 zip: 8542
 start_date: 2026-01-01
-end_date: 2026-12-31
+end_date: 2027-12-31
 status: done
 
 collections:
@@ -30,7 +31,9 @@ collections:
     - area: Aussenwachten
       description: "Oberbertschikon, Bewangen, Buch, Gündlikon, Liebensberg, Menzengrüt, Meisberg, Sammelsgrüt, Stegen, Wallikon, Zünikon"
       schedule:
-        - every other Thursday starting Jan 15
+        - every other Thursday starting Jan 15 until 2026-12-31
+        # 2027: ungerade Wochen, erste Sammlung am 7. Januar
+        - every other Thursday starting 2027-01-07
   
   chipping_service:
     - schedule:
@@ -38,6 +41,10 @@ collections:
         - 2026-04-27
         - 2026-09-14
         - 2026-10-19
+        - 2027-03-22
+        - 2027-04-26
+        - 2027-09-13
+        - 2027-10-18
       description: "Für den Häckselservice ist eine Anmeldung erforderlich"
 
   paper:
@@ -46,6 +53,10 @@ collections:
         - 2026-06-08
         - 2026-09-07
         - 2026-12-07
+        - 2027-03-08
+        - 2027-06-14
+        - 2027-09-06
+        - 2027-11-29
       description: "Ganzjährig: Papier- und Kartoncontainer auf dem Trottenplatz Wiesendangen"
   
   cardboard:
@@ -55,28 +66,40 @@ collections:
         - 2026-06-08
         - 2026-09-07
         - 2026-12-07
+        - 2027-03-08
+        - 2027-06-14
+        - 2027-09-06
+        - 2027-11-29
       description: "Ganzjährig: Papier- und Kartoncontainer auf dem Trottenplatz Wiesendangen "
 
   special:
     - schedule:
         - 2026-04-07
         - 2026-12-01
+        - 2027-04-02
+        - 2027-12-14
       station: "Wiesendangen, Trottenplatz"
     - schedule:
         - 2026-12-01
+        - 2027-12-14
       station: "Gundetswil, Werkhof"
     - schedule:
         - 2026-01-23
+        - 2027-01-21
       station: "Rickenbach, Werkgebäude"
     - schedule:
         - 2026-03-14
+        - 2027-03-12
       station: "Elsau, Werkgebäude"
     - schedule:
         - 2026-05-13
+        - 2027-06-16
       station: "Hagenbuch, Werkhof"
     - schedule:
         - 2026-01-21
         - 2026-09-01
+        - 2027-01-20
+        - 2027-08-31
       station: "Seuzach, Werkhof"
 
 exclude:

@@ -5,7 +5,7 @@ bfs: 115
 area_label: Dorf und Aussenwachten
 zip: 8625
 start_date: 2026-01-01
-end_date: 2026-12-31
+end_date: 2027-12-31
 status: done
 cache:
   calendar: cache/gossau-zh.csv

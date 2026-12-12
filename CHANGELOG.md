@@ -86,6 +86,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - The stations of `basel` no longer contain the collection points of Riehen and Bettingen, they are part of the new regions
 - The default `limit` of the calendar endpoint is now 10000 for ICS (was 500), so a subscribed calendar contains all entries. JSON keeps the default of 500. An explicit `limit` parameter is still respected.
 - Wiesendangen: fix 2026 data (no organic waste collection on 2026-01-03)
+- Wiesendangen: add data for 2027 from the Entsorgungsplan 2027 (the config covers 2026 and 2027), textile collection at Coop Wiesendangen
+- Gossau ZH: add data for 2027 from the ICS feed (new names of the entries; the organic waste collection of 2027-03-18 is missing in the feed and added in the script)
 - Wangen-Brüttisellen: fix 2026 data (organic waste in January, on 2026-05-26 and 2026-11-30, bulky goods on 2026-12-23 and 2026-12-30, no paper collection on 2026-04-04)
 - Seon: add data for 2027 and fix 2026 data (organic waste on 2026-05-27, paper on 2026-03-13 and 2026-05-22)
 - Hombrechtikon: fix 2026 data (paper, cardboard and special waste still had the dates of 2025)
