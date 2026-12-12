@@ -4,6 +4,12 @@ name: Refresh data
 # compares it with the cache files in cache/ and proposes an update as pull request (branch: data-update).
 # Merging the pull request deploys the new data (see deploy_fly.yml).
 # Each region script runs in its own job (matrix), the CSVs are passed as artifacts to the update job.
+# Rule-based regions (dates taken by hand from PDFs/websites) are checked by Claude in the job "check_sources"
+# (check_sources.py): it opens an issue (label: neue-quelldaten) when a new calendar is published.
+# Credentials via Workload Identity Federation: repository variables ANTHROPIC_FEDERATION_RULE_ID and
+# ANTHROPIC_ORGANIZATION_ID (optional ANTHROPIC_WORKSPACE_ID), rule for the subject
+# repo:metaodi/openerz:ref:refs/heads/main with audience https://api.anthropic.com. Alternatively the secret
+# ANTHROPIC_API_KEY. Without either the job is skipped.
 #
 # Requires the repository setting "Allow GitHub Actions to create and approve pull requests".
 
@@ -11,6 +17,15 @@ on:
   schedule:
     - cron: '0 5 2,16 * *' # on the 2nd and 16th of every month
   workflow_dispatch:
+    inputs:
+      sources_ahead:
+        description: 'Check sources of rule-based regions whose config ends within this many days'
+        required: false
+        default: '120'
+      sources_regions:
+        description: 'Only check these rule-based regions (space separated, empty = all)'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -34,6 +49,51 @@ jobs:
           done | jq -R . | jq -sc .)
           echo "$scripts"
           echo "scripts=$scripts" >> "$GITHUB_OUTPUT"
+
+  check_sources:
+    name: Check sources of rule-based regions
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      id-token: write # GitHub OIDC token for Workload Identity Federation
+    env:
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      HAS_CREDENTIALS: ${{ (vars.ANTHROPIC_FEDERATION_RULE_ID != '' || secrets.ANTHROPIC_API_KEY != '') && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v7
+        if: env.HAS_CREDENTIALS == 'true'
+
+      - name: Set up Python
+        if: env.HAS_CREDENTIALS == 'true'
+        uses: actions/setup-python@v7
+        with:
+          python-version-file: ".python-version"
+
+      - name: Install uv
+        if: env.HAS_CREDENTIALS == 'true'
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Install dependencies
+        if: env.HAS_CREDENTIALS == 'true'
+        run: uv sync --locked --all-extras --dev
+
+      - name: Check sources with Claude and update issues
+        if: env.HAS_CREDENTIALS == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCES_AHEAD_DAYS: ${{ inputs.sources_ahead || '120' }}
+          SOURCES_MODEL: ${{ vars.SOURCES_MODEL }}
+          REGIONS: ${{ inputs.sources_regions }}
+        # REGIONS is split into arguments on purpose
+        run: uv run check_sources.py --issues $REGIONS
+
+      - name: Skipped
+        if: env.HAS_CREDENTIALS != 'true'
+        run: echo "::notice::Weder ANTHROPIC_FEDERATION_RULE_ID (Variable) noch ANTHROPIC_API_KEY (Secret) gesetzt, Quellen der Regel-Regionen werden nicht geprüft."
 
   download:
     # one job per region script, so that each download runs (and fails) separately

@@ -31,7 +31,9 @@ Eingabe: Zieljahr (Standard: nächstes Jahr), optional Regionen/Kanton/Typ.
      **keine Worker.** Offenen PR «Neue Abfuhrdaten verfügbar» (Branch `data-update`) prüfen; den Workflow
      `refresh_data.yml` nur auf Wunsch des Users auslösen. Ändert sich die Quell-URL, einen Worker für diese Region starten.
    - *Regel-Configs, i-web + Regeln, KVA Thurgau, Rickenbach, Elsau* (Handarbeit): weiter mit Schritt 3.
-3. **Quellen-Check (günstig, selbst oder per Explore-Agent, bevor Worker starten):** Ist der Kalender fürs Zieljahr publiziert?
+3. **Quellen-Check:** Offene Issues mit Label `neue-quelldaten` zuerst ansehen (der Workflow `refresh_data.yml` meldet dort
+   Regel-Regionen mit neu publiziertem Kalender, Quelle und Zeitraum stehen im Issue). Für die übrigen Regionen
+   (günstig, selbst oder per Explore-Agent, bevor Worker starten): Ist der Kalender fürs Zieljahr publiziert?
    Config-Kommentar nennt die Quelle (`# Quelle: …`); Datei/Seite mit `curl -sI` bzw. Abruf prüfen.
    - publiziert → Worker-Kandidat
    - nicht publiziert → Liste «noch offen» (später erneut prüfen, kein Worker)
