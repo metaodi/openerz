@@ -35,7 +35,7 @@ from check_data_coverage import gh, load_configs
 ROOT = pathlib.Path(__file__).resolve().parent
 LABEL = "neue-quelldaten"
 TITLE = "Neue Abfuhrdaten publiziert: {region}"
-DEFAULT_MODEL = "claude-opus-5-5"
+DEFAULT_MODEL = "claude-sonnet-5-5"
 URL_RE = re.compile(r"https?://[^\s)>\"']+")
 
 log = logging.getLogger(__name__)
