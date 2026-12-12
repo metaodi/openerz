@@ -40,6 +40,11 @@ waste_type_map = {
     'Karton': 'cardboard',
     'Sonderabfall': 'special',
     'Häckseldienst': 'chipping_service',
+    # ab 2027 andere Bezeichnungen im Feed
+    'Grüngutabfuhr': 'organic',
+    'Papiersammlung': 'paper',
+    'Kartonsammlung': 'cardboard',
+    'Sonderabfallmobil': 'special',
 }
 
 def waste_type(in_type):
@@ -104,6 +109,26 @@ try:
             out_copy = out.copy()
             out_copy['waste_type'] = 'bulky_goods'
             output_rows.append(out_copy)
+
+    # Termine, die im Feed fehlen, aber im Entsorgungskalender (PDF) stehen
+    missing_events = [
+        # Grüngut 2027: im Feed fehlt der 18.3.
+        ('2027-03-18', 'organic'),
+    ]
+    existing = {(r['col_date'], r['waste_type']) for r in output_rows}
+    for col_date, current_waste_type in missing_events:
+        if not (start_date.date().isoformat() <= col_date <= end_date.date().isoformat()):
+            continue
+        if (col_date, current_waste_type) in existing:
+            continue
+        output_rows.append({
+            'region': 'gossau-zh',
+            'area': '',
+            'zip': '8625',
+            'col_date': col_date,
+            'waste_type': current_waste_type,
+            'description': '',
+        })
 
     log.info("Start writing gossau-zh.csv")
     csv_file.write_calendar_to_csv(csv_path, output_rows)
