@@ -18,6 +18,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+check = [
+    "anthropic>=1.1.0",
+]
 db = [
   "psycopg2-binary>=2.9.10"
 ]

@@ -73,6 +73,7 @@ Two scheduled GitHub workflows help to keep the data up to date:
 
 * **Check data coverage** (`check_data_coverage.yml`, weekly): checks if the API has data at least 14 days into the future for each region and opens an issue (label `data-coverage`) for each region that is running out of data. The issue is closed automatically once new data is available. Run locally with `uv run check_data_coverage.py`.
 * **Check for new data** (`refresh_data.yml`, on the 2nd and 16th of each month): downloads the data of all script-based regions from their sources, compares it with the cache (`compare_data.py`) and opens/updates a pull request (branch `data-update`, label `data-update`) with the changed cache files and a report. Merging the pull request deploys the new data. The repository setting "Allow GitHub Actions to create and approve pull requests" must be enabled.
+  In the same workflow, the job "Check sources" (`check_sources.py`) asks Claude to look at the sources (PDF/website) of the rule-based regions whose config ends within 120 days. If a new calendar is published, it opens an issue (label `neue-quelldaten`), which is closed automatically once the config has been updated. Requires the repository secret `ANTHROPIC_API_KEY` (the job is skipped without it); the model can be set with the repository variable `SOURCES_MODEL`. Try it locally with `uv run check_sources.py --dry-run` (shows the prompts without calling Claude).
 
 Deployment (fly.io)
 ===================

@@ -33,6 +33,9 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
   **jede Stationen-Datei eine Ausnahme in `.gitignore`** (`!csv/<region>/<region>_stationen.csv`).
 - Änderungen an `cache/` oder `config/regions/` auf `main` lösen das Deployment auf fly.io aus.
 - Der Workflow `refresh_data.yml` lädt alle Skript-Regionen neu und schlägt Cache-Updates als PR vor.
+  Für Regel-Regionen (ohne `cache:`), deren `end_date` in weniger als 120 Tagen liegt, prüft Claude die Quellen
+  (URLs in den Config-Kommentaren, `quelle_url` in `research/gemeinden.csv`) und eröffnet pro Region mit neuen Daten
+  ein Issue (Label `neue-quelldaten`, `check_sources.py`, Secret `ANTHROPIC_API_KEY`).
 - `submit/` ist ein eigener Python-Dienst (fly-App `openerz-submit`) für das Formular `docs/mitmachen.qmd`.
   Er erstellt Issues und für den Regel-Editor `docs/editor.qmd` Pull Requests (`community/*`). Doku in `submit/README.md`.
   PRs aus dem Editor schreiben die Config neu: Kommentare stehen danach oben in der Datei.
