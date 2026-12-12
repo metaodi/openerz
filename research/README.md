@@ -29,6 +29,18 @@ auch wenn ihr Kanton nicht angegeben ist (z.B. die REAL-Gemeinden im Kanton Luze
 | `verband` | Zweckverband oder Entsorger, falls relevant |
 | `notizen` | Freitext: aktuelles Jahr, Zonen, Besonderheiten |
 
+Automatische Recherche mit Claude (Websuche und Abruf der Seiten/PDFs), Ergebnis direkt in `gemeinden.csv`:
+
+```bash
+uv run research_sources.py --gemeinde Allschwil           # eine Gemeinde (Name oder BFS-Nummer)
+uv run research_sources.py --kanton SO --bezirk Olten     # ein Bezirk, grösste Gemeinden zuerst, max. 20
+uv run research_sources.py --kanton BL --status recherchiert --limit 10
+```
+
+Auf GitHub als manueller Workflow «Research municipalities» (`research_sources.yml`), der die Änderungen als PR vorschlägt.
+Die Notiz von Claude steht am Anfang von `notizen` (`[Claude <Datum>] … || <bisherige Notizen>`) und wird bei einem
+erneuten Lauf ersetzt. Integrierte Gemeinden werden nicht recherchiert (dafür prüft `check_sources.py` die Quellen).
+
 Bedeutung der Status:
 
 - `offen`: noch nicht angeschaut (oder Website nicht erreichbar, siehe Notizen)

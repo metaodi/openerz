@@ -1,0 +1,111 @@
+name: Research municipalities
+
+# Researches the waste collection calendars of municipalities in research/gemeinden.csv with Claude
+# (research_sources.py) and proposes the updated research columns as pull request (branch research/<run id>).
+# Only started manually: one municipality (name or BFS number), a canton and/or a district.
+#
+# Credentials as in refresh_data.yml (Workload Identity Federation: the federation rule must allow this
+# workflow, i.e. not be pinned to refresh_data.yml via workflow_ref; alternatively the secret ANTHROPIC_API_KEY).
+# Requires the repository setting "Allow GitHub Actions to create and approve pull requests".
+
+on:
+  workflow_dispatch:
+    inputs:
+      gemeinde:
+        description: 'Municipalities: names or BFS numbers, comma separated (status filter is ignored)'
+        required: false
+        default: ''
+      kanton:
+        description: 'Canton, e.g. SO'
+        required: false
+        default: ''
+      bezirk:
+        description: 'District, e.g. Olten'
+        required: false
+        default: ''
+      status:
+        description: 'Only municipalities with this status (comma separated)'
+        required: false
+        default: 'offen,recherchiert,kandidat'
+      limit:
+        description: 'Maximum number of municipalities (biggest first)'
+        required: false
+        default: '20'
+
+permissions:
+  contents: read
+
+jobs:
+  research:
+    name: Research with Claude
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      id-token: write # GitHub OIDC token for Workload Identity Federation
+    env:
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      SOURCES_MODEL: ${{ vars.SOURCES_MODEL }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version-file: ".python-version"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Install dependencies
+        run: uv sync --locked --all-extras --dev
+
+      - name: Research with Claude
+        env:
+          GEMEINDE: ${{ inputs.gemeinde }}
+          KANTON: ${{ inputs.kanton }}
+          BEZIRK: ${{ inputs.bezirk }}
+          STATUS: ${{ inputs.status }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          args=(--report report.md --status "$STATUS" --limit "${LIMIT:-20}")
+          if [ -n "$GEMEINDE" ]; then args+=(--gemeinde "$GEMEINDE"); fi
+          if [ -n "$KANTON" ]; then args+=(--kanton "$KANTON"); fi
+          if [ -n "$BEZIRK" ]; then args+=(--bezirk "$BEZIRK"); fi
+          uv run research_sources.py "${args[@]}"
+
+      - name: Create pull request
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          INPUTS: ${{ toJSON(inputs) }}
+        run: |
+          if [ -z "$(git status --porcelain -- research/gemeinden.csv)" ]; then
+            echo "No changes"
+            exit 0
+          fi
+          {
+            cat report.md 2>/dev/null || echo "(kein Bericht, Lauf abgebrochen)"
+            echo
+            echo "Workflow-Lauf: $RUN_URL"
+            echo
+            echo "**Vorgehen:** Ergebnisse stichprobenartig prüfen (Domains, gleichnamige Gemeinden, Status), danach mergen."
+            echo "Die Notizen von Claude stehen am Anfang von \`notizen\` (\`[Claude <Datum>] … ||\`), ein erneuter Lauf ersetzt sie."
+            echo
+            echo "_Erstellt vom Workflow \"Research municipalities\". Die Angaben stammen von einem Sprachmodell und können falsch sein._"
+          } > pr.md
+          branch="research/${{ github.run_id }}"
+          title="Recherche Abfallkalender: $(echo "$INPUTS" | jq -r '[.gemeinde, .kanton, .bezirk] | map(select(. != "")) | join(", ")')"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add research/gemeinden.csv
+          git commit -m "$title"
+          git push origin "$branch"
+          gh label create research --color c5def5 --description "Recherche neuer Gemeinden" --force
+          gh pr create --head "$branch" --title "$title" --label research --body-file pr.md

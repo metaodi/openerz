@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- Manual workflow "Research municipalities" (`research_sources.yml`, `research_sources.py`): Claude researches the waste calendars of municipalities in `research/gemeinden.csv` (one municipality, a canton and/or a district) and proposes the updated research columns as pull request
 - Job "Check sources" in the workflow `refresh_data.yml` (`check_sources.py`): Claude checks with web search/fetch whether the rule-based regions (PDF/website) whose config ends within 120 days have published new collection dates, and opens an issue per region (label `neue-quelldaten`). Authenticates with Workload Identity Federation (GitHub OIDC) or the secret `ANTHROPIC_API_KEY`
 - Feedback form `docs/feedback.qmd` and endpoint `POST /feedback` of the submit service for questions, problems, feedback and ideas (municipality optional), with issue template `feedback.yml`. Linked from the navbar (icon), the footer, the page «Mitmachen», the FAQ, the API page and below the collection dates (prefilled with the municipality and area)
 - New regions of 46 municipalities of the canton of Graubünden for 2027: the 30 municipalities of the AVM Mittelbünden (script `csv/avm/avm.py`), the 12 municipalities of the Region Maloja (rules from the joint collection plans, until May 2027), `chur` (areas are the streets), `landquart`, `maienfeld` and `samnaun` (paper only), partly with collection stations

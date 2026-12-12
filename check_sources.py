@@ -156,7 +156,7 @@ def make_client():
     return anthropic.Anthropic()
 
 
-def ask_claude(client, model, prompt, max_resumes=5):
+def ask_claude(client, model, prompt, max_resumes=5, system=SYSTEM, schema=RESULT_SCHEMA):
     tools = [
         {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 8},
         {"type": "web_search_20260318", "name": "web_search", "max_uses": 4},
@@ -168,10 +168,10 @@ def ask_claude(client, model, prompt, max_resumes=5):
         response = client.beta.messages.create(
             model=model,
             max_tokens=16000,
-            system=SYSTEM,
+            system=system,
             tools=tools,
             messages=messages,
-            output_config={"effort": "medium", "format": {"type": "json_schema", "schema": RESULT_SCHEMA}},
+            output_config={"effort": "medium", "format": {"type": "json_schema", "schema": schema}},
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",
             **kwargs,

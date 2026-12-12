@@ -47,7 +47,8 @@ Eingabe: Kanton oder Bezirk (z.B. «Bezirk Meilen», «Kanton Schaffhausen»).
 
 1. **Gemeindeliste:** `research/gemeinden.csv` nach Kanton/Bezirk filtern. Fehlt der Kanton:
    `uv run research/build_gemeinden.py <KT>`. Status `integriert` überspringen.
-2. **Recherche-Schritt (du, nicht die Worker):** Pro Gemeinde Website finden (Domains nicht raten, BFS/PLZ prüfen), Plattform und Quelle
+2. **Recherche-Schritt (du, nicht die Worker):** Gibt es Zeilen mit `[Claude <Datum>]` in `notizen` (Workflow «Research municipalities»),
+   diese als Ausgangslage nehmen und nur prüfen bzw. ergänzen. Pro Gemeinde Website finden (Domains nicht raten, BFS/PLZ prüfen), Plattform und Quelle
    bestimmen (i-web, GOViS, entsorglos.swiss, anthrazit/A-Region, REAL, Verband wie KVA/ZEBA, recycling-map.ch …),
    Format (`ics|pdf|html|api`), Zweckverband. Mehrere Gemeinden mit **demselben Anbieter/Verband** zu *einer* Gruppe zusammenfassen:
    Dafür gibt es oft ein gemeinsames Skript (siehe `zimmerberg.py`, `real.py`, `a-region.py`) → ein Worker für die Gruppe.
