@@ -6,7 +6,10 @@ name: Refresh data
 # Each region script runs in its own job (matrix), the CSVs are passed as artifacts to the update job.
 # Rule-based regions (dates taken by hand from PDFs/websites) are checked by Claude in the job "check_sources"
 # (check_sources.py): it opens an issue (label: neue-quelldaten) when a new calendar is published.
-# This job needs the repository secret ANTHROPIC_API_KEY and is skipped without it.
+# Credentials via Workload Identity Federation: repository variables ANTHROPIC_FEDERATION_RULE_ID and
+# ANTHROPIC_ORGANIZATION_ID (optional ANTHROPIC_WORKSPACE_ID), rule for the subject
+# repo:metaodi/openerz:ref:refs/heads/main with audience https://api.anthropic.com. Alternatively the secret
+# ANTHROPIC_API_KEY. Without either the job is skipped.
 #
 # Requires the repository setting "Allow GitHub Actions to create and approve pull requests".
 
@@ -53,28 +56,33 @@ jobs:
     permissions:
       contents: read
       issues: write
+      id-token: write # GitHub OIDC token for Workload Identity Federation
     env:
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      HAS_CREDENTIALS: ${{ (vars.ANTHROPIC_FEDERATION_RULE_ID != '' || secrets.ANTHROPIC_API_KEY != '') && 'true' || 'false' }}
     steps:
       - uses: actions/checkout@v7
-        if: env.ANTHROPIC_API_KEY != ''
+        if: env.HAS_CREDENTIALS == 'true'
 
       - name: Set up Python
-        if: env.ANTHROPIC_API_KEY != ''
+        if: env.HAS_CREDENTIALS == 'true'
         uses: actions/setup-python@v7
         with:
           python-version-file: ".python-version"
 
       - name: Install uv
-        if: env.ANTHROPIC_API_KEY != ''
+        if: env.HAS_CREDENTIALS == 'true'
         uses: astral-sh/setup-uv@v10.4.2
 
       - name: Install dependencies
-        if: env.ANTHROPIC_API_KEY != ''
+        if: env.HAS_CREDENTIALS == 'true'
         run: uv sync --locked --all-extras --dev
 
       - name: Check sources with Claude and update issues
-        if: env.ANTHROPIC_API_KEY != ''
+        if: env.HAS_CREDENTIALS == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           SOURCES_AHEAD_DAYS: ${{ inputs.sources_ahead || '120' }}
@@ -84,8 +92,8 @@ jobs:
         run: uv run check_sources.py --issues $REGIONS
 
       - name: Skipped
-        if: env.ANTHROPIC_API_KEY == ''
-        run: echo "::notice::Secret ANTHROPIC_API_KEY fehlt, Quellen der Regel-Regionen werden nicht geprüft."
+        if: env.HAS_CREDENTIALS != 'true'
+        run: echo "::notice::Weder ANTHROPIC_FEDERATION_RULE_ID (Variable) noch ANTHROPIC_API_KEY (Secret) gesetzt, Quellen der Regel-Regionen werden nicht geprüft."
 
   download:
     # one job per region script, so that each download runs (and fails) separately

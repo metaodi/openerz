@@ -14,7 +14,10 @@ new data. Regions with an open issue are not checked again (saves API calls). Th
 is closed automatically as soon as the config covers more than --ahead days again.
 This requires the `gh` CLI with a token that can write issues.
 
-Requires ANTHROPIC_API_KEY (or another credential the Anthropic SDK can find).
+Credentials: in GitHub Actions with Workload Identity Federation (ANTHROPIC_FEDERATION_RULE_ID,
+ANTHROPIC_ORGANIZATION_ID, optional ANTHROPIC_WORKSPACE_ID and permission `id-token: write`): a fresh
+GitHub OIDC token is fetched for every token exchange (GitHub tokens are short-lived and single-use).
+Otherwise whatever the Anthropic SDK finds (ANTHROPIC_API_KEY, `ant auth login` profile, ...).
 
 Usage:
   check_sources.py [--ahead 120] [--model MODEL] [--issues] [--dry-run] [region ...]
@@ -29,6 +32,7 @@ import os
 import pathlib
 import re
 import sys
+import urllib.request
 
 from check_data_coverage import gh, load_configs
 
@@ -124,6 +128,32 @@ def build_prompt(region, config, research, today):
         lines += ["Notizen aus der Recherche:", row["notizen"]]
     lines += ["", f"Sind Abfuhrtermine für die Zeit nach dem {config.get('end_date')} publiziert?"]
     return "\n".join(lines)
+
+
+def github_oidc_token():
+    """Fetch a new GitHub Actions OIDC token for the Anthropic API (called by the SDK on every exchange)."""
+    url = os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"] + "&audience=https://api.anthropic.com"
+    request = urllib.request.Request(url, headers={"Authorization": f"Bearer {os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']}"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.load(response)["value"]
+
+
+def make_client():
+    import anthropic
+
+    for name in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN"):
+        if os.environ.get(name) == "":
+            del os.environ[name]  # an empty value would take precedence over federation
+    if os.environ.get("ANTHROPIC_FEDERATION_RULE_ID") and os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL"):
+        log.info("Using Workload Identity Federation with GitHub OIDC tokens")
+        return anthropic.Anthropic(credentials=anthropic.WorkloadIdentityCredentials(
+            identity_token_provider=github_oidc_token,
+            federation_rule_id=os.environ["ANTHROPIC_FEDERATION_RULE_ID"],
+            organization_id=os.environ["ANTHROPIC_ORGANIZATION_ID"],
+            service_account_id=os.environ.get("ANTHROPIC_SERVICE_ACCOUNT_ID") or None,
+            workspace_id=os.environ.get("ANTHROPIC_WORKSPACE_ID") or None,
+        ))
+    return anthropic.Anthropic()
 
 
 def ask_claude(client, model, prompt, max_resumes=5):
@@ -222,8 +252,7 @@ def main():
 
     client = None
     if not args.dry_run:
-        import anthropic
-        client = anthropic.Anthropic()
+        client = make_client()
 
     rows = []
     new = {}
