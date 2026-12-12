@@ -256,6 +256,7 @@ def main():
 
     rows = []
     new = {}
+    checked = failed = 0
     for region, config in todo.items():
         title = TITLE.format(region=region)
         if title in existing:
@@ -270,7 +271,9 @@ def main():
         except Exception as e:
             log.error(f"{region}: check failed: {e}")
             rows.append(f"| {region} | {config.get('end_date')} | :warning: Fehler | | {str(e)[:100]} |")
+            failed += 1
             continue
+        checked += 1
         log.info(f"{region:22} {result['status']:16} {result['period']}")
         icon = {"neu": ":new:", "nicht_publiziert": ":hourglass:", "unklar": ":grey_question:"}[result["status"]]
         summary = result["summary"].replace("|", "/").replace("\n", " ")
@@ -298,6 +301,11 @@ def main():
             log.info(f"Open issue for {region}")
             gh("issue", "create", "--title", TITLE.format(region=region), "--label", LABEL,
                "--body", issue_body(region, config, result, args.model))
+
+    if failed and not checked:
+        # e.g. authentication failed: make the workflow run fail instead of reporting success
+        log.error(f"All {failed} checks failed")
+        sys.exit(1)
 
 
 if __name__ == "__main__":
