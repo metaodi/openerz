@@ -24,6 +24,7 @@ Usage:
 """
 
 import argparse
+import base64
 import csv
 import datetime
 import json
@@ -135,7 +136,28 @@ def github_oidc_token():
     url = os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"] + "&audience=https://api.anthropic.com"
     request = urllib.request.Request(url, headers={"Authorization": f"Bearer {os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']}"})
     with urllib.request.urlopen(request, timeout=30) as response:
-        return json.load(response)["value"]
+        token = json.load(response)["value"]
+    log_claims(token)
+    return token
+
+
+def log_claims(token):
+    """Log the claims a federation rule can match on (not secret, the signature is not logged)."""
+    global _claims_logged
+    if _claims_logged:
+        return
+    _claims_logged = True
+    try:
+        payload = token.split(".")[1]
+        claims = json.loads(base64.urlsafe_b64decode(payload + "=" * (-len(payload) % 4)))
+    except Exception as e:
+        log.warning(f"Could not decode the GitHub OIDC token: {e}")
+        return
+    keys = ("iss", "sub", "aud", "repository", "repository_owner", "ref", "event_name", "workflow", "job_workflow_ref", "environment")
+    log.info("GitHub OIDC token claims: " + ", ".join(f"{k}={claims.get(k)}" for k in keys if k in claims))
+
+
+_claims_logged = False
 
 
 def make_client():
