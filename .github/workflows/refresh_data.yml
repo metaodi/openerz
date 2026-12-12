@@ -18,6 +18,11 @@ on:
     - cron: '0 5 2,16 * *' # on the 2nd and 16th of every month
   workflow_dispatch:
     inputs:
+      scope:
+        description: 'Which regions to check: script-based (download and pull request), rule-based (sources checked by Claude) or both'
+        type: choice
+        options: [both, scripts, rules]
+        default: both
       sources_ahead:
         description: 'Check sources of rule-based regions whose config ends within this many days'
         required: false
@@ -33,6 +38,8 @@ permissions:
 jobs:
   regions:
     name: List regions
+    # scheduled runs have no inputs and check both
+    if: ${{ inputs.scope != 'rules' }}
     runs-on: ubuntu-latest
     outputs:
       scripts: ${{ steps.list.outputs.scripts }}
@@ -52,6 +59,7 @@ jobs:
 
   check_sources:
     name: Check sources of rule-based regions
+    if: ${{ inputs.scope != 'scripts' }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -153,7 +161,7 @@ jobs:
   update:
     name: Compare and update pull request
     needs: download
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && inputs.scope != 'rules' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
