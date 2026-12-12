@@ -7,7 +7,7 @@ name: Refresh data
 # Rule-based regions (dates taken by hand from PDFs/websites) are checked by Claude in the job "check_sources"
 # (check_sources.py): it opens an issue (label: neue-quelldaten) when a new calendar is published.
 # Credentials via Workload Identity Federation: repository variables ANTHROPIC_FEDERATION_RULE_ID and
-# ANTHROPIC_ORGANIZATION_ID (optional ANTHROPIC_WORKSPACE_ID), rule for the subject
+# ANTHROPIC_ORGANIZATION_ID and ANTHROPIC_WORKSPACE_ID (optional ANTHROPIC_SERVICE_ACCOUNT_ID), rule for the subject
 # repo:metaodi/openerz:ref:refs/heads/main with audience https://api.anthropic.com. Alternatively the secret
 # ANTHROPIC_API_KEY. Without either the job is skipped.
 #
@@ -61,6 +61,7 @@ jobs:
       ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
       ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
       ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       HAS_CREDENTIALS: ${{ (vars.ANTHROPIC_FEDERATION_RULE_ID != '' || secrets.ANTHROPIC_API_KEY != '') && 'true' || 'false' }}
     steps:
