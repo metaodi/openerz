@@ -12,6 +12,7 @@ Eine Zeile pro Gemeinde. Die Stammdaten stammen aus offiziellen swisstopo-Daten
 ```bash
 uv run research/build_gemeinden.py          # Kanton Zürich
 uv run research/build_gemeinden.py ZH AG    # weitere Kantone hinzufügen
+uv run research/build_gemeinden.py Würenlos # nur eine Gemeinde (Name, "Wangen (SZ)" oder BFS-Nummer)
 ```
 
 Ein erneuter Lauf aktualisiert nur die Stammdaten. Die Recherche-Spalten bleiben erhalten.
@@ -39,7 +40,8 @@ uv run research_sources.py --kanton BL --status recherchiert --limit 10
 
 Auf GitHub als manueller Workflow «Research municipalities» (`research_sources.yml`), der die Änderungen als PR vorschlägt.
 Die Notiz von Claude steht am Anfang von `notizen` (`[Claude <Datum>] … || <bisherige Notizen>`) und wird bei einem
-erneuten Lauf ersetzt. Integrierte Gemeinden werden nicht recherchiert (dafür prüft `check_sources.py` die Quellen).
+erneuten Lauf ersetzt. Fehlt eine Gemeinde oder ein Kanton in `gemeinden.csv`, trägt das Skript sie vorher mit `build_gemeinden.py` nach
+(eine Gemeinde einzeln, bei `--kanton` den ganzen Kanton). Integrierte Gemeinden werden nicht recherchiert (dafür prüft `check_sources.py` die Quellen).
 
 Bedeutung der Status:
 
