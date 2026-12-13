@@ -7,8 +7,10 @@ Quellen (data.geo.admin.ch):
 Die Recherche-Spalten (quelle_url, format, ...) werden bei einem erneuten Lauf
 beibehalten, nur die Stammdaten werden neu geschrieben.
 
-Aufruf: uv run research/build_gemeinden.py [KANTON ...]   (Standard: ZH)
-Integrierte Regionen werden immer aufgenommen, auch aus anderen Kantonen.
+Aufruf: uv run research/build_gemeinden.py [KANTON | GEMEINDE ...]   (Standard: ZH)
+KANTON ist ein Kantonskürzel (z.B. AG), GEMEINDE ein Name (z.B. Würenlos, bei gleichnamigen
+Gemeinden mit Kanton: "Wangen (SZ)") oder eine BFS-Nummer: dann wird nur diese Gemeinde aufgenommen.
+Integrierte Regionen und bereits erfasste Gemeinden werden immer aufgenommen.
 """
 
 import csv
@@ -102,8 +104,26 @@ def region_bfs():
     return {region: cfg["bfs"] for region, cfg in load_regions().items() if cfg.get("bfs")}
 
 
+def split_args(args):
+    """Canton codes and municipalities (names or BFS numbers) from the command line."""
+    cantons = [a for a in args if len(a) == 2 and a.isalpha() and a.isupper()]
+    gemeinden = [a for a in args if a not in cantons]
+    if not args:
+        cantons = ["ZH"]
+    return cantons, gemeinden
+
+
+def matches(gemeinde, bfs, name, kanton):
+    """True if the argument `gemeinde` (BFS number or name, optionally with canton) means this municipality."""
+    if gemeinde.isdigit():
+        return int(gemeinde) == bfs
+    wanted = gemeinde.casefold()
+    base = name.split(" (")[0].casefold()
+    return wanted in (name.casefold(), base, f"{base} ({(kanton or '').casefold()})")
+
+
 def main():
-    cantons = sys.argv[1:] or ["ZH"]
+    cantons, gemeinden = split_args(sys.argv[1:])
     plz, canton_of = load_plz()
     with tempfile.TemporaryDirectory() as tmp:
         munis = load_municipalities(tmp)
@@ -124,8 +144,9 @@ def main():
     out = []
     for bfs, name, _, bezirk, einwohner in munis:
         kanton = canton_of.get(bfs)
-        # integrated regions are always listed, other municipalities only for the given cantons
-        if kanton not in cantons and bfs not in existing and bfs not in region_by_bfs:
+        # integrated regions are always listed, other municipalities only for the given cantons or names
+        wanted = any(matches(g, bfs, name, kanton) for g in gemeinden)
+        if kanton not in cantons and not wanted and bfs not in existing and bfs not in region_by_bfs:
             continue
         row = {c: "" for c in COLUMNS}
         row.update(existing.get(bfs, {}))

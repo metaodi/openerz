@@ -7,7 +7,8 @@ municipality or its waste association (web search/fetch) and reports where and i
 collection calendar is published. The research columns of research/gemeinden.csv are updated
 (`status`, `quelle_url`, `format`, `plattform`, `verband`, `notizen`), a report is written with --report.
 
-The selection needs at least one filter, the biggest municipalities come first (--limit caps the costs):
+Municipalities and cantons not yet in gemeinden.csv are added first with research/build_gemeinden.py
+(official swisstopo data). The selection needs at least one filter, the biggest municipalities come first (--limit caps the costs):
 
   research_sources.py --gemeinde Allschwil              # one municipality (name or BFS number)
   research_sources.py --kanton SO --bezirk Olten         # a district
@@ -23,9 +24,13 @@ import logging
 import os
 import pathlib
 import re
+import subprocess
 import sys
 
 from check_sources import DEFAULT_MODEL, ask_claude, make_client
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "research"))
+import build_gemeinden  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent
 CSV_PATH = ROOT / "research" / "gemeinden.csv"
@@ -86,29 +91,46 @@ def split(value):
     return [v.strip() for v in re.split(r"[,\n]", value or "") if v.strip()]
 
 
+def is_gemeinde(row, gemeinde):
+    return build_gemeinden.matches(gemeinde, int(row["bfs_nr"]), row["gemeinde"], row["kanton"])
+
+
+def missing(rows, gemeinden, kanton):
+    """Arguments for research/build_gemeinden.py: municipalities and canton not yet in gemeinden.csv."""
+    result = [g for g in gemeinden if not any(is_gemeinde(r, g) for r in rows)]
+    if kanton and sum(1 for r in rows if r["kanton"].casefold() == kanton.casefold() and r["status"] != "integriert") == 0:
+        result.append(kanton.upper())
+    return result
+
+
+def add_missing(args):
+    """Add municipalities/cantons to gemeinden.csv with the official data (research/build_gemeinden.py)."""
+    log.info(f"Not yet in gemeinden.csv, adding with research/build_gemeinden.py: {', '.join(args)}")
+    subprocess.run([sys.executable, str(ROOT / "research" / "build_gemeinden.py"), *args], check=True)
+
+
 def select(rows, gemeinden, kanton, bezirk, statuses, limit):
-    names = {g.casefold() for g in gemeinden}
     result = []
-    integrated = set()
+    found = set()
     for row in rows:
-        if names and row["bfs_nr"] not in names and row["gemeinde"].casefold() not in names:
+        named = [g for g in gemeinden if is_gemeinde(row, g)]
+        if gemeinden and not named:
             continue
+        found.update(named)
         if kanton and row["kanton"].casefold() != kanton.casefold():
             continue
         if bezirk and row["bezirk"].casefold() != bezirk.casefold():
             continue
         if row["status"] == "integriert":
-            if names:
-                integrated |= {row["gemeinde"].casefold(), row["bfs_nr"]}
+            if gemeinden:
                 log.warning(f"{row['gemeinde']} ist bereits integriert ({row['openerz_region']}), siehe check_sources.py")
             continue
-        if not names and row["status"] not in statuses:
+        if not gemeinden and row["status"] not in statuses:
             continue  # a municipality given by name is researched whatever its status
         result.append(row)
-    if names:
-        found = {r["gemeinde"].casefold() for r in result} | {r["bfs_nr"] for r in result} | integrated
-        for name in names - found:
-            log.warning(f"Gemeinde {name!r} nicht gefunden")
+    for gemeinde in gemeinden:
+        if gemeinde not in found:
+            log.warning(f"Gemeinde {gemeinde!r} nicht gefunden")
     result.sort(key=lambda r: -int(r["einwohner"] or 0))
     return result[:limit] if limit else result
 
@@ -161,6 +183,8 @@ def main():
     parser.add_argument("--limit", type=int, default=20, help="maximum number of municipalities (0 = no limit)")
     parser.add_argument("--model", default=os.environ.get("SOURCES_MODEL") or DEFAULT_MODEL)
     parser.add_argument("--report", help="write a Markdown report to this file")
+    parser.add_argument("--no-add", action="store_true",
+                        help="do not add municipalities or cantons missing in gemeinden.csv (research/build_gemeinden.py)")
     parser.add_argument("--dry-run", action="store_true", help="only list the municipalities and prompts, do not call Claude")
     args = parser.parse_args()
 
@@ -174,6 +198,10 @@ def main():
 
     today = datetime.date.today()
     fieldnames, rows = read_rows()
+    to_add = [] if args.no_add else missing(rows, gemeinden, args.kanton)
+    if to_add:
+        add_missing(to_add)
+        fieldnames, rows = read_rows()
     todo = select(rows, gemeinden, args.kanton, args.bezirk, statuses, args.limit)
     log.info(f"{len(todo)} municipalities selected")
     if not todo:
