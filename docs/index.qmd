@@ -153,7 +153,8 @@ Manuell: *Ablage → Neues Kalenderabonnement* → URL einfügen. [Hilfe von App
     </div>
     <h3 class="region-grid__title">Alle Gemeinden mit Daten</h3>
     <ul class="region-grid" id="region-grid"></ul>
-    <p class="muted small">Deine Gemeinde fehlt? <a href="mitmachen.html">Schlag sie vor</a> – ein Link zum offiziellen Abfallkalender genügt.</p>
+    <p class="muted small">Jede Gemeinde hat eine eigene Seite zum Teilen: <a href="gemeinde/">alle Gemeindeseiten</a>.
+      Deine Gemeinde fehlt? <a href="mitmachen.html">Schlag sie vor</a> – ein Link zum offiziellen Abfallkalender genügt.</p>
   </div>
 </section>
 

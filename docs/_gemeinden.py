@@ -203,12 +203,60 @@ anchor-sections: false
 '''
 
 
+def overview(regions):
+    """docs/gemeinde/index.qmd: links to the pages of all municipalities, grouped by canton."""
+    by_canton = {}
+    for region, config in regions:
+        canton = str(config.get("canton", "")).upper()
+        by_canton.setdefault(canton, []).append((config.get("name") or region, region))
+    sections = []
+    for canton in sorted(by_canton, key=lambda c: CANTONS.get(c, c)):
+        items = sorted(by_canton[canton], key=lambda item: item[0].lower())
+        links = "".join(f'<li><a href="{esc(region)}/">{esc(name)}</a></li>' for name, region in items)
+        title = f"Kanton {CANTONS[canton]}" if canton in CANTONS else "Weitere"
+        sections.append(f'<h2>{esc(title)} <span class="muted small">({len(items)})</span></h2>'
+                        f'<ul class="gemeinde-list">{links}</ul>')
+    return f'''---
+pagetitle: "Abfuhrtermine aller Gemeinden"
+description: "Die Abfuhrtermine von {len(regions)} Schweizer Gemeinden, eine Seite pro Gemeinde – ansehen, als Kalender abonnieren oder als PDF ausdrucken."
+page-layout: custom
+anchor-sections: false
+---
+
+<!-- Erzeugt von docs/_gemeinden.py aus config/regions/*.yml – nicht von Hand ändern. -->
+
+```{{=html}}
+<section class="oe-section">
+  <div class="oe-container">
+    <div class="oe-section__head">
+      <h1>Abfuhrtermine aller Gemeinden</h1>
+      <p class="lead">Jede der {len(regions)} Gemeinden hat eine eigene Seite: die nächsten Termine, die Regeln in Worten,
+        die Sammelstellen und das Kalender-Abo. Die Termine aller Gemeinden findest du auch auf der
+        <a href="../index.html#termine">Startseite</a>.</p>
+    </div>
+    {"".join(sections)}
+  </div>
+</section>
+```
+'''
+
+
+def write(target, content):
+    """Writes only changed files, so that quarto preview does not render all pages again."""
+    os.makedirs(os.path.dirname(target), exist_ok=True)
+    old = open(target, encoding="utf-8").read() if os.path.exists(target) else None
+    if old != content:
+        with open(target, "w", encoding="utf-8") as f:
+            f.write(content)
+
+
 def main():
     logging.disable(logging.WARNING)
     today = date.today()
     source_urls = sources()
     regions_dir = os.path.join(ROOT, "config", "regions")
     written = set()
+    configs = []
     for file in sorted(os.listdir(regions_dir)):
         if not file.endswith(".yml"):
             continue
@@ -218,14 +266,10 @@ def main():
             config = yaml.safe_load(f)
         result = summary.summarize(path, today=today)
         content = page(region, config, result, source_urls.get(str(config.get("bfs", ""))))
-        target = os.path.join(OUT, region, "index.qmd")
-        os.makedirs(os.path.dirname(target), exist_ok=True)
-        # only write changed pages, so that quarto preview does not render all of them again
-        old = open(target, encoding="utf-8").read() if os.path.exists(target) else None
-        if old != content:
-            with open(target, "w", encoding="utf-8") as f:
-                f.write(content)
+        write(os.path.join(OUT, region, "index.qmd"), content)
         written.add(region)
+        configs.append((region, config))
+    write(os.path.join(OUT, "index.qmd"), overview(configs))
     # pages of regions that no longer exist
     for name in os.listdir(OUT):
         if name not in written and os.path.isdir(os.path.join(OUT, name)):

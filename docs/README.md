@@ -25,7 +25,9 @@ Jede Region hat eine eigene Seite `gemeinde/<region>/` (z.B. <https://metaodi.ch
 gedacht als Link von der Website der Gemeinde. Sie zeigt nur diese Gemeinde: die Termin-App ohne Gemeindesuche
 (`#app-config` mit `data-region`, die Auswahl wird nicht für die Startseite gespeichert), den nächsten Termin pro
 Abfallart, die Regeln in Worten, die Sammelstellen, die Quelle (`quelle_url` aus `research/gemeinden.csv`) und
-einen Link zum Kopieren für die Gemeinde.
+einen Link zum Kopieren für die Gemeinde. Dazu kommt die Übersicht `gemeinde/index.html` mit allen Gemeindeseiten
+nach Kanton (statische Links, auch für Suchmaschinen); auf der Startseite hat jeder Eintrag der Liste «Alle Gemeinden
+mit Daten» einen Link «Seite →».
 
 `_gemeinden.py` erzeugt die Seiten bei jedem `quarto render`/`quarto preview` aus `config/regions/*.yml`
 (braucht `uv`). Die Regeln in Worten kommen aus `openerzpy/summary.py`: Das Muster (jeden Montag, jede zweite

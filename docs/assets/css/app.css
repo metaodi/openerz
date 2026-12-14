@@ -417,6 +417,13 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
   padding: .75rem .9rem; display: grid; gap: .1rem; transition: border-color .15s, transform .1s;
 }
 .region-grid button:hover { border-color: var(--primary); transform: translateY(-1px); }
+.region-grid li { position: relative; }
+.region-grid li button { padding-right: 4.2rem; height: 100%; align-content: start; }
+.region-grid__page {
+  position: absolute; top: .55rem; right: .6rem; font-size: .8rem; font-weight: 600;
+  text-decoration: none; padding: .15rem .4rem; border-radius: 6px;
+}
+.region-grid__page:hover { background: var(--primary-soft); }
 .region-grid strong { font-size: .98rem; }
 .region-grid span { font-size: .82rem; color: var(--muted); }
 
@@ -782,3 +789,7 @@ body.quarto-dark .t-oil { --c: #eab308; }
 /* link for the municipality */
 .share { margin: 1.5rem 0; }
 .share h3 { margin-bottom: .35rem; }
+
+/* overview of the pages of the municipalities (gemeinde/index.html) */
+.gemeinde-list { list-style: none; margin: 0 0 2rem; padding: 0; columns: 14rem; column-gap: 1.5rem; }
+.gemeinde-list li { break-inside: avoid; padding: .15rem 0; }

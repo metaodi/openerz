@@ -512,6 +512,13 @@
                 $('termine').scrollIntoView();
             });
             li.appendChild(btn);
+            // the page of the municipality (gemeinde/<region>/, see docs/_gemeinden.py)
+            var page = document.createElement('a');
+            page.className = 'region-grid__page';
+            page.href = ROOT + 'gemeinde/' + encodeURIComponent(r) + '/';
+            page.textContent = 'Seite →';
+            page.setAttribute('aria-label', 'Seite von ' + regionName(r));
+            li.appendChild(page);
             grid.appendChild(li);
         });
         Array.prototype.forEach.call(document.querySelectorAll('[data-region-count]'), function (el) {
