@@ -2,6 +2,9 @@ name: Website
 
 # Builds the Quarto website in docs/ and deploys it to GitHub Pages.
 # Pull requests only build the site (to catch errors), pushes to main also deploy it.
+# The pages of the municipalities (docs/gemeinde/<region>/) are generated from the configs before rendering
+# (docs/_gemeinden.py), so changes of the configs rebuild the site too. The weekly run drops rules and
+# holidays of the past from these pages.
 # Requires: Settings → Pages → Build and deployment → Source: "GitHub Actions"
 
 on:
@@ -9,11 +12,21 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - 'config/regions/**'
+      - 'config/holidays.yml'
+      - 'openerzpy/**'
+      - 'research/gemeinden.csv'
       - '.github/workflows/website.yml'
   pull_request:
     paths:
       - 'docs/**'
+      - 'config/regions/**'
+      - 'config/holidays.yml'
+      - 'openerzpy/**'
+      - 'research/gemeinden.csv'
       - '.github/workflows/website.yml'
+  schedule:
+    - cron: '17 3 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -31,6 +44,15 @@ jobs:
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
+
+      # docs/_gemeinden.py (pre-render) uses the Python package of the repository
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version-file: ".python-version"
 
       - name: Render website
         run: quarto render docs

@@ -9,13 +9,35 @@ Diese Datei wird nicht mitgerendert.
 |----------------|--------|
 | `_quarto.yml` | Projekt-Konfiguration: Navigation, Footer, Theme |
 | `index.qmd` | Startseite: Hero, Termin-App, neueste News, Anleitung, Gemeinden, Beispiele, FAQ |
+| `_app.qmd` | Markup der Termin-App, eingebunden in `index.qmd` und die Gemeindeseiten |
+| `_gemeinden.py` | Erzeugt vor dem Rendern (`pre-render`) eine Seite pro Gemeinde: `gemeinde/<region>/index.qmd` (nicht in git) |
 | `api.qmd` | Dokumentation des API |
 | `news.qmd` | News-Übersicht (Quarto-Listing, inkl. RSS-Feed `news.xml`) |
 | `news/` | News-Beiträge, ein `.qmd` pro Beitrag |
-| `assets/js/app.js` | Termin-App (Filter, Liste, Kalender, Abo-Links), lädt die Daten aus dem API |
+| `assets/js/app.js` | Termin-App (Filter, Liste, Kalender, Abo-Links), lädt die Daten aus dem API; auf den Gemeindeseiten mit fester Gemeinde |
 | `assets/css/app.css` | Stil der Termin-App und der Startseite |
 | `assets/karte/` | Karten (Schweiz, je Kanton) und Suchindex aller Gemeinden, erzeugt mit `research/build_karte.py` |
 | `assets/theme.scss`, `assets/theme-dark.scss` | Farben des Quarto-Themes (hell/dunkel) |
+
+## Gemeindeseiten
+
+Jede Region hat eine eigene Seite `gemeinde/<region>/` (z.B. <https://metaodi.ch/openerz/gemeinde/kloten/>),
+gedacht als Link von der Website der Gemeinde. Sie zeigt nur diese Gemeinde: die Termin-App ohne Gemeindesuche
+(`#app-config` mit `data-region`, die Auswahl wird nicht für die Startseite gespeichert), den nächsten Termin pro
+Abfallart, die Regeln in Worten, die Sammelstellen, die Quelle (`quelle_url` aus `research/gemeinden.csv`) und
+einen Link zum Kopieren für die Gemeinde.
+
+`_gemeinden.py` erzeugt die Seiten bei jedem `quarto render`/`quarto preview` aus `config/regions/*.yml`
+(braucht `uv`). Die Regeln in Worten kommen aus `openerzpy/summary.py`: Das Muster (jeden Montag, jede zweite
+Woche, erster Samstag im Monat …) wird aus den Terminen jeder Regel abgeleitet und nur verwendet, wenn es genau
+diese Termine ergibt, sonst stehen die Daten da. Vergangene Regeln und Feiertage fallen weg, deshalb baut der
+Workflow die Seite auch wöchentlich neu. Ausprobieren für eine Region:
+
+```bash
+uv run python -c "from openerzpy.summary import summarize; import pprint; pprint.pprint(summarize('config/regions/kloten.yml'))"
+```
+
+Alle Seiten zu rendern dauert einige Minuten. Für eine einzelne Seite: `quarto render gemeinde/kloten/index.qmd`.
 
 ## News-Beitrag schreiben
 
