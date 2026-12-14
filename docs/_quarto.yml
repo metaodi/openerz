@@ -16,7 +16,12 @@ website:
   description: "Abfuhrtermine für Kehricht, Grüngut, Papier, Karton und mehr – ansehen und als Kalender abonnieren."
   site-url: "https://metaodi.ch/openerz/"
   favicon: assets/img/logo.svg
+  # social preview image (screenshot of the start page, 1200x630)
+  image: assets/img/social-preview.png
+  image-alt: "Startseite von OpenERZ: «Nie mehr den Karton zu spät rausstellen.»"
   open-graph: true
+  twitter-card:
+    card-style: summary_large_image
   search: false
   navbar:
     logo: assets/img/logo.svg
