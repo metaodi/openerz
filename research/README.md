@@ -129,6 +129,13 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   Die Feiertagsverschiebungen für Kehricht stehen nicht im Plan, sondern in separaten PDFs pro Feiertag
   (`/fileadmin/user_upload/www.kvatg.ch/PDF_s_KVA/Ausfallregelung_Feiertage/`, nach Sammeltour und Gemeinde).
   Nicht dabei sind die Gemeinden im Bezirk Münchwilen (Aadorf, Sirnach, Wängi usw.) sowie Horn.
+- **ZAB Bazenheid** (Zweckverband Abfallverwertung Bazenheid, `zab.ch`): Kehricht im Bezirk Münchwilen und in Wuppenau.
+  Keine zentrale Terminquelle (nur App ZAB von moapp), aber jede Gemeinde publiziert eine «Abfall-Agenda» (PDF) im gleichen Layout:
+  Zeile «Kehricht (nur Sperrgut, Gewerbecontainer)» mit Wochentag und Feiertagsregeln, Tabelle «Sammlungen» mit einer Spalte pro Monat,
+  auf der letzten Seite die Sammelstellen pro Material. Hauskehricht nur noch in Unterflurbehältern (UFB), die wöchentliche Tour
+  ist deshalb `bulky_goods`. Text per pdfplumber lesbar, die Monatsspalten aber nur über die x-Position (leere Zellen).
+  Integriert (Stand 2026-12-14, Regel-Configs): Bettwiesen, Braunau, Rickenbach, Sirnach, Tobel-Tägerschen, Wängi, Wilen, Wuppenau.
+  Aadorf, Eschlikon, Fischingen und Münchwilen haben die Agenda 2027 noch nicht publiziert; Bichelsee-Balterswil hat keine Abfuhr mehr.
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
 - **Weblication**: Rickenbach ZH hat einen Abfallkalender unter `/de/abfallwirtschaft/abfallkalender/` mit Einzeldaten
   aller Abfallarten (Filter `?abfall_id=`); jeder Termin hat ein ICS unter `ical.php?i=<id>`, mehrere lassen sich mit

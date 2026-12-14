@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"tobel-taegerschen",9555,"Sammelstelle Gemeindehaus",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe (Unterflurcontainer); Gemeindehaus, Tobel"
+"tobel-taegerschen",9555,"Garage Siegenthaler AG",True,False,False,False,"Altöl; Höhenstrasse 2, Tobel"
+"tobel-taegerschen",9555,"Textilcontainer Restaurant Eisenbahn",False,False,False,True,"Textilien und Schuhe; beim Restaurant Eisenbahn, Tobel"
+"tobel-taegerschen",9554,"Textilcontainer Tägerschen",False,False,False,True,"Textilien und Schuhe; Bachstrasse 20, Tägerschen"

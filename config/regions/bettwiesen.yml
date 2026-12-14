@@ -1,0 +1,65 @@
+region: bettwiesen
+name: Bettwiesen
+canton: TG
+bfs: 4716
+zip: 9553
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bettwiesen (Kanton Thurgau), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde
+# https://www.bettwiesen.ch/public/upload/assets/3006/Abfallagenda%202027.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die wöchentliche Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut: keine Abfuhr an Auffahrt (6. Mai), ohne Ersatz.
+collections:
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-05-29
+        - 2027-08-28
+        - 2027-11-13
+
+  cardboard:
+    - schedule: *paper
+
+  metal:
+    - schedule:
+        - 2027-04-02
+        - 2027-09-10
+      station: Sammelstelle Bahnhofstrasse (am Sammeltag bis 13.00 Uhr)
+
+  # gebührenpflichtig (Jahresmarke oder Bündel)
+  organic:
+    - schedule:
+        - 2027-01-18
+        - 2027-02-08
+        - 2027-03-01
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-29
+        - 2027-12-20
+      description: Grünabfuhr (gebührenpflichtig, Jahresmarke oder Bündel)

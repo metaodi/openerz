@@ -232,3 +232,11 @@ docs/**/*.quarto_ipynb
 !csv/sils-im-domleschg/sils-im-domleschg_stationen.csv
 !csv/thusis/thusis_stationen.csv
 !csv/maienfeld/maienfeld_stationen.csv
+!csv/sirnach/sirnach_stationen.csv
+!csv/waengi/waengi_stationen.csv
+!csv/braunau/braunau_stationen.csv
+!csv/tobel-taegerschen/tobel-taegerschen_stationen.csv
+!csv/rickenbach-tg/rickenbach-tg_stationen.csv
+!csv/bettwiesen/bettwiesen_stationen.csv
+!csv/wilen-tg/wilen-tg_stationen.csv
+!csv/wuppenau/wuppenau_stationen.csv

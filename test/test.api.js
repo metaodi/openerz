@@ -194,8 +194,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(311);
-            response.result.result.length.should.equal(311);
+            response.result._metadata.total_count.should.equal(319);
+            response.result.result.length.should.equal(319);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -225,6 +225,7 @@ describe('make sure the server is running (test.api)', function() {
                 'berlingen',
                 'bern',
                 'bettingen',
+                'bettwiesen',
                 'bever',
                 'birmensdorf',
                 'birwinken',
@@ -232,6 +233,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bonaduz',
                 'bonstetten',
                 'bottighofen',
+                'braunau',
                 'bregaglia',
                 'buch-am-irchel',
                 'buch-sh',
@@ -389,6 +391,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rheinwald',
                 'richterswil',
                 'rickenbach-so',
+                'rickenbach-tg',
                 'rickenbach-zh',
                 'riehen',
                 'rifferswil',
@@ -431,6 +434,7 @@ describe('make sure the server is running (test.api)', function() {
                 'sils-im-domleschg',
                 'sils-im-engadin',
                 'silvaplana',
+                'sirnach',
                 'sisikon',
                 'sommeri',
                 'speicher',
@@ -458,6 +462,7 @@ describe('make sure the server is running (test.api)', function() {
                 'thalwil',
                 'thundorf',
                 'thusis',
+                'tobel-taegerschen',
                 'trin',
                 'trogen',
                 'tschappina',
@@ -478,6 +483,7 @@ describe('make sure the server is running (test.api)', function() {
                 'volketswil',
                 'waedenswil',
                 'waeldi',
+                'waengi',
                 'wagenhausen',
                 'walchwil',
                 'wald-ar',
@@ -496,11 +502,13 @@ describe('make sure the server is running (test.api)', function() {
                 'wiesendangen',
                 'wigoltingen',
                 'wil-zh',
+                'wilen-tg',
                 'winterthur',
                 'wittenbach',
                 'wolfenschiessen',
                 'wolfhalden',
                 'wollerau',
+                'wuppenau',
                 'zell',
                 'zihlschlacht-sitterdorf',
                 'zillis-reischen',
