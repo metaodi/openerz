@@ -263,7 +263,9 @@
             areas: r.area_label,
             places: r.places || [],
             streetAreas: r.area_type === 'street',
-            zipAreas: r.area_type === 'zip'
+            zipAreas: r.area_type === 'zip',
+            firstDate: r.first_date,
+            lastDate: r.last_date
         };
     }
 
@@ -1044,6 +1046,38 @@
 
     function isAvailable(region) { return state.regions.indexOf(region) >= 0; }
 
+    // Data of a region that ends within the next month (usually: only this year, not yet the next)
+    // is hatched on the map. A month, because the data of a year often ends only on 30/31 December.
+    // Without date range (older API) the data counts as current.
+    var DATA_SOON_DAYS = 30;
+    function dataEndsSoon(region) {
+        var r = REGIONS[region];
+        if (!r || !r.lastDate) { return false; }
+        var limit = today();
+        limit.setDate(limit.getDate() + DATA_SOON_DAYS);
+        return r.lastDate < dateKey(limit);
+    }
+
+    // e.g. «Daten für 2026 und 2027», «Daten für 2026, für 2027 noch keine»
+    function dataLabel(region) {
+        var r = REGIONS[region];
+        if (!r || !r.lastDate) { return 'Daten verfügbar'; }
+        var year = today().getFullYear();
+        var last = parseDate(r.lastDate);
+        var lastYear = last.getFullYear();
+        if (lastYear < year) { return 'Daten nur bis ' + MONTHS[last.getMonth()] + ' ' + lastYear; }
+        var firstYear = Math.max(+r.firstDate.slice(0, 4), year);
+        var text = 'Daten für ' + (firstYear === lastYear ? lastYear
+            : firstYear + (lastYear - firstYear === 1 ? ' und ' : '–') + lastYear);
+        if (last.getMonth() < 10) {
+            text += ' (bis ' + MONTHS[last.getMonth()] + ')';
+        }
+        if (dataEndsSoon(region) && lastYear === year) {
+            text += ', für ' + (year + 1) + ' noch keine';
+        }
+        return text;
+    }
+
     // lower case, without accents/umlauts and punctuation: «St. Gallen» → «st gallen», «Stäfa» → «stafa»
     function norm(text) {
         return String(text).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
@@ -1289,6 +1323,16 @@
         return counts;
     }
 
+    // regions per canton whose data ends within the next month
+    function soonByCanton() {
+        var counts = {};
+        state.regions.forEach(function (r) {
+            var m = municipalityOf(r);
+            if (m && dataEndsSoon(r)) { counts[m[1]] = (counts[m[1]] || 0) + 1; }
+        });
+        return counts;
+    }
+
     function showOverview() {
         map.kt = null;
         map.mark = null;
@@ -1297,6 +1341,8 @@
             if (map.pending !== token) { return; }
             var data = res[0];
             var counts = regionsByCanton();
+            var soon = soonByCanton();
+            var nextYear = today().getFullYear() + 1;
             var svg = createSvg(data, 'Karte der Schweiz mit Kantonen');
             // cantons with data last: drawn on top and easier to hit (e.g. the small Basel-Stadt)
             var kantone = data.kantone.slice().sort(function (a, b) { return (counts[a.kt] ? 1 : 0) - (counts[b.kt] ? 1 : 0); });
@@ -1304,6 +1350,10 @@
             kantone.forEach(function (k) {
                 var n = counts[k.kt] || 0;
                 var label = 'Kanton ' + k.name + ': ' + (n ? (n === 1 ? '1 Gemeinde' : n + ' Gemeinden') + ' mit Daten' : 'noch keine Daten');
+                if (soon[k.kt]) {
+                    label += soon[k.kt] === n ? ', noch keine für ' + nextYear
+                        : ', davon ' + soon[k.kt] + ' noch nicht für ' + nextYear;
+                }
                 var p = shape(svg, k.d, label, 'karte__kanton' + (n ? ' is-ok' : ''));
                 p.setAttribute('data-kt', k.kt);
                 p.setAttribute('tabindex', '0');
@@ -1336,12 +1386,15 @@
             var data = res[0];
             map.data = data;
             var svg = createSvg(data, 'Karte des Kantons ' + data.name + ' mit Gemeinden');
-            var ok = 0;
+            var ok = 0, soon = 0;
             data.gemeinden.forEach(function (g) {
                 var available = isAvailable(g.region);
                 ok += available ? 1 : 0;
-                var label = g.name + (available ? ': Daten verfügbar' : ': noch keine Daten');
-                var p = shape(svg, g.d, label, 'karte__gemeinde' + (available ? ' is-ok' : ''));
+                var label = g.name + ': ' + (available ? dataLabel(g.region) : 'noch keine Daten');
+                var ending = available && dataEndsSoon(g.region);
+                soon += ending ? 1 : 0;
+                var cls = 'karte__gemeinde' + (available ? ' is-ok' : '') + (ending ? ' is-soon' : '');
+                var p = shape(svg, g.d, label, cls);
                 p.setAttribute('data-region', g.region);
                 p.setAttribute('data-name', g.name);
                 if (available) { p.setAttribute('tabindex', '0'); }
@@ -1351,7 +1404,8 @@
             $('karte-title').textContent = 'Kanton ' + data.name;
             $('karte-back').hidden = false;
             setInfo(ok ? (ok === 1 ? '1 Gemeinde' : ok + ' Gemeinden') + ' im Kanton ' + data.name +
-                ' mit Daten. Klicke auf eine farbige Gemeinde, um ihre Termine zu sehen.'
+                ' mit Daten. Klicke auf eine farbige Gemeinde, um ihre Termine zu sehen.' +
+                (soon ? ' Bei schraffierten Gemeinden enden die Daten bald.' : '')
                 : 'Im Kanton ' + data.name + ' gibt es leider noch keine Gemeinden mit Daten.');
         }).catch(mapError);
     }
@@ -1368,6 +1422,15 @@
         svg.setAttribute('role', 'group');
         svg.setAttribute('aria-label', label);
         svg.setAttribute('class', 'karte__svg');
+        // hatching for municipalities whose data ends soon, stripes about 6px apart on screen
+        var width = $('karte-map').clientWidth || 600;
+        var step = 6 * (data.size[0] + 8) / width;
+        var defs = document.createElementNS(SVG_NS, 'defs');
+        defs.innerHTML = '<pattern id="karte-hatch" class="karte__hatch" patternUnits="userSpaceOnUse" width="' + step +
+            '" height="' + step + '" patternTransform="rotate(45)">' +
+            '<rect width="' + step + '" height="' + step + '"></rect>' +
+            '<rect width="' + (step / 2) + '" height="' + step + '" class="karte__hatch-line"></rect></pattern>';
+        svg.appendChild(defs);
         return svg;
     }
 

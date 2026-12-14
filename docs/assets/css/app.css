@@ -464,6 +464,9 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 .karte__svg .is-ok { fill: color-mix(in srgb, var(--primary) 70%, var(--surface)); }
 .karte__svg path:hover, .karte__svg path:focus-visible { fill: color-mix(in srgb, var(--muted) 35%, var(--surface)); }
 .karte__svg .is-ok:hover, .karte__svg .is-ok:focus-visible { fill: var(--primary-strong); }
+.karte__svg .is-soon { fill: url(#karte-hatch); }
+.karte__hatch rect { fill: color-mix(in srgb, var(--muted) 14%, var(--surface)); }
+.karte__hatch .karte__hatch-line { fill: color-mix(in srgb, var(--primary) 70%, var(--surface)); }
 .karte__svg .is-selected { stroke: var(--text); stroke-width: 2.5; }
 .karte__badge { cursor: pointer; }
 .karte__badge circle { fill: var(--primary-strong); stroke: var(--surface); stroke-width: 2; vector-effect: non-scaling-stroke; }
@@ -477,6 +480,10 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 .karte__legend { display: inline-flex; align-items: center; gap: .4rem; }
 .karte__swatch { display: inline-block; width: 14px; height: 14px; border-radius: 4px; background: color-mix(in srgb, var(--muted) 18%, var(--surface)); border: 1px solid var(--border); }
 .karte__swatch--ok { background: color-mix(in srgb, var(--primary) 70%, var(--surface)); }
+.karte__swatch--soon {
+  background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--primary) 70%, var(--surface)) 0 2.5px,
+    color-mix(in srgb, var(--muted) 14%, var(--surface)) 2.5px 5px);
+}
 .karte__source { margin-left: auto; }
 .region-grid__title { font-size: 1.1rem; margin: 0 0 .75rem; }
 
