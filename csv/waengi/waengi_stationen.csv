@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"waengi",9545,"Sammelstelle Gemeindeverwaltung",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; hinter der Gemeindeverwaltung, Wängi"
+"waengi",9545,"Werkhof Ebnet",True,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe, Speise- und Motorenöl; Gemeinde Werkhof Ebnet, Wängi"
+"waengi",9545,"Sammelstelle Rosental",False,True,True,False,"Glas, Alu/Weissblech; bei der Trafostation, Rosental"
+"waengi",9545,"Textilcontainer Rosental",False,False,False,True,"Textilien und Schuhe; bei der Haltestelle Feuerwehr, Rosental"
+"waengi",9545,"Textilcontainer Landi",False,False,False,True,"Textilien und Schuhe; hinter der Landi, Murgstrasse, Wängi"
+"waengi",9546,"Sammelstelle Tuttwil",False,True,True,False,"Glas, Alu/Weissblech; hinter der Firma Beusch, Tuttwil"

@@ -1,0 +1,76 @@
+region: wilen-tg
+name: Wilen (TG)
+canton: TG
+bfs: 4786
+area_label: "Wilen und Ägelsee (nur Sperrgut)"
+places: [Ägelsee]
+zip: 9535
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wilen bei Wil (Kanton Thurgau), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde (Publikation «Abfallagenda 2026 / 2027»)
+# https://www.wilen.ch/_doc/7411423
+# Hauskehricht nur in den Unterflurbehältern (UFB), die wöchentliche Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut jeden Mittwoch, in Ägelsee am 1. Mittwoch im Monat.
+# Papier und Karton am Samstag bis 8.00 Uhr bereitstellen. Grünabfuhr bis 6.30 Uhr.
+collections:
+  bulky_goods:
+    - area: Wilen
+      schedule:
+        - weekly every Wednesday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Ägelsee
+      schedule:
+        - every first Wednesday of the month
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-01-09
+        - 2027-03-20
+        - 2027-06-12
+        - 2027-08-28
+        - 2027-11-06
+
+  cardboard:
+    - schedule: *paper
+
+  # zentrale Sammlung Freitag und Samstag, 8.00 bis 18.00 Uhr
+  metal:
+    - schedule:
+        - 2027-04-09
+        - 2027-04-10
+        - 2027-09-17
+        - 2027-09-18
+      station: Kirchen- und Gemeindezentrum (Freitag und Samstag, 8.00 bis 18.00 Uhr)
+
+  # Ersatz für Auffahrt am Freitag, 7. Mai
+  organic:
+    - schedule:
+        - 2027-01-14
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-07
+        - 2027-05-20
+        - 2027-06-03
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02

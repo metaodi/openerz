@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `bettwiesen`, `braunau`, `rickenbach-tg`, `sirnach`, `tobel-taegerschen`, `waengi`, `wilen-tg` and `wuppenau` (municipalities of the ZAB Bazenheid in the canton of Thurgau) for 2027: rules from the Abfall-Agenda (PDF) of the municipalities, with collection stations. Household waste goes into underground containers, the weekly collection is bulky goods (`bulky_goods`)
 - Manual workflow "Research municipalities" (`research_sources.yml`, `research_sources.py`): Claude researches the waste calendars of municipalities in `research/gemeinden.csv` (one municipality, a canton and/or a district) and proposes the updated research columns as pull request
 - Job "Check sources" in the workflow `refresh_data.yml` (`check_sources.py`): Claude checks with web search/fetch whether the rule-based regions (PDF/website) whose config ends within 120 days have published new collection dates, and opens an issue per region (label `neue-quelldaten`). Authenticates with Workload Identity Federation (GitHub OIDC) or the secret `ANTHROPIC_API_KEY`
 - Feedback form `docs/feedback.qmd` and endpoint `POST /feedback` of the submit service for questions, problems, feedback and ideas (municipality optional), with issue template `feedback.yml`. Linked from the navbar (icon), the footer, the page «Mitmachen», the FAQ, the API page and below the collection dates (prefilled with the municipality and area)

@@ -42,6 +42,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `berlingen`
     - `bern`
     - `bettingen`
+    - `bettwiesen`
     - `bever`
     - `birmensdorf`
     - `birwinken`
@@ -49,6 +50,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bonaduz`
     - `bonstetten`
     - `bottighofen`
+    - `braunau`
     - `bregaglia`
     - `buch-am-irchel`
     - `buch-sh`
@@ -206,6 +208,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rheinwald`
     - `richterswil`
     - `rickenbach-so`
+    - `rickenbach-tg`
     - `rickenbach-zh`
     - `riehen`
     - `rifferswil`
@@ -248,6 +251,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sils-im-domleschg`
     - `sils-im-engadin`
     - `silvaplana`
+    - `sirnach`
     - `sisikon`
     - `sommeri`
     - `speicher`
@@ -275,6 +279,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `thalwil`
     - `thundorf`
     - `thusis`
+    - `tobel-taegerschen`
     - `trin`
     - `trogen`
     - `tschappina`
@@ -295,6 +300,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `volketswil`
     - `waedenswil`
     - `waeldi`
+    - `waengi`
     - `wagenhausen`
     - `walchwil`
     - `wald-ar`
@@ -313,11 +319,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wiesendangen`
     - `wigoltingen`
     - `wil-zh`
+    - `wilen-tg`
     - `winterthur`
     - `wittenbach`
     - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
+    - `wuppenau`
     - `zell`
     - `zihlschlacht-sitterdorf`
     - `zillis-reischen`
@@ -371,9 +379,11 @@ The collection stations must be available as CSV with the following structure:
     - `berg-sg`
     - `bern`
     - `bettingen`
+    - `bettwiesen`
     - `bever`
     - `birmensdorf`
     - `bonstetten`
+    - `braunau`
     - `buch-am-irchel`
     - `buchrain`
     - `buehler`
@@ -484,6 +494,7 @@ The collection stations must be available as CSV with the following structure:
     - `rehetobel`
     - `richterswil`
     - `rickenbach-so`
+    - `rickenbach-tg`
     - `rickenbach-zh`
     - `riehen`
     - `rifferswil`
@@ -516,6 +527,7 @@ The collection stations must be available as CSV with the following structure:
     - `sils-im-domleschg`
     - `sils-im-engadin`
     - `silvaplana`
+    - `sirnach`
     - `sisikon`
     - `speicher`
     - `spiringen`
@@ -533,6 +545,7 @@ The collection stations must be available as CSV with the following structure:
     - `thal`
     - `thalwil`
     - `thusis`
+    - `tobel-taegerschen`
     - `trogen`
     - `tuebach`
     - `udligenswil`
@@ -547,6 +560,7 @@ The collection stations must be available as CSV with the following structure:
     - `vitznau`
     - `volketswil`
     - `waedenswil`
+    - `waengi`
     - `walchwil`
     - `wald-ar`
     - `wald-zh`
@@ -561,11 +575,13 @@ The collection stations must be available as CSV with the following structure:
     - `wetzikon`
     - `wiesendangen`
     - `wil-zh`
+    - `wilen-tg`
     - `winterthur`
     - `wittenbach`
     - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
+    - `wuppenau`
     - `zell`
     - `zollikon`
     - `zug`
@@ -1088,6 +1104,19 @@ the weekly waste collection (Kehricht, per area if the municipality has several 
 Collections on public holidays are moved according to the [Vor- und Nachholregelung](https://www.kvatg.ch/fuer-private/entsorgung/kehrichtsammeldienst/) of the KVA
 (e.g. Karfreitag → Saturday, Ostermontag → Tuesday). Municipalities with the same name as in other cantons get a suffix (`berg-tg`, `buerglen-tg`, `roggwil-tg`, `schlatt-tg`, `buch-sh`).
 The Entsorgungspläne contain no structured list of collection points, so there are no stations for these regions yet.
+
+### ZAB Bazenheid (Thurgau)
+
+In the district of Münchwilen and in Wuppenau the waste is collected by the [Zweckverband Abfallverwertung Bazenheid (ZAB)](https://zab.ch/).
+The municipalities publish a yearly Abfall-Agenda (PDF) with the same layout: the weekly collection with its weekday and holiday rules
+and a table «Sammlungen» with one column per month (paper and cardboard, metal, organic waste, chipping service).
+Household waste goes into the underground containers (Unterflurbehälter, UFB), the weekly tour only collects bulky goods and commercial containers,
+therefore the weekly collection is mapped to `bulky_goods`.
+The data is transferred manually into rules in one config file per municipality:
+`bettwiesen`, `braunau`, `rickenbach-tg`, `sirnach` (paper per area), `tobel-taegerschen` (area `Thor` only on the first Thursday of the month),
+`waengi`, `wilen-tg` (area `Ägelsee` only on the first Wednesday of the month) and `wuppenau` (hamlets every other week).
+The stations are taken from the page «gezielt abliefern» of the Abfall-Agenda (`<region>_stationen.csv`).
+Aadorf, Eschlikon, Fischingen and Münchwilen use the same layout, but had not published the Abfall-Agenda 2027 yet (December 2026).
 
 ### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glarus, Glarus Nord, Glarus Süd, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
 

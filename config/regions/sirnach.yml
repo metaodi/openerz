@@ -1,0 +1,93 @@
+region: sirnach
+name: Sirnach
+canton: TG
+bfs: 4761
+area_label: "Sirnach; Busswil und Littenheid; Horben-Egg und Wiezikon (nur Papier und Karton)"
+places: [Busswil, Littenheid, Horben, Egg, Wiezikon]
+zip: 8370
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Sirnach (Kanton Thurgau), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quellen: Abfallagenda 2027 und Flyer Grünabfuhr 2027 der Gemeinde
+# https://www.sirnach.ch/public/upload/assets/14518/Abfallagenda%202027.pdf
+# https://www.sirnach.ch/public/upload/assets/14519/Gr%C3%BCnabfuhr%202027.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die wöchentliche Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut: Ersatz für Neujahr am Donnerstag, 31. Dezember 2026 (ausserhalb des Zeitraums),
+# für Karfreitag am Freitag, 2. April (regulärer Termin).
+collections:
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - area: Sirnach
+      schedule: &paper_sirnach
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-04-24
+        - 2027-06-19
+        - 2027-09-11
+        - 2027-11-06
+    - area: Busswil und Littenheid
+      schedule: &paper_busswil
+        - 2027-02-12
+        - 2027-05-21
+        - 2027-08-20
+        - 2027-11-05
+    - area: Horben-Egg und Wiezikon
+      schedule: &paper_horben
+        - 2027-03-06
+        - 2027-09-11
+        - 2027-11-06
+
+  cardboard:
+    - area: Sirnach
+      schedule: *paper_sirnach
+    - area: Busswil und Littenheid
+      schedule: *paper_busswil
+    - area: Horben-Egg und Wiezikon
+      schedule: *paper_horben
+
+  metal:
+    - schedule:
+        - 2027-03-30
+        - 2027-03-31
+        - 2027-04-01
+        - 2027-09-28
+        - 2027-09-29
+        - 2027-09-30
+      station: Sammelstellen Busswil, Sirnach und Wiezikon
+
+  # Bereitstellung am Donnerstag bis 6.30 Uhr, die Sammlung wird je nach Bedarf am Freitag fortgeführt
+  organic:
+    - schedule:
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-12-09
+
+  # nur mit Anmeldung bei der Egli Grün AG (bis Freitag vor der Tour)
+  chipping_service:
+    - schedule:
+        - 2027-03-08
+      description: Häckseltour nur mit Voranmeldung bei der Egli Grün AG

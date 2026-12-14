@@ -1,0 +1,64 @@
+region: wuppenau
+name: Wuppenau
+canton: TG
+bfs: 4791
+area_label: "Wuppenau und Weiler (nur Sperrgut)"
+places: [Grobenbach, Heiligkreuz, Rudenwil, Leuberg, Greutensberg, Almensberg, Gärtensberg, Mörenau, Secki, Remensberg]
+zip: 9514
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wuppenau (Kanton Thurgau), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde (Publikation «Abfallagenda 2027»)
+# https://www.wuppenau.ch/_doc/7367377
+# Hauskehricht nur in den Unterflurbehältern (UFB), die wöchentliche Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut jeden Montag; in den Weilern Grobenbach, Heiligkreuz, Rudenwil und Leuberg am Montag in den ungeraden,
+# in Greutensberg, Almensberg, Gärtensberg, Mörenau, Secki und Remensberg in den geraden Kalenderwochen.
+# Ersatz für Ostermontag (29. März) am 5. April, für Pfingstmontag (17. Mai) am 24. Mai.
+# Grüngut und Textilien: Sammelcontainer beim Werkhof Wuppenau.
+collections:
+  bulky_goods:
+    - area: Wuppenau
+      schedule:
+        - weekly every Monday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Grobenbach, Heiligkreuz, Rudenwil, Leuberg
+      schedule:
+        # ungerade Kalenderwochen
+        - every other Monday from 2027-01-04 until 2027-12-31
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      holiday_replacement:
+        2027-03-29: 2027-04-05
+      exclude:
+        - holidays
+    - area: Greutensberg, Almensberg, Gärtensberg, Mörenau, Secki, Remensberg
+      schedule:
+        # gerade Kalenderwochen
+        - every other Monday from 2027-01-11 until 2027-12-31
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      holiday_replacement:
+        2027-05-17: 2027-05-24
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-03-03
+        - 2027-06-02
+        - 2027-09-08
+        - 2027-12-08
+
+  cardboard:
+    - schedule: *paper
+
+  metal:
+    - schedule:
+        - 2027-09-22
+
+  chipping_service:
+    - schedule:
+        - 2027-04-05
+        - 2027-10-18

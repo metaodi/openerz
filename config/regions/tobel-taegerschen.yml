@@ -1,0 +1,51 @@
+region: tobel-taegerschen
+name: Tobel-Tägerschen
+canton: TG
+bfs: 4776
+area_label: "Tobel-Tägerschen und Thor (nur Sperrgut)"
+places: [Tobel, Tägerschen, Thor]
+zip: 9555
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Tobel-Tägerschen (Kanton Thurgau), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde
+# https://www.tobel-taegerschen.ch/userdata/gemeinde/online-schalter/abfallagenda-2027.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die wöchentliche Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut jeden Donnerstag, in Thor am 1. Donnerstag im Monat; Ersatz für Auffahrt (6. Mai) am 13. Mai.
+# Keine Grünabfuhr: Grün- und Küchenabfälle zur Sammelstelle Andreas Stäheli, Erikon 15, Tobel.
+collections:
+  bulky_goods:
+    - area: Tobel-Tägerschen
+      schedule:
+        - weekly every Thursday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Thor
+      schedule:
+        - every first Thursday of the month
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      holiday_replacement:
+        2027-05-06: 2027-05-13
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-02-20
+        - 2027-06-19
+        - 2027-11-06
+
+  cardboard:
+    - schedule: *paper
+
+  # Sammelmulde von Freitag, 8.00 Uhr, bis Samstag, 18.00 Uhr
+  metal:
+    - schedule:
+        - 2027-04-09
+        - 2027-04-10
+        - 2027-09-24
+        - 2027-09-25
+      description: Metallsammlung von Freitag, 8.00 Uhr, bis Samstag, 18.00 Uhr
