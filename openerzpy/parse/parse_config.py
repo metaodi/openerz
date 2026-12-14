@@ -117,27 +117,41 @@ def replacement_date(spec, holiday, blocked):
     raise ValueError(f"No replacement found for {holiday} ('{spec}').")
 
 
-def holiday_replacements(config, collection, scheduled, remaining, start_date, end_date):
+def holiday_changes(config, collection, scheduled, remaining, start_date, end_date):
     """
-    Replacement dates (`holiday_replacement` of a collection) for the scheduled dates
-    that were removed by an exclusion and are holidays of the region, as (date, fixed) tuples.
-    `fixed` is True for a date given explicitly in the config: it always applies, even if it is
-    excluded itself (e.g. Saturday 2.1. as replacement for Neujahr, although Berchtoldstag is excluded).
+    The scheduled dates of a collection that were removed by an exclusion and are holidays of the region,
+    as (holiday, name, replacement, fixed) tuples. `replacement` is the replacement date according to
+    `holiday_replacement` of the collection, None without replacement. `fixed` is True for a date given
+    explicitly in the config: it always applies, even if it is excluded itself (e.g. Saturday 2.1. as
+    replacement for Neujahr, although Berchtoldstag is excluded).
     """
     spec = collection.get("holiday_replacement")
-    if spec is None:
-        return []
     margin = timedelta(days=21)
     holidays = dict(region_holidays.region_holidays(config, (start_date - margin).date(), (end_date + margin).date()))
     result = []
     for day in sorted(scheduled - remaining):
         if day not in holidays:
             continue
+        if spec is None:
+            result.append((day, holidays[day], None, False))
+            continue
         day_spec = replacement_spec(spec, day, holidays[day])
         replacement = replacement_date(day_spec, day, holidays)
-        if replacement:
-            result.append((replacement, as_date(day_spec) is not None))
+        result.append((day, holidays[day], replacement, as_date(day_spec) is not None))
     return result
+
+
+def holiday_replacements(config, collection, scheduled, remaining, start_date, end_date):
+    """
+    Replacement dates (`holiday_replacement` of a collection) for the scheduled dates
+    that were removed by an exclusion and are holidays of the region, as (date, fixed) tuples
+    (see holiday_changes).
+    """
+    return [
+        (replacement, fixed)
+        for _, _, replacement, fixed in holiday_changes(config, collection, scheduled, remaining, start_date, end_date)
+        if replacement
+    ]
 
 
 def check_holiday_replacements(config):
@@ -174,6 +188,47 @@ def check_holiday_replacements(config):
     return errors
 
 
+def collection_dates(config, collection, start_date, end_date):
+    """
+    Dates of a collection between start_date and end_date (datetime, inclusive):
+    `scheduled` (set of dates of the schedule, before the exclusions), `dates` (set of the final dates,
+    with the replacements of excluded holidays) and `holidays` (see holiday_changes).
+    """
+    ruleset = rrule.rruleset()
+    adder = RuleAdder(ruleset, start_date, end_date)
+    for slot in collection['schedule']:
+        log.debug(f"Adding rule for {slot} (RuleAdder)")
+        adder.add_rule(slot)
+
+    # build a new list, so the per-collection excludes do not end up
+    # in the config's top-level list and apply to later collections
+    excludes = list(config.get('exclude') or []) + list(collection.get('exclude') or [])
+    excludes = expand_excludes(config, excludes, start_date, end_date)
+    scheduled = {d.date() for d in ruleset.between(start_date, end_date, inc=True)}
+    excluder = RuleExcluder(ruleset, start_date, end_date)
+    for slot in excludes:
+        log.debug(f"Adding rule for {slot} (RuleExcluder)")
+        excluder.add_rule(slot)
+
+    # replacement dates for the collections that fall on an excluded holiday
+    remaining = {d.date() for d in ruleset.between(start_date, end_date, inc=True)}
+    changes = holiday_changes(config, collection, scheduled, remaining, start_date, end_date)
+    # replacements from a rule are subject to the excludes, explicit dates always apply
+    fixed_dates = set()
+    for _, _, replacement, fixed in changes:
+        if not replacement:
+            continue
+        log.debug(f"Adding holiday replacement {replacement}")
+        if fixed:
+            if start_date.date() <= replacement <= end_date.date():
+                fixed_dates.add(replacement)
+        else:
+            ruleset.rdate(datetime.combine(replacement, datetime.min.time()))
+
+    dates = {d.date() for d in ruleset.between(start_date, end_date, inc=True)} | fixed_dates
+    return {'scheduled': scheduled, 'dates': dates, 'holidays': changes}
+
+
 def generate_events(config_path, verbose=False):
     if verbose:
         log.setLevel(logging.DEBUG)
@@ -191,35 +246,7 @@ def generate_events(config_path, verbose=False):
             zip_code = config.get('zip') or collection.get('zip', '')
             description = collection.get('description', '')
 
-            ruleset = rrule.rruleset()
-            adder = RuleAdder(ruleset, start_date, end_date)
-            for slot in collection['schedule']:
-                log.debug(f"Adding rule for {slot} (RuleAdder)")
-                adder.add_rule(slot)
-
-            # build a new list, so the per-collection excludes do not end up
-            # in the config's top-level list and apply to later collections
-            excludes = list(config.get('exclude') or []) + list(collection.get('exclude') or [])
-            excludes = expand_excludes(config, excludes, start_date, end_date)
-            scheduled = {d.date() for d in ruleset.between(start_date, end_date, inc=True)}
-            excluder = RuleExcluder(ruleset, start_date, end_date)
-            for slot in excludes:
-                log.debug(f"Adding rule for {slot} (RuleExcluder)")
-                excluder.add_rule(slot)
-
-            # replacement dates for the collections that fall on an excluded holiday
-            remaining = {d.date() for d in ruleset.between(start_date, end_date, inc=True)}
-            # replacements from a rule are subject to the excludes, explicit dates always apply
-            fixed_dates = set()
-            for replacement, fixed in holiday_replacements(config, collection, scheduled, remaining, start_date, end_date):
-                log.debug(f"Adding holiday replacement {replacement}")
-                if fixed:
-                    if start_date.date() <= replacement <= end_date.date():
-                        fixed_dates.add(replacement)
-                else:
-                    ruleset.rdate(datetime.combine(replacement, datetime.min.time()))
-
-            col_dates = {d.date() for d in ruleset.between(start_date, end_date, inc=True)} | fixed_dates
+            col_dates = collection_dates(config, collection, start_date, end_date)['dates']
             for col_date in sorted(col_dates):
                 yield {
                     'region': region,

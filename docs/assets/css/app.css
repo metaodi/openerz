@@ -417,6 +417,13 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
   padding: .75rem .9rem; display: grid; gap: .1rem; transition: border-color .15s, transform .1s;
 }
 .region-grid button:hover { border-color: var(--primary); transform: translateY(-1px); }
+.region-grid li { position: relative; }
+.region-grid li button { padding-right: 4.2rem; height: 100%; align-content: start; }
+.region-grid__page {
+  position: absolute; top: .55rem; right: .6rem; font-size: .8rem; font-weight: 600;
+  text-decoration: none; padding: .15rem .4rem; border-radius: 6px;
+}
+.region-grid__page:hover { background: var(--primary-soft); }
 .region-grid strong { font-size: .98rem; }
 .region-grid span { font-size: .82rem; color: var(--muted); }
 
@@ -719,3 +726,70 @@ body.oe-editor #quarto-header .navbar-nav .nav-link[href$="mitmachen.html"],
 .ed .ed-rule select { width: auto; appearance: auto; -webkit-appearance: menulist; padding: .4rem .5rem; }
 .ed .ed-rule__kind select { min-width: 14rem; }
 .ed .ed-rule input[type="date"] { padding: .35rem .5rem; }
+
+/* ---------- Page of a municipality (gemeinde/<region>/, docs/_gemeinden.py) ---------- */
+.empty-state__logo {
+  width: 56px; height: 56px; margin-bottom: .5rem; opacity: .5;
+  background: url(../img/logo.svg) center / contain no-repeat;
+}
+body.quarto-dark .empty-state__logo { filter: invert(1); }
+.region-page { justify-self: start; font-weight: 600; }
+
+.hero--gemeinde { padding-bottom: clamp(1rem, 3vw, 2rem); }
+.hero--gemeinde h1 { margin-bottom: .75rem; }
+.oe-section--tight { padding-top: clamp(1rem, 3vw, 2rem); }
+@media (max-width: 640px) {
+  /* the dates should be visible without scrolling far */
+  .hero--gemeinde { padding: 1.25rem 0 .25rem; }
+  .hero--gemeinde .eyebrow { margin-bottom: .4rem; }
+  .hero--gemeinde h1 { font-size: 1.9rem; }
+  .hero--gemeinde .lead { display: none; }
+  .hero--gemeinde .hero__cta { margin-top: .75rem; gap: .5rem; }
+  .hero--gemeinde .oe-btn--lg { padding: .55rem .9rem; font-size: .9rem; white-space: nowrap; }
+  .hero--gemeinde + .oe-section--tight { padding-top: 1rem; }
+}
+
+/* next date of every waste type */
+.next-types h3 { margin-bottom: .75rem; }
+.next-types__list { list-style: none; margin: 0; padding: 0; display: grid; gap: .1rem; }
+.next-types__list li {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .35rem 1rem;
+  padding: .5rem 0; border-bottom: 1px dashed var(--border);
+}
+.next-types__list li:last-child { border-bottom: 0; }
+.next-types__date { font-size: .9rem; color: var(--muted); }
+.next-types__date strong { color: var(--text); font-weight: 600; }
+
+/* summary of the rules */
+.rule-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 1rem; align-items: start; }
+.rule-card h3 { display: flex; align-items: center; gap: .5rem; margin-bottom: .75rem; }
+.rule-card h3 .tag__dot { width: .75rem; height: .75rem; }
+.rule-group + .rule-group { border-top: 1px dashed var(--border); margin-top: .75rem; padding-top: .75rem; }
+.rule-group__areas { font-weight: 600; font-size: .9rem; margin: 0 0 .25rem; }
+.rule-list { margin: 0; padding-left: 1.1rem; }
+.rule-list li + li { margin-top: .2rem; }
+.rule-meta { font-size: .875rem; color: var(--muted); margin: .4rem 0 0; }
+.rule-holidays { font-size: .875rem; color: var(--muted); margin-top: .5rem; }
+.rule-holidays p { margin: 0 0 .15rem; }
+.rule-holidays ul { margin: 0; padding-left: 1.1rem; }
+
+/* collection stations */
+.stations { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: .75rem; }
+.station {
+  display: grid; gap: .3rem; align-content: start;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .8rem 1rem;
+}
+.station__kinds { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .15rem; }
+.stations__more { margin-top: 1rem; }
+.t-glass { --c: #059669; }
+.t-oil   { --c: #a16207; }
+body.quarto-dark .t-glass { --c: #34d399; }
+body.quarto-dark .t-oil { --c: #eab308; }
+
+/* link for the municipality */
+.share { margin: 1.5rem 0; }
+.share h3 { margin-bottom: .35rem; }
+
+/* overview of the pages of the municipalities (gemeinde/index.html) */
+.gemeinde-list { list-style: none; margin: 0 0 2rem; padding: 0; columns: 14rem; column-gap: 1.5rem; }
+.gemeinde-list li { break-inside: avoid; padding: .15rem 0; }

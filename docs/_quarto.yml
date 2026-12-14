@@ -5,6 +5,10 @@ project:
   render:
     - "*.qmd"
     - "news/*.qmd"
+    - "gemeinde/index.qmd"
+    - "gemeinde/*/index.qmd"
+  # one page per municipality (docs/gemeinde/<region>/), generated from config/regions/*.yml
+  pre-render: uv run python _gemeinden.py
   # files used by the raw HTML of the start page (not detected automatically)
   resources:
     - assets/

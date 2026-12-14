@@ -1,0 +1,145 @@
+```{=html}
+    <div class="app">
+      <!-- Filters -->
+      <form class="oe-card filters" id="filters" onsubmit="return false" aria-label="Filter">
+        <div class="field" id="region-field">
+          <label for="region-input" id="region-label">Gemeinde</label>
+          <div class="combo" id="region-combo">
+            <input id="region-input" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false"
+                   aria-controls="region-list" autocomplete="off" spellcheck="false"
+                   placeholder="Name oder PLZ eingeben …">
+            <button type="button" class="combo__toggle" id="region-toggle" tabindex="-1" aria-label="Alle Gemeinden anzeigen"></button>
+            <ul class="combo__list" id="region-list" role="listbox" aria-labelledby="region-label" hidden></ul>
+          </div>
+          <input type="hidden" id="region" name="region">
+          <p class="hint" id="region-hint" hidden></p>
+          <a class="link-btn region-page" id="region-page" href="#" hidden></a>
+          <button type="button" class="link-btn locate-btn" data-locate>Meinen Standort verwenden</button>
+        </div>
+
+        <div class="field" id="area-field" hidden>
+          <div class="field__label-row">
+            <label for="area-input" id="area-label">Gebiet</label>
+            <span class="link-buttons">
+              <button type="button" class="link-btn" id="areas-all" hidden>Alle Gebiete</button>
+            </span>
+          </div>
+          <div class="combo" id="area-combo">
+            <input id="area-input" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false"
+                   aria-controls="area-list" autocomplete="off" spellcheck="false"
+                   placeholder="Gebiet suchen …">
+            <button type="button" class="combo__toggle" id="area-toggle" tabindex="-1" aria-label="Alle Gebiete anzeigen"></button>
+            <ul class="combo__list" id="area-list" role="listbox" aria-labelledby="area-label" hidden></ul>
+          </div>
+          <div class="chips" id="areas" role="group" aria-labelledby="area-label"></div>
+          <p class="hint" id="area-hint"></p>
+        </div>
+
+        <div class="field" id="types-field" hidden>
+          <div class="field__label-row">
+            <span class="label" id="types-label">Abfallarten</span>
+            <span class="link-buttons">
+              <button type="button" class="link-btn" id="types-all">Alle</button>
+              <button type="button" class="link-btn" id="types-none">Keine</button>
+            </span>
+          </div>
+          <div class="chips" id="types" role="group" aria-labelledby="types-label"></div>
+        </div>
+      </form>
+
+      <!-- Results -->
+      <div class="results">
+        <div class="oe-card empty-state" id="empty-state">
+          <span class="empty-state__logo" aria-hidden="true"></span>
+          <h3>Wähle zuerst deine Gemeinde</h3>
+          <p class="muted">Danach siehst du hier alle kommenden Abfuhrtermine – als Liste oder im Monatskalender.</p>
+          <button type="button" class="oe-btn oe-btn--primary" id="retry" hidden>Erneut versuchen</button>
+        </div>
+
+        <div id="results-content" hidden>
+          <div class="next" id="next" aria-live="polite"></div>
+          <!-- Gemeindeseite: der nächste Termin jeder Abfallart -->
+          <div class="oe-card next-types" id="next-types" hidden></div>
+
+          <!-- Subscribe -->
+          <div class="oe-card subscribe" id="abonnieren">
+            <div class="subscribe__head">
+              <div>
+                <h3>Diesen Kalender abonnieren</h3>
+                <p class="muted" id="subscribe-summary"></p>
+              </div>
+            </div>
+
+            <div class="sub-buttons">
+              <a class="sub-btn" id="sub-apple" href="#">
+                <span class="sub-btn__icon sub-btn__icon--apple" aria-hidden="true">📅</span>
+                <span><strong>Apple / iPhone</strong><small>Kalender-App öffnen</small></span>
+              </a>
+              <a class="sub-btn" id="sub-google" href="#" target="_blank" rel="noopener">
+                <span class="sub-btn__icon sub-btn__icon--google" aria-hidden="true">G</span>
+                <span><strong>Google Kalender</strong><small>auch für Android</small></span>
+              </a>
+              <a class="sub-btn" id="sub-outlook" href="#" target="_blank" rel="noopener">
+                <span class="sub-btn__icon sub-btn__icon--outlook" aria-hidden="true">O</span>
+                <span><strong>Outlook.com</strong><small>privates Konto</small></span>
+              </a>
+              <a class="sub-btn" id="sub-o365" href="#" target="_blank" rel="noopener">
+                <span class="sub-btn__icon sub-btn__icon--ms" aria-hidden="true">M</span>
+                <span><strong>Microsoft 365</strong><small>Geschäftskonto</small></span>
+              </a>
+            </div>
+
+            <label class="label" for="sub-url">Oder Kalender-URL kopieren</label>
+            <div class="copy-field">
+              <input id="sub-url" type="text" readonly spellcheck="false">
+              <button type="button" class="oe-btn oe-btn--primary" id="copy-url">Kopieren</button>
+            </div>
+            <p class="hint">
+              Diese URL in jeder Kalender-App mit «Kalender abonnieren» / «Aus dem Internet hinzufügen» einfügen.
+              <a href="#" id="dl-ics">.ics herunterladen</a> (einmaliger Import, ohne Updates) ·
+              <a href="#" id="dl-json" target="_blank" rel="noopener">als JSON</a>
+            </p>
+
+            <div class="print" id="print" hidden>
+              <span class="sub-btn__icon sub-btn__icon--pdf" aria-hidden="true">PDF</span>
+              <div class="print__text">
+                <strong>Zum Ausdrucken</strong>
+                <small>Jahreskalender als PDF (A4 quer) mit einem Symbol pro Abfallart – passend zu deiner Auswahl.</small>
+              </div>
+              <div class="print__links" id="pdf-links"></div>
+              <p class="hint" id="pdf-hint" hidden>Wähle oben ein zweites Gebiet, damit beide nebeneinander im PDF erscheinen – z.B. Kehrichtkreis und Ökibus-Tour.</p>
+            </div>
+          </div>
+          <div class="oe-card">
+            <div class="toolbar">
+              <div class="segmented" role="tablist" aria-label="Ansicht">
+                <button type="button" role="tab" id="tab-list" aria-controls="view-list" aria-selected="true">Liste</button>
+                <button type="button" role="tab" id="tab-month" aria-controls="view-month" aria-selected="false">Kalender</button>
+              </div>
+              <label class="toggle" id="past-toggle">
+                <input type="checkbox" id="show-past">
+                <span>Vergangene anzeigen</span>
+              </label>
+            </div>
+
+            <div id="status" class="status" role="status" aria-live="polite"></div>
+
+            <div id="view-list" role="tabpanel" aria-labelledby="tab-list" class="list-view"></div>
+
+            <div id="view-month" role="tabpanel" aria-labelledby="tab-month" hidden>
+              <div class="month-nav">
+                <button type="button" class="icon-btn" id="month-prev" aria-label="Vorheriger Monat">‹</button>
+                <h3 id="month-title" aria-live="polite"></h3>
+                <button type="button" class="icon-btn" id="month-next" aria-label="Nächster Monat">›</button>
+                <button type="button" class="oe-btn oe-btn--small oe-btn--ghost" id="month-today">Heute</button>
+              </div>
+              <div class="month-grid" id="month-grid"></div>
+              <div class="day-detail" id="day-detail" aria-live="polite"></div>
+            </div>
+          </div>
+          <p class="hint report-hint">Stimmt ein Termin nicht? <a id="report-link" href="#">Melde es uns</a> – massgebend sind immer die Angaben deiner Gemeinde.</p>
+
+        </div>
+      </div>
+    </div>
+```

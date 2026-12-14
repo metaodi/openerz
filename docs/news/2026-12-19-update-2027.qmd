@@ -2,7 +2,7 @@
 title: "Daten für 2027 aktualisiert, Korrekturen für 2026"
 description: "Aktualisierung für die bestehenden Gemeinden, diverse Gemeinden neu hinzugefügt. Für mehrere Gemeinden wurden die Termine 2026 korrigiert."
 date: 2026-12-19
-categories: [Neue Daten, Neue Gemeinde, API]
+categories: [Neue Daten, Neue Gemeinde, Webseite, API]
 draft: true
 ---
 
@@ -164,6 +164,10 @@ Beim Abgleich mit den offiziellen Abfallkalendern haben wir ausserdem Fehler in 
 **Du hast den Kalender abonniert?** Dann musst du nichts tun – deine Kalender-App übernimmt die neuen und korrigierten Termine beim nächsten Aktualisieren automatisch.
 
 [Termine ansehen →](../index.qmd#termine)
+
+## Eine Seite pro Gemeinde
+
+Jede Gemeinde hat jetzt ihre eigene Seite, z.B. [Kloten](../gemeinde/kloten/) oder [Wädenswil](../gemeinde/waedenswil/): nur die Termine dieser Gemeinde, der nächste Termin jeder Abfallart, die Sammelstellen und das Kalender-Abo. Wo OpenERZ die Termine aus Regeln berechnet, steht dort auch in Worten, wie gesammelt wird – z.B. «Jeden Montag von März bis November» und was an Feiertagen gilt. Die Seite ist gedacht, um sie zu teilen: Gemeinden dürfen gerne darauf verlinken.
 
 ## API
 

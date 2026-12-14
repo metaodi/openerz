@@ -5,6 +5,10 @@
  * (https://openerz.metaodi.ch) and lets the user filter by region, area and
  * waste type. The selection is stored in the URL so it can be shared and is
  * used to build the calendar subscription links.
+ *
+ * On the page of a municipality (docs/gemeinde/<region>/, see docs/_gemeinden.py) the element
+ * #app-config fixes the region: no search, no stored selection, but the next date of every waste type,
+ * the summary of the rules filtered by the chosen areas and the collection stations.
  */
 (function () {
     'use strict';
@@ -14,6 +18,8 @@
     var PDF_MAX_AREAS = 2;  // see MAX_AREAS in lib/pdf.js
     var AREA_CHIPS_MAX = 12; // more areas (or streets) are chosen with a search field
     var STORAGE_KEY = 'openerz:selection';
+    // root of the website (the pages of the municipalities are two folders deeper than the start page)
+    var ROOT = siteRoot();
 
     // Display names and area hints of the regions (key = value of the `region` parameter),
     // loaded from /api/regions.json (metadata in config/regions/<region>.yml):
@@ -64,6 +70,7 @@
     };
     var cache = {};
     var loadToken = 0;
+    var fixedRegion = '';      // region of the page of a municipality (#app-config)
     var $ = function (id) { return document.getElementById(id); };
 
     document.addEventListener('DOMContentLoaded', init);
@@ -72,14 +79,31 @@
 
     function init() {
         if (!$('filters')) { return; }
+        var config = $('app-config');
+        fixedRegion = config ? config.getAttribute('data-region') : '';
         readSelection();
         bindEvents();
         bindAnchors();
+        if (fixedRegion) {
+            // shorter list: the summary of the rules follows below the app
+            LIST_PAGE = 10;
+            state.listLimit = LIST_PAGE;
+            $('region-field').hidden = true;
+            loadStations();
+        }
         loadRegions().then(function () {
             if (state.region) {
                 selectRegion(state.region, true);
             }
+            renderDataRange();
         });
+    }
+
+    // e.g. «https://metaodi.ch/openerz/» from the URL of this script
+    function siteRoot() {
+        var script = document.currentScript;
+        var src = script && script.src;
+        return src ? src.replace(/assets\/js\/app\.js(\?.*)?$/, '') : '';
     }
 
     // The API base can be overridden for local development, e.g. ?api=http://localhost:8080
@@ -98,7 +122,7 @@
 
     function readSelection() {
         var params = new URLSearchParams(location.search);
-        if (!params.get('region')) {
+        if (!params.get('region') && !fixedRegion) {
             try {
                 var stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
                 if (stored && stored.region) {
@@ -106,7 +130,7 @@
                 }
             } catch (e) { /* ignore */ }
         }
-        state.region = params.get('region') || '';
+        state.region = fixedRegion || params.get('region') || '';
         state.area = uniqueAreas(params.getAll('area').filter(Boolean));
         var types = params.getAll('types');
         state.types = types.length ? new Set(types) : null;
@@ -117,7 +141,7 @@
         var params = new URLSearchParams();
         var apiOverride = new URLSearchParams(location.search).get('api');
         if (apiOverride) { params.set('api', apiOverride); }
-        if (state.region) { params.set('region', state.region); }
+        if (state.region && !fixedRegion) { params.set('region', state.region); }
         state.area.forEach(function (a) { params.append('area', a); });
         if (state.types) {
             sortTypes(Array.from(state.types)).forEach(function (t) { params.append('types', t); });
@@ -125,6 +149,8 @@
         if (state.view === 'month') { params.set('view', 'month'); }
         var query = params.toString();
         history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+        // the page of a municipality does not change the selection of the start page
+        if (fixedRegion) { return; }
         try {
             localStorage.setItem(STORAGE_KEY, JSON.stringify({ region: state.region, query: query }));
         } catch (e) { /* private mode etc. */ }
@@ -161,7 +187,10 @@
             state.selectedDay = null;
             renderMonth();
         });
-        $('copy-url').addEventListener('click', copyUrl);
+        $('copy-url').addEventListener('click', function () { copyField($('sub-url'), 'Kalender-URL kopiert'); });
+        Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (btn) {
+            btn.addEventListener('click', function () { copyField($(btn.getAttribute('data-copy')), 'Link kopiert'); });
+        });
         $('retry').addEventListener('click', function () { selectRegion(state.region, true); });
         $('sub-url').addEventListener('focus', function (e) { e.target.select(); });
     }
@@ -311,6 +340,7 @@
         writeSelection();
         renderAreas();
         updateVisibility();
+        renderRegionPage();
         if (!region) {
             return;
         }
@@ -333,6 +363,7 @@
                     state.area = state.areas.slice();
                 }
                 renderAreas();
+                renderRules();
                 writeSelection();
                 loadEntries();
             })
@@ -468,6 +499,7 @@
         renderMap();
 
         var grid = $('region-grid');
+        if (!grid) { return; }
         grid.innerHTML = '';
         state.regions.forEach(function (r) {
             var li = document.createElement('li');
@@ -480,6 +512,13 @@
                 $('termine').scrollIntoView();
             });
             li.appendChild(btn);
+            // the page of the municipality (gemeinde/<region>/, see docs/_gemeinden.py)
+            var page = document.createElement('a');
+            page.className = 'region-grid__page';
+            page.href = ROOT + 'gemeinde/' + encodeURIComponent(r) + '/';
+            page.textContent = 'Seite →';
+            page.setAttribute('aria-label', 'Seite von ' + regionName(r));
+            li.appendChild(page);
             grid.appendChild(li);
         });
         Array.prototype.forEach.call(document.querySelectorAll('[data-region-count]'), function (el) {
@@ -564,6 +603,7 @@
         state.area = uniqueAreas(areas);
         writeSelection();
         renderAreas();
+        renderRules();
         loadEntries();
     }
 
@@ -700,6 +740,7 @@
 
     function renderResults() {
         renderNext();
+        renderNextTypes();
         renderView();
     }
 
@@ -749,6 +790,98 @@
                 }).join('') + '</div>' +
                 '</div>';
         }).join('');
+    }
+
+    // page of a municipality: the next date of every waste type
+    function renderNextTypes() {
+        var box = $('next-types');
+        if (!box) { return; }
+        var todayKey = dateKey(today());
+        var upcoming = filteredEntries().filter(function (e) { return e.date >= todayKey; });
+        var types = sortTypes(unique(upcoming.map(function (e) { return e.waste_type; })));
+        box.hidden = !fixedRegion || !types.length;
+        if (box.hidden) { return; }
+        box.innerHTML = '<h3>Nächster Termin pro Abfallart</h3><ul class="next-types__list">' +
+            types.map(function (t) {
+                var first = upcoming.filter(function (e) { return e.waste_type === t; })
+                    .reduce(function (min, e) { return !min || e.date < min ? e.date : min; }, '');
+                var day = upcoming.filter(function (e) { return e.date === first; });
+                var date = parseDate(first);
+                return '<li>' + tagHtml(t, areasOf(day, t)) + '<span class="next-types__date"><strong>' +
+                    esc(relativeDay(date)) + '</strong> · ' + esc(longDate(date)) + '</span></li>';
+            }).join('') + '</ul>';
+    }
+
+    // page of a municipality: only the rules of the chosen areas (data-areas: areas of the config, empty = all)
+    function renderRules() {
+        var groups = document.querySelectorAll('.rule-group[data-areas]');
+        if (!groups.length) { return; }
+        Array.prototype.forEach.call(groups, function (g) {
+            var areas = g.getAttribute('data-areas');
+            var list = areas ? areas.toLowerCase().split('|') : [];
+            g.hidden = !!(list.length && state.area.length &&
+                !list.some(function (a) { return state.area.indexOf(a) >= 0; }));
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('.rule-card'), function (card) {
+            card.hidden = !card.querySelector('.rule-group:not([hidden])');
+        });
+        var label = $('rules-area');
+        if (label) {
+            label.textContent = state.area.length ? ', gefiltert auf ' + state.area.map(areaLabel).join(', ') : '';
+        }
+    }
+
+    var STATION_KINDS = [['glass', 'Glas'], ['metal', 'Metall'], ['oil', 'Altöl'], ['textile', 'Textilien']];
+    var STATIONS_SHOWN = 12;
+
+    // page of a municipality: collection stations (Sammelstellen) of the region
+    function loadStations() {
+        var list = $('stations');
+        if (!list) { return; }
+        getJSON('/api/stations.json?region=' + encodeURIComponent(fixedRegion) + '&sort=name')
+            .then(function (data) {
+                var rows = data.result || [];
+                if (!rows.length) { return; }
+                list.innerHTML = rows.map(function (r, i) {
+                    var kinds = STATION_KINDS.filter(function (k) { return r.kind && r.kind[k[0]]; });
+                    return '<li class="station"' + (i >= STATIONS_SHOWN ? ' hidden' : '') + '><strong>' + esc(r.name) +
+                        '</strong>' + (r.description ? '<span class="muted small">' + esc(r.description) + '</span>' : '') +
+                        '<span class="station__kinds">' + kinds.map(function (k) {
+                            return '<span class="tag t-' + k[0] + '"><span class="tag__dot" aria-hidden="true"></span>' +
+                                k[1] + '</span>';
+                        }).join('') + '</span></li>';
+                }).join('');
+                if (rows.length > STATIONS_SHOWN) {
+                    var more = document.createElement('button');
+                    more.type = 'button';
+                    more.className = 'oe-btn oe-btn--ghost stations__more';
+                    more.textContent = 'Alle ' + rows.length + ' Sammelstellen anzeigen';
+                    more.addEventListener('click', function () {
+                        Array.prototype.forEach.call(list.children, function (li) { li.hidden = false; });
+                        more.remove();
+                    });
+                    list.parentNode.appendChild(more);
+                }
+                $('sammelstellen').hidden = false;
+            })
+            .catch(function () { /* no stations: the section stays hidden */ });
+    }
+
+    // page of a municipality: years with data, e.g. «Daten für 2026 und 2027.»
+    function renderDataRange() {
+        var el = $('data-range');
+        if (el && fixedRegion && REGIONS[fixedRegion]) {
+            el.textContent = dataLabel(fixedRegion) + '.';
+        }
+    }
+
+    // start page: link to the page of the chosen municipality
+    function renderRegionPage() {
+        var link = $('region-page');
+        if (!link) { return; }
+        link.hidden = !state.region || !!fixedRegion;
+        link.href = ROOT + 'gemeinde/' + encodeURIComponent(state.region) + '/';
+        link.textContent = 'Seite von ' + regionName(state.region) + ' →';
     }
 
     function renderList() {
@@ -910,7 +1043,7 @@
         if (!link) { return; }
         var params = new URLSearchParams({ art: 'problem', gemeinde: regionName(state.region) });
         if (state.area.length) { params.set('gebiet', state.area.map(areaLabel).join(', ')); }
-        link.href = 'feedback.html?' + params.toString();
+        link.href = ROOT + 'feedback.html?' + params.toString();
     }
 
     // one PDF download per year with collection dates
@@ -977,11 +1110,10 @@
         return 'Abfuhr ' + regionName(state.region) + (state.area.length ? ' (' + state.area.map(areaLabel).join(', ') + ')' : '');
     }
 
-    function copyUrl() {
-        var input = $('sub-url');
-        var text = input.value;
+    function copyField(input, message) {
+        var text = input && input.value;
         if (!text) { return; }
-        var done = function () { toast('Kalender-URL kopiert'); };
+        var done = function () { toast(message); };
         if (navigator.clipboard && window.isSecureContext) {
             navigator.clipboard.writeText(text).then(done, fallback);
         } else {
@@ -1005,7 +1137,7 @@
 
     /* ---------------- Municipality search (combobox) ---------------- */
 
-    var KARTE = 'assets/karte/';
+    var KARTE = ROOT + 'assets/karte/';
     var ISSUE_URL = 'https://github.com/metaodi/openerz/issues/new';
     var combo = { items: [], active: -1, open: false };
     var searchIndex = null;      // [[name, kanton, region, plz], …] of all Swiss municipalities

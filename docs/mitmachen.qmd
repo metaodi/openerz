@@ -127,5 +127,17 @@ anchor-sections: false
   </div>
 </section>
 
+<section class="oe-section oe-section--alt" id="gemeinden" aria-labelledby="fuer-gemeinden-title">
+  <div class="oe-container oe-container--narrow">
+    <h2 id="fuer-gemeinden-title">Für Gemeinden</h2>
+    <p>Jede Gemeinde mit Daten hat eine eigene Seite, z.B. <a href="gemeinde/waedenswil/">metaodi.ch/openerz/gemeinde/waedenswil/</a>.
+      Sie zeigt nur die Termine dieser Gemeinde, die Abfuhrregeln in Worten und die Sammelstellen. Wer sie besucht, kann
+      den Kalender mit einem Klick abonnieren oder als PDF ausdrucken – kostenlos, ohne Werbung und ohne Tracking.</p>
+    <p>Gerne darf Ihre Gemeinde auf ihrer Website auf diese Seite verlinken, zum Beispiel neben dem Abfallkalender.
+      Den Link finden Sie unten auf der Seite Ihrer Gemeinde. Haben Sie Fragen oder einen neuen Abfallkalender?
+      <a href="feedback.html">Schreiben Sie uns</a>.</p>
+  </div>
+</section>
+
 <script src="assets/js/mitmachen.js" defer></script>
 ```

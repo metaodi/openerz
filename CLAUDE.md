@@ -37,6 +37,9 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
   (URLs in den Config-Kommentaren, `quelle_url` in `research/gemeinden.csv`) und eröffnet pro Region mit neuen Daten
   ein Issue (Label `neue-quelldaten`, `check_sources.py`, Workload Identity Federation über die
   Variablen `ANTHROPIC_FEDERATION_RULE_ID`/`ANTHROPIC_ORGANIZATION_ID`, alternativ Secret `ANTHROPIC_API_KEY`).
+- Die Webseite hat pro Region eine Seite `docs/gemeinde/<region>/` (erzeugt von `docs/_gemeinden.py` als Quarto-`pre-render`,
+  nicht in git) mit den Regeln in Worten aus `openerzpy/summary.py` (Muster aus den Terminen abgeleitet und geprüft).
+  Das Markup der Termin-App steht in `docs/_app.qmd` (Startseite und Gemeindeseiten). Doku in `docs/README.md`.
 - `submit/` ist ein eigener Python-Dienst (fly-App `openerz-submit`) für das Formular `docs/mitmachen.qmd`.
   Er erstellt Issues und für den Regel-Editor `docs/editor.qmd` Pull Requests (`community/*`). Doku in `submit/README.md`.
   PRs aus dem Editor schreiben die Config neu: Kommentare stehen danach oben in der Datei.
