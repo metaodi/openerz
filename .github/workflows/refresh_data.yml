@@ -22,7 +22,7 @@ on:
         description: 'Which regions to check: script-based (download and pull request), rule-based (sources checked by Claude) or both'
         type: choice
         options: [both, scripts, rules]
-        default: both
+        default: scripts
       sources_ahead:
         description: 'Check sources of rule-based regions whose config ends within this many days'
         required: false
