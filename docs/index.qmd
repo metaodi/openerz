@@ -281,6 +281,7 @@ Manuell: *Ablage → Neues Kalenderabonnement* → URL einfügen. [Hilfe von App
       <p class="karte__info" id="karte-info" aria-live="polite">Kantone mit Daten sind farbig markiert. Klicke auf einen Kanton, um seine Gemeinden zu sehen.</p>
       <div class="karte__foot">
         <span class="karte__legend"><i class="karte__swatch karte__swatch--ok"></i> Daten verfügbar</span>
+        <span class="karte__legend"><i class="karte__swatch karte__swatch--soon"></i> Daten enden in weniger als einem Monat</span>
         <span class="karte__legend"><i class="karte__swatch"></i> noch keine Daten</span>
         <span class="karte__source">Grenzen: swissBOUNDARIES3D © swisstopo</span>
       </div>

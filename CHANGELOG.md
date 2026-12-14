@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- `/api/regions.json` contains the dates of the first and last collection of each region (`first_date`, `last_date`). On the map of the website, municipalities whose data ends within a month (e.g. only this year, not yet the next) are hatched, and the tooltip shows the years with data (e.g. «Daten für 2026, für 2027 noch keine»)
 - New regions `bettwiesen`, `braunau`, `rickenbach-tg`, `sirnach`, `tobel-taegerschen`, `waengi`, `wilen-tg` and `wuppenau` (municipalities of the ZAB Bazenheid in the canton of Thurgau) for 2027: rules from the Abfall-Agenda (PDF) of the municipalities, with collection stations. Household waste goes into underground containers, the weekly collection is bulky goods (`bulky_goods`)
 - Manual workflow "Research municipalities" (`research_sources.yml`, `research_sources.py`): Claude researches the waste calendars of municipalities in `research/gemeinden.csv` (one municipality, a canton and/or a district) and proposes the updated research columns as pull request
 - Job "Check sources" in the workflow `refresh_data.yml` (`check_sources.py`): Claude checks with web search/fetch whether the rule-based regions (PDF/website) whose config ends within 120 days have published new collection dates, and opens an issue per region (label `neue-quelldaten`). Authenticates with Workload Identity Federation (GitHub OIDC) or the secret `ANTHROPIC_API_KEY`

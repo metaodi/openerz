@@ -184,6 +184,12 @@ describe('make sure the server is running (test.api)', function() {
             byKey.luzern.places.should.containEql('Littau');
             byKey.zurich.area_type.should.equal('zip');
             byKey.thalwil.area_label.should.equal('Zone A–C');
+            regions.filter((r) => r.last_date).length.should.be.above(0);
+            regions.filter((r) => r.last_date).forEach(function(r) {
+                r.first_date.should.match(/^\d{4}-\d{2}-\d{2}$/);
+                r.last_date.should.match(/^\d{4}-\d{2}-\d{2}$/);
+                (r.first_date <= r.last_date).should.be.true();
+            });
         });
     });
 
