@@ -12,12 +12,13 @@ cache:
 
 # Grünabfuhr, Papier, Karton, Häckseldienst und Sonderabfall kommen aus der Liste
 # https://www.zuchwil.ch/de/abfallwirtschaft/abfallkalender/ (zuchwil.py, nur Termine ab heute, Rest aus dem Cache).
-# Kehricht und Sperrgut laut https://www.zuchwil.ch/de/abfallwirtschaft/ (Stand Dezember 2026):
+# Kehricht und Sperrgut laut https://www.zuchwil.ch/de/abfallwirtschaft/ (Stand Dezember 2026) und dem
+# Entsorgungsblatt 2026 (https://www.zuchwil.ch/de/verwaltung/dokumente/dokumente/251114-Zuchwil-Entsorgungsblatt26-230x475mm-Ansicht.pdf):
 # jeden Dienstag und Freitag im Birchi (Birchi, Lindenweg, Tellstrasse, Rainstrasse),
 # jeden Montag und Donnerstag im übrigen Gemeindegebiet.
-# Die Website nennt keine Regel für Feiertage. Angenommen: keine Abfuhr und kein Ersatz (wie in Bettlach
-# und Solothurn, ebenfalls KEBAG). Betroffen sind 2027 Neujahr, Karfreitag, Ostermontag, Auffahrt,
-# Pfingstmontag, Fronleichnam und Allerheiligen.
+# An Feiertagen fällt die Abfuhr ersatzlos aus (Website und Entsorgungsblatt nennen keine Ersatzdaten).
+# Betroffen sind 2027 Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam und Allerheiligen.
+# Ein Entsorgungsblatt 2027 war am 15.12.2026 noch nicht publiziert.
 collections:
   waste:
     - area: Birchi

@@ -839,7 +839,7 @@ Lostorf (canton of Solothurn, district of Gösgen) publishes an ICS file per yea
 The script [`lostorf.py`](https://github.com/metaodi/openerz/blob/main/csv/lostorf/lostorf.py) reads the links of these files from the page. Paper and cardboard are collected on the same day.
 
 Zuchwil (canton of Solothurn, district of Wasseramt) lists the collections of organic waste, paper, cardboard, the chipping service and special waste on its [waste calendar page](https://www.zuchwil.ch/de/abfallwirtschaft/abfallkalender/) (Weblication CMS, only collections from today on, older entries are kept from the cache, [`zuchwil.py`](https://github.com/metaodi/openerz/blob/main/csv/zuchwil/zuchwil.py)).
-Waste and bulky goods are rules in [`zuchwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zuchwil.yml) with the areas `Birchi` (Tuesday and Friday) and `Übriges Gemeindegebiet` (Monday and Thursday), based on the [waste page](https://www.zuchwil.ch/de/abfallwirtschaft/). The page doesn't mention holidays, they are excluded without replacement.
+Waste and bulky goods are rules in [`zuchwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zuchwil.yml) with the areas `Birchi` (Tuesday and Friday) and `Übriges Gemeindegebiet` (Monday and Thursday), based on the [waste page](https://www.zuchwil.ch/de/abfallwirtschaft/) and the Entsorgungsblatt (PDF). On holidays there is no collection and no replacement date.
 
 ### Bettlach, Gerlafingen and Breitenbach
 
