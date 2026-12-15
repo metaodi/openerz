@@ -1,0 +1,196 @@
+region: solothurn
+name: Solothurn
+canton: SO
+bfs: 2601
+area_label: "Kehricht (Kehr MO/DI/FR), Karton (Kar 1–4, E) und Papier (Pap 1–4) gemäss Karten im Entsorgungsblatt"
+zip: 4500
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungsblatt 2027 der Stadt Solothurn (gescanntes PDF), https://www.stadt-solothurn.ch/_doc/7424689
+# (News vom 11.12.2026 auf der Startseite, /_rte/information/3071149). Die Termine von Seite 2 sind von Hand übertragen.
+# Die Gebiete funktionieren wie die Ökibus-Touren in Dübendorf: pro Abfallart eigene Gebiete, man wählt je eines.
+# Die Einteilung ist nur als Karte publiziert (Seite 3), es gibt keine Strassenliste:
+# - Kehricht und Sperrgut: Kehr MO (Montag), Kehr DI (Dienstag), Kehr FR (Freitag, Einkaufsbereich/Altstadt).
+#   Kehr MO fällt an Ostermontag, Pfingstmontag und Allerheiligen auf den Mittwoch, Kehr FR an Neujahr und Karfreitag aus.
+# - Karton (Donnerstag): Kar 1 bis Kar 4 im Wechsel, Kar E (Einkaufsbereich) jeden Donnerstag.
+#   An Feiertagen (Auffahrt, Fronleichnam) ohne Ersatz; Kar E am Mi 3.2. statt am Schmutzigen Donnerstag 4.2.
+# - Papier (Freitag): Pap 1 bis Pap 4, jeweils am Tag nach der Kartonabfuhr derselben Nummer (Karfreitag ohne Ersatz).
+# Grünabfuhr jeden Mittwoch in der ganzen Stadt, an Feiertagen ersatzlos (2027 fällt keiner auf einen Mittwoch).
+# Häckseldienst am ersten Mittwoch im Monat, nur mit Voranmeldung bei Schneider Reisen & Transporte AG (032 618 11 55) bis Vortag 12 Uhr.
+# Nicht übernommen: Velosammlung 12.5.2027 (Carparkplatz Baseltor Ostseite) und die Samstagsöffnungen der Werkhof-Sammelstelle.
+collections:
+  waste:
+    - area: Kehr MO
+      schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+      # Ostermontag, Pfingstmontag und Allerheiligen: Abfuhr am Mittwoch derselben Woche
+      holiday_replacement: next wednesday
+    - area: Kehr DI
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: Kehr FR
+      schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: Kehr MO
+      schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+      # Ostermontag, Pfingstmontag und Allerheiligen: Abfuhr am Mittwoch derselben Woche
+      holiday_replacement: next wednesday
+    - area: Kehr DI
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: Kehr FR
+      schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+
+  cardboard:
+    - area: Kar 1
+      schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-06-03
+        - 2027-07-01
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-04
+        - 2027-12-02
+    - area: Kar 2
+      schedule:
+        - 2027-01-14
+        - 2027-02-11
+        - 2027-03-11
+        - 2027-04-08
+        - 2027-05-13
+        - 2027-06-10
+        - 2027-07-08
+        - 2027-08-12
+        - 2027-09-09
+        - 2027-10-14
+        - 2027-11-11
+        - 2027-12-09
+    - area: Kar 3
+      schedule:
+        - 2027-01-21
+        - 2027-02-18
+        - 2027-03-18
+        - 2027-04-15
+        - 2027-05-20
+        - 2027-06-17
+        - 2027-07-15
+        - 2027-08-19
+        - 2027-09-16
+        - 2027-10-21
+        - 2027-11-18
+        - 2027-12-16
+    - area: Kar 4
+      schedule:
+        - 2027-01-28
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-04-22
+        - 2027-06-24
+        - 2027-07-22
+        - 2027-08-26
+        - 2027-09-23
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-30
+    - area: Kar E
+      schedule:
+        - weekly every Thursday
+        - 2027-02-03 # Fasnacht: Mittwoch statt Schmutziger Donnerstag
+      exclude:
+        - holidays
+        - 2027-02-04 # Schmutziger Donnerstag
+
+  paper:
+    - area: Pap 1
+      schedule:
+        - 2027-01-08
+        - 2027-02-05
+        - 2027-03-05
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-06-04
+        - 2027-07-02
+        - 2027-08-06
+        - 2027-09-03
+        - 2027-10-08
+        - 2027-11-05
+        - 2027-12-03
+    - area: Pap 2
+      schedule:
+        - 2027-01-15
+        - 2027-02-12
+        - 2027-03-12
+        - 2027-04-09
+        - 2027-05-14
+        - 2027-06-11
+        - 2027-07-09
+        - 2027-08-13
+        - 2027-09-10
+        - 2027-10-15
+        - 2027-11-12
+        - 2027-12-10
+    - area: Pap 3
+      schedule:
+        - 2027-01-22
+        - 2027-02-19
+        - 2027-03-19
+        - 2027-04-16
+        - 2027-05-21
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-08-20
+        - 2027-09-17
+        - 2027-10-22
+        - 2027-11-19
+        - 2027-12-17
+    - area: Pap 4
+      schedule:
+        - 2027-01-29
+        - 2027-02-26
+        - 2027-04-23
+        - 2027-05-28
+        - 2027-06-25
+        - 2027-07-23
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-10-29
+        - 2027-11-26
+        - 2027-12-31
+
+  organic:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  chipping_service:
+    - schedule:
+        - every first Wednesday of the month
+      description: "nur mit Voranmeldung bis Vortag 12 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-06-02
+      description: "Altmetallsammlung, nur Metall ohne Zusatzstoffe"

@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(324);
-            response.result.result.length.should.equal(324);
+            response.result._metadata.total_count.should.equal(325);
+            response.result.result.length.should.equal(325);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -446,6 +446,7 @@ describe('make sure the server is running (test.api)', function() {
                 'silvaplana',
                 'sirnach',
                 'sisikon',
+                'solothurn',
                 'sommeri',
                 'speicher',
                 'spiringen',

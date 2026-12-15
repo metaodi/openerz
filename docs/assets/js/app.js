@@ -15,7 +15,7 @@
 
     var DEFAULT_API = 'https://openerz.metaodi.ch';
     var LIST_PAGE = 20;
-    var PDF_MAX_AREAS = 2;  // see MAX_AREAS in lib/pdf.js
+    var PDF_MAX_AREAS = 2;  // columns of the PDF, see MAX_AREAS and areaGroups in lib/pdf.js
     var AREA_CHIPS_MAX = 12; // more areas (or streets) are chosen with a search field
     var STORAGE_KEY = 'openerz:selection';
     // root of the website (the pages of the municipalities are two folders deeper than the start page)
@@ -1046,6 +1046,30 @@
         link.href = ROOT + 'feedback.html?' + params.toString();
     }
 
+    // number of symbol columns the PDF needs for the chosen areas (same as areaGroups in lib/pdf.js):
+    // with more than PDF_MAX_AREAS areas, areas without a common waste type share a column
+    // (e.g. the separate tours for waste, cardboard and paper in Solothurn)
+    function pdfColumns() {
+        if (state.area.length <= PDF_MAX_AREAS) { return state.area.length; }
+        var types = {};
+        state.entries.forEach(function (e) {
+            var area = String(e.area || '').toLowerCase();
+            if (state.area.indexOf(area) < 0) { return; }
+            types[area] = types[area] || {};
+            types[area][e.waste_type] = true;
+        });
+        var groups = [];
+        state.area.forEach(function (area) {
+            var own = Object.keys(types[area] || {});
+            var group = groups.filter(function (g) {
+                return !own.some(function (t) { return g[t]; });
+            })[0];
+            if (!group) { group = {}; groups.push(group); }
+            own.forEach(function (t) { group[t] = true; });
+        });
+        return groups.length;
+    }
+
     // one PDF download per year with collection dates
     function renderPdfLinks(disabled) {
         var years = unique(state.entries.map(function (e) { return String(e.date).slice(0, 4); }))
@@ -1061,7 +1085,7 @@
             hint.hidden = true;
             return;
         }
-        if (state.area.length > PDF_MAX_AREAS) {
+        if (pdfColumns() > PDF_MAX_AREAS) {
             $('pdf-links').innerHTML = '<small class="muted">Im PDF können lediglich ' + PDF_MAX_AREAS + ' ' + noun +
                 ' angezeigt werden, du hast ' + state.area.length + ' gewählt. Wähle oben höchstens ' + PDF_MAX_AREAS +
                 ' aus, um das PDF herunterzuladen.</small>';

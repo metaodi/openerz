@@ -207,7 +207,7 @@ Das steht im Abfallkalender oder auf der Webseite deiner Gemeinde. In Zürich en
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
 ## Kann ich den Kalender ausdrucken?
-Ja. Unter «Diesen Kalender abonnieren» gibt es für jedes Jahr ein PDF (A4 quer, zwei Seiten pro Jahr) mit deiner Auswahl an Gemeinde, Gebiet und Abfallarten. Wählst du oben zwei Gebiete (z.B. Kehrichtkreis und Ökibus-Tour in Dübendorf), erscheinen beide in eigenen Spalten. Jede Abfallart hat ein eigenes Symbol, Wochenenden und Feiertage sind farbig hinterlegt.
+Ja. Unter «Diesen Kalender abonnieren» gibt es für jedes Jahr ein PDF (A4 quer, zwei Seiten pro Jahr) mit deiner Auswahl an Gemeinde, Gebiet und Abfallarten. Wählst du oben zwei Gebiete (z.B. Kehrichtkreis und Ökibus-Tour in Dübendorf), erscheinen beide in eigenen Spalten. Haben die Gebiete keine Abfallart gemeinsam (z.B. die Kehricht-, Karton- und Papiertouren in Solothurn), passen auch mehr als zwei ins PDF. Jede Abfallart hat ein eigenes Symbol, Wochenenden und Feiertage sind farbig hinterlegt.
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}

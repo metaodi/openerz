@@ -92,6 +92,48 @@ describe('PDF calendar (test.pdf)', function() {
                 .should.equal('openerz-duebendorf-2-oekibus-dienstag-2027.pdf');
         });
 
+        it('should keep one column per area for up to two areas', function() {
+            var docs = [
+                { col_date: '2027-01-05', waste_type: 'waste', area: '2' },
+                { col_date: '2027-01-05', waste_type: 'oekibus', area: 'oekibus-dienstag' }
+            ];
+            pdf.areaGroups(docs, ['2', 'oekibus-dienstag']).should.deepEqual([['2'], ['oekibus-dienstag']]);
+            pdf.areaGroups(docs, ['2']).should.deepEqual([['2']]);
+            pdf.areaGroups(docs, []).should.deepEqual([]);
+        });
+
+        it('should group more areas without a common waste type into one column', function() {
+            var docs = [
+                { col_date: '2027-01-04', waste_type: 'waste', area: 'kehr mo' },
+                { col_date: '2027-01-04', waste_type: 'bulky_goods', area: 'kehr mo' },
+                { col_date: '2027-01-14', waste_type: 'cardboard', area: 'kar 2' },
+                { col_date: '2027-01-15', waste_type: 'paper', area: 'pap 2' },
+                { col_date: '2027-01-06', waste_type: 'organic', area: '' }
+            ];
+            pdf.areaGroups(docs, ['kehr mo', 'kar 2', 'pap 2']).should.deepEqual([['kehr mo', 'kar 2', 'pap 2']]);
+        });
+
+        it('should need more columns for areas with a common waste type', function() {
+            var docs = [
+                { col_date: '2027-01-04', waste_type: 'waste', area: 'kehr mo' },
+                { col_date: '2027-01-05', waste_type: 'waste', area: 'kehr di' },
+                { col_date: '2027-01-08', waste_type: 'waste', area: 'kehr fr' },
+                { col_date: '2027-01-14', waste_type: 'cardboard', area: 'kar 2' }
+            ];
+            pdf.areaGroups(docs, ['kehr mo', 'kar 2', 'kehr di']).should.deepEqual([['kehr mo', 'kar 2'], ['kehr di']]);
+            pdf.areaGroups(docs, ['kehr mo', 'kehr di', 'kehr fr']).length.should.equal(3);
+        });
+
+        it('should render a PDF with three areas in one column', async function() {
+            var docs = [
+                { col_date: '2027-01-04', waste_type: 'waste', area: 'kehr mo' },
+                { col_date: '2027-01-14', waste_type: 'cardboard', area: 'kar 2' },
+                { col_date: '2027-01-15', waste_type: 'paper', area: 'pap 2' }
+            ];
+            var buffer = await pdf.convertToPdf(docs, { region: 'solothurn', area: ['kehr mo', 'kar 2', 'pap 2'], lang: 'de' });
+            buffer.slice(0, 5).toString().should.equal('%PDF-');
+        });
+
         it('should render a PDF with two areas', async function() {
             var docs = [
                 { col_date: '2027-01-05', waste_type: 'waste', area: '2' },

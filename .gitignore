@@ -248,3 +248,4 @@ docs/**/*.quarto_ipynb
 !csv/gerlafingen/gerlafingen_stationen.csv
 !csv/lostorf/lostorf_stationen.csv
 !csv/zuchwil/zuchwil_stationen.csv
+!csv/solothurn/solothurn_stationen.csv
