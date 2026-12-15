@@ -361,13 +361,13 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 2972,Oberhallau,SH,Unterklettgau,456,8216,,offen,,,,,
 2973,Trasadingen,SH,Unterklettgau,619,8217 8219,,offen,,,,,
 2974,Wilchingen,SH,Unterklettgau,1738,8217 8218,,offen,,,,,
-2401,Egerkingen,SO,Gäu,4311,4622,,offen,,,,,
+2401,Egerkingen,SO,Gäu,4311,4622,,recherchiert,https://www.egerkingen.ch/_rtr/publikation_358963,pdf,i-web,,"[Claude 15.12.2026] Neuester Kalender: 2026. Die Gemeinde publiziert den Abfallkalender als PDF (Abfallkalender 2026, 5.8 MB, Download unter /_doc/6569438). Die i-web-Seite /abfalldaten zeigt keine Einzeltermine, die Tabellen waren leer. Einen ICS-Export habe ich nicht gefunden. Das PDF habe ich nicht geöffnet. Ein Kalender 2027 war am 15.12.2026 noch nicht zu sehen, vermutlich erscheint er auf /umweltinfo oder unter Publikationen. Kehricht wird wöchentlich dienstags abgeholt, Grüngut montags (April–November wöchentlich, Dezember–März 2x monatlich). Diese Angaben stammen aus den Seiten der Abfallarten."
 2402,Härkingen,SO,Gäu,1781,4624,,offen,,,,,
 2403,Kestenholz,SO,Gäu,1884,4703,,offen,,,,,
 2404,Neuendorf,SO,Gäu,2396,4622 4623,,offen,,,,,
 2405,Niederbuchsiten,SO,Gäu,1341,4626,,offen,,,,,
 2406,Oberbuchsiten,SO,Gäu,2406,4623 4625 4626 4718,,offen,,,,,
-2407,Oensingen,SO,Gäu,6817,4702 4710,,offen,,,,,
+2407,Oensingen,SO,Gäu,6817,4702 4710,,recherchiert,https://www.oensingen.ch/abfallmerkblatt,pdf+html,i-web (Gemeinde-CMS) / SOgenda,,"[Claude 15.12.2026] Neuester Kalender: 2026. Die Gemeinde publiziert ein jährliches Abfallmerkblatt als PDF mit Kalender (Abfallmerkblatt_2026.pdf, /_docn/183795/). Zusätzlich gibt es i-web-Seiten (/abfallarten, /entsorgung/regelmaessigeranlass/..., /abfalldaten/abfallorte) und Einträge bei sogenda.ch (Grüngut mit Einzelterminen). Kehricht, Grüngut und Papier sind abgedeckt; die Abfuhr macht Eggenschwiler. Ein 2027er Kalender habe ich noch nicht gesehen. Ein ICS habe ich nicht geprüft, SOgenda könnte eines anbieten (unsicher)."
 2408,Wolfwil,SO,Gäu,2443,4628,,offen,,,,,
 2421,Aedermannsdorf,SO,Thal,593,2747 4714 4717 4719,,offen,,,,,
 2422,Balsthal,SO,Thal,6560,4710 4717,,offen,,,,,
@@ -386,7 +386,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 2465,Buchegg,SO,Bucheggberg,2964,4576 4577 4578 4579 4581 4582 4583 4584 4586 4587 4588,,offen,,,,,
 2471,Bättwil,SO,Dorneck,1192,4105 4112,,offen,,,,,
 2472,Büren (SO),SO,Dorneck,1077,4413,,offen,,,,,
-2473,Dornach,SO,Dorneck,6901,4143,,offen,,,,,
+2473,Dornach,SO,Dorneck,6901,4143,,recherchiert,https://www.dornach.ch/abfallsammlung,html,i-web,,"[Claude 15.12.2026] Die offizielle Gemeindeseite (i-web) führt die Sammlungen Hauskehricht/Kleinsperrgut (Gebiet Ost und West) und Grüngut unter /abfallsammlung. Die Termintabellen waren im abgerufenen Text leer, wahrscheinlich werden sie dynamisch geladen. Ein ICS oder PDF habe ich nicht gefunden. Eine Meldung der Gemeinde spricht von einem gedruckten Abfallkalender. Ob die Termine für 2027 schon publiziert sind, ist unsicher. Die Unterseite /abfallsammlung/7095908 war nicht abrufbar. Ob /abfalldaten existiert, ist ungeprüft."
 2474,Gempen,SO,Dorneck,934,4145,,offen,,,,,
 2475,Hochwald,SO,Dorneck,1282,4146,,offen,,,,,
 2476,Hofstetten-Flüh,SO,Dorneck,3402,4112 4114 4115,,offen,,,,,
@@ -397,41 +397,41 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 2481,Witterswil,SO,Dorneck,1500,4108 4112,,offen,,,,,
 2491,Hauenstein-Ifenthal,SO,Gösgen,341,4633,,offen,,,,,
 2492,Kienberg,SO,Gösgen,526,4468,,offen,,,,,
-2493,Lostorf,SO,Gösgen,4129,4634 4654,,offen,,,,,
-2495,Niedergösgen,SO,Gösgen,4255,5013,,offen,,,,,
+2493,Lostorf,SO,Gösgen,4129,4634 4654,,kandidat,https://www.lostorf.ch/abfallkalender,ics+pdf,i-web,,"[Claude 15.12.2026] Neuester Kalender: 2027. Auf der Seite stehen ICS-Dateien und PDFs für 2026 und 2027: «Abfallkalender_Lostorf_2027 digital» (ICS, https://www.lostorf.ch/_doc/7307161) und der PDF-Kalender 2027 (https://www.lostorf.ch/_doc/7312360). Die ICS-Datei selbst habe ich nicht geöffnet, daher sind Inhalt und Zonen unsicher. Laut Suchtreffern fährt die Kehrichtabfuhr donnerstags; Grüngut, Papier, Karton und Häckseldienst stehen im Kalender (nicht geprüft). Die i-web-Seite /abfalldaten zeigt keine Termintabelle (Tabelle leer)."
+2495,Niedergösgen,SO,Gösgen,4255,5013,,recherchiert,https://www.niedergoesgen.ch/_rtr/onlinedienst_147062,pdf,i-web,,"[Claude 15.12.2026] Neuester Kalender: 2026. Die Gemeinde-Website (i-web) verlinkt den «Entsorgungskalender 2026» als PDF (Onlinedienst-Link, den PDF-Inhalt selbst habe ich nicht geöffnet). Kehricht wird jeden Mittwoch abgeholt. Die i-web-Seite /abfalldaten (Regelmässige Abfuhr) war beim Abruf leer, daher habe ich keine maschinenlesbare Termintabelle gesehen. Ein ICS habe ich nicht gefunden. Ein Kalender für 2027 war am 15.12.2026 noch nicht auffindbar. Die Drittseite localcities.ch zeigt Grünabfuhr, Papier und Karton, ist aber keine offizielle Quelle."
 2497,Obergösgen,SO,Gösgen,2490,4652 4653,,offen,,,,,
 2499,Stüsslingen,SO,Gösgen,1259,4655,,offen,,,,,
-2500,Trimbach,SO,Gösgen,6854,4600 4632 4634,,offen,,,,,
+2500,Trimbach,SO,Gösgen,6854,4600 4632 4634,,recherchiert,https://www.trimbach.ch/abfallkalender,pdf,Citymobile (anthrazit-CMS),Abfuhr durch Gloor Transport AG,"[Claude 15.12.2026] Neuester Kalender: 2026. Die Gemeinde publiziert den Kalender als PDF (Abfallkalender_2026.pdf) auf trimbach.ch/abfallkalender. Er enthält Kehricht (Zone rot und blau), Papier, Karton, Grünabfuhr, Häcksel und mobile Sammelstellen. Ein ICS auf der offiziellen Gemeindeseite habe ich nicht gesehen, und für 2027 habe ich noch keinen Kalender gefunden. trimbach-abfall.ch ist ein Bürgerprojekt von Kinetica (nicht offiziell) mit ICS-Export. Ob der Export funktioniert, habe ich nicht geprüft, daher unsicher."
 2501,Winznau,SO,Gösgen,2053,4652,,offen,,,,,
 2502,Wisen (SO),SO,Gösgen,438,4634,,offen,,,,,
-2503,Erlinsbach (SO),SO,Gösgen,3736,5015 5017,,offen,,,,,
+2503,Erlinsbach (SO),SO,Gösgen,3736,5015 5017,,recherchiert,https://www.erlinsbach-so.ch/umwelt-entsorgung/abfallkalender.html/228,pdf,GOViS,,"[Claude 15.12.2026] Neuester Kalender: 2027. Auf der offiziellen Gemeindeseite steht der Abfallkalender 2027 als PDF (…/public/upload/assets/6385/Abfallkalender 2027.pdf) zur Verfügung; ich habe den Link gesehen, das PDF aber nicht geöffnet. Der Kalender ist wahrscheinlich gemeinsam mit Erlinsbach AG (Erzbachtal) gestaltet. Ein ICS oder eine Tabelle mit Einzelterminen habe ich nicht gefunden. Die Plattform GOViS ist aus dem Pfad /public/upload/assets/ abgeleitet und nicht sicher."
 2511,Aeschi (SO),SO,Wasseramt,1328,3365 4556,,offen,,,,,
-2513,Biberist,SO,Wasseramt,9545,4500 4528 4562 4574,,offen,,,,,
+2513,Biberist,SO,Wasseramt,9545,4500 4528 4562 4574,,recherchiert,https://www.biberist.ch/de/leben-in-biberist/wirtschaft-werke/werke/abfuhr-und-sammlungen/,pdf,,KEBAG (Kehrichtverwertung),"[Claude 15.12.2026] Neuester Kalender: 2026. Die Gemeinde publiziert jährlich ein PDF «Entsorgungsblatt/Abfallentsorgungskalender» (Seite Abfuhr und Sammlungen, Dienstleistung Abfallentsorgung). Das PDF 2026 ist verlinkt; ich habe es nicht geöffnet. Das PDF 2025 liegt unter .../dokumente/dokumente/Entsorgungsblatt_2025.pdf. Ein Kalender 2027 war am 15.12.2026 nicht auffindbar, die Gemeinde verteilt ihn üblicherweise Anfang Jahr. Grüngut wird wöchentlich am Dienstag abgeholt. Ein ICS habe ich nicht gefunden. localcities.ch zeigt Einzeltermine, ist aber keine offizielle Quelle."
 2514,Bolken,SO,Wasseramt,577,4556,,offen,,,,,
 2516,Deitingen,SO,Wasseramt,2338,4542 4543,,offen,,,,,
-2517,Derendingen,SO,Wasseramt,7133,4552 4553,,offen,,,,,
+2517,Derendingen,SO,Wasseramt,7133,4552 4553,,recherchiert,https://derendingen.ch/wp-content/uploads/2025/12/22509362_EWG_Derendingen_Entsorgungsblatt_2026_264x460_4200Ex-2.-GzD.pdf,pdf,WordPress,,"[Claude 15.12.2026] Neuester Kalender: 2026. Die Gemeinde Derendingen (derendingen.ch) publiziert ein Entsorgungsblatt 2026 als PDF mit Kehricht- und Grünabfuhr. Es wurde im Dezember 2025 hochgeladen, daher erscheint das Blatt 2027 vermutlich ebenfalls im Dezember. Ein Blatt für 2027 habe ich nicht gesehen. Ob es ein ICS oder eine API gibt, habe ich nicht geprüft. localcities.ch führt Derendingen mit Einzelterminen, ist aber keine offizielle Quelle."
 2518,Etziken,SO,Wasseramt,1069,4554,,offen,,,,,
-2519,Gerlafingen,SO,Wasseramt,5859,4563,,offen,,,,,
+2519,Gerlafingen,SO,Wasseramt,5859,4563,,recherchiert,https://www.gerlafingen.ch/_docn/7377058/Entsorgungskalender_2027.pdf,pdf+app,i-web,,"[Claude 15.12.2026] Neuester Kalender: 2027. Der Entsorgungskalender 2027 der Gemeinde Gerlafingen liegt als PDF vor. Ich habe ihn über die Suche gefunden, aber nicht geöffnet. Die Seite https://www.gerlafingen.ch/entsorgenfs verlinkt den Download. Auf der Seite steht auch, dass sich Termine über die Crossiety-Gruppe «Entsorgungskalender Gerlafingen» exportieren lassen (App, nicht geprüft). Ein ICS oder eine HTML-Tabelle habe ich nicht gefunden. Laut Startseite ist die Kehrichtabfuhr freitags und die Grünabfuhr alle 14 Tage dienstags."
 2523,Horriwil,SO,Wasseramt,943,4557,,offen,,,,,
 2524,Hüniken,SO,Wasseramt,161,4554,,offen,,,,,
 2525,Kriegstetten,SO,Wasseramt,3181,4563 4566,,offen,,,,,
 2526,Lohn-Ammannsegg,SO,Wasseramt,2947,4573,,offen,,,,,
-2527,Luterbach,SO,Wasseramt,3724,4542 4552,,offen,,,,,
+2527,Luterbach,SO,Wasseramt,3724,4542 4552,,offen,,keins,,,"[Claude 15.12.2026] Keine offizielle Quelle gefunden. Die Suche lieferte nur einen Feiertagskalender (feiertagskalender.ch) und nichts von der Gemeinde. Ein Abruf von luterbach.ch war nicht möglich, und das Suchlimit wurde erreicht. Ob und in welcher Form Luterbach einen Abfallkalender publiziert (z.B. auf luterbach.ch oder über eine App), ist unbekannt und müsste noch geprüft werden."
 2528,Obergerlafingen,SO,Wasseramt,1266,4563 4564,,offen,,,,,
 2530,Recherswil,SO,Wasseramt,2202,4565,,offen,,,,,
 2532,Subingen,SO,Wasseramt,3299,4553,,offen,,,,,
-2534,Zuchwil,SO,Wasseramt,9616,4500 4528,,offen,,,,,
+2534,Zuchwil,SO,Wasseramt,9616,4500 4528,,kandidat,https://www.zuchwil.ch/de/abfallwirtschaft/abfallkalender/,html+ics,Weblication CMS,,"[Claude 15.12.2026] Neuester Kalender: 2027. Auf der offiziellen Gemeindeseite steht eine HTML-Liste mit Einzelterminen. Sie enthält Grünabfuhr, Papier, Karton und Sonderabfall, jeweils für das gesamte Gemeindegebiet. Die Liste enthält auch Termine für 2027. Jeder Termin hat einen Link zu ical.php?i=<ID> (Einzeltermin-ICS). Ich habe nicht geprüft, ob es ein ICS für den ganzen Kalender gibt. Ob Kehricht aufgeführt ist, habe ich nicht gesehen. Er wird vermutlich über Gebührensäcke bzw. Unterflurbehälter entsorgt."
 2535,Drei Höfe,SO,Wasseramt,732,4558,,offen,,,,,
 2541,Balm bei Günsberg,SO,Lebern,230,4524 4525,,offen,,,,,
-2542,Bellach,SO,Lebern,5556,4500 4512,,offen,,,,,
-2543,Bettlach,SO,Lebern,4987,2544,,offen,,,,,
+2542,Bellach,SO,Lebern,5556,4500 4512,,recherchiert,https://www.bellach.ch/services/abfallentsorgung.html/94,html,GOViS,,"[Claude 15.12.2026] Neuester Kalender: 2026. Die offizielle Seite bellach.ch/services/abfallentsorgung zeigt einen GOViS-Veranstaltungskalender mit Einzelterminen (gesehen: Papier-, Karton- und Steinabfuhr, Termine bis 18.12.2026). Kehricht und Grüngut habe ich dort nicht gesehen. Einen ICS-Export oder PDF-Kalender habe ich nicht gefunden. Ob 2027 schon publiziert ist, ist unklar. Der Kalender lässt sich per Monatsnavigation (ec_month/ec_year) abfragen, daher möglicherweise per Scraping nutzbar. Kehricht und Grüngut sind eventuell separat geregelt, das ist unsicher."
+2543,Bettlach,SO,Lebern,4987,2544,,kandidat,https://bettlach.ch/site.html?sid=88&OID=14,html+pdf,"Eigenes Gemeinde-CMS (bettlach.ch, site.html)",,"[Claude 15.12.2026] Neuester Kalender: 2027. Die offizielle Gemeindeseite führt Einzeltermine als Veranstaltungseinträge, z.B. Kehrichtabfuhr, Grünabfuhr Nord und Süd und Werkhof offen. Die Einträge reichen bereits bis Januar 2027 (selbst gesehen). Zusätzlich gibt es ein PDF «Entsorgungsplan 2027» unter http://www.bettlach.ch/documents/2804.PDF, das ich nicht geöffnet habe. Einen ICS-Export habe ich nicht gefunden. Ob die Termine für das ganze Jahr 2027 online sind und ob Papier, Karton und Sonderabfuhren enthalten sind, ist unsicher."
 2544,Feldbrunnen-St. Niklaus,SO,Lebern,1071,4532,,offen,,,,,
 2545,Flumenthal,SO,Lebern,1052,4534 4543,,offen,,,,,
-2546,Grenchen,SO,Lebern,18602,2540,,offen,,,,,
+2546,Grenchen,SO,Lebern,18602,2540,,offen,,,,,"[Claude 15.12.2026] Nicht geprüft: Die Websuche lieferte nur Treffer zu anderen Gemeinden (St. Gallen), und das Abrufen von grenchen.ch wurde vom Tool abgelehnt. Danach war das Suchlimit erreicht. Ich habe also keine Seite der Stadt Grenchen gesehen. Für die Weiterarbeit bleibt die offizielle Stadtseite (vermutlich grenchen.ch, unverifiziert) mit dem Bereich Entsorgung/Abfall zu prüfen, ob dort ein ICS, eine App oder ein PDF liegt."
 2547,Günsberg,SO,Lebern,1205,4524 4715,,offen,,,,,
 2548,Hubersdorf,SO,Lebern,719,4535,,offen,,,,,
 2549,Kammersrohr,SO,Lebern,32,4535,,offen,,,,,
-2550,Langendorf,SO,Lebern,3883,4513 4522,,offen,,,,,
+2550,Langendorf,SO,Lebern,3883,4513 4522,,recherchiert,https://langendorf-so.ch/assets/252882_EWG_Langendorf_Entsorgungskalender_p1-2_GzD_highres_2025-12-08.pdf,pdf,,,"[Claude 15.12.2026] Neuester Kalender: 2026. Auf der Seite der Abteilung Werkhof (langendorf-so.ch/verwaltung/werkhof) hängt der Recycling- und Entsorgungsplan 2026 als PDF. Ein ICS oder eine Tabelle mit Einzelterminen habe ich nicht gesehen. Einen Plan für 2027 habe ich nicht gefunden. Er wird vermutlich im Dezember oder Januar aufgeschaltet. Ich habe den Inhalt des PDF nicht geprüft, also sind Abfallarten und Zonen unsicher."
 2551,Lommiswil,SO,Lebern,1618,4512 4514,,offen,,,,,
 2553,Oberdorf (SO),SO,Lebern,1818,4515 4522,,offen,,,,,
 2554,Riedholz,SO,Lebern,2310,4523 4533,,offen,,,,,
@@ -451,11 +451,11 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,openerz_region,status,quelle_url,for
 2583,Schönenwerd,SO,Olten,5337,5012,schoenenwerd,integriert,https://www.schoenenwerd.ch/_rtr/freieSeite_g96_entsorgungskalender,pdf,i-web,,"Stand 2026-12-09: ICS nur 2026 (Google-Export), 2027 nur PDF (/_doc/7384933). Zu prüfen: Regel-Config aus Tageslisten des PDF 2027 (/_doc/7384933) abgeleitet und gegen alle PDF-Tage abgeglichen. Kehricht Do (Auffahrt/Fronleichnam -> Fr), Grüngut Mo (Jan-Mitte März und Dez. 14-täglich, Feiertage -> Di; 27.12. mit Weihnachtsbaum), Papier/Karton als Einzeldaten (Papier und Karton nur eine Abfallart paper, kein cardboard). Sammelstellen: Adressen nur teils bekannt (Sälischulhaus, Ökonomieplatz, Werkhof Aarestrasse, Kleidercontainer ohne Strasse); entsorgBar Däniken (andere Gemeinde) nicht aufgenommen; Altola-Hol-/Bringtag nur im Frühling (3.4.2027). Jahresupdate 2028: PDF-Daten neu einlesen (ICS gibt es nur für 2026), Kalender erscheint ca. Dezember."
 2584,Starrkirch-Wil,SO,Olten,1980,4600 4656 4657,starrkirch-wil,integriert,https://www.starrkirch-wil.ch/abfalldaten,html,i-web,,"Stand 2026-12-09: Tabelle bis 12.2027 (77 Anlässe), Kehricht vermutlich regelmaessigeranlass/193. Keine Kreise. Zu prüfen: Kehricht+Sperrgut = Regel jeden Freitag (regelmaessigeranlass/189), Ersatz Fr 25.12.2026->Mi 23.12., Fr 1.1.2027->Mi 30.12., Karfreitag->Do 25.3.2027 (aus Tabelle abgeleitet; 24.12./31.12.2027 ohne Angabe angenommen regulär). Kunststoff-Sammlung (monatlich, 13 Termine) nicht übernommen (keine Abfallart). Altmetall nur 1 Termin (29.4.2027) in der Tabelle, Seite nennt 2x/Jahr: im Frühjahr/Herbst 2027 prüfen. Grün 2027 nur bis 20.12. in Tabelle; Papier+Karton als eine Sammlung (beide Arten). Bring- und Holtag Werkhof Olten (5.6.2027) ignoriert. Stationen: Rütli (Glas, Metall, Textil), Coop Wilerfeld (Glas, Metall, Adresse 4600 Olten), Werkhof (Öl). Tabelle enthält nur Termine ab heute (Cache ab 9.12.2026). Fürs Update 2028 Tabelle neu laden."
 2585,Walterswil (SO),SO,Olten,772,5746,,offen,,,,,"Stand 2026-12-09: Domain unklar (walterswil.ch nicht erreichbar, walterswil-be.ch ist BE)."
-2586,Wangen bei Olten,SO,Olten,5532,4612 4632,,offen,,,,,"Stand 2026-12-09: Domain vermutlich wangenbo.ch (freigegeben), noch nicht recherchiert."
-2601,Solothurn,SO,Solothurn,16847,4500,,offen,,,,,
+2586,Wangen bei Olten,SO,Olten,5532,4612 4632,,recherchiert,https://www.wangenbo.ch/images/Abfallkalender_2026.pdf,pdf,Joomla,,"[Claude 15.12.2026] Neuester Kalender: 2026. Die offizielle Gemeinde-Website ist wangenbo.ch (Joomla). Dort ist unter /unser-dorf/abfallentsorgung der PDF-Kalender 2026 verlinkt. Ein Kalender 2027 war am 15.12.2026 noch nicht zu sehen. Auf der Startseite steht nur der jeweils nächste Termin (z.B. Papier und Karton 11.01.2027), und zwar als Text, nicht als vollständige Tabelle. Ein ICS habe ich nicht gefunden. Die Abfallarten und Zonen im PDF habe ich nicht geprüft. || Stand 2026-12-09: Domain vermutlich wangenbo.ch (freigegeben), noch nicht recherchiert."
+2601,Solothurn,SO,Solothurn,16847,4500,,recherchiert,https://www.stadt-solothurn.ch/entsorgungskalender,pdf+html,i-web,,"[Claude 15.12.2026] Neuester Kalender: 2027. Die Stadt publiziert ein Entsorgungsblatt als PDF (Link auf /abfalldaten, dort im Abruf noch das Blatt 2026). Laut Startseite ist das Entsorgungsblatt 2027 online, die PDF-URL habe ich nicht gesehen. Die Seite /entsorgungskalender ist eine JavaScript-Microsite, die ich nicht auslesen konnte. Ob sie ICS oder Einzeltermine bietet, ist unsicher. Die Seite /abfalldaten/regelmaessigeranlass/891 nennt die Abfuhrtouren (Kehricht Mo/Di/Fr, Karton im Einkaufsbereich donnerstags). Ein ICS gibt es laut solothurn-news.ch, einer inoffiziellen Seite, die ich nicht geprüft habe."
 2611,Bärschwil,SO,Thierstein,796,4252 4253,,offen,,,,,
 2612,Beinwil (SO),SO,Thierstein,262,2827 4229 4719,,offen,,,,,
-2613,Breitenbach,SO,Thierstein,4366,4226 4232,,offen,,,,,
+2613,Breitenbach,SO,Thierstein,4366,4226 4232,,recherchiert,https://www.breitenbach.ch/abfallkalender,pdf,i-web,,"[Claude 15.12.2026] Neuester Kalender: 2027. Auf der offiziellen Gemeindeseite (breitenbach.ch, i-web) liegt der Abfallkalender 2027 als PDF (https://www.breitenbach.ch/_doc/468137). Die Seite /abfalldaten (i-web) ist vorhanden, die Termintabelle war beim Abruf aber leer, daher keine Einzeltermine als HTML gesehen. Das PDF habe ich nicht geöffnet. Laut Suchtreffer gibt es Zonen 1 und 2 beim Kehricht, Papier wird mit der Kehrichttour abgeholt. Das stammt von einem älteren Kalender 2024 und ist nicht verifiziert."
 2614,Büsserach,SO,Thierstein,2450,4227,,offen,,,,,
 2615,Erschwil,SO,Thierstein,967,4228 4233,,offen,,,,,
 2616,Fehren,SO,Thierstein,600,4232,,offen,,,,,
