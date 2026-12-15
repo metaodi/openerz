@@ -399,6 +399,21 @@ def area_label(area, zip_areas=False):
     return "".join(p[:1].upper() + p[1:] for p in re.split(r"(\s|-)", area))
 
 
+def holiday_texts(changes, today, start, end):
+    """
+    Texts for the holidays of a collection from today on (see parse_config.holiday_changes):
+    the replacements, e.g. «Ostermontag (29. März) → Donnerstag, 1. April», and one sentence for the holidays
+    without replacement, e.g. «Keine Abfuhr an Ostermontag (29. März) und Auffahrt (6. Mai)».
+    The year is only written if the dates are of more than one year. Replacements outside of the period of
+    the config (start, end: dates) are not in the calendar and left out.
+    """
+    changes = [c for c in changes if max(c[0], c[2] or c[0]) >= today and start <= (c[2] or c[0]) <= end]
+    year = len({d.year for h, _, r, _ in changes for d in (h, r) if d}) > 1
+    replaced = [f"{name} ({fmt_date(h, year)}) → {fmt_weekday_date(r, year)}" for h, name, r, _ in changes if r]
+    dropped = [f"{name} ({fmt_date(h, year)})" for h, name, r, _ in changes if not r]
+    return replaced, ([f"Keine Abfuhr an {join(dropped)}"] if dropped else [])
+
+
 def group_content(group):
     """A group without its areas: groups with the same content are combined."""
     return {k: v for k, v in group.items() if k not in ("areas", "area_keys")}
@@ -407,7 +422,8 @@ def group_content(group):
 def summarize(config_path, today=None):
     """
     Summary of the rules of a region config for the website:
-    {'region', 'start', 'end', 'cache', 'types': [{'type', 'name', 'groups': [...]}]}.
+    {'region', 'start', 'end', 'cache', 'types': [{'type', 'types', 'name', 'groups': [...]}]}
+    (waste types with the same rules are combined: `types` lists them, `type` is the first).
     A group are the collections of a waste type with the same text: {'areas': [labels], 'area_keys': [areas of
     the config, empty for all areas], 'items': [texts],
     'holiday_rule': text or None, 'holidays': [texts], 'excluded': [texts], 'station', 'description'}.
@@ -434,19 +450,13 @@ def summarize(config_path, today=None):
             dates = parse_config.collection_dates(config, collection, start, end)
             items = [text for text, _, _ in schedule_items(collection, start, end, year, today)]
             holiday_days = {h for h, _, _, _ in dates["holidays"]}
-            holidays = []
-            for holiday, name, replacement, _ in dates["holidays"]:
-                if max(holiday, replacement or holiday) < today:
-                    continue
-                target = f"am {fmt_weekday_date(replacement, year)}" if replacement else "keine Abfuhr"
-                holidays.append(f"{name} ({fmt_weekday_date(holiday, year)}): {target}")
+            holidays, excluded = holiday_texts(dates["holidays"], today, start.date(), end.date())
             dropped = sorted(d for d in dates["scheduled"] - dates["dates"] - holiday_days if d >= today)
-            excluded = []
             if dropped:
                 listed = dates_text(dropped, year)
                 excluded.append(f"Keine Abfuhr am {listed}" if listed
                                 else f"An {len(dropped)} Terminen fällt die Abfuhr aus (siehe Kalender)")
-            if not items and not holidays:
+            if not items and not holidays and not excluded:
                 continue
             spec = collection.get("holiday_replacement")
             group = {
@@ -470,7 +480,14 @@ def summarize(config_path, today=None):
             if len(groups) == 1 and sorted(groups[0]["areas"]) in ([], all_areas):
                 groups[0]["areas"] = []
                 groups[0]["area_keys"] = []
-            types.append({"type": waste_type, "name": TYPES.get(waste_type, waste_type), "groups": groups})
+            # waste types with the same rules share one entry, e.g. «Kehricht und Sperrgut»
+            same = next((t for t in types if t["groups"] == groups), None)
+            if same:
+                same["types"].append(waste_type)
+                same["name"] = join(TYPES.get(t, t) for t in same["types"])
+            else:
+                types.append({"type": waste_type, "types": [waste_type], "name": TYPES.get(waste_type, waste_type),
+                              "groups": groups})
 
     return {
         "region": config["region"],

@@ -63,16 +63,22 @@ def type_names(config):
     return names
 
 
+# a card with this many groups (areas with different rules) spans the full width, the groups side by side
+WIDE_GROUPS = 3
+
+
 def rules_html(result):
-    cards = []
+    """Cards of the rules: the wide ones (many areas) first, the others in columns (masonry)."""
+    wide, cards = [], []
     for t in result["types"]:
         groups = []
         for g in t["groups"]:
             parts = []
             if g["areas"]:
                 parts.append(f'<p class="rule-group__areas">{esc(", ".join(g["areas"]))}</p>')
-            parts.append('<ul class="rule-list">' +
-                         "".join(f"<li>{esc(upper_first(item))}</li>" for item in g["items"]) + "</ul>")
+            if g["items"]:
+                parts.append('<ul class="rule-list">' +
+                             "".join(f"<li>{esc(upper_first(item))}</li>" for item in g["items"]) + "</ul>")
             for key in ("station", "description"):
                 if g[key]:
                     label = "Ort: " if key == "station" else ""
@@ -86,12 +92,16 @@ def rules_html(result):
                 parts.append(f'<p class="rule-meta">{esc(text)}.</p>')
             areas = "|".join(g["area_keys"])
             groups.append(f'<div class="rule-group" data-areas="{esc(areas)}">' + "".join(parts) + "</div>")
-        cards.append(
-            f'<article class="oe-card rule-card t-{esc(t["type"])}">'
-            f'<h3><span class="tag__dot" aria-hidden="true"></span>{esc(t["name"])}</h3>'
-            + "".join(groups) + "</article>"
+        # one dot per waste type (waste types with the same rules share a card)
+        dots = "".join(f'<span class="tag__dot t-{esc(wt)}" aria-hidden="true"></span>' for wt in t["types"])
+        is_wide = len(groups) >= WIDE_GROUPS
+        (wide if is_wide else cards).append(
+            f'<article class="oe-card rule-card{" rule-card--wide" if is_wide else ""}">'
+            f'<h3><span class="rule-card__dots">{dots}</span>{esc(t["name"])}</h3>'
+            f'<div class="rule-groups">{"".join(groups)}</div></article>'
         )
-    return "\n".join(cards)
+    return ("".join(f"\n{c}" for c in wide) +
+            ('\n<div class="rule-cards">' + "".join(f"\n{c}" for c in cards) + "\n</div>" if cards else ""))
 
 
 def page(region, config, result, source):
@@ -117,9 +127,7 @@ def page(region, config, result, source):
         Massgebend sind die Termine im Kalender oben und die Angaben der Gemeinde.</p>
       {note}
     </div>
-    <div class="rule-cards">
 {rules_html(result)}
-    </div>
   </div>
 </section>
 '''

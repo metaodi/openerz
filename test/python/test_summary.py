@@ -96,6 +96,16 @@ CONFIG = textwrap.dedent("""\
         - area: b
           schedule:
             - every first Saturday of the month
+      organic:
+        - schedule:
+            - weekly every Monday
+      bulky_goods:
+        - area: a
+          schedule:
+            - every first Saturday of the month
+        - area: b
+          schedule:
+            - every first Saturday of the month
       chipping_service:
         - schedule:
             - 2027-03-12
@@ -126,13 +136,24 @@ class SummarizeTest(unittest.TestCase):
         self.assertEqual([(g["areas"], g["items"]) for g in waste],
                          [(["Gebiet A"], ["jeden Freitag"]), (["Gebiet B"], ["jeden Donnerstag"])])
         self.assertEqual(waste[0]["holiday_rule"], "findet sie am Werktag davor statt")
-        self.assertIn("Karfreitag (Freitag, 26. März): am Donnerstag, 25. März", waste[0]["holidays"])
-        self.assertIn("Auffahrt (Donnerstag, 6. Mai): am Freitag, 7. Mai", waste[1]["holidays"])
+        self.assertIn("Karfreitag (26. März) → Donnerstag, 25. März", waste[0]["holidays"])
+        self.assertIn("Auffahrt (6. Mai) → Freitag, 7. Mai", waste[1]["holidays"])
         self.assertEqual(waste[0]["excluded"], ["Keine Abfuhr am 1. Oktober"])
 
     def test_same_rule_for_all_areas(self):
-        paper = self.types()["paper"]["groups"]
-        self.assertEqual([(g["areas"], g["items"]) for g in paper], [([], ["am ersten Samstag im Monat"])])
+        paper = self.types()["paper"]
+        self.assertEqual([(g["areas"], g["items"]) for g in paper["groups"]], [([], ["am ersten Samstag im Monat"])])
+
+    def test_same_rules_share_one_entry(self):
+        types = self.types()
+        self.assertNotIn("bulky_goods", types)
+        self.assertEqual(types["paper"]["types"], ["paper", "bulky_goods"])
+        self.assertEqual(types["paper"]["name"], "Altpapier und Sperrgut")
+
+    def test_holidays_without_replacement(self):
+        organic = self.types()["organic"]["groups"][0]
+        self.assertEqual(organic["holidays"], [])
+        self.assertEqual(organic["excluded"], ["Keine Abfuhr an Ostermontag (29. März) und Pfingstmontag (17. Mai)"])
 
     def test_single_dates(self):
         chipping = self.types()["chipping_service"]["groups"][0]
@@ -157,7 +178,7 @@ class AllConfigsTest(unittest.TestCase):
                 result = summary.summarize(path, today=date.fromisoformat(str(config["start_date"])))
                 for t in result["types"]:
                     for g in t["groups"]:
-                        self.assertTrue(g["items"] or g["holidays"], (t["type"], g))
+                        self.assertTrue(g["items"] or g["holidays"] or g["excluded"], (t["type"], g))
                         self.assertTrue(all(item and "None" not in item for item in g["items"]), (t["type"], g))
 
 

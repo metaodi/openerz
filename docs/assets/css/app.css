@@ -761,8 +761,15 @@ body.quarto-dark .empty-state__logo { filter: invert(1); }
 .next-types__date strong { color: var(--text); font-weight: 600; }
 
 /* summary of the rules */
-.rule-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 1rem; align-items: start; }
+/* masonry: the cards differ a lot in height, columns stack them without gaps (order: down, then across) */
+.rule-cards { columns: 20rem; column-gap: 1rem; }
+.rule-card { break-inside: avoid; margin-bottom: 1rem; }
+/* many areas: full width, the areas side by side */
+.rule-card--wide { margin-bottom: 1rem; }
+.rule-card--wide .rule-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 1rem 1.5rem; }
+.rule-card--wide .rule-group + .rule-group { border-top: 0; margin-top: 0; padding-top: 0; }
 .rule-card h3 { display: flex; align-items: center; gap: .5rem; margin-bottom: .75rem; }
+.rule-card__dots { display: inline-flex; gap: .2rem; }
 .rule-card h3 .tag__dot { width: .75rem; height: .75rem; }
 .rule-group + .rule-group { border-top: 1px dashed var(--border); margin-top: .75rem; padding-top: .75rem; }
 .rule-group__areas { font-weight: 600; font-size: .9rem; margin: 0 0 .25rem; }
