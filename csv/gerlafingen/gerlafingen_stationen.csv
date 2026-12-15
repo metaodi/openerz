@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"gerlafingen",4563,"Werkhof",True,True,True,True,"März bis Oktober Mi 16.30-17.30 Uhr, ganzjährig Sa 10.30-11.30 Uhr (Glas, Alu- und Konservendosen, Altmetall, Öle, Textilien und Schuhe, Batterien, Bauschutt, Haushaltskunststoff)"
+"gerlafingen",4563,"Coop Parkplatz",False,True,True,True,"Glas, Alu- und Konservendosen, Textilien und Schuhe"
+"gerlafingen",4563,"Bahnhof BLS",False,True,False,True,"Glas, Textilien und Schuhe"
+"gerlafingen",4563,"Sportfeldstrasse",False,False,False,True,"Altkleider-Container"
