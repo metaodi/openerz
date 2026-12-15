@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(319);
-            response.result.result.length.should.equal(319);
+            response.result._metadata.total_count.should.equal(325);
+            response.result.result.length.should.equal(325);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -231,6 +231,7 @@ describe('make sure the server is running (test.api)', function() {
                 'berlingen',
                 'bern',
                 'bettingen',
+                'bettlach',
                 'bettwiesen',
                 'bever',
                 'birmensdorf',
@@ -241,6 +242,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bottighofen',
                 'braunau',
                 'bregaglia',
+                'breitenbach',
                 'buch-am-irchel',
                 'buch-sh',
                 'buchrain',
@@ -295,6 +297,7 @@ describe('make sure the server is running (test.api)', function() {
                 'gais',
                 'gaiserwald',
                 'galgenen',
+                'gerlafingen',
                 'gisikon',
                 'giswil',
                 'glarus',
@@ -353,6 +356,7 @@ describe('make sure the server is running (test.api)', function() {
                 'lantsch-lenz',
                 'lengwil',
                 'lommis',
+                'lostorf',
                 'lufingen',
                 'lungern',
                 'lutzenberg',
@@ -442,6 +446,7 @@ describe('make sure the server is running (test.api)', function() {
                 'silvaplana',
                 'sirnach',
                 'sisikon',
+                'solothurn',
                 'sommeri',
                 'speicher',
                 'spiringen',
@@ -519,6 +524,7 @@ describe('make sure the server is running (test.api)', function() {
                 'zihlschlacht-sitterdorf',
                 'zillis-reischen',
                 'zollikon',
+                'zuchwil',
                 'zug',
                 'zuoz',
                 'zurich'

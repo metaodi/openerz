@@ -1,0 +1,21 @@
+region: lostorf
+name: Lostorf
+canton: SO
+bfs: 2493
+places: [Mahren]
+zip: 4654
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/lostorf.csv
+
+# Quelle: https://www.lostorf.ch/abfallkalender, ICS "Abfallkalender_Lostorf_2027 digital" (lostorf.py).
+# Kehricht donnerstags (an Auffahrt und Fronleichnam am Freitag), Grüngut montags (Dezember bis März alle zwei Wochen),
+# Papier und Karton am selben Tag, Häckseldienst (Häckselgut wird nicht abgeführt).
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~

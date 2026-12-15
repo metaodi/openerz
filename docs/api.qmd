@@ -114,7 +114,14 @@ Das PDF kann auch zwei Gebiete enthalten, die Symbole erscheinen dann in zwei Sp
 https://openerz.metaodi.ch/api/calendar.pdf?region=duebendorf&area=2&area=oekibus-dienstag&start=2027-01-01&end=2027-12-31&lang=de
 ```
 
-Mehr als zwei Gebiete haben im PDF keinen Platz (Fehler 400).
+Mehr als zwei Gebiete gehen nur, wenn sie keine Abfallart gemeinsam haben: Solche Gebiete teilen sich eine Spalte.
+Das ist z.B. in Solothurn der Fall, wo Kehricht, Karton und Papier je eigene Touren haben:
+
+```bash
+https://openerz.metaodi.ch/api/calendar.pdf?region=solothurn&area=kehr%20mo&area=kar%202&area=pap%202&start=2027-01-01&end=2027-12-31&lang=de
+```
+
+Bräuchte das PDF mehr als zwei Spalten, gibt es einen Fehler 400.
 
 ### Termine als JSON
 

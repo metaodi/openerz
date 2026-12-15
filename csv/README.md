@@ -42,6 +42,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `berlingen`
     - `bern`
     - `bettingen`
+    - `bettlach`
     - `bettwiesen`
     - `bever`
     - `birmensdorf`
@@ -52,6 +53,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bottighofen`
     - `braunau`
     - `bregaglia`
+    - `breitenbach`
     - `buch-am-irchel`
     - `buch-sh`
     - `buchrain`
@@ -106,6 +108,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gais`
     - `gaiserwald`
     - `galgenen`
+    - `gerlafingen`
     - `gisikon`
     - `giswil`
     - `glarus`
@@ -164,6 +167,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lantsch-lenz`
     - `lengwil`
     - `lommis`
+    - `lostorf`
     - `lufingen`
     - `lungern`
     - `lutzenberg`
@@ -253,6 +257,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `silvaplana`
     - `sirnach`
     - `sisikon`
+    - `solothurn`
     - `sommeri`
     - `speicher`
     - `spiringen`
@@ -330,6 +335,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `zihlschlacht-sitterdorf`
     - `zillis-reischen`
     - `zollikon`
+    - `zuchwil`
     - `zug`
     - `zuoz`
     - `zurich`
@@ -379,11 +385,13 @@ The collection stations must be available as CSV with the following structure:
     - `berg-sg`
     - `bern`
     - `bettingen`
+    - `bettlach`
     - `bettwiesen`
     - `bever`
     - `birmensdorf`
     - `bonstetten`
     - `braunau`
+    - `breitenbach`
     - `buch-am-irchel`
     - `buchrain`
     - `buehler`
@@ -423,6 +431,7 @@ The collection stations must be available as CSV with the following structure:
     - `gais`
     - `gaiserwald`
     - `galgenen`
+    - `gerlafingen`
     - `gisikon`
     - `giswil`
     - `glarus`
@@ -462,6 +471,7 @@ The collection stations must be available as CSV with the following structure:
     - `la-punt-chamues-ch`
     - `landquart`
     - `langnau`
+    - `lostorf`
     - `lufingen`
     - `lungern`
     - `lutzenberg`
@@ -529,6 +539,7 @@ The collection stations must be available as CSV with the following structure:
     - `silvaplana`
     - `sirnach`
     - `sisikon`
+    - `solothurn`
     - `speicher`
     - `spiringen`
     - `st-moritz`
@@ -584,6 +595,7 @@ The collection stations must be available as CSV with the following structure:
     - `wuppenau`
     - `zell`
     - `zollikon`
+    - `zuchwil`
     - `zug`
     - `zurich`
 2. `zip`, zip code where the station is located
@@ -822,6 +834,28 @@ Olten, Hägendorf and Starrkirch-Wil (canton of Solothurn, district of Olten) li
 ### Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
 
 These municipalities of the district of Olten (canton of Solothurn) are maintained as rules (or fixed dates) in the config file, based on the waste calendar of the municipality: Gunzgen (ICS file on `/abfalldaten`), Schönenwerd, Däniken and Kappel (PDF calendar 2027), Dulliken (table on `/abfalldaten` and the rhythm on `/abfall`), Fulenbach (only waste, every Tuesday) and Rickenbach (single dates on the municipality website). The file links change with every upload, check the page for the current link.
+
+### Lostorf and Zuchwil
+
+Lostorf (canton of Solothurn, district of Gösgen) publishes an ICS file per year on its [waste calendar page](https://www.lostorf.ch/abfallkalender) (i-web, "Abfallkalender_Lostorf_<year> digital").
+The script [`lostorf.py`](https://github.com/metaodi/openerz/blob/main/csv/lostorf/lostorf.py) reads the links of these files from the page. Paper and cardboard are collected on the same day.
+
+Zuchwil (canton of Solothurn, district of Wasseramt) lists the collections of organic waste, paper, cardboard, the chipping service and special waste on its [waste calendar page](https://www.zuchwil.ch/de/abfallwirtschaft/abfallkalender/) (Weblication CMS, only collections from today on, older entries are kept from the cache, [`zuchwil.py`](https://github.com/metaodi/openerz/blob/main/csv/zuchwil/zuchwil.py)).
+Waste and bulky goods are rules in [`zuchwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zuchwil.yml) with the areas `Birchi` (Tuesday and Friday) and `Übriges Gemeindegebiet` (Monday and Thursday), based on the [waste page](https://www.zuchwil.ch/de/abfallwirtschaft/) and the Entsorgungsblatt (PDF). On holidays there is no collection and no replacement date.
+
+### Solothurn
+
+The city of Solothurn publishes the [Entsorgungsblatt](https://www.stadt-solothurn.ch/_doc/7424689) as scanned PDF; the dates are transferred manually into [`solothurn.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/solothurn.yml).
+Waste and bulky goods, cardboard and paper have their own areas (like the Ökibus tours in Dübendorf): `Kehr MO`, `Kehr DI`, `Kehr FR` (waste), `Kar 1` to `Kar 4` and `Kar E` (cardboard), `Pap 1` to `Pap 4` (paper).
+The areas are only published as maps (no list of streets), one area per waste type has to be chosen. Since these areas have no common waste type, they share one column in the PDF calendar.
+Organic waste (every Wednesday), the chipping service and the metal collection are valid for the whole city.
+
+### Bettlach, Gerlafingen and Breitenbach
+
+These municipalities of the canton of Solothurn are maintained as rules (or fixed dates) in the config file, based on the waste calendar 2027 (PDF) of the municipality:
+Bettlach ([Entsorgungsplan](https://bettlach.ch/site.html?sid=88&OID=14), organic waste with the areas `Nord` and `Süd`),
+Gerlafingen ([Entsorgungskalender](https://www.gerlafingen.ch/entsorgenfs)) and
+Breitenbach ([Abfallkalender](https://www.breitenbach.ch/abfallkalender), without the metal collection whose dates don't match the weekdays in the calendar 2027).
 
 ### Sursee
 
@@ -1118,7 +1152,7 @@ The data is transferred manually into rules in one config file per municipality:
 The stations are taken from the page «gezielt abliefern» of the Abfall-Agenda (`<region>_stationen.csv`).
 Aadorf, Eschlikon, Fischingen and Münchwilen use the same layout, but had not published the Abfall-Agenda 2027 yet (December 2026).
 
-### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glarus, Glarus Nord, Glarus Süd, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach and Rickenbach (SO)
+### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glarus, Glarus Nord, Glarus Süd, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach, Rickenbach (SO), Lostorf, Zuchwil, Bettlach, Gerlafingen, Breitenbach and Solothurn
 
 The stations of these regions are maintained manually in `<region>_stationen.csv`, based on the collection points listed on the municipality websites
 (i-web: `/abfallorte` with one detail page per collection point) and in the waste calendars / leaflets.

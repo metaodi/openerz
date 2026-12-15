@@ -1,0 +1,40 @@
+region: breitenbach
+name: Breitenbach
+canton: SO
+bfs: 2613
+zip: 4226
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027, https://www.breitenbach.ch/_doc/468137 (verlinkt auf https://www.breitenbach.ch/abfallkalender).
+# Kehricht jeden Mittwoch (2027 fällt kein Feiertag auf einen Mittwoch).
+# Grüngut wird nicht abgeholt (Grüngutsammelstelle Werkhof).
+# Nicht übernommen:
+# - Metallsammlung im Werkhof: "Mittwoch, 16. März" und "Dienstag, 20. September" passen nicht zum Wochentag (2027-03-16 ist
+#   ein Dienstag, 2027-09-20 ein Montag), unklar welches Datum gilt.
+# - Häckseldienst-Touren (15.-19.2., 15.-19.3., 14.-18.6., 6.-10.9., 25.-29.10.) nur auf Anmeldung, ohne festen Tag.
+# - Sonderabfallsammlung: Datum folgt.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-12
+      description: "Weihnachtsbäume"
+
+  paper:
+    - schedule:
+        - 2027-01-11
+        - 2027-05-10
+        - 2027-09-13
+
+  cardboard:
+    - schedule:
+        - 2027-01-12
+        - 2027-05-11
+        - 2027-09-14

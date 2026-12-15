@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"lostorf",4654,"Entsorgungsgebäude Werkhof",True,True,True,True,"Stüsslingerstrasse 22, Mi 17.00-19.00 Uhr (November bis März bis 18.00 Uhr), Sa 08.30-12.00 Uhr (Altglas, Altöl, Aluminium und Stahlblech, Grobmetall, Alttextilien, PET, Papier, Karton)"
+"lostorf",4654,"Parkplatz Güterstrasse",False,True,False,False,"Güterstrasse 3 (Glascontainer)"
+"lostorf",4654,"Mahren",False,True,False,False,"Mahrenstrasse 121b, beim Pumpwerk-Häuschen (Glascontainer)"
+"lostorf",4654,"Migros-Verkaufsstelle",False,False,False,True,"Hauptstrasse 20 (Alttextilien, PET, Batterien, Kaffeekapseln aus Aluminium)"

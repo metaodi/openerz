@@ -1,0 +1,72 @@
+region: bettlach
+name: Bettlach
+canton: SO
+bfs: 2543
+area_label: "Grünabfuhr: Nord (nördlich Jurastrasse–Erlimoosstrasse) oder Süd"
+zip: 2544
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungsplan 2027 (erstellt 16.11.2026), https://bettlach.ch/documents/2804.PDF,
+# verlinkt auf https://bettlach.ch/site.html?sid=88&OID=14 (dort auch die Termine als Veranstaltungen).
+# Kehricht jeden Dienstag und Freitag, an Feiertagen (Neujahr, Karfreitag) ohne Ersatz.
+# Grün Nord: Gebiet nördlich Jurastrasse - Erlimoosstrasse (exkl. Studenweg, Bangertli, Hofergässli Süd,
+# Jurastrasse, Erlimoosstrasse), Grün Süd: übriges Gemeindegebiet.
+# Grünabfuhr Januar/Februar und Dezember alle zwei Wochen, März bis November wöchentlich, an Feiertagen ohne Ersatz.
+# Der Werkhof (Jurastrasse 10) ist an einzelnen Samstagen 14-16 Uhr offen, das ist keine Abfuhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      exclude:
+        - holidays
+
+  organic:
+    - area: Nord
+      schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - weekly every Wednesday from 2027-03-03 until 2027-12-08
+        - 2027-12-22
+    - area: Süd
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - weekly every Monday from 2027-03-01 until 2027-11-29
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - holidays
+
+  cardboard:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-05-13
+        - 2027-06-03
+        - 2027-07-01
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-04
+        - 2027-12-02
+
+  paper:
+    - schedule:
+        - 2027-02-11
+        - 2027-05-20
+        - 2027-08-26
+        - 2027-11-18
+
+  special:
+    - schedule:
+        - 2027-10-23 # Sonderabfälle, 10.00-12.00 Uhr
+      description: "Werkhof, Jurastrasse 10, 10.00-12.00 Uhr"
