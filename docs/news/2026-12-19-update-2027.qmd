@@ -1,9 +1,8 @@
 ---
 title: "Daten für 2027 aktualisiert, Korrekturen für 2026"
 description: "Aktualisierung für die bestehenden Gemeinden, diverse Gemeinden neu hinzugefügt. Für mehrere Gemeinden wurden die Termine 2026 korrigiert."
-date: 2026-12-19
+date: 2026-12-16
 categories: [Neue Daten, Neue Gemeinde, Webseite, API]
-draft: true
 ---
 
 ## Neue Gemeinden
