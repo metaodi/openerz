@@ -90,6 +90,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New regions for the 70 municipalities of the Verband KVA Thurgau (cantons of Thurgau and Schaffhausen, e.g. `frauenfeld`, `kreuzlingen`, `weinfelden`, `arbon`, `amriswil`, `romanshorn`, `stein-am-rhein`) based on rules from the Entsorgungspläne 2027 (PDF), with areas where the waste or organic collection differs within the municipality
 
 ### Changed
+- `staefa`: data for 2027 from the PDF calendar as rules in the config (no ICS for 2027 yet), now with chipping service, leaves (October to December) and Christmas trees (January); the ICS is only used until 31.12.2026
 - Scheduled runs of the workflow `refresh_data.yml` only refresh the script-based regions; the job "Check sources" (rule-based regions, Claude) runs only when the workflow is started manually with scope `rules` or `both`
 - Pages of the municipalities: the rules are shown as masonry (columns) instead of a fixed grid, a card with three or more areas spans the full width with the areas side by side. Waste types with the same rules share one card (e.g. «Kehricht und Sperrgut»), holidays are shorter («Keine Abfuhr an Ostermontag (29. März) und …», «Ostermontag (29. März) → Donnerstag, 1. April») and replacements outside the period of the config are left out
 - `parse_config.collection_dates()` returns the dates of a collection together with the holidays that were excluded and their replacements (`holiday_changes()`); `generate_events()` uses it and generates the same dates as before

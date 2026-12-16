@@ -4,15 +4,87 @@ canton: ZH
 bfs: 158
 zip: 8712
 start_date: 2026-01-01
-end_date: 2026-12-31
+end_date: 2027-12-31
 status: done
 cache:
   calendar: cache/staefa.csv
 
+# Stäfa publiziert pro Jahr ein ICS ("<Jahr> Staefa Abfalltermine komplett.ics") auf der Seite "Abfallkalender"
+# (https://www.staefa.ch/verwaltung/gemeindeverwaltung/dienstleistungen-a-z.html/339/egov_service/754).
+# staefa.py liest das ICS, aber nur Termine bis 31.12.2026 (ICS_UNTIL im Skript).
+#
+# Für 2027 gibt es (Stand Dezember 2026) nur den Abfallkalender als PDF
+# (https://www.staefa.ch/public/upload/assets/4917/Abfallkalender%202027%20.pdf?fp=3). Die Termine 2027 sind hier als
+# Regeln ab 1.1.2027 erfasst, damit sie sich nicht mit den Terminen aus dem ICS überschneiden. Erscheint ein ICS für
+# 2027, entweder die Regeln behalten oder sie entfernen und ICS_UNTIL im Skript verschieben.
 collections:
-  waste: ~
-  bulky_goods: ~
-  organic: ~
-  cardboard: ~
-  paper: ~
-  special: ~
+  waste:
+    - schedule: &kehricht
+        - every Tuesday from 2027-01-01 until 2027-12-31
+
+  bulky_goods:
+    - schedule: *kehricht
+
+  organic:
+    - schedule:
+        - every Monday from 2027-01-01 until 2027-01-31
+      description: inkl. Christbäume (kostenlos, über 2 m Länge bitte kürzen)
+    - schedule:
+        - every Monday from 2027-02-01 until 2027-09-30
+      exclude:
+        - holidays
+      holiday_replacement: next wednesday # Ostermontag -> 31.3., Pfingstmontag -> 19.5.
+    - schedule:
+        - every Monday from 2027-10-01 until 2027-12-31
+      description: Grüngut und kostenlose Laubabfuhr
+
+  cardboard:
+    - schedule:
+        - 2027-01-08
+        - 2027-02-05
+        - 2027-03-05
+        - 2027-04-02
+        - 2027-05-14
+        - 2027-06-04
+        - 2027-07-02
+        - 2027-08-06
+        - 2027-09-03
+        - 2027-10-01
+        - 2027-11-05
+        - 2027-12-03
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-02-06
+        - 2027-03-13
+        - 2027-04-17
+        - 2027-05-29
+        - 2027-07-03
+        - 2027-08-28
+        - 2027-10-02
+        - 2027-11-06
+        - 2027-12-11
+
+  special:
+    - schedule:
+        - 2027-02-18
+        - 2027-07-02
+        - 2027-12-10
+      description: "8 bis 11.30 Uhr, Werkhof Töbeli, Ürikon"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-03-16
+        - 2027-03-17
+        - 2027-03-18
+        - 2027-05-24
+        - 2027-05-25
+        - 2027-05-26
+        - 2027-05-27
+        - 2027-11-01
+        - 2027-11-02
+        - 2027-11-03
+        - 2027-11-04
+      description: Anmeldung bis spätestens zwei Wochen vor der Aktion bei Egli Gartenbau AG

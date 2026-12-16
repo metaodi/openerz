@@ -4,6 +4,7 @@ import sys
 import os
 import re
 import logging
+from datetime import datetime
 from urllib.parse import urljoin
 from icalendar import Calendar
 import recurring_ical_events
@@ -34,6 +35,10 @@ logging.captureWarnings(True)
 # Stäfa publiziert pro Jahr ein ICS ("<Jahr> Staefa Abfalltermine komplett.ics") auf der Seite
 # "Abfallkalender". Die Links werden von der Seite gelesen, da sich die URL jedes Jahr ändert.
 calendar_page_url = 'https://www.staefa.ch/verwaltung/gemeindeverwaltung/dienstleistungen-a-z.html/339/egov_service/754'
+
+# Termine ab diesem Datum stehen als Regeln in config/regions/staefa.yml (Abfallkalender 2027 nur als PDF).
+# Termine aus dem ICS werden nur bis dahin übernommen, sonst entstehen Duplikate.
+ICS_UNTIL = datetime(2027, 1, 1)
 
 waste_type_map = {
     'Kehricht/Sperrgut': ['waste', 'bulky_goods'],
@@ -95,6 +100,9 @@ try:
     page = dl.download(calendar_page_url)
 
     start_date, end_date = parse_config.date_range(config)
+    if end_date > ICS_UNTIL:
+        log.info(f"Use ICS only until {ICS_UNTIL:%Y-%m-%d}, later dates come from the rules in the config")
+        end_date = ICS_UNTIL
     unique_rows = {}
     for url in ics_urls(page):
         log.info(f"Download URL: {url}")

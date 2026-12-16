@@ -761,7 +761,8 @@ The information is taken from the [municipality website](https://www.seon.ch/ver
 ### Stäfa
 
 Stäfa publishes an [ICS file per year on the municipality website](https://www.staefa.ch/verwaltung/gemeindeverwaltung/dienstleistungen-a-z.html/339/egov_service/754).
-The script [`staefa.py`](https://github.com/metaodi/openerz/blob/main/csv/staefa/staefa.py) reads the links to the ICS files from this page.
+The script [`staefa.py`](https://github.com/metaodi/openerz/blob/main/csv/staefa/staefa.py) reads the links to the ICS files from this page (dates until 31.12.2026).
+The calendar 2027 is only available as [PDF](https://www.staefa.ch/public/upload/assets/4917/Abfallkalender%202027%20.pdf?fp=3), its dates are rules in the config file [`staefa.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/staefa.yml).
 
 ### Wollerau
 
