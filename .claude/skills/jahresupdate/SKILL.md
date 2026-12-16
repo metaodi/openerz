@@ -117,7 +117,7 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
    - Config: `status: done` (und `cache:`-Block ergänzen, falls die Region noch keinen hatte).
    - Config und Cache-Datei zusammen committen (`git diff --stat cache/` zeigt, was sich ändert).
      Nach dem Merge auf `main` werden die Daten automatisch deployt.
-6. `uv run validate_config.py` und `npm run test:duckdb`.
+6. `uv run validate_config.py` und `npm test`.
 
 ### 2b. i-web-Tabellen-Regionen
 

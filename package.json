@@ -5,10 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "pretest": "NODE_ENV='test' ./start_test_database.sh",
     "test": "NODE_ENV='test' mocha -R spec -t 10000 --exit",
-    "posttest": "docker stop openerz-pg-test",
-    "test:duckdb": "NODE_ENV='test' DB_BACKEND=duckdb mocha -R spec -t 10000 --exit",
     "export:parquet": "node export_parquet.js",
     "lint": "eslint './**/*.js'"
   },
@@ -42,7 +39,6 @@
     "localize": "^0.4.7",
     "moment": "^2.31.0",
     "pdfkit": "^0.21.0",
-    "pg": "^8.23.1",
     "underscore": "^1.13.8"
   },
   "devDependencies": {

@@ -8,7 +8,6 @@ primary_region = 'fra'
 
 [build]
 [env]
-  DB_BACKEND = 'duckdb'
   NODE_ENV = 'production'
   PORT = '8080'
 

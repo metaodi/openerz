@@ -119,6 +119,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - ICS export no longer fails for entries with a waste type that is missing in `config/waste_types.yml`
 - Website: the navigation links (e.g. "Gemeinden") now scroll to the right section on mobile. With a selected municipality the links reloaded the page and the calendar loading afterwards pushed the section down, so one landed in the middle of the calendar. The mobile menu is now closed after a click and the selection stays in the URL.
 
+### Removed
+- PostgreSQL backend: the API only uses DuckDB with the Parquet files (as on fly.io), the env variable `DB_BACKEND` is gone. `npm test` runs against the Parquet fixtures in `test/fixtures` (no Docker needed); the script `test:duckdb` is replaced by `npm test`
+- Heroku fallback and database scripts: `update_database.py`, `import_csvs.sh`, `load_data_in_database.sh`, `load_region_in_database.sh`, `start_test_database.sh`, `start_local_database.sh`, `dump_test_database.sh`, `dump.sql`, `Procfile`, `export_parquet.js --from-dump` and the dependencies `pg`, `psycopg2-binary` and `python-dotenv`
+
 ## [10.0.0] - 2026-12-06
 ### Added
 - Deployment via fly.io

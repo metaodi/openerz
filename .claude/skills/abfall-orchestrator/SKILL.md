@@ -80,7 +80,7 @@ Der Worker kennt `CLAUDE.md` und die Skills selbst; das Briefing nur knapp halte
    `CHANGELOG.md` (Unreleased), `csv/README.md`, `test/test.api.js` (nur bei neuen Regionen, Anzahl + sortierte Liste),
    `uv run research/build_gemeinden.py`, Skill-Tabelle, News-Entwurf (`draft: true`, bestehenden Entwurf ergänzen).
    Hinweis in der Beschreibung: erst die Einzel-PRs in den Sammel-Branch mergen (Reihenfolge egal, Konflikte z.B. in `.gitignore` dort lösen), dann den Sammel-PR nach `main`.
-   Nach den Merges: `git pull`, `npm ci`, `npm run lint`, `uv run validate_config.py`, `DATA_DIR=test/fixtures npm run -s test:duckdb`;
+   Nach den Merges: `git pull`, `npm ci`, `npm run lint`, `uv run validate_config.py`, `npm test`;
    bei `test/test.api.js` **beide** Zahlen anpassen (`total_count` und `length`) und `uv run research/build_gemeinden.py` darf `research/gemeinden.csv` nicht mehr ändern.
    Prüfen, dass jede Gemeinde Zweifel/Hinweise in `notizen` hat.
 3. Tracking aktualisieren (Issue #229 bzw. Update-Issue: Checkbox pro Gemeinde, PR-Links).
