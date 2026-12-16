@@ -1,0 +1,53 @@
+region: oberkirch
+name: Oberkirch
+canton: LU
+bfs: 1095
+area_label: "Dorf und Münigen; Haselwart, Haselmatte, Breiten, Campus Sursee; Berggebiet (Aussentouren)"
+places: [Münigen, Haselwart]
+zip: 6208
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/oberkirch.csv
+
+# Grüngut, Christbäume, Papier und Karton, Häckseldienst sowie Kehricht im Berggebiet (Aussentouren)
+# kommen aus der Tabelle https://www.oberkirch.ch/abfalldaten (oberkirch.py).
+# Der Kehricht im Dorf und in Haselwart fehlt in der Tabelle. Er stammt aus dem Abfallentsorgungskalender 2027
+# (https://www.oberkirch.ch/_rtr/onlinedienst_86113, Download /online-schalter/86113/download):
+# Dorf inkl. Münigen jeden Freitag, Haselwart, Haselmatte, Breiten und Campus Sursee jeden Donnerstag.
+# Verschiebungen gemäss Kalender: Fr 26.03. -> Sa 27.03., Fr 07.05. -> Sa 08.05., Fr 28.05. -> Sa 29.05.,
+# Do 06.05. -> Fr 07.05., Do 27.05. -> Fr 28.05.
+# Neujahr (Fr 01.01.2027) erwähnt der Kalender nicht, der Termin ist ohne Ersatz ausgeschlossen.
+# Kehricht kommt aus Regel und Tabelle (source_types in oberkirch.py): Die Regeln dürfen keine Termine
+# im Berggebiet enthalten, ausser dem Fr 16.04.2027, der im Kalender steht, aber in der Tabelle fehlt.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+
+  waste:
+    - area: Dorf und Münigen
+      schedule:
+        - weekly every Friday
+        - 2027-03-27
+        - 2027-05-08
+        - 2027-05-29
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+        - 2027-05-07 # Freitag nach Auffahrt
+        - 2027-05-28 # Freitag nach Fronleichnam
+    - area: Haselwart, Haselmatte, Breiten, Campus Sursee
+      schedule:
+        - weekly every Thursday
+        - 2027-05-07
+        - 2027-05-28
+      exclude:
+        - 2027-05-06 # Auffahrt
+        - 2027-05-27 # Fronleichnam
+    - area: Berggebiet
+      schedule:
+        - 2027-04-16

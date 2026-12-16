@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `oberkirch` (Oberkirch LU) for 2027: collection table on the municipality website and rules for the weekly waste collection from the Abfallentsorgungskalender 2027 (areas `Dorf und Münigen`, `Haselwart, Haselmatte, Breiten, Campus Sursee` and `Berggebiet`), with collection stations
 - New region `solothurn` (Stadt Solothurn) for 2027: rules and dates from the Entsorgungsblatt 2027 (scanned PDF), with separate areas for waste (`Kehr MO`, `Kehr DI`, `Kehr FR`), cardboard (`Kar 1`–`Kar 4`, `Kar E`) and paper (`Pap 1`–`Pap 4`), and 11 collection stations
 - The PDF calendar supports more than two areas if areas without a common waste type share a column (e.g. one tour each for waste, cardboard and paper in Solothurn); the limit of two applies to the columns. The website offers the PDF download accordingly
 - New regions `bettlach`, `breitenbach`, `gerlafingen`, `lostorf` and `zuchwil` (canton of Solothurn, from the research in #359) for 2027: ICS file of the municipality (Lostorf), list on the municipality website plus rules for waste and bulky goods per area (Zuchwil, areas `Birchi` and `Übriges Gemeindegebiet`) and rules from the PDF calendars (Bettlach with the organic waste areas `Nord` and `Süd`, Gerlafingen, Breitenbach), with collection stations
@@ -90,6 +91,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### Changed
 - `staefa`: data for 2027 from the PDF calendar as rules in the config (no ICS for 2027 yet), now with chipping service, leaves (October to December) and Christmas trees (January); the ICS is only used until 31.12.2026
+- Scheduled runs of the workflow `refresh_data.yml` only refresh the script-based regions; the job "Check sources" (rule-based regions, Claude) runs only when the workflow is started manually with scope `rules` or `both`
 - Pages of the municipalities: the rules are shown as masonry (columns) instead of a fixed grid, a card with three or more areas spans the full width with the areas side by side. Waste types with the same rules share one card (e.g. «Kehricht und Sperrgut»), holidays are shorter («Keine Abfuhr an Ostermontag (29. März) und …», «Ostermontag (29. März) → Donnerstag, 1. April») and replacements outside the period of the config are left out
 - `parse_config.collection_dates()` returns the dates of a collection together with the holidays that were excluded and their replacements (`holiday_changes()`); `generate_events()` uses it and generates the same dates as before
 - PDF calendar: the holidays follow the canton of the region for all regions (before, only Basel, St. Gallen and Seon had their own canton, all other regions used the holidays of the Canton of Zurich). If the holidays of a region differ from its canton (e.g. Seon in Bezirk Lenzburg without Fronleichnam), the list `holidays` of the region config replaces the one of the canton
@@ -117,6 +119,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - The API is now deployed to fly.io when the API code, dependencies or Docker image change on main (before only data changes triggered a deploy)
 - ICS export no longer fails for entries with a waste type that is missing in `config/waste_types.yml`
 - Website: the navigation links (e.g. "Gemeinden") now scroll to the right section on mobile. With a selected municipality the links reloaded the page and the calendar loading afterwards pushed the section down, so one landed in the middle of the calendar. The mobile menu is now closed after a click and the selection stays in the URL.
+
+### Removed
+- PostgreSQL backend: the API only uses DuckDB with the Parquet files (as on fly.io), the env variable `DB_BACKEND` is gone. `npm test` runs against the Parquet fixtures in `test/fixtures` (no Docker needed); the script `test:duckdb` is replaced by `npm test`
+- Heroku fallback and database scripts: `update_database.py`, `import_csvs.sh`, `load_data_in_database.sh`, `load_region_in_database.sh`, `start_test_database.sh`, `start_local_database.sh`, `dump_test_database.sh`, `dump.sql`, `Procfile`, `export_parquet.js --from-dump` and the dependencies `pg`, `psycopg2-binary` and `python-dotenv`
 
 ## [10.0.0] - 2026-12-06
 ### Added

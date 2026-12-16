@@ -9,7 +9,6 @@ dependencies = [
     "icalendar>=6.3.2",
     "pandas>=2.0.3",
     "python-dateutil>=2.9.0.post0",
-    "python-dotenv>=1.0.1",
     "pyyaml>=6.0.3",
     "recurrent>=0.4.1",
     "recurring-ical-events>=3.8.0",
@@ -20,9 +19,6 @@ dependencies = [
 [project.optional-dependencies]
 check = [
     "anthropic>=1.1.0",
-]
-db = [
-  "psycopg2-binary>=2.9.10"
 ]
 submit = [
     "flask>=3.1.3",

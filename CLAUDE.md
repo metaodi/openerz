@@ -32,8 +32,9 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
   `export_parquet.js` liest sie für jede Region aus der Config. `csv/**/*.csv` ist gitignored, deshalb braucht
   **jede Stationen-Datei eine Ausnahme in `.gitignore`** (`!csv/<region>/<region>_stationen.csv`).
 - Änderungen an `cache/` oder `config/regions/` auf `main` lösen das Deployment auf fly.io aus.
-- Der Workflow `refresh_data.yml` lädt alle Skript-Regionen neu und schlägt Cache-Updates als PR vor.
-  Für Regel-Regionen (ohne `cache:`), deren `end_date` in weniger als 120 Tagen liegt, prüft Claude die Quellen
+- Der Workflow `refresh_data.yml` lädt alle Skript-Regionen neu und schlägt Cache-Updates als PR vor (geplante Läufe
+  machen nur das). Nur bei manuellem Start mit `scope` `rules` oder `both`: Für Regel-Regionen (ohne `cache:`), deren
+  `end_date` in weniger als 120 Tagen liegt, prüft Claude die Quellen
   (URLs in den Config-Kommentaren, `quelle_url` in `research/gemeinden.csv`) und eröffnet pro Region mit neuen Daten
   ein Issue (Label `neue-quelldaten`, `check_sources.py`, Workload Identity Federation über die
   Variablen `ANTHROPIC_FEDERATION_RULE_ID`/`ANTHROPIC_ORGANIZATION_ID`, alternativ Secret `ANTHROPIC_API_KEY`).
@@ -49,12 +50,12 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
 ```bash
 npm run lint
 uv run validate_config.py
-DATA_DIR=test/fixtures npm run -s test:duckdb      # npm test braucht Docker/Postgres
+npm test                                            # gegen die Parquet-Fixtures in test/fixtures
 ./generate_csvs.sh && node export_parquet.js --out <dir>   # Ende-zu-Ende, danach mit DATA_DIR=<dir> abfragen
 uv run generate_from_config.py -c config/regions/<r>.yml -o csv/<r>/<r>.csv --status=done
 ```
 
-Ende-zu-Ende-Abfrage ohne Server: `process.env.DB_BACKEND='duckdb'`, `liftOff()` aus `lib/server`,
+Ende-zu-Ende-Abfrage ohne Server: `process.env.DATA_DIR=<dir>`, `liftOff()` aus `lib/server`,
 dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw. `/api/stations.json?region=…`.
 
 ## Neue Gemeinde integrieren (Checkliste)
@@ -84,7 +85,7 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
 4. **News**: Gibt es in `docs/news/` einen Entwurf (`draft: true`), diesen ergänzen statt einen neuen Beitrag anzulegen.
 5. **Prüfen**:
    - Wochentage aller Regeltermine, Feiertage und Ersatzdaten gegen die Quelle abgleichen;
-   - Lint, `validate_config`, `test:duckdb`;
+   - Lint, `validate_config`, `npm test`;
    - Ende-zu-Ende-Abfrage von Kalender und Stationen.
 
 ## Recherche neuer Gemeinden
