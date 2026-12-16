@@ -111,6 +111,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
 
 ### Fixed
+- Website: long area names (e.g. «Haselwart, Haselmatte, Breiten, Campus Sursee») wrap like text inside the tag instead of breaking it into a narrow column outside the card, and connecting words in area names stay in lower case («Dorf und Münigen» instead of «Dorf Und Münigen»)
 - Numeric areas are no longer written as floats (e.g. `1.0` instead of `1`) when a region also has entries without area: `sort_csv.py` now reads the area as text. This affected the areas of `volketswil` and `pfaeffikon` (the API returned `1.0` etc., `area=1` only matched the entries without area)
 - `generate_csvs.sh` deletes all calendar CSVs before running the scripts, so a script that writes several regions (e.g. `zimmerberg.py`, `real.py`) no longer has its output of later regions deleted
 - Refresh workflow: only `csv/<name>/<name>.py` are run as region scripts

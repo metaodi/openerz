@@ -252,6 +252,7 @@ body.quarto-dark .empty-state img { filter: invert(1); }
 .next__item {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 1rem 1.1rem; box-shadow: var(--shadow); display: grid; gap: .5rem; align-content: start;
+  grid-template-columns: minmax(0, 1fr); /* long tags wrap inside the card */
 }
 .next__item--first {
   background: linear-gradient(135deg, var(--primary), color-mix(in srgb, var(--primary) 70%, #16a34a));
@@ -268,14 +269,20 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 
 /* Tags (in lists) */
 .tag__areas { font-weight: 400; opacity: .8; }
-.tag__areas::before { content: "·"; margin: 0 .3rem 0 .1rem; }
+.tag__areas::before { content: "· "; margin-left: .3rem; } /* the space allows a line break after the dot */
+.tag__type { white-space: nowrap; }
+/* inline text (not flex): long area names wrap like text below the waste type instead of
+   forming a narrow column; a single line is a pill, several lines a rounded rectangle */
 .tag {
-  display: inline-flex; align-items: center; gap: .35rem;
+  display: inline-block; max-width: 100%; overflow-wrap: break-word;
   font-size: .85rem; font-weight: 500; line-height: 1.2;
-  padding: .25rem .6rem .25rem .45rem; border-radius: 999px;
+  padding: .25rem .6rem .25rem .45rem; border-radius: .8rem;
   background: color-mix(in srgb, var(--c) 14%, transparent); color: var(--text);
 }
-.tag__dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--c); flex: none; }
+.tag__dot {
+  display: inline-block; vertical-align: .02em; margin-right: .35rem;
+  width: .55rem; height: .55rem; border-radius: 50%; background: var(--c);
+}
 
 /* Toolbar */
 .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; margin-bottom: 1rem; }

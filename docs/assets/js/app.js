@@ -16,6 +16,8 @@
     var DEFAULT_API = 'https://openerz.metaodi.ch';
     var LIST_PAGE = 20;
     var PDF_MAX_AREAS = 2;  // columns of the PDF, see MAX_AREAS and areaGroups in lib/pdf.js
+    // words that stay in lower case in area names (the areas come in lower case from the rule configs)
+    var AREA_LOWER_WORDS = ['und', 'oder', 'am', 'an', 'im', 'in', 'ob', 'bei', 'beim', 'bis', 'von', 'vom', 'zum', 'zur', 'der', 'die', 'das', 'des', 'dem', 'den', 'mit', 'ohne', 'auf', 'ab'];
     var AREA_CHIPS_MAX = 12; // more areas (or streets) are chosen with a search field
     var STORAGE_KEY = 'openerz:selection';
     // root of the website (the pages of the municipalities are two folders deeper than the start page)
@@ -1749,7 +1751,10 @@
         // names with capitals as in the data, e.g. «Haldenstrasse 4-34 gerade» or «Honau»
         var name = state.areaNames[String(area).toLowerCase()];
         if (name && name !== name.toLowerCase()) { return name; }
-        return area.split(/(\s|-)/).map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join('');
+        // e.g. «dorf und münigen» -> «Dorf und Münigen»
+        return area.split(/(\s|-)/).map(function (p, i) {
+            return (i > 0 && AREA_LOWER_WORDS.indexOf(p) >= 0) ? p : p.charAt(0).toUpperCase() + p.slice(1);
+        }).join('');
     }
 
     function uniqueAreas(areas) {
@@ -1766,8 +1771,8 @@
     // areas: only set when the entries of all areas are shown (see areasOf)
     function tagHtml(type, areas) {
         var suffix = areas && areas.length ? '<span class="tag__areas">' + esc(areas.map(areaShort).join(', ')) + '</span>' : '';
-        return '<span class="tag ' + typeClass(type) + '"><span class="tag__dot" aria-hidden="true"></span>' +
-            esc(typeName(type)) + suffix + '</span>';
+        return '<span class="tag ' + typeClass(type) + '"><span class="tag__type">' +
+            '<span class="tag__dot" aria-hidden="true"></span>' + esc(typeName(type)) + '</span>' + suffix + '</span>';
     }
 
     // the areas a collection on this day applies to, if several areas are shown and it does not apply to all of them
