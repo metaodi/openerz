@@ -6,6 +6,8 @@ name: Refresh data
 # Each region script runs in its own job (matrix), the CSVs are passed as artifacts to the update job.
 # Rule-based regions (dates taken by hand from PDFs/websites) are checked by Claude in the job "check_sources"
 # (check_sources.py): it opens an issue (label: neue-quelldaten) when a new calendar is published.
+# Scheduled runs only refresh the script-based regions, the rule-based check runs only when started manually
+# (scope "rules" or "both").
 # Credentials via Workload Identity Federation: repository variables ANTHROPIC_FEDERATION_RULE_ID and
 # ANTHROPIC_ORGANIZATION_ID and ANTHROPIC_WORKSPACE_ID (optional ANTHROPIC_SERVICE_ACCOUNT_ID), rule for the subject
 # repo:metaodi/openerz:ref:refs/heads/main with audience https://api.anthropic.com. Alternatively the secret
@@ -38,7 +40,7 @@ permissions:
 jobs:
   regions:
     name: List regions
-    # scheduled runs have no inputs and check both
+    # scheduled runs have no inputs (scope empty) and only refresh the script-based regions
     if: ${{ inputs.scope != 'rules' }}
     runs-on: ubuntu-latest
     outputs:
@@ -59,7 +61,8 @@ jobs:
 
   check_sources:
     name: Check sources of rule-based regions
-    if: ${{ inputs.scope != 'scripts' }}
+    # only on manual runs: scheduled runs have no inputs and must not run this job
+    if: ${{ github.event_name == 'workflow_dispatch' && (inputs.scope == 'rules' || inputs.scope == 'both') }}
     runs-on: ubuntu-latest
     permissions:
       contents: read

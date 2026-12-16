@@ -32,8 +32,9 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
   `export_parquet.js` liest sie für jede Region aus der Config. `csv/**/*.csv` ist gitignored, deshalb braucht
   **jede Stationen-Datei eine Ausnahme in `.gitignore`** (`!csv/<region>/<region>_stationen.csv`).
 - Änderungen an `cache/` oder `config/regions/` auf `main` lösen das Deployment auf fly.io aus.
-- Der Workflow `refresh_data.yml` lädt alle Skript-Regionen neu und schlägt Cache-Updates als PR vor.
-  Für Regel-Regionen (ohne `cache:`), deren `end_date` in weniger als 120 Tagen liegt, prüft Claude die Quellen
+- Der Workflow `refresh_data.yml` lädt alle Skript-Regionen neu und schlägt Cache-Updates als PR vor (geplante Läufe
+  machen nur das). Nur bei manuellem Start mit `scope` `rules` oder `both`: Für Regel-Regionen (ohne `cache:`), deren
+  `end_date` in weniger als 120 Tagen liegt, prüft Claude die Quellen
   (URLs in den Config-Kommentaren, `quelle_url` in `research/gemeinden.csv`) und eröffnet pro Region mit neuen Daten
   ein Issue (Label `neue-quelldaten`, `check_sources.py`, Workload Identity Federation über die
   Variablen `ANTHROPIC_FEDERATION_RULE_ID`/`ANTHROPIC_ORGANIZATION_ID`, alternativ Secret `ANTHROPIC_API_KEY`).
