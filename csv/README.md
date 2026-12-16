@@ -196,6 +196,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberdorf-nw`
     - `oberembrach`
     - `oberengstringen`
+    - `oberkirch`
     - `oberrieden`
     - `oberwil-bl`
     - `olten`
@@ -493,6 +494,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberdorf-nw`
     - `oberembrach`
     - `oberengstringen`
+    - `oberkirch`
     - `oberrieden`
     - `oberwil-bl`
     - `olten`
@@ -865,6 +867,14 @@ From 2027, the waste collection alternates between "Kehrichtabfuhr" and "Kehrich
 The streets of the Aussentour are not published, the areas have to be checked once the Entsorgungskalender 2027 is published.
 In December 2026 the waste collection is missing in the table, it is generated from a rule in [`sursee.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/sursee.yml) based on the [Entsorgungskalender 2026](https://www.sursee.ch/publikationen/594803) (every Thursday).
 Bulky goods are collected together with the waste, paper and cardboard together.
+
+### Oberkirch
+
+Oberkirch (canton of Lucerne, district of Sursee) lists most collections in a [table on the municipality website](https://www.oberkirch.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`): organic waste, Christmas trees, paper and cardboard, chipping service and the waste collection of the area `Berggebiet` (Aussentouren).
+The table only contains collections from today on, older entries are kept from the cache.
+The weekly waste collection of the areas `Dorf und Münigen` (Friday) and `Haselwart, Haselmatte, Breiten, Campus Sursee` (Thursday) is missing in the table, it is generated from rules in [`oberkirch.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberkirch.yml) based on the [Abfallentsorgungskalender 2027](https://www.oberkirch.ch/_rtr/onlinedienst_86113) (PDF), as well as the Aussentour of 16.04.2027 which is missing in the table.
+Organic waste, Christmas trees, paper and cardboard are not collected in the `Berggebiet`.
+The collections of hazardous waste (in Luzern, Sempach and Sursee) and the Repair Café are ignored.
 
 ### Hochfelden
 

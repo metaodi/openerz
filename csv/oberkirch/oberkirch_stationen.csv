@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"oberkirch",6208,"Werkhofgelände im Zentrum",True,True,True,True,"Luzernstrasse 60a, 6208 Oberkirch"
+"oberkirch",6208,"Quartiersammelanlage Feldhöfli",False,True,True,False,"Feldhöflistrasse, 6208 Oberkirch (8.00-20.00 Uhr)"
+"oberkirch",6210,"Quartiersammelanlage Haselwart",False,True,True,False,"Haselmatte, 6210 Sursee"

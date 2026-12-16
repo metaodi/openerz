@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `oberkirch` (Oberkirch LU) for 2027: collection table on the municipality website and rules for the weekly waste collection from the Abfallentsorgungskalender 2027 (areas `Dorf und Münigen`, `Haselwart, Haselmatte, Breiten, Campus Sursee` and `Berggebiet`), with collection stations
 - New region `solothurn` (Stadt Solothurn) for 2027: rules and dates from the Entsorgungsblatt 2027 (scanned PDF), with separate areas for waste (`Kehr MO`, `Kehr DI`, `Kehr FR`), cardboard (`Kar 1`–`Kar 4`, `Kar E`) and paper (`Pap 1`–`Pap 4`), and 11 collection stations
 - The PDF calendar supports more than two areas if areas without a common waste type share a column (e.g. one tour each for waste, cardboard and paper in Solothurn); the limit of two applies to the columns. The website offers the PDF download accordingly
 - New regions `bettlach`, `breitenbach`, `gerlafingen`, `lostorf` and `zuchwil` (canton of Solothurn, from the research in #359) for 2027: ICS file of the municipality (Lostorf), list on the municipality website plus rules for waste and bulky goods per area (Zuchwil, areas `Birchi` and `Übriges Gemeindegebiet`) and rules from the PDF calendars (Bettlach with the organic waste areas `Nord` and `Süd`, Gerlafingen, Breitenbach), with collection stations
