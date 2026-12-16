@@ -38,6 +38,7 @@ If you want to run openerz yourself, here is how to set it up:
 
 1. Clone this repository: `git clone git@github.com:metaodi/openerz.git`
 1. Run `npm install`
+1. Generate the data: `./generate_csvs.sh && node export_parquet.js` (or use the test data with `DATA_DIR=test/fixtures`)
 1. Run `npm start`
 
 Then open http://localhost:8080/doc (or whatever port you specified in your PORT env variable)
@@ -81,23 +82,15 @@ Deployment (fly.io)
 ===================
 
 OpenERZ runs on [fly.io](https://fly.io) with an in-process [DuckDB](https://duckdb.org/) database.
-The backend is selected with the `DB_BACKEND` env variable (`duckdb`, or `postgres` for the legacy PostgreSQL database).
-
-With `DB_BACKEND=duckdb` the app loads `calendar.parquet` and `station.parquet` from `DATA_DIR` (default: `data/`) into memory on startup.
+The app loads `calendar.parquet` and `station.parquet` from `DATA_DIR` (default: `data/`) into memory on startup.
 
 ```bash
 ./generate_csvs.sh                        # generate the CSVs of all regions
 node export_parquet.js --out data         # write data/calendar.parquet and data/station.parquet
-DB_BACKEND=duckdb npm start
+npm start
 ```
 
-The tests can run against the Parquet fixtures in `test/fixtures` (no Docker/Postgres needed):
-
-```bash
-npm run test:duckdb
-```
-
-The fixtures are generated from `dump.sql`: `node export_parquet.js --from-dump dump.sql --out test/fixtures`.
+The tests (`npm test`) run against the Parquet fixtures in `test/fixtures`, a fixed snapshot of the data (the tests rely on its content).
 
 For fly.io the Parquet files are part of the Docker image (`Dockerfile`, `fly.toml`), so there is no external database or storage.
 The workflow **Deploy to fly.io** (`deploy_fly.yml`) runs lint and tests, generates the CSVs and Parquet files and deploys them together with the app (one machine in region `fra`).
@@ -110,14 +103,12 @@ To compare two deployments route by route (status, content type, redirects and J
 uv run python compare_api.py https://openerz.metaodi.ch https://openerz.fly.dev --report report.md
 ```
 
-The previous PostgreSQL setup on heroku (`deploy.yml`, `update_database.yml`, `load_data_in_database.sh`) is still available as manual fallback until heroku is shut down.
-
 Add a new municipality
 ======================
 
 If you want to add a new municipality to OpenERZ, you need to create a new directory in the [`csv` folder](https://github.com/metaodi/openerz/tree/main/csv) and a config file in the [`config/regions` folder](https://github.com/metaodi/openerz/tree/main/config/regions).
 
-Then you either create a python script or fill out the config file to generate the CSV needed for the import in the database.
+Then you either create a python script or fill out the config file to generate the CSV the data is built from.
 
 The details of the CSVs are described in the [README of the `csv` folder](https://github.com/metaodi/openerz/blob/main/csv/README.md).
 
@@ -143,7 +134,7 @@ If no such data is available, it's probably best to create a config file for a m
 
 This contains information about what kind of waste collection is available, and on what schedule (e.g. "every first Saturday of the month", or "weekly every Friday").
 
-Based on these rules the script [`generate_from_config.py`](https://github.com/metaodi/openerz/blob/main/csv/generate_from_config.py) is able to create a calendar CSV for the database import.
+Based on these rules the script [`generate_from_config.py`](https://github.com/metaodi/openerz/blob/main/csv/generate_from_config.py) is able to create a calendar CSV.
 
 The config file is written in YAML and has this structure, use the `validate_config.py` script to validate the contents of all config files.
 

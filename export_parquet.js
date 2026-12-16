@@ -3,36 +3,25 @@
 
 /*
  * Export the OpenERZ data as Parquet files (calendar.parquet, station.parquet)
- * for the DuckDB backend (DB_BACKEND=duckdb).
+ * that the API loads into DuckDB.
  *
  * Usage:
  *   node export_parquet.js [--out <dir>]                  from csv/<region>/<region>.csv and
  *                                                         csv/<region>/<region>_stationen.csv
  *                                                         (run ./generate_csvs.sh first)
- *   node export_parquet.js --from-dump <dump.sql> [--out <dir>]
- *                                                         from a pg_dump (e.g. for the test fixtures)
- *
- * The output has the same schema and deduplication as the Postgres tables
- * created by update_database.py.
  */
 
 const fs = require('fs');
-const os = require('os');
 const path = require('path');
 const { DuckDBInstance } = require('@duckdb/node-api');
 
 const DIR = __dirname;
 
-const CALENDAR_COLUMNS = ['region', 'zip', 'area', 'station', 'waste_type', 'col_date', 'description'];
-const STATION_COLUMNS = ['region', 'zip', 'name', 'oil', 'metal', 'glass', 'textile', 'description'];
-
 function parseArgs(argv) {
-    const args = { out: path.join(DIR, 'data'), fromDump: null };
+    const args = { out: path.join(DIR, 'data') };
     for (let i = 0; i < argv.length; i++) {
         if ('--out' === argv[i]) {
             args.out = argv[++i];
-        } else if ('--from-dump' === argv[i]) {
-            args.fromDump = argv[++i];
         } else {
             throw new Error(`Unknown argument ${argv[i]}`);
         }
@@ -106,55 +95,7 @@ function csvSource(files) {
     return `read_csv(${sqlList(files)}, header = true, all_varchar = true, union_by_name = true)`;
 }
 
-// decode a field of the COPY text format (\N = NULL, backslash escapes)
-function decodeCopyField(field) {
-    if ('\\N' === field) {
-        return null;
-    }
-    const escapes = { n: '\n', t: '\t', r: '\r', b: '\b', f: '\f', v: '\v', '\\': '\\' };
-    return field.replace(/\\(.)/g, (m, c) => (c in escapes ? escapes[c] : c));
-}
-
-// extract the `COPY public.<table> ... FROM stdin;` blocks of a pg_dump into NDJSON files
-function extractDump(dumpFile, tmpDir) {
-    const lines = fs.readFileSync(dumpFile, 'utf8').split('\n');
-    const result = {};
-    let current = null;
-    let columns = [];
-    let rows = [];
-    lines.forEach((line) => {
-        const match = line.match(/^COPY public\.(\w+) \((.*)\) FROM stdin;$/);
-        if (match) {
-            current = match[1];
-            columns = match[2].split(', ');
-            rows = [];
-        } else if (current && '\\.' === line) {
-            const file = path.join(tmpDir, `${current}.ndjson`);
-            fs.writeFileSync(file, rows.join('\n') + '\n');
-            result[current] = file;
-            current = null;
-        } else if (current) {
-            const values = line.split('\t').map(decodeCopyField);
-            rows.push(JSON.stringify(Object.fromEntries(columns.map((c, i) => [c, values[i]]))));
-        }
-    });
-    return result;
-}
-
-function jsonSource(file, columns) {
-    const cols = columns.map((c) => `${sqlString(c)}: 'VARCHAR'`).join(', ');
-    return `read_json(${sqlString(file)}, format = 'newline_delimited', columns = {${cols}})`;
-}
-
-function sources(args) {
-    if (args.fromDump) {
-        const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'openerz-dump-'));
-        const dump = extractDump(args.fromDump, tmpDir);
-        return {
-            calendarSource: jsonSource(dump.calendar, CALENDAR_COLUMNS),
-            stationSource: jsonSource(dump.station, STATION_COLUMNS)
-        };
-    }
+function sources() {
     const regionList = regions();
     const calendarFiles = existing(regionList.map((r) => path.join(DIR, 'csv', r, `${r}.csv`)));
     const stationFiles = existing(regionList.map((r) => path.join(DIR, 'csv', r, `${r}_stationen.csv`)));
@@ -171,11 +112,11 @@ function sources(args) {
 async function main() {
     const args = parseArgs(process.argv.slice(2));
     fs.mkdirSync(args.out, { recursive: true });
-    const { calendarSource, stationSource } = sources(args);
+    const { calendarSource, stationSource } = sources();
 
     const instance = await DuckDBInstance.create(':memory:');
     const connection = await instance.connect();
-    // dates without time zone are interpreted as midnight UTC (same as on Heroku Postgres)
+    // dates without time zone are interpreted as midnight UTC
     await connection.run('SET TimeZone = \'UTC\'');
 
     const exports = [

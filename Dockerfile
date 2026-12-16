@@ -1,11 +1,10 @@
-# Image for fly.io (DuckDB backend, see README "DuckDB backend / fly.io")
+# Image for fly.io (DuckDB, see README "Deployment (fly.io)")
 # The data is part of the image: run `node export_parquet.js --out data` before building,
 # the build fails if data/calendar.parquet or data/station.parquet is missing.
 # not alpine: the prebuilt DuckDB binaries need glibc
 FROM node:24-slim
 
 ENV NODE_ENV=production \
-    DB_BACKEND=duckdb \
     DATA_DIR=/app/data \
     PORT=8080
 

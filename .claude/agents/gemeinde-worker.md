@@ -18,7 +18,7 @@ Du bearbeitest **genau eine** Gemeinde für OpenERZ. Der Orchestrator gibt dir e
    Ist ein Host durch das Netzwerk blockiert: nicht umgehen, sondern abbrechen und melden (Status `blockiert`, Host nennen).
 4. Ist der Kalender fürs Zieljahr noch nicht publiziert: nichts ändern, Status `nicht-publiziert` melden.
 5. Prüfen (alles muss grün sein, sonst kein PR):
-   - `npm run lint`, `uv run validate_config.py`, `DATA_DIR=test/fixtures npm run -s test:duckdb`
+   - `npm run lint`, `uv run validate_config.py`, `npm test`
    - Wochentage der Regeltermine, Feiertage, Ersatzdaten gegen die Quelle abgleichen (Stichproben inkl. Feiertagswochen)
    - Ende-zu-Ende-Abfrage (Kalender und Stationen), siehe CLAUDE.md
 6. Zweifel, Hinweise und Besonderheiten im Recherche-CSV festhalten (siehe «Recherche-CSV» unten).

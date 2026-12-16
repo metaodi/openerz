@@ -62,9 +62,9 @@ jobs:
       - name: Linting
         run: npm run lint
 
-      # runs against the Parquet fixtures in test/fixtures, no Postgres needed
+      # runs against the Parquet fixtures in test/fixtures
       - name: Run tests (DuckDB)
-        run: npm run test:duckdb
+        run: npm test
 
       - name: Validate config
         run: uv run validate_config.py

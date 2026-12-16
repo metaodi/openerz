@@ -12,7 +12,6 @@ const formatLogEvent = function(event) {
     try {
         // load the data before accepting requests (fails early if data is missing)
         await db.init();
-        console.log(`Using DB backend: ${db.backendName}`);
 
         var server = await liftOff();
         await server.start();
