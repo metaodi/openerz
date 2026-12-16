@@ -40,8 +40,9 @@ jobs:
     - name: Linting
       run: npm run lint
       
+    # tests against the Parquet fixtures in test/fixtures (DuckDB backend as on fly.io, no Docker needed)
     - name: Run tests
-      run: npm test
+      run: npm run test:duckdb
 
     - name: Validate config
       run: uv run validate_config.py
