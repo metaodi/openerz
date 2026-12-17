@@ -1,3 +1,4 @@
 "region","zip","name","oil","metal","glass","textile","description"
-"wangen-bruttisellen",8306,"Parkplatz Gsellhof",True,True,True,False,""
-"wangen-bruttisellen",8306,"Dübendorfstrasse",True,True,True,False,""
+"wangen-bruttisellen",8306,"Parkplatz Gsellhof",True,True,True,False,"Haldenstrasse, 8306 Brüttisellen"
+"wangen-bruttisellen",8306,"Dübendorfstrasse",False,True,True,True,"Dübendorfstrasse 37, 8602 Wangen"
+"wangen-bruttisellen",8306,"Freihof",False,False,False,True,"Zürichstrasse 28, 8306 Brüttisellen"

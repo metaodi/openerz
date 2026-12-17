@@ -4,7 +4,7 @@ canton: ZH
 bfs: 200
 zip: 8306
 start_date: 2026-01-01
-end_date: 2026-12-31
+end_date: 2027-12-31
 status: done
 
 collections:
@@ -15,16 +15,16 @@ collections:
         - 2026-04-29 # Ersatzdatum für 1. Mai
         - 2026-12-23 # Ersatzdatum für Weihnachten
         - 2026-12-30 # Ersatzdatum für Neujahr 2027
-  
+        - 2027-03-24 # Ersatzdatum für Karfreitag
+
   organic:
     - schedule:
         - every 1st and 3rd Monday in Jan
         - every 1st and 3rd Monday in Feb
-        - weekly every Monday from March until December
+        - every Monday from 2026-03-01 until 2026-11-29 # 30.11.2026 gemäss Abfallkalender bereits alle zwei Wochen
+        - every Monday from 2027-03-01 until 2027-11-30
         - every 1st and 3rd Monday in Dec
       holiday_replacement: next day
-      exclude:
-        - 2026-11-30 # gemäss Abfallkalender 2026 bereits alle zwei Wochen
 
   chipping_service:
     - schedule:
@@ -34,6 +34,12 @@ collections:
         - 2026-10-27
         - 2026-10-28
         - 2026-10-29
+        - 2027-02-23
+        - 2027-02-24
+        - 2027-02-25
+        - 2027-10-26
+        - 2027-10-27
+        - 2027-10-28
 
   bulky_goods:
     - schedule:
@@ -42,6 +48,7 @@ collections:
         - 2026-04-29 # Ersatzdatum für 1. Mai
         - 2026-12-23 # Ersatzdatum für Weihnachten
         - 2026-12-30 # Ersatzdatum für Neujahr 2027
+        - 2027-03-24 # Ersatzdatum für Karfreitag
 
   paper:
     - schedule:
@@ -49,6 +56,9 @@ collections:
         - 2026-04-11 # Ersatzdatum für Karsamstag
         - 2026-08-08 # Ersatzdatum für 1. August
         - 2026-10-10 # Ersatzdatum Dorfchilbi Wangen
+        - 2027-01-09 # Ersatzdatum für Berchtoldstag
+        - 2027-05-08 # Ersatzdatum für Tag der Arbeit
+        - 2027-10-09 # Ersatzdatum Chilbi
       exclude:
         - 2026-04-04 # Karsamstag
 
@@ -59,12 +69,16 @@ collections:
   special:
     - schedule:
         - 2026-02-20 # Brüttisellen
+        - 2027-01-27 # Brüttisellen (Mittwoch; Kalender schreibt «Freitag»)
       station: "Sonderabfallmobil, Werke Wangen-Brüttisellen, Zürichstrasse 22, 8306 Brüttisellen"
     - schedule:
         - 2026-09-30 # Wangen
+        - 2027-10-13 # Wangen
       station: "Sonderabfallmobil, Schulhaus Oberwisen, Unterdorfstrasse 50, 8302 Wangen"
 
 exclude:
   - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
   # 2026
   - 2026-10-03 # Dorfchilbi Wangen
+  # 2027
+  - 2027-10-02 # Chilbi
