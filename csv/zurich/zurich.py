@@ -84,17 +84,18 @@ waste_sources = [
 station_url = base_url + "/entsorgungskalender_sammelstellen/download/entsorgungskalender_sammelstellen_{year}.csv"
 
 
-def read_year_csv(url_template, year):
+def read_year_csv(url_template, year, optional=False):
     """
     Read the CSV of a year. Returns None if the CSV of an optional year
-    (not part of the config, only checked in refresh mode) is not available yet.
+    (not part of the config, only checked in refresh mode, or optional=True)
+    is not available yet.
     """
     url = url_template.format(year=year)
     log.info(f"Get CSV from {url}")
     try:
         return list(csv_file.read_csv_from_url(url, encoding='utf-8-sig'))
     except Exception as e:
-        if year in required_years:
+        if year in required_years and not optional:
             raise
         log.warning(f"Data for {year} not available yet ({url}): {e}")
         return None
@@ -128,10 +129,12 @@ def calendar_csv():
 
 # Recyclingstationen
 def station_csv():
-    # use the station list of the most recent year that is available
+    # use the station list of the most recent year that is available.
+    # The stations hardly change, so a missing list of a required year is not an error
+    # (the city often publishes it later than the calendar data).
     rows = None
     for year in sorted(years, reverse=True):
-        rows = read_year_csv(station_url, year)
+        rows = read_year_csv(station_url, year, optional=True)
         if rows is not None:
             break
     if rows is None:
