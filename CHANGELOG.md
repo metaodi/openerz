@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- Input `script_regions` of the workflow `refresh_data.yml`: on manual runs, only the given region scripts (e.g. `zimmerberg real`) are downloaded and compared (`compare_data.py --only-downloaded`), the pull request uses its own branch `data-update-<names>`
 - New region `oberkirch` (Oberkirch LU) for 2027: collection table on the municipality website and rules for the weekly waste collection from the Abfallentsorgungskalender 2027 (areas `Dorf und Münigen`, `Haselwart, Haselmatte, Breiten, Campus Sursee` and `Berggebiet`), with collection stations
 - New region `solothurn` (Stadt Solothurn) for 2027: rules and dates from the Entsorgungsblatt 2027 (scanned PDF), with separate areas for waste (`Kehr MO`, `Kehr DI`, `Kehr FR`), cardboard (`Kar 1`–`Kar 4`, `Kar E`) and paper (`Pap 1`–`Pap 4`), and 11 collection stations
 - The PDF calendar supports more than two areas if areas without a common waste type share a column (e.g. one tour each for waste, cardboard and paper in Solothurn); the limit of two applies to the columns. The website offers the PDF download accordingly

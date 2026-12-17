@@ -4,6 +4,9 @@ name: Refresh data
 # compares it with the cache files in cache/ and proposes an update as pull request (branch: data-update).
 # Merging the pull request deploys the new data (see deploy_fly.yml).
 # Each region script runs in its own job (matrix), the CSVs are passed as artifacts to the update job.
+# On manual runs, the input "script_regions" limits the download to some region scripts (csv/<name>/<name>.py,
+# e.g. "zimmerberg real"). Only the regions written by these scripts are compared, and the pull request
+# uses its own branch (data-update-<names>), so that a pending pull request of a full run is kept.
 # Rule-based regions (dates taken by hand from PDFs/websites) are checked by Claude in the job "check_sources"
 # (check_sources.py): it opens an issue (label: neue-quelldaten) when a new calendar is published.
 # Scheduled runs only refresh the script-based regions, the rule-based check runs only when started manually
@@ -25,6 +28,10 @@ on:
         type: choice
         options: [both, scripts, rules]
         default: scripts
+      script_regions:
+        description: 'Only download these script-based regions (names of csv/<name>/<name>.py, e.g. "zimmerberg real", space separated, empty = all)'
+        required: false
+        default: ''
       sources_ahead:
         description: 'Check sources of rule-based regions whose config ends within this many days'
         required: false
@@ -50,12 +57,26 @@ jobs:
 
       - name: List region scripts
         id: list
+        env:
+          SCRIPT_REGIONS: ${{ inputs.script_regions }}
         run: |
           # only csv/<name>/<name>.py (other scripts, e.g. csv/real/real_stationen.py, are run manually)
-          scripts=$(for script in csv/*/*.py; do
+          all=$(for script in csv/*/*.py; do
             name=$(basename "$script" .py)
             if [ "$script" = "csv/$name/$name.py" ]; then echo "$name"; fi
-          done | jq -R . | jq -sc .)
+          done)
+          if [ -n "$SCRIPT_REGIONS" ]; then
+            selected=""
+            for name in $SCRIPT_REGIONS; do
+              if ! grep -qxF -- "$name" <<< "$all"; then
+                echo "::error::Kein Skript csv/$name/$name.py. Verfügbar: $(echo $all)"
+                exit 1
+              fi
+              selected="$selected$name"$'\n'
+            done
+            all=$(printf '%s' "$selected" | sort -u)
+          fi
+          scripts=$(printf '%s\n' "$all" | jq -R . | jq -sc .)
           echo "$scripts"
           echo "scripts=$scripts" >> "$GITHUB_OUTPUT"
 
@@ -192,17 +213,34 @@ jobs:
           path: .
 
       - name: Compare with cache
-        # regions without a new CSV (failed download job) are reported as failed
-        run: uv run compare_data.py --report report.md --changed changed.txt --apply
+        # regions without a new CSV (failed download job) are reported as failed,
+        # unless only some region scripts were run (input script_regions): then they are left out
+        env:
+          SCRIPT_REGIONS: ${{ inputs.script_regions }}
+        run: |
+          if [ -n "$SCRIPT_REGIONS" ]; then
+            uv run compare_data.py --report report.md --changed changed.txt --only-downloaded --apply
+          else
+            uv run compare_data.py --report report.md --changed changed.txt --apply
+          fi
 
       - name: Create or update pull request
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SCRIPT_REGIONS: ${{ inputs.script_regions }}
         run: |
           if [ -z "$(git status --porcelain -- cache/)" ]; then
             echo "No changes found"
             exit 0
+          fi
+          branch=data-update
+          title="Neue Abfuhrdaten verfügbar"
+          if [ -n "$SCRIPT_REGIONS" ]; then
+            # own branch per selection, so that the pull request of a full run is not overwritten
+            names=$(echo $SCRIPT_REGIONS | tr ' ' '\n' | sort -u)
+            branch="data-update-$(echo "$names" | paste -sd- -)"
+            title="$title ($(echo "$names" | paste -sd, - | sed 's/,/, /g'))"
           fi
           {
             cat report.md
@@ -211,11 +249,10 @@ jobs:
             echo
             echo "**Vorgehen:** Daten prüfen (z.B. \`uv run .claude/skills/jahresupdate/scripts/check_coverage.py --detail\` auf diesem Branch), Configs (\`start_date\`/\`end_date\`) bei Bedarf anpassen und mergen. Der Merge deployt die neuen Daten (Workflow \"Deploy to fly.io\")."
             echo
-            echo ":warning: Der Branch \`data-update\` wird bei jedem Lauf neu von \`main\` erstellt, eigene Commits darauf gehen dabei verloren. Also vor dem nächsten Lauf mergen oder schliessen."
+            echo ":warning: Der Branch \`$branch\` wird bei jedem Lauf neu von \`main\` erstellt, eigene Commits darauf gehen dabei verloren. Also vor dem nächsten Lauf mergen oder schliessen."
             echo
             echo "_Dieser PR wird vom Workflow \"Check for new data\" erstellt und bei jedem Lauf mit neuen Daten aktualisiert._"
           } > pr.md
-          branch=data-update
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
@@ -229,5 +266,5 @@ jobs:
             gh pr edit "$number" --body-file pr.md
             gh pr comment "$number" --body "Mit neuen Daten aktualisiert: $RUN_URL"
           else
-            gh pr create --head "$branch" --title "Neue Abfuhrdaten verfügbar" --label data-update --body-file pr.md
+            gh pr create --head "$branch" --title "$title" --label data-update --body-file pr.md
           fi
