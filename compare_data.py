@@ -13,8 +13,11 @@ and the mapping area -> tour separately (config `cache: areas`). For them
 csv/<region>/<region>_tours.csv is compared with the calendar cache and
 csv/<region>/<region>_areas.csv with the mapping (replaced as a whole).
 
+With --only-downloaded, regions without a downloaded CSV are left out of the report instead of
+being reported as failed (the refresh workflow uses it when only some region scripts were run).
+
 Usage:
-  compare_data.py [--report report.md] [--changed changed.txt] [--failed failed.txt] [--apply]
+  compare_data.py [--report report.md] [--changed changed.txt] [--failed failed.txt] [--only-downloaded] [--apply]
 """
 
 import argparse
@@ -132,6 +135,8 @@ def main():
     parser.add_argument("--report", help="write markdown report to this file")
     parser.add_argument("--changed", help="write paths of changed CSVs to this file")
     parser.add_argument("--failed", help="file with regions whose script failed (one per line)")
+    parser.add_argument("--only-downloaded", action="store_true",
+                        help="skip regions without a downloaded CSV instead of reporting them as failed")
     parser.add_argument("--apply", action="store_true", help="update the cache files of the changed regions")
     parser.add_argument("--trim", action="store_true", help="only limit the cache files to start_date/end_date (and normalize their format)")
     args = parser.parse_args()
@@ -159,6 +164,8 @@ def main():
         old_last = last_date(old_rows)
 
         new_areas_path = ROOT / "csv" / region / f"{region}_areas.csv"
+        if args.only_downloaded and region not in failed and not new_path.exists():
+            continue
         if region in failed or not new_path.exists() or (areas_file and not new_areas_path.exists()):
             rows.append(f"| {region} | {old_last or '–'} | – | – | – | :warning: Skript fehlgeschlagen |")
             continue
@@ -218,7 +225,7 @@ def main():
         "",
         "| Region | Cache bis | Quelle bis | + neu | − entfernt | Ergebnis |",
         "|---|---|---|---|---|---|",
-        *rows,
+        *(rows or ["| – | – | – | – | – | keine Daten heruntergeladen |"]),
     ])
     print(report)
 
