@@ -204,9 +204,18 @@ def station_rows(features):
 
 
 def station_csv():
-    output_rows = station_rows(download_stations())
-    log.info("Start writing zurich_stationen.csv")
     csv_path = os.path.join(__location__, 'zurich_stationen.csv')
+    try:
+        output_rows = station_rows(download_stations())
+    except Exception as e:
+        # the geodata servers of the city are not always reachable (e.g. from GitHub Actions):
+        # keep the cached stations, so that the calendar is still refreshed
+        if not (cache_config or {}).get("station"):
+            raise
+        log.warning(f"Stations could not be loaded, using cache {cache_config['station']}: {e}")
+        cache.copy_file_from_cache(cache_config["station"], csv_path)
+        return
+    log.info("Start writing zurich_stationen.csv")
     csv_file.write_station_to_csv(csv_path, output_rows)
 
 
