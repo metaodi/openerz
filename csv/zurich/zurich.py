@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 import os
-import csv
+import io
 import sys
+import json
 import logging
+import zipfile
 from datetime import timedelta
 from openerzpy import csv_file
+from openerzpy import download as dl
 from openerzpy import cache
 from openerzpy import parse_config
 
@@ -81,7 +84,15 @@ waste_sources = [
         "url": base_url + "/entsorgungskalender_sonderabfall/download/entsorgungskalender_sonderabfall_{year}.csv",
     },
 ]
-station_url = base_url + "/entsorgungskalender_sammelstellen/download/entsorgungskalender_sammelstellen_{year}.csv"
+# Sammelstellen: Geodatensatz https://data.stadt-zuerich.ch/dataset/geo_sammelstelle
+# (Ersatz für die eingestellten CSVs entsorgungskalender_sammelstellen_<Jahr>.csv).
+# Attribute (Ebene POI_SAMMELSTELLE_VIEW, siehe geocat.ch da0108f9-d3b8-48cb-9e22-a85fb7dd17d6):
+# NAME (Standort, z.B. "Idaplatz 4 WST 33 UFC"), ADRESSE (nächste Hausadresse), PLZ, GLAS/METALL/OEL/TEXTILIEN ("X" oder leer).
+station_urls = [
+    "https://www.ogd.stadt-zuerich.ch/wfs/geoportal/Sammelstelle"
+    "?service=WFS&version=1.1.0&request=GetFeature&outputFormat=GeoJSON&typename=poi_sammelstelle_view",
+    "https://www.stadt-zuerich.ch/geodaten/download/Sammelstelle?format=10009",
+]
 
 
 def read_year_csv(url_template, year, optional=False):
@@ -128,36 +139,83 @@ def calendar_csv():
 
 
 # Recyclingstationen
-def station_csv():
-    # use the station list of the most recent year that is available.
-    # The stations hardly change, so a missing list of a required year is not an error
-    # (the city often publishes it later than the calendar data).
-    rows = None
-    for year in sorted(years, reverse=True):
-        rows = read_year_csv(station_url, year, optional=True)
-        if rows is not None:
-            break
-    if rows is None:
-        raise Exception(f"No station CSV found for {years}")
+def load_geojson(content):
+    """
+    Parse the GeoJSON of the stations. The download may be packed as ZIP.
+    """
+    if content[:2] == b'PK':
+        with zipfile.ZipFile(io.BytesIO(content)) as z:
+            names = [n for n in z.namelist() if n.lower().endswith(('.json', '.geojson'))]
+            if not names:
+                raise Exception(f"No JSON file in ZIP: {z.namelist()}")
+            content = z.read(names[0])
+    return json.loads(content.decode('utf-8-sig'))
 
+
+def download_stations():
+    errors = []
+    for url in station_urls:
+        log.info(f"Get stations from {url}")
+        try:
+            data = load_geojson(dl.download_content(url))
+            features = data.get('features') or []
+            if features:
+                return features
+            errors.append(f"{url}: no features")
+        except Exception as e:
+            log.warning(f"Could not load stations from {url}: {e}")
+            errors.append(f"{url}: {e}")
+    raise Exception(f"No station data found: {errors}")
+
+
+def is_set(value):
+    return str(value or '').strip().lower() in ('x', '1', 'true', 'ja')
+
+
+def clean(value):
+    return ' '.join(str(value or '').split())
+
+
+def station_rows(features):
     output_rows = []
-    for row in rows:
-        if not row["Station"] or row["Station"] == '.':
+    for feature in features:
+        # attribute names are upper case in the metadata, the export may use lower case
+        props = {k.upper(): v for k, v in (feature.get('properties') or {}).items()}
+        # NAME is the location as used so far (e.g. "Bertastrasse vis à vis 59 WST 36 UFC"),
+        # ADRESSE only the nearest building address
+        name = clean(props.get('NAME')) or clean(props.get('ADRESSE'))
+        if not name or name == '.':
             continue
         new_row = {
             'region': 'zurich',
-            'zip': int(row['PLZ']),
-            'name': row['Station'],
-            'oil': (row['Oel'] == 'x'),
-            'metal': (row['Metall'] == 'x'),
-            'glass': (row['Glas'] == 'x'),
-            'textile': (row['Textilien'] == 'x'),
+            'zip': int(float(props['PLZ'])),
+            'name': name,
+            'oil': is_set(props.get('OEL')),
+            'glass': is_set(props.get('GLAS')),
+            'metal': is_set(props.get('METALL')),
+            'textile': is_set(props.get('TEXTILIEN')),
             'description': '',
         }
+        if not any(new_row[t] for t in ('oil', 'glass', 'metal', 'textile')):
+            continue
         output_rows.append(new_row)
+    output_rows.sort(key=lambda r: (r['zip'], r['name']))
+    return output_rows
 
-    log.info("Start writing zurich_stationen.csv")
+
+def station_csv():
     csv_path = os.path.join(__location__, 'zurich_stationen.csv')
+    try:
+        output_rows = station_rows(download_stations())
+    except Exception as e:
+        # the geodata servers of the city are not always reachable (e.g. from GitHub Actions):
+        # keep the cached stations, so that the calendar is still refreshed
+        if not (cache_config or {}).get("station"):
+            raise
+        log.warning(f"Stations could not be loaded, using cache {cache_config['station']}: {e}")
+        cache.copy_file_from_cache(cache_config["station"], csv_path)
+        return
+    log.info("Start writing zurich_stationen.csv")
     csv_file.write_station_to_csv(csv_path, output_rows)
 
 
