@@ -87,11 +87,11 @@ waste_sources = [
 # Sammelstellen: Geodatensatz https://data.stadt-zuerich.ch/dataset/geo_sammelstelle
 # (Ersatz für die eingestellten CSVs entsorgungskalender_sammelstellen_<Jahr>.csv).
 # Attribute (Ebene POI_SAMMELSTELLE_VIEW, siehe geocat.ch da0108f9-d3b8-48cb-9e22-a85fb7dd17d6):
-# ADRESSE, NAME (Zusatzangabe zur Lage), PLZ, GLAS/METALL/OEL/TEXTILIEN ("X" oder leer).
+# NAME (Standort, z.B. "Idaplatz 4 WST 33 UFC"), ADRESSE (nächste Hausadresse), PLZ, GLAS/METALL/OEL/TEXTILIEN ("X" oder leer).
 station_urls = [
-    "https://www.stadt-zuerich.ch/geodaten/download/Sammelstelle?format=10009",
     "https://www.ogd.stadt-zuerich.ch/wfs/geoportal/Sammelstelle"
     "?service=WFS&version=1.1.0&request=GetFeature&outputFormat=GeoJSON&typename=poi_sammelstelle_view",
+    "https://www.stadt-zuerich.ch/geodaten/download/Sammelstelle?format=10009",
 ]
 
 
@@ -181,7 +181,9 @@ def station_rows(features):
     for feature in features:
         # attribute names are upper case in the metadata, the export may use lower case
         props = {k.upper(): v for k, v in (feature.get('properties') or {}).items()}
-        name = clean(props.get('ADRESSE'))
+        # NAME is the location as used so far (e.g. "Bertastrasse vis à vis 59 WST 36 UFC"),
+        # ADRESSE only the nearest building address
+        name = clean(props.get('NAME')) or clean(props.get('ADRESSE'))
         if not name or name == '.':
             continue
         new_row = {
@@ -192,12 +194,12 @@ def station_rows(features):
             'glass': is_set(props.get('GLAS')),
             'metal': is_set(props.get('METALL')),
             'textile': is_set(props.get('TEXTILIEN')),
-            'description': clean(props.get('NAME')),
+            'description': '',
         }
         if not any(new_row[t] for t in ('oil', 'glass', 'metal', 'textile')):
             continue
         output_rows.append(new_row)
-    output_rows.sort(key=lambda r: (r['zip'], r['name'], r['description']))
+    output_rows.sort(key=lambda r: (r['zip'], r['name']))
     return output_rows
 
 

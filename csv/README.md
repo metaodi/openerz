@@ -627,8 +627,8 @@ The files from the City of Zurich are appended to the corresponding CSV.
 
 Use `zurich.py` to download the data.
 
-The collection stations come from the geodataset [Sammelstelle](https://data.stadt-zuerich.ch/dataset/geo_sammelstelle) (attributes described on [geocat.ch](https://www.geocat.ch/geonetwork/srv/ger/catalog.search#/metadata/da0108f9-d3b8-48cb-9e22-a85fb7dd17d6)): `ADRESSE` is used as name, `NAME` (additional location info) as description, `GLAS`, `METALL`, `OEL` and `TEXTILIEN` are `X` if the container is available.
-`zurich.py` loads the GeoJSON download and falls back to the WFS layer `poi_sammelstelle_view`.
+The collection stations come from the geodataset [Sammelstelle](https://data.stadt-zuerich.ch/dataset/geo_sammelstelle) (attributes described on [geocat.ch](https://www.geocat.ch/geonetwork/srv/ger/catalog.search#/metadata/da0108f9-d3b8-48cb-9e22-a85fb7dd17d6)): `name` (e.g. `Idaplatz 4 WST 33 UFC`, `adresse` if empty) is used as name, `plz` as zip, `glas`, `metall`, `oel` and `textilien` are `X` if the container is available.
+`zurich.py` loads the WFS layer `poi_sammelstelle_view` as GeoJSON and falls back to the GeoJSON download.
 
 ### Bern
 
