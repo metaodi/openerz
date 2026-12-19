@@ -251,3 +251,4 @@ docs/**/*.quarto_ipynb
 !csv/lostorf/lostorf_stationen.csv
 !csv/zuchwil/zuchwil_stationen.csv
 !csv/solothurn/solothurn_stationen.csv
+!csv/niederhasli/niederhasli_stationen.csv

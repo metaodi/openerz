@@ -1,0 +1,110 @@
+region: niederhasli
+name: Niederhasli
+canton: ZH
+bfs: 90
+area_label: "Kehrichttour Nord (nördlich der Bahnlinie) oder Süd (südlich der Bahnlinie)"
+places: [Oberhasli, Nassenwil, Mettmenhasli]
+zip: 8155
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Niederhasli (Bezirk Dielsdorf)
+# Quelle: Entsorgungskalender 2027, Broschüre https://www.niederhasli.ch/_doc/7412887 und Agenda
+# https://www.niederhasli.ch/_doc/7412890 (verlinkt auf https://www.niederhasli.ch/gebuehren).
+# Kehricht (mit Sperrgut) in zwei Touren: Nord (nördlich der Bahnlinie) am Donnerstag, Süd (südlich der Bahnlinie)
+# am Freitag. Eine Strassenliste gibt es nicht, nur den Gebietsplan (Karte) in der Broschüre.
+# Feiertage ohne Abfuhr: Neujahr (Fr 1.1., ohne Ersatz). Verschoben: Karfreitag (Süd, Fr 26.3. -> Do 25.3.),
+# Auffahrt (Nord, Do 6.5. -> Fr 7.5.), Ostermontag und Pfingstmontag (Grüngut, Mo -> Mi).
+collections:
+  waste:
+    - area: Nord
+      schedule: &nord
+        - every Thursday from 2027-01-01 until 2027-12-31
+      holiday_replacement: &nord_ersatz
+        default: none
+        2027-05-06: 2027-05-07  # Auffahrt
+      exclude:
+        - holidays
+    - area: Süd
+      schedule: &sued
+        - every Friday from 2027-01-01 until 2027-12-31
+      holiday_replacement: &sued_ersatz
+        default: none
+        2027-03-26: 2027-03-25  # Karfreitag
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: Nord
+      schedule: *nord
+      holiday_replacement: *nord_ersatz
+      exclude:
+        - holidays
+    - area: Süd
+      schedule: *sued
+      holiday_replacement: *sued_ersatz
+      exclude:
+        - holidays
+
+  # Grüngut am Montag: Januar bis Anfang März und ab Mitte Dezember alle zwei Wochen, sonst wöchentlich
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - every Monday from 2027-03-08 until 2027-11-29
+        - 2027-12-13
+        - 2027-12-27
+      holiday_replacement:
+        default: none
+        2027-03-29: 2027-03-31  # Ostermontag
+        2027-05-17: 2027-05-19  # Pfingstmontag
+      exclude:
+        - holidays
+
+  # Karton im ganzen Gemeindegebiet, einmal monatlich am Mittwoch (meist dritter Mittwoch)
+  cardboard:
+    - schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-21
+        - 2027-05-19
+        - 2027-06-23
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-22
+        - 2027-10-20
+        - 2027-11-17
+        - 2027-12-22
+
+  # Papier 5x jährlich am Samstag, gebündelt bis 08.00 Uhr bereitstellen
+  paper:
+    - schedule:
+        - 2027-02-06
+        - 2027-04-17
+        - 2027-06-26
+        - 2027-09-11
+        - 2027-11-27
+
+  # Häckseldienst im Frühling und Herbst, kostenlose Abholung nach schriftlicher Anmeldung (Onlineformular)
+  chipping_service:
+    - schedule:
+        - 2027-03-09
+        - 2027-03-10
+        - 2027-11-09
+        - 2027-11-10
+      description: "Häckseldienst, schriftliche Anmeldung über das Onlineformular auf www.niederhasli.ch"
+
+  # Sonderabfallmobil beim Recyclinghof
+  special:
+    - schedule:
+        - 2027-05-26
+        - 2027-11-20
+      station: "Recyclinghof, Industriestrasse 15"
+      description: "Sonderabfallmobil beim Recyclinghof Niederhasli"
+
+exclude: ~
