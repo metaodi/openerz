@@ -114,6 +114,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gais`
     - `gaiserwald`
     - `galgenen`
+    - `geneve`
     - `gerlafingen`
     - `gisikon`
     - `giswil`
@@ -171,6 +172,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `langnau`
     - `langrickenbach`
     - `lantsch-lenz`
+    - `lausanne`
     - `lengwil`
     - `lommis`
     - `lostorf`
@@ -454,6 +456,7 @@ The collection stations must be available as CSV with the following structure:
     - `gais`
     - `gaiserwald`
     - `galgenen`
+    - `geneve`
     - `gerlafingen`
     - `gisikon`
     - `giswil`
@@ -494,6 +497,7 @@ The collection stations must be available as CSV with the following structure:
     - `la-punt-chamues-ch`
     - `landquart`
     - `langnau`
+    - `lausanne`
     - `lostorf`
     - `lufingen`
     - `lungern`
@@ -964,6 +968,19 @@ The city of Fribourg collects on fixed weekdays in the whole city (household was
 According to the [Calendrier des déchets 2026](https://www.ville-fribourg.ch/sites/default/files/2026-01/calendrier_dechet_2026.pdf) (PDF) there is no collection on holidays and the dates are not replaced; the holidays of the region (with the Immaculate Conception on 8 December) are listed in [`fribourg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/fribourg.yml).
 The dates of 2027 follow the same rules (calendar 2027 not yet published in December 2026).
 The collection stations are the [15 points de récolte](https://www.ville-fribourg.ch/dechets/points-recolte) and the Déchetterie des Neigles.
+
+### Genève
+
+The Ville de Genève collects on fixed weekdays per sector. The sectors come from the [GIS of the city](https://sitv.geneve.ch/arcgis/rest/services/vdg/VDG_APPL_DATA/MapServer) (layer 115 household waste and 114 organic waste: rive gauche and rive droite; layer 116 paper and cardboard: sectors A, B, C, D and X), the app «Déchets Genève» uses the same data.
+The rule config [`geneve.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/geneve.yml) combines them into 7 areas (paper sector × rive gauche/droite).
+The shifts on holidays are taken by hand from the PDF [«Reports des levées 2027»](https://www.geneve.ch/document/reports-levees-voirie-2027-ville-geneve) (organic waste and paper are dropped, household waste is moved; in weeks with a holiday on Monday the whole week moves).
+The collection stations are the public écopoints of the city (layer 117, `geneve_stationen.py`, zip codes from swisstopo, no oil).
+
+### Lausanne
+
+The city of Lausanne publishes the [Calendrier des déchets 2027](https://www.lausanne.ch/calendrier-des-dechets) (PDF, with a street index of the zones) and an [online calendar per address](https://www.lausanne.ch/apps/ramassage/calendrier-ramassage.php).
+The rule config [`lausanne.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/lausanne.yml) follows the weekdays of the 7 zones (1, 2, 3A, 3B, 4, 5, 6) and was checked against the yearly grid of every zone in the PDF: waste, paper and cardboard are dropped on holidays, organic waste is moved.
+Glass and the mobile déchèteries are left out. The collection stations are the 63 écopoints of the app (`lausanne_stationen.py`, zip codes from swisstopo); the fixed déchèteries are not included.
 
 ### Municipalities of the district of Dielsdorf
 
