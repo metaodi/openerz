@@ -73,6 +73,7 @@ csv/**/*.ics
 !csv/rueschlikon/rueschlikon_stationen.csv
 !csv/schaffhausen/schaffhausen_stationen.csv
 !csv/schlieren/schlieren_stationen.csv
+!csv/schleinikon/schleinikon_stationen.csv
 !csv/schoefflisdorf/schoefflisdorf_stationen.csv
 !csv/schwarzenberg/schwarzenberg_stationen.csv
 !csv/schwerzenbach/schwerzenbach_stationen.csv
