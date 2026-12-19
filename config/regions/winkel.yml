@@ -1,0 +1,170 @@
+region: winkel
+name: Winkel
+canton: ZH
+bfs: 72
+zip: 8185
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+
+# Winkel (Bezirk Bülach), mit Rüti.
+# Quelle: Abfallkalender 2026 und 2027 (https://www.winkel.ch/abfall)
+# https://www.winkel.ch/_doc/7435942 (2026), https://www.winkel.ch/_doc/7435570 (2027)
+# Karton, Altpapier, Häckseln und Sonderabfälle stehen auch in der i-web-Tabelle https://www.winkel.ch/abfalldaten
+# (nur Termine ab heute), Grüngut und Kehricht unter https://www.winkel.ch/regulaeresammlungen.
+collections:
+  # Hauskehricht jeden Freitag, Sperrgut mit Sperrgutmarken wird mit dem Kehricht mitgenommen
+  waste:
+    - schedule: &kehricht
+        - every Friday from 2026-01-01 until 2027-12-31
+      holiday_replacement: &kehricht_ersatz
+        default: none
+        2026-01-02: none        # Berchtoldstag: Ersatz am 2025-12-30
+        2026-04-03: 2026-04-01  # Karfreitag
+        2026-05-01: 2026-04-29  # Tag der Arbeit
+        2026-12-25: 2026-12-22  # Weihnachten
+        2027-01-01: 2026-12-29  # Neujahr
+        2027-03-26: 2027-03-24  # Karfreitag
+      exclude: &kehricht_exclude
+        - holidays
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+      exclude: *kehricht_exclude
+
+  # Grüngut am Mittwoch: März bis November wöchentlich, Dezember bis Februar alle zwei Wochen
+  organic:
+    - schedule:
+        - 2026-01-07
+        - 2026-01-21
+        - 2026-02-04
+        - 2026-02-18
+        - every Wednesday from 2026-03-01 until 2026-11-30
+        - 2026-12-02
+        - 2026-12-16
+        - 2026-12-30
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - every Wednesday from 2027-03-01 until 2027-11-30
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+
+  # Karton alle zwei Wochen am Montag, statt Pfingst- bzw. Ostermontag am Samstag davor
+  cardboard:
+    - schedule:
+        - 2026-01-05
+        - 2026-01-19
+        - 2026-02-02
+        - 2026-02-16
+        - 2026-03-02
+        - 2026-03-16
+        - 2026-03-30
+        - 2026-04-13
+        - 2026-04-27
+        - 2026-05-11
+        - 2026-05-23 # Samstag statt Pfingstmontag
+        - 2026-06-08
+        - 2026-06-22
+        - 2026-07-06
+        - 2026-07-20
+        - 2026-08-03
+        - 2026-08-17
+        - 2026-08-31
+        - 2026-09-14
+        - 2026-09-28
+        - 2026-10-12
+        - 2026-10-26
+        - 2026-11-09
+        - 2026-11-23
+        - 2026-12-07
+        - 2026-12-21
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-27 # Samstag statt Ostermontag
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+
+  # Altpapier am ersten Dienstag in geraden Monaten
+  paper:
+    - schedule:
+        - 2026-02-03
+        - 2026-04-07
+        - 2026-06-02
+        - 2026-08-04
+        - 2026-10-06
+        - 2026-12-01
+        - 2027-02-02
+        - 2027-04-06
+        - 2027-06-01
+        - 2027-08-03
+        - 2027-10-05
+        - 2027-12-07
+
+  chipping_service:
+    - schedule:
+        - 2026-03-02
+        - 2026-04-20
+        - 2026-10-12
+        - 2026-11-02
+        - 2027-03-01
+        - 2027-04-19
+        - 2027-10-11
+        - 2027-11-01
+
+  # Sonderabfallmobil, Standorte gemäss Legende im Abfallkalender (A-E)
+  special:
+    - schedule:
+        - 2026-01-21
+        - 2026-04-01
+        - 2026-10-21
+        - 2027-01-20
+        - 2027-04-07
+        - 2027-10-20
+      description: "Hauptsammelstelle, Römerweg 9, Kloten, 15:00 bis 18:00 Uhr"
+    - schedule:
+        - 2026-07-11
+        - 2027-07-17
+      description: "Hauptsammelstelle, Römerweg 9, Kloten, 09:00 bis 13:00 Uhr"
+    - schedule:
+        - 2026-02-13
+        - 2026-06-05
+        - 2026-09-18
+        - 2026-12-12
+        - 2027-01-16
+        - 2027-05-27
+        - 2027-09-16
+        - 2027-12-09
+      description: "Einkaufszentrum Sonnenhof, Bahnhofstrasse 22, Bülach, 08:00 bis 11:30 Uhr"
+    - schedule:
+        - 2026-03-11
+        - 2027-03-24
+      description: "Zentrale Entsorgungsstelle, Grabenstrasse 1, Bachenbülach, 14:30 bis 18:00 Uhr"
+    - schedule:
+        - 2026-09-11
+        - 2027-08-27
+      description: "Werkhof Gemeinde Winkel, Seebnerstrasse 21 (hinter Restaurant Breiti), 08:00 bis 11:30 Uhr"

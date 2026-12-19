@@ -326,6 +326,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wigoltingen`
     - `wil-zh`
     - `wilen-tg`
+    - `winkel`
     - `winterthur`
     - `wittenbach`
     - `wolfenschiessen`
@@ -589,6 +590,7 @@ The collection stations must be available as CSV with the following structure:
     - `wiesendangen`
     - `wil-zh`
     - `wilen-tg`
+    - `winkel`
     - `winterthur`
     - `wittenbach`
     - `wolfenschiessen`
@@ -909,6 +911,13 @@ The data is transferred manually into rules in the config file [`glattfelden.yml
 
 Wil ZH publishes a yearly [Entsorgungskalender as PDF](https://www.wil-zh.ch/_docn/7307710/Entsorgungskalender_2027.pdf).
 The data is transferred manually into rules in the config file [`wil-zh.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wil-zh.yml).
+
+### Winkel
+
+Winkel publishes a yearly Abfallkalender as PDF ([2026](https://www.winkel.ch/_doc/7435942), [2027](https://www.winkel.ch/_doc/7435570)) on the [municipality website](https://www.winkel.ch/abfall).
+The dates of cardboard, paper, chipping service and special waste are also listed in the [collection table](https://www.winkel.ch/abfalldaten) (i-web, only future dates).
+The data is transferred manually into rules in the config file [`winkel.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/winkel.yml).
+The collection stations are taken from the [list of collection points](https://www.winkel.ch/abfallorte) on the municipality website.
 
 ### Höri, Nürensdorf, Rorbas and Kloten
 
