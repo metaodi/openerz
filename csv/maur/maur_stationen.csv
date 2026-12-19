@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"maur",8124,"Maur, Parkplatz Gemeindehaus",False,True,True,True,"Zürichstrasse 8, 8124 Maur; Glas, Aluminium/Stahlblech, Textilien, werktags 7-12 und 13-19 Uhr"
+"maur",8127,"Scheuren, beim Volg",False,True,True,True,"Tägernstrasse 1, Scheuren; Glas, Aluminium/Stahlblech, Textilien, werktags 7-12 und 13-19 Uhr"
+"maur",8123,"Ebmatingen, zwischen Migros und Coop",False,True,True,False,"Zürichstrasse 108, 8123 Ebmatingen; Glas, Aluminium/Stahlblech, werktags 7-12 und 13-19 Uhr"
+"maur",8122,"Binz, Dorfplatz",False,True,True,True,"Dorfplatz, 8122 Binz; Glas, Aluminium/Stahlblech, Textilien, werktags 7-12 und 13-19 Uhr"
+"maur",8123,"Hauptsammelstelle Werkhof Ebmatingen",True,False,True,True,"Zürichstrasse 129, 8123 Ebmatingen; Altöl, Altmetall, Textilien; Di 7.30-11.30, Mi und Fr 13.30-16.30 Uhr, Sa 9-12 Uhr (einmal im Monat, Daten im Abfallkalender)"
