@@ -1,0 +1,58 @@
+region: moenchaltorf
+name: Mönchaltorf
+canton: ZH
+bfs: 196
+zip: 8617
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst am 19.12.2026)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/moenchaltorf.csv
+
+# Es gibt keinen Abfallkalender als PDF. Papier, Häckseldienst, Christbäume, Laubaktion und Sonderabfallmobil kommen aus der
+# Tabelle https://www.moenchaltorf.ch/abfalldaten (moenchaltorf.py). Die Laubaktion steht als Grüngut (organic) in der Tabelle.
+# Die regelmässigen Abfuhren stammen aus den Regeltexten der Abfallarten (https://www.moenchaltorf.ch/abfallarten):
+# - Kehricht und Sperrgut jeden Montag, in der Oster- und Pfingstwoche am Dienstag.
+# - Grüngut jeden Dienstag. Im Januar und Dezember findet die Abfuhr nur zweimal pro Monat statt, die Daten stehen nur im
+#   Abfallkalender und sind noch nicht publiziert: bis dahin fehlen die Grüngut-Termine im Januar und Dezember.
+# - Karton jeweils am ersten Freitag im Monat, im Januar 2027 am 8.1. statt am Neujahrstag.
+collections:
+  paper: ~
+  chipping_service: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  organic:
+    - schedule:
+        - weekly every Tuesday from 2027-02-02 until 2027-11-30
+
+  cardboard:
+    - schedule:
+        - 2027-01-08 # Neujahr: Abfuhr am zweiten Freitag
+        - 2027-02-05
+        - 2027-03-05
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-06-04
+        - 2027-07-02
+        - 2027-08-06
+        - 2027-09-03
+        - 2027-10-01
+        - 2027-11-05
+        - 2027-12-03
