@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(343);
-            response.result.result.length.should.equal(343);
+            response.result._metadata.total_count.should.equal(346);
+            response.result.result.length.should.equal(346);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -235,6 +235,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bettlach',
                 'bettwiesen',
                 'bever',
+                'biel',
                 'birmensdorf',
                 'birwinken',
                 'bischofszell',
@@ -297,6 +298,7 @@ describe('make sure the server is running (test.api)', function() {
                 'flueelen',
                 'frauenfeld',
                 'freienbach',
+                'fribourg',
                 'fuerstenau',
                 'fulenbach',
                 'gachnang',
@@ -487,6 +489,7 @@ describe('make sure the server is running (test.api)', function() {
                 'teufen',
                 'thal',
                 'thalwil',
+                'thun',
                 'thundorf',
                 'thusis',
                 'tobel-taegerschen',

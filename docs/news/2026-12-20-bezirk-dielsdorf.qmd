@@ -18,4 +18,16 @@ Noch nicht dabei sind Boppelsen, Dällikon, Hüttikon, Niederglatt, Oberglatt, O
 
 Im Bezirk Uster kommen **Egg**, **Fällanden**, **Maur** und **Mönchaltorf** dazu, ebenfalls mit den Terminen für 2027 und den Sammelstellen. Damit fehlt im Bezirk nur noch Greifensee: Dort ist der Entsorgungskalender 2027 noch nicht publiziert.
 
+## Ausserdem neu: Biel/Bienne
+
+Mit **Biel/Bienne** ist die erste Stadt im Seeland dabei: die Termine 2027 der vier Abfuhrkreise für Kehricht, Grüngut, Papier und Karton, Metall und Kunststoff. In welchem Kreis du wohnst, steht im Strassenverzeichnis des [Abfuhrplans 2027](https://www.biel-bienne.ch/public/upload/assets/41909/Abfuhrplan%20Stadt%20Biel%202027.pdf).
+
+## Ausserdem neu: Fribourg
+
+Auch die **Stadt Freiburg/Fribourg** ist dabei: Kehricht am Montag und Donnerstag, Papier und Karton am Mittwoch und Grüngut am Dienstag, ohne Abfuhr an Feiertagen. Dazu kommen die 15 Sammelstellen (points de récolte) und die Déchetterie des Neigles.
+
+## Ausserdem neu: Thun
+
+In **Thun** hängen die Abfuhrtage von der Strasse ab: Wähle deine Strasse und du erhältst die Termine 2027 für Kehricht und Sperrgut, Grüngut, Papier, Karton und Altmetall.
+
 [Jetzt Termine ansehen →](../index.qmd#termine)

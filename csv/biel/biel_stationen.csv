@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"biel",2504,"Bei Coop Eisfeldstrasse 27",False,True,False,False,"Eisfeldstrasse 27, 2504 Biel / Bienne"
+"biel",2503,"Bei Coop Salzhausstrasse 31",False,True,False,False,"Salzhausstrasse 31, 2503 Biel / Bienne"
+"biel",2532,"Kapellenweg 2",True,False,False,False,"Kapellenweg 2, 2532 Magglingen / Macolin"
+"biel",2504,"Schulhaus / Poststrasse 23 / Bürenstrasse",False,False,False,True,"Poststrasse 23, 2504 Biel / Bienne"

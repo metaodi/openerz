@@ -46,6 +46,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bettlach`
     - `bettwiesen`
     - `bever`
+    - `biel`
     - `birmensdorf`
     - `birwinken`
     - `bischofszell`
@@ -108,6 +109,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `flueelen`
     - `frauenfeld`
     - `freienbach`
+    - `fribourg`
     - `fuerstenau`
     - `fulenbach`
     - `gachnang`
@@ -298,6 +300,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `teufen`
     - `thal`
     - `thalwil`
+    - `thun`
     - `thundorf`
     - `thusis`
     - `tobel-taegerschen`
@@ -407,6 +410,7 @@ The collection stations must be available as CSV with the following structure:
     - `bettlach`
     - `bettwiesen`
     - `bever`
+    - `biel`
     - `birmensdorf`
     - `bonstetten`
     - `braunau`
@@ -451,6 +455,7 @@ The collection stations must be available as CSV with the following structure:
     - `flerden`
     - `flueelen`
     - `freienbach`
+    - `fribourg`
     - `fulenbach`
     - `gais`
     - `gaiserwald`
@@ -589,6 +594,7 @@ The collection stations must be available as CSV with the following structure:
     - `teufen`
     - `thal`
     - `thalwil`
+    - `thun`
     - `thusis`
     - `tobel-taegerschen`
     - `trogen`
@@ -676,6 +682,15 @@ Addresses with a collection point for household waste (marked ■ or ■ ○ in 
 bern.ch blocks automated requests, the script only uses glue.ch.
 
 The stations are taken from the [list of Sammelstellen](https://www.bern.ch/themen/abfall/sammelstellen/sammelstellen-standorte) (glass, cans/aluminium/small metal), the coordinates from the [Google My Maps](https://www.google.com/maps/d/viewer?mid=1x-zeXNE7nGW9XqUnf80sYD40SLBh6fM) of the city and the zip codes from the swisstopo Ortschaftenverzeichnis. Oil and textiles are not listed.
+
+### Biel/Bienne
+
+The city of Biel publishes one public Google calendar per collection district (Kreis 1-4), linked on the pages «Abfuhrdaten Kreis 1-4» of the [Abfall page](https://www.biel-bienne.ch/de/abfall.html/34).
+The calendars contain yearly series (`RRULE`) with the holidays as exceptions (`EXDATE`); the dates of 2027 match the [Abfuhrplan 2027](https://www.biel-bienne.ch/public/upload/assets/41909/Abfuhrplan%20Stadt%20Biel%202027.pdf) (PDF), which also contains the street directory per district.
+The script [`biel.py`](https://github.com/metaodi/openerz/blob/main/csv/biel/biel.py) reads the four calendars (`area` = Kreis). Paper and cardboard are collected together, small bulky goods with the household waste; the monthly glass collection is left out (no waste type in OpenERZ).
+biel-bienne.ch blocks automated requests (403), the calendar URLs are therefore fixed in the script.
+
+The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `biel_stationen.py` (run manually). The list is incomplete (4 places), the Quartiersammelstellen of the city are missing.
 
 ### Basel
 
@@ -958,6 +973,13 @@ Winkel publishes a yearly Abfallkalender as PDF ([2026](https://www.winkel.ch/_d
 The dates of cardboard, paper, chipping service and special waste are also listed in the [collection table](https://www.winkel.ch/abfalldaten) (i-web, only future dates).
 The data is transferred manually into rules in the config file [`winkel.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/winkel.yml).
 The collection stations are taken from the [list of collection points](https://www.winkel.ch/abfallorte) on the municipality website.
+
+### Fribourg
+
+The city of Fribourg collects on fixed weekdays in the whole city (household waste Monday and Thursday, paper and cardboard Wednesday, organic waste Tuesday; in the zone centre-ville only the time differs), see the page [Gestion des déchets](https://www.ville-fribourg.ch/dechets).
+According to the [Calendrier des déchets 2026](https://www.ville-fribourg.ch/sites/default/files/2026-01/calendrier_dechet_2026.pdf) (PDF) there is no collection on holidays and the dates are not replaced; the holidays of the region (with the Immaculate Conception on 8 December) are listed in [`fribourg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/fribourg.yml).
+The dates of 2027 follow the same rules (calendar 2027 not yet published in December 2026).
+The collection stations are the [15 points de récolte](https://www.ville-fribourg.ch/dechets/points-recolte) and the Déchetterie des Neigles.
 
 ### Municipalities of the district of Dielsdorf
 
@@ -1304,6 +1326,14 @@ Collection stations are taken from the leaflets and websites of the municipaliti
 
 Rules from the joint collection plans (PDF) of the [Region Maloja](https://www.regio-maloja.ch/abfallbewirtschaftung),
 which run from June to May. Collection stations are taken from the websites of the municipalities.
+
+### Thun
+
+The city of Thun publishes its «Digitaler Abfallkalender» as one ICS file per street (section), linked as «ICS-Datei» on the [waste page](https://www.thun.ch/abfall). The files contain single dates, including the collections moved because of holidays.
+The script [`thun.py`](https://github.com/metaodi/openerz/blob/main/csv/thun/thun.py) reads the ~350 files (with a pause between the requests, minimum interval in `.github/refresh_intervals.yml`) and groups the dates per waste type into tours (household waste Di/Do/Fr/Di + Fr, paper and cardboard Kreis 1/2, weekly cardboard in the old town, organic waste on Tuesday instead of Monday in some streets in spring). The calendar is cached per tour, the mapping street -> tours separately (`cache: areas`, as for `chur`).
+The dates of 2027 match the street directory and the table of paper and cardboard in the [Abfallkalender 2027](https://www.thun.ch/_docn/7417678/Abfallkalender_TBA_2027_web.pdf) (PDF). Bulky goods (with a Sperrgutmarke) are collected with the household waste; the Bring- und Holtage are left out.
+
+The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `thun_stationen.py` (run manually).
 
 ### Chur
 
