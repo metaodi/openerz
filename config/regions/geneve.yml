@@ -1,0 +1,262 @@
+region: geneve
+name: Genève
+canton: GE
+bfs: 6621
+area_label: Secteur papier-carton (A, B, C, D, X) und rive gauche/droite
+places: [Genève, Genf, Eaux-Vives, Petit-Saconnex, Acacias, Malagnou, Vieusseux, Charmilles]
+zip: 1201
+# Feiertage laut «Reports des levées 2027» (Wiederherstellung der Republik am 31.12. ist kein Ausfalltag)
+holidays: [Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Genfer Bettag, Weihnachten]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ville de Genève, Service de la voirie, Porte-à-porte (nur Ordures ménagères, Déchets organiques, Papier-carton;
+# Glas, Alu und Textilien über die Écopoints, siehe Stationen).
+# Abfuhrtage pro Gebiet aus dem GIS der Stadt (App «Déchets Genève»):
+# https://sitv.geneve.ch/arcgis/rest/services/vdg/VDG_APPL_DATA/MapServer (Layer 115 VVP_LEVEE_OM,
+# 114 VVP_LEVEE_DO, 116 VVP_LEVEE_PAPIER).
+# Feiertage und Verschiebungen: «Reports des levées 2027»
+# https://www.geneve.ch/document/reports-levees-voirie-2027-ville-geneve (für die Woche vom 28.12.2026 das PDF 2026).
+# Ein Gebiet ist die Kombination aus Sektor des Papier-Kartons (A, B, C, D, X, je ein Wochentag) und Ufer
+# (rive gauche: Ordures ménagères Di+Fr, Organique Mo+Do; rive droite und Acacias: Ordures ménagères Mo+Do,
+# Organique Di+Fr). Sektor X liegt auf beiden Ufern, Sektor C umfasst Malagnou (links) und Acacias (rechts).
+# Feiertage: Organique und Papier fallen ohne Ersatz aus (ausser Papier C am 6.5. und 9.9. -> Freitag).
+# Ordures ménagères werden verschoben: Freitag -> Samstag (rive gauche); bei Feiertag am Montag verschiebt die
+# ganze Woche (rive droite Mo->Di, gauche Di->Do, droite Do->Fr, gauche Fr->Sa), bei Feiertag am Donnerstag
+# rive droite Do->Fr und rive gauche Fr->Sa. Der 1. Mai wird normal gesammelt; Noël und Nouvel An fallen
+# 2027/2028 auf einen Samstag (Abfuhren wie üblich). Jedes Jahr nur das PDF «Reports des levées» neu lesen.
+collections:
+  waste:
+    - area: "A Eaux-Vives (rive gauche)"
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+        - 2027-04-01
+        - 2027-04-03
+        - 2027-05-08
+        - 2027-05-20
+        - 2027-05-22
+        - 2027-09-11
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-03-30 # Di nach Ostermontag: Verschiebung auf Do 1.4.
+        - 2027-04-02 # Fr nach Ostermontag: Verschiebung auf Sa 3.4.
+        - 2027-05-07 # Fr nach Auffahrt: Verschiebung auf Sa 8.5.
+        - 2027-05-18 # Di nach Pfingstmontag: Verschiebung auf Do 20.5.
+        - 2027-05-21 # Fr nach Pfingstmontag: Verschiebung auf Sa 22.5.
+        - 2027-09-10 # Fr nach Jeûne genevois: Verschiebung auf Sa 11.9.
+    - area: "C Malagnou (rive gauche)"
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+        - 2027-04-01
+        - 2027-04-03
+        - 2027-05-08
+        - 2027-05-20
+        - 2027-05-22
+        - 2027-09-11
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-03-30 # Di nach Ostermontag: Verschiebung auf Do 1.4.
+        - 2027-04-02 # Fr nach Ostermontag: Verschiebung auf Sa 3.4.
+        - 2027-05-07 # Fr nach Auffahrt: Verschiebung auf Sa 8.5.
+        - 2027-05-18 # Di nach Pfingstmontag: Verschiebung auf Do 20.5.
+        - 2027-05-21 # Fr nach Pfingstmontag: Verschiebung auf Sa 22.5.
+        - 2027-09-10 # Fr nach Jeûne genevois: Verschiebung auf Sa 11.9.
+    - area: "X Centre-ville (rive gauche)"
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+        - 2027-04-01
+        - 2027-04-03
+        - 2027-05-08
+        - 2027-05-20
+        - 2027-05-22
+        - 2027-09-11
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-03-30 # Di nach Ostermontag: Verschiebung auf Do 1.4.
+        - 2027-04-02 # Fr nach Ostermontag: Verschiebung auf Sa 3.4.
+        - 2027-05-07 # Fr nach Auffahrt: Verschiebung auf Sa 8.5.
+        - 2027-05-18 # Di nach Pfingstmontag: Verschiebung auf Do 20.5.
+        - 2027-05-21 # Fr nach Pfingstmontag: Verschiebung auf Sa 22.5.
+        - 2027-09-10 # Fr nach Jeûne genevois: Verschiebung auf Sa 11.9.
+    - area: "B Petit-Saconnex (rive droite)"
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+        - 2027-04-02
+        - 2027-05-21
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-04-01 # Do nach Ostermontag: Verschiebung auf Fr 2.4.
+        - 2027-05-20 # Do nach Pfingstmontag: Verschiebung auf Fr 21.5.
+    - area: "D Vieusseux-Charmilles (rive droite)"
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+        - 2027-04-02
+        - 2027-05-21
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-04-01 # Do nach Ostermontag: Verschiebung auf Fr 2.4.
+        - 2027-05-20 # Do nach Pfingstmontag: Verschiebung auf Fr 21.5.
+    - area: "C Acacias (rive droite)"
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+        - 2027-04-02
+        - 2027-05-21
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-04-01 # Do nach Ostermontag: Verschiebung auf Fr 2.4.
+        - 2027-05-20 # Do nach Pfingstmontag: Verschiebung auf Fr 21.5.
+    - area: "X Centre-ville (rive droite)"
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+        - 2027-04-02
+        - 2027-05-21
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-04-01 # Do nach Ostermontag: Verschiebung auf Fr 2.4.
+        - 2027-05-20 # Do nach Pfingstmontag: Verschiebung auf Fr 21.5.
+  organic:
+    - area: "A Eaux-Vives (rive gauche)"
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      exclude:
+        - holidays
+    - area: "C Malagnou (rive gauche)"
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      exclude:
+        - holidays
+    - area: "X Centre-ville (rive gauche)"
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      exclude:
+        - holidays
+    - area: "B Petit-Saconnex (rive droite)"
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      exclude:
+        - holidays
+    - area: "D Vieusseux-Charmilles (rive droite)"
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      exclude:
+        - holidays
+    - area: "C Acacias (rive droite)"
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      exclude:
+        - holidays
+    - area: "X Centre-ville (rive droite)"
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      exclude:
+        - holidays
+  paper:
+    - area: "A Eaux-Vives (rive gauche)"
+      schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+    - area: "C Malagnou (rive gauche)"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        2027-05-06: 2027-05-07 # Auffahrt
+        2027-09-09: 2027-09-10 # Jeûne genevois
+      exclude:
+        - holidays
+    - area: "X Centre-ville (rive gauche)"
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+    - area: "B Petit-Saconnex (rive droite)"
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: "D Vieusseux-Charmilles (rive droite)"
+      schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+    - area: "C Acacias (rive droite)"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        2027-05-06: 2027-05-07 # Auffahrt
+        2027-09-09: 2027-09-10 # Jeûne genevois
+      exclude:
+        - holidays
+    - area: "X Centre-ville (rive droite)"
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+  cardboard:
+    - area: "A Eaux-Vives (rive gauche)"
+      schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+    - area: "C Malagnou (rive gauche)"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        2027-05-06: 2027-05-07 # Auffahrt
+        2027-09-09: 2027-09-10 # Jeûne genevois
+      exclude:
+        - holidays
+    - area: "X Centre-ville (rive gauche)"
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+    - area: "B Petit-Saconnex (rive droite)"
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: "D Vieusseux-Charmilles (rive droite)"
+      schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+    - area: "C Acacias (rive droite)"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        2027-05-06: 2027-05-07 # Auffahrt
+        2027-09-09: 2027-09-10 # Jeûne genevois
+      exclude:
+        - holidays
+    - area: "X Centre-ville (rive droite)"
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
