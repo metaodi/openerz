@@ -256,6 +256,7 @@ docs/**/*.quarto_ipynb
 !csv/buchs-zh/buchs-zh_stationen.csv
 !csv/daenikon/daenikon_stationen.csv
 !csv/dielsdorf/dielsdorf_stationen.csv
+!csv/faellanden/faellanden_stationen.csv
 !csv/neerach/neerach_stationen.csv
 !csv/niederhasli/niederhasli_stationen.csv
 !csv/niederweningen/niederweningen_stationen.csv

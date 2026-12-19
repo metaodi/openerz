@@ -1,0 +1,108 @@
+region: faellanden
+name: Fällanden
+canton: ZH
+bfs: 193
+zip: 8117
+places: ["Benglen", "Pfaffhausen"]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Fällanden (Bezirk Uster), i-web.
+# Quelle: Entsorgungskalender 2027 (PDF, https://www.faellanden.ch/_doc/7414663), Seite https://www.faellanden.ch/abfallkalender
+# Die i-web-Tabelle https://www.faellanden.ch/abfalldaten (Besondere Sammeltermine) wird dynamisch geladen und enthält dieselben Termine.
+# Die Papiersammlung machen abwechselnd Vereine (MGF, OVB, SFV, FCF, SV-MBF); sie gilt für die ganze Gemeinde, daher kein Gebiet.
+# Nicht übernommen: Bring- und Holtag am Sa 2027-04-17 (keine passende Abfallart).
+collections:
+  # Hauskehricht jeden Freitag, Sperrgut wird mit dem Kehricht mitgenommen (Karfreitag: Donnerstag)
+  waste:
+    - schedule: &kehricht
+        - every Friday from 2027-01-01 until 2027-12-31
+      holiday_replacement: &kehricht_ersatz
+        default: none
+        2027-01-01: none        # Neujahr, kein Ersatz im Kalender
+        2027-03-26: 2027-03-25  # Karfreitag
+      exclude: &kehricht_exclude
+        - holidays
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+      exclude: *kehricht_exclude
+
+  # Grüngut am Dienstag: März bis November wöchentlich, Dezember bis Februar alle zwei Wochen
+  # (5.1. und 19.1. mit Christbaumabfuhr, 23.3. und 26.10. mit Häckselservice)
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - every Tuesday from 2027-03-01 until 2027-11-30
+        - 2027-12-07
+        - 2027-12-21
+
+  # Karton einmal im Monat am Mittwoch
+  cardboard:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-14
+        - 2027-05-19
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-17
+        - 2027-12-15
+
+  # Papier, meist am letzten Samstag im Monat (Vereinssammlung)
+  paper:
+    - schedule:
+        - 2027-01-30
+        - 2027-02-27
+        - 2027-03-20
+        - 2027-04-24
+        - 2027-05-29
+        - 2027-06-26
+        - 2027-07-31
+        - 2027-08-28
+        - 2027-09-25
+        - 2027-10-30
+        - 2027-11-27
+        - 2027-12-18
+
+  # Grubengut am ersten Montag (Feb., Mai, Aug., Nov.)
+  incombustibles:
+    - schedule:
+        - 2027-02-01
+        - 2027-05-03
+        - 2027-08-02
+        - 2027-11-01
+
+  # Grobmetall und Alteisen am ersten Montag (März, Juni, Sept., Dez.)
+  metal:
+    - schedule:
+        - 2027-03-01
+        - 2027-06-07
+        - 2027-09-06
+        - 2027-12-06
+
+  # Häckselservice nach Anmeldung, 22. bis 24. März und 25. bis 27. Oktober
+  chipping_service:
+    - schedule:
+        - 2027-03-22
+        - 2027-03-23
+        - 2027-03-24
+        - 2027-10-25
+        - 2027-10-26
+        - 2027-10-27
+
+  # Sonderabfallmobil, Parkplatz Gemeindehaus
+  special:
+    - schedule:
+        - 2027-04-22
+        - 2027-09-02
+      description: "Parkplatz Gemeindehaus, Wigartenstrasse, Fällanden, 08:30 bis 11:30 Uhr"
