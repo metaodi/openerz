@@ -10,7 +10,6 @@ csv/**/*.ics
 .claude/worktrees/*
 !csv/adligenswil/adligenswil_stationen.csv
 !csv/adliswil/adliswil_stationen.csv
-!csv/bachs/bachs_stationen.csv
 !csv/bassersdorf/bassersdorf_stationen.csv
 !csv/bettingen/bettingen_stationen.csv
 !csv/bern/bern_stationen.csv
