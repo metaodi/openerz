@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(327);
-            response.result.result.length.should.equal(327);
+            response.result._metadata.total_count.should.equal(339);
+            response.result.result.length.should.equal(339);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -221,6 +221,7 @@ describe('make sure the server is running (test.api)', function() {
                 'attinghausen',
                 'avers',
                 'baar',
+                'bachs',
                 'basadingen-schlattingen',
                 'basel',
                 'bassersdorf',
@@ -246,6 +247,7 @@ describe('make sure the server is running (test.api)', function() {
                 'buch-am-irchel',
                 'buch-sh',
                 'buchrain',
+                'buchs-zh',
                 'buehler',
                 'buelach',
                 'buerglen-tg',
@@ -258,7 +260,9 @@ describe('make sure the server is running (test.api)', function() {
                 'chur',
                 'dachsen',
                 'daeniken',
+                'daenikon',
                 'dallenwil',
+                'dielsdorf',
                 'dierikon',
                 'diessenhofen',
                 'dietlikon',
@@ -378,8 +382,11 @@ describe('make sure the server is running (test.api)', function() {
                 'muntogna-da-schons',
                 'muolen',
                 'muttenz',
+                'neerach',
                 'neuheim',
                 'neunforn',
+                'niederhasli',
+                'niederweningen',
                 'nuerensdorf',
                 'oberaegeri',
                 'oberdorf-nw',
@@ -397,6 +404,7 @@ describe('make sure the server is running (test.api)', function() {
                 'ramsen',
                 'raperswilen',
                 'realp',
+                'regensdorf',
                 'rehetobel',
                 'rhaezuens',
                 'rheinwald',
@@ -416,6 +424,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rorschacherberg',
                 'rothenbrunnen',
                 'rothenburg',
+                'ruemlang',
                 'rueschlikon',
                 's-chanf',
                 'sachseln',
@@ -428,6 +437,7 @@ describe('make sure the server is running (test.api)', function() {
                 'scharans',
                 'schattdorf',
                 'schlatt-tg',
+                'schleinikon',
                 'schlieren',
                 'schmitten-gr',
                 'schoefflisdorf',
@@ -452,6 +462,7 @@ describe('make sure the server is running (test.api)', function() {
                 'speicher',
                 'spiringen',
                 'st-moritz',
+                'stadel',
                 'staefa',
                 'stallikon',
                 'stans',
@@ -507,6 +518,7 @@ describe('make sure the server is running (test.api)', function() {
                 'warth-weiningen',
                 'wassen',
                 'weggis',
+                'weiach',
                 'weinfelden',
                 'wettingen',
                 'wettswil',
