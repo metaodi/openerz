@@ -16,8 +16,11 @@ csv/<region>/<region>_areas.csv with the mapping (replaced as a whole).
 With --only-downloaded, regions without a downloaded CSV are left out of the report instead of
 being reported as failed (the refresh workflow uses it when only some region scripts were run).
 
+With --skipped DIR, the regions of the files DIR/<region>.txt (containing the date of the last successful download)
+are reported as skipped: their script was not downloaded because of its interval (.github/refresh_intervals.yml).
+
 Usage:
-  compare_data.py [--report report.md] [--changed changed.txt] [--failed failed.txt] [--only-downloaded] [--apply]
+  compare_data.py [--report report.md] [--changed changed.txt] [--failed failed.txt] [--skipped DIR] [--only-downloaded] [--apply]
 """
 
 import argparse
@@ -130,11 +133,22 @@ def trim_caches():
             log.info(f"{cache_file}: removed {len(rows) - len(kept)} entries outside {start}..{end}")
 
 
+def load_skipped(directory):
+    """Return {region: date of the last successful download} of the files <directory>/<region>.txt."""
+    if not directory or not os.path.isdir(directory):
+        return {}
+    return {
+        path.stem: path.read_text(encoding="utf-8").strip()
+        for path in sorted(pathlib.Path(directory).glob("*.txt"))
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--report", help="write markdown report to this file")
     parser.add_argument("--changed", help="write paths of changed CSVs to this file")
     parser.add_argument("--failed", help="file with regions whose script failed (one per line)")
+    parser.add_argument("--skipped", help="directory with <region>.txt of regions skipped because of their interval")
     parser.add_argument("--only-downloaded", action="store_true",
                         help="skip regions without a downloaded CSV instead of reporting them as failed")
     parser.add_argument("--apply", action="store_true", help="update the cache files of the changed regions")
@@ -149,6 +163,7 @@ def main():
     failed = set()
     if args.failed and os.path.exists(args.failed):
         failed = {line.strip() for line in open(args.failed, encoding="utf-8") if line.strip()}
+    skipped = load_skipped(args.skipped)
 
     rows = []
     changed = []
@@ -164,6 +179,12 @@ def main():
         old_last = last_date(old_rows)
 
         new_areas_path = ROOT / "csv" / region / f"{region}_areas.csv"
+        if region in skipped:
+            rows.append(
+                f"| {region} | {old_last or '–'} | – | – | – |"
+                f" :pause_button: übersprungen (letzter Abruf {skipped[region]}, siehe `.github/refresh_intervals.yml`) |"
+            )
+            continue
         if args.only_downloaded and region not in failed and not new_path.exists():
             continue
         if region in failed or not new_path.exists() or (areas_file and not new_areas_path.exists()):

@@ -7,6 +7,11 @@ name: Refresh data
 # On manual runs, the input "script_regions" limits the download to some region scripts (csv/<name>/<name>.py,
 # e.g. "zimmerberg real"). Only the regions written by these scripts are compared, and the pull request
 # uses its own branch (data-update-<names>), so that a pending pull request of a full run is kept.
+# Some sources must not be queried on every run: .github/refresh_intervals.yml sets a minimum number of days between
+# two downloads of a script (refresh_schedule.py, date of the last successful job "Download <script>" of this workflow).
+# Such a script is skipped: its job "Download <script> (übersprungen)" runs it without OPENERZ_REFRESH (cache only)
+# to list its regions, which the pull request reports as skipped. Scripts named in "script_regions" and runs with
+# "ignore_intervals" are not skipped.
 # Rule-based regions (dates taken by hand from PDFs/websites) are checked by Claude in the job "check_sources"
 # (check_sources.py): it opens an issue (label: neue-quelldaten) when a new calendar is published.
 # Scheduled runs only refresh the script-based regions, the rule-based check runs only when started manually
@@ -32,6 +37,10 @@ on:
         description: 'Only download these script-based regions (names of csv/<name>/<name>.py, e.g. "zimmerberg real", space separated, empty = all)'
         required: false
         default: ''
+      ignore_intervals:
+        description: 'Download all selected scripts, also those with a minimum interval (.github/refresh_intervals.yml) that were downloaded recently'
+        type: boolean
+        default: false
       sources_ahead:
         description: 'Check sources of rule-based regions whose config ends within this many days'
         required: false
@@ -50,8 +59,12 @@ jobs:
     # scheduled runs have no inputs (scope empty) and only refresh the script-based regions
     if: ${{ inputs.scope != 'rules' }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read # history of the workflow (refresh_schedule.py)
     outputs:
       scripts: ${{ steps.list.outputs.scripts }}
+      skip: ${{ steps.schedule.outputs.skip }}
     steps:
       - uses: actions/checkout@v7
 
@@ -79,6 +92,21 @@ jobs:
           scripts=$(printf '%s\n' "$all" | jq -R . | jq -sc .)
           echo "$scripts"
           echo "scripts=$scripts" >> "$GITHUB_OUTPUT"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Skip scripts with a minimum interval
+        id: schedule
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCRIPTS: ${{ steps.list.outputs.scripts }}
+          SCRIPT_REGIONS: ${{ inputs.script_regions }}
+          IGNORE_INTERVALS: ${{ inputs.ignore_intervals && '--ignore-intervals' || '' }}
+        # IGNORE_INTERVALS is split into arguments on purpose
+        run: |
+          uv run --no-project --with pyyaml refresh_schedule.py --scripts "$SCRIPTS" --explicit "$SCRIPT_REGIONS" \
+            $IGNORE_INTERVALS --github-output
 
   check_sources:
     name: Check sources of rule-based regions
@@ -130,7 +158,8 @@ jobs:
 
   download:
     # one job per region script, so that each download runs (and fails) separately
-    name: Download ${{ matrix.region }}
+    # skipped scripts (minimum interval, see refresh_schedule.py) get their own job name: they don't count as download
+    name: Download ${{ matrix.region }}${{ fromJSON(needs.regions.outputs.skip)[matrix.region] && ' (übersprungen)' || '' }}
     needs: regions
     runs-on: ubuntu-latest
     # a failing region is reported in the pull request, it does not fail the workflow
@@ -139,6 +168,9 @@ jobs:
       fail-fast: false
       matrix:
         region: ${{ fromJSON(needs.regions.outputs.scripts) }}
+    env:
+      # date of the last successful download if the script is skipped, otherwise empty
+      SKIPPED_SINCE: ${{ fromJSON(needs.regions.outputs.skip)[matrix.region] }}
     steps:
       - uses: actions/checkout@v7
 
@@ -154,18 +186,35 @@ jobs:
         run: uv sync --locked --all-extras --dev
 
       - name: Download data from source
+        if: env.SKIPPED_SINCE == ''
         env:
           OPENERZ_REFRESH: '1'
           REGION: ${{ matrix.region }}
         run: uv run "csv/$REGION/$REGION.py"
 
+      - name: List regions of the skipped script (cache only)
+        if: env.SKIPPED_SINCE != ''
+        env:
+          REGION: ${{ matrix.region }}
+        run: |
+          echo "::notice::$REGION übersprungen, letzter erfolgreicher Abruf am $SKIPPED_SINCE (.github/refresh_intervals.yml)"
+          uv run "csv/$REGION/$REGION.py"
+
       - name: Collect calendar CSVs
         # some scripts write several regions (e.g. zimmerberg, real), collect all csv/<region>/<region>.csv,
-        # for regions with a mapping of the areas also <region>_tours.csv and <region>_areas.csv (see compare_data.py)
+        # for regions with a mapping of the areas also <region>_tours.csv and <region>_areas.csv (see compare_data.py);
+        # for a skipped script only the names of its regions with the date of the last download (skipped/<region>.txt)
         run: |
           mkdir -p out
           for f in csv/*/*.csv; do
             region=$(basename "$(dirname "$f")")
+            if [ -n "$SKIPPED_SINCE" ]; then
+              if [ "$f" = "csv/$region/$region.csv" ]; then
+                mkdir -p out/skipped
+                echo "$SKIPPED_SINCE" > "out/skipped/$region.txt"
+              fi
+              continue
+            fi
             case "$f" in
               "csv/$region/$region.csv"|"csv/$region/${region}_tours.csv"|"csv/$region/${region}_areas.csv")
                 cp --parents "$f" out/
@@ -213,15 +262,16 @@ jobs:
           path: .
 
       - name: Compare with cache
+        # regions of skipped scripts (skipped/<region>.txt) are reported as skipped,
         # regions without a new CSV (failed download job) are reported as failed,
         # unless only some region scripts were run (input script_regions): then they are left out
         env:
           SCRIPT_REGIONS: ${{ inputs.script_regions }}
         run: |
           if [ -n "$SCRIPT_REGIONS" ]; then
-            uv run compare_data.py --report report.md --changed changed.txt --only-downloaded --apply
+            uv run compare_data.py --report report.md --changed changed.txt --skipped skipped --only-downloaded --apply
           else
-            uv run compare_data.py --report report.md --changed changed.txt --apply
+            uv run compare_data.py --report report.md --changed changed.txt --skipped skipped --apply
           fi
 
       - name: Create or update pull request

@@ -34,7 +34,11 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
 - Änderungen an `cache/` oder `config/regions/` auf `main` lösen das Deployment auf fly.io aus.
 - Der Workflow `refresh_data.yml` lädt alle Skript-Regionen neu und schlägt Cache-Updates als PR vor (geplante Läufe
   machen nur das). Manuell lässt sich der Download mit `script_regions` auf einzelne Skripte beschränken (Name von
-  `csv/<name>/<name>.py`, z.B. `zimmerberg`, nicht die Region `adliswil`); der PR kommt dann auf `data-update-<namen>`. Nur bei manuellem Start mit `scope` `rules` oder `both`: Für Regel-Regionen (ohne `cache:`), deren
+  `csv/<name>/<name>.py`, z.B. `zimmerberg`, nicht die Region `adliswil`); der PR kommt dann auf `data-update-<namen>`.
+  Heikle Quellen (viele Anfragen, 429, schon einmal gesperrt) bekommen in `.github/refresh_intervals.yml` einen
+  Mindestabstand in Tagen (z.B. `zeba: 30`); `refresh_schedule.py` liest den letzten erfolgreichen Job
+  `Download <skript>` aus der Run-Historie und überspringt das Skript sonst. Übersteuern mit `script_regions` oder
+  `ignore_intervals`. Ein solches Skript darf bei genutztem Cache (`status: done`) keine Anfrage an die Quelle machen. Nur bei manuellem Start mit `scope` `rules` oder `both`: Für Regel-Regionen (ohne `cache:`), deren
   `end_date` in weniger als 120 Tagen liegt, prüft Claude die Quellen
   (URLs in den Config-Kommentaren, `quelle_url` in `research/gemeinden.csv`) und eröffnet pro Region mit neuen Daten
   ein Issue (Label `neue-quelldaten`, `check_sources.py`, Workload Identity Federation über die

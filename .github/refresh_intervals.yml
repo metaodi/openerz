@@ -1,0 +1,12 @@
+# Minimum number of days between two downloads of a region script (csv/<name>/<name>.py)
+# in the workflow "Refresh data" (refresh_data.yml), see refresh_schedule.py.
+#
+# Only for sources that must not be queried often (many requests per download, rate limits, blocked before).
+# Scripts without an entry are downloaded on every run.
+# A script is downloaded anyway if it is named in the input "script_regions" of a manual run,
+# or if the input "ignore_intervals" is set.
+#
+# Requirement: the script must not access the source when it uses the cache (config with `status: done`
+# and `cache`), because a skipped script runs without OPENERZ_REFRESH to list the regions it writes.
+
+zeba: 30  # about 17'000 requests per download; the source blocked the user agent in December 2026

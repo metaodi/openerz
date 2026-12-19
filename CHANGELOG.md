@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- Minimum interval per region script in the workflow `refresh_data.yml` (`.github/refresh_intervals.yml`, `refresh_schedule.py`): scripts of sensitive sources (for now `zeba`, about 17'000 requests per download) are only downloaded if their last successful download is older than the interval (30 days), otherwise their regions are reported as skipped (`compare_data.py --skipped`). Scripts named in `script_regions` and runs with the new input `ignore_intervals` are not skipped
 - Input `script_regions` of the workflow `refresh_data.yml`: on manual runs, only the given region scripts (e.g. `zimmerberg real`) are downloaded and compared (`compare_data.py --only-downloaded`), the pull request uses its own branch `data-update-<names>`
 - New region `oberkirch` (Oberkirch LU) for 2027: collection table on the municipality website and rules for the weekly waste collection from the Abfallentsorgungskalender 2027 (areas `Dorf und Münigen`, `Haselwart, Haselmatte, Breiten, Campus Sursee` and `Berggebiet`), with collection stations
 - New region `solothurn` (Stadt Solothurn) for 2027: rules and dates from the Entsorgungsblatt 2027 (scanned PDF), with separate areas for waste (`Kehr MO`, `Kehr DI`, `Kehr FR`), cardboard (`Kar 1`–`Kar 4`, `Kar E`) and paper (`Pap 1`–`Pap 4`), and 11 collection stations
