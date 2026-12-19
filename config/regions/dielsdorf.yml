@@ -15,10 +15,10 @@ status: done
 # Das Häckselgut ist nur mit Anmeldung (siehe Abfallkalender).
 collections:
   waste:
-    - area: a
+    - area: Zone A
       schedule:
         - weekly every Tuesday
-    - area: b
+    - area: Zone B
       schedule:
         - weekly every Thursday
       holiday_replacement:
