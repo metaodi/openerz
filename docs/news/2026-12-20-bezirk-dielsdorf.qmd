@@ -14,4 +14,8 @@ In Dielsdorf (*Zone A* und *Zone B*), Niederhasli und Regensdorf (*Nord* und *S�
 
 Noch nicht dabei sind Boppelsen, Dällikon, Hüttikon, Niederglatt, Oberglatt, Oberweningen, Otelfingen, Regensberg und Steinmaur: Dort ist der Kalender 2027 noch nicht publiziert. Fehlt deine Gemeinde? [Mach mit!](../mitmachen.qmd)
 
+## Ausserdem neu: Biel/Bienne
+
+Mit **Biel/Bienne** ist die erste Stadt im Seeland dabei: die Termine 2027 der vier Abfuhrkreise für Kehricht, Grüngut, Papier und Karton, Metall und Kunststoff. In welchem Kreis du wohnst, steht im Strassenverzeichnis des [Abfuhrplans 2027](https://www.biel-bienne.ch/public/upload/assets/41909/Abfuhrplan%20Stadt%20Biel%202027.pdf).
+
 [Jetzt Termine ansehen →](../index.qmd#termine)
