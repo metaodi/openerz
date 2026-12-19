@@ -1,0 +1,25 @@
+region: biel
+name: Biel/Bienne
+canton: BE
+bfs: 371
+area_label: Abfuhrkreis 1 bis 4
+places: [Biel/Bienne, Magglingen/Macolin]
+zip: 2500
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/biel.csv
+
+# Alle Termine kommen aus den öffentlichen Google-Kalendern der vier Abfuhrkreise, verlinkt auf den Seiten
+# «Abfuhrdaten Kreis 1-4» https://www.biel-bienne.ch/de/abfall.html/34 (biel.py). Den Kreis pro Strasse nennt das
+# Strassenverzeichnis im «Abfuhrplan 2027»
+# https://www.biel-bienne.ch/public/upload/assets/41909/Abfuhrplan%20Stadt%20Biel%202027.pdf
+# Kleinsperrgut wird mit dem Kehricht abgeholt. Die monatliche Glassammlung fehlt (keine Abfallart in OpenERZ).
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  plastic: ~

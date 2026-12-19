@@ -46,6 +46,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bettlach`
     - `bettwiesen`
     - `bever`
+    - `biel`
     - `birmensdorf`
     - `birwinken`
     - `bischofszell`
@@ -403,6 +404,7 @@ The collection stations must be available as CSV with the following structure:
     - `bettlach`
     - `bettwiesen`
     - `bever`
+    - `biel`
     - `birmensdorf`
     - `bonstetten`
     - `braunau`
@@ -668,6 +670,15 @@ Addresses with a collection point for household waste (marked ■ or ■ ○ in 
 bern.ch blocks automated requests, the script only uses glue.ch.
 
 The stations are taken from the [list of Sammelstellen](https://www.bern.ch/themen/abfall/sammelstellen/sammelstellen-standorte) (glass, cans/aluminium/small metal), the coordinates from the [Google My Maps](https://www.google.com/maps/d/viewer?mid=1x-zeXNE7nGW9XqUnf80sYD40SLBh6fM) of the city and the zip codes from the swisstopo Ortschaftenverzeichnis. Oil and textiles are not listed.
+
+### Biel/Bienne
+
+The city of Biel publishes one public Google calendar per collection district (Kreis 1-4), linked on the pages «Abfuhrdaten Kreis 1-4» of the [Abfall page](https://www.biel-bienne.ch/de/abfall.html/34).
+The calendars contain yearly series (`RRULE`) with the holidays as exceptions (`EXDATE`); the dates of 2027 match the [Abfuhrplan 2027](https://www.biel-bienne.ch/public/upload/assets/41909/Abfuhrplan%20Stadt%20Biel%202027.pdf) (PDF), which also contains the street directory per district.
+The script [`biel.py`](https://github.com/metaodi/openerz/blob/main/csv/biel/biel.py) reads the four calendars (`area` = Kreis). Paper and cardboard are collected together, small bulky goods with the household waste; the monthly glass collection is left out (no waste type in OpenERZ).
+biel-bienne.ch blocks automated requests (403), the calendar URLs are therefore fixed in the script.
+
+The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `biel_stationen.py` (run manually). The list is incomplete (4 places), the Quartiersammelstellen of the city are missing.
 
 ### Basel
 
