@@ -1,0 +1,58 @@
+region: ruemlang
+name: Rümlang
+canton: ZH
+bfs: 97
+zip: 8153
+places: [Rümlang]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rümlang (Bezirk Dielsdorf).
+# Quelle: Abfallkalender 2027 (https://www.ruemlang.ch/_doc/7412275, Seite https://www.ruemlang.ch/_rte/publikation/597866)
+# Ausfall- und Verschiebedaten auf Seite 6, Altstoffsammelstelle und Unterflursammelstellen auf Seite 3 und 8.
+# Keine i-web-Tabelle. Die Gehölzabfuhr (April und Oktober, Anmeldung) hat keine Termine im Kalender.
+collections:
+  # Kehricht jeden Dienstag, Sperrgut (mit Sperrgutmarken) wird mit dem Kehricht mitgenommen.
+  # Laut Kalender braucht der Kehricht keine Ersatzabfuhr (2027 fällt kein Feiertag auf einen Dienstag).
+  waste:
+    - schedule: &kehricht
+        - weekly every Tuesday
+      holiday_replacement: none
+      exclude: &kehricht_exclude
+        - holidays
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: none
+      exclude: *kehricht_exclude
+
+  # Grüngut am Freitag: März bis November wöchentlich, Januar, Februar und Dezember alle zwei Wochen
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - weekly every Friday from 2027-03-01 until 2027-11-30
+        - 2027-12-03
+        - 2027-12-17
+      holiday_replacement:
+        2027-03-26: 2027-03-24 # Karfreitag
+      exclude:
+        - holidays
+
+  # Altpapiersammlungen der Vereine (Samstag, Bereitstellung vor 08:00 Uhr)
+  paper:
+    - schedule:
+        - 2027-01-23
+        - 2027-04-24
+        - 2027-07-03
+        - 2027-10-30
+
+  # Sonderabfallmobil, jeweils 8:00 bis 11:30 Uhr
+  special:
+    - schedule:
+        - 2027-03-25
+        - 2027-08-26
+      description: "Gemeindehausplatz, 08:00 bis 11:30 Uhr"

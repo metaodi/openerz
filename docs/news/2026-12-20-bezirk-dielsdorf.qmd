@@ -1,0 +1,17 @@
+---
+title: "Neu: 12 Gemeinden im Bezirk Dielsdorf"
+description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach sind verfügbar."
+date: 2026-12-20
+categories: [Neue Gemeinde]
+draft: true
+---
+
+## Neue Gemeinden im Bezirk Dielsdorf
+
+Zu Schöfflisdorf kommen im Zürcher Unterland und im Wehntal zwölf Gemeinden dazu: **Bachs**, **Buchs ZH**, **Dänikon**, **Dielsdorf**, **Neerach**, **Niederhasli**, **Niederweningen**, **Regensdorf**, **Rümlang**, **Schleinikon**, **Stadel** und **Weiach**, jeweils mit den Terminen für 2027 und den Sammelstellen.
+
+In Dielsdorf (*Zone A* und *Zone B*), Niederhasli und Regensdorf (*Nord* und *Süd*) hängt die Kehrichtabfuhr vom Gebiet ab.
+
+Noch nicht dabei sind Boppelsen, Dällikon, Hüttikon, Niederglatt, Oberglatt, Oberweningen, Otelfingen, Regensberg und Steinmaur: Dort ist der Kalender 2027 noch nicht publiziert. Fehlt deine Gemeinde? [Mach mit!](../mitmachen.qmd)
+
+[Jetzt Termine ansehen →](../index.qmd#termine)
