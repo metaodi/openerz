@@ -41,6 +41,7 @@ waste_type_map = {
     'Karton': 'cardboard',
     'Metalle': 'metal',
     'Grubengut': 'incombustibles',
+    'Häckseltour': 'chipping_service',
 }
 
 # Einträge in der Tabelle, die keine Abfuhr sind
