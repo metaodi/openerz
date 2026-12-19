@@ -176,6 +176,18 @@ def region_rows(region, places, events, supplement):
     return rows
 
 
+def check_years(region, config, places, events):
+    """
+    Raise an error if the calendar has no dates at all for a year of the config (start_date to end_date).
+    The AVM sometimes publishes the months of a year without any dates (e.g. while revising the calendar);
+    writing the CSV would then remove all dates of that year from the cache.
+    """
+    years = {d[:4] for place in places for _, d in events.get(place, ())}
+    for year in range(int(str(config['start_date'])[:4]), int(str(config['end_date'])[:4]) + 1):
+        if str(year) not in years:
+            raise ValueError(f"{region}: the calendar of {CALENDAR_URL} contains no dates for {year}")
+
+
 def generate_csvs(selected):
     supplement = load_supplement()
     events = None
@@ -194,6 +206,8 @@ def generate_csvs(selected):
         if events is None:
             log.info(f"Download {CALENDAR_URL}")
             events = parse_calendar(dl.download(CALENDAR_URL))
+
+        check_years(region, config, municipalities[region], events)
 
         # in refresh mode the end date is extended (e.g. to detect the calendar of the next year)
         start_date, end_date = parse_config.date_range(config)
