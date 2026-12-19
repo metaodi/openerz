@@ -82,16 +82,14 @@ collections:
     - area: Zone 4
       schedule:
         - weekly every Monday
-        - 2027-09-22 # Ersatz für Bettagsmontag (20.9., ausgeschlossen)
       holiday_replacement:
         2027-03-29: 2027-03-31 # Ostermontag
         2027-05-17: 2027-05-19 # Pfingstmontag
+        2027-09-20: 2027-09-22 # Bettagsmontag
     - area: Zone 5
       schedule: *mi
     - area: Zone 6
       schedule: *mi
 
-# Bettagsmontag (Montag nach dem 3. Sonntag im September) steht nicht in config/holidays.yml
 exclude:
   - holidays
-  - 2027-09-20

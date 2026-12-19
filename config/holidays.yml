@@ -64,6 +64,11 @@ holidays:
     sunday: {month: 9, nth: 1}   # Donnerstag nach dem 1. Sonntag im September
     offset: 4
     cantons: [GE]
+  - name: Bettagsmontag
+    name_en: Federal Fast Monday
+    sunday: {month: 9, nth: 3}   # Montag nach dem 3. Sonntag im September (Lundi du Jeûne)
+    offset: 1
+    cantons: [VD]
   - name: Mariä Himmelfahrt
     name_en: Assumption Day
     date: "08-15"
