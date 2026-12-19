@@ -1,0 +1,87 @@
+region: schleinikon
+name: Schleinikon
+canton: ZH
+bfs: 98
+zip: 8165
+# Quelle: Abfallkalender 2027 (Farbkalender, PDF) https://www.schleinikon.ch/_doc/7423594,
+# verlinkt auf https://www.schleinikon.ch/_rtr/dienst_15978 (Regeltexte: https://www.schleinikon.ch/abfalldaten).
+# Die Termine wurden aus den Farben des Monatsrasters übertragen (nicht aus dem Text des PDFs lesbar).
+# Die i-web-Tabelle enthält noch keine Einzeldaten für 2027.
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  # Kehricht und Sperrgut: jeden Mittwoch (2027 fällt kein Feiertag auf einen Mittwoch)
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+
+  # Grüngut: Di, im Winter reduziert (26.1., 9.2., 23.2., 7.12., 21.12.), ab 2.3. wöchentlich bis 23.11.
+  # Christbaumabfuhr am 5., 6., 12. und 13.1.
+  organic:
+    - schedule:
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-02 until 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+    - schedule:
+        - 2027-01-05
+        - 2027-01-12
+      description: Grüngut und Christbaumabfuhr
+    - schedule:
+        - 2027-01-06
+        - 2027-01-13
+      description: Christbaumabfuhr
+
+  paper:
+    - schedule:
+        - 2027-01-07
+        - 2027-03-04
+        - 2027-05-13
+        - 2027-07-01
+        - 2027-09-02
+        - 2027-11-04
+
+  cardboard:
+    - schedule:
+        - 2027-01-21
+        - 2027-03-18
+        - 2027-05-20
+        - 2027-07-22
+        - 2027-09-23
+        - 2027-11-25
+
+  # Plastik (RecyBag): letzter Freitag im Monat, ausser 19.3. (Karfreitag am 26.3.) und 17.12.
+  plastic:
+    - schedule:
+        - 2027-01-29
+        - 2027-02-26
+        - 2027-03-19
+        - 2027-04-30
+        - 2027-05-28
+        - 2027-06-25
+        - 2027-07-30
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-10-29
+        - 2027-11-26
+        - 2027-12-17
+
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-10-18
+      description: Mit separater Anmeldung
+
+  special:
+    - schedule:
+        - 2027-05-19
+      station: "Gemeindehaus Platz, Dorfstrasse 16, 8165 Schleinikon"
+      description: "10.30-12.30 Uhr"
