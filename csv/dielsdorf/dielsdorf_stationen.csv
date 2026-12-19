@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"dielsdorf",8157,"RetroMarkt Wertstoffsammelstelle",True,True,True,True,"Gumpenwiesenstrasse 3; Mo-Fr 8-12 und 14.30-18.30 Uhr, Sa 9-16 Uhr"
+"dielsdorf",8157,"Satellitensammelstelle Hinterdorfstrasse",False,True,True,True,"Hinterdorfstrasse, Bahnübergang; Mo-Fr 8-12 und 13-19 Uhr, Sa 8-12 und 13-17 Uhr"
+"dielsdorf",8157,"Satellitensammelstelle Wehntalerstrasse",False,True,True,True,"Wehntalerstrasse, Bushaltestelle Altmoos; Mo-Fr 8-12 und 13-19 Uhr, Sa 8-12 und 13-17 Uhr"
