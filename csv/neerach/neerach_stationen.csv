@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"neerach",8173,"Entsorgungsanlage",True,True,True,False,"Dielsdorferstrasse 2 (Di 16-18, Sa 8-12 Uhr)"
+"neerach",8173,"Altglas Mehrzweckgebäude Sandbuck",False,True,False,False,"Mehrzweckgebäude / Kiesparkplatz"
+"neerach",8173,"Textilcontainer Riedpark",False,False,False,True,"Unterer Parkplatz des Einkaufszentrums Riedpark"
