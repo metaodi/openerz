@@ -84,6 +84,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `duebendorf`
     - `dulliken`
     - `ebikon`
+    - `egg`
     - `eggersriet`
     - `egnach`
     - `elsau`
@@ -98,6 +99,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ermatingen`
     - `erstfeld`
     - `eschenz`
+    - `faellanden`
     - `felben-wellhausen`
     - `felsberg`
     - `ferrera`
@@ -184,9 +186,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `mammern`
     - `masein`
     - `matzingen`
+    - `maur`
     - `meggen`
     - `meierskappel`
     - `menzingen`
+    - `moenchaltorf`
     - `moerschwil`
     - `muellheim`
     - `muensterlingen`
@@ -430,6 +434,7 @@ The collection stations must be available as CSV with the following structure:
     - `duebendorf`
     - `dulliken`
     - `ebikon`
+    - `egg`
     - `eggersriet`
     - `elsau`
     - `embrach`
@@ -440,6 +445,7 @@ The collection stations must be available as CSV with the following structure:
     - `ennetmoos`
     - `erlenbach`
     - `erstfeld`
+    - `faellanden`
     - `felsberg`
     - `feuerthalen`
     - `flerden`
@@ -498,9 +504,11 @@ The collection stations must be available as CSV with the following structure:
     - `maienfeld`
     - `malters`
     - `masein`
+    - `maur`
     - `meggen`
     - `meierskappel`
     - `menzingen`
+    - `moenchaltorf`
     - `moerschwil`
     - `muntogna-da-schons`
     - `muolen`
@@ -731,6 +739,14 @@ Since 2027 Dübendorf no longer publishes ICS files. The collection dates are sc
 The table only contains dates from today on, older dates are kept from the cache.
 The dates of the chipping service (Häckselaktion) are taken from the [Entsorgungskalender (PDF)](https://www.duebendorf.ch/dienstleistungen/133735), the Öki-Bus is generated from the config file [duebendorf.yml](https://github.com/metaodi/openerz/blob/main/config/regions/duebendorf.yml).
 The stations are [published](https://www.duebendorf.ch/abfallorte) as well.
+
+### Egg, Fällanden, Maur and Mönchaltorf
+
+These municipalities of the district of Uster are maintained as rules (or fixed dates) in the config file, based on the waste calendar 2027 of the municipality:
+Egg ([Abfallkalender](https://www.egg.ch/_docn/6437477/Abfallkalender_2026.pdf), scanned PDF, the file under the URL of 2026 contains the calendar 2027; stations from the PDF),
+Fällanden ([Abfallkalender 2027](https://www.faellanden.ch/_doc/7414663), paper is collected by local clubs for the whole municipality; stations from [/abfallorte](https://www.faellanden.ch/abfallorte)) and
+Maur ([Entsorgungskalender 2027](https://www.maur.ch/public/upload/assets/9632/Entsorgungskalender%202027.pdf), the website blocks automated requests with 403).
+Mönchaltorf has no calendar PDF: the script `moenchaltorf.py` reads the [collection table](https://www.moenchaltorf.ch/abfalldaten) (i-web, only dates from today on, older dates are kept from the cache), waste and bulky goods (every Monday), organic waste (every Tuesday from February to November) and cardboard come from rules in [`moenchaltorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/moenchaltorf.yml). The stations are taken from [/abfallorte](https://www.moenchaltorf.ch/abfallorte).
 
 ### Bassersdorf
 

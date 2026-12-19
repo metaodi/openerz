@@ -1,6 +1,6 @@
 ---
-title: "Neu: 12 Gemeinden im Bezirk Dielsdorf"
-description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach sind verfügbar."
+title: "Neu: 16 Gemeinden in den Bezirken Dielsdorf und Uster"
+description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster) sind verfügbar."
 date: 2026-12-20
 categories: [Neue Gemeinde]
 draft: true
@@ -13,5 +13,9 @@ Zu Schöfflisdorf kommen im Zürcher Unterland und im Wehntal zwölf Gemeinden d
 In Dielsdorf (*Zone A* und *Zone B*), Niederhasli und Regensdorf (*Nord* und *Süd*) hängt die Kehrichtabfuhr vom Gebiet ab.
 
 Noch nicht dabei sind Boppelsen, Dällikon, Hüttikon, Niederglatt, Oberglatt, Oberweningen, Otelfingen, Regensberg und Steinmaur: Dort ist der Kalender 2027 noch nicht publiziert. Fehlt deine Gemeinde? [Mach mit!](../mitmachen.qmd)
+
+## Neue Gemeinden im Bezirk Uster
+
+Im Bezirk Uster kommen **Egg**, **Fällanden**, **Maur** und **Mönchaltorf** dazu, ebenfalls mit den Terminen für 2027 und den Sammelstellen. Damit fehlt im Bezirk nur noch Greifensee: Dort ist der Entsorgungskalender 2027 noch nicht publiziert.
 
 [Jetzt Termine ansehen →](../index.qmd#termine)
