@@ -1,0 +1,26 @@
+region: thun
+name: Thun
+canton: BE
+bfs: 942
+area_label: nach Strasse
+area_type: street
+places: [Gwatt, Allmendingen bei Thun, Goldiwil]
+zip: 3600
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/thun.csv
+  areas: cache/thun_areas.csv
+
+# Alle Termine kommen aus dem «Digitalen Abfallkalender» der Stadt Thun: ein ICS pro Strasse, verlinkt auf
+# https://www.thun.ch/abfall («ICS-Datei»), siehe csv/thun/thun.py. Strassenverzeichnis mit Kehrichttag und
+# Kreis für Papier/Karton im Abfallkalender 2027 https://www.thun.ch/_docn/7417678/Abfallkalender_TBA_2027_web.pdf
+# Sperrgut (mit Sperrgutmarke) wird mit dem Kehricht abgeholt. Die Bring- und Holtage fehlen (keine Sammlung).
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~

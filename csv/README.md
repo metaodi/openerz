@@ -296,6 +296,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `teufen`
     - `thal`
     - `thalwil`
+    - `thun`
     - `thundorf`
     - `thusis`
     - `tobel-taegerschen`
@@ -585,6 +586,7 @@ The collection stations must be available as CSV with the following structure:
     - `teufen`
     - `thal`
     - `thalwil`
+    - `thun`
     - `thusis`
     - `tobel-taegerschen`
     - `trogen`
@@ -1308,6 +1310,14 @@ Collection stations are taken from the leaflets and websites of the municipaliti
 
 Rules from the joint collection plans (PDF) of the [Region Maloja](https://www.regio-maloja.ch/abfallbewirtschaftung),
 which run from June to May. Collection stations are taken from the websites of the municipalities.
+
+### Thun
+
+The city of Thun publishes its «Digitaler Abfallkalender» as one ICS file per street (section), linked as «ICS-Datei» on the [waste page](https://www.thun.ch/abfall). The files contain single dates, including the collections moved because of holidays.
+The script [`thun.py`](https://github.com/metaodi/openerz/blob/main/csv/thun/thun.py) reads the ~350 files (with a pause between the requests, minimum interval in `.github/refresh_intervals.yml`) and groups the dates per waste type into tours (household waste Di/Do/Fr/Di + Fr, paper and cardboard Kreis 1/2, weekly cardboard in the old town, organic waste on Tuesday instead of Monday in some streets in spring). The calendar is cached per tour, the mapping street -> tours separately (`cache: areas`, as for `chur`).
+The dates of 2027 match the street directory and the table of paper and cardboard in the [Abfallkalender 2027](https://www.thun.ch/_docn/7417678/Abfallkalender_TBA_2027_web.pdf) (PDF). Bulky goods (with a Sperrgutmarke) are collected with the household waste; the Bring- und Holtage are left out.
+
+The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `thun_stationen.py` (run manually).
 
 ### Chur
 

@@ -10,3 +10,4 @@
 # and `cache`), because a skipped script runs without OPENERZ_REFRESH to list the regions it writes.
 
 zeba: 30  # about 17'000 requests per download; the source blocked the user agent in December 2026
+thun: 7   # about 350 requests per download (one ICS per street), with a pause between the requests
