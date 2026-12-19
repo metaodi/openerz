@@ -1,0 +1,87 @@
+region: niederweningen
+name: Niederweningen
+canton: ZH
+bfs: 91
+zip: 8166
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Niederweningen (Bezirk Dielsdorf)
+# Quelle: Abfallkalender 2027 (PDF, grafisch, Farbraster; die Termine wurden aus den Farben der Tage gelesen und
+# gegen die Legende und die Textseiten abgeglichen)
+# https://www.niederweningen.ch/public/upload/assets/1739/Abfallkalender%202027.pdf
+# Seite: https://www.niederweningen.ch/dienstleistungen.html/25/service/383
+collections:
+  # Kehricht jeden Mittwoch, Sperrgut wöchentlich mit dem Kehricht (Sperrgutmarken); 2027 fällt kein Mittwoch auf einen Feiertag
+  waste:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-12-31
+
+  bulky_goods:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-12-31
+
+  # Grüngut am Dienstag: von März bis November wöchentlich, sonst alle 14 Tage.
+  # Christbäume am 5. und 12. Januar (Dienstag), ausserhalb des 14-Tage-Rhythmus
+  organic:
+    - schedule:
+        - 2027-01-05 # Christbäume
+        - 2027-01-12 # Christbäume
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-02 until 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+
+  # Papier alle zwei Monate am Donnerstag
+  paper:
+    - schedule:
+        - 2027-01-07
+        - 2027-03-04
+        - 2027-05-13
+        - 2027-07-01
+        - 2027-09-02
+        - 2027-11-04
+
+  # Karton am Donnerstag (9 Termine, keiner im April, August und Oktober)
+  cardboard:
+    - schedule:
+        - 2027-01-21
+        - 2027-02-18
+        - 2027-03-18
+        - 2027-05-20
+        - 2027-06-17
+        - 2027-07-22
+        - 2027-09-23
+        - 2027-11-25
+        - 2027-12-16
+
+  # Häckseldienst (Di und Mi), Anmeldung nötig
+  chipping_service:
+    - schedule:
+        - 2027-03-16
+        - 2027-03-17
+        - 2027-04-13
+        - 2027-04-14
+        - 2027-10-19
+        - 2027-10-20
+        - 2027-11-16
+        - 2027-11-17
+      station: "Werkhof, Dorfstrasse 22, 8166 Niederweningen"
+
+  # Sonderabfall, auch die Termine der Nachbargemeinden stehen im Kalender
+  special:
+    - schedule:
+        - 2027-02-09
+      description: "Niederweningen, Kiesparkplatz Gemeindehaus, 08:00 bis 11:30 Uhr"
+    - schedule:
+        - 2027-05-19
+      description: "Schleinikon, Gemeindehaus-Platz, 10:30 bis 12:30 Uhr"
+    - schedule:
+        - 2027-09-22
+      description: "Schöfflisdorf, Werkhof Schöfflisdorf, 10:30 bis 12:30 Uhr"
+    - schedule:
+        - 2027-10-30
+      description: "Oberweningen, Werkhof Schöfflisdorf, 08:00 bis 11:30 Uhr"

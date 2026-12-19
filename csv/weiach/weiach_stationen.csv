@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"weiach",8187,"Entsorgungsstelle Weiach",True,True,True,True,"Grubenweg 6; betreuter Bereich (Altöl, Metalle, Kleider und Schuhe) Mi 16-18 Uhr, Sa 9-11.30 Uhr; frei zugänglicher Bereich (Glas, Aluminium und Stahlblech) Mo-Fr 7-12 und 13-20 Uhr, Sa 7-12 und 13-19 Uhr"
+"weiach",8187,"TellTex-Container LANDI SURB",False,False,False,True,"Bei der LANDI SURB, 24/7"
+"weiach",8187,"TEXAID-Container Migrol-Tankstelle",False,False,False,True,"Bei der Migrol-Tankstelle, 24/7"

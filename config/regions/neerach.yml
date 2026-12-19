@@ -1,0 +1,44 @@
+region: neerach
+name: Neerach
+canton: ZH
+bfs: 88
+zip: 8173
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Abfallkalender 2027: https://www.neerach.ch/public/upload/assets/3651/Abfallkalender%202027.pdf
+# Merkblatt: https://www.neerach.ch/public/upload/assets/3143/Merkblatt%20Abfallentsorgung.pdf
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      # 2027 fällt kein Feiertag auf einen Mittwoch
+      exclude: ~
+
+  organic:
+    - schedule:
+        - every 1st and 3rd Wednesday in Jan
+        - every 1st and 3rd Wednesday in Feb
+        - weekly every Wednesday from 2027-03-01 until 2027-11-30
+        - every 1st and 3rd Wednesday in Dec
+      exclude: ~
+
+  paper:
+    - schedule:
+        - 2027-02-06
+        - 2027-06-05
+        - 2027-10-02
+
+  chipping_service:
+    - schedule:
+        - 2027-03-19
+        - 2027-04-23
+        - 2027-09-03
+        - 2027-10-01
+        - 2027-10-29
+
+  special:
+    - schedule:
+        - 2027-09-10
+      station: "Entsorgungsanlage, Dielsdorferstrasse 2, 8173 Neerach"

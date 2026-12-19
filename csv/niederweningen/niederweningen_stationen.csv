@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"niederweningen",8166,"Werkhof",True,True,True,True,"Dorfstrasse 22; Mo-Fr 7:30-19:30 Uhr, Sa 7:30-17:30 Uhr; Altöl, Altglas, Aluminium/Weissblech/Kleinmetall, Textilien (Sammelcontainer TEXAID)"
+"niederweningen",8166,"Sammelcontainer Bahnhof Dorf",False,False,False,True,"Textilien (TEXAID), Bahnhof Dorf"

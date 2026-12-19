@@ -1,0 +1,65 @@
+region: buchs-zh
+name: Buchs (ZH)
+canton: ZH
+bfs: 83
+zip: 8107
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst am 2026-12-19)
+start_date: 2026-12-19
+end_date: 2027-12-31
+status: done
+
+# Buchs (ZH), Bezirk Dielsdorf, Kehrichtverband IGKSG.
+# Quelle: https://www.buchs-zh.ch/abfalldaten (i-web-Tabelle der regelmässigen Sammlungen mit Regeltexten und Einzeldaten)
+# Sammelstellen: https://www.buchs-zh.ch/abfallarten
+collections:
+  # Kehricht jeden Montag, Verschiebung an Feiertagen laut Tabelle der Gemeinde:
+  # Ostermontag 29.03.2027 -> Dienstag 30.03.2027, Pfingstmontag 17.05.2027 -> Dienstag 18.05.2027.
+  # Sperrgut wird mit den Kehrichttouren (montags) mitgenommen.
+  waste:
+    - schedule: &kehricht
+        - every Monday from 2026-12-19 until 2027-12-31
+      holiday_replacement: &kehricht_ersatz
+        default: next day
+        2027-03-29: 2027-03-30 # Ostermontag
+        2027-05-17: 2027-05-18 # Pfingstmontag
+      exclude: &kehricht_exclude
+        - holidays
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+      exclude: *kehricht_exclude
+
+  # Grüngut jeden Dienstag; Dezember bis Februar nur alle zwei Wochen.
+  # Dezember 2027 ist in der Quelle noch nicht genannt (nach dem Muster 14-täglich angenommen).
+  organic:
+    - schedule:
+        - 2026-12-22
+        - 2027-01-05
+        - 2027-01-19 # auch Christbäume
+        - 2027-02-02
+        - 2027-02-16
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-07
+        - 2027-12-21
+
+  # Altpapier und Karton: Samstage laut Tabelle der Gemeinde
+  paper:
+    - schedule:
+        - 2027-01-23
+        - 2027-02-13
+        - 2027-04-17
+        - 2027-06-12
+        - 2027-08-28
+        - 2027-10-30
+        - 2027-12-11
+
+  cardboard:
+    - schedule:
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-05-22
+        - 2027-06-26
+        - 2027-08-21
+        - 2027-10-02
+        - 2027-12-04

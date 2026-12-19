@@ -1,0 +1,73 @@
+region: bachs
+name: Bachs
+canton: ZH
+bfs: 81
+zip: 8164
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bachs (Bezirk Dielsdorf), Zürcher-Unterländer Gebührensack.
+# Quelle: Abfall-Kalender 2027 (grafisch, Terminübersicht auf Seite 2 des PDFs, aus den Symbolen abgelesen)
+# https://www.bachs.ch/wp-content/uploads/2026/11/202611_Entsorgungskalender_2027_Bachs.pdf
+# Seite: https://www.bachs.ch/entsorgung/
+# Alle Termine liegen auf Mittwochen und Samstagen, kein Feiertag fällt auf einen Abfuhrtag.
+collections:
+  # Hauskehricht jeden Mittwoch (6.1. bis 29.12.)
+  waste:
+    - schedule:
+        - every Wednesday from 2027-01-06 until 2027-12-29
+      exclude: [holidays]
+
+  # Bioabfall/Grüngut (Container) mittwochs: im Winter nur vereinzelt, ab 24.3. bis 24.11. wöchentlich
+  organic:
+    - schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - every Wednesday from 2027-03-24 until 2027-11-24
+        - 2027-12-22
+      exclude: [holidays]
+
+  paper:
+    - schedule:
+        - 2027-01-16
+        - 2027-03-13
+        - 2027-06-05
+        - 2027-10-30
+
+  cardboard:
+    - schedule:
+        - 2027-01-16
+        - 2027-03-13
+        - 2027-06-05
+        - 2027-10-30
+
+  # Häckseldienst: je eine Woche (Mo bis Fr), Anmeldung über das Mitteilungsblatt
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-03-16
+        - 2027-03-17
+        - 2027-03-18
+        - 2027-03-19
+        - 2027-10-25
+        - 2027-10-26
+        - 2027-10-27
+        - 2027-10-28
+        - 2027-10-29
+      description: "Vor dem Haus oder nach Absprache, Anmeldetalon im Mitteilungsblatt"
+
+  # Altmetallsammlung 13.00 bis 14.00 Uhr (Anmeldetalon im Mitteilungsblatt)
+  metal:
+    - schedule:
+        - 2027-03-03
+        - 2027-11-03
+      description: "Altmetallsammlung 13.00 bis 14.00 Uhr, Werkhof Bachs, Bachsertalstrasse 3"
+
+  # Sonderabfallsammlung in Bachs 8.00 bis 10.00 Uhr
+  special:
+    - schedule:
+        - 2027-05-19
+      description: "Sonderabfallsammlung 8.00 bis 10.00 Uhr, Werkhof Bachs, Bachsertalstrasse 3"

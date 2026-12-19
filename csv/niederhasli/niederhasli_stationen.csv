@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"niederhasli",8155,"Recyclinghof",True,True,True,True,"Industriestrasse 15, 8155 Niederhasli; Di-Fr 16-18 Uhr, Sa 9-12 Uhr"
+"niederhasli",8155,"Sammelstelle Niederhasli Postweg",False,True,True,False,"Postweg, beim Lehrer-Keller-Haus, 8155 Niederhasli; Mo-Sa 7-12 und 13-20 Uhr"
+"niederhasli",8156,"Sammelstelle Oberhasli Parkplatz Schulweg",False,True,True,True,"Parkplatz Schulweg, 8156 Oberhasli; Mo-Sa 7-12 und 13-20 Uhr"
+"niederhasli",8155,"Sammelstelle Nassenwil Parkplatz Buchserstrasse",False,True,True,True,"Parkplatz Buchserstrasse, Nassenwil; Mo-Sa 7-12 und 13-20 Uhr"

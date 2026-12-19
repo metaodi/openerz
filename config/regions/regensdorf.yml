@@ -1,0 +1,21 @@
+region: regensdorf
+name: Regensdorf
+canton: ZH
+bfs: 96
+area_label: Tour Nord und Süd
+zip: 8105
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/regensdorf.csv
+
+# Alle Termine kommen aus den beiden ICS-Kalendern (Tour Nord und Süd, Süd = südlich der Bahnlinie) der Dienstleistung
+# «Entsorgungskalender» https://www.regensdorf.ch/_rtr/dienst_11209 (regensdorf.py).
+collections:
+  waste: ~
+  organic: ~
+  cardboard: ~
+  paper: ~
+  special: ~
+  chipping_service: ~

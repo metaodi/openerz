@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of 12 municipalities of the district of Dielsdorf (ZH, #229) for 2027: `bachs`, `buchs-zh`, `daenikon`, `dielsdorf` (areas `Zone A` and `Zone B`), `neerach`, `niederhasli` (areas `Nord` and `Süd`), `niederweningen`, `ruemlang`, `schleinikon`, `stadel` and `weiach` based on rules from the waste calendars (PDF) and the collection table (Buchs ZH), and `regensdorf` (areas `Nord` and `Süd`) based on the ICS files of the municipality (script `csv/regensdorf/regensdorf.py`), all with collection stations
 - New region `winkel` (Winkel ZH, district of Bülach, #260) based on rules from the Abfallkalender 2026/2027 (PDF), with collection stations
 - Minimum interval per region script in the workflow `refresh_data.yml` (`.github/refresh_intervals.yml`, `refresh_schedule.py`): scripts of sensitive sources (for now `zeba`, about 17'000 requests per download) are only downloaded if their last successful download is older than the interval (30 days), otherwise their regions are reported as skipped (`compare_data.py --skipped`). Scripts named in `script_regions` and runs with the new input `ignore_intervals` are not skipped
 - Input `script_regions` of the workflow `refresh_data.yml`: on manual runs, only the given region scripts (e.g. `zimmerberg real`) are downloaded and compared (`compare_data.py --only-downloaded`), the pull request uses its own branch `data-update-<names>`
