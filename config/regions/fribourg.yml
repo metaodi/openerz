@@ -1,0 +1,38 @@
+region: fribourg
+name: Fribourg
+canton: FR
+bfs: 2196
+places: [Fribourg/Freiburg, Bourguillon]
+zip: 1700
+# Feiertage laut Abfallkalender 2026 der Stadt (mit Mariä Empfängnis, die in der Kantonsliste für FR fehlt)
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Fronleichnam, Nationalfeiertag, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag]
+start_date: 2026-01-01
+end_date: 2027-12-31
+status: done
+
+# Ville de Fribourg, Gestion des déchets: https://www.ville-fribourg.ch/dechets
+# Calendrier des déchets 2026: https://www.ville-fribourg.ch/sites/default/files/2026-01/calendrier_dechet_2026.pdf
+# Feste Wochentage für die ganze Stadt, in der Zone centre-ville gilt nur eine spätere Uhrzeit (9.00 statt 6.45 Uhr).
+# An Feiertagen wird nicht gesammelt und nicht ersetzt («Pas de ramassage les jours fériés et ils ne sont pas
+# remplacés»). Der Kalender 2027 ist noch nicht publiziert (Stand 19.12.2026): 2027 folgt denselben Regeln, beim
+# Erscheinen prüfen.
+collections:
+  # Ordures ménagères (sacs bleus officiels): lundi et jeudi
+  waste:
+    - schedule:
+        - every Monday from 2026-01-01 until 2027-12-31
+        - every Thursday from 2026-01-01 until 2027-12-31
+  # Papier et carton: tous les mercredis
+  paper:
+    - schedule: &papier
+        - every Wednesday from 2026-01-01 until 2027-12-31
+  cardboard:
+    - schedule: *papier
+  # Déchets organiques (container vert): tous les mardis
+  organic:
+    - schedule:
+        - every Tuesday from 2026-01-01 until 2027-12-31
+
+exclude:
+  - holidays

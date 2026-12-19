@@ -107,6 +107,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `flueelen`
     - `frauenfeld`
     - `freienbach`
+    - `fribourg`
     - `fuerstenau`
     - `fulenbach`
     - `gachnang`
@@ -447,6 +448,7 @@ The collection stations must be available as CSV with the following structure:
     - `flerden`
     - `flueelen`
     - `freienbach`
+    - `fribourg`
     - `fulenbach`
     - `gais`
     - `gaiserwald`
@@ -953,6 +955,13 @@ Winkel publishes a yearly Abfallkalender as PDF ([2026](https://www.winkel.ch/_d
 The dates of cardboard, paper, chipping service and special waste are also listed in the [collection table](https://www.winkel.ch/abfalldaten) (i-web, only future dates).
 The data is transferred manually into rules in the config file [`winkel.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/winkel.yml).
 The collection stations are taken from the [list of collection points](https://www.winkel.ch/abfallorte) on the municipality website.
+
+### Fribourg
+
+The city of Fribourg collects on fixed weekdays in the whole city (household waste Monday and Thursday, paper and cardboard Wednesday, organic waste Tuesday; in the zone centre-ville only the time differs), see the page [Gestion des déchets](https://www.ville-fribourg.ch/dechets).
+According to the [Calendrier des déchets 2026](https://www.ville-fribourg.ch/sites/default/files/2026-01/calendrier_dechet_2026.pdf) (PDF) there is no collection on holidays and the dates are not replaced; the holidays of the region (with the Immaculate Conception on 8 December) are listed in [`fribourg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/fribourg.yml).
+The dates of 2027 follow the same rules (calendar 2027 not yet published in December 2026).
+The collection stations are the [15 points de récolte](https://www.ville-fribourg.ch/dechets/points-recolte) and the Déchetterie des Neigles.
 
 ### Municipalities of the district of Dielsdorf
 
