@@ -3,6 +3,7 @@
 Quellen (data.geo.admin.ch):
 - swissBOUNDARIES3D (Gemeinden mit BFS-Nr., Bezirk, Kanton, Einwohnerzahl)
 - Amtliches Ortschaftenverzeichnis (PLZ pro Gemeinde)
+- BFS-Raumgliederungen (statistische Städte 2020, Spalte `raumtyp`)
 
 Die Recherche-Spalten (quelle_url, format, ...) werden bei einem erneuten Lauf
 beibehalten, nur die Stammdaten werden neu geschrieben.
@@ -10,10 +11,11 @@ beibehalten, nur die Stammdaten werden neu geschrieben.
 Aufruf: uv run research/build_gemeinden.py [KANTON | GEMEINDE ...]   (Standard: ZH)
 KANTON ist ein Kantonskürzel (z.B. AG), GEMEINDE ein Name (z.B. Würenlos, bei gleichnamigen
 Gemeinden mit Kanton: "Wangen (SZ)") oder eine BFS-Nummer: dann wird nur diese Gemeinde aufgenommen.
-Integrierte Regionen und bereits erfasste Gemeinden werden immer aufgenommen.
+Integrierte Regionen, statistische Städte und bereits erfasste Gemeinden werden immer aufgenommen.
 """
 
 import csv
+import datetime
 import glob
 import io
 import os
@@ -31,11 +33,13 @@ PLZ_URL = (
     "https://data.geo.admin.ch/ch.swisstopo-vd.ortschaftenverzeichnis_plz/"
     "ortschaftenverzeichnis_plz/ortschaftenverzeichnis_plz_2056.csv.zip"
 )
+# BFS application "Raumgliederungen der Schweiz", all levels per municipality (STADTE2020 = statistische Städte)
+LEVELS_URL = "https://www.agvchapp.bfs.admin.ch/api/communes/levels?date={date}&labelLanguages=de"
 HERE = os.path.dirname(os.path.abspath(__file__))
 CSV_PATH = os.path.join(HERE, "gemeinden.csv")
 REGIONS_DIR = os.path.join(HERE, "..", "config", "regions")
 
-BASE_COLUMNS = ["bfs_nr", "gemeinde", "kanton", "bezirk", "einwohner", "plz"]
+BASE_COLUMNS = ["bfs_nr", "gemeinde", "kanton", "bezirk", "einwohner", "plz", "raumtyp"]
 RESEARCH_COLUMNS = [
     "openerz_region",
     "status",
@@ -90,6 +94,15 @@ def load_plz():
     return plz, canton
 
 
+def load_cities():
+    """BFS numbers of the statistical cities (BFS typology "Statistische Städte 2020")."""
+    url = LEVELS_URL.format(date=datetime.date.today().strftime("%d-%m-%Y"))
+    resp = requests.get(url, timeout=120)
+    resp.raise_for_status()
+    reader = csv.DictReader(io.StringIO(resp.content.decode("utf-8-sig")))
+    return {int(r["BfsCode"]) for r in reader if r["STADTE2020"] == "1"}
+
+
 def load_regions():
     regions = {}
     for path in sorted(glob.glob(os.path.join(REGIONS_DIR, "*.yml"))):
@@ -125,6 +138,7 @@ def matches(gemeinde, bfs, name, kanton):
 def main():
     cantons, gemeinden = split_args(sys.argv[1:])
     plz, canton_of = load_plz()
+    cities = load_cities()
     with tempfile.TemporaryDirectory() as tmp:
         munis = load_municipalities(tmp)
 
@@ -144,8 +158,8 @@ def main():
     out = []
     for bfs, name, _, bezirk, einwohner in munis:
         kanton = canton_of.get(bfs)
-        # integrated regions are always listed, other municipalities only for the given cantons or names
-        wanted = any(matches(g, bfs, name, kanton) for g in gemeinden)
+        # integrated regions and cities are always listed, other municipalities only for the given cantons or names
+        wanted = any(matches(g, bfs, name, kanton) for g in gemeinden) or bfs in cities
         if kanton not in cantons and not wanted and bfs not in existing and bfs not in region_by_bfs:
             continue
         row = {c: "" for c in COLUMNS}
@@ -157,6 +171,7 @@ def main():
             bezirk=bezirk or "",
             einwohner=einwohner or "",
             plz=" ".join(sorted(plz.get(bfs, []))),
+            raumtyp="Stadt" if bfs in cities else "Gemeinde",
         )
         if bfs in region_by_bfs:
             row["openerz_region"] = region_by_bfs[bfs]

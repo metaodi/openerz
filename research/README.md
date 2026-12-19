@@ -17,11 +17,13 @@ uv run research/build_gemeinden.py Würenlos # nur eine Gemeinde (Name, "Wangen 
 
 Ein erneuter Lauf aktualisiert nur die Stammdaten. Die Recherche-Spalten bleiben erhalten.
 Gemeinden mit einer Config in `config/regions/` werden automatisch als `integriert` markiert und immer aufgenommen,
-auch wenn ihr Kanton nicht angegeben ist (z.B. die REAL-Gemeinden im Kanton Luzern).
+auch wenn ihr Kanton nicht angegeben ist (z.B. die REAL-Gemeinden im Kanton Luzern). Ebenso alle statistischen
+Städte des BFS (Typologie «Statistische Städte 2020» aus den [Raumgliederungen](https://www.agvchapp.bfs.admin.ch/de/typologies/query)).
 
 | Spalte | Inhalt |
 |---|---|
 | `bfs_nr`, `gemeinde`, `kanton`, `bezirk`, `einwohner`, `plz` | Stammdaten (generiert) |
+| `raumtyp` | `Stadt` (statistische Stadt des BFS) oder `Gemeinde` (generiert) |
 | `openerz_region` | Name der Region in `config/regions/`, falls integriert |
 | `status` | `offen`, `recherchiert`, `kandidat`, `ungeeignet`, `integriert` |
 | `quelle_url` | beste gefundene Quelle für den Kalender |
