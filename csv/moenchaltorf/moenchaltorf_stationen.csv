@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"moenchaltorf",8617,"Werkhof Mönchaltorf",True,True,True,True,"Gossauerstrasse 21 (Hauptsammelstelle; Mo 16.30-18.00, Mi 15.00-18.00, Sa 9.00-12.00 Uhr)"
+"moenchaltorf",8617,"Kläranlage Mönchaltorf",False,True,True,True,"Seestrasse 33 (Unterflur, Mo-Sa 7.00-19.00 Uhr)"
+"moenchaltorf",8617,"Abfallsammelstelle Langenmatt",False,True,True,True,"Langenmattstrasse 11 (Unterflur, Mo-Sa 7.00-19.00 Uhr)"

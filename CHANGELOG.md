@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of 4 municipalities of the district of Uster (ZH, #229) for 2027: `egg` and `maur` based on rules from the waste calendars (PDF), `faellanden` based on rules from the Abfallkalender 2027 (PDF, paper collected by local clubs for the whole municipality), and `moenchaltorf` based on the collection table on the municipality website plus rules for waste, bulky goods, organic waste and cardboard (script `csv/moenchaltorf/moenchaltorf.py`), all with collection stations
 - New region `biel` (Biel/Bienne BE) for 2027 from the public Google calendars of the four collection districts (areas `Kreis 1`–`Kreis 4`, script `biel.py`), checked against the Abfuhrplan 2027 (PDF); stations from recycling-map.ch (incomplete)
 - New region `fribourg` (Ville de Fribourg FR) for 2026 and 2027 based on rules from the website and the Calendrier des déchets 2026 (fixed weekdays for the whole city, no collection on holidays and no replacement; 2027 not yet published), with the 15 points de récolte and the Déchetterie des Neigles
 - New region `thun` (Stadt Thun BE) for 2027 from the ICS files per street of the «Digitaler Abfallkalender» (script `thun.py`, areas per street, calendar cached per tour with `cache: areas`), checked against the Abfallkalender 2027 (PDF); minimum interval of 7 days in `refresh_data.yml`; stations from recycling-map.ch

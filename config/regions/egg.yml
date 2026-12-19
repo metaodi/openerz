@@ -1,0 +1,80 @@
+region: egg
+name: Egg
+canton: ZH
+bfs: 192
+area_label: Egg, Esslingen und Hinteregg
+places: [Esslingen, Hinteregg]
+zip: 8132
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Egg ZH (Bezirk Uster, mit Esslingen und Hinteregg, ein Kalender für die ganze Gemeinde).
+# Quelle: Abfallkalender 2027 (A3-PDF, gescannt, 2 Seiten), https://www.egg.ch/_docn/6437477/Abfallkalender_2026.pdf
+# (die Datei unter der 2026er-URL enthält den Kalender 2027, Stand 19.12.2026);
+# Termine-Tabelle https://www.egg.ch/abfallsammlungen, Regeln https://www.egg.ch/entsorgung/79702 (Kehricht/Sperrgut
+# Donnerstag, Grüngut Dienstag) und https://www.egg.ch/entsorgung/83776 (Abfallarten).
+# Einzige Ausnahme beim Kehricht: Auffahrt (Do 6.5.) wird am Samstag 8.5. abgeholt. Weitere Feiertage fallen 2027
+# nicht auf einen Dienstag oder Donnerstag.
+# Die Christbaumsammlung (Gratis-Abfuhr 5.1., 12.1. und 28.12.2027, jeweils Dienstag) fällt mit der Grüngutabfuhr zusammen.
+collections:
+  # Hauskehricht jeden Donnerstag
+  waste:
+    - schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-08 # Ersatz für Auffahrt (Do 6.5.)
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  # Sperrgut (nur brennbares Material) zusammen mit dem Hauskehricht
+  bulky_goods:
+    - schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-08 # Ersatz für Auffahrt (Do 6.5.)
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  # Garten- und Küchenabfälle jeden Dienstag
+  organic:
+    - schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+
+  # Häckseldienst Frühling (KW 14) und Herbst (KW 42), Egg, Esslingen und Hinteregg, nur auf Anmeldung
+  chipping_service:
+    - schedule:
+        - 2027-04-05
+        - 2027-04-06
+        - 2027-04-07
+        - 2027-04-08
+        - 2027-04-09
+      description: "Egg, Esslingen, Hinteregg (KW 14), Anmeldung bis 19. März"
+    - schedule:
+        - 2027-10-18
+        - 2027-10-19
+        - 2027-10-20
+        - 2027-10-21
+        - 2027-10-22
+      description: "Egg, Esslingen, Hinteregg (KW 42), Anmeldung bis 1. Oktober"
+
+  # Kartonsammlung jeweils am Freitag (bis 07.00 Uhr bereitstellen)
+  cardboard:
+    - schedule:
+        - 2027-01-29
+        - 2027-04-09
+        - 2027-07-23
+        - 2027-10-22
+
+  # Papiersammlung jeweils am Montag (bis 07.00 Uhr bereitstellen)
+  paper:
+    - schedule:
+        - 2027-03-15
+        - 2027-09-13
+
+  # Sonderabfall
+  special:
+    - schedule:
+        - 2027-06-26
+      description: "Sammelstelle Werkhof Egg, Gewerbestrasse 15, 08:00 bis 11:30 Uhr"
+    - schedule:
+        - 2027-10-29
+      description: "Bahnhof Esslingen, 08:00 bis 11:30 Uhr"

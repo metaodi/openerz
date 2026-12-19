@@ -23,6 +23,7 @@ csv/**/*.ics
 !csv/dietlikon/dietlikon_stationen.csv
 !csv/dietwil/dietwil_stationen.csv
 !csv/duebendorf/duebendorf_stationen.csv
+!csv/egg/egg_stationen.csv
 !csv/dulliken/dulliken_stationen.csv
 !csv/ebikon/ebikon_stationen.csv
 !csv/elsau/elsau_stationen.csv
@@ -83,6 +84,7 @@ csv/**/*.ics
 !csv/thalwil/thalwil_stationen.csv
 !csv/udligenswil/udligenswil_stationen.csv
 !csv/uetikon/uetikon_stationen.csv
+!csv/moenchaltorf/moenchaltorf_stationen.csv
 !csv/oberwil-bl/oberwil-bl_stationen.csv
 !csv/aesch-bl/aesch-bl_stationen.csv
 !csv/muttenz/muttenz_stationen.csv
@@ -118,6 +120,7 @@ csv/**/*.ics
 !csv/oberkirch/oberkirch_stationen.csv
 !csv/herrliberg/herrliberg_stationen.csv
 !csv/schoenenwerd/schoenenwerd_stationen.csv
+!csv/maur/maur_stationen.csv
 
 # Quarto website (docs/)
 docs/_site/
@@ -259,6 +262,7 @@ docs/**/*.quarto_ipynb
 !csv/buchs-zh/buchs-zh_stationen.csv
 !csv/daenikon/daenikon_stationen.csv
 !csv/dielsdorf/dielsdorf_stationen.csv
+!csv/faellanden/faellanden_stationen.csv
 !csv/neerach/neerach_stationen.csv
 !csv/niederhasli/niederhasli_stationen.csv
 !csv/niederweningen/niederweningen_stationen.csv
