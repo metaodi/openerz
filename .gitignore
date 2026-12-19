@@ -119,6 +119,7 @@ csv/**/*.ics
 !csv/oberkirch/oberkirch_stationen.csv
 !csv/herrliberg/herrliberg_stationen.csv
 !csv/schoenenwerd/schoenenwerd_stationen.csv
+!csv/maur/maur_stationen.csv
 
 # Quarto website (docs/)
 docs/_site/

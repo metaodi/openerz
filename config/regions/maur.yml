@@ -1,0 +1,104 @@
+region: maur
+name: Maur
+canton: ZH
+bfs: 195
+area_label: Maur, Ebmatingen, Binz, Forch, Aesch, Uessikon
+places: [Ebmatingen, Binz, Forch, Aesch, Uessikon, Scheuren]
+zip: 8124
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Maur (Bezirk Uster) mit Ebmatingen, Binz, Forch, Aesch, Uessikon und Scheuren, ein Kalender für das ganze Gemeindegebiet.
+# Quelle: Entsorgungskalender 2027
+# https://www.maur.ch/public/upload/assets/9632/Entsorgungskalender%202027.pdf
+collections:
+  # Kehricht jeden Freitag, an Neujahr keine Abfuhr.
+  # Karfreitag (26.3.) wird am Mittwoch davor (24.3.) abgeholt (so im Kalender eingetragen).
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-24
+        default: none
+
+  # Sperrgut zusammen mit dem Kehricht (Sperrgutmarken)
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement:
+        Karfreitag: 2027-03-24
+        default: none
+
+  # Grüngut am Dienstag: Januar/Februar und Dezember vierzehntäglich, März bis November wöchentlich.
+  # Im Januar gratis Christbaumabfuhr.
+  organic:
+    - schedule:
+        - every 2nd and 4th Tuesday in Jan
+      description: "Grüngut und gratis Christbaumabfuhr"
+    - schedule:
+        - every 2nd and 4th Tuesday in Feb
+        - weekly every Tuesday from 2027-03-02 until 2027-11-30
+        - every 1st and 3rd Tuesday in Dec
+
+  # Karton am Mittwoch (unregelmässig, meist 2. Mittwoch)
+  cardboard:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-14
+        - 2027-05-12
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-06
+        - 2027-11-10
+        - 2027-12-15
+
+  # Papiersammlung am Samstag
+  paper:
+    - schedule:
+        - 2027-02-06
+        - 2027-04-03
+        - 2027-06-05
+        - 2027-07-10
+        - 2027-08-28
+        - 2027-10-30
+        - 2027-12-04
+
+  # Metallsammlung am Donnerstag
+  metal:
+    - schedule:
+        - 2027-01-07
+        - 2027-04-08
+        - 2027-07-08
+        - 2027-11-04
+
+  # Häcksel-Service (Matthias Morf, Anmeldung bis 7 Tage vorher, Tel. 044 980 14 29 oder www.maur.ch),
+  # je Gebiet während der Woche ab dem Montag
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-10-18
+      description: "Häcksel-Service ab Montag in Ebmatingen, Maur und Uessikon, Anmeldung bis 7 Tage vorher: Matthias Morf, 044 980 14 29 oder www.maur.ch"
+    - schedule:
+        - 2027-03-22
+        - 2027-10-25
+      description: "Häcksel-Service ab Montag in Forch, Aesch, Scheuren und Binz, Anmeldung bis 7 Tage vorher: Matthias Morf, 044 980 14 29 oder www.maur.ch"
+    - schedule:
+        - 2027-05-31
+      description: "Häcksel-Service ab Montag im ganzen Gemeindegebiet, Anmeldung bis 7 Tage vorher: Matthias Morf, 044 980 14 29 oder www.maur.ch"
+
+  # Sonderabfallsammlung (jeweils 08.00 bis 11.30 Uhr)
+  special:
+    - schedule:
+        - 2027-04-23
+      station: "Parkplatz Schulhaus Looren, Looren 1, 8127 Forch"
+    - schedule:
+        - 2027-09-25
+      station: "Parkplatz Gemeindeverwaltung, Zürichstrasse 8, 8124 Maur"
+
+# Keine Abfuhr an Feiertagen (Ersatz nur Karfreitag, siehe oben)
+exclude:
+  - holidays
