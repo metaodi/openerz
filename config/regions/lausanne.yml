@@ -1,0 +1,97 @@
+region: lausanne
+name: Lausanne
+canton: VD
+bfs: 5586
+area_label: Zone 1 à 6 (3A et 3B)
+zip: 1003
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Calendrier des déchets 2027» (PDF, 28 S.)
+# https://www.lausanne.ch/dam/jcr:1df8a0cc-4c5d-4df1-a0f5-d141e87ac3c5/PUR-LAUSANNE-CALENDRIER-DECHETS-2027.pdf
+# und Online-Kalender pro Adresse https://www.lausanne.ch/calendrier-des-dechets (App-API, 2027 noch unvollständig).
+# Die Zone pro Strasse steht im Strassenindex des PDFs (S. 12-14) bzw. im Online-Kalender.
+# Zonen 3A und 3B haben denselben Kalender (getrennt belassen, damit man die Zone aus dem PDF wiederfindet).
+# Sammlung vor der Haustür, Container bis 6 Uhr (frühestens 12 Stunden vorher) bereitstellen.
+# Kehricht (Déchets incinérables) und Papier & Karton zweimal pro Woche, Grünabfuhr (Biodéchets) einmal pro Woche.
+# Feiertage 2027 (VD): Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Bettagsmontag (20.9.2027).
+# Kehricht und Papier & Karton (zweimal pro Woche) fallen an Feiertagen ersatzlos aus, die Grünabfuhr (einmal pro
+# Woche) wird verschoben (Ersatztermine laut Jahresraster im PDF, jeweils auf den Mittwoch).
+# Neujahr 2027 (Fr): Die Grünabfuhr der Zone 3 wäre am 30.12.2026 (vor start_date), nicht enthalten.
+# Die Glassammlung (Verre, wöchentlich bzw. in Zone 5 und 6 am 2. und letzten Mittwoch im Monat) und die mobilen
+# Déchèteries fehlen: Glas ist keine Abfallart in OpenERZ, die mobilen Déchèteries sind keine Haustürsammlung.
+collections:
+  waste:
+    - area: Zone 1
+      schedule: &mo-do
+        - weekly every Monday
+        - weekly every Thursday
+    - area: Zone 2
+      schedule: *mo-do
+    - area: Zone 3A
+      schedule: &di-fr
+        - weekly every Tuesday
+        - weekly every Friday
+    - area: Zone 3B
+      schedule: *di-fr
+    - area: Zone 4
+      schedule: *di-fr
+    - area: Zone 5
+      schedule: &mi
+        - weekly every Wednesday
+    - area: Zone 6
+      schedule: *mi
+  # Papier und Karton werden gemeinsam gesammelt, am gleichen Tag wie der Kehricht
+  paper: &papier
+    - area: Zone 1
+      schedule: *mo-do
+    - area: Zone 2
+      schedule: *mo-do
+    - area: Zone 3A
+      schedule: *di-fr
+    - area: Zone 3B
+      schedule: *di-fr
+    - area: Zone 4
+      schedule: *di-fr
+    - area: Zone 5
+      schedule: *mi
+    - area: Zone 6
+      schedule: *mi
+
+  cardboard: *papier
+
+  organic:
+    - area: Zone 1
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-05 # Auffahrt
+    - area: Zone 2
+      schedule:
+        - weekly every Wednesday
+    - area: Zone 3A
+      schedule: &organic-fr
+        - weekly every Friday
+      holiday_replacement: &organic-fr-repl
+        2027-03-26: 2027-03-24 # Karfreitag
+        2027-01-01: none       # Neujahr: Ersatz am 30.12.2026 (vor start_date)
+    - area: Zone 3B
+      schedule: *organic-fr
+      holiday_replacement: *organic-fr-repl
+    - area: Zone 4
+      schedule:
+        - weekly every Monday
+        - 2027-09-22 # Ersatz für Bettagsmontag (20.9., ausgeschlossen)
+      holiday_replacement:
+        2027-03-29: 2027-03-31 # Ostermontag
+        2027-05-17: 2027-05-19 # Pfingstmontag
+    - area: Zone 5
+      schedule: *mi
+    - area: Zone 6
+      schedule: *mi
+
+# Bettagsmontag (Montag nach dem 3. Sonntag im September) steht nicht in config/holidays.yml
+exclude:
+  - holidays
+  - 2027-09-20
