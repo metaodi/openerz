@@ -40,6 +40,10 @@ def applies(entry, canton):
 def holiday_date(entry, year):
     if "easter" in entry:
         return easter(year) + timedelta(days=entry["easter"])
+    if "sunday" in entry:
+        first = date(year, entry["sunday"]["month"], 1)
+        sunday = first + timedelta(days=(6 - first.weekday()) % 7 + 7 * (entry["sunday"]["nth"] - 1))
+        return sunday + timedelta(days=entry.get("offset", 0))
     month, day = (int(p) for p in entry["date"].split("-"))
     return date(year, month, day)
 
