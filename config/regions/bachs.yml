@@ -64,10 +64,10 @@ collections:
     - schedule:
         - 2027-03-03
         - 2027-11-03
-      description: "Altmetallsammlung 13.00 bis 14.00 Uhr, Werkhof Bachs, Bachserstalstrasse 3"
+      description: "Altmetallsammlung 13.00 bis 14.00 Uhr, Werkhof Bachs, Bachsertalstrasse 3"
 
   # Sonderabfallsammlung in Bachs 8.00 bis 10.00 Uhr
   special:
     - schedule:
         - 2027-05-19
-      description: "Sonderabfallsammlung 8.00 bis 10.00 Uhr, Werkhof Bachs, Bachserstalstrasse 3"
+      description: "Sonderabfallsammlung 8.00 bis 10.00 Uhr, Werkhof Bachs, Bachsertalstrasse 3"
