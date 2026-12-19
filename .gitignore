@@ -62,7 +62,6 @@ csv/**/*.ics
 !csv/oberrieden/oberrieden_stationen.csv
 !csv/opfikon/opfikon_stationen.csv
 !csv/pfaeffikon/pfaeffikon_stationen.csv
-!csv/regensdorf/regensdorf_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
 !csv/rickenbach-zh/rickenbach-zh_stationen.csv
 !csv/rickenbach-so/rickenbach-so_stationen.csv
