@@ -1,0 +1,126 @@
+region: daenikon
+name: Dänikon
+canton: ZH
+bfs: 85
+zip: 8114
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Dänikon (Bezirk Dielsdorf), Entsorgungskalender 2027
+# Quelle: https://www.daenikon.ch/public/upload/assets/1257/Entsorgungskalender%202027%20der%20Gemeinde%20D%C3%A4nikon.pdf
+# Seite: https://www.daenikon.ch/verwaltung/entsorgung.html/297
+# Der Kalender nennt auch Termine im Januar 2028 (Christbäume/Grüngut 6.1., Grüngut 20.1.), diese liegen ausserhalb des Zeitraums.
+collections:
+  # Hauskehricht jeden Mittwoch, Sperrgut (Abfallgebührenmarken) bei jeder Kehrichtsammlung.
+  # 2027 fällt kein Feiertag auf einen Mittwoch.
+  waste:
+    - schedule: &kehricht
+        - every Wednesday from 2027-01-01 until 2027-12-31
+      exclude:
+        - holidays
+  bulky_goods:
+    - schedule: *kehricht
+      exclude:
+        - holidays
+
+  # Grüngut am Donnerstag: März bis November wöchentlich, Dezember bis Februar alle 2 Wochen;
+  # 4.5. (Di) statt Auffahrt (Do 6.5.); 7.1. mit Christbäumen
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-11
+        - 2027-03-18
+        - 2027-03-25
+        - 2027-04-01
+        - 2027-04-08
+        - 2027-04-15
+        - 2027-04-22
+        - 2027-04-29
+        - 2027-05-04
+        - 2027-05-13
+        - 2027-05-20
+        - 2027-05-27
+        - 2027-06-03
+        - 2027-06-10
+        - 2027-06-17
+        - 2027-06-24
+        - 2027-07-01
+        - 2027-07-08
+        - 2027-07-15
+        - 2027-07-22
+        - 2027-07-29
+        - 2027-08-05
+        - 2027-08-12
+        - 2027-08-19
+        - 2027-08-26
+        - 2027-09-02
+        - 2027-09-09
+        - 2027-09-16
+        - 2027-09-23
+        - 2027-09-30
+        - 2027-10-07
+        - 2027-10-14
+        - 2027-10-21
+        - 2027-10-28
+        - 2027-11-04
+        - 2027-11-11
+        - 2027-11-18
+        - 2027-11-25
+        - 2027-12-02
+        - 2027-12-16
+
+  # Papier und Karton: 5 Sammlungen (Freitagabend oder Samstagmorgen)
+  paper:
+    - schedule:
+        - 2027-01-30
+        - 2027-04-09
+        - 2027-07-02
+        - 2027-09-17
+        - 2027-11-27
+
+  cardboard:
+    - schedule:
+        - 2027-01-30
+        - 2027-04-09
+        - 2027-07-02
+        - 2027-09-17
+        - 2027-11-27
+
+  # Häckselaktion bei den Haushalten (Frühling und Herbst)
+  chipping_service:
+    - schedule:
+        - 2027-04-01
+        - 2027-10-28
+
+  # Sonderabfall-Sammlungen im Kanton Zürich (Standorte ausserhalb von Dänikon: Gemeinde laut Kalender)
+  special:
+    - schedule:
+        - 2027-02-10
+        - 2027-06-05
+        - 2027-08-25
+        - 2027-11-10
+      description: "Sonderabfallmobil Regensdorf"
+    - schedule:
+        - 2027-01-22
+        - 2027-09-30
+      description: "Sonderabfallmobil Buchs"
+    - schedule:
+        - 2027-04-07
+      description: "Sonderabfallmobil Dällikon"
+    - schedule:
+        - 2027-06-09
+      description: "Sonderabfallmobil Hüttikon"
+    - schedule:
+        - 2027-06-10
+      description: "Sonderabfallmobil Otelfingen"
+    - schedule:
+        - 2027-06-30
+      description: "Sonderabfallmobil Boppelsen"
+    - schedule:
+        - 2027-12-15
+      description: "Sonderabfall Dänikon, Werkhof Häglerbach, 08:00 bis 11:30 Uhr"
