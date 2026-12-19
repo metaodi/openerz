@@ -1,0 +1,50 @@
+region: stadel
+name: Stadel
+canton: ZH
+bfs: 100
+zip: 8174
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Stadel (Bezirk Dielsdorf), PLZ 8174 und 8175 (Windlach).
+# Quelle: Abfallkalender 2027 https://www.stadel.ch/_doc/7411993 (Seite https://www.stadel.ch/abfalldaten/regelmaessigeranlass/5833),
+# Regeltexte unter https://www.stadel.ch/abfalldaten, Sammelstelle https://www.stadel.ch/abfallorte.
+collections:
+  # Kehricht jeden Dienstag ab 13 Uhr (ausser an Feiertagen, 2027 fällt kein Feiertag auf einen Dienstag);
+  # brennbares Sperrgut (mit zwei 60-Liter-Marken) wird mit der Kehrichtabfuhr mitgenommen
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+
+  # Grüngut jeden Dienstag ab 7 Uhr, im Winter (Dezember bis Februar) nur alle zwei Wochen (Daten laut Kalender)
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      exclude: [holidays]
+
+  paper:
+    - schedule:
+        - 2027-04-10
+        - 2027-10-02
+
+  chipping_service:
+    - schedule:
+        - 2027-04-05
+
+  special:
+    - schedule:
+        - 2027-12-08
+      description: "Stadel, 13.00 bis 16.30 Uhr (Standort im Kalender: Musterplatz, Kaiserstuhlerstrasse 19)"

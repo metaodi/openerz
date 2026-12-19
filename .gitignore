@@ -78,6 +78,7 @@ csv/**/*.ics
 !csv/schwerzenbach/schwerzenbach_stationen.csv
 !csv/seon/seon_stationen.csv
 !csv/seuzach/seuzach_stationen.csv
+!csv/stadel/stadel_stationen.csv
 !csv/staefa/staefa_stationen.csv
 !csv/stallikon/stallikon_stationen.csv
 !csv/thalwil/thalwil_stationen.csv
