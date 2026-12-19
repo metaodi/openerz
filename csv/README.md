@@ -32,6 +32,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `attinghausen`
     - `avers`
     - `baar`
+    - `bachs`
     - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
@@ -57,6 +58,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buch-am-irchel`
     - `buch-sh`
     - `buchrain`
+    - `buchs-zh`
     - `buehler`
     - `buelach`
     - `buerglen-tg`
@@ -69,7 +71,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `chur`
     - `dachsen`
     - `daeniken`
+    - `daenikon`
     - `dallenwil`
+    - `dielsdorf`
     - `dierikon`
     - `diessenhofen`
     - `dietlikon`
@@ -189,8 +193,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muntogna-da-schons`
     - `muolen`
     - `muttenz`
+    - `neerach`
     - `neuheim`
     - `neunforn`
+    - `niederhasli`
+    - `niederweningen`
     - `nuerensdorf`
     - `oberaegeri`
     - `oberdorf-nw`
@@ -208,6 +215,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ramsen`
     - `raperswilen`
     - `realp`
+    - `regensdorf`
     - `rehetobel`
     - `rhaezuens`
     - `rheinwald`
@@ -227,6 +235,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rorschacherberg`
     - `rothenbrunnen`
     - `rothenburg`
+    - `ruemlang`
     - `rueschlikon`
     - `s-chanf`
     - `sachseln`
@@ -239,6 +248,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `scharans`
     - `schattdorf`
     - `schlatt-tg`
+    - `schleinikon`
     - `schlieren`
     - `schmitten-gr`
     - `schoefflisdorf`
@@ -263,6 +273,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `speicher`
     - `spiringen`
     - `st-moritz`
+    - `stadel`
     - `staefa`
     - `stallikon`
     - `stans`
@@ -318,6 +329,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `warth-weiningen`
     - `wassen`
     - `weggis`
+    - `weiach`
     - `weinfelden`
     - `wettingen`
     - `wettswil`
@@ -381,6 +393,7 @@ The collection stations must be available as CSV with the following structure:
     - `appenzell`
     - `attinghausen`
     - `baar`
+    - `bachs`
     - `basel`
     - `bassersdorf`
     - `beckenried`
@@ -396,6 +409,7 @@ The collection stations must be available as CSV with the following structure:
     - `breitenbach`
     - `buch-am-irchel`
     - `buchrain`
+    - `buchs-zh`
     - `buehler`
     - `buelach`
     - `buerglen-ur`
@@ -406,7 +420,9 @@ The collection stations must be available as CSV with the following structure:
     - `chur`
     - `dachsen`
     - `daeniken`
+    - `daenikon`
     - `dallenwil`
+    - `dielsdorf`
     - `dierikon`
     - `dietlikon`
     - `dietwil`
@@ -489,7 +505,10 @@ The collection stations must be available as CSV with the following structure:
     - `muntogna-da-schons`
     - `muolen`
     - `muttenz`
+    - `neerach`
     - `neuheim`
+    - `niederhasli`
+    - `niederweningen`
     - `nuerensdorf`
     - `oberaegeri`
     - `oberdorf-nw`
@@ -504,6 +523,7 @@ The collection stations must be available as CSV with the following structure:
     - `pfeffingen`
     - `pontresina`
     - `realp`
+    - `regensdorf`
     - `rehetobel`
     - `richterswil`
     - `rickenbach-so`
@@ -517,6 +537,7 @@ The collection stations must be available as CSV with the following structure:
     - `rorschach`
     - `rorschacherberg`
     - `rothenburg`
+    - `ruemlang`
     - `rueschlikon`
     - `s-chanf`
     - `sachseln`
@@ -525,6 +546,7 @@ The collection stations must be available as CSV with the following structure:
     - `schaffhausen`
     - `scharans`
     - `schattdorf`
+    - `schleinikon`
     - `schlieren`
     - `schoefflisdorf`
     - `schoenengrund`
@@ -546,6 +568,7 @@ The collection stations must be available as CSV with the following structure:
     - `speicher`
     - `spiringen`
     - `st-moritz`
+    - `stadel`
     - `staefa`
     - `stallikon`
     - `stans`
@@ -584,6 +607,7 @@ The collection stations must be available as CSV with the following structure:
     - `wangen-bruttisellen`
     - `wassen`
     - `weggis`
+    - `weiach`
     - `wettingen`
     - `wettswil`
     - `wetzikon`
@@ -918,6 +942,31 @@ Winkel publishes a yearly Abfallkalender as PDF ([2026](https://www.winkel.ch/_d
 The dates of cardboard, paper, chipping service and special waste are also listed in the [collection table](https://www.winkel.ch/abfalldaten) (i-web, only future dates).
 The data is transferred manually into rules in the config file [`winkel.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/winkel.yml).
 The collection stations are taken from the [list of collection points](https://www.winkel.ch/abfallorte) on the municipality website.
+
+### Municipalities of the district of Dielsdorf
+
+The municipalities of the district of Dielsdorf publish a yearly waste calendar, mostly as PDF.
+The data is transferred manually into rules in the config files:
+
+- Bachs: [Entsorgungskalender 2027](https://www.bachs.ch/wp-content/uploads/2026/11/202611_Entsorgungskalender_2027_Bachs.pdf) (graphical PDF, dates read from the symbols), [`bachs.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bachs.yml)
+- Buchs ZH: [collection table](https://www.buchs-zh.ch/abfalldaten) with the rules and single dates (i-web), [`buchs-zh.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buchs-zh.yml)
+- Dänikon: [Entsorgungskalender 2027](https://www.daenikon.ch/public/upload/assets/1257/Entsorgungskalender%202027%20der%20Gemeinde%20D%C3%A4nikon.pdf) (PDF), [`daenikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/daenikon.yml)
+- Dielsdorf: [Abfallkalender 2027](https://www.dielsdorf.ch/_doc/7376653) (PDF, waste in zones A and B), [`dielsdorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/dielsdorf.yml)
+- Neerach: [Abfallkalender 2027](https://www.neerach.ch/public/upload/assets/3651/Abfallkalender%202027.pdf) (PDF), [`neerach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/neerach.yml)
+- Niederhasli: Entsorgungskalender 2027 as [brochure](https://www.niederhasli.ch/_doc/7412887) and [agenda](https://www.niederhasli.ch/_doc/7412890) (PDF, waste in the tours Nord and Süd), [`niederhasli.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederhasli.yml)
+- Niederweningen: [Abfallkalender 2027](https://www.niederweningen.ch/public/upload/assets/1739/Abfallkalender%202027.pdf) (graphical PDF, dates read from the colours), [`niederweningen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederweningen.yml)
+- Rümlang: [Abfallkalender 2027](https://www.ruemlang.ch/_doc/7412275) (PDF), [`ruemlang.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/ruemlang.yml)
+- Schleinikon: [Abfallkalender 2027](https://www.schleinikon.ch/_doc/7423594) (PDF, dates read from the colours), [`schleinikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/schleinikon.yml)
+- Stadel: [Abfallkalender 2027](https://www.stadel.ch/_doc/7411993) (PDF), [`stadel.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/stadel.yml)
+- Weiach: [Abfallkalender 2027](https://www.weiach.ch/public/upload/assets/3611/2027_Abfallkalender_Weiach.pdf) (PDF), [`weiach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/weiach.yml)
+
+The collection stations are taken from the calendars or the lists of collection points (`/abfallorte`) on the municipality websites.
+
+### Regensdorf
+
+Regensdorf publishes two ICS files (tours Nord and Süd) and a PDF in the service [«Entsorgungskalender»](https://www.regensdorf.ch/_rtr/dienst_11209) on the municipality website.
+The script [`regensdorf.py`](https://github.com/metaodi/openerz/blob/main/csv/regensdorf/regensdorf.py) reads the ICS files (the document ids change every year).
+The collection stations are taken from the [list of collection points](https://www.regensdorf.ch/abfallorte).
 
 ### Höri, Nürensdorf, Rorbas and Kloten
 
