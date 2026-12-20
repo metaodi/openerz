@@ -1,6 +1,6 @@
 ---
-title: "Neu: 39 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen und Bülach"
-description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) sowie Freienstein-Teufen und Hüntwangen (Bezirk Bülach) sind verfügbar."
+title: "Neu: 41 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen, Bülach und Pfäffikon"
+description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) Freienstein-Teufen und Hüntwangen (Bezirk Bülach) sowie Fehraltorf und Lindau (Bezirk Pfäffikon) sind verfügbar."
 date: 2026-12-20
 categories: [Neue Gemeinde]
 draft: true
@@ -34,6 +34,10 @@ Am Zürichsee kommen **Küsnacht** und **Meilen** dazu, jeweils mit den Terminen
 ## Neu im Bezirk Bülach: Freienstein-Teufen und Hüntwangen
 
 Im Zürcher Unterland kommen **Freienstein-Teufen** und **Hüntwangen** dazu, jeweils mit den Terminen für 2027 und den Sammelstellen. In Embrach, Bachenbülach, Eglisau, Rafz und Wasterkingen ist der Kalender 2027 noch nicht online.
+
+## Neu im Bezirk Pfäffikon: Fehraltorf und Lindau
+
+Im Zürcher Oberland kommen **Fehraltorf** und **Lindau** dazu, jeweils mit den Terminen für 2027 und den Sammelstellen. In Lindau hängen Altmetallsammlung und Häckseldienst vom Ortsteil ab (Grafstal, Kemptthal, Lindau, Tagelswangen oder Winterberg). In Bauma, Hittnau, Russikon, Weisslingen, Wila und Wildberg ist der Kalender 2027 noch nicht online.
 
 ## Ausserdem neu: Biel/Bienne
 
