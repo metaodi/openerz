@@ -258,6 +258,7 @@ docs/**/*.quarto_ipynb
 !csv/bachs/bachs_stationen.csv
 !csv/biel/biel_stationen.csv
 !csv/lausanne/lausanne_stationen.csv
+!csv/lancy/lancy_stationen.csv
 !csv/fribourg/fribourg_stationen.csv
 !csv/geneve/geneve_stationen.csv
 !csv/thun/thun_stationen.csv
