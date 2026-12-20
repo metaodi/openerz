@@ -273,3 +273,4 @@ docs/**/*.quarto_ipynb
 !csv/schleinikon/schleinikon_stationen.csv
 !csv/stadel/stadel_stationen.csv
 !csv/weiach/weiach_stationen.csv
+!csv/la-chaux-de-fonds/la-chaux-de-fonds_stationen.csv
