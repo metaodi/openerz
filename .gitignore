@@ -49,6 +49,7 @@ csv/**/*.ics
 !csv/inwil/inwil_stationen.csv
 !csv/kilchberg/kilchberg_stationen.csv
 !csv/kloten/kloten_stationen.csv
+!csv/koeniz/koeniz_stationen.csv
 !csv/kriens/kriens_stationen.csv
 !csv/langnau/langnau_stationen.csv
 !csv/lufingen/lufingen_stationen.csv
