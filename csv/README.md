@@ -135,6 +135,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `flueelen`
     - `frauenfeld`
     - `freienbach`
+    - `freienstein-teufen`
     - `fribourg`
     - `fuerstenau`
     - `fulenbach`
@@ -188,6 +189,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `horw`
     - `hospental`
     - `huenenberg`
+    - `huentwangen`
     - `huettlingen`
     - `huettwilen`
     - `hundwil`
@@ -575,6 +577,7 @@ The collection stations must be available as CSV with the following structure:
     - `flerden`
     - `flueelen`
     - `freienbach`
+    - `freienstein-teufen`
     - `fribourg`
     - `fulenbach`
     - `gais`
@@ -617,6 +620,7 @@ The collection stations must be available as CSV with the following structure:
     - `horw`
     - `hospental`
     - `huenenberg`
+    - `huentwangen`
     - `hundwil`
     - `inwil`
     - `isenthal`
@@ -976,6 +980,13 @@ Egg ([Abfallkalender](https://www.egg.ch/_docn/6437477/Abfallkalender_2026.pdf),
 Fällanden ([Abfallkalender 2027](https://www.faellanden.ch/_doc/7414663), paper is collected by local clubs for the whole municipality; stations from [/abfallorte](https://www.faellanden.ch/abfallorte)) and
 Maur ([Entsorgungskalender 2027](https://www.maur.ch/public/upload/assets/9632/Entsorgungskalender%202027.pdf), the website blocks automated requests with 403).
 Mönchaltorf has no calendar PDF: the script `moenchaltorf.py` reads the [collection table](https://www.moenchaltorf.ch/abfalldaten) (i-web, only dates from today on, older dates are kept from the cache), waste and bulky goods (every Monday), organic waste (every Tuesday from February to November) and cardboard come from rules in [`moenchaltorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/moenchaltorf.yml). The stations are taken from [/abfallorte](https://www.moenchaltorf.ch/abfallorte).
+
+### Freienstein-Teufen and Hüntwangen
+
+These municipalities of the district of Bülach are maintained as rules (or fixed dates) in the config file, based on the waste calendar 2027 of the municipality (transferred manually):
+Freienstein-Teufen ([Abfallkalender](https://www.freienstein-teufen.ch/public/upload/assets/1438/Abfallkalender%20.pdf?fp=10), text PDF, the URL contains no year and is overwritten every year; the website blocks automated requests with 403, only the PDF file can be downloaded; the collection point at the Werkhof Rorbas is reserved for Rorbas and not included) and
+Hüntwangen ([Abfallkalender 2027](https://www.huentwangen.ch/wp-content/uploads/2026/12/Abfallkalender-2027.pdf) with the [Zusatzblatt](https://www.huentwangen.ch/wp-content/uploads/2026/12/Zusatzblatt-zum-Abfallkalender-2027.pdf); the mobile hazardous waste collection also stops in the neighbouring municipalities, the place is in the description).
+The stations are taken from the calendars.
 
 ### Bassersdorf
 
