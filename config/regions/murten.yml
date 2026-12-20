@@ -1,0 +1,25 @@
+region: murten
+name: Murten
+canton: FR
+bfs: 2275
+area_label: Ortsteil (Murten Stadt oder Ortsteil)
+places: ["Murten", "Buchslen", "Clavaleyres", "Courlevon", "Galmiz", "Gempenach", "Jeuss", "Lurtigen", "Salvenach"]
+zip: 3280
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/murten.csv
+
+# Murten: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Murten-Morat-Stadt
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour pro Ortsteil (Murten Stadt, Buchslen, Clavaleyres, Courlevon, Galmiz, Gempenach, Jeuss, Lurtigen, Salvenach),
+# MEMODéchets führt sie in zwei Sprachvarianten (gleiche Termine), übernommen wird die deutsche.
+# Murten Stadt: Kehricht dienstags und freitags, Déchets compostables mittwochs, Karton donnerstags (wöchentlich);
+# die übrigen Ortsteile: Kehricht donnerstags (Clavaleyres alle 2 Wochen), Grünabfuhr montags (Galmiz dienstags, Clavaleyres alle 2 Wochen);
+# Astabfuhr (Tournée spéciale branches) 5 Termine pro Ortsteil (Murten Stadt und Buchslen dienstags, die anderen donnerstags).
+collections:
+  waste: ~
+  organic: ~
+  cardboard: ~
+  chipping_service: ~

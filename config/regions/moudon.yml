@@ -1,0 +1,20 @@
+region: moudon
+name: Moudon
+canton: VD
+bfs: 5678
+zip: 1510
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/moudon.csv
+
+# Moudon: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Moudon
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht (Sacs officiels, dienstags und freitags), Papier und Karton (jeden ersten Mittwoch im Monat).
+# Die Windeln-Abfuhr (Couche-culotte, gleiche Termine wie der Kehricht) wird nicht übernommen. Die «Déchets de jardin» in MEMODéchets
+# sind nur die Weihnachtsbaum-Abholung am 5. und 8.1. und werden nicht übernommen.
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
