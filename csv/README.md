@@ -245,6 +245,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `maur`
     - `meggen`
     - `meierskappel`
+    - `meilen`
     - `menzingen`
     - `milvignes`
     - `moenchaltorf`
@@ -655,6 +656,7 @@ The collection stations must be available as CSV with the following structure:
     - `maur`
     - `meggen`
     - `meierskappel`
+    - `meilen`
     - `menzingen`
     - `milvignes`
     - `moenchaltorf`
@@ -940,6 +942,10 @@ Since 2027 Dübendorf no longer publishes ICS files. The collection dates are sc
 The table only contains dates from today on, older dates are kept from the cache.
 The dates of the chipping service (Häckselaktion) are taken from the [Entsorgungskalender (PDF)](https://www.duebendorf.ch/dienstleistungen/133735), the Öki-Bus is generated from the config file [duebendorf.yml](https://github.com/metaodi/openerz/blob/main/config/regions/duebendorf.yml).
 The stations are [published](https://www.duebendorf.ch/abfallorte) as well.
+
+### Meilen
+
+Meilen is maintained as rules in the config file [`meilen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/meilen.yml), based on the [Abfallkalender 2027](https://www.meilen.ch/_doc/7422280) (graphical PDF, the collection days are only marked by colours: waste and bulky goods every Tuesday, organic waste on Mondays, paper on Saturdays, cardboard on Fridays, metal and the mobile hazardous waste collection). The table on [/abfall](https://www.meilen.ch/abfall) (i-web) only contains the current year. The stations are taken from [/abfallorte](https://www.meilen.ch/abfallorte).
 
 ### District of Andelfingen (KEWY, Stammheim, Trüllikon, Ossingen, Volken)
 
