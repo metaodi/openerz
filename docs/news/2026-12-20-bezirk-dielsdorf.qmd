@@ -1,6 +1,6 @@
 ---
-title: "Neu: 36 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen und Meilen"
-description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen sowie Meilen sind verfügbar."
+title: "Neu: 37 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen und Meilen"
+description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen sowie Küsnacht und Meilen sind verfügbar."
 date: 2026-12-20
 categories: [Neue Gemeinde]
 draft: true
@@ -27,9 +27,9 @@ Im Zürcher Oberland kommen **Bubikon**, **Dürnten**, **Grüningen** und **Rüt
 Im Weinland kommen 15 Gemeinden dazu. **Stammheim**, **Trüllikon**, **Ossingen** und **Volken** sind mit allen publizierten Terminen für 2027 und den Sammelstellen dabei. In Ossingen hängt die Kehrichtabfuhr vom Ortsteil ab.
 Bei **Andelfingen**, **Benken**, **Berg am Irchel**, **Dorf**, **Flaach**, **Kleinandelfingen**, **Laufen-Uhwiesen**, **Marthalen**, **Rheinau**, **Thalheim an der Thur** und **Truttikon** gibt es vorerst nur die Kehricht- und Sperrgutabfuhr der Kehrichtorganisation Wyland (KEWY), inklusive der Verschiebungen an Feiertagen. Grüngut, Papier und Sammelstellen folgen, sobald die Gemeinden ihre Abfallmerkblätter 2027 publizieren.
 
-## Neu im Bezirk Meilen: Meilen
+## Neu im Bezirk Meilen: Küsnacht und Meilen
 
-Am Zürichsee kommt **Meilen** dazu, mit den Terminen für 2027 (Kehricht, Grüngut, Papier, Karton, Metall, Sonderabfallmobil) und den Sammelstellen. Küsnacht, Oetwil am See und Zumikon haben ihren Kalender 2027 noch nicht publiziert.
+Am Zürichsee kommen **Küsnacht** und **Meilen** dazu, jeweils mit den Terminen für 2027 (Kehricht, Grüngut, Papier, Karton, Sonderabfallmobil, in Meilen auch Metall) und den Sammelstellen. Oetwil am See und Zumikon haben ihren Kalender 2027 noch nicht publiziert.
 
 ## Ausserdem neu: Biel/Bienne
 

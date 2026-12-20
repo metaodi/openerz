@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(448);
-            response.result.result.length.should.equal(448);
+            response.result._metadata.total_count.should.equal(449);
+            response.result.result.length.should.equal(449);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -393,6 +393,7 @@ describe('make sure the server is running (test.api)', function() {
                 'kradolf-schoenenberg',
                 'kreuzlingen',
                 'kriens',
+                'kuesnacht',
                 'la-chaux-de-fonds',
                 'la-ferriere',
                 'la-neuveville',
