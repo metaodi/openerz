@@ -1,0 +1,39 @@
+region: laufen-uhwiesen
+name: Laufen-Uhwiesen
+canton: ZH
+bfs: 34
+zip: 8248
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Laufen-Uhwiesen (Bezirk Andelfingen), Kehricht über die Kehrichtorganisation Wyland (KEWY).
+# Quelle: Tourenplan Kehrichtabfuhr https://kewy.ch/wp-content/uploads/Tourenplan-Kehrichtabfuhr.pdf
+# und Verschiebung der Kehrichtabfuhr während der Feiertage 2027
+# https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf (Stand 20.12.2026).
+# Nur Kehricht und Sperrgut (mit Sperrgutmarken, wird mit dem Kehricht mitgenommen) erfasst:
+# Das Abfallmerkblatt 2027 der Gemeinde ist noch nicht publiziert, Grüngut, Papier usw. fehlen deshalb.
+collections:
+  # Kehricht
+  waste:
+    - schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31 # Ersatzdatum für Neujahr
+        - 2027-01-14 # Ersatzdatum für Hilari
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-01-15 # Hilari
+        - 2027-03-26 # Karfreitag
+
+  # Sperrgut mit der Kehrichtabfuhr
+  bulky_goods:
+    - schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31 # Ersatzdatum für Neujahr
+        - 2027-01-14 # Ersatzdatum für Hilari
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-01-15 # Hilari
+        - 2027-03-26 # Karfreitag
