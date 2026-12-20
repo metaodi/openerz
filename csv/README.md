@@ -77,6 +77,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dielsdorf`
     - `dierikon`
     - `diessenhofen`
+    - `dietikon`
     - `dietlikon`
     - `dietwil`
     - `domat-ems`
@@ -166,6 +167,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kesswil`
     - `kilchberg`
     - `kloten`
+    - `koeniz`
     - `kradolf-schoenenberg`
     - `kreuzlingen`
     - `kriens`
@@ -322,6 +324,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `urnaesch`
     - `uster`
     - `uttwil`
+    - `vernier`
     - `vitznau`
     - `volketswil`
     - `waedenswil`
@@ -434,6 +437,7 @@ The collection stations must be available as CSV with the following structure:
     - `dallenwil`
     - `dielsdorf`
     - `dierikon`
+    - `dietikon`
     - `dietlikon`
     - `dietwil`
     - `domleschg`
@@ -499,6 +503,7 @@ The collection stations must be available as CSV with the following structure:
     - `kerns`
     - `kilchberg`
     - `kloten`
+    - `koeniz`
     - `kriens`
     - `la-punt-chamues-ch`
     - `landquart`
@@ -612,6 +617,7 @@ The collection stations must be available as CSV with the following structure:
     - `urdorf`
     - `urnaesch`
     - `uster`
+    - `vernier`
     - `vitznau`
     - `volketswil`
     - `waedenswil`
@@ -984,6 +990,24 @@ The city of Fribourg collects on fixed weekdays in the whole city (household was
 According to the [Calendrier des déchets 2026](https://www.ville-fribourg.ch/sites/default/files/2026-01/calendrier_dechet_2026.pdf) (PDF) there is no collection on holidays and the dates are not replaced; the holidays of the region (with the Immaculate Conception on 8 December) are listed in [`fribourg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/fribourg.yml).
 The dates of 2027 follow the same rules (calendar 2027 not yet published in December 2026).
 The collection stations are the [15 points de récolte](https://www.ville-fribourg.ch/dechets/points-recolte) and the Déchetterie des Neigles.
+
+### Köniz
+
+The [online calendar of Köniz](https://www.koeniz.ch/wohnen/abfall--entsorgung/abfallkalender.page/1081) is the Köniz app on the anthrazit platform (`koeniz.citymobile.ch`), which offers one ICS file per Ortsteil and waste type (the `apid` are listed in `koeniz.py`).
+The feeds only contain dates from today on, older dates are kept from the cache. The areas are the 11 Ortsteile; the dates were checked against the [Abfallmerkblatt 2027](https://www.koeniz.ch/public/upload/assets/25223/Abfallmerkblatt%202027.pdf) (4 Kreise).
+Waste and bulky goods share their dates, as do paper and cardboard; the Christmas tree collection is listed as organic waste. The collection stations come from the list «Sammelstellen» of the app (oil only at the Entsorgungshof Werkhof).
+
+### Dietikon
+
+The dates of Dietikon come from the [Entsorgungskalender 2027](https://www.dietikon.ch/_doc/7391398) (PDF) and are generated from rules in [`dietikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/dietikon.yml); the i-web table [`/abfalldaten`](https://www.dietikon.ch/abfalldaten) only contains a part of them and served as a cross-check.
+The areas depend on the waste type: `Zone 1`–`Zone 3` for waste and bulky goods, `Ost` and `West` for the chipping service; all other collections are for the whole town.
+The collection stations come from the i-web list `/abfallorte` and the PDF.
+
+### Vernier
+
+Vernier publishes the [Calendrier des déchets 2027](https://www.vernier.ch/vie-pratique/proprete-et-dechets/levee-des-dechets) (PDF with icons), transferred into rules in [`vernier.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/vernier.yml) with the replacement dates of the holidays.
+There are two areas: `Immeubles` and `Zone villas` (no collection of waste and paper on Wednesday); the PDF has no list of the streets of the zone villas. Glass and PET are collected door to door but are not waste types of OpenERZ.
+The collection stations are the points de récupération communaux of the SITG layer `GOL_DECHETTERIE` (`vernier_stationen.py`, zip codes from swisstopo).
 
 ### Genève
 

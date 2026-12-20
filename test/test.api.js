@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(348);
-            response.result.result.length.should.equal(348);
+            response.result._metadata.total_count.should.equal(351);
+            response.result.result.length.should.equal(351);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -266,6 +266,7 @@ describe('make sure the server is running (test.api)', function() {
                 'dielsdorf',
                 'dierikon',
                 'diessenhofen',
+                'dietikon',
                 'dietlikon',
                 'dietwil',
                 'domat-ems',
@@ -355,6 +356,7 @@ describe('make sure the server is running (test.api)', function() {
                 'kesswil',
                 'kilchberg',
                 'kloten',
+                'koeniz',
                 'kradolf-schoenenberg',
                 'kreuzlingen',
                 'kriens',
@@ -511,6 +513,7 @@ describe('make sure the server is running (test.api)', function() {
                 'urnaesch',
                 'uster',
                 'uttwil',
+                'vernier',
                 'vitznau',
                 'volketswil',
                 'waedenswil',
