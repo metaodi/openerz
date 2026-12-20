@@ -30,6 +30,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `andwil`
     - `appenzell`
     - `arbon`
+    - `arth`
     - `attinghausen`
     - `avenches`
     - `avers`
@@ -74,6 +75,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buerglen-tg`
     - `buerglen-ur`
     - `buochs`
+    - `burgdorf`
     - `bussnang`
     - `carouge`
     - `cazis`
@@ -145,6 +147,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `galgenen`
     - `geneve`
     - `gerlafingen`
+    - `gersau`
     - `gisikon`
     - `giswil`
     - `givisiez`
@@ -154,6 +157,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `glattfelden`
     - `goeschenen`
     - `goldach`
+    - `gossau-sg`
     - `gossau-zh`
     - `gottlieben`
     - `grandval`
@@ -194,6 +198,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `huettwilen`
     - `hundwil`
     - `illnau-effretikon`
+    - `ingenbohl`
     - `inwil`
     - `isenthal`
     - `kappel-so`
@@ -208,6 +213,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kreuzlingen`
     - `kriens`
     - `kuesnacht`
+    - `kuessnacht`
     - `la-chaux-de-fonds`
     - `la-ferriere`
     - `la-neuveville`
@@ -218,6 +224,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `langnau`
     - `langrickenbach`
     - `lantsch-lenz`
+    - `lauerz`
     - `laufen-uhwiesen`
     - `lausanne`
     - `le-bemont-ju`
@@ -258,13 +265,16 @@ The calendar must be available as CSV with the following structure to ensure the
     - `moerschwil`
     - `mont-vully`
     - `montfaucon`
+    - `montreux`
     - `morlon`
+    - `morschach`
     - `moudon`
     - `moutier`
     - `muellheim`
     - `muensterlingen`
     - `muntogna-da-schons`
     - `muolen`
+    - `muotathal`
     - `muriaux`
     - `murten`
     - `muttenz`
@@ -284,6 +294,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `olten`
     - `opfikon`
     - `ossingen`
+    - `ostermundigen`
     - `pfaeffikon`
     - `pfeffingen`
     - `pfyn`
@@ -324,6 +335,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rorschacherberg`
     - `rothenbrunnen`
     - `rothenburg`
+    - `rothenthurm`
     - `ruemlang`
     - `rueschlikon`
     - `rueti-zh`
@@ -336,6 +348,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `samedan`
     - `samnaun`
     - `sarnen`
+    - `sattel`
     - `sauge`
     - `schaffhausen`
     - `scharans`
@@ -353,6 +366,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schwarzenberg`
     - `schwellbrunn`
     - `schwerzenbach`
+    - `schwyz`
     - `seedorf-ur`
     - `seelisberg`
     - `seon`
@@ -380,6 +394,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `steckborn`
     - `stein-am-rhein`
     - `stein-ar`
+    - `steinen`
+    - `steinerberg`
     - `steinhausen`
     - `stettfurt`
     - `stgallen`
@@ -424,6 +440,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `vallon`
     - `vaulruz`
     - `vernier`
+    - `vevey`
     - `villars-sur-glane`
     - `villeret`
     - `villorsonnens`
@@ -535,6 +552,7 @@ The collection stations must be available as CSV with the following structure:
     - `buelach`
     - `buerglen-ur`
     - `buochs`
+    - `burgdorf`
     - `carouge`
     - `cazis`
     - `celerina`
@@ -597,6 +615,7 @@ The collection stations must be available as CSV with the following structure:
     - `glattfelden`
     - `goeschenen`
     - `goldach`
+    - `gossau-sg`
     - `gossau-zh`
     - `grandval`
     - `grandvillard`
@@ -675,6 +694,7 @@ The collection stations must be available as CSV with the following structure:
     - `moerschwil`
     - `mont-vully`
     - `montfaucon`
+    - `montreux`
     - `morlon`
     - `moudon`
     - `moutier`
@@ -698,6 +718,7 @@ The collection stations must be available as CSV with the following structure:
     - `olten`
     - `opfikon`
     - `ossingen`
+    - `ostermundigen`
     - `pfaeffikon`
     - `pfeffingen`
     - `pierrafortscha`
@@ -750,6 +771,7 @@ The collection stations must be available as CSV with the following structure:
     - `schwarzenberg`
     - `schwellbrunn`
     - `schwerzenbach`
+    - `schwyz`
     - `seedorf-ur`
     - `seelisberg`
     - `seon`
@@ -804,6 +826,7 @@ The collection stations must be available as CSV with the following structure:
     - `vallon`
     - `vaulruz`
     - `vernier`
+    - `vevey`
     - `villars-sur-glane`
     - `villeret`
     - `villorsonnens`
@@ -1284,6 +1307,26 @@ Rules from the [Entsorgungskalender 2027](https://www.liestal.ch/_doc/7423360) (
 ### Martigny
 
 Rules from the [page «Moyens de collecte»](https://www.martigny.ch/fr/votre-quotidien/gestion-des-dechets/moyens-de-collecte-1464/) of the city: household waste in the `Zone bleue` (Monday and Thursday) and `Zone rose` (Tuesday and Friday), paper and cardboard every Wednesday, holiday replacements from the table on the page. The zones are only shown on a map (image); outlying areas with a single collection day are not modelled. The collection stations are the mobile écopoints and the déchetterie.
+
+### Burgdorf
+
+`burgdorf.py` reads the HTML list of the [Abfallkalender](https://www.burgdorf.ch/de/abfallwirtschaft/abfallkalender/) (Weblication, only dates from today on, older dates are kept from the cache) with the areas `Kreis A` and `Kreis B` (the streets are only on the route plan, an image). The collection stations come from the list of the Abfallsammelstellen of the city.
+
+### Gossau SG
+
+`gossau-sg.py` reads one ICS per waste type and area from the waste app of ZAB Bazenheid (anthrazit, [apid 3414158](https://zab.citymobile.ch/index.php?apid=3414158), only dates from today on, the server answers with 429 when queried too fast): areas Gossau, Degenau, Arnegg and Weiler und Höfe. Household waste goes into underground containers; the collection on Tuesday (Degenau Monday) is for business containers and bulky goods. The collection stations come from the i-web list `/abfallorte`.
+
+### info-tri.ch (Montreux, Vevey)
+
+[info-tri.ch](https://info-tri.ch) is the waste guide of the Riviera vaudoise. `csv/infotri/infotri.py` reads the calendar per month (and sector) from `/<municipality>/calendrier.php` (Montreux: sectors `Est` and `Ouest`, the sector of an address is only on the map of cartoriviera.ch; Vevey: one area). The year shown on the page is unreliable, so the date is taken from the request parameters. Paper and cardboard are collected together. The collection stations are written by `csv/infotri/infotri_stationen.py` (Montreux from the map of info-tri.ch, Vevey from the table in the Guide des déchets). La Tour-de-Peilz is also on info-tri.ch and only needs an entry in `municipalities` and a config.
+
+### Ostermundigen
+
+Rules from the [Abfuhrplan 2027](https://www.ostermundigen.ch/wAssets/docs/leben-und-wohnen/wohnen/abfall-und-recycling/Gebuehrenanpassung-2027/2027_Abfuhrplan.pdf) (PDF, one area): household waste and bulky goods on Tuesday and Friday, garden waste on Monday, paper and cardboard on Thursday, metal on six dates, with the exceptions of the PDF. The collection stations come from the lists of the Abfallsammelstellen.
+
+### ZKRI (Innerschwyz)
+
+The [Sammelkalender](https://daten.zkri.ch/web/Sammelkalender/sammelkalender.html) of ZKRI (Zweckverband Kehrichtentsorgung Region Innerschwyz) has a JSON API without login. `csv/zkri/zkri.py` reads the collection areas, the streets and the dates per area and waste type (`kunden_WANN_auswahl_form.php`, `kunden_sammlung_ausw_cont.php`) for `arth`, `gersau`, `ingenbohl`, `kuessnacht`, `lauerz`, `morschach`, `muotathal`, `rothenthurm`, `sattel`, `schwyz`, `steinen`, `steinerberg`. Holiday replacements come from the API. Schwyz, Ingenbohl and Küssnacht have `area_type: street` with the mapping street -> collection area in `cache/<region>_areas.csv` (dates per area in `cache/<region>.csv`), Arth has the areas Arth and Goldau. A download needs about 140 requests, so `.github/refresh_intervals.yml` limits it to once a week. The collection stations of Schwyz come from the i-web list `/abfallorte` of the municipality.
 
 ### Municipalities of the district of Dielsdorf
 
