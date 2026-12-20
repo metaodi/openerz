@@ -1,0 +1,32 @@
+region: volken
+name: Volken
+canton: ZH
+bfs: 43
+zip: 8459
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Volken (Bezirk Andelfingen), Kehricht über die Kehrichtorganisation Wyland (KEWY).
+# Quelle: Regeltexte auf https://www.volken.ch/abfalldaten (Papier/Karton Sammeltage 2027, Kehricht jeweils
+# Dienstagvormittag) und Verschiebung der Kehrichtabfuhr 2027 (https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf):
+# Volken ist von keiner Verschiebung betroffen.
+collections:
+  # Kehricht jeden Dienstag; Sperrgut kann mit dem Kehricht mitgegeben werden
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+
+  # Altpapier und Karton werden am selben Tag gesammelt (Samstag)
+  paper:
+    - schedule: &papier
+        - 2027-03-06
+        - 2027-06-26
+        - 2027-11-13
+
+  cardboard:
+    - schedule: *papier

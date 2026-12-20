@@ -107,6 +107,7 @@ csv/**/*.ics
 !csv/wil-zh/wil-zh_stationen.csv
 !csv/winkel/winkel_stationen.csv
 !csv/winterthur/winterthur_stationen.csv
+!csv/volken/volken_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv
 !csv/dachsen/dachsen_stationen.csv
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv
