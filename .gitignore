@@ -260,6 +260,7 @@ docs/**/*.quarto_ipynb
 !csv/lausanne/lausanne_stationen.csv
 !csv/fribourg/fribourg_stationen.csv
 !csv/geneve/geneve_stationen.csv
+!csv/vernier/vernier_stationen.csv
 !csv/thun/thun_stationen.csv
 !csv/buchs-zh/buchs-zh_stationen.csv
 !csv/daenikon/daenikon_stationen.csv
