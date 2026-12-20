@@ -1,0 +1,24 @@
+region: riddes
+name: Riddes
+canton: VS
+bfs: 6139
+places: [Auddes, La Tzoumaz]
+zip: 1908
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://riddes.ch/fr/dechets (Regeltext, Stand 20.12.2026; Inhalt nur mit JavaScript sichtbar)
+# Kehricht (sacs à ordures ménagères): Haus-zu-Haus jeden Montag (Säcke am Abfuhrtag vor 7 Uhr bereitstellen);
+# an einem Feiertag am Folgetag (Dienstag). In Auddes und La Tzoumaz nur Moloks (keine Haustürabfuhr), Termine gelten für das Dorf Riddes.
+# Papier/Karton: 6 Haustürsammlungen pro Jahr (2026: 15.1, 18.3, 21.5, 16.7, 17.9, 19.11), Daten 2027 noch nicht publiziert
+# (Flyer Tout-ménage Dezember 2025 ist ein Bild für 2026), deshalb nicht enthalten.
+# PLZ: 1908 (Riddes), 1914 (Isérables-Gebiet/La Tzoumaz-Mayens), 1918 (La Tzoumaz); Config führt nur 1908.
+# Feiertage: Kanton VS aus config/holidays.yml. 2027 fällt nur Allerheiligen (Mo 1.11.) auf einen Montag.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays
