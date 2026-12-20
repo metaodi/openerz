@@ -1,0 +1,19 @@
+region: cressier-ne
+name: Cressier (NE)
+canton: NE
+bfs: 6452
+zip: 2088
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/cressier-ne.csv
+
+# Cressier (NE): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Cressier-NE
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): freitags, wöchentlich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): mittwochs, wöchentlich
+collections:
+  waste: ~
+  organic: ~

@@ -1,0 +1,23 @@
+region: champoz
+name: Champoz
+canton: BE
+bfs: 683
+zip: 2735
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/champoz.csv
+
+# Champoz: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Champoz-Champoz
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): dienstags, wöchentlich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): montags, wöchentlich
+# Carton propre: mittwochs, 6 Termine im Jahr
+# Encombrants combustibles (Sperrgut): mittwochs, 5 Termine im Jahr
+collections:
+  waste: ~
+  organic: ~
+  cardboard: ~
+  bulky_goods: ~

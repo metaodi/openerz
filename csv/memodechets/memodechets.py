@@ -135,6 +135,210 @@ municipalities = {
         # Encombrants (33) sind Öffnungstage der Déchèterien (1. bzw. 3. Samstag), keine Abfuhr
         'tours': [{'slug': 'Mont-Vully', 'skip_types': [33]}],
     },
+    # Gruppe kleine Gemeinden (Freiburg, Jura, Berner Jura, Neuenburg), alphabetisch
+    'broc': {
+        'zip': '1636',
+        'tours': [{'slug': 'Broc'}],
+    },
+    'brot-plamboz': {
+        'zip': '2318',
+        'tours': [{'slug': 'Brot-Plamboz'}],
+    },
+    'champoz': {
+        'zip': '2735',
+        'tours': [{'slug': 'Champoz-Champoz'}],
+    },
+    'corminboeuf': {
+        'zip': '1720',
+        'tours': [{'slug': 'Corminboeuf'}],
+    },
+    'cornaux': {
+        'zip': '2087',
+        'tours': [{'slug': 'Cornaux'}],
+    },
+    'cottens-fr': {
+        'zip': '1741',
+        'tours': [{'slug': 'Cottens'}],
+    },
+    'courtedoux': {
+        'zip': '2905',
+        'tours': [{'slug': 'Courtedoux'}],
+    },
+    'courtelary': {
+        'zip': '2608',
+        'tours': [
+            {'slug': 'Courtelary-Mont-Crosin', 'area': 'Mont-Crosin'},
+            {'slug': 'Courtelary-Village', 'area': 'Village'},
+        ],
+    },
+    'cremines': {
+        'zip': '2746',
+        'tours': [{'slug': 'Cremines'}],
+    },
+    'cressier-ne': {
+        'zip': '2088',
+        'tours': [{'slug': 'Cressier-NE'}],
+    },
+    'develier': {
+        'zip': '2802',
+        # Develier und Develier-Dessus haben dieselben Termine (Tour 4304 bzw. 4303), eine Tour genügt
+        'tours': [{'slug': 'Develier-Develier'}],
+    },
+    'echarlens': {
+        'zip': '1646',
+        'tours': [{'slug': 'Echarlens'}],
+    },
+    'eschert': {
+        'zip': '2743',
+        'tours': [{'slug': 'Eschert-Eschert'}],
+    },
+    'givisiez': {
+        'zip': '1762',
+        'tours': [{'slug': 'Givisiez'}],
+    },
+    'grandval': {
+        'zip': '2745',
+        'tours': [{'slug': 'Grandval'}],
+    },
+    'grandvillard': {
+        'zip': '1666',
+        'tours': [{'slug': 'Grandvillard'}],
+    },
+    'granges-paccot': {
+        'zip': '1763',
+        'tours': [{'slug': 'Granges-Paccot'}],
+    },
+    'grolley-ponthaux': {
+        'zip': '1772',
+        'tours': [{'slug': 'Grolley-Ponthaux'}],
+    },
+    'haut-intyamon': {
+        'zip': '1669',
+        'tours': [{'slug': 'Haut-Intyamon'}],
+    },
+    'la-ferriere': {
+        'zip': '2333',
+        'tours': [{'slug': 'La-Ferriere'}],
+    },
+    'lajoux-ju': {
+        'zip': '2718',
+        'tours': [{'slug': 'Lajoux-JU'}],
+    },
+    'le-bemont-ju': {
+        'zip': '2360',
+        'tours': [{'slug': 'Le-Bemont-JU'}],
+    },
+    'le-noirmont': {
+        'zip': '2340',
+        'tours': [{'slug': 'Le-Noirmont'}],
+    },
+    'les-bois': {
+        'zip': '2336',
+        'tours': [{'slug': 'Les-Bois'}],
+    },
+    'les-breuleux': {
+        'zip': '2345',
+        'tours': [{'slug': 'Les-Breuleux'}],
+    },
+    'les-enfers': {
+        'zip': '2363',
+        'tours': [{'slug': 'Les-Enfers'}],
+    },
+    'les-ponts-de-martel': {
+        'zip': '2316',
+        'tours': [{'slug': 'Les-Ponts-de-Martel'}],
+    },
+    'lignieres': {
+        'zip': '2523',
+        'tours': [{'slug': 'Lignieres'}],
+    },
+    'montfaucon': {
+        'zip': '2362',
+        'tours': [{'slug': 'Montfaucon-Montfavergier'}],
+    },
+    'morlon': {
+        'zip': '1638',
+        # Déchets compostables (36) sind die Öffnungszeiten der Déchetterie verte (di, do, sa), keine Abfuhr
+        'tours': [{'slug': 'Morlon', 'skip_types': [36]}],
+    },
+    'muriaux': {
+        'zip': '2338',
+        'tours': [{'slug': 'Muriaux'}],
+    },
+    'pierrafortscha': {
+        'zip': '1723',
+        # die Gemeinde hat eine deutsche und eine französische Seite mit denselben Terminen
+        'tours': [{'slug': 'Pierrafortscha-francais'}],
+    },
+    'plasselb': {
+        'zip': '1737',
+        'tours': [{'slug': 'Plasselb'}],
+    },
+    'plateau-de-diesse': {
+        'zip': '2515',
+        'tours': [{'slug': 'Plateau-de-Diesse'}],
+    },
+    'pont-la-ville': {
+        'zip': '1649',
+        'tours': [{'slug': 'Pont-la-Ville'}],
+    },
+    'renan': {
+        'zip': '2616',
+        'tours': [{'slug': 'Renan-BE'}],
+    },
+    'roches-be': {
+        'zip': '2762',
+        'tours': [{'slug': 'Roches-BE'}],
+    },
+    'romont-be': {
+        'zip': '2538',
+        'tours': [{'slug': 'Romont-BE'}],
+    },
+    'saicourt': {
+        'zip': '2712',
+        'tours': [{'slug': 'Saicourt-Le-Fuet-Bellelay'}],
+    },
+    'saint-brais': {
+        'zip': '2364',
+        'tours': [{'slug': 'Saint-Brais'}],
+    },
+    'sauge': {
+        'zip': '2536',
+        'tours': [{'slug': 'Sauge-Sauge'}],
+    },
+    'schelten': {
+        'zip': '2827',
+        'tours': [{'slug': 'Schelten-Schelten'}],
+    },
+    'sonvilier': {
+        'zip': '2615',
+        'tours': [
+            {'slug': 'Sonvilier-Mont-Soleil-La-Chaux-dAbel', 'area': "Mont-Soleil und La Chaux-d'Abel"},
+            {'slug': 'Sonvilier-Village', 'area': 'Village'},
+        ],
+    },
+    'sorens': {
+        'zip': '1642',
+        # Déchets de jardin (20) sind die Öffnungszeiten der Déchèterie (mi, sa), keine Abfuhr
+        'tours': [{'slug': 'Sorens', 'skip_types': [20]}],
+    },
+    'vallon': {
+        'zip': '1565',
+        'tours': [{'slug': 'Vallon'}],
+    },
+    'vaulruz': {
+        'zip': '1627',
+        # Encombrants (33) sind die Öffnungszeiten der Sperrgut-Mulde (samstags, 1. Dienstag), keine Abfuhr
+        'tours': [{'slug': 'Vaulruz', 'skip_types': [33]}],
+    },
+    'villeret': {
+        'zip': '2613',
+        'tours': [{'slug': 'Villeret'}],
+    },
+    'villorsonnens': {
+        'zip': '1694',
+        'tours': [{'slug': 'Villorsonnens'}],
+    },
 }
 
 # TypeDechetId -> waste_type, 0 sind Feiertage

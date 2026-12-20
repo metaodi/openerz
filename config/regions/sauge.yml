@@ -1,0 +1,25 @@
+region: sauge
+name: Sauge
+canton: BE
+bfs: 449
+zip: 2536
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/sauge.csv
+
+# Sauge: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Sauge-Sauge
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): freitags, wöchentlich
+# Papier: dienstags, 6 Termine im Jahr
+# Carton propre: dienstags, 6 Termine im Jahr
+# Encombrants combustibles (Sperrgut): freitags, 5 Termine im Jahr
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  bulky_goods: ~

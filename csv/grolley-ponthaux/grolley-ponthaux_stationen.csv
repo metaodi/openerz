@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"grolley-ponthaux",1772,"Déchetterie Grolley grande déchetterie",False,True,False,False,"Déchetterie, bei Chemin de la Grotte 16a, Grolley-Ponthaux (Verre)"
+"grolley-ponthaux",1772,"Déchetterie Grolley petite déchetterie",True,True,True,True,"Déchetterie, bei Chemin de la Grotte 14, Grolley-Ponthaux (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"grolley-ponthaux",1772,"Déchèterie Déchetterie Ponthaux",True,True,True,True,"Déchèterie, bei Route de Montagny 7, Grolley-Ponthaux (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"

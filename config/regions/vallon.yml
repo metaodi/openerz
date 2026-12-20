@@ -1,0 +1,18 @@
+region: vallon
+name: Vallon
+canton: FR
+bfs: 2045
+zip: 1565
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/vallon.csv
+
+# Vallon: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Vallon
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+# Nicht übernommen (keine Haustürabfuhr): Öffnungszeiten der Déchèterie.
+collections:
+  waste: ~

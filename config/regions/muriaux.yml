@@ -1,0 +1,20 @@
+region: muriaux
+name: Muriaux
+canton: JU
+bfs: 6753
+zip: 2338
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/muriaux.csv
+
+# Muriaux: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Muriaux
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, 14-täglich
+# Déchèterie mobile: mittwochs, wöchentlich
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles.
+collections:
+  waste: ~
+  mobile: ~

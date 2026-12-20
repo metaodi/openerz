@@ -1,0 +1,17 @@
+region: brot-plamboz
+name: Brot-Plamboz
+canton: NE
+bfs: 6433
+zip: 2318
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/brot-plamboz.csv
+
+# Brot-Plamboz: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Brot-Plamboz
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, 14-täglich
+collections:
+  waste: ~

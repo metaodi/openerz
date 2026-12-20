@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"la-ferriere",2333,"Eco-point Bureau communal",False,False,False,True,"Eco-point, bei Rue des Trois-Cantons 20, La Ferrière (Textiles et chaussures)"
+"la-ferriere",2333,"Eco-point Halle polyvalente",True,True,True,True,"Eco-point (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"

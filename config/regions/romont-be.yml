@@ -1,0 +1,24 @@
+region: romont-be
+name: Romont (BE)
+canton: BE
+bfs: 442
+zip: 2538
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/romont-be.csv
+
+# Romont (BE): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Romont-BE
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): freitags, wöchentlich
+# Papier: dienstags, 6 Termine im Jahr
+# Carton propre: dienstags, 6 Termine im Jahr
+# Encombrants combustibles (Sperrgut): freitags, 5 Termine im Jahr
+# Kein Kehricht in MEMODéchets, nur Grüngut, Papier, Karton und Sperrgut.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  bulky_goods: ~

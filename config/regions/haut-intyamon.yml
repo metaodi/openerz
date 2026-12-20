@@ -1,0 +1,18 @@
+region: haut-intyamon
+name: Haut-Intyamon
+canton: FR
+bfs: 2121
+zip: 1669
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/haut-intyamon.csv
+
+# Haut-Intyamon: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Haut-Intyamon
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+# Nicht übernommen (keine Haustürabfuhr): Öffnungszeiten der Déchèterie.
+collections:
+  waste: ~

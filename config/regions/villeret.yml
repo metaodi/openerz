@@ -1,0 +1,21 @@
+region: villeret
+name: Villeret
+canton: BE
+bfs: 448
+zip: 2613
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/villeret.csv
+
+# Villeret: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Villeret
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): freitags, 14-täglich von März bis November
+# Papier: dienstags, 2 Termine im Jahr
+collections:
+  waste: ~
+  organic: ~
+  paper: ~

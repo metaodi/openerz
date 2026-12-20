@@ -1,0 +1,19 @@
+region: vaulruz
+name: Vaulruz
+canton: FR
+bfs: 2155
+zip: 1627
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/vaulruz.csv
+
+# Vaulruz: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Vaulruz
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+# Die «Déchets encombrants» in MEMODéchets sind die Öffnungszeiten der Sperrgut-Mulde (samstags und jeden 1. Dienstag), keine Abfuhr, und werden nicht übernommen.
+# Nicht übernommen (keine Haustürabfuhr): Öffnungszeiten der Déchèterie.
+collections:
+  waste: ~

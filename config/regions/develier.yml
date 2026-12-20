@@ -1,0 +1,19 @@
+region: develier
+name: Develier
+canton: JU
+bfs: 6712
+zip: 2802
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/develier.csv
+
+# Develier: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Develier-Develier
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): montags, 51 Termine im Jahr
+# Beide Zonen (Develier, Develier-Dessus) haben dieselben Termine, deshalb eine Tour ohne Gebiet. Der Kehricht (Conteneur 800 litres) ist nicht in der Haustürsammlung enthalten.
+# Nicht übernommen (keine Haustürabfuhr): Conteneur 800 litres.
+collections:
+  organic: ~

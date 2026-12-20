@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"les-bois",2336,"Eco-point Centre Sud",True,True,True,True,"Eco-point, bei Route de Biaufond 10a, Les Bois (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"les-bois",2336,"Eco-point Le Boéchet",False,True,False,False,"Eco-point, bei Le Boéchet 16, Les Bois (Verre)"
+"les-bois",2336,"Eco-point Le Cerneux-Godat",False,True,False,False,"Eco-point, bei Le Cerneux-Godat 4a, Les Bois (Verre)"
