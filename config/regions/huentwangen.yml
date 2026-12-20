@@ -1,0 +1,55 @@
+region: huentwangen
+name: Hüntwangen
+canton: ZH
+bfs: 61
+zip: 8194
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Abfallkalender 2027 der Gemeinde Hüntwangen
+# https://www.huentwangen.ch/wp-content/uploads/2026/12/Abfallkalender-2027.pdf
+# Zusatzblatt: https://www.huentwangen.ch/wp-content/uploads/2026/12/Zusatzblatt-zum-Abfallkalender-2027.pdf
+# Seite: https://www.huentwangen.ch/politik/aemter/abfallsammelstelle/
+collections:
+  # Kehricht: jeden Mittwoch (2027 fällt kein Feiertag auf einen Mittwoch)
+  waste:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-12-31
+
+  # Grüngut: alle zwei Wochen am Mittwoch, 3. März bis 22. Dezember (Januar/Februar keine Abfuhr)
+  organic:
+    - schedule:
+        - every other Wednesday from 2027-03-03 until 2027-12-22
+
+  # Papiersammlung (Samstag, durch Rafzerfelder Vereine)
+  paper:
+    - schedule:
+        - 2027-03-20
+        - 2027-07-03
+        - 2027-11-13
+
+  # Häckselservice: einmal im Frühling, einmal im Herbst (mit Anmeldung)
+  chipping_service:
+    - schedule:
+        - 2027-04-05
+        - 2027-11-15
+
+  # Sonderabfall: Sammlungen im Rafzerfeld, in Hüntwangen am 30.6. (Beim Volg, Dorfstrasse 31, 08.00 - 10.00 Uhr);
+  # die anderen Sammlungen können ebenfalls benutzt werden
+  special:
+    - schedule:
+        - 2027-01-13
+      description: "Wil ZH, Dorfplatz, Bächerwiesstrasse, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-04-10
+      description: "Rafz, Werkgebäude, Tannewäg 6, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-06-30
+      description: "Hüntwangen, beim Volg, Dorfstrasse 31, 08.00 - 10.00 Uhr"
+    - schedule:
+        - 2027-10-26
+      description: "Eglisau, Viehmarktplatz, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-10-27
+      description: "Wasterkingen, PP ehemals Rest. Traube, 10.30 - 12.30 Uhr"

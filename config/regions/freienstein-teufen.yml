@@ -1,0 +1,71 @@
+region: freienstein-teufen
+name: Freienstein-Teufen
+canton: ZH
+bfs: 57
+zip: 8427
+places: [Freienstein, Teufen]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 der Gemeinde Freienstein-Teufen (PDF, Lienhart Transporte AG)
+# https://www.freienstein-teufen.ch/public/upload/assets/1438/Abfallkalender%20.pdf (URL ohne Jahr, wird jährlich überschrieben)
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      # Ostermontag 29.3. -> 30.3., Pfingstmontag 17.5. -> 18.5. (gemäss Kalender)
+      holiday_replacement: next day
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+
+  organic:
+    - schedule:
+        - every other Wednesday in Jan and Feb starting jan 6th
+        - weekly every Wednesday from March 3rd until November 30th
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+
+  cardboard:
+    - schedule:
+        - every first Friday of the month
+        - 2027-01-08 # Ersatz für Neujahr (Fr 1.1.)
+
+  paper:
+    - schedule:
+        # Vereinssammlungen (Schiessverein Teufen, Kunstturner, TV 8427, Schiessverein Teufen)
+        - 2027-01-09
+        - 2027-04-10
+        - 2027-07-10
+        - 2027-10-09
+
+  metal:
+    - schedule:
+        - 2027-02-04
+        - 2027-05-20
+        - 2027-08-12
+        - 2027-11-11
+
+  incombustibles:
+    - schedule:
+        - 2027-04-13
+        - 2027-06-22
+        - 2027-10-05
+
+  chipping_service:
+    - schedule:
+        - 2027-03-10
+        - 2027-10-27
+
+  special:
+    - schedule:
+        - 2027-06-12
+      station: "Entsorgungsstelle, Dorfstrasse 51, 8427 Freienstein"
+
+exclude:
+  - holidays
