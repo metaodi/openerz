@@ -4,7 +4,8 @@
 # - lib/holidays.js: Feiertage im PDF-Kalender (Kanton aus `canton` der Region-Config)
 # - submit/holidays.py: Vorschläge für Ausnahmen im Regel-Editor (vorausgewählt für die aufgeführten Kantone)
 #
-# Pro Feiertag entweder `date` (MM-DD) oder `easter` (Abstand zum Ostersonntag in Tagen).
+# Pro Feiertag entweder `date` (MM-DD), `easter` (Abstand zum Ostersonntag in Tagen) oder
+# `sunday: {month, nth}` + `offset` (Abstand in Tagen zum n-ten Sonntag des Monats, z.B. Genfer Bettag).
 # `cantons`: Kantone, in denen der Feiertag gilt; fehlt der Eintrag, gilt er überall.
 # `except`: alle Kantone ausser diesen.
 # Ob an einem Feiertag gesammelt wird, entscheidet jede Gemeinde selbst: die Ausnahmen
@@ -58,6 +59,16 @@ holidays:
   - name: Nationalfeiertag
     name_en: Swiss National Day
     date: "08-01"
+  - name: Genfer Bettag
+    name_en: Genevan Fast
+    sunday: {month: 9, nth: 1}   # Donnerstag nach dem 1. Sonntag im September
+    offset: 4
+    cantons: [GE]
+  - name: Bettagsmontag
+    name_en: Federal Fast Monday
+    sunday: {month: 9, nth: 3}   # Montag nach dem 3. Sonntag im September (Lundi du Jeûne)
+    offset: 1
+    cantons: [VD]
   - name: Mariä Himmelfahrt
     name_en: Assumption Day
     date: "08-15"
@@ -77,6 +88,10 @@ holidays:
   - name: Weihnachten
     name_en: Christmas Day
     date: "12-25"
+  - name: Wiederherstellung der Republik
+    name_en: Restoration of the Republic
+    date: "12-31"
+    cantons: [GE]
   - name: Stephanstag
     name_en: St. Stephen's Day
     date: "12-26"
