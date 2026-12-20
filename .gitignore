@@ -72,6 +72,7 @@ csv/**/*.ics
 !csv/rorbas/rorbas_stationen.csv
 !csv/rothenburg/rothenburg_stationen.csv
 !csv/rueschlikon/rueschlikon_stationen.csv
+!csv/rueti-zh/rueti-zh_stationen.csv
 !csv/schaffhausen/schaffhausen_stationen.csv
 !csv/schlieren/schlieren_stationen.csv
 !csv/schoefflisdorf/schoefflisdorf_stationen.csv
@@ -112,6 +113,7 @@ csv/**/*.ics
 !csv/rifferswil/rifferswil_stationen.csv
 !csv/wald-zh/wald-zh_stationen.csv
 !csv/hinwil/hinwil_stationen.csv
+!csv/bubikon/bubikon_stationen.csv
 !csv/wollerau/wollerau_stationen.csv
 !csv/zell/zell_stationen.csv
 !csv/zollikon/zollikon_stationen.csv
@@ -272,3 +274,4 @@ docs/**/*.quarto_ipynb
 !csv/schleinikon/schleinikon_stationen.csv
 !csv/stadel/stadel_stationen.csv
 !csv/weiach/weiach_stationen.csv
+!csv/grueningen/grueningen_stationen.csv

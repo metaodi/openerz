@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"bubikon",8608,"Gemeindesammelstelle Bubikon",False,True,True,True,"Chilbiplatz, Bubikon; Mo-Fr 07.00-12.00 und 13.30-20.00 Uhr, Sa 07.00-12.00 und 13.30-18.00 Uhr"
+"bubikon",8633,"Gemeindesammelstelle Wolfhausen",False,True,True,True,"Landiparkplatz, Sunnenbergweg 6, Wolfhausen; Mo-Fr 07.00-12.00 und 13.30-20.00 Uhr, Sa 07.00-12.00 und 13.30-18.00 Uhr"
+"bubikon",8633,"Mobile Sammelstelle Wolfhausen",True,True,True,True,"Landiparkplatz, Sunnenbergweg 6, Wolfhausen; Mi 17.00-19.00 Uhr"
+"bubikon",8608,"Entsorgungspark Bubikon",True,True,True,True,"Rosengartenstrasse 7, Bubikon; Mi und Fr 13.00-18.30 Uhr, Sa 08.00-14.00 Uhr"

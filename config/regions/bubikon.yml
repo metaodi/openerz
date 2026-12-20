@@ -1,0 +1,81 @@
+region: bubikon
+name: Bubikon
+canton: ZH
+bfs: 112
+area_label: Kreis 1 (Dienstag) und Kreis 2 (Mittwoch)
+places: [Wolfhausen]
+zip: 8608
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bubikon (mit Wolfhausen, PLZ 8608 und 8633).
+# Quelle: Abfallkalender 2027 (PDF) https://www.bubikon.ch/_doc/7426126, verlinkt auf https://www.bubikon.ch/abfallkalender.
+# Papier- und Kartondaten bis April 2027 zusätzlich mit der Tabelle https://www.bubikon.ch/abfallsammlung verglichen (identisch).
+#
+# Kehricht und Sperrgut: Kreis 1 jeden Dienstag, Kreis 2 jeden Mittwoch (Abfuhr ab 7 Uhr, Gebührensäcke und Sperrgut
+# erst am Sammeltag an den Container-/Kehrichtplätzen herausstellen). Im Kalender 2027 fällt kein Feiertag auf einen
+# Dienstag oder Mittwoch, es gibt keine Verschiebungen. Die Zuordnung der Strassen zu den Kreisen ist nur als Karte im PDF
+# publiziert (Kreis 1: Bubikon Dorf, Kreis 2: übrige Ortsteile inkl. Wolfhausen), nicht als Strassenliste.
+# Grüngut (Küchen- und Gartenabfälle): jeden Donnerstag vom 7.1. bis 23.12.; an Auffahrt (6.5.) am Mittwoch 5.5.
+# (der 1.1.2027 und 30.12.2027 sind im Kalender ohne Abfuhr). Karfreitag/Ostermontag/Pfingstmontag fallen nicht auf einen Donnerstag.
+# Christbaumabfuhr (7. und 14.1.) fällt auf die Grüngut-Donnerstage und ist darin enthalten.
+# Papier (Samstag, 2-monatlich) und Karton (Freitag, monatlich) bei den Container-/Kehrichtplätzen.
+# Sonderabfallmobil 20.5. (Wolfhausen) und 12.11. (Bubikon).
+# Nicht erfasst: Tauschbörse (19.6.), Containerreinigung (28./29.10.), Entsorgungspark und mobile Sammelstelle Wolfhausen
+# (Öffnungszeiten, siehe Stationen).
+collections:
+  waste:
+    - area: Kreis 1
+      schedule:
+        - weekly every Tuesday
+    - area: Kreis 2
+      schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - area: Kreis 1
+      schedule:
+        - weekly every Tuesday
+    - area: Kreis 2
+      schedule:
+        - weekly every Wednesday
+
+  organic:
+    - schedule:
+        - weekly every Thursday from 2027-01-07 until 2027-12-23
+        - 2027-05-05 # Ersatz für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-04-17
+        - 2027-07-03
+        - 2027-09-04
+        - 2027-11-06
+
+  cardboard:
+    - schedule:
+        - 2027-01-15
+        - 2027-02-12
+        - 2027-03-12
+        - 2027-04-09
+        - 2027-05-07
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-08-13
+        - 2027-09-10
+        - 2027-10-08
+        - 2027-11-19
+        - 2027-12-17
+
+  special:
+    - schedule:
+        - 2027-05-20
+      description: "Sonderabfallmobil, 08.00-11.30 Uhr, Landiparkplatz Wolfhausen, Sunnenbergweg 6"
+    - schedule:
+        - 2027-11-12
+      description: "Sonderabfallmobil, 08.00-11.30 Uhr, Chilbiplatz Bubikon, Wolfhauserstrasse 1"

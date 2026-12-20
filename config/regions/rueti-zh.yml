@@ -1,0 +1,97 @@
+region: rueti-zh
+name: Rüti ZH
+canton: ZH
+bfs: 118
+area_label: Kreis I und II
+places: [Tann, Fägswil]
+zip: 8630
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rüti ZH (Bezirk Hinwil, mit Tann und Fägswil)
+# Quelle: Abfallkalender 2027 (grafisches PDF, Symbole pro Tag)
+# https://www.rueti.ch/public/upload/assets/15372/Abfallkalender_Ruti_2027_web.pdf
+# Gebiete: Sammelkreise Kehricht Kreis I und Kreis II (Karte und Strassenliste im PDF, Sammlung ab 7.00 Uhr).
+collections:
+  # Kehricht und Sperrgut (Sperrgut wöchentlich mit der Kehrichtabfuhr):
+  # Kreis I jeden Donnerstag, Kreis II jeden Montag.
+  # Auffahrt (Do 6.5.): Kreis I am Freitag 7.5.; Pfingstmontag (17.5.): Kreis II am Dienstag 18.5.;
+  # Ostermontag (29.3.): Kreis II am Dienstag 30.3.
+  waste:
+    - area: "1"
+      schedule: &kreis1
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+      exclude: &kreis1_exclude
+        - 2027-05-06 # Auffahrt
+    - area: "2"
+      schedule: &kreis2
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude: &kreis2_exclude
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  bulky_goods:
+    - area: "1"
+      schedule: *kreis1
+      exclude: *kreis1_exclude
+    - area: "2"
+      schedule: *kreis2
+      exclude: *kreis2_exclude
+
+  # Küchen- und Gartenabfälle (Grüngut), gebührenfrei:
+  # Kreis I am Freitag, Kreis II am Donnerstag; Januar/Februar und ab Dezember alle 2 Wochen, dazwischen wöchentlich.
+  # Kreis I: Karfreitag (26.3.) am Donnerstag 25.3., Freitag 7.5. (nach Auffahrt) am Montag 10.5.
+  # Kreis II: Auffahrt (6.5.) am Freitag 7.5.
+  organic:
+    - area: "1"
+      schedule:
+        - every other Friday from 2027-01-08 until 2027-02-19
+        - weekly every Friday from 2027-03-05 until 2027-11-19
+        - every other Friday from 2027-11-26 until 2027-12-24
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+        - 2027-05-10 # Ersatzdatum für den 7.5. (Montag)
+      exclude:
+        - 2027-03-26 # Karfreitag
+        - 2027-05-07
+    - area: "2"
+      schedule:
+        - every other Thursday from 2027-01-07 until 2027-02-18
+        - weekly every Thursday from 2027-03-04 until 2027-12-02
+        - every other Thursday from 2027-12-16 until 2027-12-30
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  # Papier: meist 2. Donnerstag im Monat, im Sommer alle 4 Wochen (Termine einzeln aus dem Kalender)
+  paper:
+    - schedule:
+        - 2027-01-14
+        - 2027-02-11
+        - 2027-03-11
+        - 2027-04-08
+        - 2027-05-13
+        - 2027-06-03
+        - 2027-07-01
+        - 2027-07-29
+        - 2027-08-26
+        - 2027-09-23
+        - 2027-10-21
+        - 2027-11-18
+        - 2027-12-16
+
+  # Karton: jeden 2. Mittwoch im Monat
+  cardboard:
+    - schedule:
+        - every 2nd Wednesday of the month
+
+  # Sonderabfallmobil auf dem Sonnenplatz, 8.00-11.30 Uhr (kostenlos, max. 20 kg pro Haushalt)
+  special:
+    - schedule:
+        - 2027-02-12
+        - 2027-05-28
+        - 2027-11-27
+      station: "Sonnenplatz, Rüti"
