@@ -1,0 +1,36 @@
+region: monthey
+name: Monthey
+canton: VS
+bfs: 6153
+places: [Monthey, Choëx, Les Giettes, Monthéolo]
+zip: 1870
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Calendrier des ramassages 2027» (PDF, Ville de Monthey, IME)
+# https://www.monthey.ch/data/dataimages/Upload/_Pratique/Dechets/Calendrier_2027_MontheyDechet.pdf
+# Übersicht: https://www.monthey.ch/dechets, Merkblatt «Annexe au calendrier de ramassage».
+# Keine Zonen: Der Kehricht (Ordures ménagères) kommt in Molok-Unterflurcontainer, die nach Bedarf geleert werden,
+# ohne Abfuhrtage (Jours-de-ramassage-2025.pdf: fast alle Strassen «Molok», Ausnahmen mit festem Tag: route de Choëx,
+# route de Collombey, route de Morgins). Im Kalender 2027 stehen nur Papier und Karton (gemeinsame Sammlung).
+# Papier-Carton: jeden 1. und 3. Donnerstag im Monat (24 Termine, Stichproben aller 12 Monate im PDF geprüft),
+# Bereitstellung Mittwoch ab 17 Uhr bis Donnerstag 7.30 Uhr bei den Molok-Standorten.
+# Auffahrt (Do 6.5.2027) fällt auf den 1. Donnerstag im Mai: das PDF zeigt die Sammlung am Fr 7.5.
+# Nicht übernommen: Kehricht (Molok, nach Bedarf), Weihnachtsbaum-Sammlung (Mi 6.1.2027), Grünabfuhr/GastroVert
+# (Écopoints, Déchèterie), Glas/PET/Alu (Écopoints, siehe Stationen).
+collections:
+  paper:
+    - schedule:
+        - every first Thursday of the month
+        - every third Thursday of the month
+      holiday_replacement: next day
+      exclude:
+        - holidays
+  cardboard:
+    - schedule:
+        - every first Thursday of the month
+        - every third Thursday of the month
+      holiday_replacement: next day
+      exclude:
+        - holidays
