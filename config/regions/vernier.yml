@@ -1,0 +1,88 @@
+region: vernier
+name: Vernier
+canton: GE
+bfs: 6643
+area_label: Immeubles oder Zone villas
+places: [Le Lignon, Châtelaine, Aïre, Balexert, Vernier-Village, Les Avanchets, Cointrin]
+zip: 1214
+# Feiertage 2027 laut Kalender: Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Genfer Bettag (Jeûne genevois),
+# Weihnachten. Die Wiederherstellung der Republik (31.12.) ist kein Ausfalltag.
+holidays: [Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Genfer Bettag, Weihnachten]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Calendrier des déchets 2027» (PDF, Service de l'environnement urbain, Seiten 2 und 3: Kalender mit Symbolen)
+# https://www.vernier.ch/sites/default/files/2026-12/SEU%202027_Calendrier-dechets_WEB.pdf
+# Übersichtsseite https://www.vernier.ch/vie-pratique/proprete-et-dechets/levee-des-dechets
+# Haustürsammlung (ohne die Points de récupération, siehe Stationen). Ein Kalender für die ganze Gemeinde, die «Zone villas»
+# (Einfamilienhäuser) ist im Kalender mit * markiert und hat keine Abfuhr am Mittwoch:
+#   Ordures ménagères: Mo/Mi*/Fr; Papier/Karton: Mo/Mi*/Fr (am Freitag im PDF ebenfalls mit * markiert, daher in der
+#   Zone villas nur Montag, bitte prüfen); Déchets organiques: Di (ganzjährig) und Do (1.5. bis 30.11.);
+#   Encombrants/Ferraille: 1. und 3. Dienstag im Monat, nur in dafür bestimmten Zonen (Bereitstellung am Vorabend ab 19 Uhr).
+# Die Zuordnung der Strassen zu «Immeubles» und «Zone villas» steht nicht im PDF (keine Strassenliste).
+# Ersatztermine 2027 laut Kalender: Neujahr (Fr 1.1.) -> Sa 2.1., Karfreitag (Fr 26.3.) -> Sa 27.3.,
+# Ostermontag (Mo 29.3.) -> Di 30.3., Pfingstmontag (Mo 17.5.) -> Di 18.5. (jeweils Kehricht und Papier/Karton);
+# Auffahrt (Do 6.5.) und Genfer Bettag (Do 9.9.): Déchets organiques -> Fr 7.5. bzw. Fr 10.9.
+# Nicht übernommen: Glas (Do) und PET (Mo), keine Abfallarten in OpenERZ, Christbaum-Abfuhr (Di im Januar),
+# Déchetterie du Lignon (DSL, Sa alle 2 Wochen, keine Haustürsammlung), Atelier réparation.
+collections:
+  waste:
+    - area: Immeubles
+      schedule:
+        - weekly every Monday
+        - weekly every Wednesday
+        - weekly every Friday
+      holiday_replacement: &ersatz
+        Neujahr: 2027-01-02
+        Karfreitag: 2027-03-27
+        Ostermontag: 2027-03-30
+        Pfingstmontag: 2027-05-18
+    - area: Zone villas
+      schedule:
+        - weekly every Monday
+        - weekly every Friday
+      holiday_replacement: *ersatz
+
+  # Papier und Karton werden gemeinsam gesammelt
+  paper: &papier
+    - area: Immeubles
+      schedule:
+        - weekly every Monday
+        - weekly every Wednesday
+        - weekly every Friday
+      holiday_replacement: *ersatz
+    - area: Zone villas
+      schedule:
+        - weekly every Monday
+      holiday_replacement: *ersatz
+
+  cardboard: *papier
+
+  organic:
+    - area: Immeubles
+      schedule: &organic
+        - weekly every Tuesday
+        - weekly every Thursday from 2027-05-01 until 2027-11-30
+      holiday_replacement: &organic-ersatz
+        Auffahrt: 2027-05-07
+        Genfer Bettag: 2027-09-10
+    - area: Zone villas
+      schedule: *organic
+      holiday_replacement: *organic-ersatz
+
+  # Sperrgut und Altmetall am 1. und 3. Dienstag im Monat, nur in bestimmten Zonen (Vorabend ab 19 Uhr bereitstellen)
+  bulky_goods: &sperrgut
+    - area: Immeubles
+      description: Nur in den dafür bestimmten Zonen, Bereitstellung am Vorabend ab 19 Uhr
+      schedule: &sperrgut-schedule
+        - every 1st and 3rd Tuesday of the month
+    - area: Zone villas
+      description: Nur in den dafür bestimmten Zonen, Bereitstellung am Vorabend ab 19 Uhr
+      schedule: *sperrgut-schedule
+
+  metal: *sperrgut
+
+# Ausfall an Feiertagen, Ersatztermine pro Sammlung (holiday_replacement)
+exclude:
+  - holidays
