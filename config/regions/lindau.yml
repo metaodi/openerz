@@ -1,0 +1,113 @@
+region: lindau
+name: Lindau
+canton: ZH
+bfs: 176
+area_label: Ortsteil (Altmetalle und Häckseldienst)
+places: [Grafstal, Kemptthal, Tagelswangen, Winterberg]
+zip: 8315
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Lindau (Bezirk Pfäffikon, Ortsteile Lindau, Grafstal, Kemptthal, Tagelswangen und Winterberg), i-web.
+# Quelle: Abfallkalender 2027 (PDF, https://www.lindau.ch/_doc/7432990), Seite https://www.lindau.ch/abfalldaten
+# PLZ: 8315 Lindau, 8310 Grafstal, 8312 Winterberg, 8317 Tagelswangen.
+# Kehricht, Sperrgut, Grüngut sowie Papier und Karton gelten für alle Ortsteile (Papier und Karton an denselben
+# Freitagen). Altmetalle und Häckseldienst haben pro Ortsteil einen anderen Wochentag (area = Ortsteil).
+# Die Termine von Papier/Karton, Altmetallen, Häckseldienst und Sonderabfällen sind im Kalender farbig markiert
+# (kein Regeltext), die Daten stammen aus der Kalendergrafik.
+collections:
+  # Kehricht und Kleinsperrgut jeden Mittwoch (Kalender: «grundsätzlich jeden Mittwoch»).
+  # 2027 fällt kein Feiertag auf einen Mittwoch.
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+
+  # Grüngut donnerstags: Dezember bis Februar ca. alle drei Wochen (Termine gemäss Kalender),
+  # März bis November wöchentlich. Auffahrt (Do 6.5.): Ersatz Fr 7.5. (im Kalender eingezeichnet).
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-18
+        - every Thursday from 2027-03-04 until 2027-11-25
+        - 2027-12-16
+      holiday_replacement: next day
+
+  # Papier und Karton gemeinsam, Freitag, in allen Ortsteilen.
+  paper:
+    - schedule: &papier
+        - 2027-02-19
+        - 2027-04-09
+        - 2027-06-25
+        - 2027-08-27
+        - 2027-10-29
+        - 2027-12-10
+
+  cardboard:
+    - schedule: *papier
+
+  # Altmetalle: Grafstal, Kemptthal, Winterberg am Montag, Lindau und Tagelswangen am Dienstag.
+  metal:
+    - area: Grafstal
+      schedule: &metall_mo
+        - 2027-03-15
+        - 2027-11-01
+    - area: Kemptthal
+      schedule: *metall_mo
+    - area: Winterberg
+      schedule: *metall_mo
+    - area: Lindau
+      schedule: &metall_di
+        - 2027-03-16
+        - 2027-11-02
+    - area: Tagelswangen
+      schedule: *metall_di
+
+  # Häckseldienst (kostenlos, am Vorabend an der üblichen Kehrichtsammelstelle bereitstellen):
+  # Winterberg Dienstag, Grafstal und Kemptthal Mittwoch, Lindau Donnerstag, Tagelswangen Freitag.
+  chipping_service:
+    - area: Winterberg
+      schedule:
+        - 2027-03-16
+        - 2027-05-18
+        - 2027-08-24
+        - 2027-09-21
+        - 2027-11-16
+    - area: Grafstal
+      schedule: &haecksel_mi
+        - 2027-03-17
+        - 2027-05-19
+        - 2027-08-25
+        - 2027-09-22
+        - 2027-11-17
+    - area: Kemptthal
+      schedule: *haecksel_mi
+    - area: Lindau
+      schedule:
+        - 2027-03-18
+        - 2027-05-20
+        - 2027-08-26
+        - 2027-09-23
+        - 2027-11-18
+    - area: Tagelswangen
+      schedule:
+        - 2027-03-19
+        - 2027-05-21
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-11-19
+
+  # Sonderabfallmobil bei Lindau Recycling, Grundacherstrasse 21, 8317 Tagelswangen, 8.00-11.30 Uhr.
+  special:
+    - schedule:
+        - 2027-10-13
+      description: Sonderabfallmobil bei Lindau Recycling, Grundacherstrasse 21, Tagelswangen, 08.00-11.30 Uhr
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Zürich (config/holidays.yml)
