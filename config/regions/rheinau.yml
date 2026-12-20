@@ -1,0 +1,35 @@
+region: rheinau
+name: Rheinau
+canton: ZH
+bfs: 38
+zip: 8462
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rheinau (Bezirk Andelfingen), Kehricht über die Kehrichtorganisation Wyland (KEWY).
+# Quelle: Tourenplan Kehrichtabfuhr https://kewy.ch/wp-content/uploads/Tourenplan-Kehrichtabfuhr.pdf
+# und Verschiebung der Kehrichtabfuhr während der Feiertage 2027
+# https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf (Stand 20.12.2026).
+# Nur Kehricht und Sperrgut (mit Sperrgutmarken, wird mit dem Kehricht mitgenommen) erfasst:
+# Das Abfallmerkblatt 2027 der Gemeinde ist noch nicht publiziert, Grüngut, Papier usw. fehlen deshalb.
+collections:
+  # Kehricht
+  waste:
+    - schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  # Sperrgut mit der Kehrichtabfuhr
+  bulky_goods:
+    - schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag

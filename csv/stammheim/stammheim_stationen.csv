@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"stammheim",8477,"Werkhaus Oberstammheim",True,True,True,True,"Werkhausstrasse 6; Mo-Sa 8-12 und 13.30-18 Uhr"
+"stammheim",8468,"Recycling-Platz Waltalingen",True,True,True,True,"Mülibachstrasse beim Zentralschulhaus; Sa 10-11.30 Uhr (Glas, Blechdosen, Karton und Altkleider tagsüber jederzeit)"
+"stammheim",8476,"Deponie Unterstammheim",False,False,True,False,"Diessenhoferweg, Ortsausgang Richtung Diessenhofen; Sa 13.30-15 Uhr und April-Oktober Mi 17-18 Uhr"
+"stammheim",8525,"Recyclingplatz Wilen",True,True,True,False,"Wilen b. Neunforn"
