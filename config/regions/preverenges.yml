@@ -1,0 +1,20 @@
+region: preverenges
+name: Préverenges
+canton: VD
+bfs: 5643
+zip: 1028
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/preverenges.csv
+
+# Préverenges: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Preverenges
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde. Kehricht (Sacs Vaud, dienstags und freitags), Papier und Carton
+# (zusammen, am 3. Mittwoch des Monats), Déchets compostables (montags, wöchentlich).
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
+  organic: ~

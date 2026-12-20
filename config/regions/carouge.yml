@@ -1,0 +1,93 @@
+region: carouge
+name: Carouge
+canton: GE
+bfs: 6608
+area_label: Zone rouge, jaune oder verte (Karte der Stadt unter carouge.ch/dechets-zones)
+places: [Carouge, Vieux-Carouge, Pinchat, La Tambourine, La Praille, Val-d'Arve]
+zip: 1227
+# Feiertage laut Kalender: Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Genfer Bettag.
+# Die Wiederherstellung der Republik (Fr 31.12.2027) ist kein Ausfalltag («Levée maintenue»), Weihnachten fällt auf einen Samstag.
+holidays: [Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Genfer Bettag, Weihnachten]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Levée des déchets, Calendrier 2027» (PDF, Service voirie, espaces verts et matériel, 4 Seiten)
+# https://www.carouge.ch/sites/default/files/2026-11/2027-01-01-vdc-calendrier-collecte-dechets-1.pdf
+# Neue Touren und Zonen ab 1.1.2027. Die Zuordnung Adresse -> Zone steht auf der Karte und in der Adressliste unter
+# https://www.carouge.ch/dechets-zones (Google My Maps, nicht übernommen). Gesammelt wird vor der Haustür (Container),
+# Bereitstellung ab 19.30 Uhr am Vortag bis 6.30 Uhr am Abfuhrtag.
+#   Zone rouge: Ordures ménagères Mo+Do, Papier-Carton Mi, Déchets organiques Mo
+#   Zone jaune: Ordures ménagères Di+Fr, Papier-Carton Mi, Déchets organiques Mo
+#   Zone verte: Ordures ménagères Di+Fr, Papier-Carton Do, Déchets organiques Do
+# Papier und Karton werden gemeinsam gesammelt (paper und cardboard haben dieselben Termine).
+# Feiertagstabelle des PDFs 2027:
+#   Ordures ménagères: Levée supprimée (kein Ersatz) rouge am Mo 29.3., Do 6.5., Mo 17.5., Do 9.9.;
+#     jaune und verte am Fr 1.1. und Fr 26.3. (verte zusätzlich am Mo 17.5., ohne Wirkung, da kein Montag in der Zone)
+#   Déchets organiques: rouge und jaune (Mo) Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5.
+#   Papier-Carton und Déchets organiques verte (Do): Auffahrt -> Mi 5.5., Genfer Bettag -> Mi 8.9.
+#   Fr 31.12. (Restauration der Republik): Abfuhr findet statt.
+# Nicht übernommen: Glas/PET (keine Abfallart in OpenERZ, über die Écopoints), Encombrants (nur auf Termin,
+# max. 7 Objekte, www.carouge.ch/encombrants), Weihnachtsbäume (4. bis 29.1.2027 am Strassenrand), Textilien
+# und Altöl/Glas/Alu (Écopoints, siehe Stationen).
+collections:
+  waste:
+    - area: Zone rouge
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: none
+      exclude:
+        - holidays
+    - area: Zone jaune
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: none
+      exclude:
+        - holidays
+    - area: Zone verte
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: none
+      exclude:
+        - holidays
+  organic:
+    - area: Zone rouge
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+    - area: Zone jaune
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+    - area: Zone verte
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+  # Papier und Karton werden gemeinsam gesammelt
+  paper: &papier
+    - area: Zone rouge
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+    - area: Zone jaune
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+    - area: Zone verte
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+  cardboard: *papier

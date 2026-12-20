@@ -1,0 +1,23 @@
+region: la-chaux-de-fonds
+name: La Chaux-de-Fonds
+canton: NE
+bfs: 6421
+area_label: Zone A bis K oder Cabanons des environs (Zone der Adresse auf memodechets.ch)
+zip: 2300
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/la-chaux-de-fonds.csv
+
+# La Chaux-de-Fonds: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Das Gebiet ist die Zone (A bis K sowie «Cabanons des environs»). Die Zone einer Adresse steht in der Adresssuche auf
+# https://www.memodechets.ch/FR/La-Chaux-de-Fonds (z.B. «Allée des Défricheurs 1 - Zone I»).
+# Haustürsammlungen: Déchets compostables ménagers (Grünabfuhr, wöchentlich, Feiertage sind schon verschoben),
+# Papier und Carton propre (je monatlich, am Mittwoch).
+# Der Kehricht wird nicht an der Haustür abgeholt (Unterflurcontainer und Gebührensäcke), deshalb gibt es kein waste.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
