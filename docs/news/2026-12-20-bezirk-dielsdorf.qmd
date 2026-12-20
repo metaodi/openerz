@@ -1,6 +1,6 @@
 ---
-title: "Neu: 39 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen und Bülach"
-description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) sowie Freienstein-Teufen und Hüntwangen (Bezirk Bülach) sind verfügbar."
+title: "Neu: 43 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen und Bülach sowie im Wallis"
+description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) sowie Freienstein-Teufen und Hüntwangen (Bezirk Bülach) und im Wallis Naters, Visperterminen, Monthey und Saint-Maurice sind verfügbar."
 date: 2026-12-20
 categories: [Neue Gemeinde]
 draft: true
@@ -64,3 +64,9 @@ Sieben weitere Städte sind dabei, alle mit den Terminen 2027 und den Sammelstel
 Über MEMODéchets kommen 61 weitere Gemeinden dazu, alle mit den Terminen 2027 und, wo vorhanden, mit den Sammelstellen. Darunter sind **Murten** (wähle deinen Ortsteil), **Moudon**, **Porrentruy** (Sektor A oder B), **Romont**, **Tramelan**, **Schmitten**, **Valbirse**, **La Neuveville**, **Plaffeien**, **Tavannes**, **Ueberstorf**, **Val-de-Charmey** und **Bösingen** sowie 48 kleinere Gemeinden im Kanton Freiburg, im Jura, im Kanton Neuenburg und im Berner Jura, zum Beispiel **Granges-Paccot**, **Givisiez**, **Corminboeuf**, **Broc**, **Le Noirmont** und **Courtelary**. In einigen Gemeinden kommt der Kehricht in Container oder Moloks, dort zeigt OpenERZ nur die übrigen Abfuhren.
 
 [Jetzt Termine ansehen →](../index.qmd#termine)
+
+## Erstmals im Wallis: Naters, Visperterminen, Monthey und Saint-Maurice
+
+Mit **Naters** und **Visperterminen** im Oberwallis sowie **Monthey** und **Saint-Maurice** im Unterwallis ist zum ersten Mal der Kanton Wallis dabei, jeweils mit den Terminen für 2027 und den Sammelstellen. In Saint-Maurice hängt die Kehrichtabfuhr davon ab, ob man westlich oder östlich der Bahnlinie wohnt. In Monthey gibt es nur Termine für Papier und Karton, der Kehricht kommt in Unterflurcontainer.
+
+Viele weitere Oberwalliser Gemeinden folgen, sobald ihre Kalender 2027 publiziert sind. In vielen Gemeinden des Unterwallis gibt es keine Abfuhr vor der Haustür, sondern nur Unterflurcontainer und Sammelstellen. Fehlt deine Gemeinde? [Mach mit!](../mitmachen.qmd)

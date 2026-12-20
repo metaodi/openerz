@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(451);
-            response.result.result.length.should.equal(451);
+            response.result._metadata.total_count.should.equal(455);
+            response.result.result.length.should.equal(455);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -444,6 +444,7 @@ describe('make sure the server is running (test.api)', function() {
                 'moerschwil',
                 'mont-vully',
                 'montfaucon',
+                'monthey',
                 'morlon',
                 'moudon',
                 'moutier',
@@ -454,6 +455,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muriaux',
                 'murten',
                 'muttenz',
+                'naters',
                 'neerach',
                 'neuheim',
                 'neunforn',
@@ -517,6 +519,7 @@ describe('make sure the server is running (test.api)', function() {
                 'sachseln',
                 'saicourt',
                 'saint-brais',
+                'saint-maurice',
                 'salenstein',
                 'salmsach',
                 'samedan',
@@ -613,6 +616,7 @@ describe('make sure the server is running (test.api)', function() {
                 'villars-sur-glane',
                 'villeret',
                 'villorsonnens',
+                'visperterminen',
                 'vitznau',
                 'volken',
                 'volketswil',

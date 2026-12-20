@@ -255,6 +255,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `moerschwil`
     - `mont-vully`
     - `montfaucon`
+    - `monthey`
     - `morlon`
     - `moudon`
     - `moutier`
@@ -265,6 +266,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muriaux`
     - `murten`
     - `muttenz`
+    - `naters`
     - `neerach`
     - `neuheim`
     - `neunforn`
@@ -328,6 +330,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sachseln`
     - `saicourt`
     - `saint-brais`
+    - `saint-maurice`
     - `salenstein`
     - `salmsach`
     - `samedan`
@@ -424,6 +427,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `villars-sur-glane`
     - `villeret`
     - `villorsonnens`
+    - `visperterminen`
     - `vitznau`
     - `volken`
     - `volketswil`
@@ -669,6 +673,7 @@ The collection stations must be available as CSV with the following structure:
     - `moerschwil`
     - `mont-vully`
     - `montfaucon`
+    - `monthey`
     - `morlon`
     - `moudon`
     - `moutier`
@@ -677,6 +682,7 @@ The collection stations must be available as CSV with the following structure:
     - `muriaux`
     - `murten`
     - `muttenz`
+    - `naters`
     - `neerach`
     - `neuheim`
     - `niederhasli`
@@ -728,6 +734,7 @@ The collection stations must be available as CSV with the following structure:
     - `sachseln`
     - `saicourt`
     - `saint-brais`
+    - `saint-maurice`
     - `samnaun`
     - `sarnen`
     - `sauge`
@@ -801,6 +808,7 @@ The collection stations must be available as CSV with the following structure:
     - `villars-sur-glane`
     - `villeret`
     - `villorsonnens`
+    - `visperterminen`
     - `vitznau`
     - `volken`
     - `volketswil`
@@ -948,6 +956,15 @@ Since 2027 Dübendorf no longer publishes ICS files. The collection dates are sc
 The table only contains dates from today on, older dates are kept from the cache.
 The dates of the chipping service (Häckselaktion) are taken from the [Entsorgungskalender (PDF)](https://www.duebendorf.ch/dienstleistungen/133735), the Öki-Bus is generated from the config file [duebendorf.yml](https://github.com/metaodi/openerz/blob/main/config/regions/duebendorf.yml).
 The stations are [published](https://www.duebendorf.ch/abfallorte) as well.
+
+### Canton of Valais (Naters, Visperterminen, Monthey, Saint-Maurice)
+
+All four are maintained as rules in the config files:
+Naters ([`naters.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/naters.yml)) based on the [Abfallkalender 2027](https://www.naters.ch/wp-content/uploads/2026/11/naters_abfallkalender2027.pdf) (PDF, monthly grid with symbols: waste on Tuesday and Friday, kitchen and garden waste on Thursday, paper on six dates), stations from the back page of the calendar (without addresses).
+Visperterminen ([`visperterminen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/visperterminen.yml)) based on the [Abfallkalender 2027](https://a.storyblok.com/f/156116/x/ae4b3f9060/abfallkalender-2027.pdf) (waste and bulky goods on Wednesday, garden waste on Fridays from April to October, hazardous waste once a year), stations from the same PDF.
+Both belong to the association [REVO](https://revo.ch/verbandsgemeinden), which lists the waste collection day and the waste calendar (PDF) of about 60 municipalities of Upper Valais; further municipalities can follow once their calendars of the new year are published.
+Monthey ([`monthey.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/monthey.yml)) based on the [Calendrier des ramassages 2027](https://www.monthey.ch/data/dataimages/Upload/_Pratique/Dechets/Calendrier_2027_MontheyDechet.pdf) on [monthey.ch/dechets](https://www.monthey.ch/dechets): only paper and cardboard (1st and 3rd Thursday), household waste goes into underground containers (moloks) without collection days; stations from the list of the écopoints.
+Saint-Maurice ([`saint-maurice.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/saint-maurice.yml)) based on the rules of the [waste page](https://www.st-maurice.ch/fr/pratique/gestion-des-dechets-109/) (no calendar is published): waste on Tuesday west of the railway (shifted to Wednesday on holidays) and on Friday east of the railway (moved to Thursday), stations from the four écopoints.
 
 ### Meilen and Küsnacht ZH
 
