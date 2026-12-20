@@ -1,0 +1,18 @@
+region: pierrafortscha
+name: Pierrafortscha
+canton: FR
+bfs: 2216
+zip: 1723
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/pierrafortscha.csv
+
+# Pierrafortscha: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Pierrafortscha-francais
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, 14-täglich
+# Die Gemeinde hat zwei Seiten (deutsch und französisch) mit denselben Terminen, übernommen wird die französische.
+collections:
+  waste: ~

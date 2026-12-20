@@ -1,0 +1,25 @@
+region: saicourt
+name: Saicourt
+canton: BE
+bfs: 706
+zip: 2712
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/saicourt.csv
+
+# Saicourt: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Saicourt-Le-Fuet-Bellelay
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): mittwochs, wöchentlich
+# Papier: donnerstags, 6 Termine im Jahr
+# Carton propre: donnerstags, 6 Termine im Jahr
+# Encombrants combustibles (Sperrgut): montags, 5 Termine im Jahr
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  bulky_goods: ~

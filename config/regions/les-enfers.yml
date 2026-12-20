@@ -1,0 +1,20 @@
+region: les-enfers
+name: Les Enfers
+canton: JU
+bfs: 6745
+zip: 2363
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/les-enfers.csv
+
+# Les Enfers: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Les-Enfers
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, 14-täglich
+# Déchèterie mobile: mittwochs, wöchentlich
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles.
+collections:
+  waste: ~
+  mobile: ~

@@ -1,0 +1,17 @@
+region: plateau-de-diesse
+name: Plateau de Diesse
+canton: BE
+bfs: 726
+zip: 2515
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/plateau-de-diesse.csv
+
+# Plateau de Diesse: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Plateau-de-Diesse
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich
+collections:
+  waste: ~

@@ -1,0 +1,22 @@
+region: montfaucon
+name: Montfaucon
+canton: JU
+bfs: 6751
+zip: 2362
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/montfaucon.csv
+
+# Montfaucon: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Montfaucon-Montfavergier
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, wöchentlich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): dienstags, 14-täglich von April bis November
+# Déchèterie mobile: mittwochs, wöchentlich
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles.
+collections:
+  waste: ~
+  organic: ~
+  mobile: ~

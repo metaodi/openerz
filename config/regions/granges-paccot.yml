@@ -1,0 +1,17 @@
+region: granges-paccot
+name: Granges-Paccot
+canton: FR
+bfs: 2198
+zip: 1763
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/granges-paccot.csv
+
+# Granges-Paccot: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Granges-Paccot
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+collections:
+  waste: ~

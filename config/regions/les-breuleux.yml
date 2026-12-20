@@ -1,0 +1,20 @@
+region: les-breuleux
+name: Les Breuleux
+canton: JU
+bfs: 6743
+zip: 2345
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/les-breuleux.csv
+
+# Les Breuleux: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Les-Breuleux
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): freitags, wöchentlich
+# Encombrants combustibles (Sperrgut): mittwochs, monatlich
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles.
+collections:
+  waste: ~
+  bulky_goods: ~

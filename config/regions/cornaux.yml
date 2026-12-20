@@ -1,0 +1,20 @@
+region: cornaux
+name: Cornaux
+canton: NE
+bfs: 6451
+zip: 2087
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/cornaux.csv
+
+# Cornaux: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Cornaux
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): dienstags, 103 Termine im Jahr
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): montags, wöchentlich
+# Kehricht zweimal pro Woche (dienstags und freitags).
+collections:
+  waste: ~
+  organic: ~
