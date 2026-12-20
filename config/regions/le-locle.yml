@@ -1,0 +1,24 @@
+region: le-locle
+name: Le Locle
+canton: NE
+bfs: 6436
+area_label: Le Locle oder Les Brenets (Zone der Adresse auf memodechets.ch)
+places: ["Les Brenets"]
+zip: 2400
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/le-locle.csv
+
+# Le Locle: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Le-Locle-Les-Brenets-Zone-Le-Locle
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Gebiet = Zone «Le Locle» (PLZ 2400) oder «Les Brenets» (PLZ 2416), je eine Tour in MEMODéchets.
+# Beide Zonen: Ferraille (metal) und Encombrants combustibles (bulky_goods) monatlich (Le Locle mittwochs, Les Brenets
+# donnerstags). Nur Les Brenets: Déchets compostables und Déchets de jardin (organic, dienstags, wöchentlich).
+# Der Kehricht wird nicht an der Haustür abgeholt (Gebührensäcke), deshalb gibt es kein waste;
+# in der Zone Le Locle gibt es keine Grünabfuhr in MEMODéchets.
+collections:
+  metal: ~
+  bulky_goods: ~
+  organic: ~

@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"val-de-travers",2123,"Déchetterie Déchetterie - St-Sulpice",True,True,True,True,"Déchetterie (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"val-de-travers",2108,"Eco-point Ecopoint - Couvet, Preyel",False,False,True,True,"Eco-point, bei Rue du Preyel 5a, Val-de-Travers (Aluminium et boîtes de conserve, Textiles et chaussures)"
+"val-de-travers",2108,"Eco-point Ecopoint - Couvet, Près-de-la-Porte (Coop)",False,True,True,True,"Eco-point (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"val-de-travers",2112,"Eco-point Ecopoint - Môtiers, Place de la Gare",False,True,True,True,"Eco-point (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"val-de-travers",2103,"Eco-point Ecopoint - Noiraigue, Rue du Bugnon",False,True,True,True,"Eco-point, bei Rue du Bugnon 2.1, Val-de-Travers (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"val-de-travers",2105,"Eco-point Ecopoint - Travers, Rue des Deux-Fontaines",False,True,True,True,"Eco-point (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"

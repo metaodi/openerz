@@ -1,0 +1,17 @@
+region: boudry
+name: Boudry
+canton: NE
+bfs: 6404
+zip: 2017
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/boudry.csv
+
+# Boudry: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Boudry
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Déchets compostables ménagers (organic), wöchentlich am Mittwoch.
+# Der Kehricht wird nicht an der Haustür abgeholt (Gebührensäcke), deshalb gibt es kein waste.
+collections:
+  organic: ~

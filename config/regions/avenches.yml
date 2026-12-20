@@ -1,0 +1,18 @@
+region: avenches
+name: Avenches
+canton: VD
+bfs: 5451
+zip: 1580
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/avenches.csv
+
+# Avenches: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Avenches
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht (Sacs bleus, dienstags, wöchentlich) und Déchets de jardin
+# (Grünabfuhr, montags, rund 20 Termine im Jahr).
+collections:
+  waste: ~
+  organic: ~

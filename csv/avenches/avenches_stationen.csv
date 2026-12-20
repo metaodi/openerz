@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"avenches",1580,"Déchèterie Déchèterie d'Avenches",True,True,True,True,"Déchèterie (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"avenches",1580,"Déchèterie Déchèterie d'Oleyres",True,True,True,True,"Déchèterie, bei Chemin de la Fin 7.1, Avenches (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"avenches",1580,"Déchèterie Déchèterie de Donatyre",True,True,True,True,"Déchèterie (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"avenches",1580,"Eco-point Ramassage textiles",False,False,False,True,"Eco-point (Textiles et chaussures)"
