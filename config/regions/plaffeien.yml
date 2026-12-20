@@ -1,0 +1,20 @@
+region: plaffeien
+name: Plaffeien
+canton: FR
+bfs: 2299
+zip: 1716
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/plaffeien.csv
+
+# Plaffeien: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Plaffeien
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht freitags (wöchentlich), Grünabfuhr montags (im Sommer wöchentlich, sonst 14-täglich),
+# Sperrgut (Déchets encombrants combustibles) 4 Termine montags. Die Öffnungszeiten der Deponie (Déchèterie, mittwochs und samstags) sind keine Abfuhr
+# und werden nicht übernommen.
+collections:
+  waste: ~
+  organic: ~
+  bulky_goods: ~

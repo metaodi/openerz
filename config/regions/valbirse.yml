@@ -1,0 +1,22 @@
+region: valbirse
+name: Valbirse
+canton: BE
+bfs: 717
+zip: 2735
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/valbirse.csv
+
+# Valbirse: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Valbirse
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Déchets compostables montags (im Sommer wöchentlich, sonst 14-täglich), Papier und Karton mittwochs
+# (je 6 Termine), Ferraille und Encombrants combustibles donnerstags (je 5 Termine, bis November 2027).
+# Die Conteneurs (Molok, dienstags) sind keine Haustürsammlung und werden nicht übernommen; MEMODéchets führt keine Kehrichtabfuhr auf.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  bulky_goods: ~
+  metal: ~

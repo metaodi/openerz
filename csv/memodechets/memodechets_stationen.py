@@ -115,6 +115,20 @@ REGIONS = {
     'vaulruz': {'slug': 'Vaulruz', 'bfs': [2155]},
     'villeret': {'slug': 'Villeret', 'bfs': [448]},
     'villorsonnens': {'slug': 'Villorsonnens', 'bfs': [2114]},
+    # Gruppe 2 (alphabetisch)
+    'boesingen': {'slug': 'Bosingen', 'bfs': [2295]},
+    'la-neuveville': {'slug': 'La-Neuveville', 'bfs': [723]},
+    'moudon': {'slug': 'Moudon', 'bfs': [5678]},
+    'murten': {'slug': 'Murten-Morat-Stadt', 'bfs': [2275]},
+    'plaffeien': {'slug': 'Plaffeien', 'bfs': [2299]},
+    'porrentruy': {'slug': 'Porrentruy-Secteur-A-2027', 'bfs': [6800]},
+    'romont-fr': {'slug': 'Romont', 'bfs': [2096]},
+    'schmitten-fr': {'slug': 'Schmitten', 'bfs': [2305]},
+    'tavannes': {'slug': 'Tavannes', 'bfs': [713]},
+    'tramelan': {'slug': 'Tramelan', 'bfs': [446]},
+    'ueberstorf': {'slug': 'Ueberstorf', 'bfs': [2308]},
+    'val-de-charmey': {'slug': 'Val-de-Charmey', 'bfs': [2163]},
+    'valbirse': {'slug': 'Valbirse', 'bfs': [717]},
 }
 
 OIL = {'Huiles minérales et végétales'}
@@ -142,7 +156,10 @@ def parse_points(page):
         kind, name = clean(m['kind']), clean(m['name'])
         kinds = {clean(a) for a in re.findall(r'<img class="pictos" alt="([^"]*)"', block)}
         if point_id not in coords:
-            raise ValueError(f"No coordinates for point {point_id} ({name})")
+            # z.B. Sammelstellen ohne Standort (Rue de la Trame 13 «à l'extérieur» in Tramelan): ohne Koordinaten
+            # lässt sich weder die Gemeinde noch die PLZ bestimmen
+            log.warning(f"No coordinates for point {point_id} ({name}), skipped")
+            continue
         points.append({'id': point_id, 'kind': kind, 'name': name, 'kinds': kinds, 'coords': coords[point_id]})
     return points
 
