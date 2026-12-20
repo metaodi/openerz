@@ -1,0 +1,87 @@
+region: meilen
+name: Meilen
+canton: ZH
+bfs: 156
+places: [Dorfmeilen, Bergmeilen, Feldmeilen]
+zip: 8706
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Meilen (Bezirk Meilen), PLZ 8706.
+# Quelle: Abfallkalender 2027 (grafisches PDF, Termine als farbige Tage)
+# https://www.meilen.ch/_doc/7422280 (Publikation https://www.meilen.ch/_rte/publikation/656083)
+# Farben pro Abfallart gemäss Legende, aus dem PDF ausgelesen und visuell geprüft.
+# Nicht aufgenommen: Containerreinigung (Mo/Di im September, keine Abfuhr), Bring- und Holtag
+# (Sa 2027-03-20, Sammelstelle Rotholz, Bringen 8.30-11.00, Holen 11.30-12.15), Häckseldienst/Ast-Taxi (nach Bedarf).
+collections:
+  # Kehricht und Sperrgut grundsätzlich jeden Dienstag (2027 fällt kein Feiertag auf einen Dienstag)
+  waste:
+    - schedule: &kehricht
+        - every Tuesday
+
+  bulky_goods:
+    - schedule: *kehricht
+
+  # Grüngut am Montag: Jan/Feb und Dez. nur alle 14 Tage, sonst wöchentlich.
+  # Ostermontag (29.3.) und Pfingstmontag (17.5.) werden auf den Mittwoch verschoben.
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-12-06
+        - 2027-12-20
+    - schedule:
+        - every Monday from 2027-03-01 until 2027-11-29
+      holiday_replacement:
+        2027-03-29: 2027-03-31 # Ostermontag
+        2027-05-17: 2027-05-19 # Pfingstmontag
+
+  # Karton am Freitag gemäss Kalender (im September keine Abfuhr)
+  cardboard:
+    - schedule:
+        - 2027-01-15
+        - 2027-02-12
+        - 2027-03-12
+        - 2027-04-23
+        - 2027-05-21
+        - 2027-06-18
+        - 2027-07-23
+        - 2027-08-27
+        - 2027-10-08
+        - 2027-11-19
+        - 2027-12-24
+
+  # Papier am Samstag gemäss Kalender (Vereinssammlung)
+  paper:
+    - schedule:
+        - 2027-01-23
+        - 2027-03-13
+        - 2027-04-17
+        - 2027-06-19
+        - 2027-08-28
+        - 2027-10-02
+        - 2027-12-04
+
+  # Metall am Freitag gemäss Kalender (bis max. 40 kg und 2 m Länge)
+  metal:
+    - schedule:
+        - 2027-01-29
+        - 2027-04-09
+        - 2027-06-25
+        - 2027-09-10
+        - 2027-11-26
+
+  # Sonderabfallmobil, Unterer Dorfplatz Meilen
+  special:
+    - schedule:
+        - 2027-03-16
+        - 2027-08-24
+        - 2027-11-19
+      station: "Unterer Dorfplatz, Meilen"
+      description: "Sonderabfallmobil, 08.00 - 11.30 Uhr"
+
+exclude:
+  - holidays
