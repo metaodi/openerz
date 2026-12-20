@@ -138,6 +138,14 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   ist deshalb `bulky_goods`. Text per pdfplumber lesbar, die Monatsspalten aber nur über die x-Position (leere Zellen).
   Integriert (Stand 2026-12-14, Regel-Configs): Bettwiesen, Braunau, Rickenbach, Sirnach, Tobel-Tägerschen, Wängi, Wilen, Wuppenau.
   Aadorf, Eschlikon, Fischingen und Münchwilen haben die Agenda 2027 noch nicht publiziert; Bichelsee-Balterswil hat keine Abfuhr mehr.
+- **MEMODéchets** (Fondation Arc Jurassien Déchets, UDITIS, `www.memodechets.ch`): Abfall-App von 251 Einträgen (Gemeinden,
+  teils Zonen oder Jahrgänge) in JU, FR, NE, im Berner Jura und in einzelnen Gemeinden von VD und VS (Liste `/FR/Cities.json`).
+  JSON ohne Schlüssel: Strassen -> Zone (`/Main/Streets?lang=FR&commune=<Gemeinde>`), Tournée-ID pro Zone im Logo der Zonenseite
+  (`/Main/Logo/<id>`), Termine als FullCalendar-Events (`/Main/Tournees/<id>?start=…&end=…`, `TypeDechetId`, 0 = Feiertag).
+  Skript `csv/memodechets/memodechets.py` (La Chaux-de-Fonds), weitere Gemeinden brauchen nur einen Eintrag.
+  Prüfung aller Einträge am 2026-12-20 (Notiz pro Gemeinde in `gemeinden.csv`): 132 Gemeinden mit Terminen 2027, 84 ohne
+  (nur Feiertage, z.B. Bulle, Estavayer, Neuchâtel). Viele Typen sind nicht abbildbar (Déchèterie, Conteneur 800 litres, Molok,
+  Plastiques agricoles); Kehricht heisst je nach Sackgebühr «Ordures ménagères sacs <Verband>» (eigene `TypeDechetId`).
 - **Contao**: Hochfelden legt ICS-Dateien pro Jahr und Abfallart unter `/files/content/…` ab.
 - **Weblication**: Rickenbach ZH hat einen Abfallkalender unter `/de/abfallwirtschaft/abfallkalender/` mit Einzeldaten
   aller Abfallarten (Filter `?abfall_id=`); jeder Termin hat ein ICS unter `ical.php?i=<id>`, mehrere lassen sich mit
