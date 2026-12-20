@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(451);
-            response.result.result.length.should.equal(451);
+            response.result._metadata.total_count.should.equal(454);
+            response.result.result.length.should.equal(454);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -382,6 +382,7 @@ describe('make sure the server is running (test.api)', function() {
                 'huettlingen',
                 'huettwilen',
                 'hundwil',
+                'illnau-effretikon',
                 'inwil',
                 'isenthal',
                 'kappel-so',
@@ -417,6 +418,7 @@ describe('make sure the server is running (test.api)', function() {
                 'les-breuleux',
                 'les-enfers',
                 'les-ponts-de-martel',
+                'liestal',
                 'lignieres',
                 'lommis',
                 'lostorf',
@@ -432,6 +434,7 @@ describe('make sure the server is running (test.api)', function() {
                 'mammern',
                 'marly',
                 'marthalen',
+                'martigny',
                 'masein',
                 'matzingen',
                 'maur',

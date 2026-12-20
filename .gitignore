@@ -90,6 +90,7 @@ csv/**/*.ics
 !csv/thalwil/thalwil_stationen.csv
 !csv/udligenswil/udligenswil_stationen.csv
 !csv/uetikon/uetikon_stationen.csv
+!csv/illnau-effretikon/illnau-effretikon_stationen.csv
 !csv/moenchaltorf/moenchaltorf_stationen.csv
 !csv/oberwil-bl/oberwil-bl_stationen.csv
 !csv/aesch-bl/aesch-bl_stationen.csv
@@ -297,6 +298,7 @@ docs/**/*.quarto_ipynb
 !csv/boudry/boudry_stationen.csv
 !csv/preverenges/preverenges_stationen.csv
 !csv/avenches/avenches_stationen.csv
+!csv/martigny/martigny_stationen.csv
 !csv/le-landeron/le-landeron_stationen.csv
 !csv/mont-vully/mont-vully_stationen.csv
 !csv/boesingen/boesingen_stationen.csv
@@ -359,3 +361,4 @@ docs/**/*.quarto_ipynb
 !csv/villorsonnens/villorsonnens_stationen.csv
 !csv/truellikon/truellikon_stationen.csv
 !csv/stammheim/stammheim_stationen.csv
+!csv/liestal/liestal_stationen.csv

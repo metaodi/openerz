@@ -1,0 +1,93 @@
+region: liestal
+name: Liestal
+canton: BL
+bfs: 2829
+area_label: Kreis 1 (Freitag) und Kreis 2 (Dienstag)
+zip: 4410
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Liestal (PLZ 4410, 4415, 4422; Gemeinde BFS 2829).
+# Quelle: Entsorgungskalender 2027 (PDF) https://www.liestal.ch/_doc/7423360 (Publikation https://www.liestal.ch/publikationen/656149),
+# verlinkt auf https://www.liestal.ch/verwaltungabfall. Alle Daten gegen den Kalender abgeglichen (Wochentage geprüft).
+#
+# Kehricht und Sperrgut: Kreis 1 jeden Freitag, Kreis 2 jeden Dienstag. Neujahr (Fr 1.1.) und Karfreitag (Fr 26.3.) entfallen,
+# Kreis 1 wird für Karfreitag auf Di 23.3. vorverlegt (im Kalender «Kehricht Kreis 1 + 2»). Heiligabend (24.12.) und Silvester
+# (31.12.) werden normal abgeholt. Die Zuordnung der Strassen zu den Kreisen ist nur als Plan (Abfuhrkreise, Seite 2 des PDFs)
+# bzw. als PDF https://www.liestal.ch/_doc/3676045 publiziert, nicht als Strassenliste.
+# Grünabfuhr: jeden Mittwoch (ganze Stadt); im Januar nehmen die Wagen gratis Weihnachtsbäume mit (6., 13., 20., 27.1.).
+# Papier (Donnerstag) und Karton (Donnerstag): je 12 Sammlungen, Kreis 1 + 2 gemeinsam; neu am Donnerstag statt Montag.
+# Häckseldienst (Montag, gratis, Anmeldung bis 5 Tage vorher): 22.2., 22.3., 19.4., 4.10., 8.11., 6.12.
+# Sondermüllsammlung (Privathaushalte): Sa 21.8. im Werkhof, 9.00-13.00 Uhr.
+# Nicht erfasst: Bring- und Holtag (Fr 28.5. Anlieferung 16.30-18.30, Sa 29.5. 8.00-12.00 Uhr, Werkhof).
+collections:
+  waste:
+    - area: Kreis 1
+      schedule:
+        - weekly every Friday
+        - 2027-03-23 # Ersatz für Karfreitag
+      exclude:
+        - holidays
+    - area: Kreis 2
+      schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - area: Kreis 1
+      schedule:
+        - weekly every Friday
+        - 2027-03-23 # Ersatz für Karfreitag
+      exclude:
+        - holidays
+    - area: Kreis 2
+      schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - weekly every Wednesday
+
+  paper:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-05-13
+        - 2027-06-03
+        - 2027-07-01
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-04
+        - 2027-12-02
+
+  cardboard:
+    - schedule:
+        - 2027-01-14
+        - 2027-02-11
+        - 2027-03-11
+        - 2027-04-08
+        - 2027-05-20
+        - 2027-06-10
+        - 2027-07-08
+        - 2027-08-12
+        - 2027-09-09
+        - 2027-10-14
+        - 2027-11-11
+        - 2027-12-16
+
+  chipping_service:
+    - schedule:
+        - 2027-02-22
+        - 2027-03-22
+        - 2027-04-19
+        - 2027-10-04
+        - 2027-11-08
+        - 2027-12-06
+
+  special:
+    - schedule:
+        - 2027-08-21
+      description: "Sondermüllsammlung für Privathaushalte (Farben, Medikamente etc.), 9.00-13.00 Uhr, Werkhof"

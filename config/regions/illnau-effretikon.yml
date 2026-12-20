@@ -1,0 +1,89 @@
+region: illnau-effretikon
+name: Illnau-Effretikon
+canton: ZH
+bfs: 296
+area_label: Sammelkreis 1 bis 4
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/illnau-effretikon.csv
+
+# Illnau-Effretikon (Bezirk Pfäffikon). Das Stadtgebiet ist in die Sammelkreise 1 bis 4 eingeteilt
+# (Einteilung nach Gebieten: https://www.ilef.ch/abfalldaten und Karte im Abfallkalender), Gebiet = Kreis.
+# Karton, Altpapier und Sonderabfallmobil gelten für das ganze Stadtgebiet und kommen aus der Tabelle
+# https://www.ilef.ch/abfalldaten (illnau-effretikon.py).
+# Kehricht, Sperrgut und Grüngut pro Kreis sind Regeln gemäss Abfallkalender 2027
+# (https://www.ilef.ch/_doc/7406047), die Ersatzdaten für Feiertage stehen im Kalender und in der Tabelle.
+collections:
+  paper: ~
+  cardboard: ~
+  special: ~
+
+  # Kehricht und Sperrgut: Kreis 1 jeden Montag, Kreise 2 und 4 jeden Mittwoch, Kreis 3 jeden Donnerstag.
+  # Ersatz: Kreis 1 Di 30.3. (Ostermontag) und Di 18.5. (Pfingstmontag), Kreis 3 Fr 7.5. (Auffahrt).
+  waste:
+    - area: "1"
+      schedule: &kreis1
+        - weekly every Monday
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude: &kreis1_exclude
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: "2"
+      schedule: &kreis2
+        - weekly every Wednesday
+    - area: "3"
+      schedule: &kreis3
+        - weekly every Thursday
+        - 2027-05-07 # Ersatzdatum für Auffahrt
+      exclude: &kreis3_exclude
+        - 2027-05-06 # Auffahrt
+    - area: "4"
+      schedule: *kreis2
+
+  bulky_goods:
+    - area: "1"
+      schedule: *kreis1
+      exclude: *kreis1_exclude
+    - area: "2"
+      schedule: *kreis2
+    - area: "3"
+      schedule: *kreis3
+      exclude: *kreis3_exclude
+    - area: "4"
+      schedule: *kreis2
+
+  # Grüngut: Kreise 1 und 4 Dienstag, Kreise 2 und 3 Montag.
+  # Januar, Februar und Dezember 14-täglich, dazwischen (März bis Ende November) wöchentlich.
+  # Ersatz Kreise 2 und 3: Mi 31.3. (Ostermontag) und Mi 19.5. (Pfingstmontag).
+  organic:
+    - area: "1"
+      schedule: &gruengut_di
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+    - area: "2"
+      schedule: &gruengut_mo
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - every Monday from 2027-03-01 until 2027-11-29
+        - 2027-03-31 # Ersatzdatum für Ostermontag
+        - 2027-05-19 # Ersatzdatum für Pfingstmontag
+        - 2027-12-13
+        - 2027-12-27
+      exclude: &gruengut_mo_exclude
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: "3"
+      schedule: *gruengut_mo
+      exclude: *gruengut_mo_exclude
+    - area: "4"
+      schedule: *gruengut_di
