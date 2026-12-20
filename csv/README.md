@@ -58,6 +58,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `braunau`
     - `bregaglia`
     - `breitenbach`
+    - `bubikon`
     - `buch-am-irchel`
     - `buch-sh`
     - `buchrain`
@@ -88,6 +89,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dozwil`
     - `duebendorf`
     - `duedingen`
+    - `duernten`
     - `dulliken`
     - `ebikon`
     - `egg`
@@ -135,6 +137,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gottlieben`
     - `greppen`
     - `grub-ar`
+    - `grueningen`
     - `guettingen`
     - `gunzgen`
     - `gurtnellen`
@@ -261,6 +264,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rothenburg`
     - `ruemlang`
     - `rueschlikon`
+    - `rueti-zh`
     - `s-chanf`
     - `sachseln`
     - `salenstein`
@@ -438,6 +442,7 @@ The collection stations must be available as CSV with the following structure:
     - `boudry`
     - `braunau`
     - `breitenbach`
+    - `bubikon`
     - `buch-am-irchel`
     - `buchrain`
     - `buchs-zh`
@@ -498,6 +503,7 @@ The collection stations must be available as CSV with the following structure:
     - `goldach`
     - `gossau-zh`
     - `grub-ar`
+    - `grueningen`
     - `gunzgen`
     - `gurtnellen`
     - `haegendorf`
@@ -591,6 +597,7 @@ The collection stations must be available as CSV with the following structure:
     - `rothenburg`
     - `ruemlang`
     - `rueschlikon`
+    - `rueti-zh`
     - `s-chanf`
     - `sachseln`
     - `samnaun`
@@ -796,6 +803,15 @@ Since 2027 Dübendorf no longer publishes ICS files. The collection dates are sc
 The table only contains dates from today on, older dates are kept from the cache.
 The dates of the chipping service (Häckselaktion) are taken from the [Entsorgungskalender (PDF)](https://www.duebendorf.ch/dienstleistungen/133735), the Öki-Bus is generated from the config file [duebendorf.yml](https://github.com/metaodi/openerz/blob/main/config/regions/duebendorf.yml).
 The stations are [published](https://www.duebendorf.ch/abfallorte) as well.
+
+### Bubikon, Dürnten, Grüningen and Rüti ZH
+
+These municipalities of the district of Hinwil are maintained as rules (or fixed dates) in the config file, based on the waste calendar 2027 of the municipality (graphical PDFs, transferred manually):
+Bubikon ([Abfallkalender 2027](https://www.bubikon.ch/_doc/7426126), waste in `Kreis 1` (Tuesday) and `Kreis 2` (Wednesday), the districts are only published as a map),
+Grüningen ([Abfallkalender 2027](https://www.grueningen.ch/public/upload/assets/8984/Abfallkalender%202027.pdf)) and
+Rüti ZH ([Abfallkalender 2027](https://www.rueti.ch/public/upload/assets/15372/Abfallkalender_Ruti_2027_web.pdf), areas `1` and `2` for Kreis I and II).
+The stations are taken from the calendars. The websites of Grüningen and Rüti block automated requests (403), only the PDF files can be downloaded.
+Dürnten has no calendar 2027 yet: the script `duernten.py` reads the [collection table](https://www.duernten.ch/abfallsammlungen) (i-web, only dates from today on, older dates are kept from the cache), waste and bulky goods (every Tuesday) come from a rule in [`duernten.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/duernten.yml); organic waste and stations are missing.
 
 ### Egg, Fällanden, Maur and Mönchaltorf
 

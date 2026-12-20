@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(367);
-            response.result.result.length.should.equal(367);
+            response.result._metadata.total_count.should.equal(371);
+            response.result.result.length.should.equal(371);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -247,6 +247,7 @@ describe('make sure the server is running (test.api)', function() {
                 'braunau',
                 'bregaglia',
                 'breitenbach',
+                'bubikon',
                 'buch-am-irchel',
                 'buch-sh',
                 'buchrain',
@@ -277,6 +278,7 @@ describe('make sure the server is running (test.api)', function() {
                 'dozwil',
                 'duebendorf',
                 'duedingen',
+                'duernten',
                 'dulliken',
                 'ebikon',
                 'egg',
@@ -324,6 +326,7 @@ describe('make sure the server is running (test.api)', function() {
                 'gottlieben',
                 'greppen',
                 'grub-ar',
+                'grueningen',
                 'guettingen',
                 'gunzgen',
                 'gurtnellen',
@@ -450,6 +453,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rothenburg',
                 'ruemlang',
                 'rueschlikon',
+                'rueti-zh',
                 's-chanf',
                 'sachseln',
                 'salenstein',
