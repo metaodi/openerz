@@ -1,6 +1,6 @@
 ---
-title: "Neu: 16 Gemeinden in den Bezirken Dielsdorf und Uster"
-description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster) sind verfügbar."
+title: "Neu: 20 Gemeinden in den Bezirken Dielsdorf, Uster und Hinwil"
+description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster) sowie Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil) sind verfügbar."
 date: 2026-12-20
 categories: [Neue Gemeinde]
 draft: true
@@ -17,6 +17,10 @@ Noch nicht dabei sind Boppelsen, Dällikon, Hüttikon, Niederglatt, Oberglatt, O
 ## Neue Gemeinden im Bezirk Uster
 
 Im Bezirk Uster kommen **Egg**, **Fällanden**, **Maur** und **Mönchaltorf** dazu, ebenfalls mit den Terminen für 2027 und den Sammelstellen. Damit fehlt im Bezirk nur noch Greifensee: Dort ist der Entsorgungskalender 2027 noch nicht publiziert.
+
+## Neue Gemeinden im Bezirk Hinwil
+
+Im Zürcher Oberland kommen **Bubikon**, **Dürnten**, **Grüningen** und **Rüti** dazu, jeweils mit den Terminen für 2027. In Bubikon und Rüti hängt die Kehrichtabfuhr vom Kreis ab. In Dürnten fehlt das Grüngut noch, bis der Entsorgungskalender 2027 publiziert ist. In Bäretswil, Fischenthal und Seegräben ist der Kalender 2027 noch nicht online.
 
 ## Ausserdem neu: Biel/Bienne
 
