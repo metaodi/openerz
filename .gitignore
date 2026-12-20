@@ -363,3 +363,4 @@ docs/**/*.quarto_ipynb
 !csv/naters/naters_stationen.csv
 !csv/saint-maurice/saint-maurice_stationen.csv
 !csv/visperterminen/visperterminen_stationen.csv
+!csv/sierre/sierre_stationen.csv
