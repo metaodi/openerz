@@ -1,0 +1,119 @@
+region: dietikon
+name: Dietikon
+canton: ZH
+bfs: 243
+area_label: "Kehricht und Sperrgut: Zone 1 (Dienstag), Zone 2 (Mittwoch), Zone 3 (Donnerstag), Häckseldienst: Ost oder West gemäss Zonenkarte im Entsorgungskalender"
+zip: 8953
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Stadt Dietikon (PDF), https://www.dietikon.ch/_doc/7391398
+# (von https://www.dietikon.ch/entsorgungskalender). Gegenprobe: i-web-Tabelle https://www.dietikon.ch/abfalldaten.
+# Die Gebiete funktionieren wie in Solothurn: pro Abfallart eigene Gebiete, man wählt je eines.
+# - Kehricht und Sperrgut (gebührenpflichtig, mit der regulären Kehrichtabfuhr): Zone 1 Dienstag, Zone 2 Mittwoch,
+#   Zone 3 Donnerstag, jede Woche. Ausweichdaten laut Kalender: nur Zone 3 am Sa 8.5. statt Auffahrt (Do 6.5.).
+#   Zone 1 und 2 sind 2027 von keinem Feiertag betroffen.
+# - Häckseldienst: Gebiete Ost und West (nur für Private, schriftliche Anmeldung bis Mittwoch vor der Aktion).
+#   Die Karte im PDF beschriftet Zone 1 mit «West» und Zone 3 mit «Ost»; Zone 2 (Limmatfeld) ist keinem von beiden
+#   eindeutig zugeordnet, deshalb sind Zonen und Ost/West getrennte Gebiete.
+# - Bioabfall: ganze Stadt jeden Montag, Ausweichdaten Ostermontag 29.3. -> Mi 31.3., Pfingstmontag 17.5. -> Mi 19.5.
+# - Papier und Karton: ganze Stadt am Samstag (gleiche Daten, Bereitstellung bis 8 Uhr).
+# - Sonderabfall: Sammelaktion auf dem Zelgliparkplatz, 8.00-11.30 Uhr.
+# Nicht übernommen: Elektroschrott (Abholung vor dem Haus, 20.3. und 25.9.; keine passende Abfallart) und die
+# Frühlingsputzete vom 10.4.
+collections:
+  waste:
+    - area: Zone 1
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: Zone 2
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+    - area: Zone 3
+      schedule:
+        - weekly every Thursday
+      exclude:
+        - holidays
+      holiday_replacement:
+        2027-05-06: 2027-05-08 # Auffahrt: Samstag
+
+  bulky_goods:
+    - area: Zone 1
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: Zone 2
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+    - area: Zone 3
+      schedule:
+        - weekly every Thursday
+      exclude:
+        - holidays
+      holiday_replacement:
+        2027-05-06: 2027-05-08 # Auffahrt: Samstag
+
+  organic:
+    - schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+      holiday_replacement: next wednesday # Ostermontag 29.3. -> 31.3., Pfingstmontag 17.5. -> 19.5.
+
+  paper:
+    - schedule:
+        - 2027-01-16
+        - 2027-02-20
+        - 2027-03-20
+        - 2027-04-17
+        - 2027-05-22
+        - 2027-06-19
+        - 2027-07-17
+        - 2027-08-21
+        - 2027-09-18
+        - 2027-10-23
+        - 2027-11-20
+        - 2027-12-11
+
+  cardboard:
+    - schedule:
+        - 2027-01-16
+        - 2027-02-20
+        - 2027-03-20
+        - 2027-04-17
+        - 2027-05-22
+        - 2027-06-19
+        - 2027-07-17
+        - 2027-08-21
+        - 2027-09-18
+        - 2027-10-23
+        - 2027-11-20
+        - 2027-12-11
+
+  special:
+    - schedule:
+        - 2027-01-05
+        - 2027-04-24
+        - 2027-07-13
+        - 2027-11-02
+      description: Sonderabfall-Sammelaktion auf dem Zelgliparkplatz (Oberdorfstrasse 30), 08.00 bis 11.30 Uhr
+
+  chipping_service:
+    - area: Ost
+      schedule:
+        - 2027-03-22
+        - 2027-11-15
+      description: Nur für Private mit schriftlicher Anmeldung bis spätestens Mittwoch vor der Aktion, Beginn 7 Uhr
+    - area: West
+      schedule:
+        - 2027-03-30
+        - 2027-11-22
+      description: Nur für Private mit schriftlicher Anmeldung bis spätestens Mittwoch vor der Aktion, Beginn 7 Uhr
