@@ -118,6 +118,7 @@ csv/**/*.ics
 !csv/rifferswil/rifferswil_stationen.csv
 !csv/wald-zh/wald-zh_stationen.csv
 !csv/hinwil/hinwil_stationen.csv
+!csv/huentwangen/huentwangen_stationen.csv
 !csv/bubikon/bubikon_stationen.csv
 !csv/wollerau/wollerau_stationen.csv
 !csv/zell/zell_stationen.csv
