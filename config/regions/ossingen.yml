@@ -1,0 +1,75 @@
+region: ossingen
+name: Ossingen
+canton: ZH
+bfs: 37
+area_label: Ortsteil
+places: [Dachsenhausen, Gisenhard, Löberen, Rebhof, Langenmoos, Burghof]
+zip: 8475
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ossingen (Bezirk Andelfingen), Kehricht über die Kehrichtorganisation Wyland (KEWY).
+# Quelle: https://www.ossingen.ch/verwaltung/abfall (Abfuhrtage und Verschiebedaten 2027),
+# Agenda https://www.ossingen.ch/gemeinde/agenda (Papier, Häckseldienst, Sonderabfallmobil 2027),
+# Verschiebungen: https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf
+# Kehricht und Sperrgut (mit Sperrgutmarken) werden zusammen abgeholt:
+#   Dorf und Höfe (Löberen, Rebhof, Langenmoos, Burghof) Montag, Dachsenhausen Mittwoch, Gisenhard Donnerstag.
+# Feiertage: Ostermontag/Pfingstmontag (Montag) -> Dienstag, Auffahrt (Donnerstag) -> Freitag.
+collections:
+  waste:
+    - area: Dorf und Höfe
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude: [holidays]
+    - area: Dachsenhausen
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+      exclude: [holidays]
+    - area: Gisenhard
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+
+  bulky_goods:
+    - area: Dorf und Höfe
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude: [holidays]
+    - area: Dachsenhausen
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+      exclude: [holidays]
+    - area: Gisenhard
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+
+  # Papier- und Kartonsammlung zusammen mit Truttikon (Samstag, März/Juli/November), Daten aus der Agenda
+  paper:
+    - schedule:
+        - 2027-03-27
+        - 2027-07-10
+        - 2027-11-20
+
+  cardboard:
+    - schedule:
+        - 2027-03-27
+        - 2027-07-10
+        - 2027-11-20
+
+  chipping_service:
+    - schedule:
+        - 2027-03-12
+        - 2027-11-12
+
+  special:
+    - schedule:
+        - 2027-02-26
+      description: "Sonderabfallmobil, Mitteldorfstrasse 18, 08:00 - 11:30 Uhr"
