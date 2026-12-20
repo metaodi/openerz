@@ -1,0 +1,28 @@
+region: saxon
+name: Saxon
+canton: VS
+bfs: 6141
+zip: 1907
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Quelle: https://www.saxon.ch/collecte-des-dechets/
+# Flyer 2026 (Tournées 2026): https://www.saxon.ch/wp-content/uploads/2025/12/Flyer-collecte-papier-carton-2026.pdf
+# Der Flyer 2027 war am 2026-12-20 noch nicht publiziert: Termine 2027 aus der Regel abgeleitet (2026 stimmt jeder Termin
+# mit dem 1. Montag im Monat überein, auch Ostermontag 6.4.2026; Ostermontag ist im Wallis kein Feiertag).
+# Papier und Karton: gemeinsame monatliche Sammlung («papier-carton») bei den Privaten, Container vor dem 1. Montag bereitstellen.
+# Kehricht (Sackgebühr), Glas, Textilien: Moloks/Sammelstellen ohne feste Abfuhrtage, deshalb keine Termine.
+# ANNAHME: Allerheiligen (Mo 1.11.2027, Feiertag im Wallis) ist der 1. Montag im November; Ersatz Dienstag 2.11. ist nicht belegt.
+collections:
+  paper:
+    - schedule:
+        - every 1st Monday of the month
+      holiday_replacement: next day
+  cardboard:
+    - schedule:
+        - every 1st Monday of the month
+      holiday_replacement: next day
+
+exclude:
+  - holidays
