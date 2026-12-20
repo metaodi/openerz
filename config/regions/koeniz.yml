@@ -1,0 +1,26 @@
+region: koeniz
+name: Köniz
+canton: BE
+bfs: 355
+area_label: Ortsteil
+places: [Wabern, Spiegel, Liebefeld, Schliern, Niederwangen, Oberwangen, Thörishaus, Gasel, Niederscherli, Oberscherli, Mittelhäusern]
+zip: 3098
+# Die ICS-Feeds der Gemeinde-App enthalten nur Termine ab heute (erste Daten ab 21.12.2026)
+start_date: 2026-12-21
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/koeniz.csv
+
+# Köniz (Kanton Bern), Quelle: Köniz-App (anthrazit) https://koeniz.citymobile.ch/index.php?apid=6297623,
+# ICS pro Ortsteil und Kategorie, Kontrolle: Abfallmerkblatt 2027
+# https://www.koeniz.ch/public/upload/assets/25223/Abfallmerkblatt%202027.pdf (4 Abfallkreise).
+# Kehricht und Sperrgut sowie Papier und Karton haben je einen gemeinsamen Termin. Schredderdienst nur auf Anmeldung.
+# Die Christbaumabfuhr (11.1.2027, ganze Gemeinde) ist als Grüngut (organic) mit Beschreibung eingetragen.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
