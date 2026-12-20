@@ -1,0 +1,55 @@
+region: martigny
+name: Martigny
+canton: VS
+bfs: 6136
+area_label: Zone bleue oder rose (Karte «Planning du ramassage porte-à-porte» auf martigny.ch)
+places: [Martigny-Ville, Martigny-Bourg, Le Guercet, Bâtiaz, La Verrerie, Chemin-Dessous, Charrat]
+zip: 1920
+# Feiertage laut Seite: Neujahr, Josefstag (St-Joseph), Ostermontag, Auffahrt, Fronleichnam, Allerheiligen, Mariä Empfängnis.
+# Kein Ausfalltag: Karfreitag, Pfingstmontag, Mariä Himmelfahrt (So 15.8.2027), Weihnachten (Sa 25.12.2027).
+holidays: [Neujahr, Josefstag, Ostermontag, Auffahrt, Fronleichnam, Allerheiligen, Mariä Empfängnis]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.martigny.ch/fr/votre-quotidien/gestion-des-dechets/moyens-de-collecte-1464/
+# (Text der Seite, Karte «Planning du ramassage porte-à-porte» https://www.martigny.ch/files/dechets.jpg,
+# Feriéntabelle der Seite, Stand 20.12.2026). Abfuhr vor der Haustür.
+#   Zone bleue: Ordures ménagères (Gebührensäcke) Mo + Do; Zone rose: Di + Fr.
+#   Papier/Karton: Mittwoch ab 7 Uhr (ausser Le Guercet und Zonen campagne Bâtiaz/Martigny, siehe Notizen).
+# Feiertage 2027 laut Seite (Verschiebung nur der betroffenen Quartiere):
+#   Fr 19.3. (St-Joseph) -> Do 18.3.; Mo 29.3. (Ostermontag) -> Di 30.3.; Do 6.5. (Auffahrt) -> Fr 7.5.;
+#   Do 27.5. (Fronleichnam) -> Fr 28.5.; Mo 1.11. (Allerheiligen) -> Di 2.11.;
+#   Mi 8.12. (Mariä Empfängnis): kein Papier/Karton, Ersatz Do 9.12.
+#   Fr 1.1.2027 (Neujahr) wird auf Do 31.12.2026 vorgezogen (vor dem Zeitraum).
+# Vereinfachungen: Die Randzonen weichen ab (Zone campagne Bâtiaz nur Mo, campagne Martigny und campagne Charrat nur Do;
+# zusätzlich Do-Abfuhr in der Zone rose an der Avenue de la Gare, Rue de la Poste bis Place Centrale), sie sind nicht abgebildet.
+# Nicht übernommen: Verre (Bennes à verre, 15 Container) und Ecopoint mobile (siehe Stationen), Déchetterie du Verney.
+collections:
+  waste:
+    - area: Zone bleue
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+    - area: Zone rose
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+  paper:
+    - schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+  cardboard:
+    - schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+      exclude:
+        - holidays
