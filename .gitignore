@@ -360,6 +360,7 @@ docs/**/*.quarto_ipynb
 !csv/truellikon/truellikon_stationen.csv
 !csv/stammheim/stammheim_stationen.csv
 !csv/monthey/monthey_stationen.csv
+!csv/collombey-muraz/collombey-muraz_stationen.csv
 !csv/naters/naters_stationen.csv
 !csv/saint-maurice/saint-maurice_stationen.csv
 !csv/visperterminen/visperterminen_stationen.csv

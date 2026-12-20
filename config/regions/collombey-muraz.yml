@@ -1,0 +1,29 @@
+region: collombey-muraz
+name: Collombey-Muraz
+canton: VS
+bfs: 6152
+places: [Collombey, Muraz, Illarsaz, Les Neyres]
+zip: 1868
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Papier/Karton: https://www.collombey-muraz.ch/commune/collecte-papier-1921.html
+# Übersicht: https://www.collombey-muraz.ch/commune/gestion-dechets-1064.html
+# Papier und Karton: gemeinsame Sammlung («papiers, journaux, cartons»), deshalb paper und cardboard mit denselben Terminen.
+# Papier/Karton: jeden 1. und 3. Mittwoch im Monat (Bereitstellung Di ab 16 Uhr bis Mi 7 Uhr),
+# an Feiertagen normalerweise auf den Folgetag verschoben.
+# Kehricht: Sammelcontainer (Moloks) ohne feste Abfuhrtage, deshalb keine Termine.
+# Grüngut: Abfuhr jeden Montag nur auf Anmeldung (Pause bis 8.2.2027), deshalb nicht erfasst.
+collections:
+  paper:
+    - schedule:
+        - every 1st and 3rd Wednesday of the month
+      holiday_replacement: next day
+  cardboard:
+    - schedule:
+        - every 1st and 3rd Wednesday of the month
+      holiday_replacement: next day
+
+exclude:
+  - holidays
