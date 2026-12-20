@@ -357,3 +357,4 @@ docs/**/*.quarto_ipynb
 !csv/villorsonnens/villorsonnens_stationen.csv
 !csv/truellikon/truellikon_stationen.csv
 !csv/stammheim/stammheim_stationen.csv
+!csv/visperterminen/visperterminen_stationen.csv

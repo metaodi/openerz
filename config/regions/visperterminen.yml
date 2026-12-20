@@ -1,0 +1,39 @@
+region: visperterminen
+name: Visperterminen
+canton: VS
+bfs: 6298
+area_label: Gemeinde Visperterminen
+places: [Oberstalden, Unterstalden]
+zip: 3932
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender Visperterminen 2027 (Stand 14.12.2026)
+# https://a.storyblok.com/f/156116/x/ae4b3f9060/abfallkalender-2027.pdf (Gemeindeseite heidadorf.ch)
+# Kehricht und Sperrgut: jeden Mittwoch ab 7.00 Uhr (Kehrichtsammelstelle an der Strasse, Abfuhr durch REVO).
+# Das PDF nennt keine Verschiebung an Feiertagen; Mittwoch 8.12.2027 (Mariä Empfängnis) bleibt deshalb Abfuhrtag.
+# Grünabfuhr: Freitag bis 8.00 Uhr «zwischen 10. Apr. und 30. Okt. 2026» (Jahr im 2027er-PDF vermutlich ein Tippfehler,
+# der 10.4.2027 ist ein Samstag): angenommen werden die Freitage 16.4. bis 29.10.2027.
+# Elektrogeräte und Giftstoffe: einmal jährlich Do 9.9.2027 beim Parkplatz Post.
+# Papier, Karton, Glas, Alu/Stahlblech, Öl und Altkleider: nur Sammelstellen (siehe Stationen).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: Jeden Mittwoch ab 7.00 Uhr, Kehrichtsammelstelle an der Strasse
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: Mit Sperrgutmarke (erhältlich im Volg), Kehrichtsammelstelle an der Strasse
+
+  organic:
+    - schedule:
+        - weekly every Friday from 2027-04-16 until 2027-10-29
+      description: Bis 8.00 Uhr, Kehrichtsammelstelle an der Strasse
+
+  special:
+    - schedule:
+        - 2027-09-09
+      description: Elektrogeräte und Giftstoffe, 14.05 bis 14.55 Uhr, Parkplatz Post
