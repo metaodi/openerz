@@ -1,0 +1,61 @@
+region: kleinandelfingen
+name: Kleinandelfingen
+canton: ZH
+bfs: 33
+area_label: Ortsteil
+zip: 8451
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Kleinandelfingen (Bezirk Andelfingen), Kehricht über die Kehrichtorganisation Wyland (KEWY).
+# Quelle: Tourenplan Kehrichtabfuhr https://kewy.ch/wp-content/uploads/Tourenplan-Kehrichtabfuhr.pdf
+# und Verschiebung der Kehrichtabfuhr während der Feiertage 2027
+# https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf (Stand 20.12.2026).
+# Nur Kehricht und Sperrgut (mit Sperrgutmarken, wird mit dem Kehricht mitgenommen) erfasst:
+# Das Abfallmerkblatt 2027 der Gemeinde ist noch nicht publiziert, Grüngut, Papier usw. fehlen deshalb.
+# Ortsteile mit eigenem Abfuhrtag laut Tourenplan: Kleinandelfingen (Dienstag), Alten (Montag), Oerlingen (Freitag).
+collections:
+  # Kehricht
+  waste:
+    - area: Kleinandelfingen
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+    - area: Alten
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: Oerlingen
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31 # Ersatzdatum für Neujahr
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  # Sperrgut mit der Kehrichtabfuhr
+  bulky_goods:
+    - area: Kleinandelfingen
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+    - area: Alten
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-30 # Ersatzdatum für Ostermontag
+        - 2027-05-18 # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: Oerlingen
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31 # Ersatzdatum für Neujahr
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag

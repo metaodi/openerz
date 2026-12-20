@@ -1,0 +1,45 @@
+region: truellikon
+name: Trüllikon
+canton: ZH
+bfs: 40
+zip: 8466
+places: [Rudolfingen, Wildensbuch]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Trüllikon (Bezirk Andelfingen), Kehricht über die Kehrichtorganisation Wyland (KEWY).
+# Quelle: Abfallmerkblatt 2027 (https://www.truellikon.ch/_doc/7412809), verlinkt auf https://www.truellikon.ch/abfallkalender
+# Verschiebungen der Kehrichtabfuhr: keine im 2027 (Merkblatt, auch https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf)
+collections:
+  # Hauskehricht und Sperrgut (mit Gebührenmarken) jeden Mittwoch, im 2027 fällt kein Feiertag auf einen Mittwoch
+  waste:
+    - schedule: &kehricht
+        - every Wednesday from 2027-01-01 until 2027-12-31
+
+  bulky_goods:
+    - schedule: *kehricht
+
+  # Papier und Karton: Sammlung durch den Turnverein (Samstag)
+  paper:
+    - schedule: &papier
+        - 2027-03-13
+        - 2027-07-03
+        - 2027-11-06
+
+  cardboard:
+    - schedule: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-03-16
+        - 2027-10-12
+      description: "Häckseldienst, Anmeldung bis 12.00 Uhr am Vortag"
+
+  special:
+    - schedule:
+        - 2027-01-30
+      description: "Elektroschrottsammlung, Sammelstelle A4, 09.00 - 12.00 Uhr"
+    - schedule:
+        - 2027-03-10
+      description: "Sonderabfallsammlung, Gemeindeplatz Trüllikon (hinter Volg-Laden), 10.30 - 12.30 Uhr"

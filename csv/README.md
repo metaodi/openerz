@@ -25,6 +25,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `amlikon-bissegg`
     - `amriswil`
     - `andeer`
+    - `andelfingen`
     - `andermatt`
     - `andwil`
     - `appenzell`
@@ -38,6 +39,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `basel`
     - `bassersdorf`
     - `beckenried`
+    - `benken-zh`
+    - `berg-am-irchel`
     - `berg-sg`
     - `berg-tg`
     - `berguen-filisur`
@@ -86,6 +89,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dietwil`
     - `domat-ems`
     - `domleschg`
+    - `dorf-zh`
     - `dozwil`
     - `duebendorf`
     - `duedingen`
@@ -112,6 +116,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `felsberg`
     - `ferrera`
     - `feuerthalen`
+    - `flaach`
     - `flerden`
     - `flueelen`
     - `frauenfeld`
@@ -173,6 +178,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kerns`
     - `kesswil`
     - `kilchberg`
+    - `kleinandelfingen`
     - `kloten`
     - `koeniz`
     - `kradolf-schoenenberg`
@@ -185,6 +191,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `langnau`
     - `langrickenbach`
     - `lantsch-lenz`
+    - `laufen-uhwiesen`
     - `lausanne`
     - `le-landeron`
     - `le-locle`
@@ -202,6 +209,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `malters`
     - `mammern`
     - `marly`
+    - `marthalen`
     - `masein`
     - `matzingen`
     - `maur`
@@ -233,6 +241,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberwil-bl`
     - `olten`
     - `opfikon`
+    - `ossingen`
     - `pfaeffikon`
     - `pfeffingen`
     - `pfyn`
@@ -245,6 +254,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `regensdorf`
     - `rehetobel`
     - `rhaezuens`
+    - `rheinau`
     - `rheinwald`
     - `richterswil`
     - `rickenbach-so`
@@ -304,6 +314,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `stadel`
     - `staefa`
     - `stallikon`
+    - `stammheim`
     - `stans`
     - `stansstad`
     - `starrkirch-wil`
@@ -321,6 +332,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `tamins`
     - `teufen`
     - `thal`
+    - `thalheim-an-der-thur`
     - `thalwil`
     - `thun`
     - `thundorf`
@@ -328,6 +340,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `tobel-taegerschen`
     - `trin`
     - `trogen`
+    - `truellikon`
+    - `truttikon`
     - `tschappina`
     - `tuebach`
     - `udligenswil`
@@ -346,6 +360,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `vernier`
     - `villars-sur-glane`
     - `vitznau`
+    - `volken`
     - `volketswil`
     - `waedenswil`
     - `waeldi`
@@ -575,6 +590,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberwil-bl`
     - `olten`
     - `opfikon`
+    - `ossingen`
     - `pfaeffikon`
     - `pfeffingen`
     - `pontresina`
@@ -630,6 +646,7 @@ The collection stations must be available as CSV with the following structure:
     - `stadel`
     - `staefa`
     - `stallikon`
+    - `stammheim`
     - `stans`
     - `stansstad`
     - `starrkirch-wil`
@@ -644,6 +661,7 @@ The collection stations must be available as CSV with the following structure:
     - `thusis`
     - `tobel-taegerschen`
     - `trogen`
+    - `truellikon`
     - `tuebach`
     - `udligenswil`
     - `uetikon`
@@ -658,6 +676,7 @@ The collection stations must be available as CSV with the following structure:
     - `vernier`
     - `villars-sur-glane`
     - `vitznau`
+    - `volken`
     - `volketswil`
     - `waedenswil`
     - `waengi`
@@ -803,6 +822,16 @@ Since 2027 Dübendorf no longer publishes ICS files. The collection dates are sc
 The table only contains dates from today on, older dates are kept from the cache.
 The dates of the chipping service (Häckselaktion) are taken from the [Entsorgungskalender (PDF)](https://www.duebendorf.ch/dienstleistungen/133735), the Öki-Bus is generated from the config file [duebendorf.yml](https://github.com/metaodi/openerz/blob/main/config/regions/duebendorf.yml).
 The stations are [published](https://www.duebendorf.ch/abfallorte) as well.
+
+### District of Andelfingen (KEWY, Stammheim, Trüllikon, Ossingen, Volken)
+
+Waste and bulky goods of most municipalities of the district are collected by the Kehrichtorganisation Wyland (KEWY): one weekday per municipality or village from the [tour plan](https://kewy.ch/wp-content/uploads/Tourenplan-Kehrichtabfuhr.pdf), shifted dates on holidays from the yearly list ([2027](https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf)). They are maintained as rules in the config files.
+Andelfingen (areas `Andelfingen`, `Humlikon`, `Adlikon`), Kleinandelfingen (areas `Kleinandelfingen`, `Alten`, `Oerlingen`), Benken ZH, Berg am Irchel, Dorf ZH, Flaach, Laufen-Uhwiesen, Marthalen, Rheinau, Thalheim an der Thur and Truttikon only contain waste and bulky goods for now, because their waste leaflets 2027 are not yet published (no stations).
+Further collections come from the municipalities:
+Stammheim (rule texts of the [collection page](https://www.stammheim.ch/abfalldaten), i-web, dates of 2027 as fixed dates; stations from /abfallorte),
+Trüllikon ([Abfallmerkblatt 2027](https://www.truellikon.ch/_doc/7412809), linked on [/abfallkalender](https://www.truellikon.ch/abfallkalender)),
+Ossingen ([waste page](https://www.ossingen.ch/verwaltung/abfall) with the areas `Dorf und Höfe` (Monday), `Dachsenhausen` (Wednesday) and `Gisenhard` (Thursday), paper, chipping service and hazardous waste from the [agenda](https://www.ossingen.ch/gemeinde/agenda)) and
+Volken (rule texts of the [collection page](https://www.volken.ch/abfalldaten), station from /abfallorte).
 
 ### Bubikon, Dürnten, Grüningen and Rüti ZH
 

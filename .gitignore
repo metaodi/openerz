@@ -107,8 +107,10 @@ csv/**/*.ics
 !csv/wil-zh/wil-zh_stationen.csv
 !csv/winkel/winkel_stationen.csv
 !csv/winterthur/winterthur_stationen.csv
+!csv/volken/volken_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv
 !csv/dachsen/dachsen_stationen.csv
+!csv/ossingen/ossingen_stationen.csv
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv
 !csv/henggart/henggart_stationen.csv
 !csv/stallikon/stallikon_stationen.csv
@@ -294,3 +296,5 @@ docs/**/*.quarto_ipynb
 !csv/le-landeron/le-landeron_stationen.csv
 !csv/mont-vully/mont-vully_stationen.csv
 !csv/grueningen/grueningen_stationen.csv
+!csv/truellikon/truellikon_stationen.csv
+!csv/stammheim/stammheim_stationen.csv
