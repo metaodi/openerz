@@ -1,0 +1,24 @@
+region: kuessnacht
+name: Küssnacht (SZ)
+canton: SZ
+bfs: 1331
+area_label: nach Strasse
+area_type: street
+places: [Merlischachen, Immensee]
+zip: 6403
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/kuessnacht.csv
+  areas: cache/kuessnacht_areas.csv
+
+# Küssnacht (SZ) gehört zum ZKRI (Zweckverband Kehrichtentsorgung Region Innerschwyz). Quelle: Sammelkalender
+# https://daten.zkri.ch/web/Sammelkalender/sammelkalender.html (JSON-API ohne Login, csv/zkri/zkri.py),
+# die Ersatzdaten für Feiertage sind im Kalender enthalten.
+# Fünf Touren (Küssnacht 1 und 2, Merlischachen, Immensee, Fänn), die Zuordnung erfolgt nach Strasse.
+# Karton wird nicht eingesammelt (keine Termine im Sammelkalender).
+collections:
+  organic: ~
+  paper: ~
+  waste: ~

@@ -1,0 +1,20 @@
+region: steinerberg
+name: Steinerberg
+canton: SZ
+bfs: 1374
+zip: 6416
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/steinerberg.csv
+
+# Steinerberg gehört zum ZKRI (Zweckverband Kehrichtentsorgung Region Innerschwyz). Quelle: Sammelkalender
+# https://daten.zkri.ch/web/Sammelkalender/sammelkalender.html (JSON-API ohne Login, csv/zkri/zkri.py),
+# die Ersatzdaten für Feiertage sind im Kalender enthalten.
+# Alteisen/Metall ist im Sammelkalender als Abfallart vorhanden, hat 2027 aber keine Termine.
+collections:
+  cardboard: ~
+  organic: ~
+  paper: ~
+  waste: ~
