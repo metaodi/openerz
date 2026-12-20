@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"rueti-zh",8632,"Entsorgungspark Schnyder",True,True,True,False,"Tobelstrasse 11, Tann; Mo-Fr 9:00-11:45 und 13:00-17:30 Uhr, Sa 8:00-12:00 Uhr"
+"rueti-zh",8630,"Sammelstelle Werkstrasse",False,True,True,False,"Werkstrasse (hinter Gemeindehaus), Rüti; Mo-Fr 7:00-18:30 Uhr, Sa 7:00-16:00 Uhr; Glas, Aluminium und Blechdosen"
+"rueti-zh",8630,"Werkhof Rüti",False,False,False,True,"Kleider- und Schuhsammlung (Container), Rüti"
+"rueti-zh",8630,"Bahnhof Rüti",False,False,False,True,"Kleider- und Schuhsammlung (Container), Wiesentalstrasse / Konsumstrasse, Rüti"
