@@ -1,0 +1,24 @@
+region: burgdorf
+name: Burgdorf
+canton: BE
+bfs: 404
+area_label: Route Kreis A/B
+places: [Burgdorf]
+zip: 3400
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/burgdorf.csv
+
+# Alle Termine stammen aus der HTML-Liste des Abfallkalenders
+# https://www.burgdorf.ch/de/abfallwirtschaft/abfallkalender/?navid=985535985535 (burgdorf.py, nur Termine ab heute,
+# ältere kommen aus dem Cache). Den Kreis (A oder B) pro Strasse nennt nur der Routenplan (Grafik)
+# https://www.burgdorf.ch/de/Routenplan_2026.pdf
+# Kleinsperrgut wird mit dem Kehricht abgeholt.
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
