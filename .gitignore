@@ -362,3 +362,5 @@ docs/**/*.quarto_ipynb
 !csv/truellikon/truellikon_stationen.csv
 !csv/stammheim/stammheim_stationen.csv
 !csv/liestal/liestal_stationen.csv
+!csv/montreux/montreux_stationen.csv
+!csv/vevey/vevey_stationen.csv
