@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(454);
-            response.result.result.length.should.equal(454);
+            response.result._metadata.total_count.should.equal(467);
+            response.result.result.length.should.equal(467);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -270,6 +270,7 @@ describe('make sure the server is running (test.api)', function() {
                 'cham',
                 'champoz',
                 'chur',
+                'collombey-muraz',
                 'corminboeuf',
                 'cornaux',
                 'cottens-fr',
@@ -314,6 +315,7 @@ describe('make sure the server is running (test.api)', function() {
                 'erstfeld',
                 'eschenz',
                 'eschert',
+                'evionnaz',
                 'faellanden',
                 'felben-wellhausen',
                 'felsberg',
@@ -436,6 +438,7 @@ describe('make sure the server is running (test.api)', function() {
                 'marthalen',
                 'martigny',
                 'masein',
+                'massongex',
                 'matzingen',
                 'maur',
                 'meggen',
@@ -500,6 +503,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rickenbach-so',
                 'rickenbach-tg',
                 'rickenbach-zh',
+                'riddes',
                 'riehen',
                 'rifferswil',
                 'risch',
@@ -522,6 +526,7 @@ describe('make sure the server is running (test.api)', function() {
                 'sachseln',
                 'saicourt',
                 'saint-brais',
+                'saint-leonard',
                 'saint-maurice',
                 'salenstein',
                 'salmsach',
@@ -529,6 +534,7 @@ describe('make sure the server is running (test.api)', function() {
                 'samnaun',
                 'sarnen',
                 'sauge',
+                'saxon',
                 'schaffhausen',
                 'scharans',
                 'schattdorf',
@@ -549,6 +555,7 @@ describe('make sure the server is running (test.api)', function() {
                 'seelisberg',
                 'seon',
                 'seuzach',
+                'sierre',
                 'silenen',
                 'sils-im-domleschg',
                 'sils-im-engadin',
@@ -615,7 +622,9 @@ describe('make sure the server is running (test.api)', function() {
                 'valbirse',
                 'vallon',
                 'vaulruz',
+                'vernayaz',
                 'vernier',
+                'verossaz',
                 'villars-sur-glane',
                 'villeret',
                 'villorsonnens',
