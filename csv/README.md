@@ -204,6 +204,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kradolf-schoenenberg`
     - `kreuzlingen`
     - `kriens`
+    - `kuesnacht`
     - `la-chaux-de-fonds`
     - `la-ferriere`
     - `la-neuveville`
@@ -245,6 +246,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `maur`
     - `meggen`
     - `meierskappel`
+    - `meilen`
     - `menzingen`
     - `milvignes`
     - `moenchaltorf`
@@ -624,6 +626,7 @@ The collection stations must be available as CSV with the following structure:
     - `kloten`
     - `koeniz`
     - `kriens`
+    - `kuesnacht`
     - `la-chaux-de-fonds`
     - `la-ferriere`
     - `la-neuveville`
@@ -655,6 +658,7 @@ The collection stations must be available as CSV with the following structure:
     - `maur`
     - `meggen`
     - `meierskappel`
+    - `meilen`
     - `menzingen`
     - `milvignes`
     - `moenchaltorf`
@@ -940,6 +944,11 @@ Since 2027 Dübendorf no longer publishes ICS files. The collection dates are sc
 The table only contains dates from today on, older dates are kept from the cache.
 The dates of the chipping service (Häckselaktion) are taken from the [Entsorgungskalender (PDF)](https://www.duebendorf.ch/dienstleistungen/133735), the Öki-Bus is generated from the config file [duebendorf.yml](https://github.com/metaodi/openerz/blob/main/config/regions/duebendorf.yml).
 The stations are [published](https://www.duebendorf.ch/abfallorte) as well.
+
+### Meilen and Küsnacht ZH
+
+Meilen is maintained as rules in the config file [`meilen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/meilen.yml), based on the [Abfallkalender 2027](https://www.meilen.ch/_doc/7422280) (graphical PDF, the collection days are only marked by colours: waste and bulky goods every Tuesday, organic waste on Mondays, paper on Saturdays, cardboard on Fridays, metal and the mobile hazardous waste collection). The table on [/abfall](https://www.meilen.ch/abfall) (i-web) only contains the current year. The stations are taken from [/abfallorte](https://www.meilen.ch/abfallorte).
+Küsnacht ZH is maintained as rules in [`kuesnacht.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/kuesnacht.yml), based on the [Abfallkalender 2027](https://www.kuesnacht.ch/public/upload/assets/22349/Abfallkalender%202027.pdf?fp=1) (PDF, yearly overview with symbols per day: waste and bulky goods every Tuesday and Friday, organic waste, paper, cardboard and the mobile hazardous waste collection); the stations are taken from the first page of the calendar. The website blocks automated requests (403), only the PDF file can be downloaded.
 
 ### District of Andelfingen (KEWY, Stammheim, Trüllikon, Ossingen, Volken)
 
