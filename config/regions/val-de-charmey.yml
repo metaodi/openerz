@@ -1,0 +1,18 @@
+region: val-de-charmey
+name: Val-de-Charmey
+canton: FR
+bfs: 2163
+zip: 1637
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/val-de-charmey.csv
+
+# Val-de-Charmey: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Val-de-Charmey
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht montags und dienstags (wöchentlich, bei Feiertagen am Mittwoch).
+# Andere Abfallarten sind in MEMODéchets nicht aufgeführt. Ein einzelner Kehrichttermin am Samstag 9.10. wird nicht übernommen
+# (sonst nur montags bis mittwochs, auch 2026).
+collections:
+  waste: ~

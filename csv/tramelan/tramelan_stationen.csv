@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"tramelan",2720,"Déchèterie Rue de la Trame 13 (à l'intérieur)",True,False,True,False,"Déchèterie (Ferraille (objets métalliques), Huiles minérales et végétales)"
+"tramelan",2720,"Eco-point Champ de foire (Printanière)",False,True,True,True,"Eco-point, bei Rue de l'Industrie 45, Tramelan (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"tramelan",2722,"Eco-point Place de la Clef",False,True,True,True,"Eco-point (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"tramelan",2720,"Eco-point Rue du Pont (à proximité du 10)",False,True,True,True,"Eco-point, bei Grand-Rue 61b, Tramelan (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"

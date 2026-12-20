@@ -135,6 +135,83 @@ municipalities = {
         # Encombrants (33) sind Öffnungstage der Déchèterien (1. bzw. 3. Samstag), keine Abfuhr
         'tours': [{'slug': 'Mont-Vully', 'skip_types': [33]}],
     },
+    # Gruppe 2 (alphabetisch)
+    'boesingen': {
+        'zip': '3178',
+        'tours': [{'slug': 'Bosingen'}],
+    },
+    'la-neuveville': {
+        'zip': '2520',
+        'tours': [{'slug': 'La-Neuveville'}],
+    },
+    'moudon': {
+        'zip': '1510',
+        # Déchets de jardin (20) sind nur die Weihnachtsbaum-Abholung am 5./8.1. (kein Kalender für Gartenabfälle)
+        'tours': [{'slug': 'Moudon', 'skip_types': [20]}],
+    },
+    'murten': {
+        'zip': '3280',
+        # Jeder Ortsteil hat eine Tour in zwei Sprachvarianten (Ortsteil-... deutsch, Localite-... französisch, gleiche
+        # Termine), verwendet wird die deutsche
+        'tours': [
+            {'slug': 'Murten-Morat-Stadt', 'area': 'Murten Stadt'},
+            {'slug': 'Murten-Morat-Ortsteil-Buchslen', 'area': 'Buchslen'},
+            {'slug': 'Murten-Morat-Ortsteil-Clavaleyres', 'area': 'Clavaleyres', 'zip': '1595'},
+            {'slug': 'Murten-Morat-Ortsteil-Courlevon', 'area': 'Courlevon', 'zip': '1795'},
+            {'slug': 'Murten-Morat-Ortsteil-Galmiz', 'area': 'Galmiz', 'zip': '3285'},
+            {'slug': 'Murten-Morat-Ortsteil-Gempenach', 'area': 'Gempenach', 'zip': '3215'},
+            {'slug': 'Murten-Morat-Ortsteil-Jeuss', 'area': 'Jeuss', 'zip': '1793'},
+            {'slug': 'Murten-Morat-Ortsteil-Lurtigen', 'area': 'Lurtigen', 'zip': '3215'},
+            {'slug': 'Murten-Morat-Ortsteil-Salvenach', 'area': 'Salvenach', 'zip': '1794'},
+        ],
+    },
+    'plaffeien': {
+        'zip': '1716',
+        'tours': [{'slug': 'Plaffeien'}],
+    },
+    'porrentruy': {
+        'zip': '2900',
+        # die Einträge «Secteur A et B» enthalten keine Termine, die Einträge «2026» sind die Vorjahreszeiträume
+        'tours': [
+            {'slug': 'Porrentruy-Secteur-A-2027', 'area': 'Secteur A'},
+            {'slug': 'Porrentruy-Secteur-B-2027', 'area': 'Secteur B'},
+        ],
+    },
+    'romont-fr': {
+        'zip': '1680',
+        # Déchets de jardin (20) sind nur die Weihnachtsbaum-Abholung am 7.1.
+        'tours': [{'slug': 'Romont', 'skip_types': [20]}],
+    },
+    'schmitten-fr': {
+        'zip': '3185',
+        'tours': [{'slug': 'Schmitten'}],
+    },
+    'tavannes': {
+        'zip': '2710',
+        'tours': [{'slug': 'Tavannes'}],
+    },
+    'tramelan': {
+        'zip': '2720',
+        'tours': [{'slug': 'Tramelan'}],
+    },
+    'ueberstorf': {
+        'zip': '3182',
+        # Kehricht: Ueberstorf wöchentlich (98), Hostettle alle 2 Wochen (109, Hinweis «Hostettle alle 2 Wochen»);
+        # Papier und Karton gilt für beide
+        'tours': [
+            {'slug': 'Ueberstorf', 'area': 'Ueberstorf', 'skip_types': [109]},
+            {'slug': 'Ueberstorf', 'area': 'Hostettle', 'skip_types': [98]},
+        ],
+    },
+    'val-de-charmey': {
+        'zip': '1637',
+        # ein einzelner Kehrichttermin am Samstag 9.10. (sonst nur montags bis mittwochs, auch 2026) wird nicht übernommen
+        'tours': [{'slug': 'Val-de-Charmey', 'drop': {'waste': [5]}}],
+    },
+    'valbirse': {
+        'zip': '2735',
+        'tours': [{'slug': 'Valbirse'}],
+    },
 }
 
 # TypeDechetId -> waste_type, 0 sind Feiertage

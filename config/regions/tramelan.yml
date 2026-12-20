@@ -1,0 +1,23 @@
+region: tramelan
+name: Tramelan
+canton: BE
+bfs: 446
+zip: 2720
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/tramelan.csv
+
+# Tramelan: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Tramelan
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Déchets compostables dienstags (im Sommer wöchentlich, sonst 14-täglich), Papier und Karton mittwochs
+# (6 Termine), Encombrants combustibles und Ferraille donnerstags (bis Oktober bzw. September 2027 publiziert).
+# MEMODéchets führt für Tramelan keine Kehrichtabfuhr auf. Déchèterie (Öffnungstage) und Appareils électriques et électroniques werden nicht übernommen.
+# Mont-Tramelan ist eine eigene Gemeinde.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  bulky_goods: ~
+  metal: ~

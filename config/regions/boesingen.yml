@@ -1,0 +1,18 @@
+region: boesingen
+name: Bösingen
+canton: FR
+bfs: 2295
+zip: 3178
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/boesingen.csv
+
+# Bösingen: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Bosingen
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht jeden Donnerstag (bei Feiertagen am Mittwoch bzw. Freitag), Papier alle zwei Monate montags.
+# Karton wird in MEMODéchets nicht aufgeführt.
+collections:
+  waste: ~
+  paper: ~

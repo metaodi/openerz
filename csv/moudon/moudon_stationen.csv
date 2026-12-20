@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"moudon",1510,"Déchèterie Déchetterie de Bronjon",True,True,True,True,"Déchèterie, bei Chemin de Bronjon 9.1, Moudon (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"moudon",1510,"Eco-point Arsenal",False,True,False,True,"Eco-point (Textiles et chaussures, Verre)"
+"moudon",1510,"Eco-point Cerjat",False,True,False,False,"Eco-point (Verre)"
+"moudon",1510,"Eco-point Château-Sec",False,True,False,False,"Eco-point (Verre)"
+"moudon",1510,"Eco-point Douane",False,True,False,False,"Eco-point (Verre)"
+"moudon",1510,"Eco-point Parc des Combremonts",False,True,False,True,"Eco-point (Textiles et chaussures, Verre)"
+"moudon",1510,"Eco-point Roue d'Hermenches",False,True,False,False,"Eco-point, bei Rue du Bourg 42.2, Moudon (Verre)"

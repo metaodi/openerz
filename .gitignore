@@ -293,4 +293,17 @@ docs/**/*.quarto_ipynb
 !csv/avenches/avenches_stationen.csv
 !csv/le-landeron/le-landeron_stationen.csv
 !csv/mont-vully/mont-vully_stationen.csv
+!csv/boesingen/boesingen_stationen.csv
+!csv/la-neuveville/la-neuveville_stationen.csv
+!csv/moudon/moudon_stationen.csv
+!csv/murten/murten_stationen.csv
+!csv/plaffeien/plaffeien_stationen.csv
+!csv/porrentruy/porrentruy_stationen.csv
+!csv/romont-fr/romont-fr_stationen.csv
+!csv/schmitten-fr/schmitten-fr_stationen.csv
+!csv/tavannes/tavannes_stationen.csv
+!csv/tramelan/tramelan_stationen.csv
+!csv/ueberstorf/ueberstorf_stationen.csv
+!csv/val-de-charmey/val-de-charmey_stationen.csv
+!csv/valbirse/valbirse_stationen.csv
 !csv/grueningen/grueningen_stationen.csv

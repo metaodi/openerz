@@ -1,0 +1,26 @@
+region: porrentruy
+name: Porrentruy
+canton: JU
+bfs: 6800
+area_label: Secteur A oder B (Sektor der Adresse auf memodechets.ch)
+zip: 2900
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/porrentruy.csv
+
+# Porrentruy: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Porrentruy-Secteur-A-2027
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Zwei Sektoren (MEMODéchets: «Porrentruy - Secteur A 2027» und «Secteur B 2027»; die Einträge «Secteur A et B» enthalten keine Termine,
+# die Einträge «2026» sind der Vorjahreszeitraum). Sektor A: Déchets compostables dienstags (14-täglich), Papier und Karton mittwochs (monatlich),
+# Ferraille freitags (2 Termine), Encombrants donnerstags (2 Termine); Sektor B: Compostables mittwochs, Papier und Karton donnerstags,
+# Ferraille und Encombrants an anderen Tagen. Die Kehrichtabfuhr (Conteneur 800 litres, montags bzw. freitags) ist keine Haustürsammlung
+# mit Säcken und wird nicht übernommen.
+# Metall und Sperrgut sind nur bis September 2027 publiziert (je 2 Termine pro Sektor).
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  bulky_goods: ~
