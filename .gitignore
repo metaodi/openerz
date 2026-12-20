@@ -296,3 +296,4 @@ docs/**/*.quarto_ipynb
 !csv/mont-vully/mont-vully_stationen.csv
 !csv/grueningen/grueningen_stationen.csv
 !csv/truellikon/truellikon_stationen.csv
+!csv/stammheim/stammheim_stationen.csv

@@ -1,0 +1,74 @@
+region: stammheim
+name: Stammheim
+canton: ZH
+bfs: 292
+places: [Unterstammheim, Oberstammheim, Waltalingen, Wilen]
+zip: 8476
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Stammheim (Bezirk Andelfingen), i-web, Abfalldaten 2027: https://www.stammheim.ch/abfalldaten
+# Kehricht und Sperrgut: Kehrichtorganisation Wyland (KEWY), jeden Donnerstag in Unterstammheim, Oberstammheim und Waltalingen
+# (Tourenplan https://kewy.ch/wp-content/uploads/Tourenplan-Kehrichtabfuhr.pdf).
+# Verschiebung 2027 (https://kewy.ch/wp-content/uploads/Verschiebung-2027.pdf): nur Auffahrt Do 6.5. -> Fr 7.5.
+# Die übrigen Feiertage 2027 fallen nicht auf einen Donnerstag.
+# Grüngut: Termine mit * auf der Gemeindeseite gelten "mit Höfen" (alle Daten in einer Liste, ohne Unterscheidung).
+# Das Häckselgut muss am 1. Tag bereitgelegt werden, wird aber allenfalls an den Folgetagen verarbeitet.
+# Papier: die Seite nennt nur "Altpapier"; Karton wird an den Sammelstellen abgegeben.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        2027-05-06: 2027-05-07 # Auffahrt
+
+  organic:
+    - schedule:
+        - 2027-01-15
+        - 2027-02-19
+        - 2027-03-05
+        - 2027-03-19
+        - 2027-04-02
+        - 2027-04-16
+        - 2027-04-30
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-25
+        - 2027-07-09
+        - 2027-07-23
+        - 2027-08-06
+        - 2027-08-20
+        - 2027-09-03
+        - 2027-09-17
+        - 2027-10-01
+        - 2027-10-15
+        - 2027-10-29
+        - 2027-11-05
+        - 2027-11-12
+        - 2027-11-19
+        - 2027-11-26
+        - 2027-12-17
+
+  paper:
+    - schedule:
+        - 2027-03-18
+        - 2027-07-03
+        - 2027-11-18
+
+  chipping_service:
+    - schedule:
+        - 2027-03-23
+        - 2027-03-24
+        - 2027-03-25
+        - 2027-10-05
+        - 2027-10-06
+        - 2027-10-07
+        - 2027-11-09
+        - 2027-11-10
+        - 2027-11-11
+
+exclude:
+  - holidays # Feiertage der Region (Kanton ZH, siehe config/holidays.yml)
