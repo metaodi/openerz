@@ -1,0 +1,20 @@
+region: schmitten-fr
+name: Schmitten (FR)
+canton: FR
+bfs: 2305
+zip: 3185
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/schmitten-fr.csv
+
+# Schmitten (FR): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Schmitten
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht donnerstags (wöchentlich, bei Feiertagen freitags), Encombrants combustibles monatlich samstags,
+# Astabfuhr (Tournée spéciale branches) 4 Termine (dienstags und mittwochs). Die Öffnungstage der Déchèterie sind keine Abfuhr und
+# werden nicht übernommen. Schmitten im Kanton Graubünden ist eine andere Gemeinde (Region schmitten-gr).
+collections:
+  waste: ~
+  bulky_goods: ~
+  chipping_service: ~

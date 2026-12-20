@@ -1,0 +1,17 @@
+region: plasselb
+name: Plasselb
+canton: FR
+bfs: 2300
+zip: 1737
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/plasselb.csv
+
+# Plasselb: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Plasselb
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, wöchentlich
+collections:
+  waste: ~

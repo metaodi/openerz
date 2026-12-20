@@ -1,0 +1,22 @@
+region: sonvilier
+name: Sonvilier
+canton: BE
+bfs: 445
+area_label: Mont-Soleil und La Chaux-d'Abel oder Village (Zone der Adresse auf memodechets.ch)
+zip: 2615
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/sonvilier.csv
+
+# Sonvilier: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Sonvilier-Mont-Soleil-La-Chaux-dAbel
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Gebiet = Zone (je eine Tour in MEMODéchets): Mont-Soleil und La Chaux-d'Abel, Village.
+# Kehricht (Ordures ménagères): Mont-Soleil und La Chaux-d'Abel: dienstags, 14-täglich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): Village: freitags, 14-täglich
+# Zone Village: Der Kehricht wird in 800-Liter-Conteneurn gesammelt (kein Sackkehricht in MEMODéchets, nicht übernommen). Mont-Soleil und La Chaux-d'Abel: nur Kehricht (14-täglich).
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles, Conteneur 800 litres.
+collections:
+  waste: ~
+  organic: ~

@@ -1,0 +1,23 @@
+region: courtelary
+name: Courtelary
+canton: BE
+bfs: 434
+area_label: Mont-Crosin oder Village (Zone der Adresse auf memodechets.ch)
+zip: 2608
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/courtelary.csv
+
+# Courtelary: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Courtelary-Mont-Crosin
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Gebiet = Zone (je eine Tour in MEMODéchets): Mont-Crosin, Village.
+# Kehricht (Ordures ménagères): Mont-Crosin: dienstags, wöchentlich; Village: montags, wöchentlich
+# Ferraille (metal): Mont-Crosin: mittwochs, 4 Termine im Jahr; Village: mittwochs, 4 Termine im Jahr
+# Encombrants combustibles (Sperrgut): Mont-Crosin: mittwochs, 9 Termine im Jahr; Village: mittwochs, monatlich
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles, Appareils électriques et électroniques.
+collections:
+  waste: ~
+  metal: ~
+  bulky_goods: ~

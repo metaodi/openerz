@@ -1,0 +1,20 @@
+region: ueberstorf
+name: Ueberstorf
+canton: FR
+bfs: 2308
+area_label: Ueberstorf oder Hostettle
+zip: 3182
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/ueberstorf.csv
+
+# Ueberstorf: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Ueberstorf
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde, zwei Gebiete beim Kehricht: Ueberstorf jeden Mittwoch, Hostettle alle 2 Wochen mittwochs
+# (Hinweis in MEMODéchets «Hostettle alle 2 Wochen»). Papier und Karton jeden ersten Montag im Monat für beide Gebiete.
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~

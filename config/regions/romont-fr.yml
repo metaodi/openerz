@@ -1,0 +1,17 @@
+region: romont-fr
+name: Romont (FR)
+canton: FR
+bfs: 2096
+zip: 1680
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/romont-fr.csv
+
+# Romont (FR): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Romont
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht dienstags und freitags. Die «Déchets de jardin» in MEMODéchets sind nur die
+# Weihnachtsbaum-Abholung am 7.1. und werden nicht übernommen. Romont im Kanton Bern ist eine andere Gemeinde (MEMODéchets: Romont (BE)).
+collections:
+  waste: ~

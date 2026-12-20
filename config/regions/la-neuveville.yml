@@ -1,0 +1,22 @@
+region: la-neuveville
+name: La Neuveville
+canton: BE
+bfs: 723
+zip: 2520
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/la-neuveville.csv
+
+# La Neuveville: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/La-Neuveville
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht (Sacs Plateau de Diesse) dienstags und freitags, Déchets compostables mittwochs (wöchentlich),
+# Encombrants combustibles (4 Termine, mittwochs), Papier (2 Termine, donnerstags), Déchets spéciaux (1 Termin am Samstag 5.6.).
+# Papier hat auch 2026 nur 2 Termine, Déchets spéciaux 2027 einen (Stand 20.12.2026).
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  bulky_goods: ~
+  special: ~

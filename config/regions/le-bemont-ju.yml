@@ -1,0 +1,20 @@
+region: le-bemont-ju
+name: Le Bémont (JU)
+canton: JU
+bfs: 6741
+zip: 2360
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/le-bemont-ju.csv
+
+# Le Bémont (JU): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Le-Bemont-JU
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, 14-täglich
+# Déchèterie mobile: mittwochs, wöchentlich
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles.
+collections:
+  waste: ~
+  mobile: ~

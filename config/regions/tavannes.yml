@@ -1,0 +1,20 @@
+region: tavannes
+name: Tavannes
+canton: BE
+bfs: 713
+zip: 2710
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/tavannes.csv
+
+# Tavannes: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Tavannes
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht (Sacs Celtor) montags (wöchentlich), Déchets compostables mittwochs (im Sommer wöchentlich,
+# sonst 14-täglich), Papier und Karton nur 2 Termine (donnerstags, 8.4. und 9.9.; auch 2026 nur 2 Termine).
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~

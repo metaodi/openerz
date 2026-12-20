@@ -1,0 +1,27 @@
+region: eschert
+name: Eschert
+canton: BE
+bfs: 692
+zip: 2743
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/eschert.csv
+
+# Eschert: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Eschert-Eschert
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): donnerstags, wöchentlich
+# Papier: freitags, 6 Termine im Jahr
+# Carton propre: freitags, 6 Termine im Jahr
+# Ferraille (metal): samstags, monatlich
+# Encombrants combustibles (Sperrgut): dienstags, 5 Termine im Jahr
+# Kein Kehricht in MEMODéchets (Conteneur), nur Grüngut, Papier, Karton, Metall und Sperrgut.
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  bulky_goods: ~

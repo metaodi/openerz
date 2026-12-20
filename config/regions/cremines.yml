@@ -1,0 +1,25 @@
+region: cremines
+name: Crémines
+canton: BE
+bfs: 691
+zip: 2746
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/cremines.csv
+
+# Crémines: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Cremines
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): donnerstags, wöchentlich
+# Papier: freitags, 6 Termine im Jahr
+# Carton propre: freitags, 6 Termine im Jahr
+# Encombrants combustibles (Sperrgut): mittwochs, 3 Termine im Jahr
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  bulky_goods: ~

@@ -1,0 +1,17 @@
+region: schelten
+name: Schelten
+canton: BE
+bfs: 708
+zip: 2827
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/schelten.csv
+
+# Schelten: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Schelten-Schelten
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): dienstags, wöchentlich
+collections:
+  waste: ~

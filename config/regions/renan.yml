@@ -1,0 +1,21 @@
+region: renan
+name: Renan (BE)
+canton: BE
+bfs: 441
+zip: 2616
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/renan.csv
+
+# Renan (BE): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Renan-BE
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): freitags, 14-täglich von März bis November
+# Papier: dienstags, 2 Termine im Jahr
+# Kein Kehricht in MEMODéchets; Grünabfuhr nur von März bis November, Papier nur zweimal im Jahr.
+# Nicht übernommen (keine Haustürabfuhr): Öffnungszeiten der Déchèterie, Plastiques agricoles.
+collections:
+  organic: ~
+  paper: ~

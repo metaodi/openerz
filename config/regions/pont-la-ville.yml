@@ -1,0 +1,20 @@
+region: pont-la-ville
+name: Pont-la-Ville
+canton: FR
+bfs: 2147
+zip: 1649
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/pont-la-ville.csv
+
+# Pont-la-Ville: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Pont-la-Ville
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Carton propre: montags, monatlich
+# Encombrants combustibles (Sperrgut): mittwochs, 4 Termine im Jahr
+# Der Kehricht wird in Moloks gesammelt (keine Haustürabfuhr); es gibt nur Carton propre (alle 4 Wochen) und Sperrgut-Termine.
+collections:
+  cardboard: ~
+  bulky_goods: ~

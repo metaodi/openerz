@@ -1,0 +1,22 @@
+region: les-bois
+name: Les Bois
+canton: JU
+bfs: 6742
+zip: 2336
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/les-bois.csv
+
+# Les Bois: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Les-Bois
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, wöchentlich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): mittwochs, wöchentlich von März bis November
+# Déchèterie mobile: mittwochs, wöchentlich
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles.
+collections:
+  waste: ~
+  organic: ~
+  mobile: ~

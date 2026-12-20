@@ -1,0 +1,19 @@
+region: lajoux-ju
+name: Lajoux (JU)
+canton: JU
+bfs: 6750
+zip: 2718
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/lajoux-ju.csv
+
+# Lajoux (JU): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Lajoux-JU
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich
+# Déchets compostables ménagers bzw. Déchets de jardin (organic): mittwochs, wöchentlich
+collections:
+  waste: ~
+  organic: ~
