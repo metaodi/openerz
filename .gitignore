@@ -367,3 +367,4 @@ docs/**/*.quarto_ipynb
 !csv/evionnaz/evionnaz_stationen.csv
 !csv/verossaz/verossaz_stationen.csv
 !csv/visperterminen/visperterminen_stationen.csv
+!csv/sierre/sierre_stationen.csv

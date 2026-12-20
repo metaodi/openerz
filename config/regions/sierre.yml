@@ -1,0 +1,31 @@
+region: sierre
+name: Sierre
+canton: VS
+bfs: 6248
+places: [Glarey, Granges, Noës, Muraz, Itagne]
+zip: 3960
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Quelle: https://www.sierre.ch/vie-quotidienne/dechets/jeter-ou-et-quoi/ramassage-papiers-et-cartons/
+# Guide (Stand 2026, für 2027 noch nicht neu publiziert): https://www.sierre.ch/media/document/0/guide-gestion-dechets-2026.pdf
+# Regel «dans tous les quartiers»: Papiers et cartons am 1er mercredi ouvrable du mois, Sapins de Noël am
+# 1er jeudi suivant l'Épiphanie (6 janvier). 2027 fällt kein erster Mittwoch auf einen Feiertag.
+# Papier und Karton: gemeinsame Sammlung («papiers et cartons»), deshalb paper und cardboard mit denselben Terminen.
+# Kehricht: Haustürabfuhr seit 1.1.2026 eingestellt (rund 300 Moloks, Écopoints), deshalb keine Termine.
+# Der veraltete Satz zur Sackabfuhr (Mo/Do bzw. Di/Fr) auf der Webseite wurde nicht übernommen.
+collections:
+  paper:
+    - schedule:
+        - every 1st Wednesday of the month
+  cardboard:
+    - schedule:
+        - every 1st Wednesday of the month
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: Christbaumtour
+
+exclude:
+  - holidays
