@@ -30,6 +30,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `appenzell`
     - `arbon`
     - `attinghausen`
+    - `avenches`
     - `avers`
     - `baar`
     - `bachs`
@@ -53,6 +54,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bonaduz`
     - `bonstetten`
     - `bottighofen`
+    - `boudry`
     - `braunau`
     - `bregaglia`
     - `breitenbach`
@@ -85,6 +87,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `domleschg`
     - `dozwil`
     - `duebendorf`
+    - `duedingen`
     - `dulliken`
     - `ebikon`
     - `egg`
@@ -180,6 +183,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `langrickenbach`
     - `lantsch-lenz`
     - `lausanne`
+    - `le-landeron`
+    - `le-locle`
     - `lengwil`
     - `lommis`
     - `lostorf`
@@ -193,14 +198,18 @@ The calendar must be available as CSV with the following structure to ensure the
     - `maienfeld`
     - `malters`
     - `mammern`
+    - `marly`
     - `masein`
     - `matzingen`
     - `maur`
     - `meggen`
     - `meierskappel`
     - `menzingen`
+    - `milvignes`
     - `moenchaltorf`
     - `moerschwil`
+    - `mont-vully`
+    - `moutier`
     - `muellheim`
     - `muensterlingen`
     - `muntogna-da-schons`
@@ -225,6 +234,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pfeffingen`
     - `pfyn`
     - `pontresina`
+    - `preverenges`
     - `ramsen`
     - `raperswilen`
     - `rapperswil-jona`
@@ -328,7 +338,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `urnaesch`
     - `uster`
     - `uttwil`
+    - `val-de-travers`
     - `vernier`
+    - `villars-sur-glane`
     - `vitznau`
     - `volketswil`
     - `waedenswil`
@@ -408,6 +420,7 @@ The collection stations must be available as CSV with the following structure:
     - `andwil`
     - `appenzell`
     - `attinghausen`
+    - `avenches`
     - `baar`
     - `bachs`
     - `basel`
@@ -422,6 +435,7 @@ The collection stations must be available as CSV with the following structure:
     - `biel`
     - `birmensdorf`
     - `bonstetten`
+    - `boudry`
     - `braunau`
     - `breitenbach`
     - `buch-am-irchel`
@@ -447,6 +461,7 @@ The collection stations must be available as CSV with the following structure:
     - `dietwil`
     - `domleschg`
     - `duebendorf`
+    - `duedingen`
     - `dulliken`
     - `ebikon`
     - `egg`
@@ -516,6 +531,8 @@ The collection stations must be available as CSV with the following structure:
     - `landquart`
     - `langnau`
     - `lausanne`
+    - `le-landeron`
+    - `le-locle`
     - `lostorf`
     - `lufingen`
     - `lungern`
@@ -524,13 +541,17 @@ The collection stations must be available as CSV with the following structure:
     - `maennedorf`
     - `maienfeld`
     - `malters`
+    - `marly`
     - `masein`
     - `maur`
     - `meggen`
     - `meierskappel`
     - `menzingen`
+    - `milvignes`
     - `moenchaltorf`
     - `moerschwil`
+    - `mont-vully`
+    - `moutier`
     - `muntogna-da-schons`
     - `muolen`
     - `muttenz`
@@ -551,6 +572,7 @@ The collection stations must be available as CSV with the following structure:
     - `pfaeffikon`
     - `pfeffingen`
     - `pontresina`
+    - `preverenges`
     - `rapperswil-jona`
     - `realp`
     - `regensdorf`
@@ -625,7 +647,9 @@ The collection stations must be available as CSV with the following structure:
     - `urdorf`
     - `urnaesch`
     - `uster`
+    - `val-de-travers`
     - `vernier`
+    - `villars-sur-glane`
     - `vitznau`
     - `volketswil`
     - `waedenswil`
@@ -1042,12 +1066,13 @@ The city of Lausanne publishes the [Calendrier des déchets 2027](https://www.la
 The rule config [`lausanne.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/lausanne.yml) follows the weekdays of the 7 zones (1, 2, 3A, 3B, 4, 5, 6) and was checked against the yearly grid of every zone in the PDF: waste, paper and cardboard are dropped on holidays, organic waste is moved.
 Glass and the mobile déchèteries are left out. The collection stations are the 63 écopoints of the app (`lausanne_stationen.py`, zip codes from swisstopo); the fixed déchèteries are not included.
 
-### MEMODéchets (La Chaux-de-Fonds)
+### MEMODéchets (La Chaux-de-Fonds, Villars-sur-Glâne, Marly, Düdingen, Mont-Vully, Le Locle, Val-de-Travers, Milvignes, Boudry, Le Landeron, Préverenges, Avenches, Moutier)
 
 [MEMODéchets](https://www.memodechets.ch) (Fondation Arc Jurassien Déchets) is the waste app of about 250 municipalities in the cantons of Jura, Fribourg, Neuchâtel, the Bernese Jura and some municipalities of Vaud.
 `csv/memodechets/memodechets.py` reads the zones of a municipality from its street list (`/Main/Streets`), the tour of every zone from its page (`/Main/Logo/<id>`) and the dates from the JSON of the tour (`/Main/Tournees/<id>`, holidays are ignored).
-To add a municipality, an entry in the dict `municipalities` of the script and a config with `cache:` are enough (further waste types may need an entry in `waste_type_map`).
-In La Chaux-de-Fonds the household waste goes into underground containers, so only organic waste, paper and cardboard are collected door to door (zones A–K). The collection stations come from the map of MEMODéchets (`la-chaux-de-fonds_stationen.py`).
+To add a municipality, an entry in the dict `municipalities` of the script and a config with `cache:` are enough (further waste types may need an entry in `waste_type_map`). Municipalities without a street list or with several entries (e.g. Le Locle and Les Brenets, Moutier Quartier 1/2, Düdingen with four tours) list their tours explicitly (`tours`: page, area, zip, ignored waste types, area per weekday).
+The check of all MEMODéchets entries for 2027 is noted per municipality in `research/gemeinden.csv`; Bex, Lucens and Romanel-sur-Lausanne are not integrated because their data does not match the PDF of the municipality.
+In La Chaux-de-Fonds the household waste goes into underground containers, so only organic waste, paper and cardboard are collected door to door (zones A–K). The collection stations of all MEMODéchets regions come from the map of MEMODéchets (`csv/memodechets/memodechets_stationen.py`, only places within the municipality, zip codes from swisstopo).
 
 ### Rapperswil-Jona
 

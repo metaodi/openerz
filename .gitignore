@@ -14,6 +14,7 @@ csv/**/*.ics
 !csv/bettingen/bettingen_stationen.csv
 !csv/bern/bern_stationen.csv
 !csv/birmensdorf/birmensdorf_stationen.csv
+!csv/dietikon/dietikon_stationen.csv
 !csv/buelach/buelach_stationen.csv
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv
 !csv/buchrain/buchrain_stationen.csv
@@ -49,6 +50,7 @@ csv/**/*.ics
 !csv/inwil/inwil_stationen.csv
 !csv/kilchberg/kilchberg_stationen.csv
 !csv/kloten/kloten_stationen.csv
+!csv/koeniz/koeniz_stationen.csv
 !csv/kriens/kriens_stationen.csv
 !csv/langnau/langnau_stationen.csv
 !csv/lufingen/lufingen_stationen.csv
@@ -67,6 +69,7 @@ csv/**/*.ics
 !csv/rickenbach-zh/rickenbach-zh_stationen.csv
 !csv/rickenbach-so/rickenbach-so_stationen.csv
 !csv/riehen/riehen_stationen.csv
+!csv/rapperswil-jona/rapperswil-jona_stationen.csv
 !csv/rifferswil/rifferswil_stationen.csv
 !csv/root/root_stationen.csv
 !csv/rorbas/rorbas_stationen.csv
@@ -258,8 +261,10 @@ docs/**/*.quarto_ipynb
 !csv/bachs/bachs_stationen.csv
 !csv/biel/biel_stationen.csv
 !csv/lausanne/lausanne_stationen.csv
+!csv/lancy/lancy_stationen.csv
 !csv/fribourg/fribourg_stationen.csv
 !csv/geneve/geneve_stationen.csv
+!csv/vernier/vernier_stationen.csv
 !csv/thun/thun_stationen.csv
 !csv/buchs-zh/buchs-zh_stationen.csv
 !csv/daenikon/daenikon_stationen.csv
@@ -272,6 +277,7 @@ docs/**/*.quarto_ipynb
 !csv/schleinikon/schleinikon_stationen.csv
 !csv/stadel/stadel_stationen.csv
 !csv/weiach/weiach_stationen.csv
+!csv/carouge/carouge_stationen.csv
 !csv/la-chaux-de-fonds/la-chaux-de-fonds_stationen.csv
 !csv/villars-sur-glane/villars-sur-glane_stationen.csv
 !csv/le-locle/le-locle_stationen.csv

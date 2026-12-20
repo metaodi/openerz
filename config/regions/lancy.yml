@@ -1,0 +1,96 @@
+region: lancy
+name: Lancy
+canton: GE
+bfs: 6628
+area_label: Petit-Lancy oder Grand-Lancy
+places: [Petit-Lancy, Grand-Lancy, Les Palettes, Surville, Bachet-de-Pesay]
+zip: 1212
+# Feiertage 2027 laut Kalender: Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Genfer Bettag (Jeûne genevois),
+# Weihnachten (Sa). Die Wiederherstellung der Republik (31.12.) ist kein Ausfalltag.
+holidays: [Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Genfer Bettag, Weihnachten]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Calendrier voirie 2027» (grafischer Kalender, 24 S., Monatsseiten S. 12-23; blaue Symbole = Petit-Lancy,
+# orange = Grand-Lancy) https://www.lancy.ch/sites/default/files/documents/261119_lancy_calendrier27_web.pdf
+# und barrierefreie Fassung (Regeln, Abécédaire, Liste der Éco-points)
+# https://www.lancy.ch/sites/default/files/documents/lancy-calendrier_voirie_2027-version_accessible.pdf
+# Haustürsammlung (Porte-à-porte); die Stadt ersetzt sie schrittweise durch Unterflur-Éco-points (Glas, Alu/Weissblech,
+# Textilien, Ordures ménagères, Papier-Karton, Organique, siehe Stationen). Der Kalender gilt nur dort, wo noch
+# Haustürsammlung besteht (Hinweis am Kalender, keine Strassenliste).
+# Zwei Gebiete (Quartiere):
+#   Petit-Lancy (1213): Ordures ménagères Mo+Do, Déchets organiques Mo;
+#   Grand-Lancy (1212): Ordures ménagères Di+Fr, Déchets organiques Di;
+#   beide: Papier-Karton Mi; Encombrants und Ferraille (bulky_goods, metal): Petit-Lancy letzter Mi, Grand-Lancy letzter Do
+#   im Monat (Bereitstellung am Vorabend bis spätestens 21 Uhr).
+# Ersatztermine 2027 aus den Monatsseiten (Symbole):
+#   Neujahr (Fr 1.1.) -> GL Kehricht Sa 2.1.; Karfreitag (Fr 26.3.) -> GL Kehricht Sa 27.3.;
+#   Ostermontag (Mo 29.3.): PL Kehricht -> Di 30.3., PL Organique -> Mi 31.3., GL Organique (Di 30.3.) ebenfalls -> Mi 31.3.;
+#   Auffahrt (Do 6.5.): PL Kehricht -> Fr 7.5.; Pfingstmontag (Mo 17.5.): PL Kehricht -> Di 18.5., PL Organique -> Mi 19.5.,
+#   GL Organique (Di 18.5.) ebenfalls -> Mi 19.5.; Genfer Bettag (Do 9.9.): PL Kehricht -> Fr 10.9.
+#   Papier-Karton (Mi) ohne Verschiebungen. Wiederherstellung der Republik (Fr 31.12.) und Weihnachten (Sa 25.12.) ohne Änderung.
+# Nicht übernommen: Glas (Do, keine Abfallart in OpenERZ), Christbaum-Abfuhr (Januar, Éco-points), Verschiebung von Glas
+# (5.5., 8.9.).
+exclude:
+  - holidays
+
+collections:
+  waste:
+    - area: Petit-Lancy
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement:
+        Ostermontag: 2027-03-30
+        Auffahrt: 2027-05-07
+        Pfingstmontag: 2027-05-18
+        Genfer Bettag: 2027-09-10
+    - area: Grand-Lancy
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement:
+        Neujahr: 2027-01-02
+        Karfreitag: 2027-03-27
+
+  organic:
+    - area: Petit-Lancy
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-31
+        Pfingstmontag: 2027-05-19
+    - area: Grand-Lancy
+      schedule:
+        - weekly every Tuesday
+        - 2027-03-31
+        - 2027-05-19
+      exclude:
+        - holidays
+        - 2027-03-30 # Di nach Ostermontag: Verschiebung auf Mi 31.3.
+        - 2027-05-18 # Di nach Pfingstmontag: Verschiebung auf Mi 19.5.
+
+  # Papier und Karton werden gemeinsam gesammelt
+  paper: &papier
+    - area: Petit-Lancy
+      schedule:
+        - weekly every Wednesday
+    - area: Grand-Lancy
+      schedule:
+        - weekly every Wednesday
+
+  cardboard: *papier
+
+  # Encombrants (Sperrgut) und Ferraille (Altmetall), Bereitstellung am Vorabend bis spätestens 21 Uhr
+  bulky_goods: &sperrgut
+    - area: Petit-Lancy
+      description: Am Vorabend bis spätestens 21 Uhr bereitstellen
+      schedule:
+        - every last Wednesday of the month
+    - area: Grand-Lancy
+      description: Am Vorabend bis spätestens 21 Uhr bereitstellen
+      schedule:
+        - every last Thursday of the month
+
+  metal: *sperrgut

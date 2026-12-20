@@ -1,0 +1,21 @@
+region: rapperswil-jona
+name: Rapperswil-Jona
+canton: SG
+bfs: 3340
+area_label: Kehrichtkreise 1–8
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst am 20.12.2026)
+start_date: 2026-12-21
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/rapperswil-jona.csv
+
+# Alle Abfuhren (Kehricht, Grüngut, Karton, Papier, Metall) kommen aus der Tabelle https://www.rapperswil-jona.ch/abfallsammlung
+# (rapperswil-jona.py). Der Kreis (1-8) steht nur auf der Detailseite des Termins und wird in
+# cache/rapperswil-jona_kreise.csv (Termin-ID -> Kreis) mitgeführt.
+collections:
+  waste: ~
+  organic: ~
+  cardboard: ~
+  paper: ~
+  metal: ~
