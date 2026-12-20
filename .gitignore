@@ -272,3 +272,4 @@ docs/**/*.quarto_ipynb
 !csv/schleinikon/schleinikon_stationen.csv
 !csv/stadel/stadel_stationen.csv
 !csv/weiach/weiach_stationen.csv
+!csv/grueningen/grueningen_stationen.csv

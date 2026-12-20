@@ -1,0 +1,57 @@
+# Quelle 2027: https://www.grueningen.ch/public/upload/assets/8984/Abfallkalender%202027.pdf (Abfallkalender 2027, PDF mit grafischem Kalender)
+# Ortsteile: Grüningen, Binzikon, Itzikon (gleiche Termine im ganzen Gemeindegebiet).
+# Kehricht (mit Sperrgut) und Grüngut: jeden Montag; Ostermontag und Pfingstmontag werden auf den Dienstag verschoben
+# (im Kalender: Di 30.3. und Di 18.5.). Karton: jeden 1. Dienstag im Monat.
+# Nicht übernommen: Christbaumsammlung (Mo 4.1. und Mo 11.1., zusammen mit der Grüngutabfuhr) und Containerreinigung (Di 26.10.),
+# da es dafür keine passende Abfallart gibt.
+region: grueningen
+name: Grüningen
+canton: ZH
+bfs: 116
+places: [Binzikon, Itzikon]
+zip: 8627
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+
+  organic:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+
+  cardboard:
+    - schedule:
+        - every first Tuesday of the month
+
+  # Altpapiersammlungen der Vereine
+  paper:
+    - schedule:
+        - 2027-04-10 # Fasnachtsgesellschaft Grüningen
+        - 2027-10-30 # Musikverein Grüningen
+
+  # Sonderabfallmobil, jeweils 08.00-11.30 Uhr (auch ausserhalb Grüningens nutzbar)
+  special:
+    - schedule:
+        - 2027-03-31
+      station: "Werkhofareal, Werkstrasse 4, 8627 Grüningen"
+    - schedule:
+        - 2027-04-03
+        - 2027-11-16
+      station: "Sammelstelle Holflüe, Uerikerstrasse 2, 8634 Hombrechtikon"
+    - schedule:
+        - 2027-07-09
+      station: "Schulhaus Dörfli, Schulhausstrasse 10, 8618 Oetwil am See"
+
+exclude:
+  - holidays
