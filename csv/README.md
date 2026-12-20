@@ -66,6 +66,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buerglen-ur`
     - `buochs`
     - `bussnang`
+    - `carouge`
     - `cazis`
     - `celerina`
     - `cham`
@@ -171,7 +172,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kradolf-schoenenberg`
     - `kreuzlingen`
     - `kriens`
+    - `la-chaux-de-fonds`
     - `la-punt-chamues-ch`
+    - `lancy`
     - `landquart`
     - `langnau`
     - `langrickenbach`
@@ -224,6 +227,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pontresina`
     - `ramsen`
     - `raperswilen`
+    - `rapperswil-jona`
     - `realp`
     - `regensdorf`
     - `rehetobel`
@@ -427,6 +431,7 @@ The collection stations must be available as CSV with the following structure:
     - `buelach`
     - `buerglen-ur`
     - `buochs`
+    - `carouge`
     - `cazis`
     - `celerina`
     - `cham`
@@ -505,7 +510,9 @@ The collection stations must be available as CSV with the following structure:
     - `kloten`
     - `koeniz`
     - `kriens`
+    - `la-chaux-de-fonds`
     - `la-punt-chamues-ch`
+    - `lancy`
     - `landquart`
     - `langnau`
     - `lausanne`
@@ -544,6 +551,7 @@ The collection stations must be available as CSV with the following structure:
     - `pfaeffikon`
     - `pfeffingen`
     - `pontresina`
+    - `rapperswil-jona`
     - `realp`
     - `regensdorf`
     - `rehetobel`
@@ -1009,6 +1017,18 @@ Vernier publishes the [Calendrier des déchets 2027](https://www.vernier.ch/vie-
 There are two areas: `Immeubles` and `Zone villas` (no collection of waste and paper on Wednesday); the PDF has no list of the streets of the zone villas. Glass and PET are collected door to door but are not waste types of OpenERZ.
 The collection stations are the points de récupération communaux of the SITG layer `GOL_DECHETTERIE` (`vernier_stationen.py`, zip codes from swisstopo).
 
+### Lancy
+
+Lancy publishes the [Calendrier voirie 2027](https://www.lancy.ch/prestations/gestion-des-dechets) as a graphic PDF (one page per month, blue for Petit-Lancy, orange for Grand-Lancy) and as an accessible text version with the weekday rules and the éco-points.
+The rules in [`lancy.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/lancy.yml) were checked against all month pages, including the replacement dates of the holidays. The door-to-door collection is being replaced by underground éco-points and only applies where it still exists.
+The collection stations are the éco-points of the SITG layer `GOL_DECHETTERIE` (`lancy_stationen.py`, zip codes from swisstopo).
+
+### Carouge
+
+Carouge has new collection zones (rouge, jaune, verte) from 1 January 2027, see the [Calendrier de levée des déchets 2027](https://www.carouge.ch/sites/default/files/2026-11/2027-01-01-vdc-calendrier-collecte-dechets-1.pdf) (PDF) with the weekdays per zone and a table of the holidays (cancelled or moved), transferred into [`carouge.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/carouge.yml).
+The zone of an address is shown on a map of the city. Glass, PET and the bulky goods (on appointment) are left out.
+The collection stations come from the SITG layer `GOL_DECHETTERIE` (`carouge_stationen.py`, zip codes from swisstopo).
+
 ### Genève
 
 The Ville de Genève collects on fixed weekdays per sector. The sectors come from the [GIS of the city](https://sitv.geneve.ch/arcgis/rest/services/vdg/VDG_APPL_DATA/MapServer) (layer 115 household waste and 114 organic waste: rive gauche and rive droite; layer 116 paper and cardboard: sectors A, B, C, D and X), the app «Déchets Genève» uses the same data.
@@ -1021,6 +1041,19 @@ The collection stations are the public écopoints of the city (layer 117, `genev
 The city of Lausanne publishes the [Calendrier des déchets 2027](https://www.lausanne.ch/calendrier-des-dechets) (PDF, with a street index of the zones) and an [online calendar per address](https://www.lausanne.ch/apps/ramassage/calendrier-ramassage.php).
 The rule config [`lausanne.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/lausanne.yml) follows the weekdays of the 7 zones (1, 2, 3A, 3B, 4, 5, 6) and was checked against the yearly grid of every zone in the PDF: waste, paper and cardboard are dropped on holidays, organic waste is moved.
 Glass and the mobile déchèteries are left out. The collection stations are the 63 écopoints of the app (`lausanne_stationen.py`, zip codes from swisstopo); the fixed déchèteries are not included.
+
+### MEMODéchets (La Chaux-de-Fonds)
+
+[MEMODéchets](https://www.memodechets.ch) (Fondation Arc Jurassien Déchets) is the waste app of about 250 municipalities in the cantons of Jura, Fribourg, Neuchâtel, the Bernese Jura and some municipalities of Vaud.
+`csv/memodechets/memodechets.py` reads the zones of a municipality from its street list (`/Main/Streets`), the tour of every zone from its page (`/Main/Logo/<id>`) and the dates from the JSON of the tour (`/Main/Tournees/<id>`, holidays are ignored).
+To add a municipality, an entry in the dict `municipalities` of the script and a config with `cache:` are enough (further waste types may need an entry in `waste_type_map`).
+In La Chaux-de-Fonds the household waste goes into underground containers, so only organic waste, paper and cardboard are collected door to door (zones A–K). The collection stations come from the map of MEMODéchets (`la-chaux-de-fonds_stationen.py`).
+
+### Rapperswil-Jona
+
+Rapperswil-Jona lists all collections in the [table «Abfallsammlung»](https://www.rapperswil-jona.ch/abfallsammlung) on the municipality website (i-web, only dates from today on, older dates are kept from the cache).
+For the dates of 2027 the table does not contain the Kehrichtkreis, so `rapperswil-jona.py` reads it once from the detail page of every date and keeps it in `cache/rapperswil-jona_kreise.csv` (the first download takes about 35 minutes, later runs only fetch new dates).
+The streets of the Kreise 1–8 are shown on the map [Abfallkreise](https://www.rapperswil-jona.ch/abfallkreise) (PDF). The collection stations come from the i-web list `/abfallorte`.
 
 ### Municipalities of the district of Dielsdorf
 

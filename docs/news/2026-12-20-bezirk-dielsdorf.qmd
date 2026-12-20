@@ -34,8 +34,8 @@ In **Thun** hängen die Abfuhrtage von der Strasse ab: Wähle deine Strasse und 
 
 Mit **Genf** und **Lausanne** sind die ersten Städte der Romandie dabei, jeweils mit den Terminen 2027 und den Écopoints als Sammelstellen. In Genf hängen die Abfuhrtage vom Papier-Sektor (A, B, C, D, X) und vom Seeufer (rive gauche/droite) ab, in Lausanne von der Zone (1 bis 6). Die Zone findest du im Strassenverzeichnis des [Calendrier des déchets 2027](https://www.lausanne.ch/calendrier-des-dechets).
 
-## Ausserdem neu: Köniz, Dietikon und Vernier
+## Ausserdem neu: sieben weitere Städte
 
-Drei weitere Städte sind dabei, alle mit den Terminen 2027 und den Sammelstellen: **Köniz** (wähle deinen Ortsteil, z.B. Wabern oder Liebefeld), **Dietikon** (Kehricht nach Zone 1 bis 3) und **Vernier** (Immeubles oder Zone villas).
+Sieben weitere Städte sind dabei, alle mit den Terminen 2027 und den Sammelstellen: **Köniz** (wähle deinen Ortsteil, z.B. Wabern oder Liebefeld), **Dietikon** (Kehricht nach Zone 1 bis 3), **Rapperswil-Jona** (Kreis 1 bis 8), **La Chaux-de-Fonds** (Zone A bis K) sowie **Vernier**, **Lancy** und **Carouge** im Kanton Genf.
 
 [Jetzt Termine ansehen →](../index.qmd#termine)

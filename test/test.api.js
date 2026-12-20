@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(351);
-            response.result.result.length.should.equal(351);
+            response.result._metadata.total_count.should.equal(355);
+            response.result.result.length.should.equal(355);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -255,6 +255,7 @@ describe('make sure the server is running (test.api)', function() {
                 'buerglen-ur',
                 'buochs',
                 'bussnang',
+                'carouge',
                 'cazis',
                 'celerina',
                 'cham',
@@ -360,7 +361,9 @@ describe('make sure the server is running (test.api)', function() {
                 'kradolf-schoenenberg',
                 'kreuzlingen',
                 'kriens',
+                'la-chaux-de-fonds',
                 'la-punt-chamues-ch',
+                'lancy',
                 'landquart',
                 'langnau',
                 'langrickenbach',
@@ -413,6 +416,7 @@ describe('make sure the server is running (test.api)', function() {
                 'pontresina',
                 'ramsen',
                 'raperswilen',
+                'rapperswil-jona',
                 'realp',
                 'regensdorf',
                 'rehetobel',
