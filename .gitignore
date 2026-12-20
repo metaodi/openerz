@@ -31,6 +31,7 @@ csv/**/*.ics
 !csv/embrach/embrach_stationen.csv
 !csv/emmen/emmen_stationen.csv
 !csv/erlenbach/erlenbach_stationen.csv
+!csv/kuesnacht/kuesnacht_stationen.csv
 !csv/feuerthalen/feuerthalen_stationen.csv
 !csv/freienbach/freienbach_stationen.csv
 !csv/fulenbach/fulenbach_stationen.csv
