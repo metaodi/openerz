@@ -1,0 +1,32 @@
+region: duernten
+name: Dürnten
+canton: ZH
+bfs: 113
+zip: 8635
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst am 20.12.2026)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/duernten.csv
+
+# Christbaum, Papier, Karton, Häckseldienst und Sonderabfall kommen aus der Tabelle https://www.duernten.ch/abfallsammlungen
+# (duernten.py). Die Häckseldienst-Termine sind Wochen (Montag bis Freitag), der Termin ist der Montag.
+# Hauskehricht und Sperrgut werden laut Merkblatt Abfallgebühren (https://www.duernten.ch/_docn/5198269/Merkblatt_Abfallgebhren_ab_01.01.2025.pdf)
+# jeweils am Dienstag abgeholt. Ausfall- und Ersatzdaten stehen nur im Entsorgungskalender (noch nicht publiziert);
+# 2027 fällt kein Feiertag auf einen Dienstag.
+# Grüngut: laut Merkblatt alle zwei Wochen am Montag (Januar und Dezember nur einmal). Die genauen Daten stehen nur im
+# Entsorgungskalender, deshalb fehlt Grüngut bis zu dessen Publikation.
+collections:
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
