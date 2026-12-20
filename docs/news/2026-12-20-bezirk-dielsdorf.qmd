@@ -63,4 +63,8 @@ Sieben weitere Städte sind dabei, alle mit den Terminen 2027 und den Sammelstel
 
 Über MEMODéchets kommen 61 weitere Gemeinden dazu, alle mit den Terminen 2027 und, wo vorhanden, mit den Sammelstellen. Darunter sind **Murten** (wähle deinen Ortsteil), **Moudon**, **Porrentruy** (Sektor A oder B), **Romont**, **Tramelan**, **Schmitten**, **Valbirse**, **La Neuveville**, **Plaffeien**, **Tavannes**, **Ueberstorf**, **Val-de-Charmey** und **Bösingen** sowie 48 kleinere Gemeinden im Kanton Freiburg, im Jura, im Kanton Neuenburg und im Berner Jura, zum Beispiel **Granges-Paccot**, **Givisiez**, **Corminboeuf**, **Broc**, **Le Noirmont** und **Courtelary**. In einigen Gemeinden kommt der Kehricht in Container oder Moloks, dort zeigt OpenERZ nur die übrigen Abfuhren.
 
+## Ausserdem neu: Illnau-Effretikon, Liestal und Martigny
+
+Drei weitere Städte sind dabei, alle mit den Terminen 2027 und den Sammelstellen: **Illnau-Effretikon** (wähle deinen Sammelkreis 1 bis 4), **Liestal** (Kreis 1 oder 2) und **Martigny** (Zone bleue oder Zone rose).
+
 [Jetzt Termine ansehen →](../index.qmd#termine)

@@ -193,6 +193,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `huettlingen`
     - `huettwilen`
     - `hundwil`
+    - `illnau-effretikon`
     - `inwil`
     - `isenthal`
     - `kappel-so`
@@ -228,6 +229,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `les-breuleux`
     - `les-enfers`
     - `les-ponts-de-martel`
+    - `liestal`
     - `lignieres`
     - `lommis`
     - `lostorf`
@@ -243,6 +245,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `mammern`
     - `marly`
     - `marthalen`
+    - `martigny`
     - `masein`
     - `matzingen`
     - `maur`
@@ -622,6 +625,7 @@ The collection stations must be available as CSV with the following structure:
     - `huenenberg`
     - `huentwangen`
     - `hundwil`
+    - `illnau-effretikon`
     - `inwil`
     - `isenthal`
     - `kappel-so`
@@ -648,6 +652,7 @@ The collection stations must be available as CSV with the following structure:
     - `les-breuleux`
     - `les-enfers`
     - `les-ponts-de-martel`
+    - `liestal`
     - `lignieres`
     - `lostorf`
     - `lufingen`
@@ -658,6 +663,7 @@ The collection stations must be available as CSV with the following structure:
     - `maienfeld`
     - `malters`
     - `marly`
+    - `martigny`
     - `masein`
     - `maur`
     - `meggen`
@@ -1266,6 +1272,18 @@ Some tours carry an annotation (`annotation`) with the area they apply to (e.g. 
 Rapperswil-Jona lists all collections in the [table «Abfallsammlung»](https://www.rapperswil-jona.ch/abfallsammlung) on the municipality website (i-web, only dates from today on, older dates are kept from the cache).
 For the dates of 2027 the table does not contain the Kehrichtkreis, so `rapperswil-jona.py` reads it once from the detail page of every date and keeps it in `cache/rapperswil-jona_kreise.csv` (the first download takes about 35 minutes, later runs only fetch new dates).
 The streets of the Kreise 1–8 are shown on the map [Abfallkreise](https://www.rapperswil-jona.ch/abfallkreise) (PDF). The collection stations come from the i-web list `/abfallorte`.
+
+### Illnau-Effretikon
+
+`illnau-effretikon.py` reads cardboard, paper and the mobile special waste collection from the i-web table [«Abfalldaten»](https://www.ilef.ch/abfalldaten) (only dates from today on, older dates are kept from the cache). Household waste, bulky goods and garden waste are rules per collection district (`1`–`4`) from the [Abfallkalender 2027](https://www.ilef.ch/_doc/7406047) (PDF, the `_doc` id changes every year). The collection stations come from the i-web list `/abfallorte`.
+
+### Liestal
+
+Rules from the [Entsorgungskalender 2027](https://www.liestal.ch/_doc/7423360) (PDF, linked on [/verwaltungabfall](https://www.liestal.ch/verwaltungabfall)): household waste and bulky goods for `kreis 1` (Friday) and `kreis 2` (Tuesday), garden waste every Wednesday, paper, cardboard, chipping service and special waste as single dates. The streets of the Kreise are only on a plan (PDF). The collection stations come from the i-web list `/abfallorte`.
+
+### Martigny
+
+Rules from the [page «Moyens de collecte»](https://www.martigny.ch/fr/votre-quotidien/gestion-des-dechets/moyens-de-collecte-1464/) of the city: household waste in the `Zone bleue` (Monday and Thursday) and `Zone rose` (Tuesday and Friday), paper and cardboard every Wednesday, holiday replacements from the table on the page. The zones are only shown on a map (image); outlying areas with a single collection day are not modelled. The collection stations are the mobile écopoints and the déchetterie.
 
 ### Municipalities of the district of Dielsdorf
 
