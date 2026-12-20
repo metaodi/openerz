@@ -1,0 +1,25 @@
+region: moutier
+name: Moutier
+canton: JU
+bfs: 6831
+area_label: Quartier 1 oder 2 (Quartier der Adresse auf memodechets.ch)
+zip: 2740
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/moutier.csv
+
+# Moutier: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Moutier-Quartier-1
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Zwei Quartiere (MEMODéchets: «Moutier - Quartier 1» und «Moutier - Quartier 2»). Moutier gehört seit 2026 zum Kanton Jura.
+# Kehricht (Sacs Celtor, wöchentlich; Quartier 1 montags, Quartier 2 dienstags), Déchets compostables (Quartier 1 donnerstags,
+# Quartier 2 freitags, im Sommer wöchentlich, im Winter 14-täglich), monatlich Papier, Carton propre, Ferraille und Encombrants combustibles.
+# Déchets inertes (petites quantités) sind kein Abfall der Haustürsammlung und werden nicht übernommen.
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
+  organic: ~
+  metal: ~
+  bulky_goods: ~

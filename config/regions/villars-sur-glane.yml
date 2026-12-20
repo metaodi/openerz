@@ -1,0 +1,20 @@
+region: villars-sur-glane
+name: Villars-sur-Glâne
+canton: FR
+bfs: 2228
+zip: 1752
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/villars-sur-glane.csv
+
+# Villars-sur-Glâne: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Villars-sur-Glane
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde. Haustürsammlungen: Kehricht (Sacs orange, dienstags und freitags), Papier und Carton
+# (zusammen, mittwochs), Déchets compostables ménagers (donnerstags). Feiertage sind in den Terminen schon verschoben.
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
+  organic: ~

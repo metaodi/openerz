@@ -1,0 +1,22 @@
+region: marly
+name: Marly
+canton: FR
+bfs: 2206
+zip: 1723
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/marly.csv
+
+# Marly: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Marly
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde (der Eintrag heisst in MEMODéchets «Marly - 2026», die Termine gelten für 2027;
+# der Eco-quartier de l'Ancienne Papeterie hat keine eigene Abfuhr).
+# Haustürsammlungen: Kehricht (Sacs officiels, donnerstags), Papier und Carton (zusammen, dienstags, wöchentlich),
+# Déchets compostables (mittwochs, in den Wintermonaten 14-täglich). Feiertage sind in den Terminen schon verschoben.
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
+  organic: ~

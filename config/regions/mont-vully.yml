@@ -1,0 +1,20 @@
+region: mont-vully
+name: Mont-Vully
+canton: FR
+bfs: 2284
+places: ["Bas-Vully", "Haut-Vully", "Sugiez", "Nant", "Praz", "Lugnorre", "Môtier", "Joressant"]
+zip: 1786
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/mont-vully.csv
+
+# Mont-Vully: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Mont-Vully
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht (montags, wöchentlich) und Déchets compostables (dienstags, meist wöchentlich, im Winter 14-täglich).
+# Die «Déchets encombrants» in MEMODéchets sind die Öffnungstage der Déchèterien (1. Samstag Sugiez, 3. Samstag Lugnorre)
+# und keine Abfuhr, sie werden nicht übernommen.
+collections:
+  waste: ~
+  organic: ~

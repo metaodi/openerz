@@ -1,0 +1,28 @@
+region: duedingen
+name: Düdingen
+canton: FR
+bfs: 2293
+area_label: Zone 1 bis 4 (Kehrichtabfuhr-Kreis des Quartiers, siehe Abfallkalender der Gemeinde)
+zip: 3186
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/duedingen.csv
+
+# Düdingen: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/Commune/Dudingen
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Vier Zonen (Kehrichtabfuhrkreise, MEMODéchets: Zone 2, 3, 4 und «Zonen 1 - 4»), PDF «Abfallkalender 2027»:
+#   Zone 1: Kehricht jeden Freitag (Quartiere Chännelmattstrasse, Hauptstrasse, Bahnhofstrasse usw.)
+#   Zone 2: Kehricht jeden Dienstag (Quartiere Weiermattweg, Garmiswilstrasse, Warpelstrasse, Jetschwil usw.)
+#   Zone 3: Kehricht am 1. und 3. Dienstag des Monats (Weiler Balbertswil, Felliwil, Luggiwil, Schiffenen usw.)
+#   Zone 4: Kehricht am 2. und 4. Dienstag des Monats (Weiler Ottisberg, Alberwil, Wittenbach, Räsch usw.)
+# Dass die MEMODéchets-Seite «Zonen 1 - 4» die Freitagsabfuhr (Zone 1) enthält, ist abgeleitet.
+# Grünabfuhr montags (März bis November wöchentlich, sonst 14-täglich, bei Feiertagen entfällt sie).
+# Papier und Karton: montags für die Zonen mit Kehricht am Dienstag, dienstags für Zone 1 (Freitag).
+# Die Sammlung für Gewerbe und Industrie (jeden 2. Mittwoch) steht auch in der Tour und wird nicht übernommen.
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
+  organic: ~

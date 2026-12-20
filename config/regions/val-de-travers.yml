@@ -1,0 +1,21 @@
+region: val-de-travers
+name: Val-de-Travers
+canton: NE
+bfs: 6512
+area_label: Dörfer der Gemeinde (Zone der Adresse auf memodechets.ch)
+places: ["Couvet", "Môtiers", "Travers", "Noiraigue", "Fleurier", "Les Bayards", "Boveresse", "Buttes", "Saint-Sulpice"]
+zip: 2114
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/val-de-travers.csv
+
+# Val-de-Travers: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Val-de-Travers-Couvet-Motiers-Travers-Noiraigue
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Zwei Zonen: «Couvet, Môtiers, Travers, Noiraigue» (donnerstags, PLZ 2108 angenommen) und «Fleurier, Les Bayards,
+# Boveresse, Buttes, Saint-Sulpice» (montags). Déchets compostables ménagers (wöchentlich, im Winter 14-täglich) und Déchets de jardin (an denselben
+# Tagen, zusätzliche Termine im Frühling und Herbst) sind beide organic.
+# Der Kehricht wird nicht an der Haustür abgeholt (Gebührensäcke), deshalb gibt es kein waste.
+collections:
+  organic: ~

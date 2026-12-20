@@ -1,0 +1,19 @@
+region: le-landeron
+name: Le Landeron
+canton: NE
+bfs: 6455
+zip: 2525
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/le-landeron.csv
+
+# Le Landeron: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Le-Landeron
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde: Kehricht (Sacs NEVA/VADEC, dienstags und freitags), Déchets compostables
+# (donnerstags, ab Mitte März bis Ende November) und drei Papiersammlungen am Samstag (24.4., 21.8., 11.12.).
+collections:
+  waste: ~
+  organic: ~
+  paper: ~

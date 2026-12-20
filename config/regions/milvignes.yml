@@ -1,0 +1,21 @@
+region: milvignes
+name: Milvignes
+canton: NE
+bfs: 6416
+area_label: Colombier oder Auvernier und Bôle
+places: ["Auvernier", "Bôle", "Colombier"]
+zip: 2013
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/milvignes.csv
+
+# Milvignes: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Milvignes
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Gebiet = Colombier (dienstags, PLZ 2013) oder Auvernier und Bôle (mittwochs, PLZ 2012). Die Tour in MEMODéchets enthält beide;
+# die Gebiete werden am Wochentag unterschieden (Quelle: PDF «Mes tournées de collecte»).
+# Déchets compostables ménagers (organic), wöchentlich, im Winter 14-täglich (Tournées supprimées).
+# Der Kehricht (Sacs NEVA) wird nur im Quartier des Tires an der Haustür abgeholt, deshalb gibt es kein waste.
+collections:
+  organic: ~

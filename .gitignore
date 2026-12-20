@@ -279,3 +279,15 @@ docs/**/*.quarto_ipynb
 !csv/weiach/weiach_stationen.csv
 !csv/carouge/carouge_stationen.csv
 !csv/la-chaux-de-fonds/la-chaux-de-fonds_stationen.csv
+!csv/villars-sur-glane/villars-sur-glane_stationen.csv
+!csv/le-locle/le-locle_stationen.csv
+!csv/val-de-travers/val-de-travers_stationen.csv
+!csv/marly/marly_stationen.csv
+!csv/milvignes/milvignes_stationen.csv
+!csv/duedingen/duedingen_stationen.csv
+!csv/moutier/moutier_stationen.csv
+!csv/boudry/boudry_stationen.csv
+!csv/preverenges/preverenges_stationen.csv
+!csv/avenches/avenches_stationen.csv
+!csv/le-landeron/le-landeron_stationen.csv
+!csv/mont-vully/mont-vully_stationen.csv
