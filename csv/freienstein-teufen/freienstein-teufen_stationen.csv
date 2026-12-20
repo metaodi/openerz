@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"freienstein-teufen",8427,"Entsorgungsstelle Freienstein",False,True,True,True,"Dorfstrasse 51, 8427 Freienstein; Mo-Fr 08.00-12.00 und 13.30-20.00, Sa 08.00-12.00 und 13.30-18.00 Uhr"
+"freienstein-teufen",8427,"Altes Feuerwehrlokal Freienstein",True,False,False,False,"Dorfstrasse 47a, 8427 Freienstein; Mo-Fr 08.00-12.00 und 13.30-20.00, Sa 08.00-12.00 und 13.30-18.00 Uhr"
+"freienstein-teufen",8428,"Sammelstelle Teufen (Brückenwaage)",False,True,True,False,"Irchelstrasse, Höhe Brückenwaage/Feldhof, 8428 Teufen; Mo-Fr 08.00-12.00 und 13.30-20.00, Sa 08.00-12.00 und 13.30-18.00 Uhr"
+"freienstein-teufen",8428,"Sammelstelle Teufen (Oberteufenerstrasse)",True,False,False,False,"Oberteufenerstrasse 12, 8428 Teufen; Mo-Fr 08.00-12.00 und 13.30-20.00, Sa 08.00-12.00 und 13.30-18.00 Uhr"

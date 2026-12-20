@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(449);
-            response.result.result.length.should.equal(449);
+            response.result._metadata.total_count.should.equal(451);
+            response.result.result.length.should.equal(451);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -324,6 +324,7 @@ describe('make sure the server is running (test.api)', function() {
                 'flueelen',
                 'frauenfeld',
                 'freienbach',
+                'freienstein-teufen',
                 'fribourg',
                 'fuerstenau',
                 'fulenbach',
@@ -377,6 +378,7 @@ describe('make sure the server is running (test.api)', function() {
                 'horw',
                 'hospental',
                 'huenenberg',
+                'huentwangen',
                 'huettlingen',
                 'huettwilen',
                 'hundwil',
