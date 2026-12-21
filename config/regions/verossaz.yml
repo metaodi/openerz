@@ -1,0 +1,19 @@
+region: verossaz
+name: Vérossaz
+canton: VS
+bfs: 6220
+zip: 1891
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Quelle: https://verossaz.ch/pratique1.php und https://verossaz.ch/docpdf/memento2.pdf (Regeltext, kein publizierter Kalender, Stand 20.12.2026)
+# Kehricht (sacs taxés): jeden Montagmorgen, an einem Feiertag am Dienstagmorgen. Säcke vor 8 Uhr am Strassenrand, nicht am Vorabend.
+# Feiertage: Kanton VS aus config/holidays.yml (im Wallis kein Ostermontag/Pfingstmontag; Allerheiligen Mo 1.11.2027 -> Di 2.11.2027).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays

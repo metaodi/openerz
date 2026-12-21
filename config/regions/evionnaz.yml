@@ -1,0 +1,21 @@
+region: evionnaz
+name: Evionnaz
+canton: VS
+bfs: 6213
+zip: 1902
+places: [La Balmaz, La Rasse]
+start_date: 2026-12-21
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.evionnaz.ch/fr/dechets-38.html (Regeltext, kein publizierter Kalender, Stand 20.12.2026)
+# Kehricht (sacs taxés): jeden Freitag gegen Mittag, an einem Feiertag am Donnerstag (Abfuhr Favre SA).
+# Dezember 2026 ab 21.12. enthalten, damit die Ersatztermine für Weihnachten (Do 24.12.) und Neujahr (Do 31.12.) erscheinen.
+# Feiertage: Kanton VS aus config/holidays.yml. Papier, Sperrgut, Grüngut nur über die Déchetterie (keine Abfuhr).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement: previous day
+      exclude:
+        - holidays
