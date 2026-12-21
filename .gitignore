@@ -245,6 +245,7 @@ docs/**/*.quarto_ipynb
 !csv/domleschg/domleschg_stationen.csv
 !csv/felsberg/felsberg_stationen.csv
 !csv/flerden/flerden_stationen.csv
+!csv/bioggio/bioggio_stationen.csv
 !csv/masein/masein_stationen.csv
 !csv/muntogna-da-schons/muntogna-da-schons_stationen.csv
 !csv/scharans/scharans_stationen.csv
