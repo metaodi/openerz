@@ -1,0 +1,65 @@
+region: aesch-zh
+name: Aesch (ZH)
+canton: ZH
+bfs: 241
+zip: 8904
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Aesch (ZH), Bezirk Dietikon, ein Kalender für das ganze Gemeindegebiet.
+# Quelle: Abfallkalender 2027 (grafisches PDF, Symbole pro Tag)
+# https://www.aesch-zh.ch/_doc/7396285 (Seite https://www.aesch-zh.ch/dienstleistungen/78874)
+# Regeltexte: https://www.aesch-zh.ch/abfalldaten, Sammelstelle: https://www.aesch-zh.ch/abfallorte
+collections:
+  # Kehricht und Sperrgut jeden Donnerstag (Sperrgut mit Marken, «Kehricht und Sperrmüll» ein Symbol).
+  # Auffahrt (Do 6.5.) wird am Mittwoch davor (5.5.) abgeholt, so im Kalender eingetragen.
+  waste:
+    - schedule: &kehricht
+        - weekly every Thursday
+      holiday_replacement: &kehricht_ersatz
+        2027-05-06: 2027-05-05
+        default: none
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+
+  # Grünabfuhr am Montag: Januar nur Christbaumabfuhr (11.1.), im Februar einmal (15.2.), ab 8.3. wöchentlich
+  # bis 29.11., im Dezember nur 6. und 13.12. (Ende der Abfuhr laut Kalender).
+  # Ostermontag (29.3.) und Pfingstmontag (17.5.) werden am Dienstag danach abgeholt.
+  organic:
+    - schedule:
+        - 2027-01-11
+      description: "Grüngut und gratis Christbaumabfuhr"
+    - schedule:
+        - 2027-02-15
+        - weekly every Monday from 2027-03-08 until 2027-11-29
+        - 2027-12-06
+        - 2027-12-13
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        default: none
+
+  # Papier (und Karton) Strassensammlung am Samstag ab 8 Uhr
+  paper:
+    - schedule:
+        - 2027-03-06
+        - 2027-06-19
+        - 2027-10-23
+
+  # Haushaltsonderabfall (Sondermobil)
+  special:
+    - schedule:
+        - 2027-03-24
+        - 2027-09-28
+      description: "Sondermobil 08:00 bis 11:30 Uhr"
+      station: "Ökohalle Breite, Birmensdorf"
+    - schedule:
+        - 2027-05-08
+      description: "Sondermobil 08:30 bis 12:00 Uhr"
+      station: "Separatsammelstelle, Lielistrasse 23, 8904 Aesch"
+
+exclude:
+  - holidays
