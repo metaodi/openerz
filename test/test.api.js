@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(469);
-            response.result.result.length.should.equal(469);
+            response.result._metadata.total_count.should.equal(475);
+            response.result.result.length.should.equal(475);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -240,6 +240,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bettwiesen',
                 'bever',
                 'biel',
+                'bioggio',
                 'birmensdorf',
                 'birwinken',
                 'bischofszell',
@@ -265,11 +266,13 @@ describe('make sure the server is running (test.api)', function() {
                 'buochs',
                 'bussnang',
                 'carouge',
+                'castel-san-pietro',
                 'cazis',
                 'celerina',
                 'cham',
                 'champoz',
                 'chur',
+                'coldrerio',
                 'collombey-muraz',
                 'corminboeuf',
                 'cornaux',
@@ -436,6 +439,7 @@ describe('make sure the server is running (test.api)', function() {
                 'maienfeld',
                 'malters',
                 'mammern',
+                'manno',
                 'marly',
                 'marthalen',
                 'martigny',
@@ -567,6 +571,7 @@ describe('make sure the server is running (test.api)', function() {
                 'solothurn',
                 'sommeri',
                 'sonvilier',
+                'sorengo',
                 'sorens',
                 'speicher',
                 'spiringen',
@@ -599,6 +604,7 @@ describe('make sure the server is running (test.api)', function() {
                 'thundorf',
                 'thusis',
                 'tobel-taegerschen',
+                'torricella-taverne',
                 'tramelan',
                 'trin',
                 'trogen',

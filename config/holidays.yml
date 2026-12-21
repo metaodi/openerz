@@ -56,6 +56,10 @@ holidays:
     name_en: Corpus Christi
     easter: 60
     cantons: [AI, FR, JU, LU, NW, OW, SZ, TI, UR, VS, ZG, AG, SO]
+  - name: Peter und Paul
+    name_en: Saints Peter and Paul
+    date: "06-29"
+    cantons: [TI]
   - name: Nationalfeiertag
     name_en: Swiss National Day
     date: "08-01"
