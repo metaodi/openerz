@@ -1,0 +1,20 @@
+region: sattel
+name: Sattel
+canton: SZ
+bfs: 1371
+zip: 6417
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/sattel.csv
+
+# Sattel gehört zum ZKRI (Zweckverband Kehrichtentsorgung Region Innerschwyz). Quelle: Sammelkalender
+# https://daten.zkri.ch/web/Sammelkalender/sammelkalender.html (JSON-API ohne Login, csv/zkri/zkri.py),
+# die Ersatzdaten für Feiertage sind im Kalender enthalten.
+# Kein Karton im Sammelkalender. Die Sonderabfall-Sammlung (Chemikalien/Gifte) hat 2027 keine Termine.
+collections:
+  metal: ~
+  organic: ~
+  paper: ~
+  waste: ~

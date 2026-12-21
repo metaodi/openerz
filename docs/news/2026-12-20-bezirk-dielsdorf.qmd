@@ -1,6 +1,6 @@
 ---
-title: "Neu: 60 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen, Bülach und Pfäffikon sowie im Wallis und im Tessin"
-description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) Freienstein-Teufen und Hüntwangen (Bezirk Bülach), Fehraltorf und Lindau (Bezirk Pfäffikon) sowie im Wallis Naters, Visperterminen, Monthey, Saint-Maurice, Collombey-Muraz, Evionnaz, Massongex, Riddes, Saint-Léonard, Saxon, Sierre, Vernayaz und Vérossaz und im Tessin Bioggio, Castel San Pietro, Coldrerio, Manno, Sorengo und Torricella-Taverne sind verfügbar."
+title: "Neu: 77 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen, Bülach und Pfäffikon sowie im Wallis und im Tessin"
+description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) Freienstein-Teufen und Hüntwangen (Bezirk Bülach), Fehraltorf und Lindau (Bezirk Pfäffikon) sowie im Wallis Naters, Visperterminen, Monthey, Saint-Maurice, Collombey-Muraz, Evionnaz, Massongex, Riddes, Saint-Léonard, Saxon, Sierre, Vernayaz und Vérossaz und im Tessin Bioggio, Castel San Pietro, Coldrerio, Manno, Sorengo, Torricella-Taverne, Novazzano, Stabio, Val Mara, Vezia sowie die 13 Gemeinden der CNU Biasca e Valli sind verfügbar."
 date: 2026-12-20
 categories: [Neue Gemeinde]
 draft: true
@@ -71,6 +71,10 @@ Sieben weitere Städte sind dabei, alle mit den Terminen 2027 und den Sammelstel
 
 Drei weitere Städte sind dabei, alle mit den Terminen 2027 und den Sammelstellen: **Illnau-Effretikon** (wähle deinen Sammelkreis 1 bis 4), **Liestal** (Kreis 1 oder 2) und **Martigny** (Zone bleue oder Zone rose).
 
+## Ausserdem neu: Innerschwyz, Montreux, Vevey, Gossau, Burgdorf und Ostermundigen
+
+Über den Sammelkalender des Kehrichtverbands Innerschwyz (ZKRI) sind zwölf Gemeinden dabei: **Schwyz**, **Arth**, **Gersau**, **Ingenbohl**, **Küssnacht**, **Lauerz**, **Morschach**, **Muotathal**, **Rothenthurm**, **Sattel**, **Steinen** und **Steinerberg**. In Schwyz, Ingenbohl und Küssnacht wählst du deine Strasse. Ausserdem neu, alle mit den Terminen 2027 und den Sammelstellen: **Montreux** (Sektor Est oder Ouest), **Vevey**, **Gossau SG**, **Burgdorf** (Kreis A oder B) und **Ostermundigen**.
+
 [Jetzt Termine ansehen →](../index.qmd#termine)
 
 ## Neu im Wallis: 13 Gemeinden
@@ -81,8 +85,10 @@ Im Unterwallis kommen ausserdem **Evionnaz**, **Massongex**, **Riddes**, **Verna
 
 Viele weitere Oberwalliser Gemeinden folgen, sobald ihre Kalender 2027 publiziert sind. In vielen Gemeinden des Unterwallis gibt es keine Abfuhr vor der Haustür, sondern nur Unterflurcontainer und Sammelstellen. Fehlt deine Gemeinde? [Mach mit!](../mitmachen.qmd)
 
-## Erstmals im Tessin: sechs Gemeinden
+## Erstmals im Tessin: 23 Gemeinden
 
 Mit **Bioggio**, **Castel San Pietro**, **Coldrerio**, **Manno**, **Sorengo** und **Torricella-Taverne** ist zum ersten Mal der Kanton Tessin dabei, jeweils mit den Terminen für 2027. Im Tessin kommt der Kehricht meist in Unterflurcontainer, deshalb gibt es in den meisten Gemeinden keine Kehrichtabfuhr vor der Haustür. Abgeholt werden Grüngut (Giro verde), Papier oder Sperrgut, in Coldrerio auch der Kehricht. Wo die Gemeinde die Ecopunti und Ecocentri publiziert, sind sie als Sammelstellen dabei.
+
+Dazu kommen **Novazzano**, **Stabio** und **Val Mara** mit der Kehrichtabfuhr, **Vezia** mit der Sperrgutabfuhr und die 13 Gemeinden des Abfallverbands **CNU Biasca e Valli** in der Riviera, im Bleniotal und in der Leventina: **Acquarossa**, **Airolo**, **Bedretto**, **Biasca**, **Blenio**, **Dalpe**, **Faido**, **Giornico**, **Personico**, **Pollegio**, **Quinto**, **Riviera** und **Serravalle**. Dort gilt im Sommer ein eigener Plan für die Kehrichtabfuhr, die Papiersammlung folgt, sobald der Plan 2027 publiziert ist.
 
 Weitere Tessiner Gemeinden folgen, sobald ihre Kalender 2027 publiziert sind. Fehlt deine Gemeinde? [Mach mit!](../mitmachen.qmd)

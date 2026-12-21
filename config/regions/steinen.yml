@@ -1,0 +1,20 @@
+region: steinen
+name: Steinen
+canton: SZ
+bfs: 1373
+zip: 6422
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/steinen.csv
+
+# Steinen gehört zum ZKRI (Zweckverband Kehrichtentsorgung Region Innerschwyz). Quelle: Sammelkalender
+# https://daten.zkri.ch/web/Sammelkalender/sammelkalender.html (JSON-API ohne Login, csv/zkri/zkri.py),
+# die Ersatzdaten für Feiertage sind im Kalender enthalten.
+collections:
+  cardboard: ~
+  metal: ~
+  organic: ~
+  paper: ~
+  waste: ~

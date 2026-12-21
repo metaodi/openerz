@@ -1,0 +1,19 @@
+region: lauerz
+name: Lauerz
+canton: SZ
+bfs: 1365
+zip: 6424
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/lauerz.csv
+
+# Lauerz gehört zum ZKRI (Zweckverband Kehrichtentsorgung Region Innerschwyz). Quelle: Sammelkalender
+# https://daten.zkri.ch/web/Sammelkalender/sammelkalender.html (JSON-API ohne Login, csv/zkri/zkri.py),
+# die Ersatzdaten für Feiertage sind im Kalender enthalten.
+collections:
+  cardboard: ~
+  organic: ~
+  paper: ~
+  waste: ~
