@@ -1,0 +1,69 @@
+region: schlatt-zh
+name: Schlatt (ZH)
+canton: ZH
+bfs: 226
+zip: 8418
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Schlatt (ZH), Bezirk Winterthur.
+# Quelle: Abfallkalender 2027 (PDF)
+# https://www.schlatt-zh.ch/wp-content/uploads/2026/12/Abfallkalender_2027.pdf
+# Kehricht jeden zweiten Montag, Ausfall Ostermontag (29.3.), Verschiebedatum Di 30.3. (blau im Kalender).
+# Termine aus den Symbolen im Kalender abgelesen.
+# Nicht erfasst: Clean-Up-Day (Fr/Sa 17./18.9.2027, keine passende Abfallart), Grüngutmulde (5.3.-27.11.2027,
+# Entsorgungsplatz Unterschlatt, ständig, siehe Stationen).
+collections:
+  waste:
+    - schedule: &kehricht
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-30
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+
+  # Brennbares Sperrgut wird mit dem Haushaltkehricht gesammelt
+  bulky_goods:
+    - schedule: *kehricht
+
+  # Papier und Karton zusammen (Jugendriege)
+  paper:
+    - schedule: &papier
+        - 2027-04-24
+        - 2027-10-30
+
+  cardboard:
+    - schedule: *papier
+
+  # Häckseltour nur mit Anmeldung (Gemeindeverwaltung 052 363 14 88)
+  chipping_service:
+    - schedule:
+        - 2027-03-20
+        - 2027-10-23
+
+  special:
+    - schedule:
+        - 2027-06-02
+      station: "Parkplatz Winkeln beim Schulhaus Reutern, Unterschlatt, 08:00 - 10:00 Uhr"
