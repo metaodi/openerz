@@ -1,0 +1,35 @@
+region: stabio
+name: Stabio
+canton: TI
+bfs: 5266
+places: [Stabio]
+zip: 6855
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.stabio.ch/servizi/ambiente-e-territorio/gestione-rifiuti
+# Der Kalender 2027 (Calendario ecologico) ist noch nicht publiziert (Stand 21.12.2026). Grundlage ist das Info-Blatt
+# «Cambiamenti nel servizio rifiuti dal 1° gennaio 2027» (Tassa_RSU_A4_Web.pdf); Feiertagsverschiebungen sind aus dem
+# Kalender 2026 abgeleitet. Verband: ACR. Keine Zonen.
+# RSU (sacco ufficiale): ab 2027 nur noch jeden Dienstag (Sack ab Mo 20.00 bis Di 07.00 bereitstellen).
+#   Feiertag auf Di 2027: nur Peter und Paul 29.6. -> Annahme Mo 28.6. (Vorbild Kalender 2026: Immacolata Di 8.12. -> Mo 7.12.).
+# Verde (Grüngut, Giro porta a porta, nur in den vorgesehenen Containern): März bis November jeden Montag.
+#   Montagsfeiertage (Ostermontag 29.3., Pfingstmontag 17.5., Allerheiligen 1.11.) -> Dienstag danach (Vorbild 2026:
+#   Ostermontag 6.4./Pfingstmontag 25.5./Peter und Paul 29.6. -> Di).
+#   Juli/August: nur zwei Montage pro Monat, welche ist nicht publiziert -> in diesen Monaten keine Termine eingetragen.
+# Nicht übernommen: Ingombranti, Papier/Karton, Eisen, Holz, Plastik, Umido, Sonderabfall (nur im Ecocentro, ohne Abholtermine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+  organic:
+    - schedule:
+        - weekly every Monday from March until July
+        - weekly every Monday from September until December
+      holiday_replacement: next day
+      exclude:
+        - holidays
