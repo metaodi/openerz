@@ -128,6 +128,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `eschert`
     - `evionnaz`
     - `faellanden`
+    - `fehraltorf`
     - `felben-wellhausen`
     - `felsberg`
     - `ferrera`
@@ -233,6 +234,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `les-ponts-de-martel`
     - `liestal`
     - `lignieres`
+    - `lindau`
     - `lommis`
     - `lostorf`
     - `lufingen`
@@ -590,6 +592,7 @@ The collection stations must be available as CSV with the following structure:
     - `eschert`
     - `evionnaz`
     - `faellanden`
+    - `fehraltorf`
     - `felsberg`
     - `feuerthalen`
     - `flerden`
@@ -669,6 +672,7 @@ The collection stations must be available as CSV with the following structure:
     - `les-ponts-de-martel`
     - `liestal`
     - `lignieres`
+    - `lindau`
     - `lostorf`
     - `lufingen`
     - `lungern`
@@ -1030,6 +1034,12 @@ These municipalities of the district of Bülach are maintained as rules (or fixe
 Freienstein-Teufen ([Abfallkalender](https://www.freienstein-teufen.ch/public/upload/assets/1438/Abfallkalender%20.pdf?fp=10), text PDF, the URL contains no year and is overwritten every year; the website blocks automated requests with 403, only the PDF file can be downloaded; the collection point at the Werkhof Rorbas is reserved for Rorbas and not included) and
 Hüntwangen ([Abfallkalender 2027](https://www.huentwangen.ch/wp-content/uploads/2026/12/Abfallkalender-2027.pdf) with the [Zusatzblatt](https://www.huentwangen.ch/wp-content/uploads/2026/12/Zusatzblatt-zum-Abfallkalender-2027.pdf); the mobile hazardous waste collection also stops in the neighbouring municipalities, the place is in the description).
 The stations are taken from the calendars.
+
+### Fehraltorf and Lindau
+
+These municipalities of the district of Pfäffikon are maintained as rules (or fixed dates) in the config file, based on the waste calendar 2027 of the municipality (graphical PDFs, transferred manually):
+Fehraltorf ([Entsorgungsplan 2027](https://www.fehraltorf.ch/_doc/7393015), the `_doc` id changes every year; waste and bulky goods on Tuesday, organic waste on Wednesday, paper and cardboard collected by local clubs; stations Werkhof and Sennhüttenweg from the PDF) and
+Lindau ([Abfallkalender 2027](https://www.lindau.ch/_doc/7432990), dates only as coloured days in the calendar; metal and the chipping service per village as areas `Grafstal`, `Kemptthal`, `Lindau`, `Tagelswangen` and `Winterberg`; stations from [/abfallorte](https://www.lindau.ch/abfallorte) and the main collection point Lindau Recycling).
 
 ### Bassersdorf
 

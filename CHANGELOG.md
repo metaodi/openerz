@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `fehraltorf` and `lindau` (district of Pfäffikon, ZH, #229) for 2027 based on rules from the waste calendars 2027 (graphical PDFs): waste and bulky goods, organic waste, paper, cardboard and hazardous waste (Lindau also metal and the chipping service per village as areas `Grafstal`, `Kemptthal`, `Lindau`, `Tagelswangen` and `Winterberg`), with collection stations
 - New region `illnau-effretikon` (Illnau-Effretikon ZH) for 2027: cardboard, paper and special waste from the i-web table (script `illnau-effretikon.py`), household waste, bulky goods and garden waste as rules per collection district `1`–`4` from the Abfallkalender 2027, with 7 collection stations
 - New region `liestal` (Liestal BL) for 2027 based on rules from the Entsorgungskalender 2027 (PDF): areas `kreis 1` and `kreis 2` for household waste and bulky goods, garden waste, paper, cardboard, chipping service and special waste, with 9 collection stations
 - New region `martigny` (Martigny VS) for 2027 based on rules from the website of the city: areas `Zone bleue` and `Zone rose` for household waste, paper and cardboard, holiday replacements from the table on the page, with 7 collection stations

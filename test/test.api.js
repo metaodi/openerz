@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(467);
-            response.result.result.length.should.equal(467);
+            response.result._metadata.total_count.should.equal(469);
+            response.result.result.length.should.equal(469);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
@@ -317,6 +317,7 @@ describe('make sure the server is running (test.api)', function() {
                 'eschert',
                 'evionnaz',
                 'faellanden',
+                'fehraltorf',
                 'felben-wellhausen',
                 'felsberg',
                 'ferrera',
@@ -422,6 +423,7 @@ describe('make sure the server is running (test.api)', function() {
                 'les-ponts-de-martel',
                 'liestal',
                 'lignieres',
+                'lindau',
                 'lommis',
                 'lostorf',
                 'lufingen',
