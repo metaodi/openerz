@@ -1,0 +1,27 @@
+region: schwyz
+name: Schwyz
+canton: SZ
+bfs: 1372
+area_label: nach Strasse
+area_type: street
+places: [Seewen, Ibach, Rickenbach, Aufiberg, Ibergeregg, Handgruobi]
+zip: 6430
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/schwyz.csv
+  areas: cache/schwyz_areas.csv
+
+# Schwyz gehört zum ZKRI (Zweckverband Kehrichtentsorgung Region Innerschwyz). Quelle: Sammelkalender
+# https://daten.zkri.ch/web/Sammelkalender/sammelkalender.html (JSON-API ohne Login, csv/zkri/zkri.py),
+# die Ersatzdaten für Feiertage sind im Kalender enthalten.
+# Acht Sammelgebiete (Schwyz, Seewen, Ibach, Rickenbach, Aufiberg, Handgruobi, Ibergeregg, Sammlung mit Muotathal),
+# die Zuordnung erfolgt nach Strasse (Handgruobi hat keine Strassenliste und ist direkt wählbar).
+# Papier und Grüngut gibt es nicht in allen Sammelgebieten (Handgruobi, Ibergeregg, Sammlung mit Muotathal ohne Grüngut).
+collections:
+  cardboard: ~
+  chipping_service: ~
+  organic: ~
+  paper: ~
+  waste: ~
