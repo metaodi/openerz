@@ -8,13 +8,16 @@ __pycache__
 csv/**/*.csv
 csv/**/*.ics
 .claude/worktrees/*
+!csv/aarau/aarau_stationen.csv
 !csv/adligenswil/adligenswil_stationen.csv
 !csv/adliswil/adliswil_stationen.csv
 !csv/bassersdorf/bassersdorf_stationen.csv
+!csv/baden/baden_stationen.csv
 !csv/bettingen/bettingen_stationen.csv
 !csv/bern/bern_stationen.csv
 !csv/birmensdorf/birmensdorf_stationen.csv
 !csv/dietikon/dietikon_stationen.csv
+!csv/wohlen-ag/wohlen-ag_stationen.csv
 !csv/buelach/buelach_stationen.csv
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv
 !csv/buchrain/buchrain_stationen.csv
@@ -41,6 +44,7 @@ csv/**/*.ics
 !csv/glarus/glarus_stationen.csv
 !csv/glarus-sued/glarus-sued_stationen.csv
 !csv/gossau-sg/gossau-sg_stationen.csv
+!csv/wil-sg/wil-sg_stationen.csv
 !csv/gossau-zh/gossau-zh_stationen.csv
 !csv/haegendorf/haegendorf_stationen.csv
 !csv/henggart/henggart_stationen.csv
@@ -61,7 +65,6 @@ csv/**/*.ics
 !csv/maennedorf/maennedorf_stationen.csv
 !csv/meggen/meggen_stationen.csv
 !csv/meierskappel/meierskappel_stationen.csv
-!csv/neftenbach/neftenbach_stationen.csv
 !csv/oberembrach/oberembrach_stationen.csv
 !csv/oberengstringen/oberengstringen_stationen.csv
 !csv/olten/olten_stationen.csv
@@ -70,7 +73,6 @@ csv/**/*.ics
 !csv/pfaeffikon/pfaeffikon_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
 !csv/rickenbach-zh/rickenbach-zh_stationen.csv
-!csv/altikon/altikon_stationen.csv
 !csv/rickenbach-so/rickenbach-so_stationen.csv
 !csv/riehen/riehen_stationen.csv
 !csv/rapperswil-jona/rapperswil-jona_stationen.csv
@@ -297,6 +299,7 @@ docs/**/*.quarto_ipynb
 !csv/stadel/stadel_stationen.csv
 !csv/weiach/weiach_stationen.csv
 !csv/carouge/carouge_stationen.csv
+!csv/onex/onex_stationen.csv
 !csv/la-chaux-de-fonds/la-chaux-de-fonds_stationen.csv
 !csv/villars-sur-glane/villars-sur-glane_stationen.csv
 !csv/le-locle/le-locle_stationen.csv
@@ -373,7 +376,6 @@ docs/**/*.quarto_ipynb
 !csv/villeret/villeret_stationen.csv
 !csv/villorsonnens/villorsonnens_stationen.csv
 !csv/truellikon/truellikon_stationen.csv
-!csv/ellikon-an-der-thur/ellikon-an-der-thur_stationen.csv
 !csv/stammheim/stammheim_stationen.csv
 !csv/monthey/monthey_stationen.csv
 !csv/collombey-muraz/collombey-muraz_stationen.csv
@@ -386,24 +388,27 @@ docs/**/*.quarto_ipynb
 !csv/visperterminen/visperterminen_stationen.csv
 !csv/sierre/sierre_stationen.csv
 !csv/liestal/liestal_stationen.csv
+!csv/steffisburg/steffisburg_stationen.csv
 !csv/montreux/montreux_stationen.csv
 !csv/vevey/vevey_stationen.csv
+!csv/la-tour-de-peilz/la-tour-de-peilz_stationen.csv
 !csv/schwyz/schwyz_stationen.csv
 !csv/ostermundigen/ostermundigen_stationen.csv
 !csv/lindau/lindau_stationen.csv
 !csv/geroldswil/geroldswil_stationen.csv
-!csv/daegerlen/daegerlen_stationen.csv
 !csv/oetwil-an-der-limmat/oetwil-an-der-limmat_stationen.csv
 !csv/sorengo/sorengo_stationen.csv
 !csv/val-mara/val-mara_stationen.csv
 !csv/riviera/riviera_stationen.csv
 !csv/vezia/vezia_stationen.csv
+!csv/lyss/lyss_stationen.csv
+!csv/nyon/nyon_stationen.csv
+!csv/neftenbach/neftenbach_stationen.csv
+!csv/altikon/altikon_stationen.csv
+!csv/ellikon-an-der-thur/ellikon-an-der-thur_stationen.csv
+!csv/daegerlen/daegerlen_stationen.csv
 !csv/schlatt-zh/schlatt-zh_stationen.csv
-||||||| de10842
 !csv/pfungen/pfungen_stationen.csv
-||||||| de10842
 !csv/dinhard/dinhard_stationen.csv
-||||||| 2e6a915
 !csv/hagenbuch/hagenbuch_stationen.csv
-||||||| de10842
 !csv/turbenthal/turbenthal_stationen.csv

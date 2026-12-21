@@ -200,9 +200,10 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(522);
-            response.result.result.length.should.equal(522);
+            response.result._metadata.total_count.should.equal(531);
+            response.result.result.length.should.equal(531);
             response.result.result.should.deepEqual([
+                'aarau',
                 'acquarossa',
                 'adligenswil',
                 'adliswil',
@@ -229,6 +230,7 @@ describe('make sure the server is running (test.api)', function() {
                 'avers',
                 'baar',
                 'bachs',
+                'baden',
                 'basadingen-schlattingen',
                 'basel',
                 'bassersdorf',
@@ -428,6 +430,7 @@ describe('make sure the server is running (test.api)', function() {
                 'la-ferriere',
                 'la-neuveville',
                 'la-punt-chamues-ch',
+                'la-tour-de-peilz',
                 'lajoux-ju',
                 'lancy',
                 'landquart',
@@ -455,6 +458,7 @@ describe('make sure the server is running (test.api)', function() {
                 'lungern',
                 'lutzenberg',
                 'luzern',
+                'lyss',
                 'madulain',
                 'maennedorf',
                 'maerstetten',
@@ -501,6 +505,7 @@ describe('make sure the server is running (test.api)', function() {
                 'niederweningen',
                 'novazzano',
                 'nuerensdorf',
+                'nyon',
                 'oberaegeri',
                 'oberdorf-nw',
                 'oberembrach',
@@ -510,6 +515,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberwil-bl',
                 'oetwil-an-der-limmat',
                 'olten',
+                'onex',
                 'opfikon',
                 'ossingen',
                 'ostermundigen',
@@ -624,6 +630,7 @@ describe('make sure the server is running (test.api)', function() {
                 'stansstad',
                 'starrkirch-wil',
                 'steckborn',
+                'steffisburg',
                 'stein-am-rhein',
                 'stein-ar',
                 'steinen',
@@ -708,11 +715,13 @@ describe('make sure the server is running (test.api)', function() {
                 'wetzikon',
                 'wiesendangen',
                 'wigoltingen',
+                'wil-sg',
                 'wil-zh',
                 'wilen-tg',
                 'winkel',
                 'winterthur',
                 'wittenbach',
+                'wohlen-ag',
                 'wolfenschiessen',
                 'wolfhalden',
                 'wollerau',
