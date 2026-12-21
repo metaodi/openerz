@@ -381,6 +381,7 @@ docs/**/*.quarto_ipynb
 !csv/visperterminen/visperterminen_stationen.csv
 !csv/sierre/sierre_stationen.csv
 !csv/liestal/liestal_stationen.csv
+!csv/steffisburg/steffisburg_stationen.csv
 !csv/montreux/montreux_stationen.csv
 !csv/vevey/vevey_stationen.csv
 !csv/schwyz/schwyz_stationen.csv
