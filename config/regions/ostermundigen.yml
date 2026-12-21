@@ -1,0 +1,77 @@
+region: ostermundigen
+name: Ostermundigen
+canton: BE
+bfs: 363
+area_label: ganzes Gemeindegebiet
+zip: 3072
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ostermundigen (PLZ 3072; Gemeinde BFS 363). Eine Zone für das ganze Gemeindegebiet.
+# Quelle: Abfuhrplan 2027 (Text-PDF)
+# https://www.ostermundigen.ch/wAssets/docs/leben-und-wohnen/wohnen/abfall-und-recycling/Gebuehrenanpassung-2027/2027_Abfuhrplan.pdf
+# (Übersicht https://www.ostermundigen.ch/de/abfallwirtschaft/abfall-und-recycling.php). Alle Ausnahmen gegen das PDF abgeglichen.
+#
+# Hauskehricht und Sperrgut: jeden Dienstag und Freitag; entfallen (ohne Ersatz) am 1.1., 26.3. (Karfreitag), 7.5. (Freitag nach
+# Auffahrt), 24.12. und 31.12.
+# Papier und Karton: jeden Donnerstag; Auffahrt (6.5.) entfällt, Ersatz Mi 5.5. (ausserordentliche Sammlung).
+# Grüngut/Speisereste: jeden Montag; Ostermontag (29.3.) und Pfingstmontag (17.5.) entfallen, Ersatz Mi 31.3. und Mi 19.5.
+# Weihnachtsbäume: ab Mo 4.1.2027 mit der Grüngutabfuhr (gebührenfrei), nicht separat erfasst.
+# Metall: Sammlung laut Plan an den Mittwochen 17.2., 21.4., 16.6., 18.8., 20.10., 15.12. (alle zwei Monate).
+# Nicht erfasst: Häckseldienst (nur Zeiträume 15.-17.3., 26.-28.4., 8.-10.11., Anmeldung bis 5.3./16.4./29.10.),
+# Bring- und Holtag (Sa 22.5., Werkhof Forelstrasse 5).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+        - 2027-05-07
+        - 2027-12-24
+        - 2027-12-31
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+        - 2027-05-07
+        - 2027-12-24
+        - 2027-12-31
+
+  organic:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-31 # Ersatz für Ostermontag
+        - 2027-05-19 # Ersatz für Pfingstmontag
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+
+  paper:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-05 # Ersatz für Auffahrt
+      exclude:
+        - 2027-05-06
+
+  cardboard:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-05 # Ersatz für Auffahrt
+      exclude:
+        - 2027-05-06
+
+  metal:
+    - schedule:
+        - 2027-02-17
+        - 2027-04-21
+        - 2027-06-16
+        - 2027-08-18
+        - 2027-10-20
+        - 2027-12-15
