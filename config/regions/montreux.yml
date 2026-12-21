@@ -1,0 +1,26 @@
+region: montreux
+name: Montreux
+canton: VD
+bfs: 5886
+area_label: Secteur Est oder Ouest (Zuordnung der Adresse über die Karte auf map.cartoriviera.ch)
+places: [Montreux, Territet, Clarens, Glion, Caux, Chernex, Les Avants, Brent, Chailly, Baugy, Tavel, Vallon de Villard]
+zip: 1820
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/montreux.csv
+
+# Montreux: Guide des déchets auf info-tri.ch, https://info-tri.ch/montreux/index.php
+# Die Termine stammen aus dem Kalender pro Sektor und Monat (calendrier.php?secteur=Est|Ouest&month=M&year=2027),
+# siehe csv/infotri/infotri.py. Feiertagsverschiebungen sind in den Terminen schon eingerechnet
+# (z.B. Ostermontag Mo 29.3. -> Di 30.3., Auffahrt Do 6.5. -> Fr 7.5. (Est) bzw. Sa 8.5. (Ouest), Pfingstmontag -> Di 18.5. (Est)).
+# Sektor Est: Kehricht Mo + Do, Grüngut/Kompost Mo, Papier/Karton Do.
+# Sektor Ouest: Kehricht Di + Fr, Grüngut/Kompost Di, Papier/Karton Fr.
+# Papier und Karton werden gemeinsam gesammelt (paper und cardboard mit denselben Daten).
+# Mehrere PLZ (1815-1833): die Termine tragen die PLZ 1820, die Gebiete sind die Sektoren.
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
