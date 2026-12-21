@@ -371,6 +371,7 @@ docs/**/*.quarto_ipynb
 !csv/villeret/villeret_stationen.csv
 !csv/villorsonnens/villorsonnens_stationen.csv
 !csv/truellikon/truellikon_stationen.csv
+!csv/ellikon-an-der-thur/ellikon-an-der-thur_stationen.csv
 !csv/stammheim/stammheim_stationen.csv
 !csv/monthey/monthey_stationen.csv
 !csv/collombey-muraz/collombey-muraz_stationen.csv
