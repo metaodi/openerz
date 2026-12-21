@@ -67,6 +67,10 @@ municipalities = {
         'slug': 'vevey',
         'zip': '1800',
     },
+    'la-tour-de-peilz': {
+        'slug': 'la-tour-de-peilz',
+        'zip': '1814',
+    },
 }
 
 
