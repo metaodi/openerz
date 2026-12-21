@@ -14,6 +14,7 @@ There are two entities needed for each municipality:
 The calendar must be available as CSV with the following structure to ensure the seamless import in the database:
 
 1. `region`, region/municipality of the waste collection
+    - `aarau`
     - `acquarossa`
     - `adligenswil`
     - `adliswil`
@@ -39,6 +40,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `avers`
     - `baar`
     - `bachs`
+    - `baden`
     - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
@@ -234,6 +236,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `la-ferriere`
     - `la-neuveville`
     - `la-punt-chamues-ch`
+    - `la-tour-de-peilz`
     - `lajoux-ju`
     - `lancy`
     - `landquart`
@@ -261,6 +264,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lungern`
     - `lutzenberg`
     - `luzern`
+    - `lyss`
     - `madulain`
     - `maennedorf`
     - `maerstetten`
@@ -306,6 +310,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `niederweningen`
     - `novazzano`
     - `nuerensdorf`
+    - `nyon`
     - `oberaegeri`
     - `oberdorf-nw`
     - `oberembrach`
@@ -315,6 +320,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberwil-bl`
     - `oetwil-an-der-limmat`
     - `olten`
+    - `onex`
     - `opfikon`
     - `ossingen`
     - `ostermundigen`
@@ -427,6 +433,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `stansstad`
     - `starrkirch-wil`
     - `steckborn`
+    - `steffisburg`
     - `stein-am-rhein`
     - `stein-ar`
     - `steinen`
@@ -510,11 +517,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wetzikon`
     - `wiesendangen`
     - `wigoltingen`
+    - `wil-sg`
     - `wil-zh`
     - `wilen-tg`
     - `winkel`
     - `winterthur`
     - `wittenbach`
+    - `wohlen-ag`
     - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
@@ -556,6 +565,7 @@ The calendar must be available as CSV with the following structure to ensure the
 The collection stations must be available as CSV with the following structure:
 
 1. `region`
+    - `aarau`
     - `adligenswil`
     - `adliswil`
     - `aesch-bl`
@@ -570,6 +580,7 @@ The collection stations must be available as CSV with the following structure:
     - `avenches`
     - `baar`
     - `bachs`
+    - `baden`
     - `basel`
     - `bassersdorf`
     - `beckenried`
@@ -708,6 +719,7 @@ The collection stations must be available as CSV with the following structure:
     - `la-ferriere`
     - `la-neuveville`
     - `la-punt-chamues-ch`
+    - `la-tour-de-peilz`
     - `lajoux-ju`
     - `lancy`
     - `landquart`
@@ -729,6 +741,7 @@ The collection stations must be available as CSV with the following structure:
     - `lungern`
     - `lutzenberg`
     - `luzern`
+    - `lyss`
     - `maennedorf`
     - `maienfeld`
     - `malters`
@@ -764,6 +777,7 @@ The collection stations must be available as CSV with the following structure:
     - `niederweningen`
     - `novazzano`
     - `nuerensdorf`
+    - `nyon`
     - `oberaegeri`
     - `oberdorf-nw`
     - `oberembrach`
@@ -773,6 +787,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberwil-bl`
     - `oetwil-an-der-limmat`
     - `olten`
+    - `onex`
     - `opfikon`
     - `ossingen`
     - `ostermundigen`
@@ -858,6 +873,7 @@ The collection stations must be available as CSV with the following structure:
     - `stans`
     - `stansstad`
     - `starrkirch-wil`
+    - `steffisburg`
     - `stein-ar`
     - `steinhausen`
     - `stgallen`
@@ -917,11 +933,13 @@ The collection stations must be available as CSV with the following structure:
     - `wettswil`
     - `wetzikon`
     - `wiesendangen`
+    - `wil-sg`
     - `wil-zh`
     - `wilen-tg`
     - `winkel`
     - `winterthur`
     - `wittenbach`
+    - `wohlen-ag`
     - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
@@ -1430,9 +1448,9 @@ Rules from the [page «Moyens de collecte»](https://www.martigny.ch/fr/votre-qu
 
 `gossau-sg.py` reads one ICS per waste type and area from the waste app of ZAB Bazenheid (anthrazit, [apid 3414158](https://zab.citymobile.ch/index.php?apid=3414158), only dates from today on, the server answers with 429 when queried too fast): areas Gossau, Degenau, Arnegg and Weiler und Höfe. Household waste goes into underground containers; the collection on Tuesday (Degenau Monday) is for business containers and bulky goods. The collection stations come from the i-web list `/abfallorte`.
 
-### info-tri.ch (Montreux, Vevey)
+### info-tri.ch (Montreux, Vevey, La Tour-de-Peilz)
 
-[info-tri.ch](https://info-tri.ch) is the waste guide of the Riviera vaudoise. `csv/infotri/infotri.py` reads the calendar per month (and sector) from `/<municipality>/calendrier.php` (Montreux: sectors `Est` and `Ouest`, the sector of an address is only on the map of cartoriviera.ch; Vevey: one area). The year shown on the page is unreliable, so the date is taken from the request parameters. Paper and cardboard are collected together. The collection stations are written by `csv/infotri/infotri_stationen.py` (Montreux from the map of info-tri.ch, Vevey from the table in the Guide des déchets). La Tour-de-Peilz is also on info-tri.ch and only needs an entry in `municipalities` and a config.
+[info-tri.ch](https://info-tri.ch) is the waste guide of the Riviera vaudoise. `csv/infotri/infotri.py` reads the calendar per month (and sector) from `/<municipality>/calendrier.php` (Montreux: sectors `Est` and `Ouest`, the sector of an address is only on the map of cartoriviera.ch; Vevey: one area). The year shown on the page is unreliable, so the date is taken from the request parameters. Paper and cardboard are collected together. The collection stations are written by `csv/infotri/infotri_stationen.py` (Montreux from the map of info-tri.ch, Vevey from the table in the Guide des déchets). La Tour-de-Peilz (one area) is also included; its collection stations come from the table «Localisation des écopoints» in the PDF of info-tri.ch (2026) plus the Déchèterie de La Faraz.
 
 ### Ostermundigen
 
@@ -1441,6 +1459,38 @@ Rules from the [Abfuhrplan 2027](https://www.ostermundigen.ch/wAssets/docs/leben
 ### ZKRI (Innerschwyz)
 
 The [Sammelkalender](https://daten.zkri.ch/web/Sammelkalender/sammelkalender.html) of ZKRI (Zweckverband Kehrichtentsorgung Region Innerschwyz) has a JSON API without login. `csv/zkri/zkri.py` reads the collection areas, the streets and the dates per area and waste type (`kunden_WANN_auswahl_form.php`, `kunden_sammlung_ausw_cont.php`) for `arth`, `gersau`, `ingenbohl`, `kuessnacht`, `lauerz`, `morschach`, `muotathal`, `rothenthurm`, `sattel`, `schwyz`, `steinen`, `steinerberg`. Holiday replacements come from the API. Schwyz, Ingenbohl and Küssnacht have `area_type: street` with the mapping street -> collection area in `cache/<region>_areas.csv` (dates per area in `cache/<region>.csv`), Arth has the areas Arth and Goldau. A download needs about 140 requests, so `.github/refresh_intervals.yml` limits it to once a week. The collection stations of Schwyz come from the i-web list `/abfallorte` of the municipality.
+
+### Aarau
+
+Rules from the [Entsorgungskalender 2027](https://www.aarau.ch/_docn/7433032/WEB_WerkhofAarau_Entsorgungskalender27_A4_8S_DE.pdf) of the Werkhof Aarau (PDF with a monthly grid, read cell by cell): areas Nord, Süd and Rohr (Süd and Rohr share the dates). The collection stations come from the [list of the city](https://www.aarau.ch/_rte/thema2/98257).
+
+### Baden
+
+Rules from the [Entsorgungskalender 2027](https://www.baden.ch/_doc/7389700) (PDF): areas Ost, West and Turgi, household waste, bulky goods and garden waste by weekday, paper and cardboard on dates, with the table of postponements. The collection stations (glass, cans, textiles per quarter) come from the PDF.
+
+### Lyss
+
+Rules from the [Entsorgungs-Kalender 2027](https://www.lyss.ch/wAssets/docs/B-P/Entsorgungs-Kalender-2027.pdf) (PDF): areas Zone 1 to 4 and Busswil (the street list is only in the PDF), paper and cardboard on dates per area. The collection stations come from the PDF.
+
+### Nyon
+
+Rules from the [calendrier des déchets 2026-2027](https://www.nyon.ch/media/document/2/calendrierdechet-2026-27-print.pdf) (PDF): sectors Nord and Sud, cardboard on dates per sector. The collection stations (Déchèterie and 10 of the 22 écopoints) come from recycling-map.ch and are incomplete.
+
+### Onex
+
+Rules from the [levée des déchets 2027](https://www.onex.ch/media/document/0/levee-des-dechets-2027-3-volets-v3-web.pdf) (PDF with tables of exceptions): zones Nord, Centre and Sud, plus the dates of the déchetterie mobile (`mobile`). The écopoints come from the SITG layer `GOL_DECHETTERIE` (`csv/onex/onex_stationen.py`, run manually, not part of `generate_csvs.sh`).
+
+### Steffisburg
+
+Rules from the [Abfallkalender 2027](https://www.steffisburg.ch/de/verwaltung/dokumente/dokumente/tiefbau_umwelt/3_11_Abfallkalender_2027_8_Seiten_592x210mm-1.pdf) (PDF): areas Kreis 1 (with Schwendibach), Kreis 2 and Kreis 3 (the street lists are only in the PDF), paper, cardboard and metal on dates. The collection stations come from the PDF.
+
+### Wil SG
+
+Rules and dates from the three PDFs of the [Abfall-Agenda 2027](https://www.stadtwil.ch/topics/abfall/abfall-agenda) (Wil Nord, Wil Süd, Bronschhofen/Rossrüti): areas NO, NW, SO, SW, Bronschhofen and Rossrüti according to the street directory (PDF). The collection stations come from the [directory of the city](https://www.stadtwil.ch/directories/sammelstellen).
+
+### Wohlen AG
+
+Rules from the [Entsorgungsplan 2027](https://www.wohlen.ch/_doc/7395175) (PDF): household waste and bulky goods in Zone 1 (Tuesday) and Zone 2 (Friday), garden waste, paper and cardboard. The chipping service is on request only and not included. The collection stations come from the i-web list `/abfallorte`.
 
 ### Municipalities of the district of Dielsdorf
 

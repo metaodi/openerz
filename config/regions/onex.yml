@@ -1,0 +1,144 @@
+region: onex
+name: Onex
+canton: GE
+bfs: 6631
+area_label: Zone Nord, Centre oder Sud (Karte im Kalender der Gemeinde)
+places: [Onex, Les Tattes, Cité-Parc, Onex-Parc, Le Marais, Gros-Chêne]
+zip: 1213
+# Feiertage laut Kalender: Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Genfer Bettag,
+# Wiederherstellung der Republik (31.12.). Die Verschiebungen stehen im Kalender pro Zone und Abfallart
+# und sind unten als feste Ausnahmen (exclude) und Ersatzdaten (schedule) eingetragen.
+holidays: [Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Genfer Bettag, Weihnachten, Wiederherstellung der Republik]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Levée des déchets 2027, Collecte des encombrants» (PDF, Service de la voirie, 2 Seiten)
+# https://www.onex.ch/media/document/0/levee-des-dechets-2027-3-volets-v3-web.pdf
+# Gesammelt wird vor der Haustür (Container, bereitstellen ab 17 Uhr am Vortag bis 7 Uhr am Abfuhrtag).
+# Die Zonenkarte steht auf Seite 1 des PDFs (Strassen als Grenzen). Die Zone Sud sind die Strassen
+# Chemin des Verjus, de la Planche-d'Aire, Longe-l'Aire, du Champ-des-Noyers, de l'Aulne und Pont du Centenaire.
+#   Zone Nord:   Ordures ménagères Mo+Do, Papier-Carton Do, Déchets organiques Mi
+#   Zone Centre: Ordures ménagères Di+Fr, Papier-Carton Do, Déchets organiques Mi
+#   Zone Sud:    Ordures ménagères Mi, Papier-Carton Mi, Déchets organiques Mo+Fr
+# Papier und Karton werden gemeinsam gesammelt (paper und cardboard haben dieselben Termine).
+# Die Tabellen «Pas de levée le > Déplacée au» sind als exclude (Ausfall) plus Ersatzdatum im schedule übernommen.
+# Zu prüfen: Ordures Zone Centre Fr 1.1.2027 -> Mi 30.12.2026 liegt vor dem Zeitraum und fehlt deshalb.
+# Nicht übernommen: Glas/PET und Altöl (Écopoints, siehe Stationen), Encombrants (Mittwoch auf Termin,
+# www.onex.ch/encombrants, keine festen Termine).
+collections:
+  waste:
+    - area: Zone Nord
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+        - 2027-03-30
+        - 2027-05-07
+        - 2027-05-18
+        - 2027-08-03
+        - 2027-09-10
+      exclude: [2027-03-29, 2027-05-06, 2027-05-17, 2027-08-02, 2027-09-09]
+    - area: Zone Centre
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+        - 2027-03-25
+        - 2027-12-30
+      exclude: [2027-01-01, 2027-03-26, 2027-12-31]
+    - area: Zone Sud
+      schedule:
+        - weekly every Wednesday
+  organic:
+    - area: Zone Nord
+      schedule:
+        - weekly every Wednesday
+    - area: Zone Centre
+      schedule:
+        - weekly every Wednesday
+    - area: Zone Sud
+      schedule:
+        - weekly every Monday
+        - weekly every Friday
+        - 2027-03-25
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-12-30
+      exclude: [2027-03-26, 2027-03-29, 2027-05-17, 2027-12-31]
+  # Papier und Karton werden gemeinsam gesammelt
+  paper: &papier
+    - area: Zone Nord
+      schedule:
+        - weekly every Thursday
+        - 2027-03-24
+        - 2027-05-05
+        - 2027-09-08
+        - 2027-12-29
+      exclude: [2027-03-25, 2027-05-06, 2027-09-09, 2027-12-30]
+    - area: Zone Centre
+      schedule:
+        - weekly every Thursday
+        - 2027-03-24
+        - 2027-05-05
+        - 2027-09-08
+        - 2027-12-29
+      exclude: [2027-03-25, 2027-05-06, 2027-09-09, 2027-12-30]
+    - area: Zone Sud
+      schedule:
+        - weekly every Wednesday
+  cardboard: *papier
+  # Déchetterie mobile, jeweils samstags 9-14 Uhr (Sperrgut und Wertstoffe)
+  mobile:
+    - schedule:
+        - 2027-01-02
+        - 2027-02-06
+        - 2027-03-06
+        - 2027-04-03
+        - 2027-06-05
+        - 2027-07-03
+        - 2027-08-07
+        - 2027-09-04
+        - 2027-10-02
+        - 2027-11-06
+        - 2027-12-04
+      station: "Mobile Déchetterie, École Onex-Parc"
+    - schedule:
+        - 2027-01-09
+        - 2027-02-13
+        - 2027-03-13
+        - 2027-04-10
+        - 2027-05-08
+        - 2027-06-12
+        - 2027-07-10
+        - 2027-08-14
+        - 2027-09-11
+        - 2027-10-09
+        - 2027-11-13
+        - 2027-12-11
+      station: "Mobile Déchetterie, Mairie"
+    - schedule:
+        - 2027-01-16
+        - 2027-02-20
+        - 2027-03-20
+        - 2027-04-17
+        - 2027-05-15
+        - 2027-06-19
+        - 2027-07-17
+        - 2027-08-21
+        - 2027-09-18
+        - 2027-10-16
+        - 2027-11-20
+        - 2027-12-18
+      station: "Mobile Déchetterie, École des Tattes"
+    - schedule:
+        - 2027-01-23
+        - 2027-02-27
+        - 2027-03-27
+        - 2027-04-24
+        - 2027-05-22
+        - 2027-06-26
+        - 2027-07-24
+        - 2027-08-28
+        - 2027-09-25
+        - 2027-10-23
+        - 2027-11-27
+      station: "Mobile Déchetterie, Cycle du Marais"

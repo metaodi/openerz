@@ -1,0 +1,207 @@
+region: aarau
+name: Aarau
+canton: AG
+bfs: 4001
+area_label: Nord, Süd oder Rohr (Entsorgungsgebiete gemäss Karte im Entsorgungskalender)
+zip: 5000
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Stadt Aarau (Werkhof, Text-PDF als Monatsraster),
+# https://www.aarau.ch/_docn/7433032/WEB_WerkhofAarau_Entsorgungskalender27_A4_8S_DE.pdf
+# (Übersicht: https://www.aarau.ch/entsorgungskalender). Die Mendix-App https://aarau.apps.eu-1c.mendixcloud.com/p/calendar/Aarau
+# wurde nicht verwendet. Jede Zelle des Rasters (Abfallart und Gebiet) wurde per pdfplumber aus dem PDF gelesen.
+# Gebiete laut Karte (nur Grafik): Nord, Süd, Rohr. Das PDF nennt «Süd | Rohr» gemeinsam, deshalb gelten diese Termine für
+# beide Gebiete. «Ganze Stadt» steht ohne Gebiet.
+# - Kehricht und Sperrgut (gebührenpflichtig): Nord jeden Freitag, Süd | Rohr jeden Donnerstag. Ausfälle und Ersatztermine
+#   laut Kalender: Neujahr (Fr 1.1.) ohne Ersatz; Karfreitag (Fr 26.3.) -> Mi 24.3.; Auffahrt (Do 6.5., Süd | Rohr) -> Mi 5.5.;
+#   Maienzug (Fr 2.7.) -> Mi 30.6.; Fr 24.12. -> Mi 22.12.; Fr 31.12. (Silvester) -> Mi 29.12.
+# - Grüngut: Jan., Feb. und Dez. ganze Stadt alle 2 Wochen am Montag (Daten laut Kalender; 22.2. und 6.12.-27.12. wöchentlich),
+#   März bis November Süd jeden Montag (Ostermontag 29.3. -> Mi 31.3., Pfingstmontag 17.5. -> Mi 19.5.), Nord | Rohr jeden
+#   Dienstag. Gratismitnahme Herbstlaub (Markierung im Kalender) nicht gesondert erfasst.
+# - Karton und Papier: Mittwoch, Nord und Süd | Rohr im Wechsel (Daten laut Kalender).
+# - Metall: Mi 17.2. Nord, Mi 24.2. Süd | Rohr, Mi 15.9. Nord, Mi 22.9. Süd | Rohr.
+# - Häckseldienst: 17.2., 17.3., 20.10., 17.11. (ganze Stadt, Anmeldung bis 24 Stunden vor dem Häckseltag).
+# - Sonderabfall: Sonderabfallsammlung Do 18.3.2027, 16.00-19.00 Uhr im Werkhof (Haushalte).
+# Nicht übernommen: Hol- und Bringtag mit Repair-Café (Sa 4.9., Repair-Café 20.2./26.6./23.10.), Flohmarkt, Warenmarkt,
+# Bachfischet (Fr 24.9.), Elektroschrott und Kleidersammlung (keine Daten).
+collections:
+  waste:
+    - area: Nord
+      schedule:
+        - weekly every Friday
+        - 2027-03-24
+        - 2027-06-30
+        - 2027-12-22
+        - 2027-12-29
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+        - 2027-07-02
+        - 2027-12-24
+        - 2027-12-31
+    - area: Süd
+      schedule:
+        - weekly every Thursday
+        - 2027-05-05
+      exclude:
+        - 2027-05-06
+    - area: Rohr
+      schedule:
+        - weekly every Thursday
+        - 2027-05-05
+      exclude:
+        - 2027-05-06
+
+  bulky_goods:
+    - area: Nord
+      schedule:
+        - weekly every Friday
+        - 2027-03-24
+        - 2027-06-30
+        - 2027-12-22
+        - 2027-12-29
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+        - 2027-07-02
+        - 2027-12-24
+        - 2027-12-31
+    - area: Süd
+      schedule:
+        - weekly every Thursday
+        - 2027-05-05
+      exclude:
+        - 2027-05-06
+    - area: Rohr
+      schedule:
+        - weekly every Thursday
+        - 2027-05-05
+      exclude:
+        - 2027-05-06
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-02-22
+        - 2027-12-06
+        - 2027-12-13
+        - 2027-12-20
+        - 2027-12-27
+    - area: Süd
+      schedule:
+        - weekly every Monday from 2027-03-01 until 2027-11-30
+        - 2027-03-31
+        - 2027-05-19
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+    - area: Nord
+      schedule:
+        - weekly every Tuesday from 2027-03-01 until 2027-11-30
+    - area: Rohr
+      schedule:
+        - weekly every Tuesday from 2027-03-01 until 2027-11-30
+
+  paper:
+    - area: Nord
+      schedule:
+        - 2027-01-20
+        - 2027-04-07
+        - 2027-06-16
+        - 2027-08-18
+        - 2027-10-20
+        - 2027-11-24
+    - area: Süd
+      schedule:
+        - 2027-01-27
+        - 2027-04-14
+        - 2027-06-23
+        - 2027-08-25
+        - 2027-10-27
+        - 2027-12-01
+    - area: Rohr
+      schedule:
+        - 2027-01-27
+        - 2027-04-14
+        - 2027-06-23
+        - 2027-08-25
+        - 2027-10-27
+        - 2027-12-01
+
+  cardboard:
+    - area: Nord
+      schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-04-21
+        - 2027-05-12
+        - 2027-06-02
+        - 2027-07-07
+        - 2027-08-04
+        - 2027-09-01
+        - 2027-10-06
+        - 2027-11-10
+        - 2027-12-08
+    - area: Süd
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-13
+        - 2027-11-17
+        - 2027-12-15
+    - area: Rohr
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-13
+        - 2027-11-17
+        - 2027-12-15
+
+  metal:
+    - area: Nord
+      schedule:
+        - 2027-02-17
+        - 2027-09-15
+    - area: Süd
+      schedule:
+        - 2027-02-24
+        - 2027-09-22
+    - area: Rohr
+      schedule:
+        - 2027-02-24
+        - 2027-09-22
+
+  chipping_service:
+    - schedule:
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-10-20
+        - 2027-11-17
+      description: Anmeldung bis 24 Stunden vor dem Häckseltag (werkhof@aarau.ch, Onlineschalter oder 062 843 45 44)
+
+  special:
+    - schedule:
+        - 2027-03-18
+      description: Sonderabfallsammlung für Haushalte im Werkhof (Neumattstrasse Nord 45), 16.00 bis 19.00 Uhr
