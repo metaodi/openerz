@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of the 12 municipalities of ZKRI (Innerschwyz) for 2027 with the new script `csv/zkri/zkri.py` (JSON API of the Sammelkalender): `arth`, `gersau`, `ingenbohl`, `kuessnacht`, `lauerz`, `morschach`, `muotathal`, `rothenthurm`, `sattel`, `schwyz`, `steinen`, `steinerberg`; `schwyz`, `ingenbohl` and `kuessnacht` with selection by street, with 8 collection stations in Schwyz; the script is downloaded at most once a week (`.github/refresh_intervals.yml`)
+- New regions `montreux` (sectors `Est` and `Ouest`) and `vevey` (VD) for 2027 from info-tri.ch with the new script `csv/infotri/infotri.py`, with 21 and 28 collection stations (`csv/infotri/infotri_stationen.py`)
+- New region `gossau-sg` (Gossau SG) for 2027 from the ICS files of the ZAB app (anthrazit, script `gossau-sg.py`): areas Gossau, Degenau, Arnegg and Weiler und Höfe, with 8 collection stations
+- New region `burgdorf` (Burgdorf BE) for 2027 from the HTML list of the Abfallkalender (script `burgdorf.py`): areas `Kreis A` and `Kreis B`, with 7 collection stations
+- New region `ostermundigen` (Ostermundigen BE) for 2027 based on rules from the Abfuhrplan 2027 (PDF), with 19 collection stations
 - New region `illnau-effretikon` (Illnau-Effretikon ZH) for 2027: cardboard, paper and special waste from the i-web table (script `illnau-effretikon.py`), household waste, bulky goods and garden waste as rules per collection district `1`–`4` from the Abfallkalender 2027, with 7 collection stations
 - New region `liestal` (Liestal BL) for 2027 based on rules from the Entsorgungskalender 2027 (PDF): areas `kreis 1` and `kreis 2` for household waste and bulky goods, garden waste, paper, cardboard, chipping service and special waste, with 9 collection stations
 - New region `martigny` (Martigny VS) for 2027 based on rules from the website of the city: areas `Zone bleue` and `Zone rose` for household waste, paper and cardboard, holiday replacements from the table on the page, with 7 collection stations
