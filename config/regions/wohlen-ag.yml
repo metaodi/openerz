@@ -1,0 +1,81 @@
+region: wohlen-ag
+name: Wohlen AG
+canton: AG
+bfs: 4082
+area_label: "Kehricht und Sperrgut: Zone 1 (Dienstag, rechts der Bünz ohne Anglikon) oder Zone 2 (Freitag, links der Bünz und Anglikon) gemäss Plan im Entsorgungsplan"
+zip: 5610
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Wohlen (Bezirk Bremgarten), i-web.
+# Quelle: Entsorgungsplan 2027 (PDF, https://www.wohlen.ch/_doc/7395175), Seite https://www.wohlen.ch/abfall
+# Nur Dienstag (Zone 1), Freitag (Zone 2) und Mittwoch (Grüngut) kommen vor; der Entsorgungsplan nennt als
+# Ausnahmen nur die Verschiebungen der Zone 2 (Neujahr, Karfreitag). Weitere Feiertage fallen 2027 auf keinen
+# Sammeltag (Mariä Empfängnis, Mi 8.12., gilt im Kanton Aargau nicht, Grüngut wird gemäss Plan abgeholt).
+# Der Plan ist ein Text-PDF; die Daten stammen direkt aus der Tabelle «Spezielle Daten».
+# Nicht übernommen: Sammelstellen-Öffnungszeiten, Tierkadaver, brings!-Details.
+collections:
+  # Kehricht und Sperrgut (brennbare Abfälle)
+  waste:
+    - area: Zone 1
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+    - area: Zone 2
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31  # Ersatzdatum für Neujahr (Fr 1.1.2027)
+        - 2027-03-25  # Ersatzdatum für Karfreitag (Fr 26.3.2027)
+      exclude:
+        - 2027-01-01  # Neujahr
+        - 2027-03-26  # Karfreitag
+
+  bulky_goods:
+    - area: Zone 1
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+    - area: Zone 2
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31  # Ersatzdatum für Neujahr
+        - 2027-03-25  # Ersatzdatum für Karfreitag
+      exclude:
+        - 2027-01-01  # Neujahr
+        - 2027-03-26  # Karfreitag
+
+  # Grüngut am Mittwoch: Dezember bis Februar alle zwei Wochen (spezielle Daten), März bis November wöchentlich
+  organic:
+    - schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - every Wednesday from 2027-03-03 until 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+
+  # Papier und Karton getrennt und gebündelt an die Strasse stellen (Samstage)
+  paper:
+    - schedule: &papier_karton
+        - 2027-01-09
+        - 2027-01-30
+        - 2027-02-20
+        - 2027-03-13
+        - 2027-04-03
+        - 2027-05-01
+        - 2027-05-22
+        - 2027-06-12
+        - 2027-07-03
+        - 2027-07-31
+        - 2027-08-21
+        - 2027-09-18
+        - 2027-10-09
+        - 2027-10-30
+        - 2027-11-20
+        - 2027-12-18
+
+  cardboard:
+    - schedule: *papier_karton
+
+  # Häckseldienst (Häckselgut bis 10 cm Durchmesser) nicht erfasst: nur auf Anmeldung (079 677 27 34),
+  # Termine Mo-Fr im Zeitraum 22.-26.3. und 25.-29.10.2027.
