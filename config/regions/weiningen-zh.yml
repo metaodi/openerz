@@ -1,0 +1,92 @@
+region: weiningen-zh
+name: Weiningen (ZH)
+canton: ZH
+bfs: 251
+area_label: "Papier und Karton: Dorf oder Fahrweid"
+places: [Fahrweid]
+zip: 8104
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 Weiningen Dorf und Fahrweid (PDF), https://www.weiningen.ch/_doc/7435792
+# (Publikation vom 18.12.2026, https://www.weiningen.ch/publikationen/91992). Regeltexte: https://www.weiningen.ch/abfalldaten
+# - Kehricht und Sperrgut: wöchentlich Montag (Bereitstellung bis 7 Uhr), Ausweichdaten laut Kalender: Ostermontag 29.3. -> Mi 31.3.,
+#   Pfingstmontag 17.5. -> Mi 19.5. Sechseläuten (19.4.) und Knabenschiessen (13.9.) sind Abfuhrtage.
+#   Der Kalender zeigt am Mo 30.8. keine Abfuhr (vermutlich Druckfehler); die Abfuhr ist hier angenommen.
+# - Bioabfall: Mittwoch, März bis November wöchentlich, Dezember bis Februar alle zwei Wochen (1. und 3. Mittwoch).
+#   Letzte Sammlung 2027: Mi 15.12., nächste 5.1.2028. Pfingstmontag-Woche: Do 20.5. statt Mi 19.5.
+# - Papier/Karton: Samstag; 6.3. und 3.7. nur Weiningen (Dorf), 5.6. nur Fahrweid, sonst beide Gebiete.
+# - Christbaumsammlung 12.1., Sonderabfallmobil 7.1., Häckselservice (Dienstag).
+# Nicht übernommen: Bring- und Nimmtag (20.3.), Kompostabgabe, Sammelstellen-Hinweise (stehen in den Stationen).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+      holiday_replacement: next wednesday # Ostermontag 29.3. -> 31.3., Pfingstmontag 17.5. -> 19.5.
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+      holiday_replacement: next wednesday
+
+  organic:
+    - schedule:
+        - every 1st and 3rd Wednesday in Jan
+        - every 1st and 3rd Wednesday in Feb
+        - weekly every Wednesday from March until December
+        - every 1st and 3rd Wednesday in Dec
+        - 2027-05-20 # Pfingstmontag-Woche: Donnerstag statt Mittwoch 19.5.
+      exclude:
+        - 2027-05-19
+
+  paper:
+    - area: Dorf
+      schedule: &paper_dorf
+        - 2027-01-09
+        - 2027-02-13
+        - 2027-03-06
+        - 2027-04-10
+        - 2027-05-22
+        - 2027-07-03
+        - 2027-08-21
+        - 2027-10-23
+        - 2027-11-27
+    - area: Fahrweid
+      schedule: &paper_fahrweid
+        - 2027-01-09
+        - 2027-02-13
+        - 2027-04-10
+        - 2027-05-22
+        - 2027-06-05
+        - 2027-08-21
+        - 2027-10-23
+        - 2027-11-27
+
+  cardboard:
+    - area: Dorf
+      schedule: *paper_dorf
+    - area: Fahrweid
+      schedule: *paper_fahrweid
+
+  special:
+    - schedule:
+        - 2027-01-07
+      description: Sonderabfallmobil
+    - schedule:
+        - 2027-01-12
+      description: Christbaumsammlung, ohne Baumschmuck, bis 7 Uhr bereitstellen
+
+  chipping_service:
+    - schedule:
+        - 2027-03-16
+        - 2027-04-13
+        - 2027-06-15
+        - 2027-08-24
+        - 2027-10-19
+        - 2027-11-16
+      description: Häckselgut wird mitgenommen, wenn ein Zettel angebracht ist

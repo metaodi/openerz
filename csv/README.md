@@ -18,6 +18,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `adligenswil`
     - `adliswil`
     - `aesch-bl`
+    - `aesch-zh`
     - `affeltrangen`
     - `airolo`
     - `albula-alvra`
@@ -160,6 +161,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `galgenen`
     - `geneve`
     - `gerlafingen`
+    - `geroldswil`
     - `gersau`
     - `giornico`
     - `gisikon`
@@ -311,6 +313,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberkirch`
     - `oberrieden`
     - `oberwil-bl`
+    - `oetwil-an-der-limmat`
     - `olten`
     - `opfikon`
     - `ossingen`
@@ -501,6 +504,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `weggis`
     - `weiach`
     - `weinfelden`
+    - `weiningen-zh`
     - `wettingen`
     - `wettswil`
     - `wetzikon`
@@ -555,6 +559,7 @@ The collection stations must be available as CSV with the following structure:
     - `adligenswil`
     - `adliswil`
     - `aesch-bl`
+    - `aesch-zh`
     - `alpnach`
     - `altdorf-ur`
     - `andeer`
@@ -650,6 +655,7 @@ The collection stations must be available as CSV with the following structure:
     - `galgenen`
     - `geneve`
     - `gerlafingen`
+    - `geroldswil`
     - `gisikon`
     - `giswil`
     - `givisiez`
@@ -765,6 +771,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberkirch`
     - `oberrieden`
     - `oberwil-bl`
+    - `oetwil-an-der-limmat`
     - `olten`
     - `opfikon`
     - `ossingen`
@@ -905,6 +912,7 @@ The collection stations must be available as CSV with the following structure:
     - `wassen`
     - `weggis`
     - `weiach`
+    - `weiningen-zh`
     - `wettingen`
     - `wettswil`
     - `wetzikon`
@@ -1114,6 +1122,14 @@ The stations are taken from the calendars.
 These municipalities of the district of Pfäffikon are maintained as rules (or fixed dates) in the config file, based on the waste calendar 2027 of the municipality (graphical PDFs, transferred manually):
 Fehraltorf ([Entsorgungsplan 2027](https://www.fehraltorf.ch/_doc/7393015), the `_doc` id changes every year; waste and bulky goods on Tuesday, organic waste on Wednesday, paper and cardboard collected by local clubs; stations Werkhof and Sennhüttenweg from the PDF) and
 Lindau ([Abfallkalender 2027](https://www.lindau.ch/_doc/7432990), dates only as coloured days in the calendar; metal and the chipping service per village as areas `Grafstal`, `Kemptthal`, `Lindau`, `Tagelswangen` and `Winterberg`; stations from [/abfallorte](https://www.lindau.ch/abfallorte) and the main collection point Lindau Recycling).
+
+### District of Dietikon: Aesch, Geroldswil, Oetwil an der Limmat and Weiningen
+
+These municipalities of the district of Dietikon are maintained as rules (or fixed dates) in the config file, based on the waste calendar 2027 of the municipality (PDFs, transferred manually):
+Aesch ZH ([Abfallkalender 2027](https://www.aesch-zh.ch/_doc/7396285), graphical PDF, the `_doc` id changes every year; waste and bulky goods on Thursday, garden waste on Monday; station Separatsammelstelle Werkgebäude from the PDF),
+Geroldswil ([Entsorgungskalender 2027](https://www.geroldswil.ch/public/upload/assets/4114/Entsorgungskalender_2027.pdf?fp=1), the website blocks automated requests with 403, only the PDF file can be downloaded; additional paper and cardboard collections for the Geroldswil part of Fahrweid as area `Fahrweid`; station Wertstoffsammelstelle Giessacker),
+Oetwil an der Limmat ([Entsorgungskalender 2027](https://www.oetwiladl.ch/public/upload/assets/11344/LOW_177258_Oetwil_Entsorgungskalender_2027_297x420_COv3.pdf), graphical PDF, new domain oetwiladl.ch; waste and bulky goods on Monday, organic waste on Friday; stations from the PDF) and
+Weiningen ZH ([Entsorgungskalender 2027 Dorf und Fahrweid](https://www.weiningen.ch/_doc/7435792); paper and cardboard per area `Dorf` and `Fahrweid`; stations from [/abfallorte](https://www.weiningen.ch/abfallorte)).
 
 ### Bassersdorf
 
