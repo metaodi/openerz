@@ -1,0 +1,19 @@
+region: dalpe
+name: "Dalpe"
+canton: TI
+bfs: 5071
+zip: 6774
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan): Winter Mi, Sommer Mo+Do.
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertagsregel der CNU unbekannt: Termine auf Feiertagen unverändert gelassen.
+collections:
+  waste:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-06-06
+        - every Wednesday from 2027-08-30 until 2027-12-31
+        - every Monday from 2027-06-07 until 2027-08-27
+        - every Thursday from 2027-06-07 until 2027-08-27

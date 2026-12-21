@@ -1,0 +1,27 @@
+region: airolo
+name: "Airolo"
+canton: TI
+bfs: 5061
+area_label: Fraktionen
+places: [Nante, Madrano, Brugnasco, Fontana, Motto Bartola, Passo del San Gottardo]
+zip: 6780
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan)
+# Winter Mo+Fr, Sommer Mo/Mi/Fr. Nicht in allen Fraktionen an jedem Tag:
+# Mo alle Fraktionen, Mi nur Airolo/Madrano (Sommer), Fr Airolo/Nante/Madrano (Sommer auch Brugnasco).
+# Papier (CNU-/Gemeindeplan nur 2026) ist nicht enthalten.
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertagsregel der CNU unbekannt: Termine auf Feiertagen unverändert gelassen.
+collections:
+  waste:
+    - schedule:
+        - every Monday from 2027-01-01 until 2027-06-06
+        - every Monday from 2027-08-30 until 2027-12-31
+        - every Friday from 2027-01-01 until 2027-06-06
+        - every Friday from 2027-08-30 until 2027-12-31
+        - every Monday from 2027-06-07 until 2027-08-27
+        - every Wednesday from 2027-06-07 until 2027-08-27
+        - every Friday from 2027-06-07 until 2027-08-27

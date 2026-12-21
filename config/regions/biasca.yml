@@ -1,0 +1,26 @@
+region: biasca
+name: "Biasca"
+canton: TI
+bfs: 5281
+area_label: Biasca und Loderio
+places: [Loderio]
+zip: 6710
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan)
+# Giro completo Biasca Mo+Fr, Loderio Di+Fr. Mi nur Via stazione, Sammelplätze, Altersheim (Gewerbe/Zentren): nicht aufgenommen.
+# Papier und Grüngut (Giro verde) nicht enthalten.
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertagsregel der CNU unbekannt: Termine auf Feiertagen unverändert gelassen.
+collections:
+  waste:
+    - area: Biasca
+      schedule:
+        - weekly every Monday
+        - weekly every Friday
+    - area: Loderio
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday

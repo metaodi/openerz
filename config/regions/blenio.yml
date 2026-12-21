@@ -1,0 +1,20 @@
+region: blenio
+name: "Blenio"
+canton: TI
+bfs: 5049
+area_label: Fraktionen
+places: [Torre, Aquila, Olivone, Campo Blenio, Ghirone, Lucomagno, Grumo]
+zip: 6718
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan)
+# Di+Fr; Fr im Winter ohne Lucomagno, Campra, Camperio, Ghirone; Fr Sommer ohne Lucomagno, Campra, Camperio.
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertagsregel der CNU unbekannt: Termine auf Feiertagen unverändert gelassen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
