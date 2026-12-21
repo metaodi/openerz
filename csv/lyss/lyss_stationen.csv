@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"lyss",3250,"Bringsammlung Lyss (Alter Viehmarkt)",False,True,True,True,"Sammelstelle «Alter Viehmarkt», Aarbergstrasse, 3250 Lyss. Täglich 08.00-20.00 Uhr (ausser Sonn- und Feiertage)"
+"lyss",3292,"Bringsammlung Busswil (Chasseralweg)",False,True,True,True,"Sammelstelle «Chasseralweg», Chasseralweg, 3292 Busswil. Täglich 08.00-20.00 Uhr (ausser Sonn- und Feiertage)"
+"lyss",3250,"Bringsammlung Hardern (Glasmulde)",False,True,False,False,"Glasmulde Hardern, 3250 Lyss. Täglich 08.00-20.00 Uhr (ausser Sonn- und Feiertage)"
+"lyss",3250,"Bringsammlung edi AG",False,True,True,True,"edi Entsorgungsdienste AG, Industriering 6, 3250 Lyss. Sämtliche Materialien. Mo-Fr 07.00-12.00 und 13.00-17.00 Uhr, Sa 08.00-11.45 Uhr"
