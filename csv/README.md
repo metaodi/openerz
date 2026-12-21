@@ -1160,7 +1160,7 @@ Hagenbuch ([Abfallkalender 2027](https://www.hagenbuch-zh.ch/verwaltung/dienstle
 Pfungen ([Entsorgungsplan 2027](https://www.pfungen.ch/_docn/7430692/Entsorgungsplan_2027_der_Gemeinde_Pfungen.pdf) and the i-web rule texts `/abfallsammlung`),
 Schlatt ZH ([Abfallkalender 2027](https://www.schlatt-zh.ch/wp-content/uploads/2026/12/Abfallkalender_2027.pdf), WordPress) and
 Turbenthal ([Entsorgungskalender 2027](https://www.turbenthal.ch/public/upload/assets/4438/Entsorgungskalender%202027.pdf), graphical PDF, collection districts as areas `1`–`3`).
-Neftenbach: garden waste and special waste from the i-web table [/abfalldaten](https://www.neftenbach.ch/abfalldaten) (script `neftenbach.py`), waste and bulky goods every Friday as rule; paper, cardboard and the chipping service are missing until the Recyclingkalender 2027 is published.
+Neftenbach: garden waste and special waste from the i-web table [/abfalldaten](https://www.neftenbach.ch/abfalldaten) (script `neftenbach.py`), waste and bulky goods every Friday as rule, paper and cardboard from the pages of the waste types ([Papier](https://www.neftenbach.ch/_rte/abfallart/10294), [Karton](https://www.neftenbach.ch/_rte/abfallart/10307)); the chipping service is missing until the Recyclingkalender 2027 is published.
 Stations from the calendars or `/abfallorte`.
 
 ### Bassersdorf
