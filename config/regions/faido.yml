@@ -12,7 +12,9 @@ status: done
 # Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan), Gebiete = Fraktionsgruppen.
 # Prodor steht nur im Sommerplan (Mo/Do), im Winter ohne Angabe: Winter wie Rossura (Do) angenommen.
 # Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
-# Feiertagsregel der CNU unbekannt: Termine auf Feiertagen unverändert gelassen.
+# Feiertage: Die CNU publiziert keine Feiertagsregel. Im Kalender 2026 von Biasca fällt die Abfuhr an Feiertagen aus
+# (Ersatz am Di nach einem Montags-Feiertag, sonst am Werktag davor). Ob das für diese Gemeinde gilt, ist nicht belegt:
+# Termine an Feiertagen werden deshalb ohne Ersatz weggelassen.
 collections:
   waste:
     - area: Faido
@@ -42,3 +44,6 @@ collections:
         - every Thursday from 2027-08-30 until 2027-12-31
         - every Monday from 2027-06-07 until 2027-08-27
         - every Thursday from 2027-06-07 until 2027-08-27
+
+exclude:
+  - holidays # Feiertage TI (config/holidays.yml), ohne Ersatz

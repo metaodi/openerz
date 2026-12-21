@@ -2,8 +2,8 @@ region: val-mara
 name: Val Mara
 canton: TI
 bfs: 5240
-area_label: Maroggia, Melano, Rovio
-places: [Maroggia, Melano, Rovio]
+area_label: Maroggia, Melano
+places: [Maroggia, Melano]
 zip: 6818
 start_date: 2027-01-01
 end_date: 2027-12-31
@@ -12,9 +12,10 @@ status: done
 # Quelle: Comune di Val Mara, Rifiuti solidi urbani / Rifiuti speciali (Assolo-CMS, kein Jahreskalender)
 # https://www.valmara.ch/Rifiuti-solidi-urbani
 # https://www.valmara.ch/Rifiuti-speciali-bc246500
-# RSU: in Maroggia und Melano dienstags und samstags (bis 07:00 bereitstellen), in Rovio Unterflurcontainer,
-# mittwochs geleert. Die Quelle nennt keine Feiertagsregel; die Regeltermine werden deshalb nicht verschoben
-# und nicht ausgesetzt (Zweifel, siehe research/gemeinden.csv).
+# RSU: in Maroggia und Melano dienstags und samstags (bis 07:00 bereitstellen). In Rovio werden nur die
+# Unterflurcontainer mittwochs geleert (keine Abfuhr vor der Haustür, deshalb kein Gebiet Rovio).
+# Weder die Seite noch das Regolamento gestione rifiuti (Art. 9: Ordinanza des Municipio, nicht publiziert) nennen
+# eine Feiertagsregel: Termine an Feiertagen werden ohne Ersatz weggelassen.
 # Papier, Glas etc. nur an Ecopunti/Ecocentro Melano (siehe Stationen), Grüngut Rovio auf Piazzale Valletta
 # (Mi/Sa, nur Haushalte aus Rovio) ist eine Abgabestelle, keine Abholung.
 # Rifiuti speciali: Unità mobile der ACR am Ecocentro Melano (Via Guasto 5), 21.4. 09:15-10:15, 6.10. 11:00-12:00.
@@ -28,12 +29,12 @@ collections:
       schedule:
         - weekly every Tuesday
         - weekly every Saturday
-    - area: Rovio
-      schedule:
-        - weekly every Wednesday
 
   special:
     - schedule:
         - 2027-04-21
         - 2027-10-06
       station: "Ecocentro, Via Guasto 5, 6818 Melano"
+
+exclude:
+  - holidays # Feiertage TI (config/holidays.yml), ohne Ersatz

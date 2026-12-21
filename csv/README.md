@@ -1065,9 +1065,9 @@ Torricella-Taverne (green waste and bulky goods from the iCalendar export of the
 Further municipalities are maintained as rules from the rule texts of their websites:
 Novazzano ([waste page](https://www.novazzano.ch/gestione-rifiuti/): household waste on Tuesday and Friday, the day before on holidays, ecocentre),
 Stabio ([changes from 1 January 2027](https://www.stabio.ch/servizi/ambiente-e-territorio/gestione-rifiuti): household waste on Tuesday, green waste on Monday from March to June and September to November, holiday rules from the calendar of 2026, ecocentre),
-Val Mara ([household waste](https://www.valmara.ch/Rifiuti-solidi-urbani): areas `Maroggia`, `Melano` and `Rovio`, special waste) and
+Val Mara ([household waste](https://www.valmara.ch/Rifiuti-solidi-urbani): areas `Maroggia` and `Melano`, no collection on holidays, special waste) and
 Vezia ([waste page](https://www.vezia.ch/Eliminazione-rifiuti-85065000): only the two collections of bulky goods, ecocentre Breganzona).
-The 13 municipalities of the [CNU Biasca e Valli](https://www.cnu.ch/Raccolta-RSU-db0a4400) (Acquarossa, Airolo, Bedretto, Biasca, Blenio, Dalpe, Faido, Giornico, Personico, Pollegio, Quinto, Riviera, Serravalle) are maintained as rules from the summer and winter plan of the household waste collection (weekdays per village as areas, summer service 7 June to 27 August 2027); paper is missing (plan of 2027 not yet published).
+The 13 municipalities of the [CNU Biasca e Valli](https://www.cnu.ch/Raccolta-RSU-db0a4400) (Acquarossa, Airolo, Bedretto, Biasca, Blenio, Dalpe, Faido, Giornico, Personico, Pollegio, Quinto, Riviera, Serravalle) are maintained as rules from the summer and winter plan of the household waste collection (weekdays per village as areas, summer service 7 June to 27 August 2027, no collection on holidays; in Biasca shifted as in its calendar of 2026); paper is missing (plan of 2027 not yet published).
 The research of all 100 municipalities of Ticino is in `research/gemeinden.csv`.
 
 ### Meilen and Küsnacht ZH

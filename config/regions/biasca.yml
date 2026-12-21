@@ -13,14 +13,28 @@ status: done
 # Giro completo Biasca Mo+Fr, Loderio Di+Fr. Mi nur Via stazione, Sammelplätze, Altersheim (Gewerbe/Zentren): nicht aufgenommen.
 # Papier und Grüngut (Giro verde) nicht enthalten.
 # Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
-# Feiertagsregel der CNU unbekannt: Termine auf Feiertagen unverändert gelassen.
+# Feiertage laut Calendario ecologico 2026 von Biasca: keine Abfuhr, Ersatz am Di nach einem Montags-Feiertag
+# (Ostermontag 6.4. -> 7.4., Pfingstmontag 25.5. -> 26.5.) bzw. am Do vor einem Freitags-Feiertag (1.5. -> 30.4.).
+# 2027: Josefstag Fr 19.3. -> Do 18.3., Ostermontag 29.3. -> 30.3., Pfingstmontag 17.5. -> 18.5., Allerheiligen Mo 1.11. -> 2.11.;
+# Neujahr Fr 1.1. ohne Ersatz (Vortag 2026), Peter und Paul Di 29.6. (Loderio) ohne Ersatz (kein Beleg für Dienstag).
 collections:
   waste:
     - area: Biasca
       schedule:
         - weekly every Monday
         - weekly every Friday
+      holiday_replacement:
+        2027-03-19: 2027-03-18
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-11-02
+      exclude:
+        - holidays
     - area: Loderio
       schedule:
         - weekly every Tuesday
         - weekly every Friday
+      holiday_replacement:
+        2027-03-19: 2027-03-18
+      exclude:
+        - holidays
