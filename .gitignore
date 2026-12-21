@@ -296,6 +296,7 @@ docs/**/*.quarto_ipynb
 !csv/stadel/stadel_stationen.csv
 !csv/weiach/weiach_stationen.csv
 !csv/carouge/carouge_stationen.csv
+!csv/onex/onex_stationen.csv
 !csv/la-chaux-de-fonds/la-chaux-de-fonds_stationen.csv
 !csv/villars-sur-glane/villars-sur-glane_stationen.csv
 !csv/le-locle/le-locle_stationen.csv
