@@ -1,0 +1,59 @@
+region: fehraltorf
+name: Fehraltorf
+canton: ZH
+bfs: 172
+zip: 8320
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Fehraltorf (Bezirk Pfäffikon), i-web.
+# Quelle: Entsorgungsplan 2027 (PDF, https://www.fehraltorf.ch/_doc/7393015), Seite https://www.fehraltorf.ch/abfalldaten
+# Der Kalender ist grafisch (Symbole pro Tag), alle Tage wurden aus dem gerenderten PDF gelesen.
+# Papier und Karton sammeln gemeinsam die Vereine (TV, FC, Cevi, Musik, Handball), gilt für die ganze Gemeinde, daher kein Gebiet.
+# Nicht übernommen: Komposttag Sa 2027-04-03 und Bring- & Holtag Sa 2027-09-18 (keine passende Abfallart).
+collections:
+  # Kehricht jeden Dienstag, Sperrgut wird mit dem Kehricht mitgenommen.
+  # Kein Feiertag fällt 2027 auf einen Dienstag.
+  waste:
+    - schedule: &kehricht
+        - every Tuesday from 2027-01-01 until 2027-12-31
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude:
+        - holidays
+
+  # Grüngut am Mittwoch: Januar/Februar und Dezember alle zwei Wochen, März bis November wöchentlich
+  # (13.1. mit Christbaumabfuhr)
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - every Wednesday from 2027-03-03 until 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+
+  # Papier- und Kartonsammlung durch Vereine am Samstag
+  paper:
+    - schedule: &papier_karton
+        - 2027-01-09  # TV
+        - 2027-03-06  # FC
+        - 2027-05-08  # Cevi
+        - 2027-06-19  # Musikgesellschaft
+        - 2027-09-11  # Handball
+        - 2027-10-23  # TV
+
+  cardboard:
+    - schedule: *papier_karton
+
+  # Sonderabfallmobil, Parkplatz Werkhof
+  special:
+    - schedule:
+        - 2027-03-23
+        - 2027-10-12
+      description: "Parkplatz Werkhof, Im Schrännenbrunnen 2, Fehraltorf, 08:00 bis 11:30 Uhr"

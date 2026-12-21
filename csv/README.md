@@ -83,6 +83,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `cham`
     - `champoz`
     - `chur`
+    - `collombey-muraz`
     - `corminboeuf`
     - `cornaux`
     - `cottens-fr`
@@ -127,7 +128,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `erstfeld`
     - `eschenz`
     - `eschert`
+    - `evionnaz`
     - `faellanden`
+    - `fehraltorf`
     - `felben-wellhausen`
     - `felsberg`
     - `ferrera`
@@ -238,6 +241,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `les-ponts-de-martel`
     - `liestal`
     - `lignieres`
+    - `lindau`
     - `lommis`
     - `lostorf`
     - `lufingen`
@@ -254,6 +258,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `marthalen`
     - `martigny`
     - `masein`
+    - `massongex`
     - `matzingen`
     - `maur`
     - `meggen`
@@ -265,6 +270,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `moerschwil`
     - `mont-vully`
     - `montfaucon`
+    - `monthey`
     - `montreux`
     - `morlon`
     - `morschach`
@@ -278,6 +284,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muriaux`
     - `murten`
     - `muttenz`
+    - `naters`
     - `neerach`
     - `neuheim`
     - `neunforn`
@@ -320,6 +327,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rickenbach-so`
     - `rickenbach-tg`
     - `rickenbach-zh`
+    - `riddes`
     - `riehen`
     - `rifferswil`
     - `risch`
@@ -343,6 +351,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sachseln`
     - `saicourt`
     - `saint-brais`
+    - `saint-leonard`
+    - `saint-maurice`
     - `salenstein`
     - `salmsach`
     - `samedan`
@@ -350,6 +360,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sarnen`
     - `sattel`
     - `sauge`
+    - `saxon`
     - `schaffhausen`
     - `scharans`
     - `schattdorf`
@@ -371,6 +382,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `seelisberg`
     - `seon`
     - `seuzach`
+    - `sierre`
     - `silenen`
     - `sils-im-domleschg`
     - `sils-im-engadin`
@@ -439,11 +451,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `valbirse`
     - `vallon`
     - `vaulruz`
+    - `vernayaz`
     - `vernier`
+    - `verossaz`
     - `vevey`
     - `villars-sur-glane`
     - `villeret`
     - `villorsonnens`
+    - `visperterminen`
     - `vitznau`
     - `volken`
     - `volketswil`
@@ -559,6 +574,7 @@ The collection stations must be available as CSV with the following structure:
     - `cham`
     - `champoz`
     - `chur`
+    - `collombey-muraz`
     - `corminboeuf`
     - `cottens-fr`
     - `courtedoux`
@@ -592,7 +608,9 @@ The collection stations must be available as CSV with the following structure:
     - `erlenbach`
     - `erstfeld`
     - `eschert`
+    - `evionnaz`
     - `faellanden`
+    - `fehraltorf`
     - `felsberg`
     - `feuerthalen`
     - `flerden`
@@ -673,6 +691,7 @@ The collection stations must be available as CSV with the following structure:
     - `les-ponts-de-martel`
     - `liestal`
     - `lignieres`
+    - `lindau`
     - `lostorf`
     - `lufingen`
     - `lungern`
@@ -684,6 +703,7 @@ The collection stations must be available as CSV with the following structure:
     - `marly`
     - `martigny`
     - `masein`
+    - `massongex`
     - `maur`
     - `meggen`
     - `meierskappel`
@@ -694,6 +714,7 @@ The collection stations must be available as CSV with the following structure:
     - `moerschwil`
     - `mont-vully`
     - `montfaucon`
+    - `monthey`
     - `montreux`
     - `morlon`
     - `moudon`
@@ -703,6 +724,7 @@ The collection stations must be available as CSV with the following structure:
     - `muriaux`
     - `murten`
     - `muttenz`
+    - `naters`
     - `neerach`
     - `neuheim`
     - `niederhasli`
@@ -755,9 +777,11 @@ The collection stations must be available as CSV with the following structure:
     - `sachseln`
     - `saicourt`
     - `saint-brais`
+    - `saint-maurice`
     - `samnaun`
     - `sarnen`
     - `sauge`
+    - `saxon`
     - `schaffhausen`
     - `scharans`
     - `schattdorf`
@@ -776,6 +800,7 @@ The collection stations must be available as CSV with the following structure:
     - `seelisberg`
     - `seon`
     - `seuzach`
+    - `sierre`
     - `silenen`
     - `sils-im-domleschg`
     - `sils-im-engadin`
@@ -826,10 +851,12 @@ The collection stations must be available as CSV with the following structure:
     - `vallon`
     - `vaulruz`
     - `vernier`
+    - `verossaz`
     - `vevey`
     - `villars-sur-glane`
     - `villeret`
     - `villorsonnens`
+    - `visperterminen`
     - `vitznau`
     - `volken`
     - `volketswil`
@@ -978,6 +1005,20 @@ The table only contains dates from today on, older dates are kept from the cache
 The dates of the chipping service (Häckselaktion) are taken from the [Entsorgungskalender (PDF)](https://www.duebendorf.ch/dienstleistungen/133735), the Öki-Bus is generated from the config file [duebendorf.yml](https://github.com/metaodi/openerz/blob/main/config/regions/duebendorf.yml).
 The stations are [published](https://www.duebendorf.ch/abfallorte) as well.
 
+### Canton of Valais
+
+All four are maintained as rules in the config files:
+Naters ([`naters.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/naters.yml)) based on the [Abfallkalender 2027](https://www.naters.ch/wp-content/uploads/2026/11/naters_abfallkalender2027.pdf) (PDF, monthly grid with symbols: waste on Tuesday and Friday, kitchen and garden waste on Thursday, paper on six dates), stations from the back page of the calendar (without addresses).
+Visperterminen ([`visperterminen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/visperterminen.yml)) based on the [Abfallkalender 2027](https://a.storyblok.com/f/156116/x/ae4b3f9060/abfallkalender-2027.pdf) (waste and bulky goods on Wednesday, garden waste on Fridays from April to October, hazardous waste once a year), stations from the same PDF.
+Both belong to the association [REVO](https://revo.ch/verbandsgemeinden), which lists the waste collection day and the waste calendar (PDF) of about 60 municipalities of Upper Valais; further municipalities can follow once their calendars of the new year are published.
+Monthey ([`monthey.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/monthey.yml)) based on the [Calendrier des ramassages 2027](https://www.monthey.ch/data/dataimages/Upload/_Pratique/Dechets/Calendrier_2027_MontheyDechet.pdf) on [monthey.ch/dechets](https://www.monthey.ch/dechets): only paper and cardboard (1st and 3rd Thursday), household waste goes into underground containers (moloks) without collection days; stations from the list of the écopoints.
+Saint-Maurice ([`saint-maurice.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/saint-maurice.yml)) based on the rules of the [waste page](https://www.st-maurice.ch/fr/pratique/gestion-des-dechets-109/) (no calendar is published): waste on Tuesday west of the railway (shifted to Wednesday on holidays) and on Friday east of the railway (moved to Thursday), stations from the four écopoints.
+
+Further municipalities of Lower Valais only publish rules on their websites, the dates of 2027 are derived from them (to be checked against a calendar once one is published):
+Evionnaz ([waste page](https://www.evionnaz.ch/fr/dechets-38.html): waste on Friday, Thursday on holidays), Massongex ([waste page](https://www.massongex.ch/infos-pratiques/gestion-des-dechets/): waste on Wednesday in Massongex and Monday in Daviaz, paper on the 1st Thursday), Riddes ([waste page](https://riddes.ch/fr/dechets), Megaphone, only readable with JavaScript: waste on Monday, the six paper collections of 2027 are not yet published), Vernayaz ([door-to-door collection](https://www.vernayaz.ch/fr/ramassages-porte-a-porte-fp99561): waste on Thursday, Wednesday on holidays) and Vérossaz ([practical information](https://verossaz.ch/pratique1.php): waste on Monday, Tuesday on holidays).
+In Collombey-Muraz ([paper collection](https://www.collombey-muraz.ch/commune/collecte-papier-1921.html), 1st and 3rd Wednesday), Saint-Léonard ([waste page](https://st-leonard.ch/pratique/infos-utiles/gestion-des-dechets/), 1st Wednesday), Saxon ([waste page](https://www.saxon.ch/collecte-des-dechets/), 1st Monday, flyer of the year) and Sierre ([paper and cardboard](https://www.sierre.ch/vie-quotidienne/dechets/jeter-ou-et-quoi/ramassage-papiers-et-cartons/), 1st Wednesday, Christmas trees on the first Thursday after 6 January) the household waste goes into underground containers (moloks), only paper and cardboard are collected door to door.
+The stations come from the lists of the municipalities or from [recycling-map.ch](https://recycling-map.ch) (Massongex, Saxon, Sierre).
+
 ### Meilen and Küsnacht ZH
 
 Meilen is maintained as rules in the config file [`meilen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/meilen.yml), based on the [Abfallkalender 2027](https://www.meilen.ch/_doc/7422280) (graphical PDF, the collection days are only marked by colours: waste and bulky goods every Tuesday, organic waste on Mondays, paper on Saturdays, cardboard on Fridays, metal and the mobile hazardous waste collection). The table on [/abfall](https://www.meilen.ch/abfall) (i-web) only contains the current year. The stations are taken from [/abfallorte](https://www.meilen.ch/abfallorte).
@@ -1016,6 +1057,12 @@ These municipalities of the district of Bülach are maintained as rules (or fixe
 Freienstein-Teufen ([Abfallkalender](https://www.freienstein-teufen.ch/public/upload/assets/1438/Abfallkalender%20.pdf?fp=10), text PDF, the URL contains no year and is overwritten every year; the website blocks automated requests with 403, only the PDF file can be downloaded; the collection point at the Werkhof Rorbas is reserved for Rorbas and not included) and
 Hüntwangen ([Abfallkalender 2027](https://www.huentwangen.ch/wp-content/uploads/2026/12/Abfallkalender-2027.pdf) with the [Zusatzblatt](https://www.huentwangen.ch/wp-content/uploads/2026/12/Zusatzblatt-zum-Abfallkalender-2027.pdf); the mobile hazardous waste collection also stops in the neighbouring municipalities, the place is in the description).
 The stations are taken from the calendars.
+
+### Fehraltorf and Lindau
+
+These municipalities of the district of Pfäffikon are maintained as rules (or fixed dates) in the config file, based on the waste calendar 2027 of the municipality (graphical PDFs, transferred manually):
+Fehraltorf ([Entsorgungsplan 2027](https://www.fehraltorf.ch/_doc/7393015), the `_doc` id changes every year; waste and bulky goods on Tuesday, organic waste on Wednesday, paper and cardboard collected by local clubs; stations Werkhof and Sennhüttenweg from the PDF) and
+Lindau ([Abfallkalender 2027](https://www.lindau.ch/_doc/7432990), dates only as coloured days in the calendar; metal and the chipping service per village as areas `Grafstal`, `Kemptthal`, `Lindau`, `Tagelswangen` and `Winterberg`; stations from [/abfallorte](https://www.lindau.ch/abfallorte) and the main collection point Lindau Recycling).
 
 ### Bassersdorf
 

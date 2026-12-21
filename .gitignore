@@ -281,6 +281,7 @@ docs/**/*.quarto_ipynb
 !csv/daenikon/daenikon_stationen.csv
 !csv/dielsdorf/dielsdorf_stationen.csv
 !csv/faellanden/faellanden_stationen.csv
+!csv/fehraltorf/fehraltorf_stationen.csv
 !csv/neerach/neerach_stationen.csv
 !csv/niederhasli/niederhasli_stationen.csv
 !csv/niederweningen/niederweningen_stationen.csv
@@ -363,8 +364,19 @@ docs/**/*.quarto_ipynb
 !csv/villorsonnens/villorsonnens_stationen.csv
 !csv/truellikon/truellikon_stationen.csv
 !csv/stammheim/stammheim_stationen.csv
+!csv/monthey/monthey_stationen.csv
+!csv/collombey-muraz/collombey-muraz_stationen.csv
+!csv/naters/naters_stationen.csv
+!csv/saxon/saxon_stationen.csv
+!csv/saint-maurice/saint-maurice_stationen.csv
+!csv/massongex/massongex_stationen.csv
+!csv/evionnaz/evionnaz_stationen.csv
+!csv/verossaz/verossaz_stationen.csv
+!csv/visperterminen/visperterminen_stationen.csv
+!csv/sierre/sierre_stationen.csv
 !csv/liestal/liestal_stationen.csv
 !csv/montreux/montreux_stationen.csv
 !csv/vevey/vevey_stationen.csv
 !csv/schwyz/schwyz_stationen.csv
 !csv/ostermundigen/ostermundigen_stationen.csv
+!csv/lindau/lindau_stationen.csv

@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"visperterminen",3932,"Sennerei",True,True,True,False,"Sennerei, 3932 Visperterminen (Öl, Glas, Aluminium und Stahlblech; werktags 07.30 bis 20.00 Uhr, Sa. bis 18.00 Uhr)"
+"visperterminen",3932,"Parkplatz Post",False,False,False,True,"Parkplatz Post, 3932 Visperterminen (Altkleider-Container; Papier und Karton am Presscontainer)"
+"visperterminen",3932,"Oberstalden",False,True,False,False,"Glascontainer Oberstalden, 3932 Visperterminen"
+"visperterminen",3932,"Unterstalden",False,True,False,False,"Glascontainer Unterstalden, 3932 Visperterminen"

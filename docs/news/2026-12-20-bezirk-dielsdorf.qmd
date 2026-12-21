@@ -1,6 +1,6 @@
 ---
-title: "Neu: 39 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen und Bülach"
-description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) sowie Freienstein-Teufen und Hüntwangen (Bezirk Bülach) sind verfügbar."
+title: "Neu: 54 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen, Bülach und Pfäffikon sowie im Wallis"
+description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) Freienstein-Teufen und Hüntwangen (Bezirk Bülach), Fehraltorf und Lindau (Bezirk Pfäffikon) sowie im Wallis Naters, Visperterminen, Monthey, Saint-Maurice, Collombey-Muraz, Evionnaz, Massongex, Riddes, Saint-Léonard, Saxon, Sierre, Vernayaz und Vérossaz sind verfügbar."
 date: 2026-12-20
 categories: [Neue Gemeinde]
 draft: true
@@ -34,6 +34,10 @@ Am Zürichsee kommen **Küsnacht** und **Meilen** dazu, jeweils mit den Terminen
 ## Neu im Bezirk Bülach: Freienstein-Teufen und Hüntwangen
 
 Im Zürcher Unterland kommen **Freienstein-Teufen** und **Hüntwangen** dazu, jeweils mit den Terminen für 2027 und den Sammelstellen. In Embrach, Bachenbülach, Eglisau, Rafz und Wasterkingen ist der Kalender 2027 noch nicht online.
+
+## Neu im Bezirk Pfäffikon: Fehraltorf und Lindau
+
+Im Zürcher Oberland kommen **Fehraltorf** und **Lindau** dazu, jeweils mit den Terminen für 2027 und den Sammelstellen. In Lindau hängen Altmetallsammlung und Häckseldienst vom Ortsteil ab (Grafstal, Kemptthal, Lindau, Tagelswangen oder Winterberg). In Bauma, Hittnau, Russikon, Weisslingen, Wila und Wildberg ist der Kalender 2027 noch nicht online.
 
 ## Ausserdem neu: Biel/Bienne
 
@@ -72,3 +76,11 @@ Drei weitere Städte sind dabei, alle mit den Terminen 2027 und den Sammelstelle
 Über den Sammelkalender des Kehrichtverbands Innerschwyz (ZKRI) sind zwölf Gemeinden dabei: **Schwyz**, **Arth**, **Gersau**, **Ingenbohl**, **Küssnacht**, **Lauerz**, **Morschach**, **Muotathal**, **Rothenthurm**, **Sattel**, **Steinen** und **Steinerberg**. In Schwyz, Ingenbohl und Küssnacht wählst du deine Strasse. Ausserdem neu, alle mit den Terminen 2027 und den Sammelstellen: **Montreux** (Sektor Est oder Ouest), **Vevey**, **Gossau SG**, **Burgdorf** (Kreis A oder B) und **Ostermundigen**.
 
 [Jetzt Termine ansehen →](../index.qmd#termine)
+
+## Neu im Wallis: 13 Gemeinden
+
+Mit **Naters** und **Visperterminen** im Oberwallis sowie **Monthey** und **Saint-Maurice** im Unterwallis kommen neben Martigny weitere Walliser Gemeinden dazu, jeweils mit den Terminen für 2027 und den Sammelstellen. In Saint-Maurice hängt die Kehrichtabfuhr davon ab, ob man westlich oder östlich der Bahnlinie wohnt. In Monthey gibt es nur Termine für Papier und Karton, der Kehricht kommt in Unterflurcontainer.
+
+Im Unterwallis kommen ausserdem **Evionnaz**, **Massongex**, **Riddes**, **Vernayaz** und **Vérossaz** mit der Kehrichtabfuhr dazu (in Massongex auch mit Papier), dazu **Collombey-Muraz**, **Saint-Léonard**, **Saxon** und **Sierre** mit der Papier- und Kartonsammlung. Diese Gemeinden publizieren keinen Kalender, sondern nur feste Regeln wie «jeden Donnerstag, an Feiertagen am Mittwoch». Die Termine 2027 sind daraus abgeleitet.
+
+Viele weitere Oberwalliser Gemeinden folgen, sobald ihre Kalender 2027 publiziert sind. In vielen Gemeinden des Unterwallis gibt es keine Abfuhr vor der Haustür, sondern nur Unterflurcontainer und Sammelstellen. Fehlt deine Gemeinde? [Mach mit!](../mitmachen.qmd)

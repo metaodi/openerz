@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"evionnaz",1902,"Déchetterie communale d'Evionnaz",True,True,True,False,"Déchetterie à proximité de la STEP, sous le pont de l'autoroute en bordure du Rhône, Evionnaz (huiles végétales et minérales, verre, aluminium, fer blanc, ferraille; ouverte mercredi 16h-19h (hiver 16h-18h) et samedi 9h-12h)"
+"evionnaz",1902,"Benne à verre et textiles Evionnaz",False,True,False,True,"Route du Rhône, à proximité de la déchetterie; container textiles près de la benne à verres, en face de la cour d'école, Evionnaz (genaue Adresse nicht publiziert)"
+"evionnaz",1902,"Benne à verre La Balmaz",False,True,False,False,"Place aménagée après le pont sous les CFF, à droite, La Balmaz"
+"evionnaz",1902,"Benne à verre La Rasse",False,True,False,False,"Au départ du chemin conduisant aux Cornes, La Rasse"
