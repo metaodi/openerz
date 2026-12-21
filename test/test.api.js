@@ -200,12 +200,13 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(486);
-            response.result.result.length.should.equal(486);
+            response.result._metadata.total_count.should.equal(490);
+            response.result.result.length.should.equal(490);
             response.result.result.should.deepEqual([
                 'adligenswil',
                 'adliswil',
                 'aesch-bl',
+                'aesch-zh',
                 'affeltrangen',
                 'albula-alvra',
                 'alpnach',
@@ -339,6 +340,7 @@ describe('make sure the server is running (test.api)', function() {
                 'galgenen',
                 'geneve',
                 'gerlafingen',
+                'geroldswil',
                 'gersau',
                 'gisikon',
                 'giswil',
@@ -487,6 +489,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberkirch',
                 'oberrieden',
                 'oberwil-bl',
+                'oetwil-an-der-limmat',
                 'olten',
                 'opfikon',
                 'ossingen',
@@ -667,6 +670,7 @@ describe('make sure the server is running (test.api)', function() {
                 'weggis',
                 'weiach',
                 'weinfelden',
+                'weiningen-zh',
                 'wettingen',
                 'wettswil',
                 'wetzikon',
