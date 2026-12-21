@@ -1,0 +1,20 @@
+region: la-tour-de-peilz
+name: La Tour-de-Peilz
+canton: VD
+bfs: 5889
+zip: 1814
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/la-tour-de-peilz.csv
+
+# La Tour-de-Peilz: Guide des déchets auf info-tri.ch, https://info-tri.ch/la-tour-de-peilz/calendrier.php
+# Die Termine stammen aus dem Kalender pro Monat (calendrier.php?month=M&year=2027), siehe csv/infotri/infotri.py.
+# Eine Zone, kein Sektor. Papier und Karton werden gemeinsam gesammelt (paper und cardboard mit denselben Daten).
+# Feiertagsverschiebungen sind schon eingerechnet.
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~

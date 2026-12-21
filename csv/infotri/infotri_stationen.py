@@ -16,10 +16,16 @@ guide des déchets 2027 (https://www.vevey.ch/sites/default/files/2026-12/Guide-
 Alu - Fer blanc, textiles). Points without glass, tin and textiles (collection of household waste and paper only) are
 not included. The déchèterie communale (avenue Reller) accepts all four materials.
 
+La Tour-de-Peilz: the map (https://info-tri.ch/ville/decheteries/viewer/index.php?code=669b82ffeda0b) lists 46 Ecopoints
+without materials; the materials come from the table "Localisation des écopoints" in the guide des déchets
+(https://info-tri.ch/la-tour-de-peilz/upl/pdf/info-tri-2026.pdf, columns glass, textiles et chaussures). Only the Ecopoints
+with glass or textiles are included (no tin / aluminium collection at the Ecopoints). The déchèterie de La Faraz
+(avenue de la Perrausaz) accepts glass, tin, aluminium, textiles and oil (list "Déchets acceptés à la déchèterie").
+
 Not run by generate_csvs.sh: run it manually to update csv/<region>/<region>_stationen.csv.
 
 Usage:
-  uv run csv/infotri/infotri_stationen.py [montreux|vevey ...]   (default: both)
+  uv run csv/infotri/infotri_stationen.py [montreux|vevey|la-tour-de-peilz ...]   (default: all)
 """
 import base64
 import hashlib
@@ -169,7 +175,49 @@ def vevey_rows():
     return rows
 
 
-GENERATORS = {'montreux': montreux_rows, 'vevey': vevey_rows}
+# (name, address, glass, textile) of the table "Localisation des écopoints" of the guide des déchets 2026
+LTDP_POINTS = [
+    ('Avenue de Jaman (derrière la gare CFF)', 'Avenue de Jaman', True, True),
+    ('Avenue des Alpes 102', 'Avenue des Alpes 102', False, True),
+    ('Avenue des Baumes 19', 'Avenue des Baumes 19', True, True),
+    ('Avenue du Lac (face au chemin du Paradis)', 'Avenue du Lac', True, True),
+    ('Carrefour avenue des Mousquetaires - avenue de Sully', 'Avenue des Mousquetaires', True, False),
+    ('Chemin des Vignes (dépôt de la voirie)', 'Chemin des Vignes', True, True),
+    ('Le Port', 'Le Port', True, False),
+    ('Place de La Poteylaz', 'Place de La Poteylaz', True, False),
+    ('Place des Terreaux', 'Place des Terreaux', True, True),
+    ('Plage de la Maladaire', 'Plage de la Maladaire', True, False),
+    ('Route de Blonay 94-96', 'Route de Blonay 94', True, True),
+    ('Rue des Remparts 4', 'Rue des Remparts 4', True, False),
+]
+
+
+def la_tour_de_peilz_rows():
+    rows = [{
+        'region': 'la-tour-de-peilz',
+        'zip': '1814',
+        'name': f"Ecopoint {name}",
+        'oil': False,
+        'glass': glass,
+        'metal': False,
+        'textile': textile,
+        'description': f"Ecopoint, {address}, La Tour-de-Peilz ("
+                       + ', '.join(m for m, ok in (('Verre', glass), ('Textiles et chaussures', textile)) if ok) + ')',
+    } for name, address, glass, textile in LTDP_POINTS]
+    rows.append({
+        'region': 'la-tour-de-peilz',
+        'zip': '1814',
+        'name': 'Déchèterie de La Faraz',
+        'oil': True,
+        'glass': True,
+        'metal': True,
+        'textile': True,
+        'description': 'Déchèterie, avenue de la Perrausaz, La Tour-de-Peilz (Huiles, Verre, Alu - Fer blanc, Textiles)',
+    })
+    return rows
+
+
+GENERATORS = {'montreux': montreux_rows, 'vevey': vevey_rows, 'la-tour-de-peilz': la_tour_de_peilz_rows}
 
 if __name__ == '__main__':
     regions = sys.argv[1:] or list(GENERATORS)
