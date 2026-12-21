@@ -394,3 +394,4 @@ docs/**/*.quarto_ipynb
 !csv/val-mara/val-mara_stationen.csv
 !csv/riviera/riviera_stationen.csv
 !csv/vezia/vezia_stationen.csv
+!csv/schlatt-zh/schlatt-zh_stationen.csv
