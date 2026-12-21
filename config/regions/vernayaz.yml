@@ -1,0 +1,21 @@
+region: vernayaz
+name: Vernayaz
+canton: VS
+bfs: 6219
+zip: 1904
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.vernayaz.ch/fr/ramassages-porte-a-porte-fp99561 (Regeltext, kein publizierter Kalender, Stand 20.12.2026)
+# Kehricht (sacs blancs taxés), Haus-zu-Haus: jeden Donnerstagnachmittag (Sack am selben Tag draussen bereitstellen);
+# fällt der Donnerstag auf einen Feiertag, am Mittwoch (2027: Auffahrt 6.5. und Fronleichnam 27.5. -> Mi 5.5. und Mi 26.5.).
+# Moloks (nur Taxsäcke) und Sammelstellen stehen zusätzlich bereit, ohne feste Abfuhrtage.
+# Feiertage: Kanton VS aus config/holidays.yml.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude:
+        - holidays

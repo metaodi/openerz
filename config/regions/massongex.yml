@@ -1,0 +1,43 @@
+region: massongex
+name: Massongex
+canton: VS
+bfs: 6215
+zip: 1869
+area_label: Massongex/Daviaz
+places: [Daviaz]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.massongex.ch/infos-pratiques/gestion-des-dechets/ (Regeltext, kein publizierter Kalender, Stand 20.12.2026)
+# Kehricht: Massongex jeden Mittwoch ab 7 Uhr, Daviaz jeden Montag ab 7 Uhr (an den üblichen Orten);
+# fällt der Tag auf einen Feiertag, am Folgetag.
+# Papier: am 1. Donnerstag im Monat; an einem Feiertag am Donnerstag der folgenden Woche.
+# Feiertage: Kanton VS aus config/holidays.yml.
+collections:
+  waste:
+    - area: massongex
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+    - area: daviaz
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+  paper:
+    - area: massongex
+      schedule:
+        - every first Thursday of the month
+      holiday_replacement: next thursday
+      exclude:
+        - holidays
+    - area: daviaz
+      schedule:
+        - every first Thursday of the month
+      holiday_replacement: next thursday
+      exclude:
+        - holidays

@@ -1,0 +1,26 @@
+region: saint-leonard
+name: Saint-Léonard
+canton: VS
+bfs: 6246
+zip: 1958
+places: [Uvrier]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://st-leonard.ch/pratique/infos-utiles/gestion-des-dechets/ und
+# Infoblatt https://st-leonard.ch/wp-content/uploads/2026/07/2026_pratique_infos-papiers-cartons.pdf (Regeltext, kein publizierter Kalender 2027, Stand 20.12.2026)
+# Papier und Karton: gemeinsame Sammlung (Favre & Studer SA), deshalb paper und cardboard mit denselben Terminen.
+# Jeden 1. Mittwoch im Monat, nur am Sammeltag bis 13 Uhr gebündelt vor den Glascontainern deponieren.
+# Kein 1. Mittwoch 2027 fällt auf einen Feiertag; eine Feiertagsregel nennt die Quelle nicht (exclude holidays, kein Ersatz).
+# Kehricht: Moloks / Écopoints ohne feste Abfuhrtage, deshalb keine Termine.
+collections:
+  paper:
+    - schedule:
+        - every 1st Wednesday of the month
+  cardboard:
+    - schedule:
+        - every 1st Wednesday of the month
+
+exclude:
+  - holidays

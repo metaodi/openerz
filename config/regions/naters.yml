@@ -1,0 +1,38 @@
+region: naters
+name: Naters
+canton: VS
+bfs: 6007
+places: [Birgisch, Blatten, Belalp, Mund, Tschuggen]
+zip: 3904
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 (Raster mit Symbolen pro Tag),
+# https://www.naters.ch/wp-content/uploads/2026/11/naters_abfallkalender2027.pdf
+# Gilt für das Dorf Naters. Natischerberg: Kehricht nur dienstags, Küchenabfälle/Grünabfuhr gibt es nur in
+# Naters bis Geimen (und Grüngut in Birgisch), nicht in Mund und Blatten (dort Sammelstellen).
+collections:
+  # Kehricht: Dienstag und Freitag. Fällt die Abfuhr auf einen Feiertag (Neujahr, Josefstag),
+  # steht im Kalender kein Ersatztermin.
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      exclude: [holidays]
+  # Küchenabfälle (ganzjährig) und Grünabfuhr (März bis November): beide donnerstags, deshalb eine Sammlung.
+  # Auffahrt und Fronleichnam: Küchenabfälle am Mittwoch davor (im Kalender nur dieser Termin, Grünabfuhr entfällt).
+  organic:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude: [holidays]
+  # Papiersammlung der Jungwacht (6 Samstage, Naters und Birgisch)
+  paper:
+    - schedule:
+        - 2027-02-20
+        - 2027-04-10
+        - 2027-06-12
+        - 2027-08-14
+        - 2027-10-02
+        - 2027-12-11
