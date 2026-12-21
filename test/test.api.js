@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(513);
-            response.result.result.length.should.equal(513);
+            response.result._metadata.total_count.should.equal(522);
+            response.result.result.length.should.equal(522);
             response.result.result.should.deepEqual([
                 'acquarossa',
                 'adligenswil',
@@ -213,6 +213,7 @@ describe('make sure the server is running (test.api)', function() {
                 'albula-alvra',
                 'alpnach',
                 'altdorf-ur',
+                'altikon',
                 'altnau',
                 'amlikon-bissegg',
                 'amriswil',
@@ -290,6 +291,7 @@ describe('make sure the server is running (test.api)', function() {
                 'cremines',
                 'cressier-ne',
                 'dachsen',
+                'daegerlen',
                 'daeniken',
                 'daenikon',
                 'dallenwil',
@@ -301,6 +303,7 @@ describe('make sure the server is running (test.api)', function() {
                 'dietikon',
                 'dietlikon',
                 'dietwil',
+                'dinhard',
                 'domat-ems',
                 'domleschg',
                 'dorf-zh',
@@ -314,6 +317,7 @@ describe('make sure the server is running (test.api)', function() {
                 'egg',
                 'eggersriet',
                 'egnach',
+                'ellikon-an-der-thur',
                 'elsau',
                 'embrach',
                 'emmen',
@@ -377,6 +381,7 @@ describe('make sure the server is running (test.api)', function() {
                 'gurtnellen',
                 'haegendorf',
                 'haeggenschwil',
+                'hagenbuch',
                 'hauptwil-gottshaus',
                 'haut-intyamon',
                 'hefenhofen',
@@ -489,6 +494,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muttenz',
                 'naters',
                 'neerach',
+                'neftenbach',
                 'neuheim',
                 'neunforn',
                 'niederhasli',
@@ -510,6 +516,7 @@ describe('make sure the server is running (test.api)', function() {
                 'personico',
                 'pfaeffikon',
                 'pfeffingen',
+                'pfungen',
                 'pfyn',
                 'pierrafortscha',
                 'plaffeien',
@@ -575,6 +582,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schattdorf',
                 'schelten',
                 'schlatt-tg',
+                'schlatt-zh',
                 'schleinikon',
                 'schlieren',
                 'schmitten-fr',
@@ -646,6 +654,7 @@ describe('make sure the server is running (test.api)', function() {
                 'truttikon',
                 'tschappina',
                 'tuebach',
+                'turbenthal',
                 'udligenswil',
                 'ueberstorf',
                 'uesslingen-buch',

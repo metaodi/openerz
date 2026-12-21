@@ -24,6 +24,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `albula-alvra`
     - `alpnach`
     - `altdorf-ur`
+    - `altikon`
     - `altnau`
     - `amlikon-bissegg`
     - `amriswil`
@@ -101,6 +102,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `cremines`
     - `cressier-ne`
     - `dachsen`
+    - `daegerlen`
     - `daeniken`
     - `daenikon`
     - `dallenwil`
@@ -112,6 +114,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dietikon`
     - `dietlikon`
     - `dietwil`
+    - `dinhard`
     - `domat-ems`
     - `domleschg`
     - `dorf-zh`
@@ -125,6 +128,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `egg`
     - `eggersriet`
     - `egnach`
+    - `ellikon-an-der-thur`
     - `elsau`
     - `embrach`
     - `emmen`
@@ -188,6 +192,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gurtnellen`
     - `haegendorf`
     - `haeggenschwil`
+    - `hagenbuch`
     - `hauptwil-gottshaus`
     - `haut-intyamon`
     - `hefenhofen`
@@ -300,6 +305,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muttenz`
     - `naters`
     - `neerach`
+    - `neftenbach`
     - `neuheim`
     - `neunforn`
     - `niederhasli`
@@ -321,6 +327,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `personico`
     - `pfaeffikon`
     - `pfeffingen`
+    - `pfungen`
     - `pfyn`
     - `pierrafortscha`
     - `plaffeien`
@@ -386,6 +393,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schattdorf`
     - `schelten`
     - `schlatt-tg`
+    - `schlatt-zh`
     - `schleinikon`
     - `schlieren`
     - `schmitten-fr`
@@ -457,6 +465,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `truttikon`
     - `tschappina`
     - `tuebach`
+    - `turbenthal`
     - `udligenswil`
     - `ueberstorf`
     - `uesslingen-buch`
@@ -562,6 +571,7 @@ The collection stations must be available as CSV with the following structure:
     - `aesch-zh`
     - `alpnach`
     - `altdorf-ur`
+    - `altikon`
     - `andeer`
     - `andermatt`
     - `andwil`
@@ -612,6 +622,7 @@ The collection stations must be available as CSV with the following structure:
     - `courtelary`
     - `cremines`
     - `dachsen`
+    - `daegerlen`
     - `daeniken`
     - `daenikon`
     - `dallenwil`
@@ -621,6 +632,7 @@ The collection stations must be available as CSV with the following structure:
     - `dietikon`
     - `dietlikon`
     - `dietwil`
+    - `dinhard`
     - `domleschg`
     - `duebendorf`
     - `duedingen`
@@ -629,6 +641,7 @@ The collection stations must be available as CSV with the following structure:
     - `echarlens`
     - `egg`
     - `eggersriet`
+    - `ellikon-an-der-thur`
     - `elsau`
     - `embrach`
     - `emmen`
@@ -677,6 +690,7 @@ The collection stations must be available as CSV with the following structure:
     - `gurtnellen`
     - `haegendorf`
     - `haeggenschwil`
+    - `hagenbuch`
     - `haut-intyamon`
     - `heiden`
     - `henggart`
@@ -759,6 +773,7 @@ The collection stations must be available as CSV with the following structure:
     - `muttenz`
     - `naters`
     - `neerach`
+    - `neftenbach`
     - `neuheim`
     - `niederhasli`
     - `niederweningen`
@@ -778,6 +793,7 @@ The collection stations must be available as CSV with the following structure:
     - `ostermundigen`
     - `pfaeffikon`
     - `pfeffingen`
+    - `pfungen`
     - `pierrafortscha`
     - `plaffeien`
     - `plasselb`
@@ -822,6 +838,7 @@ The collection stations must be available as CSV with the following structure:
     - `scharans`
     - `schattdorf`
     - `schelten`
+    - `schlatt-zh`
     - `schleinikon`
     - `schlieren`
     - `schmitten-fr`
@@ -873,6 +890,7 @@ The collection stations must be available as CSV with the following structure:
     - `trogen`
     - `truellikon`
     - `tuebach`
+    - `turbenthal`
     - `udligenswil`
     - `ueberstorf`
     - `uetikon`
@@ -1130,6 +1148,20 @@ Aesch ZH ([Abfallkalender 2027](https://www.aesch-zh.ch/_doc/7396285), graphical
 Geroldswil ([Entsorgungskalender 2027](https://www.geroldswil.ch/public/upload/assets/4114/Entsorgungskalender_2027.pdf?fp=1), the website blocks automated requests with 403, only the PDF file can be downloaded; additional paper and cardboard collections for the Geroldswil part of Fahrweid as area `Fahrweid`; station Wertstoffsammelstelle Giessacker),
 Oetwil an der Limmat ([Entsorgungskalender 2027](https://www.oetwiladl.ch/public/upload/assets/11344/LOW_177258_Oetwil_Entsorgungskalender_2027_297x420_COv3.pdf), graphical PDF, new domain oetwiladl.ch; waste and bulky goods on Monday, organic waste on Friday; stations from the PDF) and
 Weiningen ZH ([Entsorgungskalender 2027 Dorf und Fahrweid](https://www.weiningen.ch/_doc/7435792); paper and cardboard per area `Dorf` and `Fahrweid`; stations from [/abfallorte](https://www.weiningen.ch/abfallorte)).
+
+### District of Winterthur: Altikon, Dägerlen, Dinhard, Ellikon an der Thur, Hagenbuch, Neftenbach, Pfungen, Schlatt ZH and Turbenthal
+
+These municipalities of the district of Winterthur are maintained as rules (or fixed dates) in the config file, based on the waste calendar 2027 of the municipality (PDFs, transferred manually). The GOViS websites block automated requests without a browser user agent (403):
+Altikon ([2027 Abfallkalender](https://www.altikon.ch/public/upload/assets/2090/2027%20Abfallkalender.pdf), GOViS),
+Dägerlen ([Abfall- und Entsorgungsplan 2027](https://www.daegerlen.ch/_doc/7435261), graphical PDF via `/abfall`, the `_doc` id changes every year),
+Dinhard ([Übersicht der Sammel- und Häckseltouren 2027](https://www.dinhard.ch/public/upload/assets/8364/%C3%9Cbersicht%20der%20Sammel-%20H%C3%A4ckseltouren%202027.pdf) and the Abfall-Leitfaden, GOViS),
+Ellikon an der Thur ([Abfallkalender 2027](https://www.ellikonanderthur.ch/public/upload/assets/3838/Abfallkalender%202027.pdf), GOViS),
+Hagenbuch ([Abfallkalender 2027](https://www.hagenbuch-zh.ch/verwaltung/dienstleistungen.html/218/service/369), GOViS),
+Pfungen ([Entsorgungsplan 2027](https://www.pfungen.ch/_docn/7430692/Entsorgungsplan_2027_der_Gemeinde_Pfungen.pdf) and the i-web rule texts `/abfallsammlung`),
+Schlatt ZH ([Abfallkalender 2027](https://www.schlatt-zh.ch/wp-content/uploads/2026/12/Abfallkalender_2027.pdf), WordPress) and
+Turbenthal ([Entsorgungskalender 2027](https://www.turbenthal.ch/public/upload/assets/4438/Entsorgungskalender%202027.pdf), graphical PDF, collection districts as areas `1`–`3`).
+Neftenbach: garden waste and special waste from the i-web table [/abfalldaten](https://www.neftenbach.ch/abfalldaten) (script `neftenbach.py`), waste and bulky goods every Friday as rule; paper, cardboard and the chipping service are missing until the Recyclingkalender 2027 is published.
+Stations from the calendars or `/abfallorte`.
 
 ### Bassersdorf
 
