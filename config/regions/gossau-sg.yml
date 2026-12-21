@@ -17,7 +17,8 @@ cache:
 # https://zab.citymobile.ch/index.php?apid=3414158, ICS pro Kategorie und Gebiet, siehe csv/gossau-sg/gossau-sg.py.
 # Kontrolle: Abfall-Agenda 2027 https://sw-gossau.ch/wp-content/uploads/2024/11/Abfallagenda-2027.pdf
 # Kehricht: ab 2027 im ganzen Gemeindegebiet am Dienstag, Degenau am Montag. Die Abfuhr betrifft nur Gewerbecontainer
-# und Sperrgut, Haushalte nutzen täglich die Unterflurbehälter (UFB). Sperrgut ist deshalb als eigene Sammlung eingetragen.
+# und Sperrgut, Haushalte nutzen täglich die Unterflurbehälter (UFB). Kehricht (Beschreibung «Nur Gewerbecontainer») und
+# Sperrgut sind deshalb getrennt eingetragen.
 # Papier und Karton: Gossau, Arnegg und Weiler/Höfe (nur an zwei Terminen) haben eigene Termine.
 collections:
   waste: ~
