@@ -1,0 +1,29 @@
+region: gossau-sg
+name: Gossau SG
+canton: SG
+bfs: 3443
+area_label: Gebiet
+places: [Arnegg, Degenau, Weiler und Höfe]
+zip: 9200
+# Die ICS-Feeds der ZAB-App enthalten nur Termine ab heute (erste Daten ab 21.12.2026).
+# Die Termine 2026 werden nicht übernommen: bis Ende 2026 wird der Kehricht im Süden noch am Donnerstag abgeholt.
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/gossau-sg.csv
+
+# Gossau SG, Quelle: Abfallkalender Gossau der ZAB-App (Zweckverband Abfallverwertung Bazenheid, anthrazit)
+# https://zab.citymobile.ch/index.php?apid=3414158, ICS pro Kategorie und Gebiet, siehe csv/gossau-sg/gossau-sg.py.
+# Kontrolle: Abfall-Agenda 2027 https://sw-gossau.ch/wp-content/uploads/2024/11/Abfallagenda-2027.pdf
+# Kehricht: ab 2027 im ganzen Gemeindegebiet am Dienstag, Degenau am Montag. Die Abfuhr betrifft nur Gewerbecontainer
+# und Sperrgut, Haushalte nutzen täglich die Unterflurbehälter (UFB). Sperrgut ist deshalb als eigene Sammlung eingetragen.
+# Papier und Karton: Gossau, Arnegg und Weiler/Höfe (nur an zwei Terminen) haben eigene Termine.
+collections:
+  waste: ~
+  bulky_goods: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  organic: ~
+  chipping_service: ~
