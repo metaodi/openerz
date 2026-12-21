@@ -302,6 +302,7 @@ docs/**/*.quarto_ipynb
 !csv/preverenges/preverenges_stationen.csv
 !csv/avenches/avenches_stationen.csv
 !csv/martigny/martigny_stationen.csv
+!csv/coldrerio/coldrerio_stationen.csv
 !csv/le-landeron/le-landeron_stationen.csv
 !csv/mont-vully/mont-vully_stationen.csv
 !csv/boesingen/boesingen_stationen.csv
