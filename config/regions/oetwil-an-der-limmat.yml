@@ -1,0 +1,71 @@
+region: oetwil-an-der-limmat
+name: Oetwil an der Limmat
+canton: ZH
+bfs: 246
+zip: 8955
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Gemeinde Oetwil an der Limmat (PDF, grafischer Kalender, Abfuhrtage als Symbole),
+# https://www.oetwiladl.ch/public/upload/assets/11344/LOW_177258_Oetwil_Entsorgungskalender_2027_297x420_COv3.pdf
+# (von https://www.oetwiladl.ch/page/57, Abfuhr und Entsorgung). Symbole per Pixelprobe aus dem gerenderten PDF gelesen
+# und gegen Sichtprüfung (Januar bis März, Juli bis Dezember) abgeglichen.
+# - Kehricht und Sperrgut (Sperrgut jeweils zusammen mit dem Kehricht): jeden Montag; Ostermontag 29.3. -> Mi 31.3.,
+#   Pfingstmontag 17.5. -> Mi 19.5. (so im Kalender markiert).
+# - Bioabfall (biogene Abfälle): freitags, Januar bis Mitte Februar sowie im Dezember alle 14 Tage (8.1., 22.1., 5.2., 19.2.,
+#   3.12., 17.12.), von 5.3. bis 26.11. wöchentlich; Karfreitag 26.3. ohne Abfuhr und ohne Ersatz im Kalender.
+#   Die Weihnachtsbäume (ohne Schmuck) werden am 8.1. mit dem Bioabfall abgeholt.
+# - Papier: vier Sammlungen am Samstag (13.2., 5.6., 23.10., 11.12.).
+# - Häckselservice: 15.3., 26.4., 13.9., 18.10., 15.11. (jeweils Montag).
+# - Sonderabfall: Sammlung Oetwil am Do 18.11., 8.30-12.00 Uhr (Entsorgungsplatz).
+# Nicht übernommen: Karton (nur Entsorgungsplatz), Textilien, Glas, Metall usw. (Stationen, keine Termine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+      holiday_replacement: next wednesday # Ostermontag 29.3. -> 31.3., Pfingstmontag 17.5. -> 19.5.
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+      holiday_replacement: next wednesday # Ostermontag 29.3. -> 31.3., Pfingstmontag 17.5. -> 19.5.
+
+  organic:
+    - schedule:
+        - 2027-01-08 # mit Weihnachtsbäumen
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - weekly every Friday from March until December
+        - 2027-12-03
+        - 2027-12-17
+      exclude:
+        - holidays # Karfreitag 26.3., ohne Ersatz
+
+  paper:
+    - schedule:
+        - 2027-02-13
+        - 2027-06-05
+        - 2027-10-23
+        - 2027-12-11
+
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-04-26
+        - 2027-09-13
+        - 2027-10-18
+        - 2027-11-15
+
+  special:
+    - schedule:
+        - 2027-11-18
+      description: Sonderabfallsammlung Oetwil auf dem Entsorgungsplatz Schmittengasse, 8.30-12.00 Uhr (bis max. 20 kg pro Person)
+
+exclude:
+  - holidays
