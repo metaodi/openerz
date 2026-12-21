@@ -1,0 +1,50 @@
+region: pfungen
+name: Pfungen
+canton: ZH
+bfs: 224
+zip: 8422
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Pfungen (Bezirk Winterthur), i-web, Kehrichtorganisation Winterthur-Umgebung (KOWU).
+# Quelle: Entsorgungsplan 2027 (PDF)
+# https://www.pfungen.ch/_docn/7430692/Entsorgungsplan_2027_der_Gemeinde_Pfungen.pdf
+# und i-web-Regeltexte https://www.pfungen.ch/abfallsammlung (gleiche Daten).
+# Sonderabfallmobil: PDF nennt Donnerstag, 25.2.2027 (stimmt mit dem Kalender), die Website «Freitag, 25. Februar».
+collections:
+  # Hauskehricht und Sperrgut jeden Dienstag; 2027 fällt kein Feiertag auf einen Dienstag
+  # (Ausnahmetabelle der Website ist leer).
+  waste:
+    - schedule: &kehricht
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule: *kehricht
+
+  # Grünabfuhr (kostenpflichtig, auf Anmeldung): alle 14 Tage am Mittwoch, 6.1. bis 22.12.2027,
+  # dazu die kostenlose Weihnachtsbaumsammlung am Freitag, 8.1.2027.
+  organic:
+    - schedule:
+        - every other Wednesday from 2027-01-06 until 2027-12-22
+        - 2027-01-08
+
+  # Häckseltouren jeweils am Montag, Verschiebungen witterungsbedingt möglich
+  chipping_service:
+    - schedule:
+        - 2027-02-22
+        - 2027-03-22
+        - 2027-05-03
+        - 2027-08-16
+        - 2027-09-20
+        - 2027-10-18
+        - 2027-11-15
+
+  # Mobile Sonderabfallsammlung (Haushalte)
+  special:
+    - schedule:
+        - 2027-02-25
+      station: "Werkhof, Dorfstrasse 2, 8422 Pfungen, 08.00-11.30 Uhr"
+
+exclude:
+  - holidays
