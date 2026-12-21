@@ -379,3 +379,4 @@ docs/**/*.quarto_ipynb
 !csv/liestal/liestal_stationen.csv
 !csv/lindau/lindau_stationen.csv
 !csv/sorengo/sorengo_stationen.csv
+!csv/vezia/vezia_stationen.csv
