@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"val-mara",6818,"Ecocentro Melano",True,True,True,True,"Via Guasto 5, 6818 Melano (Area a libero accesso: Alu/Blech, Batterien, Öl, PET, Textilien/Schuhe, Glas; Sommer Apr-Nov Mo 9-11, Mi/Do 16-19, Sa 9-12 und 16-18; Winter Dez-Mär Mo 9-11, Mi 16-19, Do 16-18, Sa 9-12; an Feiertagen geschlossen)"
+"val-mara",6817,"Ecopunto Maroggia, Piazza del Lavatoio",False,True,True,True,"Piazza del Lavatoio, 6817 Maroggia (Alu/Blech, Batterien, Kunststoff, PET, Textilien/Schuhe, Glas)"
+"val-mara",6817,"Ecopunto Maroggia, Via Ressiga",False,True,True,True,"Via Ressiga, 6817 Maroggia (Alu/Blech, PET, Textilien/Schuhe, Glas)"
+"val-mara",6821,"Piazzale Valletta Rovio",True,True,True,True,"Piazzale Valletta, 6821 Rovio (Alu/Blech, Batterien, Öl, PET, Textilien/Schuhe, Glas; Mi 13.30-17, Sa 10-17; nur Haushalte aus Rovio)"
