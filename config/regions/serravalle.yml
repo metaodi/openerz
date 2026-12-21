@@ -1,0 +1,24 @@
+region: serravalle
+name: "Serravalle"
+canton: TI
+bfs: 5050
+area_label: Malvaglia, Ludiano, Semione
+places: [Malvaglia, Ludiano, Semione]
+zip: 6713
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan): ganzjährig Di+Fr.
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertage: Die CNU publiziert keine Feiertagsregel. Im Kalender 2026 von Biasca fällt die Abfuhr an Feiertagen aus
+# (Ersatz am Di nach einem Montags-Feiertag, sonst am Werktag davor). Ob das für diese Gemeinde gilt, ist nicht belegt:
+# Termine an Feiertagen werden deshalb ohne Ersatz weggelassen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+
+exclude:
+  - holidays # Feiertage TI (config/holidays.yml), ohne Ersatz

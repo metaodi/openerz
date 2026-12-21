@@ -213,6 +213,7 @@ docs/**/*.quarto_ipynb
 !csv/glarus-nord/glarus-nord_stationen.csv
 !csv/altdorf-ur/altdorf-ur_stationen.csv
 !csv/andermatt/andermatt_stationen.csv
+!csv/manno/manno_stationen.csv
 !csv/attinghausen/attinghausen_stationen.csv
 !csv/buerglen-ur/buerglen-ur_stationen.csv
 !csv/erstfeld/erstfeld_stationen.csv
@@ -246,6 +247,7 @@ docs/**/*.quarto_ipynb
 !csv/domleschg/domleschg_stationen.csv
 !csv/felsberg/felsberg_stationen.csv
 !csv/flerden/flerden_stationen.csv
+!csv/bioggio/bioggio_stationen.csv
 !csv/masein/masein_stationen.csv
 !csv/muntogna-da-schons/muntogna-da-schons_stationen.csv
 !csv/scharans/scharans_stationen.csv
@@ -282,6 +284,7 @@ docs/**/*.quarto_ipynb
 !csv/dielsdorf/dielsdorf_stationen.csv
 !csv/faellanden/faellanden_stationen.csv
 !csv/fehraltorf/fehraltorf_stationen.csv
+!csv/castel-san-pietro/castel-san-pietro_stationen.csv
 !csv/neerach/neerach_stationen.csv
 !csv/niederhasli/niederhasli_stationen.csv
 !csv/niederweningen/niederweningen_stationen.csv
@@ -302,6 +305,9 @@ docs/**/*.quarto_ipynb
 !csv/preverenges/preverenges_stationen.csv
 !csv/avenches/avenches_stationen.csv
 !csv/martigny/martigny_stationen.csv
+!csv/coldrerio/coldrerio_stationen.csv
+!csv/novazzano/novazzano_stationen.csv
+!csv/stabio/stabio_stationen.csv
 !csv/le-landeron/le-landeron_stationen.csv
 !csv/mont-vully/mont-vully_stationen.csv
 !csv/boesingen/boesingen_stationen.csv
@@ -380,3 +386,7 @@ docs/**/*.quarto_ipynb
 !csv/schwyz/schwyz_stationen.csv
 !csv/ostermundigen/ostermundigen_stationen.csv
 !csv/lindau/lindau_stationen.csv
+!csv/sorengo/sorengo_stationen.csv
+!csv/val-mara/val-mara_stationen.csv
+!csv/riviera/riviera_stationen.csv
+!csv/vezia/vezia_stationen.csv

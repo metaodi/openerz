@@ -1,0 +1,49 @@
+region: coldrerio
+name: Coldrerio
+canton: TI
+bfs: 5251
+places: [Coldrerio]
+zip: 6877
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.coldrerio.ch/Calendario-ecologico-2027-f120f300 (Calendario ecologico 2027, PDF, 4 Seiten)
+# und https://www.coldrerio.ch/Ecocentro-comunale-f12121b4 (HTML mit denselben Terminen). Verband: ACR.
+# RSU (sacchi ufficiali): jeden Montag und Donnerstag; an Feiertagen Verschiebung auf Dienstag bzw. Freitag.
+#   Feiertage 2027 auf Mo/Do: Ostermontag 29.3. -> Di 30.3.; Auffahrt 6.5. -> Fr 7.5.; Pfingstmontag 17.5. -> Di 18.5.;
+#   Fronleichnam 27.5. -> Fr 28.5.; Allerheiligen 1.11. -> Di 2.11. (die Quelle nennt keine konkreten Ersatzdaten).
+# Scarti verdi a domicilio (gegen Gebühr, Adhesivi/Fascette): feste Dienstage, siehe unten.
+#   Das PDF nennt «24 novembre» (Mi), die HTML-Seite und der Dienstagsrhythmus sprechen für Di 23.11.: 23.11. übernommen.
+# Rifiuti speciali: nur an zwei Terminen im Ecocentro (Di 8:00-9:00).
+# Nicht übernommen: Ecocentro-Öffnungszeiten (als Station), Umido (nur Container im Ecocentro, kein Abholkalender).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-02-09
+        - 2027-03-09
+        - 2027-04-13
+        - 2027-05-04
+        - 2027-06-08
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-09
+        - 2027-11-23
+        - 2027-12-14
+  special:
+    - schedule:
+        - 2027-03-02
+        - 2027-09-14
+      station: "Ecocentro, Via Sant'Apollonia 41a, 6877 Coldrerio"

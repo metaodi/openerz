@@ -1,0 +1,52 @@
+region: bioggio
+name: "Bioggio"
+canton: TI
+bfs: 5151
+area_label: Bioggio, Bosco Luganese, Cimo, Iseo
+places: [Bosco Luganese, Cimo, Iseo]
+zip: 6934
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Calendario ecologico 2027 (PDF, 16 S.)
+# https://www.bioggio.ch/Calendario-ecologico-2027-88e68f00?i=1
+# Giro verde (Vegetali) alle 14 Tage am Dienstag (nur Tonnen mit Jahresvignette), Wochen 2-52;
+# 29.6. (Ss. Pietro e Paolo, Ecocentro chiuso) auf Mittwoch 30.6. verschoben.
+# RSU, Papier, Glas etc. nur an Ecopunti (siehe Stationen), Ingombranti im Ecocentro Strecce.
+collections:
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-30 # Mittwoch statt Di 29.6. (Ss. Pietro e Paolo)
+        - 2027-07-13
+        - 2027-07-27
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-07
+        - 2027-12-21
+      exclude: ~
+
+  special:
+    - schedule:
+        - 2027-05-12
+      exclude: ~
+      station: "Via alla Fabbrica, Bioggio, 8:00-9:00"

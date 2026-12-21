@@ -1,0 +1,66 @@
+region: sorengo
+name: Sorengo
+canton: TI
+bfs: 5225
+zip: 6924
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Sorengo (TI, Bezirk Lugano), Assolo-CMS, Verband ACR.
+# Quelle: Calendario ecologico 2027 (PDF, 11.12.2026),
+# https://www.sorengo.ch/Calendario-ecologico-2027-da89e800?i=1 (Seite https://www.sorengo.ch/Raccolta-rifiuti)
+# Haustürabfuhr nur für Grüngut (Giro verde) und Sperrgut, jeweils dienstags, Bereitstellung 7-9 Uhr.
+# Kehricht (RSU), Papier und Glas: Unterflurcontainer ohne Abfuhrtermine (nicht im Kalender).
+# Ecocentro Via Ponte Tresa: Zugang mit Ecocard, Mo-Fr 7-12 und 13.30-19 Uhr, Sa 9-12 und 13.30-18 Uhr.
+# Laut Kalender keine Abfuhr an Feiertagen; 2027 fällt keiner der Termine auf einen Feiertag (alles Dienstage).
+collections:
+  # Giro verde (Grünabfälle), zweimal im Monat, im Januar und Februar nur einmal.
+  organic:
+    - schedule:
+        - 2027-01-19
+        - 2027-02-16
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-20
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-12
+        - 2027-10-26
+        - 2027-11-09
+        - 2027-11-23
+        - 2027-12-14
+        - 2027-12-28
+      description: Giro verde (Haustürabfuhr), Bereitstellung 7.00-9.00 Uhr
+
+  bulky_goods:
+    - schedule:
+        - 2027-02-02
+        - 2027-09-14
+      description: Rifiuti ingombranti (Haustürabfuhr), Bereitstellung 7.00-9.00 Uhr am Strassenrand
+    - schedule:
+        - 2027-05-12
+        - 2027-11-10
+      description: Scambio dell'usato und Sperrgut-Mulden, Ecocentro Via Ponte Tresa, 8.00-17.00 Uhr
+
+  # Rifiuti speciali (ACR) und Elektro-/Elektronikgeräte (Fratelli Maffi SA), Ecocentro Via Ponte Tresa
+  special:
+    - schedule:
+        - 2027-03-12
+      description: Sonderabfälle (ACR) und Elektrogeräte, Ecocentro Via Ponte Tresa, 9.30-10.30 Uhr
+    - schedule:
+        - 2027-09-22
+      description: Sonderabfälle (ACR) und Elektrogeräte, Ecocentro Via Ponte Tresa, 11.00-12.00 Uhr
+
+# Feiertage 2027
+exclude:
+  - holidays
