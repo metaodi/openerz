@@ -106,6 +106,7 @@ csv/**/*.ics
 !csv/wallisellen/wallisellen_stationen.csv
 !csv/weggis/weggis_stationen.csv
 !csv/wettswil/wettswil_stationen.csv
+!csv/weiningen-zh/weiningen-zh_stationen.csv
 !csv/wetzikon/wetzikon_stationen.csv
 !csv/wiesendangen/wiesendangen_stationen.csv
 !csv/wil-zh/wil-zh_stationen.csv
