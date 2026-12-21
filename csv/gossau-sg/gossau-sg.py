@@ -53,19 +53,21 @@ ICS_URL = 'https://zab.citymobile.ch/appl/ical.php?apid={apid}'
 # the server limits the requests: pause between the downloads
 DELAY = 2
 
-WASTE_DESCRIPTION = (
-    'Nur Gewerbecontainer und Sperrgut. Haushalte entsorgen Säcke täglich im '
-    'Kehricht-Unterflurbehälter (UFB). Bereitstellung bis 7.00 Uhr'
-)
-DEGENAU_DESCRIPTION = (
-    'Gewerbecontainer Degenau und Sperrgut. Haushalte entsorgen Säcke täglich im '
-    'Kehricht-Unterflurbehälter (UFB). Bereitstellung bis 7.00 Uhr'
-)
+UFB_NOTE = 'Haushalte entsorgen Säcke täglich im Kehricht-Unterflurbehälter (UFB). Bereitstellung bis 7.00 Uhr'
+# the Kehricht collection only serves business containers and bulky goods: one description per waste type
+WASTE_DESCRIPTION = {
+    'waste': f'Nur Gewerbecontainer. {UFB_NOTE}',
+    'bulky_goods': 'Sperrgut, Bereitstellung bis 7.00 Uhr',
+}
+DEGENAU_DESCRIPTION = {
+    'waste': f'Nur Gewerbecontainer Degenau. {UFB_NOTE}',
+    'bulky_goods': 'Sperrgut, Bereitstellung bis 7.00 Uhr',
+}
 ORGANIC_DESCRIPTION = 'Gebührenpflichtig, Bereitstellung bis 7.00 Uhr in Grüncontainer an den Sammelstellen'
 CHIPPING_DESCRIPTION = 'Häckseldienst, gebührenpflichtig, Anmeldung bei der Beratungsstelle der Gemeinde'
 PAPER_DESCRIPTION = 'Papier und Karton getrennt bündeln, Bereitstellung vor 7.00 Uhr'
 
-# feed: (apid, expected title of the events, waste types, description)
+# feed: (apid, expected title of the events, waste types, description: text or dict per waste type)
 FEEDS = {
     'waste_gossau': (269019599, 'Kehrichtsammlung Gossau Nord', ['waste', 'bulky_goods'], WASTE_DESCRIPTION),
     'waste_degenau': (1847422605, 'Kehrichtsammlung Gewerbecontainer Degenau', ['waste', 'bulky_goods'], DEGENAU_DESCRIPTION),
@@ -144,7 +146,7 @@ try:
                         'zip': zip_code,
                         'col_date': col_date.isoformat(),
                         'waste_type': waste_type,
-                        'description': description,
+                        'description': description[waste_type] if isinstance(description, dict) else description,
                     })
 
     rows = cache.merge_with_cache(config, new_rows)
