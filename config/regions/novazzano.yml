@@ -1,0 +1,27 @@
+region: novazzano
+name: Novazzano
+canton: TI
+bfs: 5260
+places: [Novazzano]
+zip: 6883
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.novazzano.ch/gestione-rifiuti/ (HTML) und Libretto «Ecocentro e info rifiuti 2027» (PDF,
+# https://www.novazzano.ch/wp-content/uploads/2026/12/Libretto-ecocentro-2027_compressed.pdf). Verband: ACR.
+# RSU (sacchi ufficiali arancio, Haustür): jeden Dienstag und Freitag ab 08:00. Fällt ein Tag auf einen Feiertag,
+#   wird die Abfuhr auf den Vortag vorgezogen (Säcke dann bis 07:00 bereitstellen).
+#   Feiertage 2027 auf Di/Fr: Neujahr Fr 1.1. -> Do 31.12.2026 (ausserhalb des Zeitraums, daher nicht im Kalender);
+#   Dreikönig Mi (kein Ersatz); Josefstag Fr 19.3. -> Do 18.3.; Karfreitag gilt im Tessin nicht;
+#   1. Mai Sa; Fronleichnam Do 27.5.; Peter und Paul Di 29.6. -> Mo 28.6.; Allerheiligen Mo; Mariä Empfängnis Mi;
+#   Weihnachten Sa. Die Quelle nennt keine konkreten Ersatzdaten, sie sind aus der Regel abgeleitet.
+# Alle anderen Fraktionen (Papier, Glas, Metall, Öl, Textilien, Grüngut ...) nur im Ecocentro (Station).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: previous day
+      exclude:
+        - holidays

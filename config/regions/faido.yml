@@ -1,0 +1,49 @@
+region: faido
+name: "Faido"
+canton: TI
+bfs: 5072
+area_label: Fraktionen
+places: [Chironico, Nivo, Chiggiogna, Lavorgo, Rossura, Prodor, Carì, Molare, Campello, Calpiogna, Traversa, Osco, Mairengo]
+zip: 6760
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan), Gebiete = Fraktionsgruppen.
+# Prodor steht nur im Sommerplan (Mo/Do), im Winter ohne Angabe: Winter wie Rossura (Do) angenommen.
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertage: Die CNU publiziert keine Feiertagsregel. Im Kalender 2026 von Biasca fällt die Abfuhr an Feiertagen aus
+# (Ersatz am Di nach einem Montags-Feiertag, sonst am Werktag davor). Ob das für diese Gemeinde gilt, ist nicht belegt:
+# Termine an Feiertagen werden deshalb ohne Ersatz weggelassen.
+collections:
+  waste:
+    - area: Faido
+      schedule:
+        - weekly every Monday
+        - weekly every Wednesday
+        - weekly every Friday
+    - area: Chironico, Nivo
+      schedule:
+        - every Monday from 2027-01-01 until 2027-06-06
+        - every Monday from 2027-08-30 until 2027-12-31
+        - every Monday from 2027-06-07 until 2027-08-27
+        - every Thursday from 2027-06-07 until 2027-08-27
+    - area: Chiggiogna, Lavorgo
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+    - area: Traversa, Osco, Mairengo
+      schedule:
+        - every Wednesday from 2027-01-01 until 2027-06-06
+        - every Wednesday from 2027-08-30 until 2027-12-31
+        - every Monday from 2027-06-07 until 2027-08-27
+        - every Thursday from 2027-06-07 until 2027-08-27
+    - area: Rossura, Prodor, Carì, Molare, Campello, Calpiogna
+      schedule:
+        - every Thursday from 2027-01-01 until 2027-06-06
+        - every Thursday from 2027-08-30 until 2027-12-31
+        - every Monday from 2027-06-07 until 2027-08-27
+        - every Thursday from 2027-06-07 until 2027-08-27
+
+exclude:
+  - holidays # Feiertage TI (config/holidays.yml), ohne Ersatz

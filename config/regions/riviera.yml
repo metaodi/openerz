@@ -1,0 +1,31 @@
+region: riviera
+name: "Riviera"
+canton: TI
+bfs: 5287
+area_label: Cresciano und übrige Quartiere
+places: [Cresciano, Iragna, Lodrino, Osogna, Prosito]
+zip: 6703
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU; Calendario ecologico 2027 Comune di Riviera
+# https://www.comuneriviera.ch/Calendario-ecologico-2027-ca745300 (nennt Sammeltage «sacco rosso», keine Feiertagsregel).
+# Papier (CNU-Plan nur 2026) nicht enthalten.
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertage: Die CNU publiziert keine Feiertagsregel. Im Kalender 2026 von Biasca fällt die Abfuhr an Feiertagen aus
+# (Ersatz am Di nach einem Montags-Feiertag, sonst am Werktag davor). Ob das für diese Gemeinde gilt, ist nicht belegt:
+# Termine an Feiertagen werden deshalb ohne Ersatz weggelassen.
+collections:
+  waste:
+    - area: Cresciano
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+    - area: Iragna, Lodrino, Osogna, Prosito
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+
+exclude:
+  - holidays # Feiertage TI (config/holidays.yml), ohne Ersatz

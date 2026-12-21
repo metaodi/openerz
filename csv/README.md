@@ -14,11 +14,13 @@ There are two entities needed for each municipality:
 The calendar must be available as CSV with the following structure to ensure the seamless import in the database:
 
 1. `region`, region/municipality of the waste collection
+    - `acquarossa`
     - `adligenswil`
     - `adliswil`
     - `aesch-bl`
     - `aesch-zh`
     - `affeltrangen`
+    - `airolo`
     - `albula-alvra`
     - `alpnach`
     - `altdorf-ur`
@@ -41,6 +43,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `basel`
     - `bassersdorf`
     - `beckenried`
+    - `bedretto`
     - `benken-zh`
     - `berg-am-irchel`
     - `berg-sg`
@@ -52,10 +55,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bettlach`
     - `bettwiesen`
     - `bever`
+    - `biasca`
     - `biel`
+    - `bioggio`
     - `birmensdorf`
     - `birwinken`
     - `bischofszell`
+    - `blenio`
     - `boesingen`
     - `bonaduz`
     - `bonstetten`
@@ -79,11 +85,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `burgdorf`
     - `bussnang`
     - `carouge`
+    - `castel-san-pietro`
     - `cazis`
     - `celerina`
     - `cham`
     - `champoz`
     - `chur`
+    - `coldrerio`
     - `collombey-muraz`
     - `corminboeuf`
     - `cornaux`
@@ -96,6 +104,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `daeniken`
     - `daenikon`
     - `dallenwil`
+    - `dalpe`
     - `develier`
     - `dielsdorf`
     - `dierikon`
@@ -131,6 +140,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `eschert`
     - `evionnaz`
     - `faellanden`
+    - `faido`
     - `fehraltorf`
     - `felben-wellhausen`
     - `felsberg`
@@ -153,6 +163,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gerlafingen`
     - `geroldswil`
     - `gersau`
+    - `giornico`
     - `gisikon`
     - `giswil`
     - `givisiez`
@@ -256,6 +267,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `maienfeld`
     - `malters`
     - `mammern`
+    - `manno`
     - `marly`
     - `marthalen`
     - `martigny`
@@ -292,6 +304,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `neunforn`
     - `niederhasli`
     - `niederweningen`
+    - `novazzano`
     - `nuerensdorf`
     - `oberaegeri`
     - `oberdorf-nw`
@@ -305,6 +318,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `opfikon`
     - `ossingen`
     - `ostermundigen`
+    - `personico`
     - `pfaeffikon`
     - `pfeffingen`
     - `pfyn`
@@ -312,10 +326,12 @@ The calendar must be available as CSV with the following structure to ensure the
     - `plaffeien`
     - `plasselb`
     - `plateau-de-diesse`
+    - `pollegio`
     - `pont-la-ville`
     - `pontresina`
     - `porrentruy`
     - `preverenges`
+    - `quinto`
     - `ramsen`
     - `raperswilen`
     - `rapperswil-jona`
@@ -334,6 +350,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `riehen`
     - `rifferswil`
     - `risch`
+    - `riviera`
     - `roches-be`
     - `roggwil-tg`
     - `romanshorn`
@@ -384,6 +401,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `seedorf-ur`
     - `seelisberg`
     - `seon`
+    - `serravalle`
     - `seuzach`
     - `sierre`
     - `silenen`
@@ -395,10 +413,12 @@ The calendar must be available as CSV with the following structure to ensure the
     - `solothurn`
     - `sommeri`
     - `sonvilier`
+    - `sorengo`
     - `sorens`
     - `speicher`
     - `spiringen`
     - `st-moritz`
+    - `stabio`
     - `stadel`
     - `staefa`
     - `stallikon`
@@ -429,6 +449,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `thundorf`
     - `thusis`
     - `tobel-taegerschen`
+    - `torricella-taverne`
     - `tramelan`
     - `trin`
     - `trogen`
@@ -451,6 +472,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `uttwil`
     - `val-de-charmey`
     - `val-de-travers`
+    - `val-mara`
     - `valbirse`
     - `vallon`
     - `vaulruz`
@@ -458,6 +480,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `vernier`
     - `verossaz`
     - `vevey`
+    - `vezia`
     - `villars-sur-glane`
     - `villeret`
     - `villorsonnens`
@@ -557,6 +580,7 @@ The collection stations must be available as CSV with the following structure:
     - `bettwiesen`
     - `bever`
     - `biel`
+    - `bioggio`
     - `birmensdorf`
     - `boesingen`
     - `bonstetten`
@@ -574,11 +598,13 @@ The collection stations must be available as CSV with the following structure:
     - `buochs`
     - `burgdorf`
     - `carouge`
+    - `castel-san-pietro`
     - `cazis`
     - `celerina`
     - `cham`
     - `champoz`
     - `chur`
+    - `coldrerio`
     - `collombey-muraz`
     - `corminboeuf`
     - `cottens-fr`
@@ -706,6 +732,7 @@ The collection stations must be available as CSV with the following structure:
     - `maennedorf`
     - `maienfeld`
     - `malters`
+    - `manno`
     - `marly`
     - `martigny`
     - `masein`
@@ -735,6 +762,7 @@ The collection stations must be available as CSV with the following structure:
     - `neuheim`
     - `niederhasli`
     - `niederweningen`
+    - `novazzano`
     - `nuerensdorf`
     - `oberaegeri`
     - `oberdorf-nw`
@@ -769,6 +797,7 @@ The collection stations must be available as CSV with the following structure:
     - `riehen`
     - `rifferswil`
     - `risch`
+    - `riviera`
     - `roches-be`
     - `romont-be`
     - `romont-fr`
@@ -816,10 +845,12 @@ The collection stations must be available as CSV with the following structure:
     - `sisikon`
     - `solothurn`
     - `sonvilier`
+    - `sorengo`
     - `sorens`
     - `speicher`
     - `spiringen`
     - `st-moritz`
+    - `stabio`
     - `stadel`
     - `staefa`
     - `stallikon`
@@ -854,12 +885,14 @@ The collection stations must be available as CSV with the following structure:
     - `uster`
     - `val-de-charmey`
     - `val-de-travers`
+    - `val-mara`
     - `valbirse`
     - `vallon`
     - `vaulruz`
     - `vernier`
     - `verossaz`
     - `vevey`
+    - `vezia`
     - `villars-sur-glane`
     - `villeret`
     - `villorsonnens`
@@ -1026,6 +1059,24 @@ Further municipalities of Lower Valais only publish rules on their websites, the
 Evionnaz ([waste page](https://www.evionnaz.ch/fr/dechets-38.html): waste on Friday, Thursday on holidays), Massongex ([waste page](https://www.massongex.ch/infos-pratiques/gestion-des-dechets/): waste on Wednesday in Massongex and Monday in Daviaz, paper on the 1st Thursday), Riddes ([waste page](https://riddes.ch/fr/dechets), Megaphone, only readable with JavaScript: waste on Monday, the six paper collections of 2027 are not yet published), Vernayaz ([door-to-door collection](https://www.vernayaz.ch/fr/ramassages-porte-a-porte-fp99561): waste on Thursday, Wednesday on holidays) and Vérossaz ([practical information](https://verossaz.ch/pratique1.php): waste on Monday, Tuesday on holidays).
 In Collombey-Muraz ([paper collection](https://www.collombey-muraz.ch/commune/collecte-papier-1921.html), 1st and 3rd Wednesday), Saint-Léonard ([waste page](https://st-leonard.ch/pratique/infos-utiles/gestion-des-dechets/), 1st Wednesday), Saxon ([waste page](https://www.saxon.ch/collecte-des-dechets/), 1st Monday, flyer of the year) and Sierre ([paper and cardboard](https://www.sierre.ch/vie-quotidienne/dechets/jeter-ou-et-quoi/ramassage-papiers-et-cartons/), 1st Wednesday, Christmas trees on the first Thursday after 6 January) the household waste goes into underground containers (moloks), only paper and cardboard are collected door to door.
 The stations come from the lists of the municipalities or from [recycling-map.ch](https://recycling-map.ch) (Massongex, Saxon, Sierre).
+
+### Canton of Ticino
+
+Most municipalities of Ticino have no door-to-door collection of household waste (underground containers, ecopoints and ecocentres), only green waste, paper or bulky goods are collected at the door.
+The first municipalities are maintained as rules with explicit dates for 2027:
+Bioggio ([Calendario ecologico 2027](https://www.bioggio.ch/Calendario-ecologico-2027-88e68f00?i=1): green waste every second Tuesday, special waste, ecopoints as stations),
+Castel San Pietro ([Informativa 2027](https://www.castelsanpietro.ch/Riorganizzazione-rifiuti-ingombranti-e-scarti-vegetali-Calendario-2027-2cf1cb00): paper on six Saturdays, special waste, recycling points),
+Coldrerio ([Calendario ecologico 2027](https://www.coldrerio.ch/Calendario-ecologico-2027-f120f300): household waste on Monday and Thursday, green waste, special waste, ecocentre),
+Manno ([Calendario rifiuti 2027](https://www.manno.ch/dam/jcr:a7366feb-86a4-4c30-866a-881eb4cc6112/Calendario-20rifiuti-202027.pdf): paper and green waste on Tuesdays, bulky goods),
+Sorengo ([Calendario ecologico 2027](https://www.sorengo.ch/Calendario-ecologico-2027-da89e800?i=1): green waste, bulky goods, second-hand exchange, special waste, ecocentre) and
+Torricella-Taverne (green waste and bulky goods from the iCalendar export of the events on the website, e.g. [`?method=ical&id=33780`](https://www.torricella-taverne.ch/?method=ical&id=33780)).
+Further municipalities are maintained as rules from the rule texts of their websites:
+Novazzano ([waste page](https://www.novazzano.ch/gestione-rifiuti/): household waste on Tuesday and Friday, the day before on holidays, ecocentre),
+Stabio ([changes from 1 January 2027](https://www.stabio.ch/servizi/ambiente-e-territorio/gestione-rifiuti): household waste on Tuesday, green waste on Monday from March to June and September to November, holiday rules from the calendar of 2026, ecocentre),
+Val Mara ([household waste](https://www.valmara.ch/Rifiuti-solidi-urbani): areas `Maroggia` and `Melano`, no collection on holidays, special waste) and
+Vezia ([waste page](https://www.vezia.ch/Eliminazione-rifiuti-85065000): only the two collections of bulky goods, ecocentre Breganzona).
+The 13 municipalities of the [CNU Biasca e Valli](https://www.cnu.ch/Raccolta-RSU-db0a4400) (Acquarossa, Airolo, Bedretto, Biasca, Blenio, Dalpe, Faido, Giornico, Personico, Pollegio, Quinto, Riviera, Serravalle) are maintained as rules from the summer and winter plan of the household waste collection (weekdays per village as areas, summer service 7 June to 27 August 2027, no collection on holidays; in Biasca shifted as in its calendar of 2026); paper is missing (plan of 2027 not yet published).
+The research of all 100 municipalities of Ticino is in `research/gemeinden.csv`.
 
 ### Meilen and Küsnacht ZH
 

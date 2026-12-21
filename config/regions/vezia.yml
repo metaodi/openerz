@@ -1,0 +1,23 @@
+region: vezia
+name: Vezia
+canton: TI
+bfs: 5231
+zip: 6943
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Vezia (TI, Bezirk Lugano), Assolo-CMS, Verband ACR.
+# Quelle: https://www.vezia.ch/Eliminazione-rifiuti-85065000 (Stand 5.11.2026, Abschnitt «Raccolta rifiuti ingombranti»)
+# Abholung nur für Sperrgut (ingombranti), 2x pro Jahr donnerstags, Bereitstellung ab 19 Uhr am Vorabend.
+# Kehricht (gelbe Gemeindesäcke) wird di und sa aus Containern geleert (keine Haustürabfuhr), deshalb nicht aufgenommen.
+# Papier, Glas, Metall, Grüngut, Textilien, Öle und Sonderabfälle: Ecocentro Breganzona der Stadt Lugano (Ecocard).
+collections:
+  bulky_goods:
+    - schedule:
+        - 2027-04-15
+        - 2027-10-14
+      description: Rifiuti ingombranti (Abholung), Bereitstellung ab 19.00 Uhr am Vorabend
+
+exclude:
+  - holidays

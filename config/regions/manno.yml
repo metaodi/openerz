@@ -1,0 +1,67 @@
+region: manno
+name: Manno
+canton: TI
+bfs: 5194
+zip: 6928
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Calendario raccolta rifiuti 2027 (Comune di Manno)
+# https://www.manno.ch/dam/jcr:a7366feb-86a4-4c30-866a-881eb4cc6112/Calendario-20rifiuti-202027.pdf
+# Gesammelt wird in der Wohnzone oberhalb der Kantonsstrasse (Gebinde der Gemeinde), RSU in Unterflurcontainern.
+# «Se festivo il giorno seguente»: Dienstag 29.6. (Peter und Paul) ist im PDF auf Mittwoch 30.6. verschoben.
+# Termine ab 2028 (11.1.2028 Papier und Grüngut) liegen ausserhalb von end_date.
+
+collections:
+  # Carta e cartone (Gebinde 140 l), zweimal pro Monat am Dienstag
+  paper:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-30 # Mittwoch, 29.6. (Peter und Paul) ist Feiertag
+        - 2027-07-13
+        - 2027-07-27
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+
+  # Rifiuti da giardino (grüne Tonne 240 l mit Vignette)
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - weekly every Tuesday from 2027-04-01 until 2027-11-30
+        - 2027-06-30 # Mittwoch, 29.6. (Peter und Paul) ist Feiertag
+        - 2027-12-14
+        - 2027-12-28
+      exclude:
+        - 2027-06-29
+
+  # Rifiuti ingombranti: Deponieren an den Sammelstellen am Abfuhrtag bis 7.30 Uhr
+  bulky_goods:
+    - schedule:
+        - 2027-04-21
+        - 2027-10-20
