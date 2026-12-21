@@ -397,3 +397,5 @@ docs/**/*.quarto_ipynb
 !csv/riviera/riviera_stationen.csv
 !csv/vezia/vezia_stationen.csv
 !csv/schlatt-zh/schlatt-zh_stationen.csv
+||||||| de10842
+!csv/pfungen/pfungen_stationen.csv
