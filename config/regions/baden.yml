@@ -1,0 +1,150 @@
+region: baden
+name: Baden
+canton: AG
+bfs: 4021
+# Feiertage im Bezirk Baden (ohne Bergdietikon): ohne Berchtoldstag, Mariä Himmelfahrt, Allerheiligen und
+# Mariä Empfängnis (SECO, Feiertage Schweiz, Stand 12.12.2024)
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+area_label: Ost, West und Turgi
+# Gebiete: Ost (Altstadt, Baden Nord, Bäder / Römer, Burghalde, Innenstadt, Kreuzliberg, Limmat rechts, Martinsberg),
+# West (Allmend, Baldegg, Dättwil, Kappelerhof, Meierhof, Münzlishausen, Rütihof), Turgi
+places: [Allmend, Baldegg, Dättwil, Kappelerhof, Meierhof, Münzlishausen, Rütihof, Turgi]
+zip: 5400
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Stadt Baden (Text-PDF, 2 Seiten)
+# https://www.baden.ch/_doc/7389700
+# Übersicht: https://www.baden.ch/abfall-entsorgung/96679
+# Die Verschiebungen stehen in der Verschiebungstabelle des Kalenders. Neujahr (Fr 1.1.) ist dort nicht
+# aufgeführt, deshalb gibt es für Ost und Turgi am 1.1. einen regulären Termin.
+collections:
+  # Hauskehricht: Ost freitags, West montags, Turgi freitags
+  waste:
+    - area: Ost
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2027-03-25 # Ersatz für Karfreitag
+      exclude:
+        - 2027-03-26 # Karfreitag
+    - area: West
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-31 # Ersatz für Ostermontag
+        - 2027-05-19 # Ersatz für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: Turgi
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2027-03-25 # Ersatz für Karfreitag
+      exclude:
+        - 2027-03-26 # Karfreitag
+
+  # Sperrgut (mit Gebührenmarke) wird am Kehrichtabfuhrtag mitgenommen
+  bulky_goods:
+    - area: Ost
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2027-03-25
+      exclude:
+        - 2027-03-26
+    - area: West
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-31
+        - 2027-05-19
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+    - area: Turgi
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2027-03-25
+      exclude:
+        - 2027-03-26
+
+  # Grüngut: Ost donnerstags, West dienstags, Turgi mittwochs (ganzjährig angenommen)
+  organic:
+    - area: Ost
+      schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-07 # Ersatz für Auffahrt
+        - 2027-05-28 # Ersatz für Fronleichnam
+      exclude:
+        - 2027-05-06 # Auffahrt
+        - 2027-05-27 # Fronleichnam
+    - area: West
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+    - area: Turgi
+      schedule:
+        - every Wednesday from 2027-01-01 until 2027-12-31
+
+  # Altpapier: Samstage (Ost und West gemeinsam, Turgi eigene Daten)
+  paper:
+    - area: Ost
+      schedule:
+        - 2027-01-16
+        - 2027-02-27
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-08-14
+        - 2027-09-25
+        - 2027-10-30
+        - 2027-12-04
+    - area: West
+      schedule:
+        - 2027-01-16
+        - 2027-02-27
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-08-14
+        - 2027-09-25
+        - 2027-10-30
+        - 2027-12-04
+    - area: Turgi
+      schedule:
+        - 2027-01-16
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-09-25
+        - 2027-12-04
+
+  # Karton: Ost donnerstags, West freitags, Turgi samstags (8x bzw. 5x pro Jahr)
+  cardboard:
+    - area: Ost
+      schedule:
+        - 2027-01-14
+        - 2027-02-25
+        - 2027-04-22
+        - 2027-06-24
+        - 2027-08-12
+        - 2027-09-23
+        - 2027-10-28
+        - 2027-12-02
+    - area: West
+      schedule:
+        - 2027-01-15
+        - 2027-02-26
+        - 2027-04-23
+        - 2027-06-25
+        - 2027-08-13
+        - 2027-09-24
+        - 2027-10-29
+        - 2027-12-03
+    - area: Turgi
+      schedule:
+        - 2027-01-16
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-09-25
+        - 2027-12-04
+
+  # Altmetallsammlung an den üblichen Kehrichtstandplätzen (ganze Stadt angenommen)
+  metal:
+    - schedule:
+        - 2027-04-07
