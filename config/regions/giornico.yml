@@ -1,0 +1,24 @@
+region: giornico
+name: "Giornico"
+canton: TI
+bfs: 5073
+area_label: Giornico und Bodio
+places: [Bodio]
+zip: 6745
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan)
+# Giornico Do, Bodio Mo+Fr (Mo zusätzlich Altersheim Giornico: nicht aufgenommen).
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertagsregel der CNU unbekannt: Termine auf Feiertagen unverändert gelassen.
+collections:
+  waste:
+    - area: Giornico
+      schedule:
+        - weekly every Thursday
+    - area: Bodio
+      schedule:
+        - weekly every Monday
+        - weekly every Friday

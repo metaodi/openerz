@@ -1,0 +1,21 @@
+region: acquarossa
+name: "Acquarossa"
+canton: TI
+bfs: 5048
+area_label: Fraktionen
+places: [Leontica, Lottigna, Largario, Ponto Valentino, Marolta, Castro, Prugiasco, Dongio, Corzoneso, Motto]
+zip: 6716
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan)
+# Di+Fr, in einzelnen Fraktionen nur Di oder nur Fr (Winter: Marolta nur Fr; Sommer: Motto nur Di).
+# Papier (CNU-Plan nur 2026) und Grüngut sind nicht enthalten.
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertagsregel der CNU unbekannt: Termine auf Feiertagen unverändert gelassen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday

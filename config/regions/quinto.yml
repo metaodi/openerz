@@ -1,0 +1,42 @@
+region: quinto
+name: "Quinto"
+canton: TI
+bfs: 5079
+area_label: Fraktionen
+places: [Ambrì, Piotta, Altanca, Deggio, Catto, Lurengo, Rodi, Prato Leventina, Varenzo]
+zip: 6777
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: CNU Biasca e Valli, Raccolta RSU (Tabelle Sommer-/Winterplan), Gebiete = Fraktionsgruppen.
+# Quinto und Fraktionen Sommer Mo+Do, Winter Mo; Area City Mo/Mi/Fr ganzjährig; Rodi Winter Mo+Fr; Prato Leventina Sommer Do, Winter Mi.
+# Varenzo steht nur im Winterplan (Mo): zur Gruppe Quinto gerechnet, im Sommer Mo+Do angenommen.
+# Sommerplan 7.6.–27.8.2027 (CNU-Schreiben vom 9.10.2026), sonst Winterplan.
+# Feiertagsregel der CNU unbekannt: Termine auf Feiertagen unverändert gelassen.
+collections:
+  waste:
+    - area: Area City Quinto
+      schedule:
+        - weekly every Monday
+        - weekly every Wednesday
+        - weekly every Friday
+    - area: Quinto, Ambrì, Piotta, Altanca, Deggio, Catto, Lurengo, Varenzo
+      schedule:
+        - every Monday from 2027-01-01 until 2027-06-06
+        - every Monday from 2027-08-30 until 2027-12-31
+        - every Monday from 2027-06-07 until 2027-08-27
+        - every Thursday from 2027-06-07 until 2027-08-27
+    - area: Rodi
+      schedule:
+        - every Monday from 2027-01-01 until 2027-06-06
+        - every Monday from 2027-08-30 until 2027-12-31
+        - every Friday from 2027-01-01 until 2027-06-06
+        - every Friday from 2027-08-30 until 2027-12-31
+        - every Monday from 2027-06-07 until 2027-08-27
+        - every Thursday from 2027-06-07 until 2027-08-27
+    - area: Prato Leventina
+      schedule:
+        - every Wednesday from 2027-01-01 until 2027-06-06
+        - every Wednesday from 2027-08-30 until 2027-12-31
+        - every Thursday from 2027-06-07 until 2027-08-27
