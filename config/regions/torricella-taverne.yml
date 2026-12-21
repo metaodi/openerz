@@ -1,0 +1,64 @@
+region: torricella-taverne
+name: Torricella-Taverne
+canton: TI
+bfs: 5227
+places: [Torricella, Taverne]
+zip: 6808
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: https://www.torricella-taverne.ch/?method=ical&id=33780 (Event «Rifiuti verdi 2027», Modern Events Calendar,
+# 40 Einzeltermine, jeweils Mittwoch; ICS-Zeiten sind 23:00 UTC des Vortags = ganztägig lokal) und
+# https://www.torricella-taverne.ch/?method=ical&id=33781 (Event «Rifiuti ingombranti», 11.5.2027), Stand 21.12.2026.
+# Grüngut: Gartenabfälle nur mit offizieller Banderole (fascetta), nur am Abfuhrtag ausstellen. Die Termine sind
+# unregelmässig (Januar nur 13.1., Feb-Sep wöchentlich, danach nur 22.9., 29.9., 13.10., 27.10., 10.11., 24.11., 15.12.)
+# und deshalb einzeln aufgeführt, kein Feiertag fällt auf einen Termin.
+# Nicht übernommen: Kehricht (Container), Papier/Karton und Glas/Metall (kein Termin bzw. keine Ecopunti publiziert);
+# Ecocentro Serta in Lamone liegt ausserhalb der Gemeinde.
+collections:
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-03
+        - 2027-02-10
+        - 2027-02-17
+        - 2027-02-24
+        - 2027-03-03
+        - 2027-03-10
+        - 2027-03-17
+        - 2027-03-24
+        - 2027-03-31
+        - 2027-04-07
+        - 2027-04-14
+        - 2027-04-21
+        - 2027-04-28
+        - 2027-05-05
+        - 2027-05-12
+        - 2027-05-19
+        - 2027-05-26
+        - 2027-06-02
+        - 2027-06-09
+        - 2027-06-16
+        - 2027-06-23
+        - 2027-06-30
+        - 2027-07-07
+        - 2027-07-14
+        - 2027-07-21
+        - 2027-07-28
+        - 2027-08-04
+        - 2027-08-11
+        - 2027-08-18
+        - 2027-08-25
+        - 2027-09-01
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-15
+  bulky_goods:
+    - schedule:
+        - 2027-05-11
