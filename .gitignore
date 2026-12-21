@@ -212,6 +212,7 @@ docs/**/*.quarto_ipynb
 !csv/glarus-nord/glarus-nord_stationen.csv
 !csv/altdorf-ur/altdorf-ur_stationen.csv
 !csv/andermatt/andermatt_stationen.csv
+!csv/manno/manno_stationen.csv
 !csv/attinghausen/attinghausen_stationen.csv
 !csv/buerglen-ur/buerglen-ur_stationen.csv
 !csv/erstfeld/erstfeld_stationen.csv
