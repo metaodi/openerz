@@ -1,0 +1,687 @@
+region: wil-sg
+name: Wil SG
+canton: SG
+bfs: 3427
+area_label: "Gebiet laut Strassenverzeichnis (NO, NW, SO, SW, Bronschhofen, Rossrüti)"
+places: [Bronschhofen, Rossrüti, Maugwil, Boxloo, Uerental, Tüfenwies, Gampen]
+zip: 9500
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wil SG, Abfall-Agenda 2027 der Stadt Wil (ZAB, Zweckverband Abfallverwertung Bazenheid), vom 18.11.2026.
+# Quelle: https://www.stadtwil.ch/topics/abfall/abfall-agenda (je ein PDF «Wil Nord», «Wil Süd» und
+# «Bronschhofen / Rossrüti», Spalte «Sammlungen» auf Seite 2).
+# Gebiete: Die Zuordnung der Strassen zu NO, NW, SO, SW, Bronschhofen und Rossrüti steht im PDF «Strassenverzeichnis Abfall»
+# auf derselben Seite (einige Strassen sind nach Hausnummern auf zwei Gebiete aufgeteilt, Bergwaldstrasse und
+# Bergwiesenstrasse in Bronschhofen und Rossrüti).
+# Kehricht (inkl. Sperrgut und Gewerbecontainer): Nord (NO, NW) Freitag, Süd (SO, SW) Donnerstag, Bronschhofen und
+# Rossrüti Dienstag. Ersatz laut Agenda: Neujahr (Fr 1.1.) -> Sa 2.1., Karfreitag -> Sa 27.3., Auffahrt (Do 6.5., Süd) -> Sa 8.5.
+# Bioabfuhr: Nord, Bronschhofen und Rossrüti Montag, Süd Dienstag; Dezember bis März 14-täglich, sonst wöchentlich.
+# Ostermontag (29.3.) und Allerheiligen (1.11.) fallen aus, Pfingstmontag (17.5.) -> Sa 15.5. Die Termine stehen explizit
+# (im Winter 14-täglich, im Herbst endet die wöchentliche Abfuhr am 22. bzw. 23.11.).
+# Papier und Karton (Mittwoch) und KUH-BAG (Mittwoch, gemischte Kunststoffe) nach Teilgebiet, Papier und Karton jeweils
+# am selben Tag (Bereitstellung getrennt). Metall (Mittwoch) pro Region zweimal, Häckseldienst nur auf Anmeldung.
+collections:
+  waste:
+    - area: "NO"
+      schedule:
+        - weekly every Friday
+      description: Kehricht (blaue ZAB-Gebührensäcke), Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer
+      exclude:
+        - holidays
+      holiday_replacement:
+        Neujahr: 2027-01-02
+        Karfreitag: 2027-03-27
+    - area: "NW"
+      schedule:
+        - weekly every Friday
+      description: Kehricht (blaue ZAB-Gebührensäcke), Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer
+      exclude:
+        - holidays
+      holiday_replacement:
+        Neujahr: 2027-01-02
+        Karfreitag: 2027-03-27
+    - area: "SO"
+      schedule:
+        - weekly every Thursday
+      description: Kehricht (blaue ZAB-Gebührensäcke), Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer
+      exclude:
+        - holidays
+      holiday_replacement:
+        Auffahrt: 2027-05-08
+    - area: "SW"
+      schedule:
+        - weekly every Thursday
+      description: Kehricht (blaue ZAB-Gebührensäcke), Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer
+      exclude:
+        - holidays
+      holiday_replacement:
+        Auffahrt: 2027-05-08
+    - area: Bronschhofen
+      schedule:
+        - weekly every Tuesday
+      description: Kehricht (blaue ZAB-Gebührensäcke), Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer
+      exclude:
+        - holidays
+    - area: Rossrüti
+      schedule:
+        - weekly every Tuesday
+      description: Kehricht (blaue ZAB-Gebührensäcke), Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer
+      exclude:
+        - holidays
+
+  organic:
+    - area: "NO"
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-15
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+    - area: "NW"
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-15
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+    - area: "SO"
+      schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-03-23
+        - 2027-03-30
+        - 2027-04-06
+        - 2027-04-13
+        - 2027-04-20
+        - 2027-04-27
+        - 2027-05-04
+        - 2027-05-11
+        - 2027-05-18
+        - 2027-05-25
+        - 2027-06-01
+        - 2027-06-08
+        - 2027-06-15
+        - 2027-06-22
+        - 2027-06-29
+        - 2027-07-06
+        - 2027-07-13
+        - 2027-07-20
+        - 2027-07-27
+        - 2027-08-03
+        - 2027-08-10
+        - 2027-08-17
+        - 2027-08-24
+        - 2027-08-31
+        - 2027-09-07
+        - 2027-09-14
+        - 2027-09-21
+        - 2027-09-28
+        - 2027-10-05
+        - 2027-10-12
+        - 2027-10-19
+        - 2027-10-26
+        - 2027-11-02
+        - 2027-11-09
+        - 2027-11-16
+        - 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+    - area: "SW"
+      schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-03-23
+        - 2027-03-30
+        - 2027-04-06
+        - 2027-04-13
+        - 2027-04-20
+        - 2027-04-27
+        - 2027-05-04
+        - 2027-05-11
+        - 2027-05-18
+        - 2027-05-25
+        - 2027-06-01
+        - 2027-06-08
+        - 2027-06-15
+        - 2027-06-22
+        - 2027-06-29
+        - 2027-07-06
+        - 2027-07-13
+        - 2027-07-20
+        - 2027-07-27
+        - 2027-08-03
+        - 2027-08-10
+        - 2027-08-17
+        - 2027-08-24
+        - 2027-08-31
+        - 2027-09-07
+        - 2027-09-14
+        - 2027-09-21
+        - 2027-09-28
+        - 2027-10-05
+        - 2027-10-12
+        - 2027-10-19
+        - 2027-10-26
+        - 2027-11-02
+        - 2027-11-09
+        - 2027-11-16
+        - 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+    - area: Bronschhofen
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-15
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+    - area: Rossrüti
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-15
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+
+  paper:
+    - area: "NO"
+      schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-03-31
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-23
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-08
+    - area: "NW"
+      schedule:
+        - 2027-01-27
+        - 2027-02-24
+        - 2027-03-24
+        - 2027-04-21
+        - 2027-05-19
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+        - 2027-12-29
+    - area: "SO"
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-14
+        - 2027-05-12
+        - 2027-06-09
+        - 2027-07-07
+        - 2027-08-04
+        - 2027-09-01
+        - 2027-09-29
+        - 2027-10-27
+        - 2027-11-24
+        - 2027-12-22
+    - area: "SW"
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-05
+        - 2027-06-02
+        - 2027-06-30
+        - 2027-07-28
+        - 2027-08-25
+        - 2027-09-22
+        - 2027-10-20
+        - 2027-11-17
+        - 2027-12-15
+    - area: Bronschhofen
+      schedule:
+        - 2027-01-27
+        - 2027-02-24
+        - 2027-03-24
+        - 2027-04-21
+        - 2027-05-19
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+        - 2027-12-29
+    - area: Rossrüti
+      schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-03-31
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-23
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-08
+
+
+  cardboard:
+    - area: "NO"
+      schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-03-31
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-23
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-08
+    - area: "NW"
+      schedule:
+        - 2027-01-27
+        - 2027-02-24
+        - 2027-03-24
+        - 2027-04-21
+        - 2027-05-19
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+        - 2027-12-29
+    - area: "SO"
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-14
+        - 2027-05-12
+        - 2027-06-09
+        - 2027-07-07
+        - 2027-08-04
+        - 2027-09-01
+        - 2027-09-29
+        - 2027-10-27
+        - 2027-11-24
+        - 2027-12-22
+    - area: "SW"
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-05
+        - 2027-06-02
+        - 2027-06-30
+        - 2027-07-28
+        - 2027-08-25
+        - 2027-09-22
+        - 2027-10-20
+        - 2027-11-17
+        - 2027-12-15
+    - area: Bronschhofen
+      schedule:
+        - 2027-01-27
+        - 2027-02-24
+        - 2027-03-24
+        - 2027-04-21
+        - 2027-05-19
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+        - 2027-12-29
+    - area: Rossrüti
+      schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-03-31
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-23
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-08
+
+
+  plastic:
+    - area: "NO"
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-05
+        - 2027-06-02
+        - 2027-06-30
+        - 2027-07-28
+        - 2027-08-25
+        - 2027-09-22
+        - 2027-10-20
+        - 2027-11-17
+        - 2027-12-15
+      description: KUH-BAG-Sammlung (gemischte Kunststoffe im KUH-BAG-Sammelsack)
+    - area: "NW"
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-14
+        - 2027-05-12
+        - 2027-06-09
+        - 2027-07-07
+        - 2027-08-04
+        - 2027-09-01
+        - 2027-09-29
+        - 2027-10-27
+        - 2027-11-24
+        - 2027-12-22
+      description: KUH-BAG-Sammlung (gemischte Kunststoffe im KUH-BAG-Sammelsack)
+    - area: "SO"
+      schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-03-31
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-23
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-08
+      description: KUH-BAG-Sammlung (gemischte Kunststoffe im KUH-BAG-Sammelsack)
+    - area: "SW"
+      schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-03-31
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-23
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-08
+      description: KUH-BAG-Sammlung (gemischte Kunststoffe im KUH-BAG-Sammelsack)
+    - area: Bronschhofen
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-14
+        - 2027-05-12
+        - 2027-06-09
+        - 2027-07-07
+        - 2027-08-04
+        - 2027-09-01
+        - 2027-09-29
+        - 2027-10-27
+        - 2027-11-24
+        - 2027-12-22
+      description: KUH-BAG-Sammlung (gemischte Kunststoffe im KUH-BAG-Sammelsack)
+    - area: Rossrüti
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-05
+        - 2027-06-02
+        - 2027-06-30
+        - 2027-07-28
+        - 2027-08-25
+        - 2027-09-22
+        - 2027-10-20
+        - 2027-11-17
+        - 2027-12-15
+      description: KUH-BAG-Sammlung (gemischte Kunststoffe im KUH-BAG-Sammelsack)
+
+
+  metal:
+    - area: "NO"
+      schedule:
+        - 2027-03-31
+        - 2027-09-22
+    - area: "NW"
+      schedule:
+        - 2027-03-31
+        - 2027-09-22
+    - area: "SO"
+      schedule:
+        - 2027-03-24
+        - 2027-09-15
+    - area: "SW"
+      schedule:
+        - 2027-03-24
+        - 2027-09-15
+    - area: Bronschhofen
+      schedule:
+        - 2027-04-28
+        - 2027-09-29
+    - area: Rossrüti
+      schedule:
+        - 2027-04-28
+        - 2027-09-29
+
+  # nur auf telefonische Anmeldung bis am Montagabend (T 071 914 47 19) oder über
+  # https://www.stadtwil.ch/form/haeckseldienst-anmeldung, gebührenpflichtig, Bereitstellung am Strassenrand
+  chipping_service:
+    - schedule:
+        - 2027-03-10
+        - 2027-04-28
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-11-24
+      description: Nur auf Anmeldung (bis Montagabend), gebührenpflichtig, nur verholztes Material
+
+  # Sonderabfälle am Montag, 10. Mai 2027
+  special:
+    - area: "NO"
+      schedule: &sonder_wil
+        - 2027-05-10
+      station: Wil, Parkplatz Paradiesli, Haldenstrasse (9.00 bis 12.00 und 14.00 bis 17.00 Uhr)
+    - area: "NW"
+      schedule: *sonder_wil
+      station: Wil, Parkplatz Paradiesli, Haldenstrasse (9.00 bis 12.00 und 14.00 bis 17.00 Uhr)
+    - area: "SO"
+      schedule: *sonder_wil
+      station: Wil, Parkplatz Paradiesli, Haldenstrasse (9.00 bis 12.00 und 14.00 bis 17.00 Uhr)
+    - area: "SW"
+      schedule: *sonder_wil
+      station: Wil, Parkplatz Paradiesli, Haldenstrasse (9.00 bis 12.00 und 14.00 bis 17.00 Uhr)
+    - area: Bronschhofen
+      schedule: *sonder_wil
+      station: Bronschhofen, Ebnet / Industriestrasse 2 (9.00 bis 12.00 Uhr)
+    - area: Rossrüti
+      schedule: *sonder_wil
+      station: Rossrüti, Sammelstelle Werkhof beim Altersheim Rosengarten (14.00 bis 17.00 Uhr)
