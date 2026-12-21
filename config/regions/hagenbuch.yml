@@ -1,0 +1,82 @@
+region: hagenbuch
+name: Hagenbuch
+canton: ZH
+bfs: 220
+zip: 8523
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Hagenbuch (Bezirk Winterthur), GOViS.
+# Quelle: Abfallkalender 2027 (PDF) und Kalenderansicht 2027, verlinkt auf
+# https://www.hagenbuch-zh.ch/verwaltung/dienstleistungen.html/218/service/369
+# https://www.hagenbuch-zh.ch/public/upload/assets/1465/Abfallkalender%202027.pdf
+# https://www.hagenbuch-zh.ch/public/upload/assets/1464/Kalenderansicht%202027.pdf
+# PLZ: 8523 Hagenbuch (8500 ist die Zustell-PLZ von Frauenfeld, nicht relevant).
+# Sonderabfallmobil auch in Elgg (11.9.2027, Werkgebäude Oberhofstrasse 6): nicht erfasst, da nicht in Hagenbuch.
+collections:
+  # Kehricht und Sperrgut jeden Donnerstag. Ausfall Auffahrt (6.5.), Ersatz Samstag 8.5.
+  waste:
+    - schedule: &kehricht
+        - weekly every Thursday
+      holiday_replacement: next saturday
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: next saturday
+
+  # Grüngut vor 7 Uhr bereitstellen (14 Touren pro 14 Tage im Sommer, sonst unregelmässig).
+  # Der 14.1. ist zugleich Christbaum-Entsorgung.
+  organic:
+    - schedule:
+        - 2027-01-14
+        - 2027-03-18
+        - 2027-04-22
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+
+  # Papier und Karton werden am selben Samstag gesammelt (vor 8 Uhr an den Strassenrand).
+  paper:
+    - schedule: &papier
+        - 2027-03-06
+        - 2027-06-26
+        - 2027-09-04
+        - 2027-11-20
+
+  cardboard:
+    - schedule: *papier
+
+  # Häckseldienst auf Anmeldung (Freitag vor der Tour)
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-05-03
+        - 2027-09-20
+        - 2027-10-25
+
+  # Bring- und Holtag: Mulde für Metalle (auch Elektroschrott, Pneus) 9-11 Uhr
+  metal:
+    - schedule:
+        - 2027-04-17
+      station: "Entsorgungsplatz Hagenbuch, Gerlikerstrasse 1, 09.00 - 11.00 Uhr"
+
+  # Sonderabfallmobil in Hagenbuch
+  special:
+    - schedule:
+        - 2027-06-16
+      station: "Werkhof, Gerlikerstrasse 1, 08.00 - 10.00 Uhr"
+
+exclude:
+  - holidays

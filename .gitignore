@@ -402,3 +402,5 @@ docs/**/*.quarto_ipynb
 !csv/pfungen/pfungen_stationen.csv
 ||||||| de10842
 !csv/dinhard/dinhard_stationen.csv
+||||||| 2e6a915
+!csv/hagenbuch/hagenbuch_stationen.csv
