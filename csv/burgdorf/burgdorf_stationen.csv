@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"burgdorf",3401,"Hauptsammelstelle Baudirektion",True,True,True,True,"Lyssachstrasse 92, 3401 Burgdorf. Auskünfte 034 429 42 11"
+"burgdorf",3400,"Nebensammelstelle Migros Neumarkt",False,True,True,False,"Lyssachstrasse 27, 3400 Burgdorf"
+"burgdorf",3400,"Nebensammelstelle Dammstrasse / Eystrasse",False,True,True,False,"Öffentliches WC, Dammstrasse, 3400 Burgdorf"
+"burgdorf",3400,"Nebensammelstelle Gyrischachen",False,True,True,False,"Gyrischachenstrasse, 3400 Burgdorf"
+"burgdorf",3400,"Nebensammelstelle Meiefeld",False,True,True,False,"Meiefeldstrasse, 3400 Burgdorf"
+"burgdorf",3400,"Nebensammelstelle Schafrothmatte",False,True,True,False,"Sägegasse, 3400 Burgdorf"
+"burgdorf",3400,"Nebensammelstelle Viehmarktplatz",False,True,True,False,"Sägegasse 31, 3400 Burgdorf"

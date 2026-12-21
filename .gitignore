@@ -40,6 +40,7 @@ csv/**/*.ics
 !csv/glattfelden/glattfelden_stationen.csv
 !csv/glarus/glarus_stationen.csv
 !csv/glarus-sued/glarus-sued_stationen.csv
+!csv/gossau-sg/gossau-sg_stationen.csv
 !csv/gossau-zh/gossau-zh_stationen.csv
 !csv/haegendorf/haegendorf_stationen.csv
 !csv/henggart/henggart_stationen.csv
@@ -269,6 +270,7 @@ docs/**/*.quarto_ipynb
 !csv/ruemlang/ruemlang_stationen.csv
 !csv/bachs/bachs_stationen.csv
 !csv/biel/biel_stationen.csv
+!csv/burgdorf/burgdorf_stationen.csv
 !csv/lausanne/lausanne_stationen.csv
 !csv/lancy/lancy_stationen.csv
 !csv/fribourg/fribourg_stationen.csv
@@ -373,4 +375,8 @@ docs/**/*.quarto_ipynb
 !csv/visperterminen/visperterminen_stationen.csv
 !csv/sierre/sierre_stationen.csv
 !csv/liestal/liestal_stationen.csv
+!csv/montreux/montreux_stationen.csv
+!csv/vevey/vevey_stationen.csv
+!csv/schwyz/schwyz_stationen.csv
+!csv/ostermundigen/ostermundigen_stationen.csv
 !csv/lindau/lindau_stationen.csv

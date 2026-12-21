@@ -1,0 +1,22 @@
+region: vevey
+name: Vevey
+canton: VD
+bfs: 5890
+zip: 1800
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/vevey.csv
+
+# Vevey: Guide des déchets auf info-tri.ch, https://info-tri.ch/vevey/calendrier.php
+# Die Termine stammen aus dem Kalender pro Monat (calendrier.php?month=M&year=2027), siehe csv/infotri/infotri.py.
+# Eine Zone: Kehricht Di + Fr, Végétaux de jardin (organic) Mo, Papier/Karton Mi (paper und cardboard mit denselben Daten).
+# Abgleich mit dem Kalender 2027 (PDF Guide-des-dechets_2027.pdf, https://www.vevey.ch/sites/default/files/2026-12/Guide-des-dechets_2027.pdf).
+# Feiertagsverschiebungen sind schon eingerechnet: Neujahr Fr 1.1. -> Sa 2.1., Karfreitag Fr 26.3. -> Sa 27.3.,
+# Ostermontag Mo 29.3., Pfingstmontag Mo 17.5. und Bettagsmontag Mo 20.9. (Végétaux) -> jeweils Di.
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
