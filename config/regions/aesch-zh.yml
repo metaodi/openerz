@@ -42,12 +42,15 @@ collections:
         2027-05-17: 2027-05-18
         default: none
 
-  # Papier (und Karton) Strassensammlung am Samstag ab 8 Uhr
+  # Papier und Karton Strassensammlung am Samstag ab 8 Uhr (gemeinsame Sammlung, beide Arten am selben Tag)
   paper:
-    - schedule:
+    - schedule: &papier_karton
         - 2027-03-06
         - 2027-06-19
         - 2027-10-23
+
+  cardboard:
+    - schedule: *papier_karton
 
   # Haushaltsonderabfall (Sondermobil)
   special:
