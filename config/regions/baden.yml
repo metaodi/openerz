@@ -11,23 +11,25 @@ area_label: Ost, West und Turgi
 # West (Allmend, Baldegg, Dättwil, Kappelerhof, Meierhof, Münzlishausen, Rütihof), Turgi
 places: [Allmend, Baldegg, Dättwil, Kappelerhof, Meierhof, Münzlishausen, Rütihof, Turgi]
 zip: 5400
-start_date: 2027-01-01
+start_date: 2026-12-31
 end_date: 2027-12-31
 status: done
 
 # Entsorgungskalender 2027 der Stadt Baden (Text-PDF, 2 Seiten)
 # https://www.baden.ch/_doc/7389700
 # Übersicht: https://www.baden.ch/abfall-entsorgung/96679
-# Die Verschiebungen stehen in der Verschiebungstabelle des Kalenders. Neujahr (Fr 1.1.) ist dort nicht
-# aufgeführt, deshalb gibt es für Ost und Turgi am 1.1. einen regulären Termin.
+# Die Verschiebungen stehen in der Verschiebungstabelle des Kalenders. Neujahr (Fr 1.1.2027) fehlt dort, die
+# Abfuhr ist laut Entsorgungskalender 2026 auf Do 31.12.2026 verschoben (Ost und Turgi).
 collections:
   # Hauskehricht: Ost freitags, West montags, Turgi freitags
   waste:
     - area: Ost
       schedule:
         - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31 # Ersatz für Neujahr (Entsorgungskalender 2026)
         - 2027-03-25 # Ersatz für Karfreitag
       exclude:
+        - 2027-01-01 # Neujahr
         - 2027-03-26 # Karfreitag
     - area: West
       schedule:
@@ -40,8 +42,10 @@ collections:
     - area: Turgi
       schedule:
         - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31 # Ersatz für Neujahr (Entsorgungskalender 2026)
         - 2027-03-25 # Ersatz für Karfreitag
       exclude:
+        - 2027-01-01 # Neujahr
         - 2027-03-26 # Karfreitag
 
   # Sperrgut (mit Gebührenmarke) wird am Kehrichtabfuhrtag mitgenommen
@@ -49,8 +53,10 @@ collections:
     - area: Ost
       schedule:
         - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31
         - 2027-03-25
       exclude:
+        - 2027-01-01
         - 2027-03-26
     - area: West
       schedule:
@@ -63,8 +69,10 @@ collections:
     - area: Turgi
       schedule:
         - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31
         - 2027-03-25
       exclude:
+        - 2027-01-01
         - 2027-03-26
 
   # Grüngut: Ost donnerstags, West dienstags, Turgi mittwochs (ganzjährig angenommen)
