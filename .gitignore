@@ -390,6 +390,7 @@ docs/**/*.quarto_ipynb
 !csv/ostermundigen/ostermundigen_stationen.csv
 !csv/lindau/lindau_stationen.csv
 !csv/geroldswil/geroldswil_stationen.csv
+!csv/daegerlen/daegerlen_stationen.csv
 !csv/oetwil-an-der-limmat/oetwil-an-der-limmat_stationen.csv
 !csv/sorengo/sorengo_stationen.csv
 !csv/val-mara/val-mara_stationen.csv
