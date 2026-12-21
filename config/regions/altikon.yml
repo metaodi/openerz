@@ -1,0 +1,47 @@
+region: altikon
+name: Altikon
+canton: ZH
+bfs: 211
+zip: 8479
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Altikon (Bezirk Winterthur), ein Kalender für das ganze Gemeindegebiet.
+# Quelle: Abfallkalender 2027 (PDF, GOViS)
+# https://www.altikon.ch/public/upload/assets/2090/2027%20Abfallkalender.pdf
+# Seite: https://www.altikon.ch/verwaltung/abteilung/gemeindewerke/entsorgung/abfall.html/184
+collections:
+  # Kehricht und Sperrgut (mit Abfallmarken) jeden Donnerstag ab 7 Uhr.
+  # Ausweichdatum laut Kalender: Sa 8.5.2027 (für Auffahrt, Do 6.5.).
+  waste:
+    - schedule: &kehricht
+        - weekly every Thursday
+      holiday_replacement: &kehricht_ersatz
+        2027-05-06: 2027-05-08
+        default: none
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+
+  # Papier und Karton Strassensammlung am Samstag ab 9 Uhr (gleiche Daten)
+  paper:
+    - schedule: &papier_karton
+        - 2027-01-23
+        - 2027-04-24
+        - 2027-07-10
+        - 2027-10-23
+
+  cardboard:
+    - schedule: *papier_karton
+
+  # Sonderabfallmobil auf dem Brückenwaageplatz, Mi 3.11.2027 08.00-10.00 Uhr
+  special:
+    - schedule:
+        - 2027-11-03
+      description: "Sonderabfallmobil 08:00 bis 10:00 Uhr"
+      station: "Brückenwaageplatz, Altikon"
+
+exclude:
+  - holidays
