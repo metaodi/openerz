@@ -278,6 +278,7 @@ docs/**/*.quarto_ipynb
 !csv/vernier/vernier_stationen.csv
 !csv/thun/thun_stationen.csv
 !csv/buchs-zh/buchs-zh_stationen.csv
+!csv/aesch-zh/aesch-zh_stationen.csv
 !csv/daenikon/daenikon_stationen.csv
 !csv/dielsdorf/dielsdorf_stationen.csv
 !csv/faellanden/faellanden_stationen.csv
