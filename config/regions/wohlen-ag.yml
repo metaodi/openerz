@@ -77,10 +77,5 @@ collections:
   cardboard:
     - schedule: *papier_karton
 
-  # Häckseldienst (Häckselgut bis 10 cm Durchmesser): Terminanfragen im angegebenen Zeitraum
-  # unter 079 677 27 34, Montag bis Freitag der genannten Wochen.
-  chipping_service:
-    - schedule:
-        - every day from 2027-03-22 until 2027-03-26
-        - every day from 2027-10-25 until 2027-10-29
-      description: "Nur auf Anmeldung, Terminanfragen im Zeitraum unter 079 677 27 34"
+  # Häckseldienst (Häckselgut bis 10 cm Durchmesser) nicht erfasst: nur auf Anmeldung (079 677 27 34),
+  # Termine Mo-Fr im Zeitraum 22.-26.3. und 25.-29.10.2027.
