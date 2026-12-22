@@ -1,0 +1,24 @@
+region: petit-val
+name: Petit-Val
+canton: BE
+bfs: 716
+zip: 2716
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/petit-val.csv
+
+# Petit-Val: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Petit-Val
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich
+# Déchets compostables ménagers (organic): mittwochs, alle 2 Wochen (im Winter alle 3-4 Wochen), 20 Termine im Jahr
+# Papier: donnerstags, 6 Termine im Jahr; Carton propre: donnerstags, 6 Termine im Jahr
+# Encombrants combustibles (Sperrgut): mittwochs, 5 Termine im Jahr
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  bulky_goods: ~

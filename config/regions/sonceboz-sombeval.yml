@@ -1,0 +1,22 @@
+region: sonceboz-sombeval
+name: Sonceboz-Sombeval
+canton: BE
+bfs: 444
+zip: 2605
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/sonceboz-sombeval.csv
+
+# Sonceboz-Sombeval: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Sonceboz-Sombeval
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich
+# Déchets compostables ménagers (organic): dienstags, wöchentlich von April bis November, im Winter alle 2 Wochen oder seltener
+# Déchets spéciaux des ménages (special): einmalig Sa 4.9., 9-11 Uhr bei der Déchèterie
+# Nicht übernommen: Öffnungstage der Déchèterie communale (mittwochs und einzelne Samstage).
+collections:
+  waste: ~
+  organic: ~
+  special: ~

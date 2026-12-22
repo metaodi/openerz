@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"muri-bei-bern",3073,"Sammelstelle Bigler",True,True,True,True,"Feldstrasse 55, Gümligen"
+"muri-bei-bern",3073,"Glassammelstelle Turbenweg",False,True,False,False,"Turbenweg bei Coop, Gümligen"
+"muri-bei-bern",3074,"Sammelstelle Rainweg",False,True,False,True,"Rainweg bei Schule Horbern, Muri"

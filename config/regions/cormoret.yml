@@ -1,0 +1,26 @@
+region: cormoret
+name: Cormoret
+canton: BE
+bfs: 432
+area_label: Mont-Crosin oder Village (Zone der Adresse auf memodechets.ch)
+zip: 2612
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/cormoret.csv
+
+# Cormoret: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Cormoret-Mont-Crosin
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Gebiet = Zone (je eine Tour in MEMODéchets): Mont-Crosin, Village.
+# Kehricht (Ordures ménagères): nur Mont-Crosin, dienstags, wöchentlich. Village hat 2027 keinen Kehrichttyp, nur «Conteneur 800 litres»
+# (montags, alle 2 Wochen), der nicht übernommen ist.
+# Déchets compostables ménagers (organic): nur Village, freitags, monatlich (10 Termine)
+# Ferraille (metal): beide Gebiete, donnerstags, 2 Termine im Jahr (22.4. und 28.10.)
+# Encombrants combustibles (Sperrgut): beide Gebiete, mittwochs, 9 Termine im Jahr
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles, Appareils électriques et électroniques, Déchets inertes.
+collections:
+  waste: ~
+  organic: ~
+  metal: ~
+  bulky_goods: ~

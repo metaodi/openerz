@@ -1,0 +1,24 @@
+region: nods
+name: Nods
+canton: BE
+bfs: 724
+zip: 2518
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/nods.csv
+
+# Nods: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Nods
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich (Leerung der Container mit Gewichtstaxe)
+# Papier: 4 Sammeltage im Jahr, jeweils freitags und samstags (Abgabe bei der Déchèterie)
+# Encombrants combustibles (Sperrgut): Sa 17.4. und Sa 18.9. (Abgabe bei der Déchèterie)
+# Déchets spéciaux des ménages (special): einmalig Sa 18.9.
+# Nicht übernommen: Öffnungstage der Déchèterie (montags und jeder zweite Samstag).
+collections:
+  waste: ~
+  paper: ~
+  bulky_goods: ~
+  special: ~

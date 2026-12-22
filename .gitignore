@@ -15,6 +15,7 @@ csv/**/*.ics
 !csv/baden/baden_stationen.csv
 !csv/bettingen/bettingen_stationen.csv
 !csv/bern/bern_stationen.csv
+!csv/belp/belp_stationen.csv
 !csv/birmensdorf/birmensdorf_stationen.csv
 !csv/dietikon/dietikon_stationen.csv
 !csv/wohlen-ag/wohlen-ag_stationen.csv
@@ -60,6 +61,7 @@ csv/**/*.ics
 !csv/kloten/kloten_stationen.csv
 !csv/koeniz/koeniz_stationen.csv
 !csv/kriens/kriens_stationen.csv
+!csv/langenthal/langenthal_stationen.csv
 !csv/langnau/langnau_stationen.csv
 !csv/lufingen/lufingen_stationen.csv
 !csv/luzern/luzern_stationen.csv
@@ -401,6 +403,7 @@ docs/**/*.quarto_ipynb
 !csv/la-tour-de-peilz/la-tour-de-peilz_stationen.csv
 !csv/schwyz/schwyz_stationen.csv
 !csv/ostermundigen/ostermundigen_stationen.csv
+!csv/ittigen/ittigen_stationen.csv
 !csv/lindau/lindau_stationen.csv
 !csv/geroldswil/geroldswil_stationen.csv
 !csv/oetwil-an-der-limmat/oetwil-an-der-limmat_stationen.csv
@@ -434,3 +437,19 @@ docs/**/*.quarto_ipynb
 !csv/ecublens-vd/ecublens-vd_stationen.csv
 !csv/le-grand-saconnex/le-grand-saconnex_stationen.csv
 !csv/le-mont-sur-lausanne/le-mont-sur-lausanne_stationen.csv
+!csv/spiez/spiez_stationen.csv
+!csv/orvin/orvin_stationen.csv
+!csv/sonceboz-sombeval/sonceboz-sombeval_stationen.csv
+!csv/nods/nods_stationen.csv
+!csv/perrefitte/perrefitte_stationen.csv
+!csv/petit-val/petit-val_stationen.csv
+!csv/sorvilier/sorvilier_stationen.csv
+!csv/pery-la-heutte/pery-la-heutte_stationen.csv
+!csv/court/court_stationen.csv
+!csv/belprahon/belprahon_stationen.csv
+!csv/corcelles-be/corcelles-be_stationen.csv
+!csv/mont-tramelan/mont-tramelan_stationen.csv
+!csv/rebevelier/rebevelier_stationen.csv
+!csv/cormoret/cormoret_stationen.csv
+!csv/interlaken/interlaken_stationen.csv
+!csv/muri-bei-bern/muri-bei-bern_stationen.csv

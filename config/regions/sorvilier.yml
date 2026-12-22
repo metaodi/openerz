@@ -1,0 +1,26 @@
+region: sorvilier
+name: Sorvilier
+canton: BE
+bfs: 711
+zip: 2736
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/sorvilier.csv
+
+# Sorvilier: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Sorvilier
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, wöchentlich
+# Déchets compostables ménagers (organic): mittwochs, wöchentlich von April bis November, im Winter alle 2 Wochen
+# Papier: dienstags, 6 Termine im Jahr; Carton propre: dienstags, 6 Termine im Jahr
+# Ferraille (metal): einmalig Sa 4.9.
+# Encombrants combustibles (Sperrgut): mittwochs, 5 Termine im Jahr
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  bulky_goods: ~
