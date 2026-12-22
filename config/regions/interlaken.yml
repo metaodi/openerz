@@ -1,0 +1,79 @@
+region: interlaken
+name: Interlaken
+canton: BE
+bfs: 581
+area_label: Ortsteil Ost oder West (Plan im Recycling-Kalender)
+zip: 3800
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Recycling-Kalender Interlaken 2027» (Bild-PDF, 14 Seiten, Einwohnergemeinde Interlaken)
+# https://www.interlaken-gemeinde.ch/download/pictures/ec/urij396fkgtehflcsk7k6thbclz51a/abfallkalender_2027.pdf
+# (interlaken.ch ist die Tourismusseite, nicht die Gemeinde.) Termine Monat für Monat gegen die Monatsseiten geprüft.
+# Zwei Gebiete (Plan im Kalender, keine Strassenliste):
+#   Ost:  Kehricht/Sperrgut Mo+Do, Karton Mo
+#   West: Kehricht/Sperrgut Di+Fr, Karton Do
+# Sperrgut (mit Sperrgutmarke) wird wie Kehricht abgeholt, daher keine eigene Sammlung.
+# Ausfallende Abfuhren ohne Ersatz (laut Kalender): West: Neujahr 1.1., Karfreitag 26.3. (nur Kehricht, Karton ist Do/Mo);
+# Ost: Ostermontag 29.3. (Kehricht und Karton), Auffahrt 6.5. (Kehricht Ost; Karton West), Pfingstmontag 17.5. (Kehricht und Karton).
+# Alle fallen auf Feiertage der Region (BE), die Regeln überspringen sie, ohne Ersatz.
+# Grünabfuhr (Mi): 6.1., 3.2., 3.3., dann jeden Mittwoch 24.3. bis 3.11., dazu 17.11. und 1.12.
+# Altpapier: Abfuhr durch Vereine an einzelnen Samstagen (Do 21.10.), Daten laut Kalender.
+# Altmetall: nur Di 1.6. (beide Ortsteile).
+# Nicht übernommen: Chemikalien/Gift (einmalige Sammlung im April, Flugblatt, ohne Datum).
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
+collections:
+  waste:
+    - area: Ost
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: none
+      exclude:
+        - holidays
+    - area: West
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: none
+      exclude:
+        - holidays
+  cardboard:
+    - area: Ost
+      schedule:
+        - weekly every Monday
+      holiday_replacement: none
+      exclude:
+        - holidays
+    - area: West
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: none
+      exclude:
+        - holidays
+  organic:
+    - schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - weekly every Wednesday from 2027-03-24 until 2027-11-03
+        - 2027-11-17
+        - 2027-12-01
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-02-06
+        - 2027-03-06
+        - 2027-04-03
+        - 2027-05-01
+        - 2027-06-05
+        - 2027-07-03
+        - 2027-08-07
+        - 2027-09-11
+        - 2027-10-21
+        - 2027-11-06
+        - 2027-12-04
+  metal:
+    - schedule:
+        - 2027-06-01
