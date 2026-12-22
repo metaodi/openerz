@@ -1,0 +1,16 @@
+---
+title: "Daten für 2027 aktualisiert, neue Gemeinden hinzugefügt"
+description: "Aktualisierung für die bestehenden Gemeinden, diverse Gemeinden neu hinzugefügt. Für mehrere Gemeinden wurden die Termine 2027 korrigiert."
+date: 2027-01-02
+categories: [Neue Daten, Neue Gemeinde]
+draft: true
+---
+
+## Neue Gemeinden
+
+OpenERZ wächst...
+
+| Gemeinde | Abfallarten | Daten bis |
+|----------|-------------|-----------|
+| X | Kehricht | 31.01.2027 |
+| Y | Kehricht, Grüngut, Sperrgut | 31.12.2027 |
