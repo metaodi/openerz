@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of 14 further MEMODéchets municipalities of the Bernese Jura for 2027 (`csv/memodechets/memodechets.py`, new tour option `type_map`): `belprahon`, `corcelles-be`, `cormoret`, `court`, `loveresse`, `mont-tramelan`, `nods`, `orvin`, `perrefitte`, `pery-la-heutte`, `petit-val`, `rebevelier`, `sonceboz-sombeval`, `sorvilier`, with collection stations (except `loveresse`)
+- New regions `belp` (Kreis A/B and Sonderregelung), `interlaken` (Ost/West), `ittigen` (Kreis 1/2), `langenthal` (waste routes, paper per school district and Steckholz), `muri-bei-bern` (Muri/Gümligen for paper and cardboard) and `spiez` (Kreis 1/2) in Bern for 2027 based on rules from the PDF calendars, with collection stations
 - New regions `flawil` and `uzwil` (SG) for 2027 from the ICS feeds of the ZAB app (script `csv/zab/zab.py`), waste from commercial containers, bulky goods, paper, cardboard, garden waste and more, with 7 and 5 collection stations
 - New regions `muenchenstein` and `pratteln` (BL) for 2027 based on rules from the PDF calendars, with 8 collection stations each
 - New regions `muenchenbuchsee` (areas Nord/Süd × 3052/3053 and Diemerswil) and `muensingen` (Ost/West) (BE) for 2027 from the Weblication lists (parser `openerzpy/parse/parse_weblication.py`), with 7 and 8 collection stations

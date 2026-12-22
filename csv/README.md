@@ -49,6 +49,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bassersdorf`
     - `beckenried`
     - `bedretto`
+    - `belp`
+    - `belprahon`
     - `benken-zh`
     - `berg-am-irchel`
     - `berg-sg`
@@ -99,9 +101,12 @@ The calendar must be available as CSV with the following structure to ensure the
     - `chur`
     - `coldrerio`
     - `collombey-muraz`
+    - `corcelles-be`
     - `corminboeuf`
+    - `cormoret`
     - `cornaux`
     - `cottens-fr`
+    - `court`
     - `courtedoux`
     - `courtelary`
     - `cremines`
@@ -227,8 +232,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `hundwil`
     - `illnau-effretikon`
     - `ingenbohl`
+    - `interlaken`
     - `inwil`
     - `isenthal`
+    - `ittigen`
     - `kappel-so`
     - `kemmental`
     - `kerns`
@@ -251,6 +258,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lajoux-ju`
     - `lancy`
     - `landquart`
+    - `langenthal`
     - `langnau`
     - `langrickenbach`
     - `lantsch-lenz`
@@ -273,6 +281,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lindau`
     - `lommis`
     - `lostorf`
+    - `loveresse`
     - `lufingen`
     - `lungern`
     - `lutzenberg`
@@ -300,6 +309,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `moehlin`
     - `moenchaltorf`
     - `moerschwil`
+    - `mont-tramelan`
     - `mont-vully`
     - `montfaucon`
     - `monthey`
@@ -316,6 +326,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muntogna-da-schons`
     - `muolen`
     - `muotathal`
+    - `muri-bei-bern`
     - `muriaux`
     - `murten`
     - `muttenz`
@@ -326,6 +337,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `neunforn`
     - `niederhasli`
     - `niederweningen`
+    - `nods`
     - `novazzano`
     - `nuerensdorf`
     - `nyon`
@@ -340,9 +352,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `olten`
     - `onex`
     - `opfikon`
+    - `orvin`
     - `ossingen`
     - `ostermundigen`
+    - `perrefitte`
     - `personico`
+    - `pery-la-heutte`
+    - `petit-val`
     - `pfaeffikon`
     - `pfeffingen`
     - `pfungen`
@@ -364,6 +380,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `raperswilen`
     - `rapperswil-jona`
     - `realp`
+    - `rebevelier`
     - `regensdorf`
     - `rehetobel`
     - `renan`
@@ -443,10 +460,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sisikon`
     - `solothurn`
     - `sommeri`
+    - `sonceboz-sombeval`
     - `sonvilier`
     - `sorengo`
     - `sorens`
+    - `sorvilier`
     - `speicher`
+    - `spiez`
     - `spiringen`
     - `spreitenbach`
     - `st-moritz`
@@ -617,6 +637,8 @@ The collection stations must be available as CSV with the following structure:
     - `basel`
     - `bassersdorf`
     - `beckenried`
+    - `belp`
+    - `belprahon`
     - `berg-sg`
     - `bern`
     - `bettingen`
@@ -651,8 +673,11 @@ The collection stations must be available as CSV with the following structure:
     - `chur`
     - `coldrerio`
     - `collombey-muraz`
+    - `corcelles-be`
     - `corminboeuf`
+    - `cormoret`
     - `cottens-fr`
+    - `court`
     - `courtedoux`
     - `courtelary`
     - `cremines`
@@ -747,8 +772,10 @@ The collection stations must be available as CSV with the following structure:
     - `huentwangen`
     - `hundwil`
     - `illnau-effretikon`
+    - `interlaken`
     - `inwil`
     - `isenthal`
+    - `ittigen`
     - `kappel-so`
     - `kerns`
     - `kilchberg`
@@ -765,6 +792,7 @@ The collection stations must be available as CSV with the following structure:
     - `lajoux-ju`
     - `lancy`
     - `landquart`
+    - `langenthal`
     - `langnau`
     - `lausanne`
     - `le-bemont-ju`
@@ -803,6 +831,7 @@ The collection stations must be available as CSV with the following structure:
     - `moehlin`
     - `moenchaltorf`
     - `moerschwil`
+    - `mont-tramelan`
     - `mont-vully`
     - `montfaucon`
     - `monthey`
@@ -815,6 +844,7 @@ The collection stations must be available as CSV with the following structure:
     - `muensingen`
     - `muntogna-da-schons`
     - `muolen`
+    - `muri-bei-bern`
     - `muriaux`
     - `murten`
     - `muttenz`
@@ -824,6 +854,7 @@ The collection stations must be available as CSV with the following structure:
     - `neuheim`
     - `niederhasli`
     - `niederweningen`
+    - `nods`
     - `novazzano`
     - `nuerensdorf`
     - `nyon`
@@ -838,8 +869,12 @@ The collection stations must be available as CSV with the following structure:
     - `olten`
     - `onex`
     - `opfikon`
+    - `orvin`
     - `ossingen`
     - `ostermundigen`
+    - `perrefitte`
+    - `pery-la-heutte`
+    - `petit-val`
     - `pfaeffikon`
     - `pfeffingen`
     - `pfungen`
@@ -855,6 +890,7 @@ The collection stations must be available as CSV with the following structure:
     - `prilly`
     - `rapperswil-jona`
     - `realp`
+    - `rebevelier`
     - `regensdorf`
     - `rehetobel`
     - `renan`
@@ -915,10 +951,13 @@ The collection stations must be available as CSV with the following structure:
     - `sirnach`
     - `sisikon`
     - `solothurn`
+    - `sonceboz-sombeval`
     - `sonvilier`
     - `sorengo`
     - `sorens`
+    - `sorvilier`
     - `speicher`
+    - `spiez`
     - `spiringen`
     - `spreitenbach`
     - `st-moritz`
@@ -1488,7 +1527,7 @@ Glass and the mobile déchèteries are left out. The collection stations are the
 
 ### MEMODéchets
 
-Municipalities: La Chaux-de-Fonds, Villars-sur-Glâne, Marly, Düdingen, Mont-Vully, Le Locle, Val-de-Travers, Milvignes, Boudry, Le Landeron, Préverenges, Avenches, Moutier, and since the second group (2027) 61 further municipalities in the cantons of Fribourg, Neuchâtel, Jura, Vaud and in the Bernese Jura (region keys in `memodechets.py`, e.g. `murten`, `porrentruy`, `moudon`, `tramelan`, `granges-paccot`).
+Municipalities: La Chaux-de-Fonds, Villars-sur-Glâne, Marly, Düdingen, Mont-Vully, Le Locle, Val-de-Travers, Milvignes, Boudry, Le Landeron, Préverenges, Avenches, Moutier, and since the second group (2027) 61 further municipalities in the cantons of Fribourg, Neuchâtel, Jura, Vaud and in the Bernese Jura (region keys in `memodechets.py`, e.g. `murten`, `porrentruy`, `moudon`, `tramelan`, `granges-paccot`), plus 14 more in the Bernese Jura: `belprahon`, `corcelles-be`, `cormoret`, `court`, `loveresse`, `mont-tramelan`, `nods`, `orvin`, `perrefitte`, `pery-la-heutte`, `petit-val`, `rebevelier`, `sonceboz-sombeval`, `sorvilier`.
 
 [MEMODéchets](https://www.memodechets.ch) (Fondation Arc Jurassien Déchets) is the waste app of about 250 municipalities in the cantons of Jura, Fribourg, Neuchâtel, the Bernese Jura and some municipalities of Vaud.
 `csv/memodechets/memodechets.py` reads the zones of a municipality from its street list (`/Main/Streets`), the tour of every zone from its page (`/Main/Logo/<id>`) and the dates from the JSON of the tour (`/Main/Tournees/<id>`, holidays are ignored).
@@ -1496,7 +1535,7 @@ To add a municipality, an entry in the dict `municipalities` of the script and a
 The check of all MEMODéchets entries for 2027 is noted per municipality in `research/gemeinden.csv`; Bex, Lucens and Romanel-sur-Lausanne are not integrated because their data does not match the PDF of the municipality.
 In La Chaux-de-Fonds the household waste goes into underground containers, so only organic waste, paper and cardboard are collected door to door (zones A–K). The collection stations of all MEMODéchets regions come from the map of MEMODéchets (`csv/memodechets/memodechets_stationen.py`, only places within the municipality, zip codes from swisstopo).
 
-Some tours carry an annotation (`annotation`) with the area they apply to (e.g. Ueberstorf «Hostettle»); Murten has duplicate tours in German and French (the German one is used); type 11 «Papier et carton» yields both paper and cardboard. Several entries also list opening hours of a déchèterie or a skip (e.g. Sorens, Vaulruz, Morlon, Marsens); they are not collections and are ignored with `skip_types`. Some municipalities collect household waste only in containers or Moloks, so MEMODéchets has no door-to-door household waste for them (e.g. Tramelan, Valbirse, Porrentruy, Eschert, Romont BE, Develier). Stations of municipalities whose déchèterie belongs to the association and lies in another municipality are taken without the BFS filter (e.g. Granges-Paccot, Givisiez, Morlon, Pierrafortscha, Vallon, Brot-Plamboz). Not integrated (see `research/gemeinden.csv`): Laténa (tour incomplete), Saignelégier (mixed localities), Marsens, Billens-Hennens, La Côte-aux-Fées, Pleigne, Courchavon (no regular collection), Delémont, Haute-Sorne, Courrendlin (dates only until March 2027) and the municipalities whose waste types end early in the year.
+Some tours carry an annotation (`annotation`) with the area they apply to (e.g. Ueberstorf «Hostettle»); Murten has duplicate tours in German and French (the German one is used); type 11 «Papier et carton» yields both paper and cardboard. Several entries also list opening hours of a déchèterie or a skip (e.g. Sorens, Vaulruz, Morlon, Marsens); they are not collections and are ignored with `skip_types`. Some municipalities collect household waste only in containers or Moloks, so MEMODéchets has no door-to-door household waste for them (e.g. Tramelan, Valbirse, Porrentruy, Eschert, Romont BE, Develier). Stations of municipalities whose déchèterie belongs to the association and lies in another municipality are taken without the BFS filter (e.g. Granges-Paccot, Givisiez, Morlon, Pierrafortscha, Vallon, Brot-Plamboz). The tour option `type_map` maps a type only for one tour: in Loveresse the weekly «Conteneur 800 litres» is the household waste. For Perrefitte, Belprahon and Cormoret (Village) MEMODéchets lists no household waste. Not integrated (see `research/gemeinden.csv`): Laténa (tour incomplete), Saignelégier (mixed localities), Marsens, Billens-Hennens, La Côte-aux-Fées, Pleigne, Courchavon (no regular collection), Delémont, Haute-Sorne, Courrendlin (dates only until March 2027) and the municipalities whose waste types end early in the year.
 
 ### Rapperswil-Jona
 
@@ -1579,6 +1618,19 @@ Rules from the Abfallkalender 2027 PDFs of [Münchenstein](https://www.muenchens
 ### Münchenbuchsee and Münsingen (Weblication)
 
 `openerzpy/parse/parse_weblication.py` reads the Weblication list of the [Abfallkalender of Münchenbuchsee](https://www.muenchenbuchsee.ch/de/abfallwirtschaft/abfallkalender/) and [Münsingen](https://www.muensingen.ch/de/abfallwirtschaft/abfallkalender/) (scripts `csv/<region>/<region>.py`, dates from today only, older dates from the cache). Münchenbuchsee: the zones of the list (waste Monday/Friday, garden waste per zip code, paper Nord/Süd) are combined into the areas Nord/Süd × 3052/3053 and Diemerswil. Münsingen: areas Ost and West. The collection stations come from the websites.
+
+### Belp, Interlaken, Ittigen, Langenthal, Muri bei Bern and Spiez
+
+Rules from the calendars 2027 (PDF), several of them only graphical, so the dates were read from the rendered pages or the cell colours and compared with the generated dates:
+
+- [Belp](https://www.belp.ch/de/verwaltung/dienstleistungen/60_abfallentsorgung): Kreis A (waste on Wednesday), Kreis B (Thursday) and «Sonderregelung» (Friday), paper, cardboard and plastic with the dates of the PDF. Belpberg is not included.
+- [Interlaken](https://www.interlaken-gemeinde.ch/download/pictures/ec/urij396fkgtehflcsk7k6thbclz51a/abfallkalender_2027.pdf): image PDF, areas Ost and West, paper collected by clubs.
+- [Ittigen](https://www.ittigen.ch/_doc/7418095): Kreis 1 and 2, the parity of the calendar weeks for paper can change every year.
+- [Langenthal](https://www.langenthal.ch/_doc/7323655) with a separate calendar for [Unter- and Obersteckholz](https://www.langenthal.ch/_doc/7323661): waste routes 1–3 and paper per school district are two independent divisions (areas), paper and cardboard cross-checked with the i-web table `/abfalldaten`.
+- [Muri bei Bern](https://www.muri-guemligen.ch/public/upload/assets/6685/20261210_Wertstoffkalender_2027_DE.pdf): paper and cardboard per area (Muri, Gümligen).
+- [Spiez](https://www.spiez.ch/de/verwaltung/dokumente/dokumente/Abfallkalender_2027.pdf): Kreis 1 and 2 for household waste, the waste type is only given by the cell colour.
+
+The streets are not assigned to the areas. The collection stations come from the PDFs and the i-web lists `/abfallorte` (Ittigen, Langenthal).
 
 ### Chêne-Bougeries, Plan-les-Ouates and Versoix
 
