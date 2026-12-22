@@ -18,6 +18,9 @@ describe('Map of the website (docs/assets/karte)', function() {
                 JSON.parse(fs.readFileSync(path.join(KARTE_DIR, file))).gemeinden
                     .forEach(function(g) { onMap.add(g.region); });
             });
+        // merged municipalities (e.g. Greppen) have no shape anymore, only an entry for the search
+        JSON.parse(fs.readFileSync(path.join(KARTE_DIR, 'suche.json')))
+            .forEach(function(row) { onMap.add(row[2]); });
         var missing = fs.readdirSync(REGIONS_DIR)
             .filter(function(file) { return file.endsWith('.yml'); })
             .filter(function(file) { return yaml.load(fs.readFileSync(path.join(REGIONS_DIR, file), 'utf8')).bfs; })

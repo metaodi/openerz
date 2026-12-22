@@ -28,7 +28,7 @@ import zipfile
 
 import requests
 from shapely import wkb
-from shapely.geometry import MultiPolygon
+from shapely.geometry import MultiPolygon, Point
 
 from build_gemeinden import latest_boundaries_url, load_plz, load_regions, region_bfs, slug
 
@@ -126,6 +126,29 @@ def assign_regions(muni_info, canton_abbr):
     return region_of
 
 
+def inherit_plz(plz, shapes, current_bfs):
+    """PLZ für frisch fusionierte Gemeinden, die das Ortschaftenverzeichnis noch nicht kennt:
+    von der bisherigen Karte, d.h. von den Vorgängergemeinden innerhalb der neuen Grenzen."""
+    old = []
+    for path in glob.glob(os.path.join(OUT_DIR, "[A-Z][A-Z].json")):
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        east, north = data["origin"]
+        for g in data["gemeinden"]:
+            x, y = g["xy"]
+            old.append((g, Point(east + x * data["scale"], north - y * data["scale"])))
+    previous = {g["bfs"]: g["plz"] for g, _ in old}
+    for bfs in current_bfs:
+        if plz.get(bfs):
+            continue
+        inherited = set(previous.get(bfs, []))
+        if bfs not in previous:
+            for g, point in old:
+                if g["bfs"] not in current_bfs and shapes[bfs].contains(point):
+                    inherited.update(g["plz"])
+        plz[bfs] = inherited
+
+
 def write(name, data):
     path = os.path.join(OUT_DIR, name)
     with open(path, "w", encoding="utf-8") as f:
@@ -149,6 +172,7 @@ def main():
     plz, canton_abbr = load_plz()
     muni_shapes, muni_info = merge(munis)
     region_of = assign_regions(muni_info, canton_abbr)
+    inherit_plz(plz, muni_shapes, set(muni_info))
     canton_shapes, canton_info = merge(cantons)
 
     # Kantonskürzel über die Gemeinden bestimmen (das Ortschaftenverzeichnis kennt die Kürzel)
@@ -187,6 +211,14 @@ def main():
                 }
             )
         total += write(f"{abbr}.json", detail)
+
+    # Regionen, deren Gemeinde fusioniert ist (z.B. Greppen -> Weggis), haben keine eigene Fläche
+    # mehr, bleiben aber über die Suche erreichbar.
+    for region, bfs in region_bfs().items():
+        if bfs not in muni_info:
+            cfg = load_regions()[region]
+            print(f"ohne Fläche (fusioniert?): {region} (BFS {bfs})")
+            search.append([cfg["name"], cfg["canton"], region, " ".join(sorted(plz.get(bfs, [])))])
 
     total += write("schweiz.json", overview)
     total += write("suche.json", sorted(search))
