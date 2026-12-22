@@ -401,6 +401,7 @@ docs/**/*.quarto_ipynb
 !csv/la-tour-de-peilz/la-tour-de-peilz_stationen.csv
 !csv/schwyz/schwyz_stationen.csv
 !csv/ostermundigen/ostermundigen_stationen.csv
+!csv/ittigen/ittigen_stationen.csv
 !csv/lindau/lindau_stationen.csv
 !csv/geroldswil/geroldswil_stationen.csv
 !csv/oetwil-an-der-limmat/oetwil-an-der-limmat_stationen.csv
