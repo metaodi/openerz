@@ -1,0 +1,101 @@
+region: spreitenbach
+name: Spreitenbach
+canton: AG
+bfs: 4040
+# Feiertage im Bezirk Baden (ohne Bergdietikon): ohne Berchtoldstag, Mariä Himmelfahrt, Allerheiligen und
+# Mariä Empfängnis (SECO, Feiertage Schweiz, Stand 12.12.2024)
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+area_label: Heitersberg oder übriges Gemeindegebiet
+places: [Heitersberg]
+zip: 8957
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Merkblatt «Abfallentsorgung 2027» der Gemeinde Spreitenbach (Text-PDF, 4 Seiten)
+# https://www.spreitenbach.ch/fileadmin/00_website/07_Verwaltung/Werke/Abfallentsorgung_Flyer_2027.pdf
+# - Grau-Abfuhr (Kehricht, Sperrgut mit Gebührenmarke wird mitgenommen): Heitersberg jeden Donnerstag, übriges Gemeindegebiet
+#   jeden Montag und Donnerstag. Ersatztermine laut Merkblatt: Ostermontag Mo 29.3. -> Di 30.3., Auffahrt Do 6.5. -> Fr 7.5.,
+#   Pfingstmontag Mo 17.5. -> Di 18.5., Fronleichnam Do 27.5. -> Fr 28.5.
+# - Grün-Abfuhr: jeden Montag (ganzjährig angenommen, das Merkblatt nennt keinen Winterunterbruch), Ersatz für
+#   Ostermontag (Di 30.3.) und Pfingstmontag (Di 18.5.).
+# - Papier / Karton: acht Samstage (durch Vereine und Obrist Transporte), Papier und Karton gemeinsam.
+# Die Strassen des Gebiets Heitersberg sind nicht aufgeführt (Gebiet kann nur als Name gewählt werden).
+collections:
+  waste:
+    - area: Heitersberg
+      schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-07 # Ersatz für Auffahrt
+        - 2027-05-28 # Ersatz für Fronleichnam
+      exclude:
+        - 2027-05-06 # Auffahrt
+        - 2027-05-27 # Fronleichnam
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-03-30 # Ersatz für Ostermontag
+        - 2027-05-07 # Ersatz für Auffahrt
+        - 2027-05-18 # Ersatz für Pfingstmontag
+        - 2027-05-28 # Ersatz für Fronleichnam
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-06 # Auffahrt
+        - 2027-05-17 # Pfingstmontag
+        - 2027-05-27 # Fronleichnam
+
+  bulky_goods:
+    - area: Heitersberg
+      schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-07
+        - 2027-05-28
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-03-30
+        - 2027-05-07
+        - 2027-05-18
+        - 2027-05-28
+      exclude:
+        - 2027-03-29
+        - 2027-05-06
+        - 2027-05-17
+        - 2027-05-27
+
+  organic:
+    - schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-30 # Ersatz für Ostermontag
+        - 2027-05-18 # Ersatz für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  paper:
+    - schedule:
+        - 2027-01-23
+        - 2027-03-13
+        - 2027-05-01
+        - 2027-06-26
+        - 2027-08-07
+        - 2027-09-18
+        - 2027-10-30
+        - 2027-12-11
+
+  cardboard:
+    - schedule:
+        - 2027-01-23
+        - 2027-03-13
+        - 2027-05-01
+        - 2027-06-26
+        - 2027-08-07
+        - 2027-09-18
+        - 2027-10-30
+        - 2027-12-11
