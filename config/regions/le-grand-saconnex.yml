@@ -1,0 +1,60 @@
+region: le-grand-saconnex
+name: Le Grand-Saconnex
+canton: GE
+bfs: 6623
+zip: 1218
+# Feiertage laut Kalender: Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Genfer Bettag,
+# Wiederherstellung der Republik (31.12.). Die Verschiebungen stehen im Kalender als Farbtabelle
+# und sind unten als feste Ausnahmen (exclude) und Ersatzdaten (schedule) eingetragen.
+holidays: [Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Genfer Bettag, Weihnachten, Wiederherstellung der Republik]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Calendrier de collecte des déchets 2027» (PDF, 2 Seiten, Commune du Grand-Saconnex)
+# https://www.grand-saconnex.ch/sites/default/files/documents/calendrier-des-dechets-2027-web.pdf
+# Eine Zone für die ganze Gemeinde, Abfuhr vor der Haustür. Die Jahrestabelle (Seite 2) ist nur farbig
+# codiert; sie wurde per Zellfarben (PDF-Rechtecke) ausgelesen und mit den Regeln der Legende abgeglichen:
+#   Ordures ménagères: Di + Fr, Papier: Do, Déchets de cuisine et organiques: Mo + Do,
+#   Déchets de jardin: Mo (zusammen mit Küchenabfällen als organic geführt),
+#   Encombrants + ferraille + matelas: 1. Mi im Monat (dépôt la veille dès 18h jusqu'à 7h).
+# Abweichungen laut Farbtabelle:
+#   Fr 26.3. (Karfreitag) Ordures -> Sa 27.3.; Fr 31.12. (Wiederherstellung der Republik) -> Do 30.12.;
+#   Fr 16.4. Ordures -> Sa 17.4. (laut Tabelle, kein Feiertag, siehe «Zu prüfen»); Fr 1.1. entfällt ohne Ersatz.
+#   Mo-Feiertage (Ostermontag 29.3., Pfingstmontag 17.5.) und Mo 19.4.: Gartenabfälle -> Mi 31.3./19.5./21.4.,
+#   Küchenabfälle entfallen.
+#   Auffahrt Do 6.5.: Papier -> Fr 7.5., Küchenabfälle entfallen. Genfer Bettag Do 9.9.: Papier + Küche -> Mi 8.9.
+#   Do 30.12.: Papier + Küche -> Mi 29.12. (Ordures vom Fr 31.12. liegt am Do 30.12.).
+# Zu prüfen: Mo 19.4. und Fr 16.4. sind in der Tabelle grau bzw. leer, obwohl keine Feiertage; wie im PDF übernommen.
+# Nicht übernommen: Christbäume (4./5.1.2027, kein eigener Abfalltyp), Glas/PET/Alu/Textilien/Kapseln/Batterien
+# (Écopoints, siehe Stationen), ESREC-Rücknahmestellen ausserhalb der Gemeinde.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+        - 2027-03-27
+        - 2027-04-17
+        - 2027-12-30
+      exclude: [holidays, 2027-04-16]
+  organic:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+        - 2027-03-31
+        - 2027-04-21
+        - 2027-05-19
+        - 2027-09-08
+        - 2027-12-29
+      exclude: [holidays, 2027-04-19, 2027-12-30]
+  paper:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07
+        - 2027-09-08
+        - 2027-12-29
+      exclude: [holidays, 2027-12-30]
+  bulky_goods:
+    - schedule:
+        - every first Wednesday of the month
+      exclude: [holidays]

@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"le-mont-sur-lausanne",1052,"Déchèterie de Manloud",True,True,True,True,"Déchèterie de Manloud (huiles, verre, alu, ferraille, textiles), 1052 Le Mont-sur-Lausanne"
+"le-mont-sur-lausanne",1052,"Écopoint Champ-du-Bois",False,True,False,False,"Rue du Champ-du-Bois, 1052 Le Mont-sur-Lausanne"
+"le-mont-sur-lausanne",1052,"Écopoint Chemin de la Roche",False,True,False,False,"Chemin de la Roche, 1052 Le Mont-sur-Lausanne"
+"le-mont-sur-lausanne",1052,"Écopoint Chemin du Couchant",False,False,False,True,"Chemin du Couchant, 1052 Le Mont-sur-Lausanne"
+"le-mont-sur-lausanne",1052,"Écopoint Grand-Mont (terminus tl)",False,True,False,True,"Terminus tl du Grand-Mont, 1052 Le Mont-sur-Lausanne"
+"le-mont-sur-lausanne",1052,"Écopoint Place du Châtaignier",False,True,False,False,"Place du Châtaignier, 1052 Le Mont-sur-Lausanne"
+"le-mont-sur-lausanne",1052,"Écopoint Planches (devant le collège)",False,False,False,True,"Planches, devant le collège, 1052 Le Mont-sur-Lausanne"

@@ -412,3 +412,5 @@ docs/**/*.quarto_ipynb
 !csv/dinhard/dinhard_stationen.csv
 !csv/hagenbuch/hagenbuch_stationen.csv
 !csv/turbenthal/turbenthal_stationen.csv
+!csv/le-grand-saconnex/le-grand-saconnex_stationen.csv
+!csv/le-mont-sur-lausanne/le-mont-sur-lausanne_stationen.csv
