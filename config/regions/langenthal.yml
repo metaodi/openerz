@@ -1,0 +1,174 @@
+region: langenthal
+name: Langenthal
+canton: BE
+bfs: 329
+area_label: Kehrichtroute 1-3 und Papier-Schulkreis (Langenthal), Steckholz
+places: [Obersteckholz, Untersteckholz]
+zip: 4900
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Langenthal (PLZ 4900; Ortsteile Untersteckholz und Obersteckholz, BFS 329)
+# Quelle: Entsorgungskalender 2027 (Grafik-PDF, A3, die Symbole pro Tag sind nur im Bild; Seite 1 farbig ausgewertet)
+# Ortsteil Langenthal: https://www.langenthal.ch/_doc/7323655
+# Ortsteile Unter- und Obersteckholz: https://www.langenthal.ch/_doc/7323661 (eigener Kalender, eigene Termine)
+# Karton und Papier zusätzlich gegen die Tabelle https://www.langenthal.ch/abfalldaten abgeglichen (stimmt überein).
+#
+# Gebiete (Mehrfachauswahl auf der Webseite): Ortsteil Langenthal hat zwei unabhängige Einteilungen,
+#  - Kehrichtroute 1 (Mo), 2 (Do), 3 (Fr); Kehricht, Grüngut und Karton stehen bei jeder Route (gleiche Termine),
+#  - Altpapier nach Schulkreis: Hard (Di), Kreuzfeld (Mi), Elzmatt (Do) der Sammelwoche.
+# Welche Strasse zu welcher Route bzw. welchem Schulkreis gehört, steht nur auf Karten (Rückseite des PDFs), nicht erfasst.
+# Das Gebiet «Steckholz» (Ober- und Untersteckholz) hat Kehricht, Grüngut, Karton und Papier mit eigenen Terminen.
+#
+# Verschiebungen laut Kalender: Route 3 Neujahr Fr 1.1. -> Mo 4.1.; Karfreitag Fr 26.3. -> Do 25.3. (Route 3);
+# Route 1: Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5.; Route 2 und 3: Auffahrt Do 6.5. -> Fr 7.5.;
+# Route 3: Heiligabend Fr 24.12. -> Mo 27.12. (zusammen mit Route 1); Fr 31.12. (Silvester) fällt aus, Ersatz nicht genannt.
+# Steckholz: Auffahrt Do 6.5. fällt ersatzlos aus.
+# Grüngut: Jan bis März alle zwei Wochen, ab 6.4. bis 30.11. jeden Dienstag, im Dezember nur Di 14.12.
+# (Steckholz: Do, bis 25.3. alle zwei Wochen, 1.4. bis 28.10. wöchentlich, danach 4.11., 18.11., 2.12., 16.12.).
+# Weihnachtsbaum: Grüngut Di 12.1. (Langenthal) bzw. Do 14.1. (Steckholz).
+# Sonderabfallsammlung Sa 3.4.2027 9-12 Uhr in der Markthalle (ohne Gebiet, gilt für alle Ortsteile).
+# Nicht erfasst: Karton Gewerbe (14-täglich dienstags, auf Anmeldung), Häckseldienst (auf Anmeldung).
+collections:
+  waste:
+    - area: Route 1
+      schedule:
+        - weekly every Monday
+        - 2027-03-30 # Ersatz für Ostermontag
+        - 2027-05-18 # Ersatz für Pfingstmontag
+      exclude:
+        - holidays
+    - area: Route 2
+      schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatz für Auffahrt
+      exclude:
+        - holidays
+    - area: Route 3
+      schedule:
+        - weekly every Friday
+        - 2027-01-04 # Ersatz für Neujahr
+        - 2027-03-25 # Ersatz für Karfreitag
+        - 2027-05-07 # Ersatz für Auffahrt
+        - 2027-12-27 # Ersatz für Heiligabend
+      exclude:
+        - holidays
+        - 2027-12-24 # Heiligabend, Ersatz Mo 27.12.
+        - 2027-12-31 # Silvester, kein Ersatz
+    - area: Steckholz
+      schedule:
+        - weekly every Thursday
+      exclude:
+        - holidays
+
+  organic:
+    - area: Route 1
+      schedule:
+        - every 2nd and 4th Tuesday in Jan
+        - every 2nd and 4th Tuesday in Feb
+        - every 2nd and 4th Tuesday in Mar
+        - weekly every Tuesday from 2027-04-06 until 2027-11-30
+        - 2027-12-14
+      exclude:
+        - holidays
+    - area: Route 2
+      schedule:
+        - every 2nd and 4th Tuesday in Jan
+        - every 2nd and 4th Tuesday in Feb
+        - every 2nd and 4th Tuesday in Mar
+        - weekly every Tuesday from 2027-04-06 until 2027-11-30
+        - 2027-12-14
+      exclude:
+        - holidays
+    - area: Route 3
+      schedule:
+        - every 2nd and 4th Tuesday in Jan
+        - every 2nd and 4th Tuesday in Feb
+        - every 2nd and 4th Tuesday in Mar
+        - weekly every Tuesday from 2027-04-06 until 2027-11-30
+        - 2027-12-14
+      exclude:
+        - holidays
+    - area: Steckholz
+      schedule:
+        - 2027-01-14 # inkl. Weihnachtsbaum
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - weekly every Thursday from 2027-04-01 until 2027-10-28
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+      exclude:
+        - holidays
+
+  cardboard:
+    - area: Route 1
+      schedule:
+        - 2027-01-19
+        - 2027-03-16
+        - 2027-05-11
+        - 2027-07-06
+        - 2027-08-31
+        - 2027-10-12
+        - 2027-12-07
+    - area: Route 2
+      schedule:
+        - 2027-01-19
+        - 2027-03-16
+        - 2027-05-11
+        - 2027-07-06
+        - 2027-08-31
+        - 2027-10-12
+        - 2027-12-07
+    - area: Route 3
+      schedule:
+        - 2027-01-19
+        - 2027-03-16
+        - 2027-05-11
+        - 2027-07-06
+        - 2027-08-31
+        - 2027-10-12
+        - 2027-12-07
+    - area: Steckholz
+      schedule:
+        - 2027-01-20
+        - 2027-03-17
+        - 2027-05-12
+        - 2027-07-07
+        - 2027-09-01
+        - 2027-10-13
+        - 2027-12-08
+
+  paper:
+    - area: Hard
+      schedule:
+        - 2027-02-09
+        - 2027-05-11
+        - 2027-09-07
+        - 2027-11-16
+    - area: Kreuzfeld
+      schedule:
+        - 2027-02-10
+        - 2027-05-12
+        - 2027-09-08
+        - 2027-11-17
+    - area: Elzmatt
+      schedule:
+        - 2027-02-11
+        - 2027-05-13
+        - 2027-09-09
+        - 2027-11-18
+    - area: Steckholz
+      schedule:
+        - 2027-05-11
+        - 2027-11-16
+
+  special:
+    - schedule:
+        - 2027-04-03
+      station: Markthalle, 4900 Langenthal
