@@ -3,7 +3,6 @@ title: "OpenERZ ist jetzt in allen 26 Kantonen"
 description: "Mit dem Wallis und dem Tessin ist OpenERZ in jedem Kanton mit mindestens einer Gemeinde vertreten. Über 530 Gemeinden mit rund 4,7 Millionen Einwohnerinnen und Einwohnern sind dabei, gut die Hälfte der Schweizer Bevölkerung."
 date: 2026-12-22
 categories: [Neue Gemeinde]
-draft: true
 ---
 
 OpenERZ ist jetzt in allen 26 Kantonen dabei: Mit dem Wallis und dem Tessin sind die letzten beiden Kantone dazugekommen. Insgesamt findest du die Abfuhrtermine 2027 von über 530 Gemeinden. Dort wohnen rund 4,7 Millionen Menschen, also gut die Hälfte der Schweizer Bevölkerung. In Basel-Stadt, Glarus, Nid- und Obwalden, Uri und Zug ist jede Gemeinde dabei, in den Kantonen Zürich, Luzern, Thurgau und Appenzell Ausserrhoden sind es mehr als 90 % der Bevölkerung.
