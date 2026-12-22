@@ -14,17 +14,32 @@ status: done
 # Zwei Gebiete (Plan im Kalender, keine Strassenliste):
 #   Ost:  Kehricht/Sperrgut Mo+Do, Karton Mo
 #   West: Kehricht/Sperrgut Di+Fr, Karton Do
-# Sperrgut (mit Sperrgutmarke) wird wie Kehricht abgeholt, daher keine eigene Sammlung.
+# Sperrgut (mit Sperrgutmarke, max. 200x80x80 cm) wird wie Kehricht abgeholt: bulky_goods mit denselben Regeln wie waste.
 # Ausfallende Abfuhren ohne Ersatz (laut Kalender): West: Neujahr 1.1., Karfreitag 26.3. (nur Kehricht, Karton ist Do/Mo);
 # Ost: Ostermontag 29.3. (Kehricht und Karton), Auffahrt 6.5. (Kehricht Ost; Karton West), Pfingstmontag 17.5. (Kehricht und Karton).
 # Alle fallen auf Feiertage der Region (BE), die Regeln überspringen sie, ohne Ersatz.
-# Grünabfuhr (Mi): 6.1., 3.2., 3.3., dann jeden Mittwoch 24.3. bis 3.11., dazu 17.11. und 1.12.
+# Grünabfuhr (Mi): 6.1., 3.2., 3.3., dann jeden Mittwoch 24.3. bis 17.11., dazu 1.12.
 # Altpapier: Abfuhr durch Vereine an einzelnen Samstagen (Do 21.10.), Daten laut Kalender.
 # Altmetall: nur Di 1.6. (beide Ortsteile).
 # Nicht übernommen: Chemikalien/Gift (einmalige Sammlung im April, Flugblatt, ohne Datum).
 holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
 collections:
   waste:
+    - area: Ost
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: none
+      exclude:
+        - holidays
+    - area: West
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: none
+      exclude:
+        - holidays
+  bulky_goods:
     - area: Ost
       schedule:
         - weekly every Monday
@@ -57,8 +72,7 @@ collections:
         - 2027-01-06
         - 2027-02-03
         - 2027-03-03
-        - weekly every Wednesday from 2027-03-24 until 2027-11-03
-        - 2027-11-17
+        - weekly every Wednesday from 2027-03-24 until 2027-11-17
         - 2027-12-01
   paper:
     - schedule:
