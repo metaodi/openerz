@@ -1,0 +1,28 @@
+region: muenchenbuchsee
+name: Münchenbuchsee
+canton: BE
+bfs: 546
+area_label: Dorfteil Nord/Süd und PLZ, Diemerswil
+places: [Diemerswil]
+zip: 3053
+# Der Abfallkalender auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-22
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/muenchenbuchsee.csv
+
+# Alle Termine stammen aus dem Abfallkalender auf der Website (Weblication-Liste, inkl. Feiertagsverschiebungen)
+# https://www.muenchenbuchsee.ch/de/abfallwirtschaft/abfallkalender/ (muenchenbuchsee.py, nur Termine ab heute,
+# ältere kommen aus dem Cache).
+# Die Zonen der Liste sind pro Abfallart (Kehricht Mo/Fr, Grüngut PLZ 3052/3053, Papier Dorfteil Nord/Süd). Das Skript bildet
+# sie auf Gebiete ab, die eine Adresse eindeutig beschreiben: Dorfteil × PLZ («Nord (3053)» usw.) und Diemerswil.
+# Kehricht: Montag «ohne Diemerswil» und Freitag «inkl. Diemerswil» = alle Gebiete ausser Diemerswil Mo und Fr, Diemerswil nur Fr.
+# Grüngut 3053 gilt inkl. Diemerswil. Papier/Karton Nord und Süd am selben Dienstag (14-täglich), für Diemerswil nennt die
+# Liste keine Papier-Abfuhr. Häckseldienst an Einzeldaten für die ganze Gemeinde.
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
