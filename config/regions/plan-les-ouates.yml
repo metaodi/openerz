@@ -1,0 +1,66 @@
+region: plan-les-ouates
+name: Plan-les-Ouates
+canton: GE
+bfs: 6633
+places: [Plan-les-Ouates, Saconnex-d'Arve, Les Voirets, Trèfle-Blanc]
+zip: 1228
+# Feiertage laut Kalender (keine Levée oder Ersatztermin): Neujahr, Karfreitag, Ostermontag, Pfingstmontag,
+# Wiederherstellung der Republik (Fr 31.12.2027). Auffahrt (Do) und Genfer Bettag (Do) berühren keine Sammlung.
+holidays: [Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Genfer Bettag, Weihnachten, Wiederherstellung der Republik]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Calendrier 2027», Übersicht «Levées des déchets 2027» auf der letzten Seite (PDF der Gemeinde)
+# https://www.plan-les-ouates.ch/files/sites/default/files/misc/calendrier_2027.pdf
+# Gesammelt wird vor der Haustür (Container, nur Organiques) bzw. an Containerplätzen, eine Zone für die ganze Gemeinde.
+#   Déchets organiques (cuisine et jardin): Mo und Fr; Ersatz laut Tabelle Fr 26.3. -> Do 25.3., Mo 29.3. -> Di 30.3.,
+#     Mo 17.5. -> Di 18.5., Fr 31.12. -> Do 30.12. Neujahr (Fr 1.1.): im Monatskalender keine Levée, kein Ersatz.
+#   Ordures ménagères: jeden Mi; Papier & carton: zwei Do pro Monat; Verre: ein Do pro Monat (nicht übernommen).
+# Papier und Karton werden gemeinsam gesammelt (paper und cardboard haben dieselben Termine).
+# Nicht übernommen: Glas (keine Abfallart in OpenERZ, siehe Stationen), Encombrants & ferraille (nur auf Anfrage,
+# Tel. 022 884 64 39 oder Online-Formular).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+  organic:
+    - schedule:
+        - weekly every Monday
+        - weekly every Friday
+        - 2027-03-25
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-12-30
+      exclude:
+        - holidays
+  # Papier und Karton werden gemeinsam gesammelt
+  paper: &papier
+    - schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+  cardboard: *papier

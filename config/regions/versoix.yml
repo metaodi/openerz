@@ -1,0 +1,38 @@
+region: versoix
+name: Versoix
+canton: GE
+bfs: 6644
+places: [Versoix, Versoix-la-Ville, Montfleury, Richelien, Ecogia]
+zip: 1290
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Calendrier 2027» (PDF der Gemeinde, Service travaux, voirie, espace public; Monatskalender mit Symbolen)
+# https://www.versoix.ch/media/document/2/calendrier-2027-def_.pdf
+# Vor der Haustür gesammelt werden nur Gartenabfälle (jeden Di, im Januar mit Sapins de Noël sans décoration)
+# sowie Ferraille und Encombrants (1. Do im Monat, im Mai ausnahmsweise Mi 5.5. wegen Auffahrt am 6.5.).
+# Ordures ménagères, Papier/Carton, Glas, PET und Küchenabfälle gibt es nur in Containern an den Points de collecte
+# (57 Punkte, Seiten 5 und 7 des PDFs, jederzeit Mo-Sa 7-20 Uhr): keine Termine.
+# Der Dienstag-Termin gilt auch an Feiertagen (kein Ausfall im Kalender 2027, kein Feiertag fällt auf einen Di).
+# Die Gartenabfälle (déchets de jardin) sind als `organic` erfasst. Ferraille und Encombrants haben dieselben Termine
+# (`bulky_goods` und `metal`).
+collections:
+  organic:
+    - schedule:
+        - weekly every Tuesday
+  bulky_goods: &sperrgut
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-05-05
+        - 2027-06-03
+        - 2027-07-01
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-04
+        - 2027-12-02
+  metal: *sperrgut
