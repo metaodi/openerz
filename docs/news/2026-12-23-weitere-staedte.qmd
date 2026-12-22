@@ -1,0 +1,24 @@
+---
+title: "23 weitere Städte und Gemeinden"
+description: "Neu dabei sind unter anderem Rheinfelden, Zofingen, Altstätten, Prilly und Le Grand-Saconnex."
+date: 2026-12-23
+categories: [Neue Gemeinde]
+draft: true
+---
+
+OpenERZ hat für 2027 die Abfuhrtermine von 23 weiteren Städten und grösseren Gemeinden:
+
+- **Aargau:** Möhlin, Rheinfelden, Rothrist, Spreitenbach, Zofingen
+- **Basel-Landschaft:** Münchenstein, Pratteln
+- **Bern:** Münchenbuchsee, Münsingen
+- **Genf:** Chêne-Bougeries, Le Grand-Saconnex, Plan-les-Ouates, Versoix
+- **Luzern:** Hochdorf
+- **Schwyz:** Lachen
+- **St. Gallen:** Altstätten, Flawil, Uzwil, Widnau
+- **Waadt:** Aigle, Ecublens, Le Mont-sur-Lausanne, Prilly
+
+Bei den meisten Gemeinden sind auch die Sammelstellen für Öl, Glas, Metall und Textilien erfasst.
+Einige Kalender gibt es nur als Grafik: Bei Prilly, Ecublens, Le Grand-Saconnex und Le Mont-sur-Lausanne
+haben wir die Termine aus den Farben und Symbolen der PDFs gelesen und Tag für Tag geprüft.
+
+[Jetzt Termine ansehen →](../index.qmd#termine)

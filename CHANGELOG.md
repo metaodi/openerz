@@ -5,6 +5,15 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `flawil` and `uzwil` (SG) for 2027 from the ICS feeds of the ZAB app (script `csv/zab/zab.py`), waste from commercial containers, bulky goods, paper, cardboard, garden waste and more, with 7 and 5 collection stations
+- New regions `muenchenstein` and `pratteln` (BL) for 2027 based on rules from the PDF calendars, with 8 collection stations each
+- New regions `muenchenbuchsee` (areas Nord/Süd × 3052/3053 and Diemerswil) and `muensingen` (Ost/West) (BE) for 2027 from the Weblication lists (parser `openerzpy/parse/parse_weblication.py`), with 7 and 8 collection stations
+- New regions `chene-bougeries`, `plan-les-ouates`, `versoix` and `le-grand-saconnex` (GE) for 2027 based on rules from the PDF calendars, with écopoints from SITG (`csv/ge-communes/ge_communes_stationen.py`, 7, 18, 14 and 8)
+- New regions `aigle`, `prilly`, `ecublens-vd` and `le-mont-sur-lausanne` (VD) for 2027 based on rules from the PDF calendars (colours and icons read from the PDFs), with collection stations for Prilly (7), Ecublens (2) and Le Mont-sur-Lausanne (7)
+- New regions `spreitenbach`, `rothrist` and `zofingen` (AG) for 2027 based on rules from the PDF calendars, with 7, 2 and 7 collection stations
+- New regions `widnau` and `altstaetten` (SG, KVR) for 2027 based on rules from the KVR Abfallpläne, with 2 and 6 collection stations
+- New regions `moehlin` and `rheinfelden` (AG) for 2027 from the ICS feeds of the GAF app (script `csv/gaf/gaf.py`), with 5 and 8 collection stations
+- New regions `hochdorf` (LU, Ost/West) and `lachen` (SZ) for 2027 based on rules from the PDF calendars, with 6 and 1 collection stations
 - New regions of 9 municipalities of the district of Winterthur (ZH, #229) for 2027 based on rules from the waste calendars 2027 (PDFs): `altikon`, `daegerlen`, `dinhard`, `ellikon-an-der-thur`, `hagenbuch`, `pfungen`, `schlatt-zh` and `turbenthal` (collection districts `1`–`3` as areas) with waste and bulky goods, organic waste, paper, cardboard, chipping service and hazardous waste where published; `neftenbach` with garden waste and special waste from the i-web table (script `neftenbach.py`), waste and bulky goods as rule and paper and cardboard from the website (the chipping service follows with the Recyclingkalender 2027); all with collection stations
 - New regions `aarau` (areas Nord, Süd, Rohr), `baden` (Ost, West, Turgi) and `wohlen-ag` (Zone 1 and 2) in Aargau for 2027 based on rules from the PDF calendars, with 10, 12 and 8 collection stations
 - New regions `lyss` (Zone 1 to 4 and Busswil) and `steffisburg` (Kreis 1 to 3) in Bern for 2027 based on rules from the PDF calendars, with 4 and 7 collection stations
