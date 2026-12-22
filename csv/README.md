@@ -190,7 +190,6 @@ The calendar must be available as CSV with the following structure to ensure the
     - `grandval`
     - `grandvillard`
     - `granges-paccot`
-    - `greppen`
     - `grolley-ponthaux`
     - `grub-ar`
     - `grueningen`
@@ -1908,8 +1907,8 @@ It knows special areas per street (e.g. `Stans-wie-Ennetbürgen`, `Hergiswil-Ber
 
 The 22 member municipalities of [REAL](https://real-luzern.ch/) publish their collection dates in the [REAL-Abfallkalender](https://real-luzern.ch/abfall/abfallkalender/).
 The script [`real.py`](https://github.com/metaodi/openerz/blob/main/csv/real/real.py) downloads the calendar of each tour as ICS
-(`?abfk_calendar_download=1&calendar[tourId]=<tour>&calendar[year]=<year>&calendar[format]=ics` plus one parameter per waste type) and writes 21 regions:
-Adligenswil, Buchrain, Dierikon, Dietwil, Ebikon, Emmen, Gisikon, Greppen, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Root (with Honau as area), Rothenburg, Schwarzenberg, Udligenswil, Vitznau and Weggis.
+(`?abfk_calendar_download=1&calendar[tourId]=<tour>&calendar[year]=<year>&calendar[format]=ics` plus one parameter per waste type) and writes 20 regions:
+Adligenswil, Buchrain, Dierikon, Dietwil, Ebikon, Emmen, Gisikon, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Root (with Honau as area), Rothenburg, Schwarzenberg, Udligenswil, Vitznau and Weggis (with Greppen as area).
 
 Most municipalities have a single tour. In Horw, Inwil, Kriens, Luzern, Malters and Rothenburg the tour depends on the street (some streets are split by house numbers, e.g. `Haldenstrasse 4-34 gerade`),
 so the street is the `area`. The tour of each street is read from the calendar page (`?gemid=<municipality>&strid=<street>`).

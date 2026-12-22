@@ -28,7 +28,7 @@ import zipfile
 
 import requests
 from shapely import wkb
-from shapely.geometry import MultiPolygon
+from shapely.geometry import MultiPolygon, Point
 
 from build_gemeinden import latest_boundaries_url, load_plz, load_regions, region_bfs, slug
 
@@ -126,6 +126,28 @@ def assign_regions(muni_info, canton_abbr):
     return region_of
 
 
+def inherit_plz(plz, shapes, current_bfs):
+    """PLZ für frisch fusionierte Gemeinden, solange das Ortschaftenverzeichnis sie noch nicht kennt:
+    von der bisherigen Karte, d.h. von den Vorgängergemeinden innerhalb der neuen Grenzen."""
+    old = []
+    for path in glob.glob(os.path.join(OUT_DIR, "[A-Z][A-Z].json")):
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        east, north = data["origin"]
+        for g in data["gemeinden"]:
+            x, y = g["xy"]
+            old.append((g, Point(east + x * data["scale"], north - y * data["scale"])))
+    previous = {g["bfs"]: g["plz"] for g, _ in old}
+    # PLZ, die das Verzeichnis noch unter einer aufgehobenen Gemeinde führt
+    orphaned = set().union(*(codes for bfs, codes in plz.items() if bfs not in current_bfs))
+    for bfs in current_bfs:
+        inherited = orphaned & set(previous.get(bfs, []))
+        for g, point in old:
+            if g["bfs"] not in current_bfs and shapes[bfs].contains(point):
+                inherited.update(g["plz"])
+        plz[bfs] = set(plz.get(bfs, [])) | inherited
+
+
 def write(name, data):
     path = os.path.join(OUT_DIR, name)
     with open(path, "w", encoding="utf-8") as f:
@@ -149,6 +171,7 @@ def main():
     plz, canton_abbr = load_plz()
     muni_shapes, muni_info = merge(munis)
     region_of = assign_regions(muni_info, canton_abbr)
+    inherit_plz(plz, muni_shapes, set(muni_info))
     canton_shapes, canton_info = merge(cantons)
 
     # Kantonskürzel über die Gemeinden bestimmen (das Ortschaftenverzeichnis kennt die Kürzel)
