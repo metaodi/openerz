@@ -159,6 +159,8 @@ docs/**/*.quarto_ipynb
 !csv/walchwil/walchwil_stationen.csv
 !csv/zug/zug_stationen.csv
 !csv/andwil/andwil_stationen.csv
+!csv/altstaetten/altstaetten_stationen.csv
+!csv/widnau/widnau_stationen.csv
 !csv/appenzell/appenzell_stationen.csv
 !csv/berg-sg/berg-sg_stationen.csv
 !csv/buehler/buehler_stationen.csv
