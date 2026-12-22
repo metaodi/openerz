@@ -21,12 +21,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `aesch-bl`
     - `aesch-zh`
     - `affeltrangen`
+    - `aigle`
     - `airolo`
     - `albula-alvra`
     - `alpnach`
     - `altdorf-ur`
     - `altikon`
     - `altnau`
+    - `altstaetten`
     - `amlikon-bissegg`
     - `amriswil`
     - `andeer`
@@ -93,6 +95,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `celerina`
     - `cham`
     - `champoz`
+    - `chene-bougeries`
     - `chur`
     - `coldrerio`
     - `collombey-muraz`
@@ -127,6 +130,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dulliken`
     - `ebikon`
     - `echarlens`
+    - `ecublens-vd`
     - `egg`
     - `eggersriet`
     - `egnach`
@@ -153,6 +157,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ferrera`
     - `feuerthalen`
     - `flaach`
+    - `flawil`
     - `flerden`
     - `flueelen`
     - `frauenfeld`
@@ -205,6 +210,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `herisau`
     - `herrliberg`
     - `hinwil`
+    - `hochdorf`
     - `hochfelden`
     - `hoeri`
     - `hohentannen`
@@ -241,6 +247,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `la-neuveville`
     - `la-punt-chamues-ch`
     - `la-tour-de-peilz`
+    - `lachen`
     - `lajoux-ju`
     - `lancy`
     - `landquart`
@@ -251,8 +258,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `laufen-uhwiesen`
     - `lausanne`
     - `le-bemont-ju`
+    - `le-grand-saconnex`
     - `le-landeron`
     - `le-locle`
+    - `le-mont-sur-lausanne`
     - `le-noirmont`
     - `lengwil`
     - `les-bois`
@@ -288,6 +297,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `meilen`
     - `menzingen`
     - `milvignes`
+    - `moehlin`
     - `moenchaltorf`
     - `moerschwil`
     - `mont-vully`
@@ -299,6 +309,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `moudon`
     - `moutier`
     - `muellheim`
+    - `muenchenbuchsee`
+    - `muenchenstein`
+    - `muensingen`
     - `muensterlingen`
     - `muntogna-da-schons`
     - `muolen`
@@ -336,13 +349,16 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pfyn`
     - `pierrafortscha`
     - `plaffeien`
+    - `plan-les-ouates`
     - `plasselb`
     - `plateau-de-diesse`
     - `pollegio`
     - `pont-la-ville`
     - `pontresina`
     - `porrentruy`
+    - `pratteln`
     - `preverenges`
+    - `prilly`
     - `quinto`
     - `ramsen`
     - `raperswilen`
@@ -353,6 +369,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `renan`
     - `rhaezuens`
     - `rheinau`
+    - `rheinfelden`
     - `rheinwald`
     - `richterswil`
     - `rickenbach-so`
@@ -376,6 +393,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rothenbrunnen`
     - `rothenburg`
     - `rothenthurm`
+    - `rothrist`
     - `ruemlang`
     - `rueschlikon`
     - `rueti-zh`
@@ -430,6 +448,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sorens`
     - `speicher`
     - `spiringen`
+    - `spreitenbach`
     - `st-moritz`
     - `stabio`
     - `stadel`
@@ -485,6 +504,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `urnaesch`
     - `uster`
     - `uttwil`
+    - `uzwil`
     - `val-de-charmey`
     - `val-de-travers`
     - `val-mara`
@@ -494,6 +514,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `vernayaz`
     - `vernier`
     - `verossaz`
+    - `versoix`
     - `vevey`
     - `vezia`
     - `villars-sur-glane`
@@ -523,6 +544,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wettingen`
     - `wettswil`
     - `wetzikon`
+    - `widnau`
     - `wiesendangen`
     - `wigoltingen`
     - `wil-sg`
@@ -539,6 +561,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `zell`
     - `zihlschlacht-sitterdorf`
     - `zillis-reischen`
+    - `zofingen`
     - `zollikon`
     - `zuchwil`
     - `zug`
@@ -581,6 +604,7 @@ The collection stations must be available as CSV with the following structure:
     - `alpnach`
     - `altdorf-ur`
     - `altikon`
+    - `altstaetten`
     - `andeer`
     - `andermatt`
     - `andwil`
@@ -623,6 +647,7 @@ The collection stations must be available as CSV with the following structure:
     - `celerina`
     - `cham`
     - `champoz`
+    - `chene-bougeries`
     - `chur`
     - `coldrerio`
     - `collombey-muraz`
@@ -649,6 +674,7 @@ The collection stations must be available as CSV with the following structure:
     - `dulliken`
     - `ebikon`
     - `echarlens`
+    - `ecublens-vd`
     - `egg`
     - `eggersriet`
     - `ellikon-an-der-thur`
@@ -667,6 +693,7 @@ The collection stations must be available as CSV with the following structure:
     - `fehraltorf`
     - `felsberg`
     - `feuerthalen`
+    - `flawil`
     - `flerden`
     - `flueelen`
     - `freienbach`
@@ -708,6 +735,7 @@ The collection stations must be available as CSV with the following structure:
     - `herisau`
     - `herrliberg`
     - `hinwil`
+    - `hochdorf`
     - `hochfelden`
     - `hoeri`
     - `hombrechtikon`
@@ -733,14 +761,17 @@ The collection stations must be available as CSV with the following structure:
     - `la-neuveville`
     - `la-punt-chamues-ch`
     - `la-tour-de-peilz`
+    - `lachen`
     - `lajoux-ju`
     - `lancy`
     - `landquart`
     - `langnau`
     - `lausanne`
     - `le-bemont-ju`
+    - `le-grand-saconnex`
     - `le-landeron`
     - `le-locle`
+    - `le-mont-sur-lausanne`
     - `le-noirmont`
     - `les-bois`
     - `les-breuleux`
@@ -769,6 +800,7 @@ The collection stations must be available as CSV with the following structure:
     - `meilen`
     - `menzingen`
     - `milvignes`
+    - `moehlin`
     - `moenchaltorf`
     - `moerschwil`
     - `mont-vully`
@@ -778,6 +810,9 @@ The collection stations must be available as CSV with the following structure:
     - `morlon`
     - `moudon`
     - `moutier`
+    - `muenchenbuchsee`
+    - `muenchenstein`
+    - `muensingen`
     - `muntogna-da-schons`
     - `muolen`
     - `muriaux`
@@ -810,16 +845,20 @@ The collection stations must be available as CSV with the following structure:
     - `pfungen`
     - `pierrafortscha`
     - `plaffeien`
+    - `plan-les-ouates`
     - `plasselb`
     - `pont-la-ville`
     - `pontresina`
     - `porrentruy`
+    - `pratteln`
     - `preverenges`
+    - `prilly`
     - `rapperswil-jona`
     - `realp`
     - `regensdorf`
     - `rehetobel`
     - `renan`
+    - `rheinfelden`
     - `richterswil`
     - `rickenbach-so`
     - `rickenbach-tg`
@@ -836,6 +875,7 @@ The collection stations must be available as CSV with the following structure:
     - `rorschach`
     - `rorschacherberg`
     - `rothenburg`
+    - `rothrist`
     - `ruemlang`
     - `rueschlikon`
     - `rueti-zh`
@@ -880,6 +920,7 @@ The collection stations must be available as CSV with the following structure:
     - `sorens`
     - `speicher`
     - `spiringen`
+    - `spreitenbach`
     - `st-moritz`
     - `stabio`
     - `stadel`
@@ -916,6 +957,7 @@ The collection stations must be available as CSV with the following structure:
     - `urdorf`
     - `urnaesch`
     - `uster`
+    - `uzwil`
     - `val-de-charmey`
     - `val-de-travers`
     - `val-mara`
@@ -924,6 +966,7 @@ The collection stations must be available as CSV with the following structure:
     - `vaulruz`
     - `vernier`
     - `verossaz`
+    - `versoix`
     - `vevey`
     - `vezia`
     - `villars-sur-glane`
@@ -949,6 +992,7 @@ The collection stations must be available as CSV with the following structure:
     - `wettingen`
     - `wettswil`
     - `wetzikon`
+    - `widnau`
     - `wiesendangen`
     - `wil-sg`
     - `wil-zh`
@@ -962,6 +1006,7 @@ The collection stations must be available as CSV with the following structure:
     - `wollerau`
     - `wuppenau`
     - `zell`
+    - `zofingen`
     - `zollikon`
     - `zuchwil`
     - `zug`
@@ -1522,6 +1567,46 @@ Rules and dates from the three PDFs of the [Abfall-Agenda 2027](https://www.stad
 ### Wohlen AG
 
 Rules from the [Entsorgungsplan 2027](https://www.wohlen.ch/_doc/7395175) (PDF): household waste and bulky goods in Zone 1 (Tuesday) and Zone 2 (Friday), garden waste, paper and cardboard. The chipping service is on request only and not included. The collection stations come from the i-web list `/abfallorte`.
+
+### Flawil and Uzwil (ZAB)
+
+The ZAB app (anthrazit, `zab.citymobile.ch`) has one ICS per tour and waste type (`/appl/ical.php?apid=<id>`) with dates from today only. `csv/zab/zab.py` reads them for `flawil` and `uzwil` and keeps older dates from the cache (the VTIMEZONE blocks of the feeds contain bogus dates, only VEVENT is read). Household waste is collected from commercial containers only (households use underground containers), bulky goods on the same days. A download makes many requests and the server throttles (429), so `.github/refresh_intervals.yml` limits it to once a month. The collection stations come from the Abfall-Agenda PDFs.
+
+### Münchenstein and Pratteln
+
+Rules from the Abfallkalender 2027 PDFs of [Münchenstein](https://www.muenchenstein.ch/_doc/7368628) (Kreis Ost and West) and [Pratteln](https://www.pratteln.ch/_doc/7362601) (Nord and Süd), cross-checked with the i-web table `/abfalldaten`. The collection stations come from the PDFs and the i-web list `/abfallorte`.
+
+### Münchenbuchsee and Münsingen (Weblication)
+
+`openerzpy/parse/parse_weblication.py` reads the Weblication list of the [Abfallkalender of Münchenbuchsee](https://www.muenchenbuchsee.ch/de/abfallwirtschaft/abfallkalender/) and [Münsingen](https://www.muensingen.ch/de/abfallwirtschaft/abfallkalender/) (scripts `csv/<region>/<region>.py`, dates from today only, older dates from the cache). Münchenbuchsee: the zones of the list (waste Monday/Friday, garden waste per zip code, paper Nord/Süd) are combined into the areas Nord/Süd × 3052/3053 and Diemerswil. Münsingen: areas Ost and West. The collection stations come from the websites.
+
+### Chêne-Bougeries, Plan-les-Ouates and Versoix
+
+Rules from the calendriers 2027 (PDF) of [Chêne-Bougeries](https://chene-bougeries.ch/download/297/proprete-et-dechets/88937/calendrier-des-levees-des-dechets-2027.pdf), [Plan-les-Ouates](https://www.plan-les-ouates.ch/files/sites/default/files/misc/calendrier_2027.pdf) and [Versoix](https://www.versoix.ch/media/document/2/calendrier-2027-def_.pdf) (Versoix only collects garden waste, bulky goods and metal at the door). Glass has no waste type and is left out. The écopoints come from the SITG layer `GOL_DECHETTERIE` (`csv/ge-communes/ge_communes_stationen.py`, run manually, also for Le Grand-Saconnex).
+
+### Le Grand-Saconnex and Le Mont-sur-Lausanne
+
+Rules from graphical PDF calendars, read with pdfplumber and compared day by day: [Le Grand-Saconnex](https://www.grand-saconnex.ch/sites/default/files/documents/calendrier-des-dechets-2027-web.pdf) (colour table, garden and kitchen waste as `organic`, bulky goods on the first Wednesday) and [Le Mont-sur-Lausanne](https://www.lemontsurlausanne.ch/fileadmin/documents/Tous_documents/4_Le_Mont_officiel/4.5_Services_communaux/4.5.9_SENV/calendrier-dechets-a5_2027_WEB.pdf) (icons, with the five mobile déchèteries as `mobile`; glass is left out). Stations: the 8 écopoints of Le Grand-Saconnex from SITG, Le Mont-sur-Lausanne from [lemontsurlausanne.ch/dechets](https://www.lemontsurlausanne.ch/dechets).
+
+### Aigle, Prilly and Ecublens VD
+
+Rules from the 2027 PDFs of [Aigle](https://www.aigle.ch/data/dataimages/Upload/Commune-Aigle-DEP-20261116-001-RVB-web.pdf) (brochure p. 4, four areas, no stations: the eco-points are only on a map), [Prilly](https://www.prilly.ch/fileadmin/ville_de_prilly/ENE/D%C3%A9chets/261123-RECYCLE-PRILLY-A3.pdf) (Nord/Sud) and [Ecublens](https://www.ecublens.ch/images/stories/Greffe/documents/Dechets/2027/Recyclo_2027_calendrier_collecte_dechets.pdf) (Zone 1/2). In Prilly and Ecublens the waste types are coloured circles, read from the PDF colours and positions. Glass, Christmas trees, bulky goods on request and the mobile déchèteries are left out. Stations: 7 points de collecte (Prilly) and 2 écopoints (Ecublens).
+
+### Spreitenbach, Rothrist and Zofingen
+
+Rules from the 2027 PDFs of [Spreitenbach](https://www.spreitenbach.ch/fileadmin/00_website/07_Verwaltung/Werke/Abfallentsorgung_Flyer_2027.pdf) (Heitersberg and the rest of the municipality; the server needs a browser user agent), [Rothrist](https://www.rothrist.ch/_doc/7344385) (Nord/Süd) and [Zofingen](https://www.zofingen.ch/public/upload/assets/20150/Abfallkalender_2027.pdf) (Zone 1, Zone 2 and Bottenstein, monthly grid read by colour). Rothrist and Zofingen use the holidays of the reformed district of Zofingen. The collection stations come from the PDFs.
+
+### Widnau and Altstätten (KVR)
+
+Rules from the KVR Abfallpläne (text PDFs, `kvr.swiss/images/ap<year>/AP_<Gemeinde>_<year>.pdf`): [Widnau](https://www.kvr.swiss/images/ap2027/AP_Widnau_2027.pdf) (one area) and [Altstätten](https://www.kvr.swiss/images/ap2027/AP_Altstaetten_2027.pdf) (12 combined areas from the tours, paper districts and garden waste zones). The collection stations come from the i-web list `/abfallorte`.
+
+### Möhlin and Rheinfelden (GAF)
+
+The GAF app (anthrazit, [m.abfall-gaf.ch](https://m.abfall-gaf.ch)) has one ICS per tour (`/appl/ical.php?apid=<id>`) with dates from today only. `csv/gaf/gaf.py` reads them for `moehlin` (Nord/Süd) and `rheinfelden` (Sektor A, Sektor B und Augarten, Sektor C), removes cancelled holiday dates still in the feeds and keeps older dates from the cache. Bulky goods are collected with the household waste. The server throttles (429), so `.github/refresh_intervals.yml` limits a download to once a week. The collection stations come from the PDF calendars and the app.
+
+### Hochdorf and Lachen
+
+Rules from the [Entsorgungsplan 2027](https://www.hochdorf.ch/public/upload/assets/12809/Entsorgungsplan%202027.pdf?fp=1) of Hochdorf (areas Ost and West, separated by the railway) and the [Entsorgungs-Merkblatt 2027](https://www.lachen.ch/public/upload/assets/3435/Entsorgungs-Merkblatt%202027.pdf?fp=1) of Lachen (Oberdorf, Dorfzentrum, Biberzelten/Ennet Aa; the Dorfzentrum is in both waste tours). The collection stations come from the PDFs.
 
 ### Municipalities of the district of Dielsdorf
 

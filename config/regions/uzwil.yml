@@ -1,0 +1,28 @@
+region: uzwil
+name: Uzwil
+canton: SG
+bfs: 3408
+places: [Niederuzwil, Henau, Niederstetten, Oberstetten, Algetshausen, Stolzenberg]
+zip: 9240
+# Die ICS-Feeds der ZAB-App enthalten nur Termine ab heute (erste Daten ab 23.12.2026).
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/uzwil.csv
+
+# Uzwil, Quelle: Abfallkalender Uzwil der ZAB-App (Zweckverband Abfallverwertung Bazenheid, anthrazit)
+# https://zab.citymobile.ch/index.php?apid=6575733, ICS pro Kategorie, siehe csv/zab/zab.py.
+# Kontrolle: Abfall-Agenda 2027 https://www.uzwil.ch/gemeinde/dienstleistungen/bau-und-infrastruktur/abfall-agenda-2027.pdf
+# Kehricht: im ganzen Gemeindegebiet am Mittwoch. Die Abfuhr betrifft nur Gewerbecontainer und Sperrgut,
+# Haushalte nutzen täglich die Unterflurbehälter (UFB). Kehricht (Beschreibung «Nur Gewerbecontainer») und
+# Sperrgut sind deshalb getrennt eingetragen.
+# Papier und Karton monatlich am Samstag, Grünabfuhr (organic) am Montag von März bis Dezember,
+# Metall an Sammelstellen am 20.4. und 21.9.
+collections:
+  waste: ~
+  bulky_goods: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  organic: ~

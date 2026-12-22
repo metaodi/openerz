@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"spreitenbach",8957,"Werkhof",True,True,True,True,"Wertstoffsammelstelle (seitlicher Fussweg), Zentrumsstrasse 11 (Glas, Weissblech und Aluminium, Textilien und Schuhe, Altöl nur aus Haushaltungen, Altmetall)"
+"spreitenbach",8957,"Schulhaus Hasel",False,True,True,True,"Wertstoffsammelstelle, Parkplatz Schulhaus Hasel (Glas, Weissblech und Aluminium, Textilien und Schuhe); nicht an Sonn- und Feiertagen und nachts zwischen 21.00 und 07.00 Uhr einwerfen"
+"spreitenbach",8957,"Sportplatz Ziegelei",False,True,True,True,"Wertstoffsammelstelle (Glas, Weissblech und Aluminium, Textilien und Schuhe); nicht an Sonn- und Feiertagen und nachts zwischen 21.00 und 07.00 Uhr einwerfen"
+"spreitenbach",8957,"Rotzenbühlstrasse",False,True,True,True,"Wertstoffsammelstelle (Glas, Weissblech und Aluminium, Textilien und Schuhe); nicht an Sonn- und Feiertagen und nachts zwischen 21.00 und 07.00 Uhr einwerfen"
+"spreitenbach",8957,"Bründlistrasse",False,True,True,True,"Wertstoffsammelstelle (Glas, Weissblech und Aluminium, Textilien und Schuhe); nicht an Sonn- und Feiertagen und nachts zwischen 21.00 und 07.00 Uhr einwerfen"
+"spreitenbach",8957,"Entsorgungspark Viktor Weber AG",True,True,True,False,"Kesselstrasse 19, private Entsorgungsfirma, Tel. 056 401 16 19 (Altmetall, Glas, Weissblech und Aluminium, Öl)"
+"spreitenbach",8957,"Recycling-Paradies",True,True,True,False,"Aspstrasse 3, private Entsorgungsfirma, Tel. 062 771 72 73 (Altmetall, Glas, Weissblech und Aluminium, Öl)"

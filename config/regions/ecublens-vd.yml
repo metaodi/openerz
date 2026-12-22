@@ -1,0 +1,53 @@
+region: ecublens-vd
+name: Ecublens (VD)
+canton: VD
+bfs: 5635
+area_label: Zone 1, Zone 2
+zip: 1024
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ecublens VD (Kanton Waadt, nicht Ecublens FR): Calendrier 2027 de collecte des déchets (Info-déchets Ecublens, A3-PDF)
+# https://www.ecublens.ch/images/stories/Greffe/documents/Dechets/2027/Recyclo_2027_calendrier_collecte_dechets.pdf
+# Die Abfallarten sind im PDF nur farbige Kreise; die Termine wurden aus den Farben und Positionen der Kreise gelesen
+# (Verschiebungen sind rot umrandet) und gegen die Regeln unten abgeglichen.
+# Kehricht: Zone 1 Di, Zone 2 Mo + Do (Strassenlisten stehen im PDF, hier nicht hinterlegt). Biodéchets cuisine et jardin: Mi.
+# Papier/Karton: Fr (ganze Gemeinde). Verschiebungen 2027: Mo 29.3., Do 6.5., Mo 17.5. und Mo 20.9. (Zone 2) auf den nächsten Tag,
+# Papier Fr 26.3. (Karfreitag) auf Do 25.3.; am 1.1. (Neujahr) fällt die Papierabfuhr aus (ohne Ersatz).
+# Nicht übernommen: Glas (2x pro Monat am Mittwoch, kein Abfalltyp), Christbäume (Mi 6.1., Mi 13.1., Mi 29.12.),
+# Encombrants auf Anmeldung, Déchetterie communale (Mo, Mi, Sa), Déchetterie mobile (letzter Samstag im Monat, Ecopoint du Pontet).
+collections:
+  waste:
+    - area: Zone 1
+      schedule:
+        - weekly every Tuesday
+      holiday_replacement: next day
+    - area: Zone 2
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: next day
+
+  organic:
+    - schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+
+  paper:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+
+  cardboard:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)

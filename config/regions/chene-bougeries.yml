@@ -1,0 +1,55 @@
+region: chene-bougeries
+name: Chêne-Bougeries
+canton: GE
+bfs: 6612
+places: [Chêne-Bougeries, Conches, Grange-Falquet]
+zip: 1224
+# Feiertage laut Kalender (an diesen Tagen keine Levée): Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag,
+# Genfer Bettag. Die Wiederherstellung der Republik (Fr 31.12.2027) ist kein Ausfalltag, Weihnachten fällt auf einen Samstag.
+holidays: [Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Genfer Bettag, Weihnachten]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Levées des déchets 2027» (Kalender der Gemeinde, PDF, Seite 3 mit den Regeln, Monatsseiten mit den Symbolen)
+# https://chene-bougeries.ch/download/297/proprete-et-dechets/88937/calendrier-des-levees-des-dechets-2027.pdf
+# Gesammelt wird vor der Haustür (Container), eine Zone für die ganze Gemeinde.
+#   Ordures ménagères: Mo, Mi und Fr (nicht an Neujahr, Karfreitag, Ostermontag, Pfingstmontag)
+#   Déchets de jardin: Di und Do (Januar und Februar nur Di; nicht an Auffahrt), Déchets de cuisine: Fr (nicht Karfreitag)
+#   Papier/Carton: Mi, Encombrants: 1. und 3. Do im Monat, Verre: 4. Do im Monat, Sapins de Noël: Di 5. und 12.1.
+# Abweichungen laut Monatsseiten: Ersatz für Karfreitag Sa 27.3. (nur Ordures), Ersatz für Pfingstmontag Di 18.5. (Ordures),
+# Do 6.5. (Auffahrt, 1. Do) fällt aus, die Encombrants sind stattdessen am 13.5. und 20.5.,
+# Genfer Bettag (Do 9.9.): Gartenabfälle am Fr 10.9. (ohnehin Fr).
+# Déchets de jardin und Déchets de cuisine sind in `organic` zusammengefasst. Zusätzlich steht im Monatskalender am
+# Mo 27.12. ein Sapins-de-Noël-Symbol (Termin 2027-12-27 in `organic`).
+# Papier und Karton werden gemeinsam gesammelt (paper und cardboard haben dieselben Termine).
+# Nicht übernommen: Glas (keine Abfallart in OpenERZ, siehe Stationen).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - weekly every Wednesday
+        - weekly every Friday
+        - 2027-03-27
+        - 2027-05-18
+      exclude:
+        - holidays
+  organic:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Thursday from 2027-03-01 until 2027-12-31
+        - weekly every Friday
+        - 2027-12-27
+      exclude:
+        - holidays
+  # Papier und Karton werden gemeinsam gesammelt
+  paper: &papier
+    - schedule:
+        - weekly every Wednesday
+  cardboard: *papier
+  bulky_goods:
+    - schedule:
+        - every 1st and 3rd Thursday of the month
+        - 2027-05-13
+      exclude:
+        - holidays

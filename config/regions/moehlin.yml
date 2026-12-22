@@ -1,0 +1,30 @@
+region: moehlin
+name: Möhlin
+canton: AG
+bfs: 4254
+area_label: Gebiet
+places: [Nord, Süd]
+zip: 4313
+# Die ICS-Feeds der GAF-App enthalten nur Termine ab heute (erste Daten ab 22.12.2026).
+# Die Termine 2026 werden nicht übernommen.
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/moehlin.csv
+
+# Möhlin, Quelle: Abfallkalender Möhlin der GAF-App (Gemeindeverband Abfallbewirtschaftung unteres Fricktal, anthrazit)
+# https://m.abfall-gaf.ch/index.php?apid=1451995317, ICS pro Tour, siehe csv/gaf/gaf.py.
+# Kontrolle: Entsorgungs- und Recyclingkalender 2027 Möhlin (PDF in der App, Moehlin_Kalender_2027.pdf).
+# Kehricht: Süd (südlich der Bahnlinie) jeweils Dienstag, Nord (nördlich der Bahnlinie) jeweils Donnerstag,
+# Auffahrt (Do 6.5.): Nord Fr 7.5., Grüngut Sa 8.5. Sperrgut brennbar wird mit dem Hauskehricht abgeholt.
+# Grüngut (Container mit Chip) jeweils Donnerstag, Papier (Do) und Karton (Fr) je 6x, Kunststoff (gelbe Säcke) Mi alle 14 Tage,
+# Häckseldienst 4x (Fr). Weihnachtsbäume am 7. und 14.1. mit dem Grüngut.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  plastic: ~
+  chipping_service: ~

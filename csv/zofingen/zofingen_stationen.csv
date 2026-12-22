@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"zofingen",4800,"Gloor Recycling Center",True,True,True,True,"Industriestrasse 2, Mo-Fr 07.00-12.00 und 13.00-17.00 Uhr, Sa 07.30-14.00 Uhr (alle Wertstoffe, Sperrgut, Altöl, Farben, Lösungsmittel)"
+"zofingen",4800,"Sammelstelle Mehrzweckhalle (MZH)",False,True,True,True,"Glas, Büchsen, Altkleider"
+"zofingen",4800,"Sammelstelle Forstacker",False,True,True,True,"Glas, Büchsen, Altkleider, Kehricht"
+"zofingen",4800,"Sammelstelle Untere Promenade",False,True,True,True,"Glas, Büchsen, Altkleider, Kehricht"
+"zofingen",4800,"Sammelstelle «Chäsi» Zelglistrasse",False,True,True,True,"Zelglistrasse, Glas, Büchsen, Altkleider"
+"zofingen",4800,"Sammelstelle Schulhaus Mühlethal",False,True,True,True,"Glas, Büchsen, Altkleider"
+"zofingen",4800,"Unterflursammelstelle Obere Mühlemattstrasse",False,True,True,False,"Obere Mühlemattstrasse, Glas, Büchsen, Kehricht"

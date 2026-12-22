@@ -1,0 +1,31 @@
+region: rheinfelden
+name: Rheinfelden
+canton: AG
+bfs: 4258
+area_label: Sektor
+places: [Sektor A, Sektor B und Augarten, Sektor C]
+zip: 4310
+# Die ICS-Feeds der GAF-App enthalten nur Termine ab heute (erste Daten ab 22.12.2026).
+# Die Termine 2026 werden nicht übernommen.
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/rheinfelden.csv
+
+# Rheinfelden (AG), Quelle: Abfallkalender Rheinfelden der GAF-App (Gemeindeverband Abfallbewirtschaftung unteres Fricktal, anthrazit)
+# https://m.abfall-gaf.ch/index.php?apid=32056794, ICS pro Tour, siehe csv/gaf/gaf.py.
+# Kontrolle: Entsorgungs- und Recyclingkalender 2027 Rheinfelden (PDF in der App, Rheinfelden_Kalender_2027.pdf).
+# Kehricht: Sektor A und C jeweils Mittwoch, Sektor B und Augarten jeweils Donnerstag (Auffahrt Do 6.5. -> Fr 7.5.).
+# Die Strassen der Sektoren stehen nur im Strassenwähler der App (nicht übernommen). Sperrgut brennbar wird mit dem
+# Hauskehricht abgeholt. Grüngut (Container mit Chip) jeweils Dienstag in allen Sektoren, Papier (Sa) und Karton (Di) je 6x,
+# Kunststoff (gelbe Säcke) Mi alle 14 Tage, Häckseldienst 4x (Mo), Weihnachtsbäume: Häckseldienst an den Sammelorten
+# Mo 4. und 11.1., übrige Gebiete mit dem Grüngut am 5. und 12.1.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  plastic: ~
+  chipping_service: ~

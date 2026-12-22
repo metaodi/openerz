@@ -1,0 +1,562 @@
+region: altstaetten
+name: Altstätten
+canton: SG
+bfs: 3251
+area_label: Ortsteil / Zone
+places: [Lüchingen, Hinterforst, Kapf, Bühl, Hub, Plona, Lienz, Warmesberg, Gätziberg, Kornberg]
+zip: 9450
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Altstätten (SG), Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Altstaetten_2027.pdf (Text-PDF)
+# Sammelstellen: https://www.altstaetten.ch/abfallorte
+#
+# Die Abfallarten haben im Plan unterschiedliche Gebietseinteilungen. Die Gebiete hier sind so geschnitten, dass jede
+# Adresse genau ein Gebiet wählt und dafür alle Abfallarten stimmen:
+# - Kehricht, Sperrgut und Karton (gebührenpflichtig, mit der Kehrichtabfuhr) in 4 Touren:
+#   Mo Lüchingen, Hinterforst, Kapf; Di Altstätten (ohne Freitagsgebiete); Do Bühl, Hub, Lienz, Plona;
+#   Fr Industriegebiet Nord, Gebiet östlich der Bahnlinie, Warmesberg, Gätziberg, Kornberg.
+#   Feiertage: Mo vor- bzw. nachgeholt (Di 30.3., Di 18.5., Fr 29.10.), Do Auffahrt am Fr 7.5., Fr Neujahr am Mo 4.1.
+#   und Karfreitag am Do 25.3.
+# - Grüngut 10x jährlich in 6 Zonen (Altstätten 1-4 mit Strassenlisten, Lüchingen, Hinterforst/Hub/Plona/Lienz), ab 12 Uhr.
+# - Papier nach 4 Ortsteilen (Altstätten, Lüchingen, Hinterforst, Primarschule Lienz). Karton wird NICHT mit dem Papier
+#   mitgenommen, nur gebührenpflichtig mit dem Kehricht.
+# - Altmetall: Mi 10.3. (Altstätten, Kapf, Gätziberg, Kornberg, Warmesberg), Do 11.3. (Lüchingen, Hinterforst, Hub, Lienz, Plona).
+# - Christbaumsammlung: Altstätten 1+2 Mo 11.1., Altstätten 3+4 Mo 18.1., übrige Ortsteile Fr 15.1.
+# Annahmen (Plan nennt die Zuordnung nicht): Industriegebiet Nord gehört zu Zone Altstätten 3, das Gebiet östlich der
+# Bahnlinie zu Zone Altstätten 4, Papier dort wie Altstätten; Hub, Plona und Lienz teilen sich das Papier von Lienz.
+# Nicht erfasst (Plan ohne Angabe): Papier und Grüngut für Kapf, Warmesberg/Gätziberg/Kornberg und Bühl, Grüngut und
+# Altmetall für Bühl.
+collections:
+  waste:
+    - area: Altstätten 1
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: Altstätten 2
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: Altstätten 3
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: Altstätten 3 Industriegebiet Nord
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-25
+      exclude:
+        - holidays
+    - area: Altstätten 4
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: Altstätten 4 östlich der Bahnlinie
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-25
+      exclude:
+        - holidays
+    - area: Warmesberg, Gätziberg, Kornberg
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-25
+      exclude:
+        - holidays
+    - area: Kapf
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+    - area: Lüchingen
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+    - area: Hinterforst
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+    - area: Hub, Plona, Lienz
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+    - area: Bühl
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: Altstätten 1
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 2
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 3
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 3 Industriegebiet Nord
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-25
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 4
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 4 östlich der Bahnlinie
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-25
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Warmesberg, Gätziberg, Kornberg
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-25
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Kapf
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Lüchingen
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Hinterforst
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Hub, Plona, Lienz
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Bühl
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  cardboard:
+    - area: Altstätten 1
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 2
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 3
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 3 Industriegebiet Nord
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-25
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 4
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Altstätten 4 östlich der Bahnlinie
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-25
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Warmesberg, Gätziberg, Kornberg
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-25
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Kapf
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Lüchingen
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Hinterforst
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Hub, Plona, Lienz
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Bühl
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - area: Altstätten 1
+      schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-07-03
+        - 2027-08-28
+        - 2027-11-06
+    - area: Altstätten 2
+      schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-07-03
+        - 2027-08-28
+        - 2027-11-06
+    - area: Altstätten 3
+      schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-07-03
+        - 2027-08-28
+        - 2027-11-06
+    - area: Altstätten 3 Industriegebiet Nord
+      schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-07-03
+        - 2027-08-28
+        - 2027-11-06
+    - area: Altstätten 4
+      schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-07-03
+        - 2027-08-28
+        - 2027-11-06
+    - area: Altstätten 4 östlich der Bahnlinie
+      schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-07-03
+        - 2027-08-28
+        - 2027-11-06
+    - area: Lüchingen
+      schedule:
+        - 2027-03-06
+        - 2027-06-05
+        - 2027-08-28
+        - 2027-12-04
+    - area: Hinterforst
+      schedule:
+        - 2027-02-20
+        - 2027-06-19
+        - 2027-11-06
+    - area: Hub, Plona, Lienz
+      schedule:
+        - 2027-05-04
+        - 2027-10-26
+
+  organic:
+    - area: Altstätten 1
+      schedule:
+        - 2027-03-15
+        - 2027-04-12
+        - 2027-05-10
+        - 2027-06-14
+        - 2027-07-12
+        - 2027-08-09
+        - 2027-09-13
+        - 2027-10-11
+        - 2027-11-15
+        - 2027-12-06
+    - area: Altstätten 1
+      schedule:
+        - 2027-01-11
+      description: "Christbaumsammlung"
+    - area: Altstätten 2
+      schedule:
+        - 2027-03-12
+        - 2027-04-09
+        - 2027-05-21
+        - 2027-06-11
+        - 2027-07-09
+        - 2027-08-13
+        - 2027-09-10
+        - 2027-10-08
+        - 2027-11-12
+        - 2027-12-10
+    - area: Altstätten 2
+      schedule:
+        - 2027-01-11
+      description: "Christbaumsammlung"
+    - area: Altstätten 3
+      schedule:
+        - 2027-03-15
+        - 2027-04-19
+        - 2027-05-24
+        - 2027-06-21
+        - 2027-07-19
+        - 2027-08-23
+        - 2027-09-20
+        - 2027-10-18
+        - 2027-11-22
+        - 2027-12-06
+    - area: Altstätten 3
+      schedule:
+        - 2027-01-18
+      description: "Christbaumsammlung"
+    - area: Altstätten 3 Industriegebiet Nord
+      schedule:
+        - 2027-03-15
+        - 2027-04-19
+        - 2027-05-24
+        - 2027-06-21
+        - 2027-07-19
+        - 2027-08-23
+        - 2027-09-20
+        - 2027-10-18
+        - 2027-11-22
+        - 2027-12-06
+    - area: Altstätten 3 Industriegebiet Nord
+      schedule:
+        - 2027-01-18
+      description: "Christbaumsammlung"
+    - area: Altstätten 4
+      schedule:
+        - 2027-03-12
+        - 2027-04-16
+        - 2027-05-21
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-08-20
+        - 2027-09-17
+        - 2027-10-15
+        - 2027-11-19
+        - 2027-12-10
+    - area: Altstätten 4
+      schedule:
+        - 2027-01-18
+      description: "Christbaumsammlung"
+    - area: Altstätten 4 östlich der Bahnlinie
+      schedule:
+        - 2027-03-12
+        - 2027-04-16
+        - 2027-05-21
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-08-20
+        - 2027-09-17
+        - 2027-10-15
+        - 2027-11-19
+        - 2027-12-10
+    - area: Altstätten 4 östlich der Bahnlinie
+      schedule:
+        - 2027-01-18
+      description: "Christbaumsammlung"
+    - area: Lüchingen
+      schedule:
+        - 2027-03-05
+        - 2027-04-02
+        - 2027-05-14
+        - 2027-06-04
+        - 2027-07-02
+        - 2027-08-06
+        - 2027-09-03
+        - 2027-10-01
+        - 2027-11-05
+        - 2027-12-03
+    - area: Lüchingen
+      schedule:
+        - 2027-01-15
+      description: "Christbaumsammlung"
+    - area: Hinterforst
+      schedule:
+        - 2027-03-22
+        - 2027-04-26
+        - 2027-05-31
+        - 2027-06-28
+        - 2027-07-26
+        - 2027-08-30
+        - 2027-09-27
+        - 2027-10-25
+        - 2027-11-29
+        - 2027-12-13
+    - area: Hinterforst
+      schedule:
+        - 2027-01-15
+      description: "Christbaumsammlung"
+    - area: Hub, Plona, Lienz
+      schedule:
+        - 2027-03-22
+        - 2027-04-26
+        - 2027-05-31
+        - 2027-06-28
+        - 2027-07-26
+        - 2027-08-30
+        - 2027-09-27
+        - 2027-10-25
+        - 2027-11-29
+        - 2027-12-13
+    - area: Hub, Plona, Lienz
+      schedule:
+        - 2027-01-15
+      description: "Christbaumsammlung"
+
+  metal:
+    - area: Altstätten 1
+      schedule:
+        - 2027-03-10
+    - area: Altstätten 2
+      schedule:
+        - 2027-03-10
+    - area: Altstätten 3
+      schedule:
+        - 2027-03-10
+    - area: Altstätten 3 Industriegebiet Nord
+      schedule:
+        - 2027-03-10
+    - area: Altstätten 4
+      schedule:
+        - 2027-03-10
+    - area: Altstätten 4 östlich der Bahnlinie
+      schedule:
+        - 2027-03-10
+    - area: Warmesberg, Gätziberg, Kornberg
+      schedule:
+        - 2027-03-10
+    - area: Kapf
+      schedule:
+        - 2027-03-10
+    - area: Lüchingen
+      schedule:
+        - 2027-03-11
+    - area: Hinterforst
+      schedule:
+        - 2027-03-11
+    - area: Hub, Plona, Lienz
+      schedule:
+        - 2027-03-11

@@ -1,0 +1,76 @@
+region: le-mont-sur-lausanne
+name: Le Mont-sur-Lausanne
+canton: VD
+bfs: 5587
+zip: 1052
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Calendrier de collecte des déchets 2027» (PDF A5, 2 Seiten, Commune du Mont-sur-Lausanne)
+# https://www.lemontsurlausanne.ch/fileadmin/documents/Tous_documents/4_Le_Mont_officiel/4.5_Services_communaux/4.5.9_SENV/calendrier-dechets-a5_2027_WEB.pdf
+# Eine Zone für die ganze Gemeinde, Abfuhr vor der Haustür (bis 7 Uhr am Strassenrand). Die Abfallarten stehen im PDF nur
+# als Vektor-Icons; sie wurden über die Icon-Farben aller 365 Tage ausgelesen und mit der Legende abgeglichen:
+#   Ordures ménagères (Kehricht): Freitag, Déchets verts (inkl. Christbäume): Dienstag,
+#   Papier/carton: Mittwoch (Papier und Karton gemeinsam), Verre (Glas): Mittwoch, meist 14-täglich (nicht übernommen).
+# Einzige Abweichungen vom Wochenmuster: Fr 1.1. (Neujahr) entfällt ohne Ersatz,
+# Fr 26.3. (Karfreitag) -> Do 25.3.
+# Déchèteries mobiles: mittwochs 17-19 Uhr und samstags 10-12 Uhr, nur zu Fuss/mit Velo (je Standort 6 Termine,
+# nicht im Dezember bis Februar). Sie nehmen alle Abfälle der Déchèterie de Manloud ausser Haushalt-Kompost und Holz.
+# Nicht übernommen: Verre (kein Abfalltyp, siehe Stationen), Sperrgut auf Anfrage (kostenpflichtig, kein fester Termin),
+# La Viane (Sammelzentrum Grünabfälle, kein Wertstoff-Standort).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25
+      exclude: [holidays]
+  organic:
+    - schedule:
+        - weekly every Tuesday
+  # Papier und Karton werden gemeinsam gesammelt
+  paper: &papier
+    - schedule:
+        - weekly every Wednesday
+  cardboard: *papier
+  mobile:
+    - schedule:
+        - 2027-03-06
+        - 2027-04-07
+        - 2027-05-29
+        - 2027-08-25
+        - 2027-09-25
+        - 2027-10-27
+      station: "Déchèterie mobile Maillefer"
+    - schedule:
+        - 2027-03-10
+        - 2027-04-17
+        - 2027-06-02
+        - 2027-08-28
+        - 2027-09-29
+        - 2027-11-06
+      station: "Déchèterie mobile Grand-Mont"
+    - schedule:
+        - 2027-03-20
+        - 2027-04-21
+        - 2027-06-12
+        - 2027-09-01
+        - 2027-10-02
+        - 2027-11-10
+      station: "Déchèterie mobile Champ-du-Bois"
+    - schedule:
+        - 2027-03-24
+        - 2027-05-01
+        - 2027-06-16
+        - 2027-09-11
+        - 2027-10-06
+        - 2027-11-20
+      station: "Déchèterie mobile Pré-Marin"
+    - schedule:
+        - 2027-04-03
+        - 2027-05-12
+        - 2027-06-26
+        - 2027-09-15
+        - 2027-10-16
+        - 2027-11-24
+      station: "Déchèterie mobile Petit-Mont"

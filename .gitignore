@@ -44,6 +44,8 @@ csv/**/*.ics
 !csv/glarus/glarus_stationen.csv
 !csv/glarus-sued/glarus-sued_stationen.csv
 !csv/gossau-sg/gossau-sg_stationen.csv
+!csv/flawil/flawil_stationen.csv
+!csv/uzwil/uzwil_stationen.csv
 !csv/wil-sg/wil-sg_stationen.csv
 !csv/gossau-zh/gossau-zh_stationen.csv
 !csv/haegendorf/haegendorf_stationen.csv
@@ -159,6 +161,8 @@ docs/**/*.quarto_ipynb
 !csv/walchwil/walchwil_stationen.csv
 !csv/zug/zug_stationen.csv
 !csv/andwil/andwil_stationen.csv
+!csv/altstaetten/altstaetten_stationen.csv
+!csv/widnau/widnau_stationen.csv
 !csv/appenzell/appenzell_stationen.csv
 !csv/berg-sg/berg-sg_stationen.csv
 !csv/buehler/buehler_stationen.csv
@@ -300,6 +304,9 @@ docs/**/*.quarto_ipynb
 !csv/weiach/weiach_stationen.csv
 !csv/carouge/carouge_stationen.csv
 !csv/onex/onex_stationen.csv
+!csv/chene-bougeries/chene-bougeries_stationen.csv
+!csv/plan-les-ouates/plan-les-ouates_stationen.csv
+!csv/versoix/versoix_stationen.csv
 !csv/la-chaux-de-fonds/la-chaux-de-fonds_stationen.csv
 !csv/villars-sur-glane/villars-sur-glane_stationen.csv
 !csv/le-locle/le-locle_stationen.csv
@@ -412,3 +419,18 @@ docs/**/*.quarto_ipynb
 !csv/dinhard/dinhard_stationen.csv
 !csv/hagenbuch/hagenbuch_stationen.csv
 !csv/turbenthal/turbenthal_stationen.csv
+!csv/muenchenstein/muenchenstein_stationen.csv
+!csv/pratteln/pratteln_stationen.csv
+!csv/muenchenbuchsee/muenchenbuchsee_stationen.csv
+!csv/muensingen/muensingen_stationen.csv
+!csv/spreitenbach/spreitenbach_stationen.csv
+!csv/rothrist/rothrist_stationen.csv
+!csv/zofingen/zofingen_stationen.csv
+!csv/moehlin/moehlin_stationen.csv
+!csv/rheinfelden/rheinfelden_stationen.csv
+!csv/hochdorf/hochdorf_stationen.csv
+!csv/lachen/lachen_stationen.csv
+!csv/prilly/prilly_stationen.csv
+!csv/ecublens-vd/ecublens-vd_stationen.csv
+!csv/le-grand-saconnex/le-grand-saconnex_stationen.csv
+!csv/le-mont-sur-lausanne/le-mont-sur-lausanne_stationen.csv
