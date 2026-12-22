@@ -44,6 +44,8 @@ csv/**/*.ics
 !csv/glarus/glarus_stationen.csv
 !csv/glarus-sued/glarus-sued_stationen.csv
 !csv/gossau-sg/gossau-sg_stationen.csv
+!csv/flawil/flawil_stationen.csv
+!csv/uzwil/uzwil_stationen.csv
 !csv/wil-sg/wil-sg_stationen.csv
 !csv/gossau-zh/gossau-zh_stationen.csv
 !csv/haegendorf/haegendorf_stationen.csv
