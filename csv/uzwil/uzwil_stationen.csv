@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"uzwil",9240,"Bahnhof Friedbergstrasse",True,True,True,True,"Sammelstelle Bahnhof, Friedbergstrasse"
+"uzwil",9240,"Coop Super-Center",False,True,True,True,"Coop Super-Center Uzwil"
+"uzwil",9244,"Marktplatz Niederuzwil",True,True,True,True,"Marktplatz, Niederuzwil"
+"uzwil",9247,"Feuerwehrdepot Henau",False,True,True,True,"Feuerwehrdepot, Henau"
+"uzwil",9244,"Tunnel Niederstetten",False,True,True,False,"Tunnel, Niederstetten"

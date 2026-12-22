@@ -1,0 +1,30 @@
+region: flawil
+name: Flawil
+canton: SG
+bfs: 3402
+area_label: Gebiet
+places: [Obere Gegend, Burgau]
+zip: 9230
+# Die ICS-Feeds der ZAB-App enthalten nur Termine ab heute (erste Daten ab 22.12.2026).
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/flawil.csv
+
+# Flawil, Quelle: Abfallkalender Flawil der ZAB-App (Zweckverband Abfallverwertung Bazenheid, anthrazit)
+# https://zab.citymobile.ch/index.php?apid=8527584, ICS pro Kategorie und Gebiet, siehe csv/zab/zab.py.
+# Kontrolle: Abfall-Agenda 2027 https://www.flawil.ch/_doc/7384936
+# Kehricht: ab 2027 jeden Mittwoch (Dorf inkl. Burgau), Obere Gegend am Dienstag. Die Abfuhr betrifft nur
+# Gewerbecontainer und Sperrgut, Haushalte nutzen täglich die Unterflurbehälter (UFB). Kehricht (Beschreibung
+# «Nur Gewerbecontainer») und Sperrgut sind deshalb getrennt eingetragen.
+# Papier und Karton: Dorf (ganz Flawil und Burgau) und Obere Gegend haben eigene Termine.
+# Bioabfuhr am Donnerstag (Gebührenpflicht), Metall nur noch an Sammelplätzen (eine Sammlung am 4.5.2027),
+# Häckseldienst wird ab 2027 nicht mehr angeboten.
+collections:
+  waste: ~
+  bulky_goods: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  organic: ~

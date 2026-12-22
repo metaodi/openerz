@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"flawil",9230,"Alterschwil",False,True,True,False,"Alterschwil, Glas und Aluminium/Weissblech"
+"flawil",9230,"Burgau",False,True,True,False,"Burgau, Glas und Aluminium/Weissblech"
+"flawil",9231,"Egg",False,True,True,False,"Egg, Glas und Aluminium/Weissblech"
+"flawil",9230,"Grubenstrasse",False,True,True,True,"Grubenstrasse"
+"flawil",9230,"Unterstrasse",False,True,True,True,"Unterstrasse"
+"flawil",9230,"Säntisstrasse",False,True,True,True,"Säntisstrasse"
+"flawil",9230,"Erlenstrasse (Werkhof)",True,True,True,True,"Erlenstrasse 6, Öl und Altmetall (max. 20 kg) nur Fr 15-17 Uhr und Sa 9.30-10.30 Uhr"
