@@ -33,39 +33,50 @@ logging.captureWarnings(True)
 # Termine werden aus dem Cache übernommen.
 calendar_url = 'https://www.muenchenbuchsee.ch/de/abfallwirtschaft/abfallkalender/'
 
-# Zone der Liste -> (Abfallarten, Gebiet). Gebiet '' gilt für die ganze Gemeinde.
-# Papier und Karton werden am selben Tag gesammelt.
-zones = {
-    'Brennbar Hauskehricht - montags (ganzes Gemeindegebiet - excl. Diemerswil)': (['waste'], 'Montag'),
-    'Brennbar Hauskehricht - freitags (ganzes Gemeindegebiet - inkl. Diemerswil)': (['waste'], 'Freitag'),
-    'Grüngut nur PLZ 3052': (['organic'], '3052'),
-    'Grüngut nur PLZ 3053 (inkl. Diemerswil)': (['organic'], '3053'),
-    'Papier/Karton Dorfteil Nord': (['paper', 'cardboard'], 'Nord'),
-    'Papier/Karton Dorfteil Süd': (['paper', 'cardboard'], 'Süd'),
-    'Häckseln (ganzes Gemeindegebiet - inkl. Diemerswil)': (['chipping_service'], ''),
+# Gebiete = Kombination aus Dorfteil (Papier Nord/Süd) und PLZ (Grüngut 3052/3053), dazu Diemerswil (PLZ 3053).
+# Die Liste kennt Zonen pro Abfallart; die App wählt genau ein Gebiet, daher wird jede Zone auf alle
+# betroffenen Gebiete abgebildet. Gebiet -> PLZ
+areas = {
+    'Nord (3053)': '3053',
+    'Süd (3053)': '3053',
+    'Nord (3052)': '3052',
+    'Süd (3052)': '3052',
+    'Diemerswil': '3053',
 }
+without_diemerswil = [a for a in areas if a != 'Diemerswil']
 
-# PLZ der Gemeinde: 3053 (Hauptort und Diemerswil) und 3052
-default_zip = '3053'
+# Zone der Liste -> (Abfallarten, Gebiete). Gebiete [] gilt für die ganze Gemeinde.
+# Kehricht Montag: ganzes Gemeindegebiet ohne Diemerswil, Freitag: inkl. Diemerswil (also alle Gebiete Mo und Fr,
+# Diemerswil nur Fr). Papier und Karton werden am selben Tag gesammelt.
+zones = {
+    'Brennbar Hauskehricht - montags (ganzes Gemeindegebiet - excl. Diemerswil)': (['waste'], without_diemerswil),
+    'Brennbar Hauskehricht - freitags (ganzes Gemeindegebiet - inkl. Diemerswil)': (['waste'], list(areas)),
+    'Grüngut nur PLZ 3052': (['organic'], ['Nord (3052)', 'Süd (3052)']),
+    'Grüngut nur PLZ 3053 (inkl. Diemerswil)': (['organic'], ['Nord (3053)', 'Süd (3053)', 'Diemerswil']),
+    'Papier/Karton Dorfteil Nord': (['paper', 'cardboard'], ['Nord (3053)', 'Nord (3052)']),
+    'Papier/Karton Dorfteil Süd': (['paper', 'cardboard'], ['Süd (3053)', 'Süd (3052)']),
+    'Häckseln (ganzes Gemeindegebiet - inkl. Diemerswil)': (['chipping_service'], []),
+}
 
 
 def rows_for_entries(entries):
     rows = []
     for e in entries:
         try:
-            waste_types, area = zones[e['zone']]
+            waste_types, zone_areas = zones[e['zone']]
         except KeyError:
             log.error(f"Could not map {e['name']!r} / {e['zone']!r}")
             raise
         for waste_type in waste_types:
-            rows.append({
-                'region': 'muenchenbuchsee',
-                'area': area,
-                'zip': area if area in ('3052', '3053') else default_zip,
-                'col_date': e['col_date'],
-                'waste_type': waste_type,
-                'description': '',
-            })
+            for area in zone_areas or ['']:
+                rows.append({
+                    'region': 'muenchenbuchsee',
+                    'area': area,
+                    'zip': areas.get(area, '3053'),
+                    'col_date': e['col_date'],
+                    'waste_type': waste_type,
+                    'description': '',
+                })
     return rows
 
 
