@@ -450,3 +450,4 @@ docs/**/*.quarto_ipynb
 !csv/mont-tramelan/mont-tramelan_stationen.csv
 !csv/rebevelier/rebevelier_stationen.csv
 !csv/cormoret/cormoret_stationen.csv
+!csv/interlaken/interlaken_stationen.csv
