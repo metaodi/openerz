@@ -451,3 +451,4 @@ docs/**/*.quarto_ipynb
 !csv/rebevelier/rebevelier_stationen.csv
 !csv/cormoret/cormoret_stationen.csv
 !csv/interlaken/interlaken_stationen.csv
+!csv/muri-bei-bern/muri-bei-bern_stationen.csv

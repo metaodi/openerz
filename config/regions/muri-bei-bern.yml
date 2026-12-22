@@ -1,0 +1,162 @@
+region: muri-bei-bern
+name: Muri bei Bern
+canton: BE
+bfs: 356
+area_label: Muri / Gümligen
+places: [Muri, Gümligen]
+zip: 3074
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Muri bei Bern (PLZ 3073 Gümligen, 3074 Muri; Gemeinde BFS 356, nicht Muri AG).
+# Quelle: Wertstoffkalender 2027 (Grafik-PDF, Daten aus dem Raster abgelesen und Wochentage geprüft)
+# https://www.muri-guemligen.ch/public/upload/assets/6685/20261210_Wertstoffkalender_2027_DE.pdf
+# (Übersicht https://www.muri-guemligen.ch/wohnen-arbeiten/abfallentsorgung.html/112).
+# Abgeglichen am 22.12.2026 mit dem ICS der Gemeinde (Download nur im Browser, automatische Abfragen liefern 403):
+# https://online-schalter.muri-guemligen.ch/route/core-iCalendar-generate/entityid/8/entitytypeid/375/tags/false
+# Alle Termine stimmen überein, ausser Plastik von Mai bis Juli: Das ICS läuft dort im 14-Tage-Takt weiter
+# (7./21.5., 4./18.6., 2./16./30.7.), das PDF nennt 14./28.5., 11./25.6., 9./23.7. Übernommen ist das PDF.
+#
+# Kehricht und Sperrgut: Montag und Donnerstag, ausgenommen Feiertage (ohne Ersatz): Ostermontag 29.3., Auffahrt 6.5.,
+# Pfingstmontag 17.5.
+# Grüngut: Dienstag, März bis November wöchentlich, Januar/Februar/Dezember alle 14 Tage (12./26.1., 9./23.2., 14./28.12.).
+# Papier und Karton: Mittwoch alle 14 Tage, getrennt nach Muri und Gümligen.
+# Metall: Freitag, 1x pro Monat.
+# Plastik: Freitag alle 14 Tage, im März 12.3. und Mi 24.3. (Karfreitag 26.3.).
+# Nicht erfasst (kein passender Typ in OpenERZ): Glas (Freitag 1x pro Monat), Deponie (Freitag 4x pro Jahr: 19.3., 25.6., 24.9., 23.12.), Sonderabfälle (8.4. und 25.11.,
+# 13-16 Uhr, Sammelstelle), Häckseldienst (Termine laut Lokal-Nachrichten).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      exclude:
+        - 2027-03-29
+        - 2027-05-06
+        - 2027-05-17
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      exclude:
+        - 2027-03-29
+        - 2027-05-06
+        - 2027-05-17
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - weekly every Tuesday from March until December
+        - 2027-12-14
+        - 2027-12-28
+
+  paper:
+    - area: Muri
+      schedule: &muri_paper
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+    - area: Gümligen
+      schedule: &guemligen_paper
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+
+  cardboard:
+    - area: Muri
+      schedule: *muri_paper
+    - area: Gümligen
+      schedule: *guemligen_paper
+
+  metal:
+    - schedule:
+        - 2027-01-22
+        - 2027-02-19
+        - 2027-03-19
+        - 2027-04-16
+        - 2027-05-21
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-08-20
+        - 2027-09-17
+        - 2027-10-15
+        - 2027-11-19
+        - 2027-12-17
+
+  plastic:
+    - schedule:
+        - 2027-01-15
+        - 2027-01-29
+        - 2027-02-12
+        - 2027-02-26
+        - 2027-03-12
+        - 2027-03-24
+        - 2027-04-09
+        - 2027-04-23
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-25
+        - 2027-07-09
+        - 2027-07-23
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-10-22
+        - 2027-11-12
+        - 2027-11-26
+        - 2027-12-10
+        - 2027-12-24
