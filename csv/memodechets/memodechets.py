@@ -55,6 +55,7 @@ PAUSE = 0.5
 #     `skip_types`: TypeDechetId, die nicht übernommen werden (z.B. Öffnungstage der Déchèterie statt Abfuhr)
 #     `drop`: {waste_type: [Wochentage (0 = Montag)]}, Termine dieser Wochentage werden verworfen
 #     `area_by_weekday`: {Wochentag: Gebietsname}, wenn eine Tour mehrere Gebiete an verschiedenen Tagen enthält
+#     `type_map`: {TypeDechetId: waste_type}, übersteuert die Zuordnung (auch für ignorierte Typen) für diese Tour
 # Um eine weitere MEMODéchets-Gemeinde aufzunehmen, genügt ein Eintrag hier plus die Config der Region.
 DUEDINGEN_DROP = {'paper': [2], 'cardboard': [2]}  # Mittwoch: Sammlung für Gewerbe und Industrie (jeden 2. Mittwoch)
 
@@ -416,6 +417,71 @@ municipalities = {
         'zip': '2735',
         'tours': [{'slug': 'Valbirse'}],
     },
+    # Gruppe Berner Jura 2 (Verwaltungskreis Jura bernois)
+    'orvin': {
+        'zip': '2534',
+        'tours': [{'slug': 'Orvin'}],
+    },
+    'sonceboz-sombeval': {
+        'zip': '2605',
+        # Déchèterie (99) sind Öffnungstage; «Déchets spéciaux» ist ein einmaliger Sammeltag (Sa 4.9., 9-11 Uhr)
+        'tours': [{'slug': 'Sonceboz-Sombeval'}],
+    },
+    'nods': {
+        'zip': '2518',
+        # Papier, Sperrgut und Spezialabfälle sind Sammeltage bei der Déchèterie (Fr/Sa) und bleiben drin;
+        # die normalen Öffnungstage der Déchèterie (Typ 99) sind ignoriert
+        'tours': [{'slug': 'Nods'}],
+    },
+    'perrefitte': {
+        'zip': '2742',
+        'tours': [{'slug': 'Perrefitte'}],
+    },
+    'petit-val': {
+        'zip': '2716',
+        'tours': [{'slug': 'Petit-Val'}],
+    },
+    'sorvilier': {
+        'zip': '2736',
+        'tours': [{'slug': 'Sorvilier'}],
+    },
+    'pery-la-heutte': {
+        'zip': '2603',
+        'tours': [{'slug': 'Pery-La-Heutte'}],
+    },
+    'court': {
+        'zip': '2738',
+        'tours': [{'slug': 'Court'}],
+    },
+    'loveresse': {
+        'zip': '2732',
+        # Kehricht: Conteneur 800 litres (128) wöchentlich montags, entspricht der wöchentlichen Kehrichtabfuhr
+        # (Celtor-Säcke) im Guide; die Gemeinde hat keinen anderen Kehrichttyp
+        'tours': [{'slug': 'Loveresse', 'type_map': {128: 'waste'}}],
+    },
+    'belprahon': {
+        'zip': '2744',
+        'tours': [{'slug': 'Belprahon'}],
+    },
+    'corcelles-be': {
+        'zip': '2747',
+        'tours': [{'slug': 'Corcelles-BE'}],
+    },
+    'mont-tramelan': {
+        'zip': '2723',
+        'tours': [{'slug': 'Mont-Tramelan'}],
+    },
+    'rebevelier': {
+        'zip': '2717',
+        'tours': [{'slug': 'Rebevelier'}],
+    },
+    'cormoret': {
+        'zip': '2612',
+        'tours': [
+            {'slug': 'Cormoret-Mont-Crosin', 'area': 'Mont-Crosin'},
+            {'slug': 'Cormoret-Village', 'area': 'Village'},
+        ],
+    },
 }
 
 # TypeDechetId -> waste_type, 0 sind Feiertage
@@ -483,9 +549,14 @@ def rows_for_zone(region, muni, slug, start, end, tour=None):
     unknown = set()
     for event in events:
         type_id = event.get('TypeDechetId')
-        if type_id == 0 or type_id in ignored_types or type_id in skip_types:
+        type_map = tour.get('type_map', {})
+        if type_id == 0 or type_id in skip_types:
             continue
-        if type_id in multi_type_map:
+        if type_id in type_map:
+            waste_types = (type_map[type_id],)
+        elif type_id in ignored_types:
+            continue
+        elif type_id in multi_type_map:
             waste_types = multi_type_map[type_id]
         elif type_id in waste_type_map:
             waste_types = (waste_type_map[type_id],)

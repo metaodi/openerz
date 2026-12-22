@@ -1,0 +1,24 @@
+region: pery-la-heutte
+name: Péry-La Heutte
+canton: BE
+bfs: 450
+zip: 2603
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/pery-la-heutte.csv
+
+# Péry-La Heutte: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Pery-La-Heutte
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde (Péry, La Heutte, Reuchenette).
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich
+# Déchets compostables ménagers (organic): dienstags, wöchentlich von April bis November, im Winter alle 2 Wochen
+# Papier: montags, 6 Termine im Jahr; Carton propre: montags, 6 Termine im Jahr
+# Encombrants combustibles (Sperrgut): montags, 5 Termine im Jahr
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  bulky_goods: ~

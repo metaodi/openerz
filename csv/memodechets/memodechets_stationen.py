@@ -129,6 +129,21 @@ REGIONS = {
     'ueberstorf': {'slug': 'Ueberstorf', 'bfs': [2308]},
     'val-de-charmey': {'slug': 'Val-de-Charmey', 'bfs': [2163]},
     'valbirse': {'slug': 'Valbirse', 'bfs': [717]},
+    # Gruppe Berner Jura 2 (Verwaltungskreis Jura bernois)
+    'orvin': {'slug': 'Orvin', 'bfs': [438]},
+    'sonceboz-sombeval': {'slug': 'Sonceboz-Sombeval', 'bfs': [444]},
+    'nods': {'slug': 'Nods', 'bfs': [724]},
+    'perrefitte': {'slug': 'Perrefitte', 'bfs': [701]},
+    'petit-val': {'slug': 'Petit-Val', 'bfs': [716]},
+    'sorvilier': {'slug': 'Sorvilier', 'bfs': [711]},
+    'pery-la-heutte': {'slug': 'Pery-La-Heutte', 'bfs': [450]},
+    'court': {'slug': 'Court', 'bfs': [690]},
+    'loveresse': {'slug': 'Loveresse', 'bfs': [696]},
+    'belprahon': {'slug': 'Belprahon', 'bfs': [681]},
+    'corcelles-be': {'slug': 'Corcelles-BE', 'bfs': [687]},
+    'mont-tramelan': {'slug': 'Mont-Tramelan', 'bfs': [437]},
+    'rebevelier': {'slug': 'Rebevelier', 'bfs': [715]},
+    'cormoret': {'slug': 'Cormoret-Village', 'bfs': [432]},
 }
 
 OIL = {'Huiles minérales et végétales'}

@@ -1,0 +1,25 @@
+region: belprahon
+name: Belprahon
+canton: BE
+bfs: 681
+zip: 2744
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/belprahon.csv
+
+# Belprahon: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Belprahon
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kein Kehricht: MEMODéchets führt 2027 keine Kehrichtabfuhr (laut Guide 2026 wöchentlich mit Celtor-Säcken).
+# Déchets compostables ménagers (organic): donnerstags, wöchentlich von April bis November, im Winter alle 2 Wochen
+# Papier: freitags, 6 Termine im Jahr; Carton propre: freitags, 6 Termine im Jahr
+# Ferraille (metal): donnerstags, 3 Termine im Jahr; Encombrants combustibles (Sperrgut): dieselben 3 Donnerstage
+# Nicht übernommen (keine Haustürabfuhr): Plastiques agricoles (an denselben 3 Donnerstagen).
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  bulky_goods: ~

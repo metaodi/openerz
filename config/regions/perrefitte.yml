@@ -1,0 +1,25 @@
+region: perrefitte
+name: Perrefitte
+canton: BE
+bfs: 701
+zip: 2742
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/perrefitte.csv
+
+# Perrefitte: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Perrefitte
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kein Kehricht: MEMODéchets führt 2027 keine Kehrichtabfuhr (laut Guide 2026 wöchentlich mit Celtor-Säcken).
+# Déchets compostables ménagers (organic): donnerstags, wöchentlich von April bis November, im Winter alle 2 Wochen
+# Papier: dienstags, 6 Termine im Jahr; Carton propre: dienstags, 6 Termine im Jahr
+# Ferraille (metal): 4 Termine im Jahr (Di 20.4. und Mi 21.4., Di 21.9. und Mi 22.9.)
+# Encombrants combustibles (Sperrgut): mittwochs, 5 Termine im Jahr
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  bulky_goods: ~

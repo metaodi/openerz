@@ -1,0 +1,25 @@
+region: corcelles-be
+name: Corcelles (BE)
+canton: BE
+bfs: 687
+zip: 2747
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/corcelles-be.csv
+
+# Corcelles (BE): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Corcelles-BE
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+# Déchets compostables ménagers (organic): donnerstags, wöchentlich von April bis November, im Winter alle 2 Wochen
+# Papier: freitags, 6 Termine im Jahr; Carton propre: freitags, 6 Termine im Jahr
+# Ferraille (metal) und Encombrants combustibles (Sperrgut): montags, je 2 Termine im Jahr (19.4. und 20.9.)
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  bulky_goods: ~

@@ -1,0 +1,25 @@
+region: loveresse
+name: Loveresse
+canton: BE
+bfs: 696
+zip: 2732
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/loveresse.csv
+
+# Loveresse: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Loveresse
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht: montags, wöchentlich. MEMODéchets führt dafür nur den Typ «Conteneur 800 litres» (Leerung der
+# Container für Celtor-Säcke), der hier als Kehricht übernommen ist; der Guide 2026 nennt eine wöchentliche Abfuhr.
+# Déchets compostables ménagers (organic): montags, wöchentlich von April bis November, im Winter alle 2 Wochen, 43 Termine im Jahr
+# Papier: donnerstags, 6 Termine im Jahr; Carton propre: donnerstags, 6 Termine im Jahr
+# Encombrants combustibles (Sperrgut): mittwochs, 5 Termine im Jahr
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  bulky_goods: ~
