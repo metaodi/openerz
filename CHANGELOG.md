@@ -159,6 +159,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
 
 ### Fixed
+- The map of the website showed 23 integrated municipalities (e.g. Altdorf UR) as without data, because the map files used different region names; regenerated with `research/build_karte.py`, a test now checks this
 - `csv/zurich/zurich.py`: a missing list of collection stations for a year of the config (e.g. 2027, published later than the collection dates) no longer stops the download; the list of the most recent available year is used
 - Website: long area names (e.g. «Haselwart, Haselmatte, Breiten, Campus Sursee») wrap like text inside the tag instead of breaking it into a narrow column outside the card, and connecting words in area names stay in lower case («Dorf und Münigen» instead of «Dorf Und Münigen»)
 - Numeric areas are no longer written as floats (e.g. `1.0` instead of `1`) when a region also has entries without area: `sort_csv.py` now reads the area as text. This affected the areas of `volketswil` and `pfaeffikon` (the API returned `1.0` etc., `area=1` only matched the entries without area)
