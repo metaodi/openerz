@@ -426,3 +426,5 @@ docs/**/*.quarto_ipynb
 !csv/spreitenbach/spreitenbach_stationen.csv
 !csv/rothrist/rothrist_stationen.csv
 !csv/zofingen/zofingen_stationen.csv
+!csv/moehlin/moehlin_stationen.csv
+!csv/rheinfelden/rheinfelden_stationen.csv
