@@ -1,0 +1,98 @@
+region: lachen
+name: Lachen
+canton: SZ
+bfs: 1344
+area_label: "Oberdorf, Dorfzentrum, Biberzelten und Ennet Aa"
+zip: 8853
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Lachen (Kanton Schwyz, Bezirk March), Abfuhr durch den Zweckverband Abfallentsorgung March (ZAM).
+# Quelle: Entsorgungs-Merkblatt 2027 mit Entsorgungs-Kalender (Seite 2)
+# https://www.lachen.ch/public/upload/assets/3435/Entsorgungs-Merkblatt%202027.pdf?fp=1
+#
+# Gebiete: Kehricht 1 (Oberdorf, Dorfzentrum) am Montag, Kehricht 2 (Biberzelten, Ennet Aa, Dorfzentrum) am Donnerstag.
+# Das Dorfzentrum liegt in beiden Touren und hat deshalb Montag und Donnerstag. Gebiete:
+# oberdorf (nur Mo), dorfzentrum (Mo und Do), biberzelten-ennet-aa (nur Do). Brennbares Sperrgut wird mit dem Kehricht
+# abgeholt. Fällt ein Abfuhrtag auf einen Feiertag, fällt die Abfuhr aus. Kehricht 1 wird nach einem Feiertags-Montag
+# am Donnerstag nachgeholt (gemeinsame Tour "Kehricht 1 + 2": Do 1.4., 20.5., 4.11. nach Ostermontag,
+# Pfingstmontag, Allerheiligen). Im Mai fahren an allen Montagen und Donnerstagen (3.5. bis 31.5.) beide Touren
+# gemeinsam, deshalb haben dann alle Gebiete Montag und Donnerstag. Ausfälle am Donnerstag (Auffahrt 6.5.,
+# Fronleichnam 27.5.) werden nicht nachgeholt. Alle Ersatztermine stammen direkt aus dem Kalender.
+#
+# Grüngut (ab 2027 gebührenpflichtig): Mittwoch, Termine aus dem Kalender (1x im Januar, Februar und 2x im März, ab 7.4.
+# wöchentlich bis 17.11., 15.12.). Papier und Karton: gemeinsame Sammlung am Samstag.
+# Christbäume: Mittwoch 13.1.2027.
+collections:
+  waste:
+    - area: oberdorf
+      schedule:
+        - weekly every Monday
+        - 2027-05-13 # Mai: beide Touren jeden Montag und Donnerstag
+      holiday_replacement: next thursday
+    - area: dorfzentrum
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: none
+    - area: biberzelten-ennet-aa
+      schedule:
+        - weekly every Thursday
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-05-31
+      holiday_replacement: none
+
+  bulky_goods:
+    - area: oberdorf
+      schedule:
+        - weekly every Monday
+        - 2027-05-13
+      holiday_replacement: next thursday
+    - area: dorfzentrum
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: none
+    - area: biberzelten-ennet-aa
+      schedule:
+        - weekly every Thursday
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-05-31
+      holiday_replacement: none
+
+  organic:
+    - schedule:
+        - 2027-01-13
+      description: nur Christbäume
+    - schedule:
+        - 2027-01-20
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-03-24
+        - every Wednesday from 2027-04-07 until 2027-11-17
+        - 2027-12-15
+
+  paper:
+    - schedule: &papiersammlung
+        - 2027-01-09
+        - 2027-02-27
+        - 2027-03-20
+        - 2027-04-24
+        - 2027-05-29
+        - 2027-06-26
+        - 2027-08-21
+        - 2027-09-25
+        - 2027-10-30
+        - 2027-11-27
+
+  cardboard:
+    - schedule: *papiersammlung
+
+# Feiertage im Kanton Schwyz
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)

@@ -1,0 +1,155 @@
+region: hochdorf
+name: Hochdorf
+canton: LU
+bfs: 1031
+area_label: "Hochdorf Ost oder West (Gebietsgrenze: SBB-Linie)"
+zip: 6280
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Hochdorf (Kanton Luzern, Wahlkreis Hochdorf). Hochdorf ist nicht bei REAL, die Abfuhr organisiert die Gemeinde
+# (Verband GALL). Quelle: Entsorgungsplan 2027
+# https://www.hochdorf.ch/public/upload/assets/12809/Entsorgungsplan%202027.pdf?fp=1
+#
+# Gebiete: ost und west (Gebietsunterteilung entlang der SBB-Bahnlinie, Karte im Entsorgungsplan).
+# Kehricht und Sperrgut: beide Gebiete jeden Montag. Fällt der Montag auf einen Feiertag, wird am Samstag
+# davor abgeholt (Ostermontag 29.3. -> Sa 27.3., Pfingstmontag 17.5. -> Sa 15.5., Allerheiligen 1.11. -> Sa 30.10.).
+# Grüngut: Dienstag (Einzeldaten pro Gebiet). Karton: Mittwoch (Ost letzter, West erster Mittwoch im Monat,
+# Einzeldaten pro Gebiet; Feiertagswochen sind in den Daten berücksichtigt, z.B. Ost 24.3., West 12.5.).
+# Papier: 10 Termine 2027 für beide Gebiete (der Termin 12.1.2028 liegt ausserhalb des Zeitraums).
+# Häcksel-Service: Anmeldung notwendig, Christbäume: Spezialabfuhr Freitag 8.1.2027.
+collections:
+  waste:
+    - area: ost
+      schedule:
+        - weekly every Monday
+      holiday_replacement: &ersatz_kehricht
+        2027-03-29: 2027-03-27
+        2027-05-17: 2027-05-15
+        2027-11-01: 2027-10-30
+    - area: west
+      schedule:
+        - weekly every Monday
+      holiday_replacement: *ersatz_kehricht
+
+  bulky_goods:
+    - area: ost
+      schedule:
+        - weekly every Monday
+      holiday_replacement: *ersatz_kehricht
+    - area: west
+      schedule:
+        - weekly every Monday
+      holiday_replacement: *ersatz_kehricht
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: nur Christbäume
+    - area: ost
+      schedule:
+        - 2027-01-12
+        - 2027-02-16
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-29
+        - 2027-07-13
+        - 2027-07-27
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-16
+        - 2027-12-14
+    - area: west
+      schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-03-30
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-20
+        - 2027-08-03
+        - 2027-08-17
+        - 2027-08-31
+        - 2027-09-14
+        - 2027-09-28
+        - 2027-10-12
+        - 2027-10-26
+        - 2027-11-09
+        - 2027-11-23
+        - 2027-12-21
+
+  chipping_service:
+    - schedule:
+        - 2027-02-17
+        - 2027-02-18
+        - 2027-03-17
+        - 2027-03-18
+        - 2027-11-17
+        - 2027-11-18
+      description: Anmeldung notwendig
+
+  paper:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-14
+        - 2027-05-19
+        - 2027-06-26
+        - 2027-08-18
+        - 2027-09-25
+        - 2027-11-10
+        - 2027-12-22
+
+  cardboard:
+    - area: ost
+      schedule:
+        - 2027-01-27
+        - 2027-02-24
+        - 2027-03-24
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-30
+        - 2027-07-28
+        - 2027-08-25
+        - 2027-09-29
+        - 2027-10-27
+        - 2027-11-24
+        - 2027-12-29
+    - area: west
+      schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-04-07
+        - 2027-05-12
+        - 2027-06-02
+        - 2027-07-07
+        - 2027-08-04
+        - 2027-09-01
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+
+# Feiertage im Kanton Luzern
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
