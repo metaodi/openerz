@@ -434,3 +434,4 @@ docs/**/*.quarto_ipynb
 !csv/ecublens-vd/ecublens-vd_stationen.csv
 !csv/le-grand-saconnex/le-grand-saconnex_stationen.csv
 !csv/le-mont-sur-lausanne/le-mont-sur-lausanne_stationen.csv
+!csv/spiez/spiez_stationen.csv
