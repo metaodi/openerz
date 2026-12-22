@@ -434,3 +434,16 @@ docs/**/*.quarto_ipynb
 !csv/ecublens-vd/ecublens-vd_stationen.csv
 !csv/le-grand-saconnex/le-grand-saconnex_stationen.csv
 !csv/le-mont-sur-lausanne/le-mont-sur-lausanne_stationen.csv
+!csv/orvin/orvin_stationen.csv
+!csv/sonceboz-sombeval/sonceboz-sombeval_stationen.csv
+!csv/nods/nods_stationen.csv
+!csv/perrefitte/perrefitte_stationen.csv
+!csv/petit-val/petit-val_stationen.csv
+!csv/sorvilier/sorvilier_stationen.csv
+!csv/pery-la-heutte/pery-la-heutte_stationen.csv
+!csv/court/court_stationen.csv
+!csv/belprahon/belprahon_stationen.csv
+!csv/corcelles-be/corcelles-be_stationen.csv
+!csv/mont-tramelan/mont-tramelan_stationen.csv
+!csv/rebevelier/rebevelier_stationen.csv
+!csv/cormoret/cormoret_stationen.csv

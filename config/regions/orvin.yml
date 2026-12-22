@@ -1,0 +1,26 @@
+region: orvin
+name: Orvin
+canton: BE
+bfs: 438
+zip: 2534
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/orvin.csv
+
+# Orvin: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Orvin
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde (Kehricht mit Celtor-Säcken in den Molok-Containern).
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+# Déchets compostables ménagers (organic): freitags, wöchentlich von April bis November, im Winter alle 2 Wochen
+# Papier: dienstags, 6 Termine im Jahr; Carton propre: dienstags, 8 Termine im Jahr
+# Ferraille (metal): freitags, 5 Termine im Jahr
+# Encombrants combustibles (Sperrgut): dienstags, 5 Termine im Jahr, dazu Sa 25.9.
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  bulky_goods: ~

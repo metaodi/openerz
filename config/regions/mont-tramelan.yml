@@ -1,0 +1,22 @@
+region: mont-tramelan
+name: Mont-Tramelan
+canton: BE
+bfs: 437
+zip: 2723
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/mont-tramelan.csv
+
+# Mont-Tramelan: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Mont-Tramelan
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, alle 2 Wochen
+# Vieux métaux et vélos (metal): einmalig Fr 23.4.
+# Encombrants combustibles (Sperrgut): donnerstags, 5 Termine im Jahr
+# Papier und Karton fehlen im Kalender 2027 (der Guide 2026 nennt eine Tournée combinée am 2. und letzten Dienstag).
+collections:
+  waste: ~
+  metal: ~
+  bulky_goods: ~

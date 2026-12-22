@@ -1,0 +1,19 @@
+region: rebevelier
+name: Rebévelier
+canton: BE
+bfs: 715
+zip: 2717
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/rebevelier.csv
+
+# Rebévelier: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Rebevelier
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich
+# Encombrants combustibles (Sperrgut): einmalig Mi 16.6.
+collections:
+  waste: ~
+  bulky_goods: ~
