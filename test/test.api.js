@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(531);
-            response.result.result.length.should.equal(531);
+            response.result._metadata.total_count.should.equal(530);
+            response.result.result.length.should.equal(530);
             response.result.result.should.deepEqual([
                 'aarau',
                 'acquarossa',
@@ -374,7 +374,6 @@ describe('make sure the server is running (test.api)', function() {
                 'grandval',
                 'grandvillard',
                 'granges-paccot',
-                'greppen',
                 'grolley-ponthaux',
                 'grub-ar',
                 'grueningen',

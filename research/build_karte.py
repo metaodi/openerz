@@ -127,7 +127,7 @@ def assign_regions(muni_info, canton_abbr):
 
 
 def inherit_plz(plz, shapes, current_bfs):
-    """PLZ für frisch fusionierte Gemeinden, die das Ortschaftenverzeichnis noch nicht kennt:
+    """PLZ für frisch fusionierte Gemeinden, solange das Ortschaftenverzeichnis sie noch nicht kennt:
     von der bisherigen Karte, d.h. von den Vorgängergemeinden innerhalb der neuen Grenzen."""
     old = []
     for path in glob.glob(os.path.join(OUT_DIR, "[A-Z][A-Z].json")):
@@ -138,15 +138,14 @@ def inherit_plz(plz, shapes, current_bfs):
             x, y = g["xy"]
             old.append((g, Point(east + x * data["scale"], north - y * data["scale"])))
     previous = {g["bfs"]: g["plz"] for g, _ in old}
+    # PLZ, die das Verzeichnis noch unter einer aufgehobenen Gemeinde führt
+    orphaned = set().union(*(codes for bfs, codes in plz.items() if bfs not in current_bfs))
     for bfs in current_bfs:
-        if plz.get(bfs):
-            continue
-        inherited = set(previous.get(bfs, []))
-        if bfs not in previous:
-            for g, point in old:
-                if g["bfs"] not in current_bfs and shapes[bfs].contains(point):
-                    inherited.update(g["plz"])
-        plz[bfs] = inherited
+        inherited = orphaned & set(previous.get(bfs, []))
+        for g, point in old:
+            if g["bfs"] not in current_bfs and shapes[bfs].contains(point):
+                inherited.update(g["plz"])
+        plz[bfs] = set(plz.get(bfs, [])) | inherited
 
 
 def write(name, data):
@@ -211,14 +210,6 @@ def main():
                 }
             )
         total += write(f"{abbr}.json", detail)
-
-    # Regionen, deren Gemeinde fusioniert ist (z.B. Greppen -> Weggis), haben keine eigene Fläche
-    # mehr, bleiben aber über die Suche erreichbar.
-    for region, bfs in region_bfs().items():
-        if bfs not in muni_info:
-            cfg = load_regions()[region]
-            print(f"ohne Fläche (fusioniert?): {region} (BFS {bfs})")
-            search.append([cfg["name"], cfg["canton"], region, " ".join(sorted(plz.get(bfs, [])))])
 
     total += write("schweiz.json", overview)
     total += write("suche.json", sorted(search))
