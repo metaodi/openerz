@@ -1,0 +1,62 @@
+region: spiez
+name: Spiez
+canton: BE
+bfs: 768
+area_label: Kreis 1 (Donnerstag) und Kreis 2 (Dienstag)
+places: [Faulensee, Hondrich, Spiezwiler, Einigen, Gwatt, Spiezmoos]
+zip: 3700
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Spiez (Kanton Bern), Quelle: Abfallkalender 2027 (PDF)
+# https://www.spiez.ch/de/verwaltung/dokumente/dokumente/Abfallkalender_2027.pdf,
+# Infoseite https://www.spiez.ch/de/verwaltung/dienstleistungen/90_abfallentsorgung
+# Die Abfallart steht im PDF nur in der Zellenfarbe; die Termine wurden aus dem gerenderten Kalender ausgelesen und
+# gegen die Wochentage geprüft. Das PDF zeigt auch Anfang Januar 2028 (hier nicht enthalten).
+# Kehricht nach Kreis (Strassenverzeichnis im PDF, Seite 1): Kreis 1 Do, Kreis 2 Di. Sperrgut (mit Sperrgutmarke)
+# wird mit dem Kehricht abgeholt. Papier, Karton, Grünabfuhr und Altmetall gelten für die ganze Gemeinde.
+# Nicht enthalten: Privatentsorgung Grünabfuhr Strandweg (21.4. und 13.10., von den Verursachern bezahlt),
+# Giftmüllsammeltag (Sa 5.6.2027, Bringaktion), Bring- und Holtage (finden 2027 nicht statt).
+collections:
+  waste:
+    - area: Kreis 1
+      schedule:
+        - weekly every Thursday
+      # Auffahrt (Do 6.5.) wird auf Fr 7.5. verschoben
+      holiday_replacement:
+        Auffahrt: 2027-05-07
+    - area: Kreis 2
+      schedule:
+        - weekly every Tuesday
+      holiday_replacement: none
+  bulky_goods:
+    - area: Kreis 1
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-07
+    - area: Kreis 2
+      schedule:
+        - weekly every Tuesday
+      holiday_replacement: none
+  paper:
+    - schedule:
+        - every other Wednesday from 2027-01-06 until 2027-12-22
+  cardboard:
+    - schedule:
+        - every other Wednesday from 2027-01-13 until 2027-12-29
+  organic:
+    - schedule:
+        - every other Monday from 2027-01-11 until 2027-02-22
+        - weekly every Monday from 2027-03-01 until 2027-11-15
+        - every other Monday from 2027-11-29 until 2027-12-27
+      # Ostermontag (29.3.) und Pfingstmontag (17.5.) fallen aus, kein Ersatztermin im Kalender
+      holiday_replacement: none
+  metal:
+    - schedule:
+        - 2027-04-30
+        - 2027-11-05
+
+exclude:
+  - holidays
