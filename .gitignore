@@ -403,3 +403,12 @@ docs/**/*.quarto_ipynb
 !csv/vezia/vezia_stationen.csv
 !csv/lyss/lyss_stationen.csv
 !csv/nyon/nyon_stationen.csv
+!csv/neftenbach/neftenbach_stationen.csv
+!csv/altikon/altikon_stationen.csv
+!csv/ellikon-an-der-thur/ellikon-an-der-thur_stationen.csv
+!csv/daegerlen/daegerlen_stationen.csv
+!csv/schlatt-zh/schlatt-zh_stationen.csv
+!csv/pfungen/pfungen_stationen.csv
+!csv/dinhard/dinhard_stationen.csv
+!csv/hagenbuch/hagenbuch_stationen.csv
+!csv/turbenthal/turbenthal_stationen.csv

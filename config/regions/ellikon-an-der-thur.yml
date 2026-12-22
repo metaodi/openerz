@@ -1,0 +1,79 @@
+region: ellikon-an-der-thur
+name: Ellikon an der Thur
+canton: ZH
+bfs: 218
+zip: 8548
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ellikon an der Thur (Bezirk Winterthur)
+# Quelle: Abfallkalender 2027 (https://www.ellikonanderthur.ch/public/upload/assets/3838/Abfallkalender%202027.pdf),
+# verlinkt auf https://www.ellikonanderthur.ch/verwaltung/abteilungen/werke-tiefbau/entsorgung/abfallkalender.html/104
+collections:
+  # Kehricht wöchentlich am Donnerstagvormittag. Verschiebedaten 2027: Auffahrt (Do 6.5.) -> Sa 8.5.
+  waste:
+    - schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+      exclude: [holidays]
+      holiday_replacement:
+        2027-05-06: 2027-05-08
+
+  # Altpapier (Papier und Karton separat gebündelt, Samstag, bis 13.00 Uhr), Sammlung durch Vereine
+  paper:
+    - schedule: &papier
+        - 2027-03-13
+        - 2027-07-03
+        - 2027-10-30
+
+  cardboard:
+    - schedule: *papier
+
+  # Grüngut jeweils am Mittwoch (Kalender nennt als letzten Termin "08. Dezember 2026", gemeint ist 2027)
+  organic:
+    - schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-08
+
+  chipping_service:
+    - schedule:
+        - 2027-03-04
+        - 2027-03-05
+        - 2027-10-19
+        - 2027-10-20
+      description: "Häckseldienst, Anmeldung gemäss separatem Flyer vor der Sammlung"
+
+  bulky_goods:
+    - schedule:
+        - 2027-04-10
+      description: "Sperrgutsammlung, 13.00 - 15.00 Uhr, Badi-Parkplatz, Alte Horgenbachstrasse"
+
+  special:
+    - schedule:
+        - 2027-06-16
+      description: "Sonderabfallsammlung (Haushaltsmengen), 10.30 - 12.30 Uhr, Werkhof, Bergstrasse 5"

@@ -1,0 +1,60 @@
+region: neftenbach
+name: Neftenbach
+canton: ZH
+bfs: 223
+zip: 8413
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/neftenbach.csv
+
+# Neftenbach (Bezirk Winterthur, mit Aesch, Hünikon, Riet und Tössallmend).
+# Grüngut (Bringsammlung am Samstag, ab April auch am Mittwoch, an bis zu vier Sammelstellen) und das Sonderabfallmobil
+# Neftenbach kommen aus der Tabelle https://www.neftenbach.ch/abfalldaten (neftenbach.py).
+# Kehricht und Sperrgut werden jeden Freitag abgeholt (https://www.neftenbach.ch/abfalldaten/regelmaessigeranlass/2054).
+# Fällt der Freitag auf einen Feiertag, wird das Verschiebedatum auf der Website (Neuigkeiten) bekanntgegeben.
+# Im Recyclingkalender 2026 wurde die Abfuhr vom Karfreitag (3.4.) und vom 1.5. auf den Samstag verschoben.
+# Für 2027 ist das abgeleitet (Neujahr 1.1. -> Sa 2.1., Karfreitag 26.3. -> Sa 27.3.); prüfen, sobald die Verschiebedaten
+# bzw. der Recyclingkalender 2027 publiziert sind.
+# Papier und Karton (Sammeltouren, getrennt und gebündelt bereitstellen) stehen auf den Abfallart-Seiten
+# https://www.neftenbach.ch/_rte/abfallart/10294 (Papier) und https://www.neftenbach.ch/_rte/abfallart/10307 (Karton);
+# 2027: 9.1., 10.4., 10.7., 25.9. (nächste Tour 8.1.2028).
+# Die Häckseltouren stehen nur im Recyclingkalender (PDF), der für 2027 noch nicht publiziert ist
+# (Stand 21.12.2026: Recyclingkalender 2026 https://www.neftenbach.ch/_docn/6557408/Neftenbach_Abfallkalender_2026_web.pdf).
+collections:
+  special: ~
+  organic: ~
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-04-10
+        - 2027-07-10
+        - 2027-09-25
+
+  cardboard:
+    - schedule:
+        - 2027-01-09
+        - 2027-04-10
+        - 2027-07-10
+        - 2027-09-25
+
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: next day
+        2027-01-01: 2027-01-02
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: next day
+        2027-01-01: 2027-01-02

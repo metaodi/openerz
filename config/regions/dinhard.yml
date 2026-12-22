@@ -1,0 +1,79 @@
+region: dinhard
+name: Dinhard
+canton: ZH
+bfs: 216
+zip: 8474
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Dinhard (Bezirk Winterthur), GOViS.
+# Quelle: Übersicht der Sammel- und Häckseltouren 2027 (PDF)
+# https://www.dinhard.ch/public/upload/assets/8364/%C3%9Cbersicht%20der%20Sammel-%20H%C3%A4ckseltouren%202027.pdf
+# Regeln: Abfall-Leitfaden https://www.dinhard.ch/public/upload/assets/7923/Abfall-Leitfaden_Version%202026.pdf
+# Seite: https://www.dinhard.ch/verwaltung/verwaltung/werkbetriebe/entsorgung.html/129
+collections:
+  # Kehricht und Sperrgut jeden Montag. Die Tour wird an Feiertagen vor- oder nachgeholt
+  # (Verschiebedaten laut Gemeinde im Kalender der Website bzw. Dinerter Zytig, fürs Jahr 2027 nicht publiziert).
+  # Annahme: Ostermontag (29.3.) und Pfingstmontag (17.5.) werden am Folgetag nachgeholt.
+  waste:
+    - schedule: &kehricht
+        - weekly every Monday
+      holiday_replacement: next day
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: next day
+
+  # Grüngut jeweils mittwochs: Dezember bis März alle 4 Wochen, April bis November alle 2 Wochen
+  organic:
+    - schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-08
+
+  # Altpapier und Karton gemeinsam an zwei Samstagen
+  paper:
+    - schedule: &papier
+        - 2027-03-20
+        - 2027-09-25
+
+  cardboard:
+    - schedule: *papier
+
+  # Häckseldienst (im Januar Christbaumtour)
+  chipping_service:
+    - schedule:
+        - 2027-01-18
+        - 2027-03-15
+        - 2027-06-14
+        - 2027-08-30
+        - 2027-11-08
+
+  # Haushalt-Sonderabfall
+  special:
+    - schedule:
+        - 2027-10-23
+      station: "Werkgebäude, Welsikerstrasse 40, 08.00 - 11.30 Uhr"
+
+exclude:
+  - holidays

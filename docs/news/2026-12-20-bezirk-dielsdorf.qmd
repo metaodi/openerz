@@ -1,6 +1,6 @@
 ---
-title: "Neu: 81 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen, Bülach, Pfäffikon und Dietikon sowie im Wallis und im Tessin"
-description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) Freienstein-Teufen und Hüntwangen (Bezirk Bülach), Fehraltorf und Lindau (Bezirk Pfäffikon), Aesch, Geroldswil, Oetwil an der Limmat und Weiningen (Bezirk Dietikon) sowie im Wallis Naters, Visperterminen, Monthey, Saint-Maurice, Collombey-Muraz, Evionnaz, Massongex, Riddes, Saint-Léonard, Saxon, Sierre, Vernayaz und Vérossaz und im Tessin Bioggio, Castel San Pietro, Coldrerio, Manno, Sorengo, Torricella-Taverne, Novazzano, Stabio, Val Mara, Vezia sowie die 13 Gemeinden der CNU Biasca e Valli sind verfügbar."
+title: "Neu: 90 Gemeinden in den Bezirken Dielsdorf, Uster, Hinwil, Andelfingen, Meilen, Bülach, Pfäffikon, Dietikon und Winterthur sowie im Wallis und im Tessin"
+description: "Die Abfuhrtermine 2027 von Bachs, Buchs, Dänikon, Dielsdorf, Neerach, Niederhasli, Niederweningen, Regensdorf, Rümlang, Schleinikon, Stadel und Weiach (Bezirk Dielsdorf) sowie Egg, Fällanden, Maur und Mönchaltorf (Bezirk Uster), Bubikon, Dürnten, Grüningen und Rüti (Bezirk Hinwil), 15 Gemeinden im Bezirk Andelfingen, Küsnacht und Meilen (Bezirk Meilen) Freienstein-Teufen und Hüntwangen (Bezirk Bülach), Fehraltorf und Lindau (Bezirk Pfäffikon), Aesch, Geroldswil, Oetwil an der Limmat und Weiningen (Bezirk Dietikon), Altikon, Dägerlen, Dinhard, Ellikon an der Thur, Hagenbuch, Neftenbach, Pfungen, Schlatt und Turbenthal (Bezirk Winterthur) sowie im Wallis Naters, Visperterminen, Monthey, Saint-Maurice, Collombey-Muraz, Evionnaz, Massongex, Riddes, Saint-Léonard, Saxon, Sierre, Vernayaz und Vérossaz und im Tessin Bioggio, Castel San Pietro, Coldrerio, Manno, Sorengo, Torricella-Taverne, Novazzano, Stabio, Val Mara, Vezia sowie die 13 Gemeinden der CNU Biasca e Valli sind verfügbar."
 date: 2026-12-20
 categories: [Neue Gemeinde]
 draft: true
@@ -42,6 +42,10 @@ Im Zürcher Oberland kommen **Fehraltorf** und **Lindau** dazu, jeweils mit den 
 ## Neu im Bezirk Dietikon: Aesch, Geroldswil, Oetwil an der Limmat und Weiningen
 
 Im Limmattal kommen **Aesch**, **Geroldswil**, **Oetwil an der Limmat** und **Weiningen** dazu, jeweils mit den Terminen für 2027 und den Sammelstellen. In der Fahrweid, die zu Geroldswil und Weiningen gehört, gibt es zusätzliche Papier- und Kartonsammlungen: Dafür das Gebiet *Fahrweid* wählen. Damit fehlt im Bezirk nur noch Uitikon: Dort ist der Abfallkalender 2027 noch nicht publiziert.
+
+## Neue Gemeinden im Bezirk Winterthur
+
+Rund um Winterthur kommen neun Gemeinden dazu: **Altikon**, **Dägerlen**, **Dinhard**, **Ellikon an der Thur**, **Hagenbuch**, **Neftenbach**, **Pfungen**, **Schlatt** und **Turbenthal**, jeweils mit den Terminen für 2027 und den Sammelstellen. In Turbenthal hängt die Kehrichtabfuhr vom Sammelkreis (1 bis 3) ab. In Neftenbach fehlt der Häckseldienst noch, bis der Recyclingkalender 2027 publiziert ist. In Brütten, Dättlikon, Elgg und Hettlingen ist der Kalender 2027 noch nicht online.
 
 ## Ausserdem neu: Biel/Bienne
 

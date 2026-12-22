@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"hagenbuch",8523,"Entsorgungsplatz Hagenbuch",True,True,True,True,"Gerlikerstrasse 1, 8523 Hagenbuch; Mo-Fr 08.00-12.00 und 13.00-19.00, Sa 08.00-17.00 Uhr; sammelt Öl, Glas, Alu/Blech, Textilien, Kapseln"
+"hagenbuch",8523,"Entsorgungsplatz Oberschneit",False,True,True,False,"Oberschneit 65, 8523 Hagenbuch (Glas und Alu)"

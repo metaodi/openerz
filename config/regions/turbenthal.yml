@@ -1,0 +1,111 @@
+region: turbenthal
+name: Turbenthal
+canton: ZH
+bfs: 228
+area_label: Sammelkreis 1 bis 3
+places: [Tablat, Steinenbach, Oberhofen, Neubrunn, Seelmatten, Schmidrüti, Sitzberg, Bühl, Berg, Käfer, Kümberg, Breitlandenberg]
+zip: 8488
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Turbenthal (Bezirk Winterthur)
+# Quelle: Entsorgungskalender 2027 (grafisches PDF, Symbole pro Tag; Website liefert nur mit Browser-User-Agent)
+# https://www.turbenthal.ch/public/upload/assets/4438/Entsorgungskalender%202027.pdf
+# Sammelkreis 1: Turbenthal-Dorf, Tablat, Steinenbach, Oberhofen, Neubrunn, Seelmatten
+# Sammelkreis 2: Schmidrüti, Sitzberg
+# Sammelkreis 3: Bühl, Berg, Käfer, Kümberg, Breitlandenberg
+collections:
+  # Kehricht und Sperrgut (Sperrgut mit der Kehrichtabfuhr), jeweils Freitag, Entsorgungsgut bis 7.00 Uhr bereitstellen.
+  # Kreis 1 jeden Freitag, Kreis 2 und 3 nur an den im Kalender mit ② bzw. ③ markierten Freitagen (Termine einzeln).
+  # Neujahr (Fr 1.1.): keine Abfuhr; Karfreitag (26.3.): Abfuhr aller Kreise am Donnerstag 25.3.
+  waste:
+    - area: "1"
+      schedule: &kreis1
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+      exclude: &kreis1_exclude
+        - holidays
+    - area: "2"
+      schedule: &kreis2
+        - 2027-01-15
+        - 2027-01-29
+        - 2027-02-12
+        - 2027-02-26
+        - 2027-03-12
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+        - 2027-04-16
+        - 2027-04-30
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-25
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-15
+        - 2027-10-29
+        - 2027-11-12
+        - 2027-11-26
+        - 2027-12-17
+        - 2027-12-31
+    - area: "3"
+      schedule: &kreis3
+        - 2027-01-29
+        - 2027-02-26
+        - 2027-03-25 # Ersatzdatum für Karfreitag
+        - 2027-04-30
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-25
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-15
+        - 2027-10-29
+        - 2027-11-26
+        - 2027-12-31
+
+  bulky_goods:
+    - area: "1"
+      schedule: *kreis1
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+      exclude: *kreis1_exclude
+    - area: "2"
+      schedule: *kreis2
+    - area: "3"
+      schedule: *kreis3
+
+  # Grüngut: nur Dorf Turbenthal (Sammelkreis 1), montags, keine Abfuhr an Feiertagen (Ostermontag 29.3., Pfingstmontag 17.5.).
+  # Januar bis März und ab November alle 2 Wochen, dazwischen wöchentlich.
+  organic:
+    - area: "1"
+      schedule:
+        - every other Monday from 2027-01-04 until 2027-03-15
+        - weekly every Monday from 2027-04-05 until 2027-10-25
+        - every other Monday from 2027-11-01 until 2027-12-27
+      exclude:
+        - holidays
+
+  # Papier (Samstag, Bündel an den Sammelpunkten)
+  paper:
+    - schedule:
+        - 2027-03-20
+        - 2027-06-19
+        - 2027-09-18
+
+  # Sonderabfallmobil Turbenthal (die Termine in Wila, Wildberg und Zell gehören zu anderen Gemeinden)
+  special:
+    - schedule:
+        - 2027-11-09

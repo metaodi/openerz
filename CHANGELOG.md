@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of 9 municipalities of the district of Winterthur (ZH, #229) for 2027 based on rules from the waste calendars 2027 (PDFs): `altikon`, `daegerlen`, `dinhard`, `ellikon-an-der-thur`, `hagenbuch`, `pfungen`, `schlatt-zh` and `turbenthal` (collection districts `1`–`3` as areas) with waste and bulky goods, organic waste, paper, cardboard, chipping service and hazardous waste where published; `neftenbach` with garden waste and special waste from the i-web table (script `neftenbach.py`), waste and bulky goods as rule and paper and cardboard from the website (the chipping service follows with the Recyclingkalender 2027); all with collection stations
 - New regions `aarau` (areas Nord, Süd, Rohr), `baden` (Ost, West, Turgi) and `wohlen-ag` (Zone 1 and 2) in Aargau for 2027 based on rules from the PDF calendars, with 10, 12 and 8 collection stations
 - New regions `lyss` (Zone 1 to 4 and Busswil) and `steffisburg` (Kreis 1 to 3) in Bern for 2027 based on rules from the PDF calendars, with 4 and 7 collection stations
 - New region `wil-sg` (Wil SG) for 2027 based on rules and dates from the three PDFs of the Abfall-Agenda (areas NO, NW, SO, SW, Bronschhofen and Rossrüti), with 18 collection stations
