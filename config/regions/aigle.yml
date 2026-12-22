@@ -1,0 +1,55 @@
+region: aigle
+name: Aigle
+canton: VD
+bfs: 5401
+area_label: Centre ville, Sous gare, Hauts d'Aigle, Les Afforêts
+zip: 1860
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Aigle (Kanton Waadt): Broschüre «Déchets 2027» der Gemeinde (Text-PDF, Ramassages auf S. 4), Stand 16.11.2026
+# https://www.aigle.ch/data/dataimages/Upload/Commune-Aigle-DEP-20261116-001-RVB-web.pdf
+# Kehricht (Ordures ménagères) nach Quartier: Centre ville (oberhalb der SBB-Linie) Di + Fr, Sous gare (unterhalb) Mo + Do,
+# Hauts d'Aigle (Fontanney, Plans d'Essert) Mo + Do, Les Afforêts nur Do. Papier und Karton jeden Mittwoch in allen Quartieren.
+# Keine Abfuhr am 1.1. (Ersatz Sa 2.1.), 26.3. (Karfreitag, Ersatz Sa 27.3.), 29.3., 6.5., 17.5. und 20.9. (ohne Ersatz).
+# Nicht übernommen: Glas, Alu/Fer blanc und Kapseln (4 Eco-Points, Standorte nur auf Karte), GastroVert-Sammelstellen (Küchenabfälle),
+# Déchetterie (nur für Aigle und Yvorne, Kartenzugang).
+collections:
+  waste:
+    - area: Centre ville
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Neujahr: 2027-01-02
+        Karfreitag: 2027-03-27
+    - area: Sous gare
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: none
+    - area: Hauts d'Aigle
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: none
+    - area: Les Afforêts
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: none
+
+  paper:
+    - schedule:
+        - weekly every Wednesday
+      holiday_replacement: none
+
+  cardboard:
+    - schedule:
+        - weekly every Wednesday
+      holiday_replacement: none
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)

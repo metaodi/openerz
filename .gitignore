@@ -412,3 +412,5 @@ docs/**/*.quarto_ipynb
 !csv/dinhard/dinhard_stationen.csv
 !csv/hagenbuch/hagenbuch_stationen.csv
 !csv/turbenthal/turbenthal_stationen.csv
+!csv/prilly/prilly_stationen.csv
+!csv/ecublens-vd/ecublens-vd_stationen.csv

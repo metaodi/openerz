@@ -1,0 +1,56 @@
+region: prilly
+name: Prilly
+canton: VD
+bfs: 5589
+area_label: Nord, Sud (Route de Cossonay)
+zip: 1008
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Prilly (Kanton Waadt): Calendrier 2027 de collecte des déchets, Info-déchets Ouest lausannois (A3-PDF, S. 3)
+# https://www.prilly.ch/fileadmin/ville_de_prilly/ENE/D%C3%A9chets/261123-RECYCLE-PRILLY-A3.pdf
+# Die Abfallarten sind im PDF nur farbige Kreise; die Termine wurden aus den Farben und Positionen der Kreise gelesen
+# (Verschiebungen sind rot umrandet) und gegen die Regeln unten abgeglichen.
+# Secteur Nord (gerade Hausnummern der Route de Cossonay und alles nördlich davon) und Secteur Sud (ungerade Nummern, südlich).
+# Kehricht: Nord Mo, Sud Di. Papier/Karton: Mi (ganze Gemeinde). Biodéchets alimentaires et végétaux: Nord Do, Sud Fr.
+# Verschiebungen 2027: Mo 29.3., 17.5. und 20.9. (Kehricht Nord) sowie Do 6.5. (Bio Nord) auf den nächsten Tag,
+# Bio Sud Fr 26.3. (Karfreitag) auf Do 25.3.; am 1.1. (Neujahr) fällt die Bio-Abfuhr Sud aus (ohne Ersatz).
+# Nicht übernommen: Glas (2x pro Monat am Donnerstag, kein Abfalltyp), Christbäume (Do 7.1., Fr 8.1., Do 14.1., Fr 15.1.),
+# Sperrgut auf Anmeldung, mobile Déchèteries (Sa 9-12 und Mi 16-19), Vide-grenier (Sa 2.10.).
+collections:
+  waste:
+    - area: Nord
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+    - area: Sud
+      schedule:
+        - weekly every Tuesday
+      holiday_replacement: next day
+
+  organic:
+    - area: Nord
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+    - area: Sud
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+
+  paper:
+    - schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+
+  cardboard:
+    - schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)
