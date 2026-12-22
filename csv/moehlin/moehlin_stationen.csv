@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"moehlin",4313,"Multisammelstelle Schallen (Werkhof)",True,True,True,True,"Werkhofstrasse, Altöl, Glas, Alu und Blech, Altkleider; Mo und Do 13.15-16.00 Uhr, Sa 8.30-12.00 Uhr (gebührenfrei)"
+"moehlin",4313,"Breitiquartier",False,True,True,False,"Ahornstrasse, Glas, Alu und Blech"
+"moehlin",4313,"Schulstrasse",False,True,True,True,"Schulstrasse, Glas, Alu und Blech, Altkleider"
+"moehlin",4313,"Sportplatz Riburg",False,True,True,True,"Parkplatz Sportplatz Riburg, Rüttenenweg, Glas, Alu und Blech, Altkleider"
+"moehlin",4313,"Parkplatz Altersheim",False,True,True,False,"Landstrasse 60, Glas, Alu und Blech"
