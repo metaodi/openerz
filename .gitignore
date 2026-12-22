@@ -414,3 +414,5 @@ docs/**/*.quarto_ipynb
 !csv/dinhard/dinhard_stationen.csv
 !csv/hagenbuch/hagenbuch_stationen.csv
 !csv/turbenthal/turbenthal_stationen.csv
+!csv/muenchenstein/muenchenstein_stationen.csv
+!csv/pratteln/pratteln_stationen.csv

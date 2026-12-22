@@ -1,0 +1,144 @@
+region: muenchenstein
+name: Münchenstein
+canton: BL
+bfs: 2769
+area_label: Kreis Ost (Dienstag) und Kreis West (Freitag)
+zip: 4142
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Münchenstein (PLZ 4142; Gemeinde BFS 2769, Bezirk Arlesheim).
+# Quelle: «Entsorgen in Münchenstein 2027» (Text-PDF) https://www.muenchenstein.ch/_doc/7368628, verlinkt auf
+# https://www.muenchenstein.ch/abfuhrdaten; die Tabellen dort (Papier, Karton, Häckseldienst, Grün-/Bioabfall) stimmen mit dem PDF
+# überein. Alle Daten gegen die Quelle abgeglichen (Wochentage geprüft).
+#
+# Kehricht und Sperrgut: Kreis Ost jeden Dienstag, Kreis West jeden Freitag. Neujahr (Fr 1.1.) und Karfreitag (Fr 26.3.) entfallen,
+# Ersatztermin für Ost + West ist Di 5.1. bzw. Di 30.3. (für Kreis Ost der reguläre Tag).
+# Kreis Ost: Alle Strassen östlich der Achse Emil Frey-Strasse, Loogstrasse, Eichenstrasse; Kreis West: westlich davon
+# (beide Strassenseiten der Emil Frey-Strasse, Loogstrasse bis Nr. 14, Eichenstrasse und Heiligholzstrasse gehören zu West).
+# Papier (Ost Mo, West Do) und Karton (Ost Mo, West Do): je 12 Sammlungen als Einzeldaten; Häckseldienst (Mi, Ost + West, 8 Daten,
+# Anmeldung bis Montag 16.00 Uhr vor der Häckselwoche bei der Bauverwaltung).
+# Grün- und Bioabfall (Do, Ost + West): Dezember bis März 14-täglich (Einzeldaten), April bis November wöchentlich; Auffahrt (Do 6.5.) entfällt ohne
+# Ersatztermin. Am 7. und 21.1. ist die Abfuhr zugleich die Gratisabfuhr für Weihnachtsbäume.
+# Sonderabfallsammlung: Sa 4.9. im Gemeindewerkhof, 8.30-13.30 Uhr.
+# Nicht erfasst: Kompostverkaufsaktion (Sa 13.3.), keine separate Metallsammlung (Metall bei der REWAG Entsorgungs AG).
+collections:
+  waste:
+    - area: Ost
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: West
+      schedule:
+        - weekly every Friday
+        - 2027-01-05 # Ersatz für Neujahr
+        - 2027-03-30 # Ersatz für Karfreitag
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: Ost
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: West
+      schedule:
+        - weekly every Friday
+        - 2027-01-05 # Ersatz für Neujahr
+        - 2027-03-30 # Ersatz für Karfreitag
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - weekly every Thursday from April until December
+        - 2027-12-02
+        - 2027-12-16
+      exclude:
+        - holidays # Auffahrt 6.5. ohne Ersatz
+
+  paper:
+    - area: Ost
+      schedule:
+        - 2027-01-11
+        - 2027-02-15
+        - 2027-03-15
+        - 2027-04-12
+        - 2027-05-10
+        - 2027-06-14
+        - 2027-07-12
+        - 2027-08-16
+        - 2027-09-13
+        - 2027-10-11
+        - 2027-11-15
+        - 2027-12-13
+    - area: West
+      schedule:
+        - 2027-01-14
+        - 2027-02-18
+        - 2027-03-18
+        - 2027-04-15
+        - 2027-05-13
+        - 2027-06-17
+        - 2027-07-15
+        - 2027-08-19
+        - 2027-09-16
+        - 2027-10-14
+        - 2027-11-18
+        - 2027-12-16
+
+  cardboard:
+    - area: Ost
+      schedule:
+        - 2027-01-18
+        - 2027-02-22
+        - 2027-03-22
+        - 2027-04-19
+        - 2027-05-24
+        - 2027-06-21
+        - 2027-07-19
+        - 2027-08-23
+        - 2027-09-20
+        - 2027-10-18
+        - 2027-11-22
+        - 2027-12-20
+    - area: West
+      schedule:
+        - 2027-01-21
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-04-22
+        - 2027-05-20
+        - 2027-06-24
+        - 2027-07-22
+        - 2027-08-26
+        - 2027-09-23
+        - 2027-10-21
+        - 2027-11-25
+        - 2027-12-23
+
+  chipping_service:
+    - schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-05-19
+        - 2027-06-16
+        - 2027-09-15
+        - 2027-10-20
+        - 2027-11-17
+      description: "Anmeldung bis Montag 16.00 Uhr der Häckselwoche bei der Bauverwaltung (061 416 11 50)"
+
+  special:
+    - schedule:
+        - 2027-09-04
+      description: "Sonderabfallsammlung im Gemeindewerkhof, 8.30-13.30 Uhr"
