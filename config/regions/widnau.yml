@@ -1,0 +1,82 @@
+region: widnau
+name: Widnau
+canton: SG
+bfs: 3238
+zip: 9443
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Widnau (SG), Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Widnau_2027.pdf (Text-PDF, ein Gebiet)
+# Kehricht, Sperrgut (mit Sperrgutmarke) jeden Mittwoch. In den Wochen nach einem Montagsfeiertag wird die Abfuhr am
+# Donnerstag nachgeholt (Do 1.4. Ostern, Do 20.5. Pfingsten, Do 4.11. Allerheiligen); der Mittwoch davor entfällt
+# (angenommen, wie im Plan 2026: Do 9.4. und Do 28.5.).
+# Papier und Karton (gratis, gebündelt) an 6 Samstagen, Grünabfuhr an 10 Samstagen, Christbaumsammlung Sa 9.1.,
+# Altmetall Mi 17.2. (alle ab 6 Uhr, Christbäume ab 7 Uhr).
+# Karton wird zusätzlich gegen Gebühr mit der Kehrichtabfuhr mitgenommen (nicht separat erfasst).
+# Sammelstellen: https://www.widnau.ch/abfallorte
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+        - 2027-04-01
+        - 2027-05-20
+        - 2027-11-04
+      exclude:
+        - holidays
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-11-03
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+        - 2027-04-01
+        - 2027-05-20
+        - 2027-11-04
+      exclude:
+        - holidays
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-11-03
+      description: Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)
+
+  paper:
+    - schedule:
+        - 2027-02-06
+        - 2027-04-10
+        - 2027-06-19
+        - 2027-08-14
+        - 2027-10-23
+        - 2027-12-11
+
+  cardboard:
+    - schedule:
+        - 2027-02-06
+        - 2027-04-10
+        - 2027-06-19
+        - 2027-08-14
+        - 2027-10-23
+        - 2027-12-11
+      description: Karton gratis, gebündelt (mit der Altpapiersammlung)
+
+  organic:
+    - schedule:
+        - 2027-01-09
+      description: Christbaumsammlung
+    - schedule:
+        - 2027-03-06
+        - 2027-04-03
+        - 2027-05-01
+        - 2027-06-05
+        - 2027-07-03
+        - 2027-08-07
+        - 2027-09-04
+        - 2027-10-02
+        - 2027-11-06
+        - 2027-12-04
+
+  metal:
+    - schedule:
+        - 2027-02-17
