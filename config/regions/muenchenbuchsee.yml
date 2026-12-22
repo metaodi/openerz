@@ -1,0 +1,26 @@
+region: muenchenbuchsee
+name: Münchenbuchsee
+canton: BE
+bfs: 546
+area_label: Kehricht Mo/Fr, Grüngut PLZ, Papier Nord/Süd
+places: [Diemerswil]
+zip: 3053
+# Der Abfallkalender auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-22
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/muenchenbuchsee.csv
+
+# Alle Termine stammen aus dem Abfallkalender auf der Website (Weblication-Liste, inkl. Feiertagsverschiebungen)
+# https://www.muenchenbuchsee.ch/de/abfallwirtschaft/abfallkalender/ (muenchenbuchsee.py, nur Termine ab heute,
+# ältere kommen aus dem Cache).
+# Kehricht: Zone «montags (ganzes Gemeindegebiet ohne Diemerswil)» = Gebiet Montag, Zone «freitags (ganzes Gemeindegebiet
+# inkl. Diemerswil)» = Gebiet Freitag. Grüngut Mittwoch getrennt nach PLZ 3052 / 3053 (inkl. Diemerswil), Papier und Karton
+# am selben Dienstag (14-täglich) pro Dorfteil Nord/Süd, Häckseldienst an Einzeldaten für die ganze Gemeinde.
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~

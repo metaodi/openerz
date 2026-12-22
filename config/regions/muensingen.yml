@@ -1,0 +1,29 @@
+region: muensingen
+name: Münsingen
+canton: BE
+bfs: 616
+area_label: Gebiet Ost/West
+places: [Tägertschi, Trimstein]
+zip: 3110
+# Der Abfallkalender auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-22
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/muensingen.csv
+
+# Alle Termine stammen aus dem Abfallkalender auf der Website (Weblication-Liste, inkl. Feiertagsverschiebungen)
+# https://www.muensingen.ch/de/abfallwirtschaft/abfallkalender/ (muensingen.py, nur Termine ab heute, ältere kommen
+# aus dem Cache). Abgleich mit dem Abfall- und Recyclingkalender 2027 (PDF):
+# https://www.muensingen.ch/wAssets/docs/dienstleistungen/Merkblaetter/Abfall-und-Recyclingkalender-2027.pdf
+# Gebiet Ost (inkl. Tägertschi und Trimstein): Kehricht Di, Gebiet West: Kehricht Fr; nach Feiertagen gilt der Ersatztag
+# für ganz Münsingen (Termine ohne Gebiet). Papier und Karton am selben Montag, Häckseldienst Di, Kunststoffsammlung Mi
+# (je ein Termin pro Monat und Gebiet), Gartenabfälle Do und Metall Mi (einmal pro Monat) für die ganze Gemeinde.
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
+  organic: ~
+  chipping_service: ~
+  metal: ~
+  plastic: ~
