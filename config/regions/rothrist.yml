@@ -1,0 +1,59 @@
+region: rothrist
+name: Rothrist
+canton: AG
+bfs: 4282
+area_label: Nord (Dienstag) oder Süd (Freitag), nördlicher bzw. südlicher Dorfteil
+# Feiertage im reformierten Bezirk Zofingen: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 4852
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Abfallkalender 2027 der Gemeinde Rothrist (Text-PDF, 5 Seiten, Verband erzo)
+# https://www.rothrist.ch/_doc/7344385 (Übersicht: https://www.rothrist.ch/abfalldaten, dort keine Termintabelle)
+# - Kehricht (Klein- und Grobsperrgut mit Gebührenmarke wird mitgenommen): nördlicher Dorfteil Dienstag, südlicher Dorfteil
+#   Freitag. Das PDF nennt keine Ersatztermine. Neujahr (Fr 1.1.) und Karfreitag (Fr 26.3.) betreffen den Süden: ausgelassen,
+#   ein Ersatz ist bei Verschiebung vor Ort zu prüfen (Hinweis in den amtlichen Publikationen).
+# - Grünabfuhr: Mo 25.1. (Winter-Grünabfuhr), dann wöchentlich montags 22.2. bis 6.12.; Ostermontag (29.3.) und
+#   Pfingstmontag (17.5.) fallen ersatzlos aus.
+# - Papier: Mittwoch 3.3., 2.6., 1.9., 1.12.
+# Nicht übernommen: Häckseltour (ab 13.4. und ab 23.11., ohne Enddatum, mit Anmeldung).
+collections:
+  waste:
+    - area: Nord
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+    - area: Süd
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  bulky_goods:
+    - area: Nord
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+    - area: Süd
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+
+  organic:
+    - schedule:
+        - 2027-01-25
+        - every Monday from 2027-02-22 until 2027-12-06
+      exclude:
+        - 2027-03-29 # Ostermontag, ersatzlos
+        - 2027-05-17 # Pfingstmontag, ersatzlos
+
+  paper:
+    - schedule:
+        - 2027-03-03
+        - 2027-06-02
+        - 2027-09-01
+        - 2027-12-01

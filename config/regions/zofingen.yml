@@ -1,0 +1,157 @@
+region: zofingen
+name: Zofingen
+canton: AG
+bfs: 4289
+area_label: Zone 1, Zone 2 oder Bottenstein (Zonen laut Karte im Abfallkalender)
+places: [Bottenstein]
+# Feiertage im reformierten Bezirk Zofingen: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 4800
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Abfallkalender 2027 der Stadt Zofingen (Text-PDF mit Monatstabelle, Verband erzo)
+# https://www.zofingen.ch/public/upload/assets/20150/Abfallkalender_2027.pdf
+# Alle Daten wurden per pdfplumber (Position und Farbe jedes Datums) aus der Tabelle gelesen, die Ausnahmen sind rot.
+# - Hauskehricht und Sperrgut: Zone 1 montags (Ostermontag 29.3. -> Mi 31.3., Pfingstmontag 17.5. -> Mi 19.5.),
+#   Zone 2 freitags (Neujahr Fr 1.1. ohne Ersatz, Karfreitag Fr 26.3. -> Do 25.3.), Bottenstein ca. alle 4 Wochen am Mittwoch.
+# - Grünabfuhr: dienstags, 44 Termine laut Kalender (Winter 14-täglich, 12.1. ist auch die Christbaumabfuhr).
+# - Papier und Karton: Mittwoch 10.2., 21.4., 2.6., 11.8., 20.10., 8.12.
+# - Häckseldienst: 13.+14.4., 26.+27.10. (Anmeldung beim Werkhof nötig).
+# Nicht übernommen: Kleidersammlung 22.-29.4., Clean-up Day, Repair Café, Kleider- und Spielzeugbörse.
+collections:
+  waste:
+    - area: Zone 1
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-31 # Ersatz für Ostermontag
+        - 2027-05-19 # Ersatz für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: Zone 2
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2027-03-25 # Ersatz für Karfreitag
+      exclude:
+        - 2027-01-01 # Neujahr, ohne Ersatz
+        - 2027-03-26 # Karfreitag
+    - area: Bottenstein
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-12
+        - 2027-06-09
+        - 2027-07-07
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-08
+
+  bulky_goods:
+    - area: Zone 1
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-31
+        - 2027-05-19
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+    - area: Zone 2
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2027-03-25
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+    - area: Bottenstein
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-12
+        - 2027-06-09
+        - 2027-07-07
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-08
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-03-23
+        - 2027-03-30
+        - 2027-04-06
+        - 2027-04-13
+        - 2027-04-20
+        - 2027-04-27
+        - 2027-05-04
+        - 2027-05-11
+        - 2027-05-18
+        - 2027-05-25
+        - 2027-06-01
+        - 2027-06-08
+        - 2027-06-15
+        - 2027-06-22
+        - 2027-06-29
+        - 2027-07-06
+        - 2027-07-13
+        - 2027-07-20
+        - 2027-07-27
+        - 2027-08-03
+        - 2027-08-10
+        - 2027-08-17
+        - 2027-08-24
+        - 2027-08-31
+        - 2027-09-07
+        - 2027-09-14
+        - 2027-09-21
+        - 2027-09-28
+        - 2027-10-05
+        - 2027-10-12
+        - 2027-10-19
+        - 2027-10-26
+        - 2027-11-02
+        - 2027-11-09
+        - 2027-11-16
+        - 2027-11-23
+        - 2027-12-07
+        - 2027-12-28
+
+  paper:
+    - schedule:
+        - 2027-02-10
+        - 2027-04-21
+        - 2027-06-02
+        - 2027-08-11
+        - 2027-10-20
+        - 2027-12-08
+
+  cardboard:
+    - schedule:
+        - 2027-02-10
+        - 2027-04-21
+        - 2027-06-02
+        - 2027-08-11
+        - 2027-10-20
+        - 2027-12-08
+
+  chipping_service:
+    - schedule:
+        - 2027-04-13
+        - 2027-04-14
+        - 2027-10-26
+        - 2027-10-27
