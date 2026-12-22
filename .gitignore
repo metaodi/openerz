@@ -428,3 +428,5 @@ docs/**/*.quarto_ipynb
 !csv/zofingen/zofingen_stationen.csv
 !csv/moehlin/moehlin_stationen.csv
 !csv/rheinfelden/rheinfelden_stationen.csv
+!csv/hochdorf/hochdorf_stationen.csv
+!csv/lachen/lachen_stationen.csv
