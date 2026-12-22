@@ -12,8 +12,11 @@ status: done
 # Muri bei Bern (PLZ 3073 Gümligen, 3074 Muri; Gemeinde BFS 356, nicht Muri AG).
 # Quelle: Wertstoffkalender 2027 (Grafik-PDF, Daten aus dem Raster abgelesen und Wochentage geprüft)
 # https://www.muri-guemligen.ch/public/upload/assets/6685/20261210_Wertstoffkalender_2027_DE.pdf
-# (Übersicht https://www.muri-guemligen.ch/wohnen-arbeiten/abfallentsorgung.html/112). Der Veranstaltungskalender mit
-# iCal-Export der Gemeinde antwortet auf automatische Abfragen mit 403 und wurde nicht verwendet.
+# (Übersicht https://www.muri-guemligen.ch/wohnen-arbeiten/abfallentsorgung.html/112).
+# Abgeglichen am 22.12.2026 mit dem ICS der Gemeinde (Download nur im Browser, automatische Abfragen liefern 403):
+# https://online-schalter.muri-guemligen.ch/route/core-iCalendar-generate/entityid/8/entitytypeid/375/tags/false
+# Alle Termine stimmen überein, ausser Plastik von Mai bis Juli: Das ICS läuft dort im 14-Tage-Takt weiter
+# (7./21.5., 4./18.6., 2./16./30.7.), das PDF nennt 14./28.5., 11./25.6., 9./23.7. Übernommen ist das PDF.
 #
 # Kehricht und Sperrgut: Montag und Donnerstag, ausgenommen Feiertage (ohne Ersatz): Ostermontag 29.3., Auffahrt 6.5.,
 # Pfingstmontag 17.5.
