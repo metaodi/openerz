@@ -64,7 +64,6 @@ municipalities = {
     'ebikon': {'zip': 6030, 'gemids': [(5, None)]},
     'emmen': {'zip': 6020, 'gemids': [(6, None)]},
     'gisikon': {'zip': 6038, 'gemids': [(7, None)]},
-    'greppen': {'zip': 6404, 'gemids': [(8, None)]},
     'horw': {'zip': 6048, 'gemids': [(10, None)]},
     'inwil': {'zip': 6034, 'gemids': [(11, None)]},
     'kriens': {'zip': 6010, 'gemids': [(12, None)]},
@@ -78,7 +77,8 @@ municipalities = {
     'schwarzenberg': {'zip': 6103, 'gemids': [(19, None)]},
     'udligenswil': {'zip': 6044, 'gemids': [(20, None)]},
     'vitznau': {'zip': 6354, 'gemids': [(21, None)]},
-    'weggis': {'zip': 6353, 'gemids': [(22, None)]},
+    # Greppen belongs to Weggis since 2027, but still has its own tour
+    'weggis': {'zip': 6353, 'zips': {8: 6404}, 'gemids': [(22, 'Weggis'), (8, 'Greppen')]},
 }
 
 waste_type_map = {

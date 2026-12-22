@@ -54,7 +54,7 @@ regions = {
     'Ebikon': 'ebikon',
     'Emmen': 'emmen',
     'Gisikon': 'gisikon',
-    'Greppen': 'greppen',
+    'Greppen': 'weggis',
     'Honau': 'root',
     'Horw': 'horw',
     'Inwil': 'inwil',

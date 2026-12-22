@@ -81,6 +81,8 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
    - sonst Sammelstellen-Seite, Abfallkalender oder Merkblatt.
    Nur Orte mit mindestens einer der vier Arten (Öl, Glas, Metall, Textilien) aufnehmen. Adresse kommt in `description`.
 3. **Nachführen**:
+   - Weicht der Regionsname vom Gemeindenamen ab (z.B. `altdorf-ur`, `biel`), die Karte neu erzeugen (Aufruf in
+     `research/build_karte.py`), sonst bleibt die Gemeinde dort grau (`test/test.karte.js` prüft das);
    - `csv/README.md`: Regionslisten bei Calendar und Station, dazu ein Abschnitt zur Quelle;
    - `test/test.api.js`: Anzahl und sortierte Liste der Regionen;
    - `CHANGELOG.md`: unter Unreleased → Added;
