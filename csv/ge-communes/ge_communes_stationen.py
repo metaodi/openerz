@@ -50,6 +50,7 @@ COMMUNES = {
     'chene-bougeries': ('Chêne-bougeries', 'Chêne-Bougeries'),
     'plan-les-ouates': ('Plan-les-ouates', 'Plan-les-Ouates'),
     'versoix': ('Versoix', 'Versoix'),
+    'le-grand-saconnex': ('Grand-saconnex', 'Le Grand-Saconnex'),
 }
 
 # corrections of single addresses (after capitalize)
