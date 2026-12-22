@@ -1,0 +1,115 @@
+region: ittigen
+name: Ittigen
+canton: BE
+bfs: 362
+area_label: Kreis 1 und Kreis 2
+zip: 3063
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ittigen (PLZ 3063 Ittigen, 3048 Worblaufen; Gemeinde BFS 362). Zwei Abfuhrkreise.
+# Quelle: Abfallkalender 2027 (PDF, Tageskalender Seiten 2-3, Wertstoff-Tabelle Seiten 4-7)
+# https://www.ittigen.ch/_doc/7418095 (Publikation https://www.ittigen.ch/_rte/publikation/639820);
+# Regeltexte und Ausfälle https://www.ittigen.ch/abfallsammlungen. Alle Termine gegen den Tageskalender abgeglichen.
+#
+# Kehricht und Sperrgut: Kreis 1 jeden Dienstag, Kreis 2 jeden Freitag. Neujahr (Fr 1.1.) entfällt ohne Ersatz, Karfreitag
+# (Fr 26.3.) wird für Kreis 2 auf Do 25.3. vorverlegt. Auffahrtsfreitag (7.5.), 24.12. und 31.12. werden normal abgeholt.
+# Grüngut + Speisereste: Kreis 1 jeden Montag, Kreis 2 jeden Donnerstag; im Januar und Februar sowie im Dezember nur alle zwei
+# Wochen (Ausfälle laut Kalender «Grüngut entfällt»: Kreis 1 11.1., 25.1., 8.2., 22.2., 13.12., 27.12.; Kreis 2 14.1., 28.1.,
+# 11.2., 25.2., 16.12., 30.12.). Ersatz: Ostermontag (29.3.) -> Di 30.3. (Kreis 1), Auffahrt (6.5.) -> Mi 5.5. (Kreis 2),
+# Pfingstmontag (17.5.) -> Mi 19.5. (Kreis 1).
+# Papier und Karton: alle zwei Wochen am Mittwoch, Kreis 1 in geraden und Kreis 2 in ungeraden Kalenderwochen 2027
+# (Kreis 1 ab 13.1., Kreis 2 ab 6.1.).
+# Altmetall: Mi 24.2., 30.6., 3.11. (ganze Gemeinde).
+# Häckseldienst (Anmeldung nötig, Kleinmengen ohne): Kreis 1 Di/Mi, Kreis 2 Do/Fr in zwei Wochen im März und Oktober.
+# Nicht erfasst: Kostenlose Kompostabgabe (Sa 17.4., keine Abfuhr).
+# Zuordnung der Strassen zu den Kreisen: Strassenverzeichnis Seite 1 des PDFs, hier nur als Kreis 1/Kreis 2 abgebildet.
+collections:
+  waste:
+    - area: Kreis 1
+      schedule:
+        - weekly every Tuesday
+    - area: Kreis 2
+      schedule:
+        - weekly every Friday
+        - 2027-03-25 # Ersatz für Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+
+  bulky_goods:
+    - area: Kreis 1
+      schedule:
+        - weekly every Tuesday
+    - area: Kreis 2
+      schedule:
+        - weekly every Friday
+        - 2027-03-25 # Ersatz für Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+
+  organic:
+    - area: Kreis 1
+      schedule:
+        - weekly every Monday
+        - 2027-03-30 # Ersatz für Ostermontag
+        - 2027-05-19 # Ersatz für Pfingstmontag
+      exclude:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-12-13
+        - 2027-12-27
+    - area: Kreis 2
+      schedule:
+        - weekly every Thursday
+        - 2027-05-05 # Ersatz für Auffahrt
+      exclude:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-05-06
+        - 2027-12-16
+        - 2027-12-30
+
+  paper:
+    - area: Kreis 1
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-13 until 2027-12-31
+    - area: Kreis 2
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-31
+
+  cardboard:
+    - area: Kreis 1
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-13 until 2027-12-31
+    - area: Kreis 2
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-31
+
+  metal:
+    - schedule:
+        - 2027-02-24
+        - 2027-06-30
+        - 2027-11-03
+
+  chipping_service:
+    - area: Kreis 1
+      schedule:
+        - 2027-03-09
+        - 2027-03-10
+        - 2027-10-12
+        - 2027-10-13
+    - area: Kreis 2
+      schedule:
+        - 2027-03-11
+        - 2027-03-12
+        - 2027-10-14
+        - 2027-10-15
