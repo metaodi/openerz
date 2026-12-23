@@ -13,6 +13,7 @@ status: done
 # Der OCR-Text der PDFs ist fehlerhaft, alle Daten wurden am gerenderten Seitenbild abgelesen und die Wochentage geprueft.
 # Kehricht und Sperrgut (gleiche Spalte): jeden Freitag, Mo 4.1. statt Fr 1.1., Do 25.3. statt Fr 26.3.
 # Gruenabfaelle: Mittwoch, Januar bis Maerz und Dezember einzelne Daten, April bis November woechentlich.
+# Achtung: "from April until December" ist beim Endmonat exklusiv (letzter Termin im November).
 # Nicht erfasst: Mi 5.1.2028 (Gruenabfaelle, ausserhalb des Zeitraums). Haeckseln ist gebuehrenpflichtig mit Anmeldung.
 collections:
   waste:
@@ -40,7 +41,7 @@ collections:
         - 2027-03-03
         - 2027-03-17
         - 2027-03-31
-        - weekly every Wednesday from April until November
+        - weekly every Wednesday from April until December
         - 2027-12-01
         - 2027-12-15
         - 2027-12-29
