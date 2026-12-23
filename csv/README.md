@@ -72,6 +72,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bischofszell`
     - `blenio`
     - `boesingen`
+    - `bolligen`
     - `bonaduz`
     - `bonstetten`
     - `bottighofen`
@@ -89,6 +90,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buchs-zh`
     - `buehler`
     - `buelach`
+    - `bueren-an-der-aare`
     - `buerglen-tg`
     - `buerglen-ur`
     - `buochs`
@@ -199,6 +201,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `grandval`
     - `grandvillard`
     - `granges-paccot`
+    - `grindelwald`
     - `grolley-ponthaux`
     - `grub-ar`
     - `grueningen`
@@ -212,6 +215,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `haut-intyamon`
     - `hefenhofen`
     - `heiden`
+    - `heimberg`
     - `hemishofen`
     - `henggart`
     - `herdern`
@@ -240,6 +244,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `inwil`
     - `isenthal`
     - `ittigen`
+    - `kallnach`
     - `kappel-so`
     - `kemmental`
     - `kerns`
@@ -341,6 +346,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `neftenbach`
     - `neuheim`
     - `neunforn`
+    - `nidau`
     - `niederhasli`
     - `niederweningen`
     - `nods`
@@ -510,6 +516,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `thal`
     - `thalheim-an-der-thur`
     - `thalwil`
+    - `thierachern`
     - `thun`
     - `thundorf`
     - `thusis`
@@ -587,9 +594,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `winterthur`
     - `wittenbach`
     - `wohlen-ag`
+    - `wohlen-be`
     - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
+    - `worb`
     - `wuerenlos`
     - `wuppenau`
     - `zell`
@@ -665,6 +674,7 @@ The collection stations must be available as CSV with the following structure:
     - `bioggio`
     - `birmensdorf`
     - `boesingen`
+    - `bolligen`
     - `bonstetten`
     - `boudry`
     - `braunau`
@@ -677,6 +687,7 @@ The collection stations must be available as CSV with the following structure:
     - `buchs-zh`
     - `buehler`
     - `buelach`
+    - `bueren-an-der-aare`
     - `buerglen-ur`
     - `buochs`
     - `burgdorf`
@@ -763,6 +774,7 @@ The collection stations must be available as CSV with the following structure:
     - `grandval`
     - `grandvillard`
     - `granges-paccot`
+    - `grindelwald`
     - `grolley-ponthaux`
     - `grub-ar`
     - `grueningen`
@@ -773,6 +785,7 @@ The collection stations must be available as CSV with the following structure:
     - `hagenbuch`
     - `haut-intyamon`
     - `heiden`
+    - `heimberg`
     - `henggart`
     - `hergiswil`
     - `herisau`
@@ -794,6 +807,7 @@ The collection stations must be available as CSV with the following structure:
     - `inwil`
     - `isenthal`
     - `ittigen`
+    - `kallnach`
     - `kappel-so`
     - `kerns`
     - `kilchberg`
@@ -872,6 +886,7 @@ The collection stations must be available as CSV with the following structure:
     - `neerach`
     - `neftenbach`
     - `neuheim`
+    - `nidau`
     - `niederhasli`
     - `niederweningen`
     - `nods`
@@ -1004,6 +1019,7 @@ The collection stations must be available as CSV with the following structure:
     - `teufen`
     - `thal`
     - `thalwil`
+    - `thierachern`
     - `thun`
     - `thusis`
     - `tobel-taegerschen`
@@ -1067,9 +1083,11 @@ The collection stations must be available as CSV with the following structure:
     - `winterthur`
     - `wittenbach`
     - `wohlen-ag`
+    - `wohlen-be`
     - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
+    - `worb`
     - `wuerenlos`
     - `wuppenau`
     - `zell`
@@ -1646,6 +1664,25 @@ Rules from the Abfallkalender 2027 PDFs of [Münchenstein](https://www.muenchens
 ### Münchenbuchsee and Münsingen (Weblication)
 
 `openerzpy/parse/parse_weblication.py` reads the Weblication list of the [Abfallkalender of Münchenbuchsee](https://www.muenchenbuchsee.ch/de/abfallwirtschaft/abfallkalender/) and [Münsingen](https://www.muensingen.ch/de/abfallwirtschaft/abfallkalender/) (scripts `csv/<region>/<region>.py`, dates from today only, older dates from the cache). Münchenbuchsee: the zones of the list (waste Monday/Friday, garden waste per zip code, paper Nord/Süd) are combined into the areas Nord/Süd × 3052/3053 and Diemerswil. Münsingen: areas Ost and West. The collection stations come from the websites.
+
+### Worb, Nidau, Thierachern and Wohlen bei Bern (Weblication)
+
+Scripts `csv/<region>/<region>.py` for the Weblication lists (dates from today only, older dates from the cache), collection stations from the websites (Nidau: from the leaflet PDF of the city):
+
+- [Worb](https://www.worb.ch/de/abfallwirtschaft/abfallkalender/): areas Kreis 1 to 4, compared with the [Abfallweisung 2027](https://www.worb.ch/wAssets/docs/Wohnen-Arbeiten/Wohnen/Entsorgung/261027_worb_abfallweisung-2027_web.pdf) (PDF, also lists the streets per Kreis). The chipping service is a rule from the [Infoblatt](https://www.worb.ch/wAssets/docs/Wohnen-Arbeiten/Wohnen/Entsorgung/Infoblatt-Haeckseldienst.pdf).
+- [Nidau](https://www.nidau.ch/de/abfallwirtschaft/abfallkalender/): areas Tour 1 to 3 (the streets per tour are not published). The glass collection is left out because there is no waste type for it.
+- [Thierachern](https://www.thierachern.ch/de/abfallwirtschaft/abfallkalender/): household waste (every Wednesday) and special waste are missing in the list, they are rules from the [Abfuhrkalender 2027](https://www.thierachern.ch/wAssets/docs/Abfuhrkalender_2027.pdf).
+- [Wohlen bei Bern](https://www.wohlen-be.ch/de/abfallwirtschaft/abfallkalender/): different markup, therefore with its own parser. The zones are mapped to 16 localities, plus «Grüngut Zone 9» for single addresses. Chipping service and special waste are rules from the calendar PDF.
+
+### Bolligen, Büren an der Aare, Grindelwald, Heimberg and Kallnach
+
+Rules from the calendars 2027 (PDF), collection stations from the same documents:
+
+- [Bolligen](https://www.bolligen.ch/abfall): one calendar for the whole municipality.
+- [Büren an der Aare](https://www.bueren.ch/de/Entsorgungsblatt-2027.pdf): one calendar for the whole municipality.
+- [Grindelwald](https://www.gemeinde-grindelwald.ch/dienstleistung/abfallentsorgung/): 48 localities of the collection routes as areas, with different routes in the main and the intermediate season. «Bahnhof – Schwendi» is read as the stop Bahnhof Schwendi. The stations come from the map and have no street addresses.
+- [Heimberg](https://www.heimberg.ch/verwaltung/abteilungen/abteilung-bau/tiefbau-und-betriebe/abfallentsorgung.html): scanned PDF with faulty OCR text, the dates were read from the rendered page.
+- [Kallnach](https://kallnach.ch/leben-in-kallnach/kehricht-abfall): one calendar for Kallnach, Niederried and Golaten.
 
 ### Belp, Interlaken, Ittigen, Langenthal, Muri bei Bern and Spiez
 
