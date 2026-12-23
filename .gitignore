@@ -453,3 +453,6 @@ docs/**/*.quarto_ipynb
 !csv/cormoret/cormoret_stationen.csv
 !csv/interlaken/interlaken_stationen.csv
 !csv/muri-bei-bern/muri-bei-bern_stationen.csv
+!csv/flums/flums_stationen.csv
+!csv/mels/mels_stationen.csv
+!csv/sargans/sargans_stationen.csv
