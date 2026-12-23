@@ -426,6 +426,7 @@ docs/**/*.quarto_ipynb
 !csv/pratteln/pratteln_stationen.csv
 !csv/muenchenbuchsee/muenchenbuchsee_stationen.csv
 !csv/muensingen/muensingen_stationen.csv
+!csv/wohlen-be/wohlen-be_stationen.csv
 !csv/spreitenbach/spreitenbach_stationen.csv
 !csv/rothrist/rothrist_stationen.csv
 !csv/zofingen/zofingen_stationen.csv

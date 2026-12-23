@@ -1,0 +1,28 @@
+region: wohlen-be
+name: Wohlen bei Bern
+canton: BE
+bfs: 360
+area_label: Ortsteil
+places: [Hinterkappelen, Uettligen, Murzelen, Innerberg, Säriswil]
+zip: 3033
+# Der Abfallkalender auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-23
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/wohlen-be.csv
+
+# Alle Termine stammen aus dem Abfallkalender auf der Website (Weblication-Liste, inkl. Feiertagsverschiebungen)
+# https://www.wohlen-be.ch/de/abfallwirtschaft/abfallkalender/ (wohlen-be.py, nur Termine ab heute, ältere kommen aus
+# dem Cache). Abgleich mit dem Abfallkalender 2027 (PDF):
+# https://www.wohlen-be.ch/wAssets/docs/dienstleistungen/Abfallkalender-2027.pdf
+# Die Zonen der Liste (je nach Abfallart andere) sind in wohlen-be.py auf Ortsteile abgebildet. Grüngut: Montag für die
+# ganze Gemeinde, ausser den Einzeladressen der Zone 9 (Donnerstag, Gebiet «Grüngut Zone 9»).
+# Häckseldienst (nur auf Anmeldung, Woche ab 30.3. bzw. 18./19.10.) ist nicht erfasst.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
