@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"kallnach",3283,"Werkhof Kallnach",True,True,True,True,"Abfallsammelstelle Werkhof Kallnach: Altöl, Altglas, Dosen/Alu, Textilien, Papier/Karton, PET, Batterien, Nespressokapseln; Mo-Fr 8.00-12.00 und 13.00-20.00, Sa 8.00-12.00 und 13.00-18.00 Uhr"
+"kallnach",3283,"Käserei Niederried",False,True,True,True,"Sammelbehälter bei der Käserei Niederried: Altglas, Dosen/Alu, Textilien"
+"kallnach",3207,"Gemeindeplatz Golaten",False,True,True,True,"Sammelbehälter Gemeindeplatz Golaten: Altglas, Dosen/Alu, Textilien"
