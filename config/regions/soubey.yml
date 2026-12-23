@@ -1,0 +1,20 @@
+region: soubey
+name: Soubey
+canton: JU
+bfs: 6759
+zip: 2887
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/soubey.csv
+
+# Soubey: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Soubey
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères, Säcke Franches-Montagnes): montags, alle 2 Wochen
+# Encombrants combustibles (Sperrgut) und Ferraille (metal): Sa 24.4. und 23.10., 9.30-11 Uhr
+collections:
+  waste: ~
+  metal: ~
+  bulky_goods: ~

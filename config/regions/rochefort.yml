@@ -1,0 +1,23 @@
+region: rochefort
+name: Rochefort
+canton: NE
+bfs: 6413
+area_label: Rochefort oder Brot-Dessous, Fretereules, Champ-du-Moulin
+places: ["Brot-Dessous", "Fretereules", "Champ-du-Moulin", "Chambrelien", "Montezillon"]
+zip: 2019
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/rochefort.csv
+
+# Rochefort: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Rochefort-Rochefort
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Zwei Gebiete. Rochefort: Kehricht (VADEC-Säcke) samstags, wöchentlich (30.4. statt 1.5., 27.12. statt 25.12.);
+#   Déchets compostables (organic) dienstags, im Sommer wöchentlich, im Winter alle 2 Wochen.
+# Brot-Dessous, Fretereules, Champ-du-Moulin: MEMODéchets führt nur die Astabfuhr (kein Kehricht).
+# Tournées spéciales branches (chipping_service, in MEMODéchets «Déchets de jardin»): Do 13.5. und 21.10., auf Anmeldung
+collections:
+  waste: ~
+  organic: ~
+  chipping_service: ~

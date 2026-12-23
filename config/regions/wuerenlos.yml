@@ -1,0 +1,84 @@
+region: wuerenlos
+name: Würenlos
+canton: AG
+bfs: 4048
+# Feiertage im Bezirk Baden (ohne Bergdietikon), wie baden.yml
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5436
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Gemeinde Würenlos (PDF, 16 Seiten, Termine als Symbole im Monatsraster)
+# https://www.wuerenlos.ch/fileadmin/00_website/entsorgungskalender/entsorgungskalender_2027.pdf
+# wuerenlos.ch antwortet aus der Cloud-Umgebung mit 403, das PDF muss von Hand heruntergeladen werden.
+# Die Monatsseiten wurden als Bild gelesen und Monat für Monat mit den erzeugten Terminen verglichen.
+collections:
+  # Kehricht jeden Donnerstag, Auffahrt -> Sa 8.5., Fronleichnam -> Sa 29.5.
+  waste:
+    - &kehricht
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next saturday
+      exclude:
+        - 2027-05-06 # Auffahrt
+        - 2027-05-27 # Fronleichnam
+
+  # Kleinsperrgut (bis 1.2 m, 25 kg, mit Gebührenmarke) zusammen mit dem Kehricht
+  bulky_goods:
+    - *kehricht
+
+  # Grünabfuhr montags: März bis November wöchentlich, im Winter alle 2 Wochen
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - every Monday from 2027-03-01 until 2027-11-30
+        - 2027-12-13
+        - 2027-12-27
+      holiday_replacement:
+        2027-03-29: 2027-03-27 # Ostermontag
+        2027-05-17: 2027-05-15 # Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  # Papier und Karton getrennt gebündelt, Sammlung durch Vereine und Schule
+  paper:
+    - schedule: &papier
+        - 2027-01-23
+        - 2027-02-27
+        - 2027-03-20
+        - 2027-04-27
+        - 2027-06-15
+        - 2027-08-14
+        - 2027-09-18
+        - 2027-10-30
+        - 2027-11-27
+
+  cardboard:
+    - schedule: *papier
+
+  # Häcksel-Service auf Anmeldung bei der Bauverwaltung bis Freitag, 14 Uhr
+  chipping_service:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-31
+        - 2027-06-14
+        - 2027-08-09
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-18
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-13
+      description: "Anmeldung bei der Bauverwaltung bis Freitag vor dem Termin, 14.00 Uhr"

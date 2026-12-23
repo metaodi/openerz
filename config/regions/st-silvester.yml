@@ -1,0 +1,20 @@
+region: st-silvester
+name: St. Silvester
+canton: FR
+bfs: 2303
+zip: 1736
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/st-silvester.csv
+
+# St. Silvester: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/St-Silvester-Gemeinde-St-Silvester
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+# Tournée spéciale branches (Häckseldienst): 26./27.4. und 25./26.10.
+# Die Öffnungstage der Déchèterie sind keine Abfuhr und werden ignoriert.
+collections:
+  waste: ~
+  chipping_service: ~
