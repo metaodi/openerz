@@ -18,8 +18,11 @@ status: done
 #   Zwischensaison: 12.4.-16.5., 1.11.-12.12. (andere Routen am Di, Mi, Fr)
 # Ersatz laut Kalender: Neujahr Sa 2.1., Karfreitag Sa 27.3., Ostermontag Di 30.3., Pfingstmontag Di 18.5.
 # 4.10. (Grindelwaldmärt): keine Abfuhr entlang der Dorfstrasse (Kirche bis Einfahrt Endweg), hier für Kirche und Dorf
-# ausgeschlossen. Orte wörtlich wie im Kalender: Die Hauptsaison nennt «Bahnhof – Schwendi» (hier Bahnhof und Schwendi),
-# die Zwischensaison «Bahnhof Schwendi» (eigenes Gebiet, in der Hauptsaison ebenfalls mittwochs wie die übrigen Mi-Orte).
+# ausgeschlossen.
+# Annahme: «Bahnhof – Schwendi» in der Mittwochsroute der Hauptsaison (auch in der englischen und französischen Ausgabe)
+# ist ein Tippfehler für «Bahnhof Schwendi»: So steht es an derselben Stelle der Zwischensaison, analog zu «Bahnhof
+# Burglauenen». Wörtlich hätte «Bahnhof» in der Zwischensaison keine Abfuhr. Daher Bahnhof Schwendi ganzjährig Mi,
+# Schwendi nur Mo und Fr, kein eigenes Gebiet «Bahnhof».
 # Kleinsperrgut (mit Sperrgutmarke) wird mit dem Kehricht abgeholt: bulky_goods wie waste.
 # Papier, Karton, Grünabfuhr: Donnerstag, ganzes Gemeindegebiet. Karton 5.5. statt Auffahrt.
 collections:
@@ -42,30 +45,26 @@ collections:
       schedule: *g1
       holiday_replacement: *ersatz
       exclude: [holidays]
-    - area: Bahnhof
-      schedule: &g2
-        - weekly every Wednesday from 2027-01-01 until 2027-04-11
-        - weekly every Wednesday from 2027-05-17 until 2027-10-31
-        - weekly every Wednesday from 2027-12-13 until 2027-12-31
-      holiday_replacement: *ersatz
-      exclude: [holidays]
     - area: Bahnhof Burglauenen
-      schedule: &g3
+      schedule: &g2
         - weekly every Tuesday
         - weekly every Friday
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Bahnhof Schwendi
-      schedule: &g4
+      schedule: &g3
         - weekly every Wednesday
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: beim Grossenhaus
-      schedule: *g2
+      schedule: &g4
+        - weekly every Wednesday from 2027-01-01 until 2027-04-11
+        - weekly every Wednesday from 2027-05-17 until 2027-10-31
+        - weekly every Wednesday from 2027-12-13 until 2027-12-31
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Boden
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Burglauenen
@@ -73,7 +72,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Chilchbodenbrücke
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Dorf
@@ -112,7 +111,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Grund WAB
-      schedule: *g2
+      schedule: *g4
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Grundstutz
@@ -120,15 +119,15 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Gummenbach
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Herrschaft (bis Schulhaus Bussalp)
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: hinter der Kirche
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Hotel Wetterhorn
@@ -160,11 +159,11 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Locherboden
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Mettenberg
-      schedule: *g3
+      schedule: *g2
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Männlichenbahn
@@ -172,7 +171,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Mühlegaden
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Nirggen
@@ -213,7 +212,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Schwendi
-      schedule: *g8
+      schedule: *g6
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Spillstatt
@@ -249,7 +248,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Wychel
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
   bulky_goods:
@@ -265,24 +264,20 @@ collections:
       schedule: *g1
       holiday_replacement: *ersatz
       exclude: [holidays]
-    - area: Bahnhof
-      schedule: *g2
-      holiday_replacement: *ersatz
-      exclude: [holidays]
     - area: Bahnhof Burglauenen
-      schedule: *g3
+      schedule: *g2
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Bahnhof Schwendi
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: beim Grossenhaus
-      schedule: *g2
+      schedule: *g4
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Boden
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Burglauenen
@@ -290,7 +285,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Chilchbodenbrücke
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Dorf
@@ -322,7 +317,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Grund WAB
-      schedule: *g2
+      schedule: *g4
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Grundstutz
@@ -330,15 +325,15 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Gummenbach
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Herrschaft (bis Schulhaus Bussalp)
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: hinter der Kirche
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Hotel Wetterhorn
@@ -366,11 +361,11 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Locherboden
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Mettenberg
-      schedule: *g3
+      schedule: *g2
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Männlichenbahn
@@ -378,7 +373,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Mühlegaden
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Nirggen
@@ -414,7 +409,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Schwendi
-      schedule: *g8
+      schedule: *g6
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Spillstatt
@@ -446,7 +441,7 @@ collections:
       holiday_replacement: *ersatz
       exclude: [holidays]
     - area: Wychel
-      schedule: *g4
+      schedule: *g3
       holiday_replacement: *ersatz
       exclude: [holidays]
   cardboard:
