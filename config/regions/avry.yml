@@ -1,0 +1,19 @@
+region: avry
+name: Avry
+canton: FR
+bfs: 2174
+zip: 1754
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/avry.csv
+
+# Avry: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Avry
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): freitags, wöchentlich (Karfreitag: Do 25.3.)
+# Encombrants combustibles (Sperrgut): mittwochs, 17.3. und 15.9.
+collections:
+  waste: ~
+  bulky_goods: ~

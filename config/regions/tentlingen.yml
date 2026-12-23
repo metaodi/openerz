@@ -1,0 +1,25 @@
+region: tentlingen
+name: Tentlingen
+canton: FR
+bfs: 2307
+zip: 1734
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/tentlingen.csv
+
+# Tentlingen: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Tentlingen
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): donnerstags, wöchentlich; an Auffahrt (6.5.) und Fronleichnam (27.5.) ohne Ersatz
+# Déchets compostables ménagers (organic): dienstags, im Winter alle 2 Wochen
+# Encombrants combustibles (Sperrgut): 1. Donnerstag im Monat (im Mai keine wegen Auffahrt)
+# Häckseldienst (in MEMODéchets «Souche et tronc d'arbre»): 12./13.4. und 2./3.11., auf Anmeldung
+# Metall- und Elektroschrottsammlung: 19./20.3. und 17./18.9. (Fr und Sa)
+collections:
+  waste: ~
+  organic: ~
+  bulky_goods: ~
+  metal: ~
+  chipping_service: ~

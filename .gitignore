@@ -453,3 +453,17 @@ docs/**/*.quarto_ipynb
 !csv/cormoret/cormoret_stationen.csv
 !csv/interlaken/interlaken_stationen.csv
 !csv/muri-bei-bern/muri-bei-bern_stationen.csv
+!csv/affoltern-am-albis/affoltern-am-albis_stationen.csv
+!csv/avry/avry_stationen.csv
+!csv/giffers/giffers_stationen.csv
+!csv/les-genevez-ju/les-genevez-ju_stationen.csv
+!csv/matran/matran_stationen.csv
+!csv/prez/prez_stationen.csv
+!csv/rechthalten/rechthalten_stationen.csv
+!csv/rochefort/rochefort_stationen.csv
+!csv/soubey/soubey_stationen.csv
+!csv/st-silvester/st-silvester_stationen.csv
+!csv/tentlingen/tentlingen_stationen.csv
+!csv/val-terbi/val-terbi_stationen.csv
+!csv/brugg/brugg_stationen.csv
+!csv/wuerenlos/wuerenlos_stationen.csv

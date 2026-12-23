@@ -1,0 +1,24 @@
+region: giffers
+name: Giffers
+canton: FR
+bfs: 2294
+zip: 1735
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/giffers.csv
+
+# Giffers: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Giffers
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): mittwochs, wöchentlich
+# Encombrants combustibles (Sperrgut): 1. Mittwoch im Monat
+# Häckseldienst (in MEMODéchets «Souche et tronc d'arbre»): 12./13.4., 16.8. und 2./3.11., auf Anmeldung.
+#   Zu prüfen: der 16.8. fehlt im Guide 2027 der Nachbargemeinde Tentlingen, der Guide 2027 von Giffers war am 23.12.2026 nicht online
+# Metall- und Elektroschrottsammlung mit Tentlingen: 19./20.3. und 17./18.9. (Fr und Sa)
+collections:
+  waste: ~
+  bulky_goods: ~
+  metal: ~
+  chipping_service: ~

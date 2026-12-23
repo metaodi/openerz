@@ -1,0 +1,22 @@
+region: val-terbi
+name: Val Terbi
+canton: JU
+bfs: 6730
+area_label: Corban, Montsevelier, Vermes, Vicques
+places: ["Corban", "Montsevelier", "Vermes", "Vicques"]
+zip: 2824
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/val-terbi.csv
+
+# Val Terbi: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Val-Terbi-Vicques
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Vier Gebiete (Ortschaften).
+# Kehricht (Ordures ménagères, SEOD-Säcke): dienstags, wöchentlich, für alle Gebiete gleich
+# Encombrants combustibles (Sperrgut): 25.2. (Vermes 11.2.).
+#   Zu prüfen: 2026 gab es zwei Sammlungen pro Gebiet, für 2027 war am 23.12.2026 erst die erste publiziert
+collections:
+  waste: ~
+  bulky_goods: ~

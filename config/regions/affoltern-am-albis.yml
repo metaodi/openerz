@@ -1,0 +1,86 @@
+region: affoltern-am-albis
+name: Affoltern am Albis
+canton: ZH
+bfs: 2
+area_label: Ost oder West (Bahnlinie)
+places: [Zwillikon]
+zip: 8910
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Affoltern am Albis (Bezirk Affoltern), Abfallwesen über das Dienstleistungscenter Amt (DILECA).
+# Quelle: Entsorgungskalender 2027 (PDF, Monatsraster), https://www.stadtaffoltern.ch/_doc/7357378
+# (verlinkt auf https://www.stadtaffoltern.ch/_rtr/publikation_299509).
+# Gebiete: Ost = östlich der Bahnlinie (Richtung Albis), West = westlich der Bahnlinie (Richtung Zwillikon).
+# Alle Termine wurden mit dem Raster des PDF abgeglichen.
+# Nicht erfasst: Bring- und Holtag (Sa 29.5.), Veloräumaktion (Mo 12.4.), Öki-Mobil-Touren
+# (Fr 9.10-11 Uhr und Sa 11.10-12 Uhr, 4 Haltestellen, im Kalender ohne Angabe der Daten).
+collections:
+  # Kehricht Ost jeden Dienstag, West jeden Freitag (Neujahr -> Mo 4.1., Karfreitag -> Sa 27.3.)
+  waste:
+    - &kehricht_ost
+      area: ost
+      schedule:
+        - weekly every Tuesday
+    - &kehricht_west
+      area: west
+      schedule:
+        - weekly every Friday
+      holiday_replacement: next day
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  # Brennbares Sperrgut mit Sperrgutmarken zusammen mit dem Kehricht
+  bulky_goods:
+    - *kehricht_ost
+    - *kehricht_west
+
+  # Grüngut Ost am Montag, West am Dienstag: März bis November wöchentlich, im Winter alle 2 Wochen
+  # Ost: Ostermontag -> Mi 31.3., Pfingstmontag -> Mi 19.5.
+  organic:
+    - area: ost
+      schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - every Monday from 2027-03-01 until 2027-11-30
+        - 2027-12-13
+        - 2027-12-27
+      holiday_replacement:
+        2027-03-29: 2027-03-31 # Ostermontag
+        2027-05-17: 2027-05-19 # Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: west
+      schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-01 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+
+  # Papier und Karton (separat gebündelt) am Samstag, für das ganze Gebiet
+  paper:
+    - schedule: &papier
+        - 2027-01-16
+        - 2027-03-06
+        - 2027-05-22
+        - 2027-07-03
+        - 2027-09-04
+        - 2027-11-06
+
+  cardboard:
+    - schedule: *papier
+
+  special:
+    - schedule:
+        - 2027-01-19
+        - 2027-06-29
+      station: "ZEN-Entsorgung, Lindenmoosstrasse 9, 8910 Affoltern am Albis"
+      description: "08.00 - 11.30 Uhr"

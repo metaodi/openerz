@@ -1,0 +1,26 @@
+region: rechthalten
+name: Rechthalten
+canton: FR
+bfs: 2301
+zip: 1718
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/rechthalten.csv
+
+# Rechthalten: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Rechthalten
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, wöchentlich
+# Karton: Dienstag ab 16 Uhr und Mittwoch bis 8.30 Uhr (Sammeltage, beide Tage als Termin)
+# Papier: Freitag 16.30-18.30 und Samstag 8-11 Uhr, Sammelstelle Sportplatz Entemoos, 6x im Jahr
+# Alteisen- und Sperrgutsammlung: Sa 17.4., 8-11 Uhr
+# Häckseldienst (in MEMODéchets «Déchets de jardin»): 16./17.3. und 19./20.10., auf Anmeldung
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  bulky_goods: ~
+  chipping_service: ~

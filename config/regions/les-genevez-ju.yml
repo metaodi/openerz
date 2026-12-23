@@ -1,0 +1,25 @@
+region: les-genevez-ju
+name: Les Genevez (JU)
+canton: JU
+bfs: 6748
+zip: 2714
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/les-genevez-ju.csv
+
+# Les Genevez (JU): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Les-Genevez-JU
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères, Celtor-Säcke): donnerstags, wöchentlich
+# Déchets compostables ménagers (organic): mittwochs, 43 Termine im Jahr
+# Papier: donnerstags, 6 Termine; Carton propre: donnerstags, 12 Termine im Jahr
+# Encombrants combustibles (Sperrgut): montags, 5 Termine; Ferraille (metal): Sa 12.6.
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  bulky_goods: ~

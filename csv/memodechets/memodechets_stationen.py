@@ -144,6 +144,18 @@ REGIONS = {
     'mont-tramelan': {'slug': 'Mont-Tramelan', 'bfs': [437]},
     'rebevelier': {'slug': 'Rebevelier', 'bfs': [715]},
     'cormoret': {'slug': 'Cormoret-Village', 'bfs': [432]},
+    # Gruppe 4 (Freiburg, Jura, Neuenburg)
+    'avry': {'slug': 'Avry', 'bfs': [2174]},
+    'giffers': {'slug': 'Giffers'},  # gemeinsame Sammelstelle mit Tentlingen, liegt knapp ausserhalb, deshalb ohne bfs
+    'les-genevez-ju': {'slug': 'Les-Genevez-JU', 'bfs': [6748]},
+    'matran': {'slug': 'Matran', 'bfs': [2208]},
+    'prez': {'slug': 'Prez', 'bfs': [2237]},
+    'rechthalten': {'slug': 'Rechthalten', 'bfs': [2301]},
+    'rochefort': {'slug': 'Rochefort-Rochefort', 'bfs': [6413]},
+    'soubey': {'slug': 'Soubey', 'bfs': [6759]},
+    'st-silvester': {'slug': 'St-Silvester-Gemeinde-St-Silvester', 'bfs': [2303]},
+    'tentlingen': {'slug': 'Tentlingen'},  # gemeinsame Sammelstelle mit Giffers, deshalb ohne bfs
+    'val-terbi': {'slug': 'Val-Terbi-Vicques', 'bfs': [6730]},
 }
 
 OIL = {'Huiles minérales et végétales'}

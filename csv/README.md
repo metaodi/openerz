@@ -21,6 +21,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `aesch-bl`
     - `aesch-zh`
     - `affeltrangen`
+    - `affoltern-am-albis`
     - `aigle`
     - `airolo`
     - `albula-alvra`
@@ -42,6 +43,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `au-sg`
     - `avenches`
     - `avers`
+    - `avry`
     - `baar`
     - `bachs`
     - `baden`
@@ -82,6 +84,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `breitenbach`
     - `broc`
     - `brot-plamboz`
+    - `brugg`
     - `bubikon`
     - `buch-am-irchel`
     - `buch-sh`
@@ -187,6 +190,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gerlafingen`
     - `geroldswil`
     - `gersau`
+    - `giffers`
     - `giornico`
     - `gisikon`
     - `giswil`
@@ -283,6 +287,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `les-bois`
     - `les-breuleux`
     - `les-enfers`
+    - `les-genevez-ju`
     - `les-ponts-de-martel`
     - `liestal`
     - `lignieres`
@@ -308,6 +313,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `martigny`
     - `masein`
     - `massongex`
+    - `matran`
     - `matzingen`
     - `maur`
     - `meggen`
@@ -385,6 +391,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `porrentruy`
     - `pratteln`
     - `preverenges`
+    - `prez`
     - `prilly`
     - `quinto`
     - `ramsen`
@@ -393,6 +400,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `realp`
     - `rebevelier`
     - `rebstein`
+    - `rechthalten`
     - `regensdorf`
     - `rehetobel`
     - `renan`
@@ -410,6 +418,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rifferswil`
     - `risch`
     - `riviera`
+    - `rochefort`
     - `roches-be`
     - `roggwil-tg`
     - `romanshorn`
@@ -481,12 +490,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sorengo`
     - `sorens`
     - `sorvilier`
+    - `soubey`
     - `speicher`
     - `spiez`
     - `spiringen`
     - `spreitenbach`
     - `st-margrethen`
     - `st-moritz`
+    - `st-silvester`
     - `stabio`
     - `stadel`
     - `staefa`
@@ -511,6 +522,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `taegerwilen`
     - `tamins`
     - `tavannes`
+    - `tentlingen`
     - `teufen`
     - `thal`
     - `thalheim-an-der-thur`
@@ -545,6 +557,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `val-de-charmey`
     - `val-de-travers`
     - `val-mara`
+    - `val-terbi`
     - `valbirse`
     - `vallon`
     - `vaulruz`
@@ -596,6 +609,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
+    - `wuerenlos`
     - `wuppenau`
     - `zell`
     - `zihlschlacht-sitterdorf`
@@ -640,6 +654,7 @@ The collection stations must be available as CSV with the following structure:
     - `adliswil`
     - `aesch-bl`
     - `aesch-zh`
+    - `affoltern-am-albis`
     - `alpnach`
     - `altdorf-ur`
     - `altikon`
@@ -651,6 +666,7 @@ The collection stations must be available as CSV with the following structure:
     - `attinghausen`
     - `au-sg`
     - `avenches`
+    - `avry`
     - `baar`
     - `bachs`
     - `baden`
@@ -676,6 +692,7 @@ The collection stations must be available as CSV with the following structure:
     - `braunau`
     - `breitenbach`
     - `brot-plamboz`
+    - `brugg`
     - `bubikon`
     - `buch-am-irchel`
     - `buchrain`
@@ -758,6 +775,7 @@ The collection stations must be available as CSV with the following structure:
     - `geneve`
     - `gerlafingen`
     - `geroldswil`
+    - `giffers`
     - `gisikon`
     - `giswil`
     - `givisiez`
@@ -831,6 +849,7 @@ The collection stations must be available as CSV with the following structure:
     - `les-bois`
     - `les-breuleux`
     - `les-enfers`
+    - `les-genevez-ju`
     - `les-ponts-de-martel`
     - `liestal`
     - `lignieres`
@@ -850,6 +869,7 @@ The collection stations must be available as CSV with the following structure:
     - `martigny`
     - `masein`
     - `massongex`
+    - `matran`
     - `maur`
     - `meggen`
     - `meierskappel`
@@ -917,11 +937,13 @@ The collection stations must be available as CSV with the following structure:
     - `porrentruy`
     - `pratteln`
     - `preverenges`
+    - `prez`
     - `prilly`
     - `rapperswil-jona`
     - `realp`
     - `rebevelier`
     - `rebstein`
+    - `rechthalten`
     - `regensdorf`
     - `rehetobel`
     - `renan`
@@ -935,6 +957,7 @@ The collection stations must be available as CSV with the following structure:
     - `rifferswil`
     - `risch`
     - `riviera`
+    - `rochefort`
     - `roches-be`
     - `romont-be`
     - `romont-fr`
@@ -991,12 +1014,14 @@ The collection stations must be available as CSV with the following structure:
     - `sorengo`
     - `sorens`
     - `sorvilier`
+    - `soubey`
     - `speicher`
     - `spiez`
     - `spiringen`
     - `spreitenbach`
     - `st-margrethen`
     - `st-moritz`
+    - `st-silvester`
     - `stabio`
     - `stadel`
     - `staefa`
@@ -1011,6 +1036,7 @@ The collection stations must be available as CSV with the following structure:
     - `stgallen`
     - `sursee`
     - `tavannes`
+    - `tentlingen`
     - `teufen`
     - `thal`
     - `thalwil`
@@ -1036,6 +1062,7 @@ The collection stations must be available as CSV with the following structure:
     - `val-de-charmey`
     - `val-de-travers`
     - `val-mara`
+    - `val-terbi`
     - `valbirse`
     - `vallon`
     - `vaulruz`
@@ -1081,6 +1108,7 @@ The collection stations must be available as CSV with the following structure:
     - `wolfenschiessen`
     - `wolfhalden`
     - `wollerau`
+    - `wuerenlos`
     - `wuppenau`
     - `zell`
     - `zofingen`
@@ -1565,7 +1593,7 @@ Glass and the mobile déchèteries are left out. The collection stations are the
 
 ### MEMODéchets
 
-Municipalities: La Chaux-de-Fonds, Villars-sur-Glâne, Marly, Düdingen, Mont-Vully, Le Locle, Val-de-Travers, Milvignes, Boudry, Le Landeron, Préverenges, Avenches, Moutier, and since the second group (2027) 61 further municipalities in the cantons of Fribourg, Neuchâtel, Jura, Vaud and in the Bernese Jura (region keys in `memodechets.py`, e.g. `murten`, `porrentruy`, `moudon`, `tramelan`, `granges-paccot`), plus 14 more in the Bernese Jura: `belprahon`, `corcelles-be`, `cormoret`, `court`, `loveresse`, `mont-tramelan`, `nods`, `orvin`, `perrefitte`, `pery-la-heutte`, `petit-val`, `rebevelier`, `sonceboz-sombeval`, `sorvilier`.
+Municipalities: La Chaux-de-Fonds, Villars-sur-Glâne, Marly, Düdingen, Mont-Vully, Le Locle, Val-de-Travers, Milvignes, Boudry, Le Landeron, Préverenges, Avenches, Moutier, and since the second group (2027) 61 further municipalities in the cantons of Fribourg, Neuchâtel, Jura, Vaud and in the Bernese Jura (region keys in `memodechets.py`, e.g. `murten`, `porrentruy`, `moudon`, `tramelan`, `granges-paccot`), plus 14 more in the Bernese Jura: `belprahon`, `corcelles-be`, `cormoret`, `court`, `loveresse`, `mont-tramelan`, `nods`, `orvin`, `perrefitte`, `pery-la-heutte`, `petit-val`, `rebevelier`, `sonceboz-sombeval`, `sorvilier`, and 11 more in the cantons of Fribourg, Jura and Neuchâtel: `avry`, `giffers`, `les-genevez-ju`, `matran`, `prez`, `rechthalten`, `rochefort`, `soubey`, `st-silvester`, `tentlingen`, `val-terbi`.
 
 [MEMODéchets](https://www.memodechets.ch) (Fondation Arc Jurassien Déchets) is the waste app of about 250 municipalities in the cantons of Jura, Fribourg, Neuchâtel, the Bernese Jura and some municipalities of Vaud.
 `csv/memodechets/memodechets.py` reads the zones of a municipality from its street list (`/Main/Streets`), the tour of every zone from its page (`/Main/Logo/<id>`) and the dates from the JSON of the tour (`/Main/Tournees/<id>`, holidays are ignored).
@@ -1573,7 +1601,7 @@ To add a municipality, an entry in the dict `municipalities` of the script and a
 The check of all MEMODéchets entries for 2027 is noted per municipality in `research/gemeinden.csv`; Bex, Lucens and Romanel-sur-Lausanne are not integrated because their data does not match the PDF of the municipality.
 In La Chaux-de-Fonds the household waste goes into underground containers, so only organic waste, paper and cardboard are collected door to door (zones A–K). The collection stations of all MEMODéchets regions come from the map of MEMODéchets (`csv/memodechets/memodechets_stationen.py`, only places within the municipality, zip codes from swisstopo).
 
-Some tours carry an annotation (`annotation`) with the area they apply to (e.g. Ueberstorf «Hostettle»); Murten has duplicate tours in German and French (the German one is used); type 11 «Papier et carton» yields both paper and cardboard. Several entries also list opening hours of a déchèterie or a skip (e.g. Sorens, Vaulruz, Morlon, Marsens); they are not collections and are ignored with `skip_types`. Some municipalities collect household waste only in containers or Moloks, so MEMODéchets has no door-to-door household waste for them (e.g. Tramelan, Valbirse, Porrentruy, Eschert, Romont BE, Develier). Stations of municipalities whose déchèterie belongs to the association and lies in another municipality are taken without the BFS filter (e.g. Granges-Paccot, Givisiez, Morlon, Pierrafortscha, Vallon, Brot-Plamboz). The tour option `type_map` maps a type only for one tour: in Loveresse the weekly «Conteneur 800 litres» is the household waste. For Perrefitte, Belprahon and Cormoret (Village) MEMODéchets lists no household waste. Not integrated (see `research/gemeinden.csv`): Laténa (tour incomplete), Saignelégier (mixed localities), Marsens, Billens-Hennens, La Côte-aux-Fées, Pleigne, Courchavon (no regular collection), Delémont, Haute-Sorne, Courrendlin (dates only until March 2027) and the municipalities whose waste types end early in the year.
+Some tours carry an annotation (`annotation`) with the area they apply to (e.g. Ueberstorf «Hostettle»); Murten has duplicate tours in German and French (the German one is used); type 11 «Papier et carton» yields both paper and cardboard. Several entries also list opening hours of a déchèterie or a skip (e.g. Sorens, Vaulruz, Morlon, Marsens); they are not collections and are ignored with `skip_types`. Some municipalities collect household waste only in containers or Moloks, so MEMODéchets has no door-to-door household waste for them (e.g. Tramelan, Valbirse, Porrentruy, Eschert, Romont BE, Develier). Stations of municipalities whose déchèterie belongs to the association and lies in another municipality are taken without the BFS filter (e.g. Granges-Paccot, Givisiez, Morlon, Pierrafortscha, Vallon, Brot-Plamboz). The tour option `type_map` maps a type only for one tour: in Loveresse the weekly «Conteneur 800 litres» is the household waste. In Giffers, Tentlingen, Rechthalten and Rochefort the branch collections (types «Souche et tronc d'arbre» or «Déchets de jardin») are mapped to `chipping_service`. In Val Terbi only the first bulky goods collection of 2027 was published in December 2026. For Perrefitte, Belprahon and Cormoret (Village) MEMODéchets lists no household waste. Not integrated (see `research/gemeinden.csv`): Laténa (tour incomplete), Saignelégier (mixed localities), Marsens, Billens-Hennens, La Côte-aux-Fées, Pleigne, Courchavon (no regular collection), Delémont, Haute-Sorne, Courrendlin (dates only until March 2027) and the municipalities whose waste types end early in the year.
 
 ### Rapperswil-Jona
 
@@ -1891,6 +1919,24 @@ The data is transferred manually into rules in the config file [`wettswil.yml`](
 Bonstetten lists organic waste, paper, cardboard, Christmas trees and special waste in a [table on the municipality website](https://www.bonstetten.ch/abfalldaten) (i-web, parsed with `openerzpy.parse_iweb`).
 The script to generate the CSV is `bonstetten.py`. The waste collection is generated from a rule in the config file [`bonstetten.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bonstetten.yml), based on the [Abfall-Kalender 2027](https://www.bonstetten.ch/_doc/7411492).
 Collection stations are taken from the [list on the municipality website](https://www.bonstetten.ch/abfallorte).
+
+### Brugg
+
+Brugg publishes a yearly [Entsorgungskalender as PDF](https://www.brugg.ch/public/upload/assets/13848/20261209_Entsortungskalender_2027_WEB.pdf) (table with the dates per month).
+The rule config [`brugg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/brugg.yml) splits the city into five areas, because the areas for waste and garden waste (Aare links, Aare rechts, Villnachern) differ from those for paper and cardboard. All dates were checked against the table.
+The website resets automated connections from the cloud environment, the PDF has to be downloaded manually. The collection stations come from the PDF.
+
+### Würenlos
+
+Würenlos publishes a yearly [Entsorgungskalender as PDF](https://www.wuerenlos.ch/fileadmin/00_website/entsorgungskalender/entsorgungskalender_2027.pdf) (symbols in a grid per month).
+The data is transferred manually into rules in the config file [`wuerenlos.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wuerenlos.yml).
+The website answers automated requests from the cloud environment with 403, the PDF has to be downloaded manually. The collection stations come from the map in the PDF.
+
+### Affoltern am Albis
+
+Affoltern am Albis publishes a yearly [Entsorgungskalender as PDF](https://www.stadtaffoltern.ch/_doc/7357378) (year grid, east and west of the railway line as areas `ost` and `west`).
+The data is transferred manually into rules in the config file [`affoltern-am-albis.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/affoltern-am-albis.yml) and was checked against every day of the grid.
+The collection station comes from the [list on the municipality website](https://www.stadtaffoltern.ch/abfallorte), the stops of the Öki-Mobil are not included.
 
 ### Rifferswil
 
