@@ -1,0 +1,75 @@
+region: berneck
+name: Berneck
+canton: SG
+bfs: 3233
+zip: 9442
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Berneck, Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Berneck_2027.pdf (Text-PDF)
+#
+# Kehricht, Sperrgut Mo, nachgeholt Di 30.3., 18.5., 2.11. Karton gegen Gebühr mit dem Kehricht ist nicht separat erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-11-02
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-11-02
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - schedule:
+        - 2027-02-13
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-09-11
+        - 2027-11-20
+
+  cardboard:
+    - schedule:
+        - 2027-02-13
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-09-11
+        - 2027-11-20
+      description: "Karton gratis, gebündelt (mit der Altpapiersammlung)"
+
+  organic:
+    - schedule:
+        - 2027-01-09
+      description: "Christbaumsammlung"
+    - schedule:
+        - 2027-03-01
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-06-07
+        - 2027-07-05
+        - 2027-08-02
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-08
+        - 2027-12-06
+
+  metal:
+    - schedule:
+        - 2027-02-15
+
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-11-15
+      description: "Häckseltour (Voranmeldung erforderlich)"

@@ -1,0 +1,68 @@
+region: st-margrethen
+name: St. Margrethen
+canton: SG
+bfs: 3236
+zip: 9430
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# St. Margrethen, Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_St_Margrethen_2027.pdf (Text-PDF)
+#
+# Kehricht, Sperrgut Mo, nachgeholt Di 30.3., 18.5.
+# Annahme: Mo 1.11. (Allerheiligen) entfällt ohne Ersatz (Plan nennt keinen Nachholtermin). Karton gegen Gebühr mit dem Kehricht ist nicht separat erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30
+        - 2027-05-18
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30
+        - 2027-05-18
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - schedule:
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-06-05
+        - 2027-09-04
+        - 2027-11-06
+
+  cardboard:
+    - schedule:
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-06-05
+        - 2027-09-04
+        - 2027-11-06
+      description: "Karton gratis, gebündelt (mit der Altpapiersammlung)"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+      description: "Christbaumsammlung"
+    - schedule:
+        - 2027-03-09
+        - 2027-04-13
+        - 2027-05-11
+        - 2027-06-15
+        - 2027-07-13
+        - 2027-08-10
+        - 2027-09-14
+        - 2027-10-12
+        - 2027-11-16
+        - 2027-12-14
+
+  metal:
+    - schedule:
+        - 2027-02-22
