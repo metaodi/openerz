@@ -1,0 +1,19 @@
+region: matran
+name: Matran
+canton: FR
+bfs: 2208
+zip: 1753
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/matran.csv
+
+# Matran: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Matran
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Eine Tour für die ganze Gemeinde.
+# Kehricht (Ordures ménagères): montags, wöchentlich
+# Encombrants combustibles (Sperrgut): montags, 12.4., 12.7. und 11.10.
+collections:
+  waste: ~
+  bulky_goods: ~

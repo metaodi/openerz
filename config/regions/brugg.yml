@@ -1,0 +1,173 @@
+region: brugg
+name: Brugg
+canton: AG
+bfs: 4095
+# Feiertage im Bezirk Brugg: ohne Fronleichnam (Abfuhr am 27.5.2027 laut Kalender), Mariä Himmelfahrt und Allerheiligen
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+area_label: 5 Stadtteile
+places: [Lauffohr, Umiken, Schinznach-Bad, Villnachern, Vorstadt, Wildischachen]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Stadt Brugg (Text-PDF, 2 Seiten)
+# https://www.brugg.ch/public/upload/assets/13848/20261209_Entsortungskalender_2027_WEB.pdf
+# (verlinkt auf https://www.brugg.ch/politik-und-verwaltung/abteilungen/abteilung-planung-und-bau/nuetzliches/abfallentsorgung.html/22).
+# brugg.ch bricht Verbindungen aus der Cloud-Umgebung ab, das PDF muss von Hand heruntergeladen werden.
+# Der Kalender kennt für Kehricht und Grüngut die Gebiete Aare links (Vorstadt, Lauffohr, Umiken), Aare rechts
+# (Zentrum, Wildischachen, Schinznach-Bad) und Villnachern, für Papier und Karton Schinznach-Bad, Umiken,
+# Villnachern und «Andere Stadtteile». Daraus ergeben sich die fünf Gebiete hier.
+# Alle Termine wurden mit der Tabelle des PDF abgeglichen.
+collections:
+  # Aare links montags (Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5.),
+  # Aare rechts donnerstags (Auffahrt -> Fr 7.5., Do 1.7. -> Fr 2.7.), Villnachern mittwochs
+  waste:
+    - &kehricht_vorstadt
+      area: Vorstadt, Lauffohr
+      zip: 5200
+      schedule: &montag
+        - weekly every Monday
+      holiday_replacement: &montag_ersatz
+        2027-03-29: 2027-03-30 # Ostermontag
+        2027-05-17: 2027-05-18 # Pfingstmontag
+      exclude: &montag_ausfall
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - &kehricht_umiken
+      area: Umiken
+      zip: 5222
+      schedule: *montag
+      holiday_replacement: *montag_ersatz
+      exclude: *montag_ausfall
+    - &kehricht_zentrum
+      area: Zentrum, Wildischachen
+      zip: 5200
+      schedule: &donnerstag
+        - weekly every Thursday
+        - 2027-07-02 # Ersatz für Do 1.7.
+      holiday_replacement: &donnerstag_ersatz
+        2027-05-06: 2027-05-07 # Auffahrt
+      exclude: &donnerstag_ausfall
+        - 2027-05-06 # Auffahrt
+        - 2027-07-01 # Abfuhr am Freitag
+    - &kehricht_schinznach
+      area: Schinznach-Bad
+      zip: 5116
+      schedule: *donnerstag
+      holiday_replacement: *donnerstag_ersatz
+      exclude: *donnerstag_ausfall
+    - &kehricht_villnachern
+      area: Villnachern
+      zip: 5213
+      schedule:
+        - weekly every Wednesday
+
+  # Sperrgut bis 50 kg mit Sperrgutmarken zusammen mit dem Kehricht
+  bulky_goods:
+    - *kehricht_vorstadt
+    - *kehricht_umiken
+    - *kehricht_zentrum
+    - *kehricht_schinznach
+    - *kehricht_villnachern
+
+  # Februar bis November wöchentlich, im Januar und Dezember alle 2 Wochen
+  organic:
+    - area: Vorstadt, Lauffohr
+      zip: 5200
+      schedule: &gruen_links
+        - 2027-01-14
+        - 2027-01-28
+        - every Thursday from 2027-02-01 until 2027-11-30
+        - 2027-12-09
+        - 2027-12-23
+      holiday_replacement: &gruen_ersatz
+        2027-05-06: 2027-05-07 # Auffahrt
+      exclude: &gruen_ausfall
+        - 2027-05-06 # Auffahrt
+    - area: Umiken
+      zip: 5222
+      schedule: *gruen_links
+      holiday_replacement: *gruen_ersatz
+      exclude: *gruen_ausfall
+    - area: Zentrum, Wildischachen
+      zip: 5200
+      schedule: &gruen_rechts
+        - 2027-01-06
+        - 2027-01-20
+        - every Wednesday from 2027-02-01 until 2027-11-30
+        - 2027-12-08
+        - 2027-12-22
+    - area: Schinznach-Bad
+      zip: 5116
+      schedule: *gruen_rechts
+    - area: Villnachern
+      zip: 5213
+      schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - every Tuesday from 2027-02-01 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+
+  # Metall für alle Stadtteile, am Vorabend ab 19 Uhr bereitstellen
+  metal:
+    - zip: 5200
+      schedule:
+        - 2027-03-05
+        - 2027-06-11
+        - 2027-08-13
+        - 2027-11-12
+
+  # Papier und Karton getrennt gebündelt, samstags (Villnachern auch an anderen Wochentagen)
+  paper:
+    - &papier_vorstadt
+      area: Vorstadt, Lauffohr
+      zip: 5200
+      schedule: &papier_andere
+        - 2027-01-09
+        - 2027-02-27
+        - 2027-04-03
+        - 2027-05-01
+        - 2027-06-05
+        - 2027-06-26
+        - 2027-08-14
+        - 2027-09-11
+        - 2027-10-23
+        - 2027-11-20
+    - &papier_zentrum
+      area: Zentrum, Wildischachen
+      zip: 5200
+      schedule: *papier_andere
+    - &papier_umiken
+      area: Umiken
+      zip: 5222
+      schedule:
+        - 2027-02-27
+        - 2027-05-29
+        - 2027-08-14
+        - 2027-11-13
+    - &papier_schinznach
+      area: Schinznach-Bad
+      zip: 5116
+      schedule:
+        - 2027-01-23
+        - 2027-05-01
+        - 2027-08-21
+        - 2027-11-13
+    - &papier_villnachern
+      area: Villnachern
+      zip: 5213
+      schedule:
+        - 2027-01-08
+        - 2027-04-03
+        - 2027-06-21
+        - 2027-09-11
+        - 2027-11-16
+
+  cardboard:
+    - *papier_vorstadt
+    - *papier_zentrum
+    - *papier_umiken
+    - *papier_schinznach
+    - *papier_villnachern

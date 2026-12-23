@@ -482,6 +482,68 @@ municipalities = {
             {'slug': 'Cormoret-Village', 'area': 'Village'},
         ],
     },
+    # Gruppe 4 (Freiburg, Jura, Neuenburg), alphabetisch
+    'avry': {
+        'zip': '1754',
+        'tours': [{'slug': 'Avry'}],
+    },
+    'giffers': {
+        'zip': '1735',
+        # Souche et tronc d'arbre (123) ist der Häckseldienst (Daten wie im Guide von Tentlingen)
+        'tours': [{'slug': 'Giffers', 'type_map': {123: 'chipping_service'}}],
+    },
+    'les-genevez-ju': {
+        'zip': '2714',
+        'tours': [{'slug': 'Les-Genevez-JU'}],
+    },
+    'matran': {
+        'zip': '1753',
+        # Déchets de jardin (20) ist nur die Weihnachtsbaum-Abholung am 11.1.
+        'tours': [{'slug': 'Matran', 'skip_types': [20]}],
+    },
+    'prez': {
+        'zip': '1746',
+        'tours': [{'slug': 'Prez'}],
+    },
+    'rechthalten': {
+        'zip': '1718',
+        # Déchets de jardin (20) ist der Häckseldienst (auf Anmeldung, 2 x 2 Tage im März und Oktober)
+        'tours': [{'slug': 'Rechthalten', 'type_map': {20: 'chipping_service'}}],
+    },
+    'rochefort': {
+        'zip': '2019',
+        # Déchets de jardin (20) sind die «Tournées spéciales branches» (auf Anmeldung). Die Seite
+        # «... Champ-du-Moulin-2027» enthält dieselben Termine wie die ohne Jahr, eine genügt
+        'tours': [
+            {'slug': 'Rochefort-Rochefort', 'area': 'Rochefort', 'type_map': {20: 'chipping_service'}},
+            {'slug': 'Rochefort-Brot-Dessous-Fretereules-Champ-du-Moulin',
+             'area': 'Brot-Dessous, Fretereules, Champ-du-Moulin', 'zip': '2149',
+             'type_map': {20: 'chipping_service'}},
+        ],
+    },
+    'soubey': {
+        'zip': '2887',
+        'tours': [{'slug': 'Soubey'}],
+    },
+    'st-silvester': {
+        'zip': '1736',
+        'tours': [{'slug': 'St-Silvester-Gemeinde-St-Silvester'}],
+    },
+    'tentlingen': {
+        'zip': '1734',
+        # die Gemeinde hat eine deutsche und eine französische Seite mit denselben Terminen
+        # Souche et tronc d'arbre (123) ist der Häckseldienst (Daten im Guide)
+        'tours': [{'slug': 'Tentlingen', 'type_map': {123: 'chipping_service'}}],
+    },
+    'val-terbi': {
+        'zip': '2824',
+        'tours': [
+            {'slug': 'Val-Terbi-Corban', 'area': 'Corban', 'zip': '2826'},
+            {'slug': 'Val-Terbi-Montsevelier', 'area': 'Montsevelier', 'zip': '2828'},
+            {'slug': 'Val-Terbi-Vermes', 'area': 'Vermes', 'zip': '2829'},
+            {'slug': 'Val-Terbi-Vicques', 'area': 'Vicques'},
+        ],
+    },
 }
 
 # TypeDechetId -> waste_type, 0 sind Feiertage

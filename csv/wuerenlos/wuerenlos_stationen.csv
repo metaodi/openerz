@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"wuerenlos",5436,"Bahnhof",True,True,True,True,"Glas, Altöl, Aluminium und Weissblech, Kleider, Batterien; beim Bahnhof-WC; Werktags 8.00-12.00 und 13.30-19.00 Uhr"
+"wuerenlos",5436,"KinderOase",False,False,False,True,"Kleidercontainer, Dorfstrasse"
+"wuerenlos",5436,"Bachstrasse / Brunnenweg",False,True,False,False,"Glas, Batterien; Werktags 8.00-12.00 und 13.30-19.00 Uhr"
+"wuerenlos",5436,"Schwimmbad",False,True,False,False,"Glas; Werktags 8.00-12.00 und 13.30-19.00 Uhr"
+"wuerenlos",5436,"Kläranlage / Limmatbrücke",False,True,False,False,"Glas; Werktags 8.00-12.00 und 13.30-19.00 Uhr"
