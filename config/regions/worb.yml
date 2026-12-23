@@ -1,0 +1,27 @@
+region: worb
+name: Worb
+canton: BE
+bfs: 627
+area_label: Kreis
+places: [Rüfenacht, Richigen, Enggistein, Vielbringen, Wattenwil, Bangerten, Ried]
+zip: 3076
+# Der Abfallkalender auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-23
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/worb.csv
+
+# Alle Termine stammen aus dem Abfallkalender auf der Website (Weblication-Liste, inkl. Feiertagsausfälle)
+# https://www.worb.ch/de/abfallwirtschaft/abfallkalender/ (worb.py, nur Termine ab heute, ältere kommen aus dem Cache).
+# Brennbarer Abfall/Sperrgut: Kreis 1 Di und Fr, Kreis 2 Mo und Do, Kreis 3 und 4 (Landwirtschaft) Mo alle 14 Tage.
+# Kompostierbarer Abfall (nur Kreis 1 Do und Kreis 2 Di): im Winter alle 14 Tage, sonst wöchentlich.
+# Papier und Karton: alle Kreise am selben Mittwoch, alle 14 Tage. Eisen/Metall: Mi, fünfmal pro Jahr.
+# An Feiertagen fällt die Sammlung ohne Ersatz aus (so in der Liste).
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
