@@ -39,11 +39,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `arbon`
     - `arth`
     - `attinghausen`
+    - `au-sg`
     - `avenches`
     - `avers`
     - `baar`
     - `bachs`
     - `baden`
+    - `balgach`
     - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
@@ -58,6 +60,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `berguen-filisur`
     - `berlingen`
     - `bern`
+    - `berneck`
     - `bettingen`
     - `bettlach`
     - `bettwiesen`
@@ -83,6 +86,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buch-am-irchel`
     - `buch-sh`
     - `buchrain`
+    - `buchs-sg`
     - `buchs-zh`
     - `buehler`
     - `buelach`
@@ -119,6 +123,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dalpe`
     - `develier`
     - `dielsdorf`
+    - `diepoldsau`
     - `dierikon`
     - `diessenhofen`
     - `dietikon`
@@ -139,6 +144,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `egg`
     - `eggersriet`
     - `egnach`
+    - `eichberg`
     - `ellikon-an-der-thur`
     - `elsau`
     - `embrach`
@@ -151,6 +157,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `erlenbach`
     - `ermatingen`
     - `erstfeld`
+    - `eschenbach-sg`
     - `eschenz`
     - `eschert`
     - `evionnaz`
@@ -165,6 +172,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `flawil`
     - `flerden`
     - `flueelen`
+    - `flums`
     - `frauenfeld`
     - `freienbach`
     - `freienstein-teufen`
@@ -294,6 +302,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `malters`
     - `mammern`
     - `manno`
+    - `marbach-sg`
     - `marly`
     - `marthalen`
     - `martigny`
@@ -304,6 +313,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `meggen`
     - `meierskappel`
     - `meilen`
+    - `mels`
     - `menzingen`
     - `milvignes`
     - `moehlin`
@@ -347,6 +357,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberengstringen`
     - `oberkirch`
     - `oberrieden`
+    - `oberriet`
     - `oberwil-bl`
     - `oetwil-an-der-limmat`
     - `olten`
@@ -381,11 +392,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rapperswil-jona`
     - `realp`
     - `rebevelier`
+    - `rebstein`
     - `regensdorf`
     - `rehetobel`
     - `renan`
     - `rhaezuens`
     - `rheinau`
+    - `rheineck`
     - `rheinfelden`
     - `rheinwald`
     - `richterswil`
@@ -413,6 +426,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rothrist`
     - `ruemlang`
     - `rueschlikon`
+    - `ruethi-sg`
     - `rueti-zh`
     - `s-chanf`
     - `sachseln`
@@ -424,6 +438,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `salmsach`
     - `samedan`
     - `samnaun`
+    - `sargans`
     - `sarnen`
     - `sattel`
     - `sauge`
@@ -448,6 +463,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schwyz`
     - `seedorf-ur`
     - `seelisberg`
+    - `sennwald`
     - `seon`
     - `serravalle`
     - `seuzach`
@@ -469,6 +485,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `spiez`
     - `spiringen`
     - `spreitenbach`
+    - `st-margrethen`
     - `st-moritz`
     - `stabio`
     - `stadel`
@@ -553,8 +570,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wald-zh`
     - `waldkirch`
     - `waldstatt`
+    - `walenstadt`
     - `wallisellen`
     - `wangen-bruttisellen`
+    - `wartau`
     - `warth-weiningen`
     - `wassen`
     - `weggis`
@@ -630,10 +649,12 @@ The collection stations must be available as CSV with the following structure:
     - `andwil`
     - `appenzell`
     - `attinghausen`
+    - `au-sg`
     - `avenches`
     - `baar`
     - `bachs`
     - `baden`
+    - `balgach`
     - `basel`
     - `bassersdorf`
     - `beckenried`
@@ -641,6 +662,7 @@ The collection stations must be available as CSV with the following structure:
     - `belprahon`
     - `berg-sg`
     - `bern`
+    - `berneck`
     - `bettingen`
     - `bettlach`
     - `bettwiesen`
@@ -657,6 +679,7 @@ The collection stations must be available as CSV with the following structure:
     - `bubikon`
     - `buch-am-irchel`
     - `buchrain`
+    - `buchs-sg`
     - `buchs-zh`
     - `buehler`
     - `buelach`
@@ -688,6 +711,7 @@ The collection stations must be available as CSV with the following structure:
     - `dallenwil`
     - `develier`
     - `dielsdorf`
+    - `diepoldsau`
     - `dierikon`
     - `dietikon`
     - `dietlikon`
@@ -702,6 +726,7 @@ The collection stations must be available as CSV with the following structure:
     - `ecublens-vd`
     - `egg`
     - `eggersriet`
+    - `eichberg`
     - `ellikon-an-der-thur`
     - `elsau`
     - `embrach`
@@ -712,6 +737,7 @@ The collection stations must be available as CSV with the following structure:
     - `ennetmoos`
     - `erlenbach`
     - `erstfeld`
+    - `eschenbach-sg`
     - `eschert`
     - `evionnaz`
     - `faellanden`
@@ -721,6 +747,7 @@ The collection stations must be available as CSV with the following structure:
     - `flawil`
     - `flerden`
     - `flueelen`
+    - `flums`
     - `freienbach`
     - `freienstein-teufen`
     - `fribourg`
@@ -818,6 +845,7 @@ The collection stations must be available as CSV with the following structure:
     - `maienfeld`
     - `malters`
     - `manno`
+    - `marbach-sg`
     - `marly`
     - `martigny`
     - `masein`
@@ -826,6 +854,7 @@ The collection stations must be available as CSV with the following structure:
     - `meggen`
     - `meierskappel`
     - `meilen`
+    - `mels`
     - `menzingen`
     - `milvignes`
     - `moehlin`
@@ -864,6 +893,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberengstringen`
     - `oberkirch`
     - `oberrieden`
+    - `oberriet`
     - `oberwil-bl`
     - `oetwil-an-der-limmat`
     - `olten`
@@ -891,9 +921,11 @@ The collection stations must be available as CSV with the following structure:
     - `rapperswil-jona`
     - `realp`
     - `rebevelier`
+    - `rebstein`
     - `regensdorf`
     - `rehetobel`
     - `renan`
+    - `rheineck`
     - `rheinfelden`
     - `richterswil`
     - `rickenbach-so`
@@ -914,6 +946,7 @@ The collection stations must be available as CSV with the following structure:
     - `rothrist`
     - `ruemlang`
     - `rueschlikon`
+    - `ruethi-sg`
     - `rueti-zh`
     - `s-chanf`
     - `sachseln`
@@ -921,6 +954,7 @@ The collection stations must be available as CSV with the following structure:
     - `saint-brais`
     - `saint-maurice`
     - `samnaun`
+    - `sargans`
     - `sarnen`
     - `sauge`
     - `saxon`
@@ -941,6 +975,7 @@ The collection stations must be available as CSV with the following structure:
     - `schwyz`
     - `seedorf-ur`
     - `seelisberg`
+    - `sennwald`
     - `seon`
     - `seuzach`
     - `sierre`
@@ -960,6 +995,7 @@ The collection stations must be available as CSV with the following structure:
     - `spiez`
     - `spiringen`
     - `spreitenbach`
+    - `st-margrethen`
     - `st-moritz`
     - `stabio`
     - `stadel`
@@ -1022,8 +1058,10 @@ The collection stations must be available as CSV with the following structure:
     - `wald-zh`
     - `waldkirch`
     - `waldstatt`
+    - `walenstadt`
     - `wallisellen`
     - `wangen-bruttisellen`
+    - `wartau`
     - `wassen`
     - `weggis`
     - `weiach`
@@ -1647,6 +1685,17 @@ Rules from the 2027 PDFs of [Aigle](https://www.aigle.ch/data/dataimages/Upload/
 ### Spreitenbach, Rothrist and Zofingen
 
 Rules from the 2027 PDFs of [Spreitenbach](https://www.spreitenbach.ch/fileadmin/00_website/07_Verwaltung/Werke/Abfallentsorgung_Flyer_2027.pdf) (Heitersberg and the rest of the municipality; the server needs a browser user agent), [Rothrist](https://www.rothrist.ch/_doc/7344385) (Nord/Süd) and [Zofingen](https://www.zofingen.ch/public/upload/assets/20150/Abfallkalender_2027.pdf) (Zone 1, Zone 2 and Bottenstein, monthly grid read by colour). Rothrist and Zofingen use the holidays of the reformed district of Zofingen. The collection stations come from the PDFs.
+
+### Canton of St. Gallen: further regions for 2027
+
+- KVR (Rheintal): `au-sg`, `balgach`, `berneck`, `diepoldsau`, `eichberg`, `marbach-sg`, `oberriet`, `rebstein`, `rheineck`, `ruethi-sg` and `st-margrethen` are rule configs from the KVR Abfallpläne (see the section "Widnau and Altstätten (KVR)"). The collection stations come from the plans and the municipality pages on [kvr.swiss](https://www.kvr.swiss/). In the plan of Oberriet some weekdays do not match the printed dates (scrap metal, paper in the Berggebiet); the printed dates are used.
+- `walenstadt` ([table](https://www.walenstadt.ch/abfalldaten)) and `wartau` ([table](https://www.wartau.ch/abfalldaten)): scripts reading the i-web tables, older dates from the cache.
+- `flums`: script for the [i-web table](https://www.flums.ch/abfalldaten) (garden waste, cardboard, paper, scrap metal), waste and bulky goods as rules from the [yearly plan](https://www.flums.ch/_docn/6460874/Abfallplan_2026.pdf) (valid for 2027 despite the file name).
+- `mels`: rules from the [Abfallkalender 2027](https://www.mels.ch/_doc/7426717) and [Entsorgungskalender 2027](https://www.mels.ch/_doc/7426720).
+- `sargans`: rules from the [Entsorgungskalender 2027](https://www.sargans.ch/_doc/7426543).
+- `buchs-sg`: rules from the [Abfallkalender 2027](https://buchs-sg.ch/wp-content/uploads/2026/12/Stadt-Buchs-Abfallkalender-2027.pdf), checked against the [dates on the website](https://buchs-sg.ch/abfallkalender/).
+- `sennwald`: rules from the [Entsorgungsplan 2027](https://www.sennwald.ch/_doc/7386733), special tours as separate areas.
+- `eschenbach-sg`: rules from the [Abfallkalender 2027](https://www.eschenbach.ch/_doc/7439632), checked against the [i-web table](https://www.eschenbach.ch/abfallsammlungen).
 
 ### Widnau and Altstätten (KVR)
 

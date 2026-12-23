@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of the canton of St. Gallen for 2027: 11 KVR municipalities `au-sg`, `balgach`, `berneck`, `diepoldsau`, `eichberg`, `marbach-sg`, `oberriet`, `rebstein`, `rheineck`, `ruethi-sg` and `st-margrethen` based on rules from the KVR Abfallpläne, `buchs-sg`, `eschenbach-sg`, `mels`, `sargans` and `sennwald` based on rules from the PDF calendars, `walenstadt` and `wartau` from the i-web tables and `flums` from the i-web table and rules, all with collection stations
 - New regions of 14 further MEMODéchets municipalities of the Bernese Jura for 2027 (`csv/memodechets/memodechets.py`, new tour option `type_map`): `belprahon`, `corcelles-be`, `cormoret`, `court`, `loveresse`, `mont-tramelan`, `nods`, `orvin`, `perrefitte`, `pery-la-heutte`, `petit-val`, `rebevelier`, `sonceboz-sombeval`, `sorvilier`, with collection stations (except `loveresse`)
 - New regions `belp` (Kreis A/B and Sonderregelung), `interlaken` (Ost/West), `ittigen` (Kreis 1/2), `langenthal` (waste routes, paper per school district and Steckholz), `muri-bei-bern` (Muri/Gümligen for paper and cardboard) and `spiez` (Kreis 1/2) in Bern for 2027 based on rules from the PDF calendars, with collection stations
 - New regions `flawil` and `uzwil` (SG) for 2027 from the ICS feeds of the ZAB app (script `csv/zab/zab.py`), waste from commercial containers, bulky goods, paper, cardboard, garden waste and more, with 7 and 5 collection stations
