@@ -1,0 +1,88 @@
+region: buchs-sg
+name: Buchs (SG)
+canton: SG
+bfs: 3271
+places: [Räfis]
+zip: 9470
+# ab Do 31.12.2026: die Kehrichtabfuhr von Neujahr 2027 wird auf diesen Tag vorgezogen
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Buchs (SG), Bezirk Werdenberg.
+# Quelle: https://buchs-sg.ch/wp-content/uploads/2026/12/Stadt-Buchs-Abfallkalender-2027.pdf (Text-PDF, 1 Seite)
+# Abgleich: https://buchs-sg.ch/abfallkalender/ (Einzeltermine 2027 für Grünabfuhr, Papier, Karton, Altmetall)
+collections:
+  # Kehricht jeden Freitag. Verschiebungen laut PDF: Neujahr -> Do 31.12.2026, Karfreitag -> Sa 27.3.
+  # Sperrgut wird gemäss PDF an denselben Daten abgeholt.
+  waste:
+    - schedule: &kehricht
+        - every Friday from 2026-12-31 until 2027-12-31
+      holiday_replacement: &kehricht_ersatz
+        2027-01-01: 2026-12-31
+        2027-03-26: 2027-03-27
+      exclude: &kehricht_exclude
+        - holidays
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+      exclude: *kehricht_exclude
+      description: "Brennbares Sperrgut (mit der Kehrichtabfuhr)"
+
+  # Grünabfuhr: einzelne Wintertermine, ab 15.2. jeden Montag bis 6.12.
+  # Laut PDF Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5. Allerheiligen (Mo 1.11.) -> Di 2.11.
+  # steht nur auf der Website, das PDF nennt diese Verschiebung nicht.
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - every Monday from 2027-02-15 until 2027-12-06
+        - 2027-12-20
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-11-02
+      exclude:
+        - holidays
+
+  # 8x Entsorgungsfirma, 4x (6.3., 5.6., 11.9., 4.12.) Pfadi Alvier
+  paper:
+    - schedule:
+        - 2027-01-12
+        - 2027-02-09
+        - 2027-04-13
+        - 2027-05-11
+        - 2027-07-13
+        - 2027-08-10
+        - 2027-10-12
+        - 2027-11-09
+    - schedule:
+        - 2027-03-06
+        - 2027-06-05
+        - 2027-09-11
+        - 2027-12-04
+      description: "Sammlung durch die Pfadi Alvier"
+
+  cardboard:
+    - schedule:
+        - 2027-01-14
+        - 2027-02-11
+        - 2027-03-11
+        - 2027-04-15
+        - 2027-05-13
+        - 2027-06-10
+        - 2027-07-15
+        - 2027-08-12
+        - 2027-09-16
+        - 2027-10-14
+        - 2027-11-11
+        - 2027-12-09
+
+  metal:
+    - schedule:
+        - 2027-03-04
+        - 2027-06-03
+        - 2027-09-02
+        - 2027-12-02

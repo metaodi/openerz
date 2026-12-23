@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"sennwald",9467,"Werkhof Frümsen",True,True,True,True,"Rüteli 15, Frümsen. Mo-Fr 07.30-12.00 und 13.00-17.00 Uhr, Sa 08.30-11.30 Uhr"
+"sennwald",9468,"Schulhaus Sax",False,True,True,True,"Gaditsch 15, Sax"
+"sennwald",9465,"Mehrzweckgebäude Salez",False,True,True,True,"Haagerstrasse 2, Salez"
+"sennwald",9466,"Altes Feuerwehrdepot Sennwald",False,True,True,True,"Hauptstrasse 16, Sennwald"
+"sennwald",9469,"Tscheggenau Haag",False,True,True,True,"Tscheggenau, Haag"
+"sennwald",9470,"Giftsammelstelle (VfA)",True,False,False,False,"Langäulistrasse 22, Buchs. Altöl und Sonderabfälle; Mi 09.00-11.45 und 14.00-17.00 Uhr"
