@@ -164,6 +164,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Hombrechtikon: fix 2026 data (paper, cardboard and special waste still had the dates of 2025)
 - Embrach: fix 2026 data (weekly cardboard collection, replacement dates for organic waste and waste on 2026-12-31)
 - Bassersdorf: add data for 2027
+- Glarus Süd: add data for 2027 from the Abfuhrpläne 2027 (Braunwald, Grosstal, Sernftal, Schwanden; new dates for paper, cardboard and organic waste); the config covers 2026 and 2027 (#364)
 - Glarus: add data for 2027 from the Recycling-Kalender 2027 (bulky goods, paper collections, organic waste every second week from December to February); the config covers 2026 and 2027
 - Hombrechtikon: add data for 2027 and update the collection stations (textiles at Sammelstelle Holflüe, Parkplatz Volg Supermarkt)
 - Dübendorf: the ICS files are no longer available, the dates are now taken from the table on the website, data until 2027-12-31
