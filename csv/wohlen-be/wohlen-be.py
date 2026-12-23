@@ -49,7 +49,7 @@ WEST = ['Illiswil', 'Möriswil', 'Oberdettigen', 'Salvisberg', 'Säriswil', 'Ste
 
 # Zone 9 sind nur einzelne Adressen mit Grüngutabfuhr am Donnerstag, Zone 10 ist die übrige Gemeinde (Montag)
 ZONE_9 = 'Grüngut Zone 9'
-ZONE_9_ADDRESSES = ('Aussermühletal 20, Eymattweg 10/26, Mühlebergstrasse 102/104/106, Oberdettigenstrasse 50, '
+ZONE_9_ADDRESSES = ('Aussermühletal 20, Eymattweg 10/26, Mühlebergstrasse 102/104/106/141, Oberdettigenstrasse 50, '
                     'Vorderdettigen 2/4 und Wickackerrain 5')
 
 zones = {

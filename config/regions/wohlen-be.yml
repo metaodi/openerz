@@ -18,7 +18,10 @@ cache:
 # https://www.wohlen-be.ch/wAssets/docs/dienstleistungen/Abfallkalender-2027.pdf
 # Die Zonen der Liste (je nach Abfallart andere) sind in wohlen-be.py auf Ortsteile abgebildet. Grüngut: Montag für die
 # ganze Gemeinde, ausser den Einzeladressen der Zone 9 (Donnerstag, Gebiet «Grüngut Zone 9»).
-# Häckseldienst (nur auf Anmeldung, Woche ab 30.3. bzw. 18./19.10.) ist nicht erfasst.
+# Häckseldienst und Sonderabfall stehen nicht in der Liste und sind als Regeln erfasst (Abfallkalender 2027 und
+# Jahresplaner https://www.wohlen-be.ch/wAssets/docs/dienstleistungen/Abfalltermine_2027.pdf). Häckseldienst: je ein
+# Termin am Wochenbeginn (nur auf Anmeldung). Die Website nennt im Herbst noch den 19.10. (Text von 2026), beide PDFs
+# 2027 den 18.10.
 collections:
   waste: ~
   bulky_goods: ~
@@ -26,3 +29,13 @@ collections:
   paper: ~
   cardboard: ~
   metal: ~
+  chipping_service:
+    - schedule:
+        - 2027-03-30
+        - 2027-10-18
+      description: "Häckseldienst in der Woche ab diesem Datum, nur auf Anmeldung"
+  special:
+    - schedule:
+        - 2027-11-06
+      station: "Kipferhaus, Hinterkappelen"
+      description: "Haushalt-Sonderabfallsammlung, 9.00-13.00 Uhr"
