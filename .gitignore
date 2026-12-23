@@ -467,3 +467,4 @@ docs/**/*.quarto_ipynb
 !csv/val-terbi/val-terbi_stationen.csv
 !csv/brugg/brugg_stationen.csv
 !csv/wuerenlos/wuerenlos_stationen.csv
+!csv/heimberg/heimberg_stationen.csv
