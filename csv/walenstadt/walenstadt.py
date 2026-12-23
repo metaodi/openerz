@@ -39,6 +39,9 @@ WALENSTADT = 'Walenstadt/Walenstadtberg'
 BERSCHIS = 'Berschis'
 TSCHERLACH = 'Tscherlach'
 
+# Berschis hat eine eigene PLZ; die übrigen Gebiete und die Sammlungen ohne Gebiet laufen unter 8880
+zip_of_area = {BERSCHIS: '8892'}
+
 # Name in der Tabelle -> (Abfallarten, Gebiete)
 collection_map = {
     'Hauskehricht Walenstadt / Walenstadtberg': (('waste', 'bulky_goods'), (WALENSTADT,)),
@@ -71,7 +74,7 @@ def rows_for_entry(name, col_date, entry):
         {
             'region': 'walenstadt',
             'area': area,
-            'zip': '8880',
+            'zip': zip_of_area.get(area, '8880'),
             'col_date': day,
             'waste_type': waste_type,
             'description': description,
