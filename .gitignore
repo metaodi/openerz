@@ -453,3 +453,5 @@ docs/**/*.quarto_ipynb
 !csv/cormoret/cormoret_stationen.csv
 !csv/interlaken/interlaken_stationen.csv
 !csv/muri-bei-bern/muri-bei-bern_stationen.csv
+!csv/walenstadt/walenstadt_stationen.csv
+!csv/wartau/wartau_stationen.csv
