@@ -21,6 +21,8 @@ cache:
 # Brennbarer Abfall/Sperrgut: Kreis 1 Di und Fr, Kreis 2 Mo und Do, Kreis 3 und 4 (Landwirtschaft) Mo alle 14 Tage.
 # Kompostierbarer Abfall (nur Kreis 1 Do und Kreis 2 Di): im Winter alle 14 Tage, sonst wöchentlich.
 # Papier und Karton: alle Kreise am selben Mittwoch, alle 14 Tage. Eisen/Metall: Mi, fünfmal pro Jahr.
+# Häckseldienst (nur gegen Anmeldung), Infoblatt 2027 (nicht das ähnlich benannte "Haeckeseldienst", das ist 2026):
+# https://www.worb.ch/wAssets/docs/Wohnen-Arbeiten/Wohnen/Entsorgung/Infoblatt-Haeckseldienst.pdf
 # An Feiertagen fällt die Sammlung ohne Ersatz aus (so in der Liste).
 collections:
   waste: ~
@@ -29,3 +31,24 @@ collections:
   paper: ~
   cardboard: ~
   metal: ~
+  chipping_service:
+    - area: "Kreis 1 (Worb, Wattenwil, Bangerten)"
+      description: "Nur gegen Anmeldung, 1 Woche vorher. Bei grosser Nachfrage wird über mehrere Tage verteilt gehäckselt."
+      schedule:
+        - 2027-03-22
+        - 2027-04-05
+    - area: "Kreis 2 (Rüfenacht, Enggistein, Richigen, Ried)"
+      description: "Nur gegen Anmeldung, 1 Woche vorher. Bei grosser Nachfrage wird über mehrere Tage verteilt gehäckselt."
+      schedule:
+        - 2027-03-22
+        - 2027-04-05
+    - area: "Kreis 3 (Landwirtschaft I)"
+      description: "Nur gegen Anmeldung, 1 Woche vorher. Bei grosser Nachfrage wird über mehrere Tage verteilt gehäckselt."
+      schedule:
+        - 2027-03-22
+        - 2027-04-05
+    - area: "Kreis 4 (Landwirtschaft II, Hinterenggistein)"
+      description: "Nur gegen Anmeldung, 1 Woche vorher. Bei grosser Nachfrage wird über mehrere Tage verteilt gehäckselt."
+      schedule:
+        - 2027-03-22
+        - 2027-04-05
