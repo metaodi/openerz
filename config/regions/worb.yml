@@ -14,6 +14,10 @@ cache:
 
 # Alle Termine stammen aus dem Abfallkalender auf der Website (Weblication-Liste, inkl. Feiertagsausfälle)
 # https://www.worb.ch/de/abfallwirtschaft/abfallkalender/ (worb.py, nur Termine ab heute, ältere kommen aus dem Cache).
+# Abgeglichen mit der Abfallweisung 2027 (PDF), alle Termine 2027 stimmen überein:
+# https://www.worb.ch/wAssets/docs/Wohnen-Arbeiten/Wohnen/Entsorgung/261027_worb_abfallweisung-2027_web.pdf
+# Die Kreiszuteilung pro Strasse steht im Strassenverzeichnis auf Seite 2 des PDFs (hier nicht nach Strassen aufgeteilt).
+# Einzelne Strassen in Kreis 1 haben Kehricht nur freitags, in Kreis 2 nur montags.
 # Brennbarer Abfall/Sperrgut: Kreis 1 Di und Fr, Kreis 2 Mo und Do, Kreis 3 und 4 (Landwirtschaft) Mo alle 14 Tage.
 # Kompostierbarer Abfall (nur Kreis 1 Do und Kreis 2 Di): im Winter alle 14 Tage, sonst wöchentlich.
 # Papier und Karton: alle Kreise am selben Mittwoch, alle 14 Tage. Eisen/Metall: Mi, fünfmal pro Jahr.
