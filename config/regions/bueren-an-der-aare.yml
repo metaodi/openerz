@@ -1,0 +1,48 @@
+region: bueren-an-der-aare
+name: Büren an der Aare
+canton: BE
+bfs: 383
+zip: 3294
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungsblatt 2027 (PDF, 4 Seiten, Jahresübersicht auf Seite 4)
+# https://www.bueren.ch/de/Entsorgungsblatt-2027.pdf
+# Ganze Gemeinde ein Gebiet. 2027 fällt kein Feiertag auf einen Abfuhrtag, es gibt keine Verschiebungen.
+# Weihnachtsbäume gehen mit der Grünabfuhr mit, Neophyten mit dem Kehricht (keine eigenen Termine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+  organic:
+    - schedule:
+        - every 1st and 3rd Wednesday in Jan
+        - every 1st and 3rd Wednesday in Feb
+        - weekly every Wednesday from March until December
+        - every 1st and 3rd Wednesday in Dec
+      exclude: [holidays]
+  paper:
+    - schedule:
+        - every 2nd Thursday of the month
+      exclude: [holidays]
+  # Karton: Freitag nach dem Papier (nicht immer der zweite Freitag im Monat), daher Einzeldaten
+  cardboard:
+    - schedule:
+        - 2027-01-15
+        - 2027-02-12
+        - 2027-03-12
+        - 2027-04-09
+        - 2027-05-14
+        - 2027-06-11
+        - 2027-07-09
+        - 2027-08-13
+        - 2027-09-10
+        - 2027-10-15
+        - 2027-11-12
+        - 2027-12-10
