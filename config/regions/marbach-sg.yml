@@ -1,0 +1,65 @@
+region: marbach-sg
+name: Marbach (SG)
+canton: SG
+bfs: 3253
+zip: 9437
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Marbach (SG), Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Marbach_2027.pdf (Text-PDF)
+# Sammelstellen: https://www.kvr.swiss/gemeinde-marbach.html
+# Kehricht, Sperrgut (mit Sperrgutmarke) jeden Donnerstag, nach Auffahrt am Fr 7.5.
+# Papier und Karton (gratis) an 3 Samstagen, Grünabfuhr 9x am Freitag ab 12 Uhr, Christbaumsammlung Fr 8.1.,
+# Altmetall Fr 12.3.
+# Karton wird zusätzlich gegen Gebühr mit der Kehrichtabfuhr mitgenommen (nicht separat erfasst).
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - schedule:
+        - 2027-03-06
+        - 2027-06-26
+        - 2027-11-06
+
+  cardboard:
+    - schedule:
+        - 2027-03-06
+        - 2027-06-26
+        - 2027-11-06
+      description: "Karton gratis, gebündelt (mit der Altpapiersammlung)"
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: "Christbaumsammlung"
+    - schedule:
+        - 2027-03-19
+        - 2027-04-23
+        - 2027-05-28
+        - 2027-06-25
+        - 2027-07-23
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-10-22
+        - 2027-11-26
+
+  metal:
+    - schedule:
+        - 2027-03-12

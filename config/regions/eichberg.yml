@@ -1,0 +1,74 @@
+region: eichberg
+name: Eichberg
+canton: SG
+bfs: 3252
+area_label: Ortsteil (Altpapier)
+places: [Hinterforst]
+zip: 9453
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Eichberg, Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Eichberg_2027.pdf (Text-PDF)
+# Sammelstellen: https://www.kvr.swiss/gemeinde-eichberg.html
+# Kehricht, Sperrgut und Karton (gegen Gebühr) jeden Donnerstag, nach Auffahrt am Fr 7.5.
+# Altpapier gratis an Samstagen, Daten nach Ortsteil (Eichberg, Hinterforst). Alle übrigen Termine gelten für die ganze
+# Gemeinde: Grünabfuhr 10x am Freitag, Christbaumsammlung Sa 9.1., Altmetall Fr 19.3.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  cardboard:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - area: Eichberg
+      schedule:
+        - 2027-05-22
+        - 2027-10-23
+    - area: Hinterforst
+      schedule:
+        - 2027-02-20
+        - 2027-06-19
+        - 2027-11-27
+
+  organic:
+    - schedule:
+        - 2027-01-09
+      description: "Christbaumsammlung"
+    - schedule:
+        - 2027-03-05
+        - 2027-04-02
+        - 2027-05-14
+        - 2027-06-04
+        - 2027-07-02
+        - 2027-08-06
+        - 2027-09-03
+        - 2027-10-01
+        - 2027-11-05
+        - 2027-12-03
+
+  metal:
+    - schedule:
+        - 2027-03-19

@@ -453,3 +453,8 @@ docs/**/*.quarto_ipynb
 !csv/cormoret/cormoret_stationen.csv
 !csv/interlaken/interlaken_stationen.csv
 !csv/muri-bei-bern/muri-bei-bern_stationen.csv
+!csv/oberriet/oberriet_stationen.csv
+!csv/rebstein/rebstein_stationen.csv
+!csv/marbach-sg/marbach-sg_stationen.csv
+!csv/eichberg/eichberg_stationen.csv
+!csv/ruethi-sg/ruethi-sg_stationen.csv
