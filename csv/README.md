@@ -1455,8 +1455,8 @@ The data is transferred manually into rules in [`glarus-nord.yml`](https://githu
 
 ### Glarus Süd
 
-Glarus Süd publishes one collection plan 2026 (PDF) per area (Braunwald, Grosstal, Sernftal, Schwanden) on the [municipality website](https://www.glarus-sued.ch/onlineschalter/tiefbau-und-werke.html/3606).
-The data is transferred manually into rules in [`glarus-sued.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glarus-sued.yml) (2026 only, areas are the villages); the stations are read from the symbols of the plans.
+Glarus Süd publishes one collection plan per year (PDF) and area (Braunwald, Grosstal, Sernftal, Schwanden) on the [municipality website](https://www.glarus-sued.ch/onlineschalter/tiefbau-und-werke.html/3606).
+The data is transferred manually into rules in [`glarus-sued.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/glarus-sued.yml) (2026 and 2027, areas are the villages); the stations are read from the symbols of the plans.
 
 ### Glattfelden
 
