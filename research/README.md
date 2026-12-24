@@ -132,7 +132,8 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   (`/fileadmin/user_upload/www.kvatg.ch/PDF_s_KVA/Ausfallregelung_Feiertage/`, nach Sammeltour und Gemeinde).
   Nicht dabei sind die Gemeinden im Bezirk Münchwilen (Aadorf, Sirnach, Wängi usw.) sowie Horn.
 - **ZAB Bazenheid** (Zweckverband Abfallverwertung Bazenheid, `zab.ch`): Kehricht im Bezirk Münchwilen und in Wuppenau.
-  Keine zentrale Terminquelle (nur App ZAB von moapp), aber jede Gemeinde publiziert eine «Abfall-Agenda» (PDF) im gleichen Layout:
+  Alle Agenden 2027 sind zentral auf https://zab.ch/sammelstellen/ verlinkt (`/wp-content/uploads/<jahr>/12/<gemeinde>2027_1page.pdf`, Umlaute im
+  Dateinamen kaputt: Links von der Seite übernehmen). Dazu gibt es die App ZAB von moapp, und jede Gemeinde publiziert eine «Abfall-Agenda» (PDF) im gleichen Layout:
   Zeile «Kehricht (nur Sperrgut, Gewerbecontainer)» mit Wochentag und Feiertagsregeln, Tabelle «Sammlungen» mit einer Spalte pro Monat,
   auf der letzten Seite die Sammelstellen pro Material. Hauskehricht nur noch in Unterflurbehältern (UFB), die wöchentliche Tour
   ist deshalb `bulky_goods`. Text per pdfplumber lesbar, die Monatsspalten aber nur über die x-Position (leere Zellen).
