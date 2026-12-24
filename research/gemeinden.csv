@@ -1,20 +1,200 @@
 bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle_url,format,plattform,verband,notizen
 4001,Aarau,AG,Aarau,22932,5000 5004 5032,Stadt,aarau,integriert,https://www.aarau.ch/_docn/7433032/WEB_WerkhofAarau_Entsorgungskalender27_A4_8S_DE.pdf,pdf,i-web,,"[Claude 20.12.2026] Kalender 2027 publiziert (Text-PDF als Monatsraster, Einträge wie «Kehricht / Süd | Rohr»; zusätzlich Mendix-App https://aarau.apps.eu-1c.mendixcloud.com/p/calendar/Aarau). Gebiete Nord, Süd, Rohr, ganze Stadt; Kehricht, Grüngut, Karton, Papier, Metall, Häckseldienst, Sonderabfall. Gebietskarte nur Grafik. Sammelstellen als HTML (/_rte/thema2/98257). Aufwand mittel (Raster-PDF parsen). Zu prüfen: Gebietskarte nur Grafik (Nord, Süd, Rohr), PDF nennt «Süd | Rohr» gemeinsam (für Süd und Rohr je eigene Gebiete mit gleichen Terminen); Strassenzuordnung nicht übernommen. Ersatztermine bei Feiertagen und Maienzug (Kehricht Fr -> Mi) explizit aus dem Kalender. Nicht übernommen: Hol- und Bringtag/Repair-Café, Flohmarkt, Warenmarkt, Bachfischet, Gratismitnahme Herbstlaub (Markierung), Elektroschrott. Stationen: nur Werkhof und 9 Glas-/Dosensammelstellen (Standorte ohne Strassenadresse, 13 Kleidersammelstellen nur als Karte, deshalb keine Textil-Stationen; Zonen-PLZ 5004/5032 nicht unterschieden). Mendix-App nicht geprüft. Jahresupdate 2028: neuer Kalender auf aarau.ch/entsorgungskalender (_docn-ID ändert)."
+4002,Biberstein,AG,Aarau,1653,5023,Gemeinde,,offen,,,,,
+4003,Buchs (AG),AG,Aarau,8651,5033,Gemeinde,,offen,,,,,
+4004,Densbüren,AG,Aarau,784,5025 5026,Gemeinde,,offen,,,,,
+4005,Erlinsbach (AG),AG,Aarau,4650,5017 5018,Gemeinde,,offen,,,,,
+4006,Gränichen,AG,Aarau,8699,5722 5723,Gemeinde,,offen,,,,,
+4007,Hirschthal,AG,Aarau,1772,5042,Gemeinde,,offen,,,,,
+4008,Küttigen,AG,Aarau,7025,5022 5024,Gemeinde,,offen,,,,,
+4009,Muhen,AG,Aarau,4099,5037,Gemeinde,,offen,,,,,
+4010,Oberentfelden,AG,Aarau,9061,5036,Gemeinde,,offen,,,,,
 4012,Suhr,AG,Aarau,11760,5000 5034,Stadt,,recherchiert,https://www.suhr.ch/_docn/6454226/Entsorgungskalender_2026.pdf,pdf,i-web,,"[Claude 22.12.2026] Neuester Kalender: 2026. Der Kalender 2026 liegt als Text-PDF vor. Ich habe ihn diesmal nicht neu geprüft und mich auf die bisherigen Notizen gestützt. Einen Kalender für 2027 oder ein ICS habe ich nicht gefunden. Die Seiten suhr.ch/abfalldaten und suhr.ch/entsorgung konnte ich nicht abrufen, deshalb ist unklar, ob es dort eine Termintabelle gibt. Später auf den Kalender 2027 prüfen. || [Claude 22.12.2026] Neuester Kalender: 2026 (Text-PDF). Kehricht/Sperrgut Do Aarauerfeld, Fr Dorf; Grüngut Mi (Apr–Nov wöchentlich, Dez–März 14-täglich), Papier/Karton 1. Di im Monat; Ersatztermine und Sammelstellen im PDF. Auf 2027 warten, dann Regel-Config (niedrig)."
+4013,Unterentfelden,AG,Aarau,4579,5035,Gemeinde,,offen,,,,,
 4021,Baden,AG,Baden,24012,5300 5400 5404 5405 5406,Stadt,baden,integriert,https://www.baden.ch/_doc/7389700,pdf,i-web,,"[Claude 20.12.2026] Kalender 2027 publiziert (Text-PDF, 2 Seiten; Übersicht /abfall-entsorgung/96679). 3 Gebiete Ost, West, Turgi (Quartiere im Text, Plan als Grafik). Kehricht, Grüngut, Karton fix nach Wochentag; Karton 8× und Altpapier (Sa) mit Daten; Verschiebungstabelle. Sammelstellen im PDF (Glas/Dosen/Textil je Quartier). App reCHycle ohne öffentliche API. Aufwand mittel (Regel-Config). || Zu prüfen (Integration 21.12.2026): Neujahr (Fr 1.1.2027) fehlt in der Verschiebungstabelle 2027; laut Entsorgungskalender 2026 ist die Abfuhr Ost/Turgi auf Do 31.12.2026 verschoben (start_date 2026-12-31). Grüngut ganzjährig wöchentlich angenommen (PDF nennt keine Saison). Sperrgut an den Kehrichtterminen angenommen. Häcksel-Service (Wochen 22.-26.2., 5.-9.4., 18.-22.10., 15.-19.11.2027, auf Anfrage) und Gratis-Komposterde nicht übernommen. Altmetallsammlung Mi 7.4.2027 für alle Gebiete angenommen. Gebietszuordnung der Quartiere nur im Text (Ost: Altstadt, Baden Nord, Bäder/Römer, Burghalde, Innenstadt, Kreuzliberg, Limmat rechts, Martinsberg; West: Allmend, Baldegg, Dättwil, Kappelerhof, Meierhof, Münzlishausen, Rütihof; Turgi), Plan nur als Grafik. Stationen: Glas/Dosen/Textil je Quartier aus dem PDF (Dosen = metal), Öl nur brings Turgi; Textilsammelstellen teils an anderen Standorten als Glas/Dosen (in description). Weitere Altmetall-Annahme brings Turgi nur als metal erfasst. Jahresupdate: PDF Entsorgungskalender auf baden.ch/abfall-entsorgung/96679, Daten fix im Text."
+4022,Bellikon,AG,Baden,1587,5454 8967,Gemeinde,,offen,,,,,
+4023,Bergdietikon,AG,Baden,2993,8962 8967,Gemeinde,,offen,,,,,
+4024,Birmenstorf (AG),AG,Baden,3053,5406 5413,Gemeinde,,offen,,,,,
+4026,Ennetbaden,AG,Baden,3801,5408,Gemeinde,,offen,,,,,
+4027,Fislisbach,AG,Baden,6134,5405 5442,Gemeinde,,offen,,,,,
+4028,Freienwil,AG,Baden,1117,5423,Gemeinde,,offen,,,,,
+4029,Gebenstorf,AG,Baden,5840,5412,Gemeinde,,offen,,,,,
+4030,Killwangen,AG,Baden,2272,8956,Gemeinde,,offen,,,,,
+4031,Künten,AG,Baden,1978,5444,Gemeinde,,offen,,,,,
+4032,Mägenwil,AG,Baden,2305,5506,Gemeinde,,offen,,,,,
+4033,Mellingen,AG,Baden,6324,5507,Gemeinde,,offen,,,,,
+4034,Neuenhof,AG,Baden,9306,5432,Gemeinde,,offen,,,,,
+4035,Niederrohrdorf,AG,Baden,4751,5443,Gemeinde,,offen,,,,,
+4037,Oberrohrdorf,AG,Baden,4265,5452,Gemeinde,,offen,,,,,
+4038,Obersiggenthal,AG,Baden,9020,5415 5416,Gemeinde,,offen,,,,,
+4039,Remetschwil,AG,Baden,2102,5453,Gemeinde,,offen,,,,,
 4040,Spreitenbach,AG,Baden,13377,8953 8957,Stadt,spreitenbach,integriert,https://www.spreitenbach.ch/fileadmin/00_website/07_Verwaltung/Werke/Abfallentsorgung_Flyer_2027.pdf,pdf,TYPO3,,"[Claude 22.12.2026] Kalender 2027 publiziert (17.12.2026, Text-PDF). Kehricht Heitersberg Do, übriges Gebiet Mo+Do; Grüngut Mo; Ersatz Ostermontag→30.3., Auffahrt→7.5., Pfingstmontag→18.5., Fronleichnam→28.5.; Papier/Karton an 8 Samstagen. Sammelstellen (Glas, Alu, Öl) im PDF. Keine Strassenliste für Heitersberg. Zu prüfen: Grüngut ganzjährig montags angenommen (Merkblatt nennt keinen Winterunterbruch). Gebiet Heitersberg nur als Name (keine Strassenliste). Papier und Karton gemeinsam (8 Samstage) als paper und cardboard. Altöl-Adresse Werkhof Zentrumsstrasse 11 aus der Recherche, nicht im PDF. Textilien an Sammelstellen a-e angenommen. Nicht übernommen: Autobatterien, Medikamente, PET, Elektro usw. (Rückgabe Handel). PDF-Download liefert ohne Browser-User-Agent 403. Jahresupdate: Merkblatt jährlich im Dezember, URL mit Jahreszahl."
+4041,Stetten (AG),AG,Baden,2540,5608,Gemeinde,,offen,,,,,
+4044,Untersiggenthal,AG,Baden,7875,5301 5416 5417,Gemeinde,,offen,,,,,
 4045,Wettingen,AG,Baden,22027,5430,Stadt,wettingen,integriert,,,,,
+4046,Wohlenschwil,AG,Baden,1876,5506 5512,Gemeinde,,offen,,,,,
+4047,Würenlingen,AG,Baden,5323,5303,Gemeinde,,offen,,,,,
 4048,Würenlos,AG,Baden,7046,5430 5436 8109,Gemeinde,wuerenlos,integriert,https://www.wuerenlos.ch/fileadmin/00_website/entsorgungskalender/entsorgungskalender_2027.pdf,pdf,TYPO3,,"[Claude 23.12.2026] Integriert, Kalender 2027 als Regel-Config (PDF von Hand geliefert, alle Termine abgeglichen). wuerenlos.ch antwortet aus der Cloud-Umgebung mit 403. || [Claude 22.12.2026] Neuester Kalender: 2027. Auf https://www.wuerenlos.ch/umwelt-verkehr/entsorgung/ ist am 22.12.2026 die PDF-Broschüre 2027 verlinkt, und das PDF ist abrufbar. Ein ICS-Link ist auf der Seite nicht mehr zu finden. Die ICS-URL für 2027 (Muster Entsorgungskalender_Wuerenlos_2027.ics) habe ich nicht bestätigt, sie ist ungeprüft. Der Kehricht wird jeden Donnerstag abgeholt, mit Ausnahmen im Kalender. Zusätzlich gibt es einen PDF-Sammelstellenplan. || [Claude 13.12.2026] Neuester Kalender: 2026. Auf https://www.wuerenlos.ch/umwelt-verkehr/entsorgung/ sind ein ICS (iCalendar) und eine PDF-Broschüre (entsorgungskalender_2026.pdf) verlinkt. Beide gelten für 2026. Die Links habe ich gesehen, die ICS-Datei selbst aber nicht geöffnet, daher sind Inhalt und Abfallarten ungeprüft. Der Kalender für 2027 war am 13.12.2026 noch nicht online. Die URL folgt dem Muster Entsorgungskalender_Wuerenlos_<Jahr>.ics, die gedruckte Version wird laut früherer Meldung Mitte Dezember verteilt. Zusätzlich gibt es einen PDF-Sammelstellenplan."
+4049,Ehrendingen,AG,Baden,4919,5420,Gemeinde,,offen,,,,,
+4061,Arni (AG),AG,Bremgarten,1953,8905,Gemeinde,,offen,,,,,
+4062,Berikon,AG,Bremgarten,5026,8964 8965,Gemeinde,,offen,,,,,
+4063,Bremgarten (AG),AG,Bremgarten,8902,5620 5626,Gemeinde,,offen,,,,,
+4064,Büttikon,AG,Bremgarten,1155,5619,Gemeinde,,offen,,,,,
+4065,Dottikon,AG,Bremgarten,4240,5604 5605,Gemeinde,,offen,,,,,
+4066,Eggenwil,AG,Bremgarten,1063,5445,Gemeinde,,offen,,,,,
+4067,Fischbach-Göslikon,AG,Bremgarten,1887,5525,Gemeinde,,offen,,,,,
+4068,Hägglingen,AG,Bremgarten,2707,5522 5607,Gemeinde,,offen,,,,,
+4071,Jonen,AG,Bremgarten,2333,8916,Gemeinde,,offen,,,,,
+4072,Niederwil (AG),AG,Bremgarten,3030,5524,Gemeinde,,offen,,,,,
+4073,Oberlunkhofen,AG,Bremgarten,2196,8917,Gemeinde,,offen,,,,,
+4074,Oberwil-Lieli,AG,Bremgarten,2699,8966,Gemeinde,,offen,,,,,
+4075,Rudolfstetten-Friedlisberg,AG,Bremgarten,4667,8964,Gemeinde,,offen,,,,,
+4076,Sarmenstorf,AG,Bremgarten,3194,5614 5618,Gemeinde,,offen,,,,,
+4077,Tägerig,AG,Bremgarten,1528,5522,Gemeinde,,offen,,,,,
+4078,Uezwil,AG,Bremgarten,553,5619,Gemeinde,,offen,,,,,
+4079,Unterlunkhofen,AG,Bremgarten,1662,8918,Gemeinde,,offen,,,,,
+4080,Villmergen,AG,Bremgarten,8290,5605 5610 5611 5612 5613,Gemeinde,,offen,,,,,
+4081,Widen,AG,Bremgarten,3909,8967,Gemeinde,,offen,,,,,
 4082,Wohlen (AG),AG,Bremgarten,18162,5610 5611 5612,Stadt,wohlen-ag,integriert,https://www.wohlen.ch/_doc/7395175,pdf,i-web,,"[Claude 20.12.2026] Entsorgungsplan 2027 publiziert (Text-PDF, 2 Seiten). Kehricht Zone 1 Di (rechts der Bünz ohne Anglikon), Zone 2 Fr (links der Bünz und Anglikon), 2 Verschiebungen. Grüngut Mi, Dez–Feb nur an genannten Daten. Papier/Karton und Häckseln mit Daten. /abfalldaten ohne Einzeltermine; /abfallorte 8 Einträge. Aufwand niedrig–mittel. Zu prüfen: Häckseldienst nur auf Anmeldung (22.-26.3., 25.-29.10.), deshalb nicht erfasst. Brings-Sammelstelle Villmergen (5612) als Station aufgenommen (liegt ausserhalb Wohlen). Zone 1/2 als Gebiete ohne Strassenzuordnung (Plan auf Rückseite des PDFs, Bünz-Grenze); Anglikon gehört zu Zone 2. Neujahr/Karfreitag-Ersatz Zone 2 aus PDF (Do 31.12.26, Do 25.3.27). Für 2028 neuen Entsorgungsplan suchen (_doc-ID ändert jährlich, von wohlen.ch/abfall). [Claude 21.12.2026]"
+4083,Zufikon,AG,Bremgarten,4960,5621,Gemeinde,,offen,,,,,
+4084,Islisberg,AG,Bremgarten,682,8905,Gemeinde,,offen,,,,,
+4091,Auenstein,AG,Brugg,1747,5105,Gemeinde,,offen,,,,,
+4092,Birr,AG,Brugg,4868,5242,Gemeinde,,offen,,,,,
+4093,Birrhard,AG,Brugg,993,5244,Gemeinde,,offen,,,,,
 4095,Brugg,AG,Brugg,15317,5107 5116 5200 5210 5213 5222 5225,Stadt,brugg,integriert,https://www.brugg.ch/public/upload/assets/13848/20261209_Entsortungskalender_2027_WEB.pdf?fp=1,pdf,GOViS,,"[Claude 23.12.2026] Integriert, Kalender 2027 als Regel-Config (PDF von Hand geliefert, alle Termine abgeglichen). brugg.ch bricht Verbindungen aus der Cloud-Umgebung ab. || [Claude 22.12.2026] Neuester Kalender: 2027. Auf der Seite https://www.brugg.ch/politik-und-verwaltung/abteilungen/abteilung-planung-und-bau/nuetzliches/abfallentsorgung.html/22 ist jetzt auch der Entsorgungskalender 2027 als PDF verlinkt (666 KB). Den Inhalt des PDFs habe ich nicht geöffnet. Vermutlich gelten wie 2026 die Gebiete Aare links, Aare rechts, Villnachern und Altstadt. Ein ICS oder eine HTML-Tabelle habe ich nicht gefunden. || [Claude 20.12.2026] Neuester Kalender: 2026 (Entsortungskalender_2026_WEB.pdf, Text-Tabelle mit Einzeldaten). Gebiete Aare links (Kehricht Mo, Grüngut Do), Aare rechts (Do/Mi), Villnachern (Mi/Di), Altstadt mit Sonderregeln. Später erneut prüfen, Aufwand mittel."
+4099,Habsburg,AG,Brugg,430,5245,Gemeinde,,offen,,,,,
+4100,Hausen (AG),AG,Brugg,3850,5210 5212,Gemeinde,,offen,,,,,
+4104,Lupfig,AG,Brugg,3484,5212 5242 5246,Gemeinde,,offen,,,,,
+4105,Mandach,AG,Brugg,328,5318,Gemeinde,,offen,,,,,
+4106,Mönthal,AG,Brugg,391,5078 5237,Gemeinde,,offen,,,,,
+4107,Mülligen,AG,Brugg,1124,5243,Gemeinde,,offen,,,,,
+4110,Remigen,AG,Brugg,1380,5236,Gemeinde,,offen,,,,,
+4111,Riniken,AG,Brugg,1594,5223,Gemeinde,,offen,,,,,
+4112,Rüfenach,AG,Brugg,869,5200 5235,Gemeinde,,offen,,,,,
+4117,Thalheim (AG),AG,Brugg,984,5112,Gemeinde,,offen,,,,,
+4120,Veltheim (AG),AG,Brugg,1598,5106,Gemeinde,,offen,,,,,
+4121,Villigen,AG,Brugg,2257,5233 5234,Gemeinde,,offen,,,,,
+4123,Windisch,AG,Brugg,8286,5210,Gemeinde,,offen,,,,,
+4124,Bözberg,AG,Brugg,1696,5225 5236 5237,Gemeinde,,offen,,,,,
+4125,Schinznach,AG,Brugg,2461,5107 5108,Gemeinde,,offen,,,,,
+4131,Beinwil am See,AG,Kulm,3711,5712,Gemeinde,,offen,,,,,
+4132,Birrwil,AG,Kulm,1416,5708,Gemeinde,,offen,,,,,
+4134,Dürrenäsch,AG,Kulm,1393,5724 5726,Gemeinde,,offen,,,,,
+4135,Gontenschwil,AG,Kulm,2249,5046 5728,Gemeinde,,offen,,,,,
+4136,Holziken,AG,Kulm,1768,5043,Gemeinde,,offen,,,,,
+4137,Leimbach (AG),AG,Kulm,529,5733,Gemeinde,,offen,,,,,
+4138,Leutwil,AG,Kulm,763,5706 5725,Gemeinde,,offen,,,,,
+4139,Menziken,AG,Kulm,8909,5736 5737,Gemeinde,,offen,,,,,
+4140,Oberkulm,AG,Kulm,3026,5727,Gemeinde,,offen,,,,,
+4141,Reinach (AG),AG,Kulm,9858,5734,Gemeinde,,offen,,,,,
+4142,Schlossrued,AG,Kulm,878,5044,Gemeinde,,offen,,,,,
+4143,Schmiedrued,AG,Kulm,1145,5046,Gemeinde,,offen,,,,,
+4144,Schöftland,AG,Kulm,4658,5040,Gemeinde,,offen,,,,,
+4145,Teufenthal (AG),AG,Kulm,1772,5723 5724,Gemeinde,,offen,,,,,
+4146,Unterkulm,AG,Kulm,3807,5722 5723 5726,Gemeinde,,offen,,,,,
+4147,Zetzwil,AG,Kulm,1402,5732,Gemeinde,,offen,,,,,
+4161,Eiken,AG,Laufenburg,2573,5074,Gemeinde,,offen,,,,,
+4163,Frick,AG,Laufenburg,6211,5070,Gemeinde,,offen,,,,,
+4164,Gansingen,AG,Laufenburg,1125,5272,Gemeinde,,offen,,,,,
+4165,Gipf-Oberfrick,AG,Laufenburg,3886,5063 5073,Gemeinde,,offen,,,,,
+4169,Kaisten,AG,Laufenburg,3063,5080 5082 5083,Gemeinde,,offen,,,,,
+4170,Laufenburg,AG,Laufenburg,3882,5080 5084 5085,Gemeinde,,offen,,,,,
+4172,Münchwilen (AG),AG,Laufenburg,1091,4333,Gemeinde,,offen,,,,,
+4173,Oberhof,AG,Laufenburg,595,5062,Gemeinde,,offen,,,,,
+4175,Oeschgen,AG,Laufenburg,1181,5072,Gemeinde,,offen,,,,,
+4176,Schwaderloch,AG,Laufenburg,727,5326,Gemeinde,,offen,,,,,
+4177,Sisseln,AG,Laufenburg,1653,4334,Gemeinde,,offen,,,,,
+4181,Wittnau,AG,Laufenburg,1449,5064,Gemeinde,,offen,,,,,
+4182,Wölflinswil,AG,Laufenburg,1105,5026 5063,Gemeinde,,offen,,,,,
+4183,Zeihen,AG,Laufenburg,1268,5079,Gemeinde,,offen,,,,,
+4184,Mettauertal,AG,Laufenburg,2156,5273 5274 5275 5276 5277,Gemeinde,,offen,,,,,
+4185,Böztal,AG,Laufenburg,2985,5075 5076 5077 5078,Gemeinde,,offen,,,,,
+4186,Herznach-Ueken,AG,Laufenburg,2765,5027 5028,Gemeinde,,offen,,,,,
+4191,Ammerswil,AG,Lenzburg,801,5600,Gemeinde,,offen,,,,,
+4192,Boniswil,AG,Lenzburg,1795,5706 5708,Gemeinde,,offen,,,,,
+4193,Brunegg,AG,Lenzburg,971,5505,Gemeinde,,offen,,,,,
+4194,Dintikon,AG,Lenzburg,2405,5606,Gemeinde,,offen,,,,,
+4195,Egliswil,AG,Lenzburg,1627,5703 5704,Gemeinde,,offen,,,,,
+4196,Fahrwangen,AG,Lenzburg,2587,5615,Gemeinde,,offen,,,,,
+4197,Hallwil,AG,Lenzburg,1040,5705,Gemeinde,,offen,,,,,
+4198,Hendschiken,AG,Lenzburg,1399,5604,Gemeinde,,offen,,,,,
+4199,Holderbank (AG),AG,Lenzburg,1610,5113,Gemeinde,,offen,,,,,
+4200,Hunzenschwil,AG,Lenzburg,4472,5502,Gemeinde,,offen,,,,,
 4201,Lenzburg,AG,Lenzburg,11322,5600,Stadt,,recherchiert,https://www.lenzburg.ch/_doc/6439814,pdf+html,i-web,,"[Claude 22.12.2026] Neuester Kalender: 2026. Übernommen aus dem bisherigen Stand, in dieser Sitzung nicht neu geprüft. Der Kalender 2026 liegt als Text-PDF im Monatsraster vor, einen Kalender 2027 habe ich nicht gesehen. Kehricht und Grüngut werden nach den Gebieten Nord, West und Ost abgeführt, Papier und Karton samstags. Verschiebungen stehen nur im PDF, die Gebietskarte gibt es nur als JPG. Ein ICS ist nicht bekannt. Sobald der Kalender 2027 erscheint, nochmals prüfen. || [Claude 22.12.2026] Neuester Kalender: 2026 (Text-PDF Monatsraster). Kehricht Nord Mo, West Di, Ost Do; Grüngut Nord Mo, West Mi, Ost Fr; Papier/Karton an Samstagen; Verschiebungen (Jugendfest, Ostern, Pfingsten, Weihnachten) nur im PDF, Gebietskarte nur JPG. /abfallorte 8 Einträge. Auf 2027 warten, dann Regel-Config (mittel)."
+4202,Meisterschwanden,AG,Lenzburg,3330,5615 5616 5617,Gemeinde,,offen,,,,,
+4203,Möriken-Wildegg,AG,Lenzburg,5025,5103,Gemeinde,,offen,,,,,
+4204,Niederlenz,AG,Lenzburg,4998,5103 5702,Gemeinde,,offen,,,,,
+4205,Othmarsingen,AG,Lenzburg,3301,5504 5604,Gemeinde,,offen,,,,,
+4206,Rupperswil,AG,Lenzburg,6317,5102 5103,Gemeinde,,offen,,,,,
+4207,Schafisheim,AG,Lenzburg,3131,5503,Gemeinde,,offen,,,,,
+4208,Seengen,AG,Lenzburg,4516,5707,Gemeinde,,offen,,,,,
 4209,Seon,AG,Lenzburg,5716,5703,Gemeinde,seon,integriert,,,,,
+4210,Staufen,AG,Lenzburg,4411,5603,Gemeinde,,offen,,,,,
+4221,Abtwil,AG,Muri,1107,5646,Gemeinde,,offen,,,,,
+4222,Aristau,AG,Muri,1655,5628 5630,Gemeinde,,offen,,,,,
+4223,Auw,AG,Muri,2325,5637 5642 5643 5644 6277,Gemeinde,,offen,,,,,
+4224,Beinwil (Freiamt),AG,Muri,1318,5637,Gemeinde,,offen,,,,,
+4226,Besenbüren,AG,Muri,677,5627,Gemeinde,,offen,,,,,
+4227,Bettwil,AG,Muri,736,5618 5632,Gemeinde,,offen,,,,,
+4228,Boswil,AG,Muri,3209,5623 5630 5632,Gemeinde,,offen,,,,,
+4229,Bünzen,AG,Muri,1247,5624,Gemeinde,,offen,,,,,
+4230,Buttwil,AG,Muri,1305,5632,Gemeinde,,offen,,,,,
 4231,Dietwil,AG,Muri,1476,6034 6042,Gemeinde,dietwil,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
+4232,Geltwil,AG,Muri,242,5637,Gemeinde,,offen,,,,,
+4233,Kallern,AG,Muri,419,5625,Gemeinde,,offen,,,,,
+4234,Merenschwand,AG,Muri,3945,5634 5636,Gemeinde,,offen,,,,,
+4235,Mühlau,AG,Muri,1368,5642,Gemeinde,,offen,,,,,
+4236,Muri (AG),AG,Muri,8850,5630,Gemeinde,,offen,,,,,
+4237,Oberrüti,AG,Muri,1631,5647,Gemeinde,,offen,,,,,
+4238,Rottenschwil,AG,Muri,1013,8919,Gemeinde,,offen,,,,,
+4239,Sins,AG,Muri,4561,5643 5645 6034 6275,Gemeinde,,offen,,,,,
+4240,Waltenschwil,AG,Muri,3291,5622,Gemeinde,,offen,,,,,
+4251,Hellikon,AG,Rheinfelden,837,4316 4465,Gemeinde,,offen,,,,,
+4252,Kaiseraugst,AG,Rheinfelden,5985,4303,Gemeinde,,offen,,,,,
+4253,Magden,AG,Rheinfelden,3903,4305 4312,Gemeinde,,offen,,,,,
 4254,Möhlin,AG,Rheinfelden,11351,4313,Stadt,moehlin,integriert,https://m.abfall-gaf.ch/index.php?apid=1451995317,ics,anthrazit (GAF-App),GAF (Unteres Fricktal),"[Claude 22.12.2026] Kalender 2027 publiziert: ICS pro Tour (/appl/ical.php?apid=) bis 30.12.2027 und Text-PDF. Kehricht Süd Di (apid 280182987), Nord Do (apid 376681184); Grüngut Do, Papier/Karton je 6x, Kunststoff Mi 14-täglich; Fronleichnam kein Feiertag. Sammelstellen moehlin.ch und App (apid 833068466). Skript wie schaffhausen.py zusammen mit Rheinfelden (niedrig); weitere GAF-Gemeinden prüfen. Zu prüfen: Sperrgut-Feeds der App sind leer, Sperrgut brennbar wird laut PDF mit dem Hauskehricht abgeholt: Kehricht-Termine auch als bulky_goods eingetragen. Gebiete Süd/Nord (südlich/nördlich der Bahnlinie): keine Strassenzuordnung, nur Hinweis. Auffahrt: Feed enthält zusätzlich den ausgefallenen Do 6.5. (Nord Kehricht, Grüngut), im Skript entfernt (cancelled). Weihnachtsbäume (7.1./14.1.) laufen mit dem Grüngut, nicht separat. Termine 2026 fehlen (ICS nur ab 22.12.2026, start_date 2027-01-01); ICS nur ab heute, ältere kommen aus dem Cache. Stationen aus PDF (Adressen von der App-Seite Sammelstellen; Bata Park nicht übernommen; Grüngut-Bringsystem Leureko und Kadaver nicht erfasst). Skript csv/gaf/gaf.py: weitere GAF-Gemeinden brauchen nur einen Eintrag. Jahresupdate 2028: end_date erweitern, Refresh-PR prüfen, Auffahrt/Feiertage kontrollieren."
+4255,Mumpf,AG,Rheinfelden,1565,4322,Gemeinde,,offen,,,,,
+4256,Obermumpf,AG,Rheinfelden,1090,4324,Gemeinde,,offen,,,,,
+4257,Olsberg,AG,Rheinfelden,366,4304 4305,Gemeinde,,offen,,,,,
 4258,Rheinfelden,AG,Rheinfelden,14034,4303 4310 4313,Stadt,rheinfelden,integriert,https://m.abfall-gaf.ch/index.php?apid=32056794,ics,anthrazit (GAF-App),GAF (Unteres Fricktal),"[Claude 22.12.2026] Kalender 2027 publiziert: ICS pro Tour bis 30.12.2027 und Text-PDF. Kehricht Sektor A und C Mi (apid 976074179, 321652731), Sektor B und Augarten Do (apid 1157728763; Augarten eigener Kalender apid 1766604213); Grüngut Di, Papier/Karton je 6x, Kunststoff Mi 14-täglich; Strassenwähler in der App. Sammelstellen im PDF. Skript zusammen mit Möhlin (niedrig). Zu prüfen: Sektoren A/B/C: Strassenzuordnung nur im Strassenwähler der App (JavaScript), nicht übernommen; Augarten hat einen eigenen (leeren) Kalender apid 1766604213, die Termine kommen aus Sektor B. Sperrgut-Feed leer, Sperrgut wird mit dem Hauskehricht abgeholt: Kehricht-Termine auch als bulky_goods. Auffahrt: Feed enthält zusätzlich den ausgefallenen Do 6.5. (Sektor B), im Skript entfernt. Weihnachtsbäume: Häckseldienst an den Sammelorten Mo 4.1./11.1. als chipping_service mit eigener Beschreibung, übrige Gebiete mit dem Grüngut (5.1./12.1.). Elektroschrott/Leuchtmittel (Fr, Werkhof) und Presscontainer nicht erfasst. Termine 2026 fehlen (ICS nur ab 22.12.2026, start_date 2027-01-01). Stationen aus PDF und App (Feuerwehrmagazin und Landi Frila ohne Adresse). Skript csv/gaf/gaf.py gemeinsam mit Möhlin."
+4259,Schupfart,AG,Rheinfelden,922,4325,Gemeinde,,offen,,,,,
+4260,Stein (AG),AG,Rheinfelden,3660,4332,Gemeinde,,offen,,,,,
+4261,Wallbach,AG,Rheinfelden,2084,4323,Gemeinde,,offen,,,,,
+4262,Wegenstetten,AG,Rheinfelden,1008,4317,Gemeinde,,offen,,,,,
+4263,Zeiningen,AG,Rheinfelden,2604,4314 4315 4323,Gemeinde,,offen,,,,,
+4264,Zuzgen,AG,Rheinfelden,918,4315,Gemeinde,,offen,,,,,
+4271,Aarburg,AG,Zofingen,9040,4600 4663 4665,Gemeinde,,offen,,,,,
+4273,Bottenwil,AG,Zofingen,862,4813 4814,Gemeinde,,offen,,,,,
+4274,Brittnau,AG,Zofingen,4350,4803 4805 6264,Gemeinde,,offen,,,,,
+4275,Kirchleerau,AG,Zofingen,950,5054,Gemeinde,,offen,,,,,
+4276,Kölliken,AG,Zofingen,5133,4813 5742,Gemeinde,,offen,,,,,
+4277,Moosleerau,AG,Zofingen,945,5054,Gemeinde,,offen,,,,,
+4279,Murgenthal,AG,Zofingen,3188,4853 4856 4914 4915,Gemeinde,,offen,,,,,
 4280,Oftringen,AG,Zofingen,15198,4656 4665 4800,Stadt,,recherchiert,https://www.oftringen.ch/entsorgung,pdf+html,Eigenes CMS,erzo,"[Claude 22.12.2026] Neuester Kalender: 2026. Auf der Entsorgungsseite (heute geprüft) ist nur der Abfallkalender 2026 als PDF verlinkt (getMedById.cfm?medId=205763). Der Kalender für 2027 ist noch nicht publiziert, nur Grünabfuhr-Vignetten 2027 werden erwähnt. Einzelne Feiertagsverschiebungen stehen als HTML-Text auf der Seite. Weiterhin auf 2027 warten. Ein ICS habe ich nicht gesehen. || [Claude 22.12.2026] Neuester Kalender: 2026 (Text-PDF, Monatsraster). Nord: Kehricht Mo, Grüngut Do; Süd: Kehricht Di, Grüngut Fr; Papier 4x Fr, kein Karton. 4 Quartiersammelstellen (HTML). Auf 2027 warten, dann Regel-Config (niedrig)."
+4281,Reitnau,AG,Zofingen,1663,5056 5057,Gemeinde,,offen,,,,,
 4282,Rothrist,AG,Zofingen,9979,4802 4852,Stadt,rothrist,integriert,https://www.rothrist.ch/_doc/7344385,pdf,i-web,erzo,"[Claude 22.12.2026] Abfallkalender 2027 publiziert (Text-PDF, /abfalldaten leer). Kehricht Nord Di, Süd Fr; Grüngut Mo 25.1., dann wöchentlich 22.2.–6.12. (Oster-/Pfingstmontag ersatzlos); Papier 3.3., 2.6., 1.9., 1.12. Kehricht-Verschiebungen nur als News, Karfreitag 26.3. (Süd) offen. Eine Sammelstelle beim Gemeindehaus. Zu prüfen: Kehricht-Ersatz für Neujahr (Fr 1.1.) und Karfreitag (Fr 26.3., Süd) steht nicht im PDF, in der Config ausgelassen, Verschiebung in News/Website prüfen. Sperrgut (Klein-/Grobsperrgut mit Marke) als bulky_goods am Kehrichttag angenommen. Häckseltour (ab 13.4./ab 23.11.) ohne Enddatum nicht übernommen. Zweite Sammelstelle SPAR (Glas, Dosen) aufgenommen, Adresse nicht im PDF. Gemeindehaus-Adresse nicht im PDF. Zonen Nord/Süd nur als nördlicher/südlicher Dorfteil beschrieben (keine Strassenliste). Kalender-PDF per _doc-ID, ändert jährlich."
+4283,Safenwil,AG,Zofingen,4629,5745,Gemeinde,,offen,,,,,
+4284,Staffelbach,AG,Zofingen,1398,5053,Gemeinde,,offen,,,,,
+4285,Strengelbach,AG,Zofingen,5080,4802,Gemeinde,,offen,,,,,
+4286,Uerkheim,AG,Zofingen,1442,4812 4813,Gemeinde,,offen,,,,,
+4287,Vordemwald,AG,Zofingen,2026,4803 4852,Gemeinde,,offen,,,,,
+4288,Wiliberg,AG,Zofingen,175,5058,Gemeinde,,offen,,,,,
 4289,Zofingen,AG,Zofingen,13054,4800 4812 4814,Stadt,zofingen,integriert,https://www.zofingen.ch/public/upload/assets/20150/Abfallkalender_2027.pdf,pdf,GOViS,erzo,"[Claude 22.12.2026] Abfallkalender 2027 publiziert (Text-PDF, Tabelle mit Einzeldaten, Ausnahmen rot). Kehricht/Sperrgut Zone 1 Mo (Pfingstmontag→Mi 19.5.), Zone 2 Fr (Karfreitag→Do 25.3.), Bottenstein Mi ca. alle 4 Wochen; Grüngut Di (44x), Papier an 6 Mi, Christbäume 12.1. Zonen nur als Karte. 10 Sammelstellen im PDF. Zu prüfen: Zonen 1/2 nur als Karte (Grafik), Bottenstein als eigenes Gebiet am Mittwoch (ca. alle 4 Wochen, Daten explizit). Neujahr (Fr 1.1.) Zone 2 ohne Ersatz laut Kalender. Grüngut 44 Termine laut Tabelle, 12.1. gleichzeitig Christbaumabfuhr. Papier und Karton gemeinsam (Mi) als paper und cardboard. Nicht übernommen: Kleidersammlung 22.-29.4., Clean-up Day 17.+18.9., Repair Café, Kleider-/Spielzeugbörse. Sammelstellen 7, 8, 10 (nur Kehricht) nicht aufgenommen. Adressen der Sammelstellen MZH, Forstacker, Untere Promenade, Schulhaus Mühlethal nicht im PDF. Datumsraster per pdfplumber (Position und Farbe) gelesen."
+4303,Böttstein,AG,Zurzach,4428,5314 5315,Gemeinde,,offen,,,,,
+4304,Döttingen,AG,Zurzach,4525,5312,Gemeinde,,offen,,,,,
+4305,Endingen,AG,Zurzach,2758,5304 5305,Gemeinde,,offen,,,,,
+4306,Fisibach,AG,Zurzach,595,5467,Gemeinde,,offen,,,,,
+4307,Full-Reuenthal,AG,Zurzach,1021,5324,Gemeinde,,offen,,,,,
+4309,Klingnau,AG,Zurzach,3710,5313 5322,Gemeinde,,offen,,,,,
+4310,Koblenz,AG,Zurzach,1835,5322,Gemeinde,,offen,,,,,
+4311,Leibstadt,AG,Zurzach,1639,5325,Gemeinde,,offen,,,,,
+4312,Lengnau (AG),AG,Zurzach,2944,5426,Gemeinde,,offen,,,,,
+4313,Leuggern,AG,Zurzach,2442,5316 5317,Gemeinde,,offen,,,,,
+4314,Mellikon,AG,Zurzach,227,5465,Gemeinde,,offen,,,,,
+4318,Schneisingen,AG,Zurzach,1551,5425,Gemeinde,,offen,,,,,
+4319,Siglistorf,AG,Zurzach,871,5462,Gemeinde,,offen,,,,,
+4320,Tegerfelden,AG,Zurzach,1326,5306,Gemeinde,,offen,,,,,
+4324,Zurzach,AG,Zurzach,8346,5323 5330 5332 5333 5334 5463 5464 5466,Gemeinde,,offen,,,,,
 3101,Appenzell,AI,,6191,9050 9056,Gemeinde,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,"Innerer Landesteil (Bezirke Appenzell, Schwende-Rüte, Schlatt-Haslen, Gonten); Gebiete = Ortsteile; ICS der A-Region-App"
 3102,Gonten,AI,,1480,9050 9108,Gemeinde,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,Teil der Region appenzell (Innerer Landesteil der A-Region)
 3104,Schlatt-Haslen,AI,,1091,9050 9052 9053 9054 9055 9056 9108,Gemeinde,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,Teil der Region appenzell (Innerer Landesteil der A-Region)
@@ -461,15 +641,27 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 2701,Basel,BS,,180097,4001 4031 4051 4052 4053 4054 4055 4056 4057 4058 4059,Stadt,basel,integriert,https://data.bs.ch/explore/dataset/100096/,api,data.bs.ch,,Abfuhrtermine und Recyclingstationen als Open Data (data.bs.ch); Abfuhrzonen A–H
 2702,Bettingen,BS,,1286,4126,Gemeinde,bettingen,integriert,https://www.bs.ch/bettingen/leben-und-mobilitaet/abfall,ics+pdf,bs.ch,Werkhof Riehen,"Werkhof Riehen entsorgt für Bettingen, Bettingen gehört zur Abfallzone 2 von Riehen (Daten aus den ICS von Riehen); www.bettingen.ch aus der Cloud nicht erreichbar, Website unter bs.ch/bettingen"
 2703,Riehen,BS,,22774,4058 4125,Stadt,riehen,integriert,https://www.riehen.ch/abfallwirtschaft/abfallkalender/,ics+pdf,Weblication,Werkhof Riehen,"ICS pro Jahr und Zone (Abfallkalender-<Jahr>-Zone-<1|2>.ics), wiederkehrende Termine mit Ausnahmen (teilweise ohne SUMMARY); Sperrgut mit Kehricht, Karton mit Papier"
+2008,Châtillon (FR),FR,La Broye,549,1473,Gemeinde,,offen,,,,,
+2011,Cugy (FR),FR,La Broye,2067,1482 1483,Gemeinde,,offen,,,,,
 2022,Gletterens,FR,La Broye,1156,1544,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Gletterens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Nicht abbildbar: Déchèterie. Keine Abfuhrtermine 2027 (nur Feiertage)"
+2025,Lully (FR),FR,La Broye,1239,1470,Gemeinde,,offen,,,,,
+2029,Montagny (FR),FR,La Broye,3105,1562 1774 1775 1776,Gemeinde,,offen,,,,,
+2035,Nuvilly,FR,La Broye,493,1485,Gemeinde,,offen,,,,,
+2038,Prévondavaux,FR,La Broye,108,1410,Gemeinde,,offen,,,,,
 2041,Saint-Aubin (FR),FR,La Broye,2106,1566,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Saint-Aubin,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Saint-Aubin»: bulky_goods 150, waste 52. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
+2043,Sévaz,FR,La Broye,324,1541,Gemeinde,,offen,,,,,
+2044,Surpierre,FR,La Broye,1259,1525 1527 1528 1529 1534,Gemeinde,,offen,,,,,
 2045,Vallon,FR,La Broye,537,1565,Gemeinde,vallon,integriert,https://www.memodechets.ch/MemoDechets/Vallon,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: waste 52. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 52. Stationen 1. Zu prüfen: PLZ 1565 aus der MEMODéchets-Ortsangabe angenommen; nicht übernommen: Déchèterie. Station: Déchèterie de Grandcour (VD, ohne BFS-Filter). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+2050,Les Montets,FR,La Broye,1587,1483 1484 1534,Gemeinde,,offen,,,,,
 2051,Delley-Portalban,FR,La Broye,1349,1567 1568,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Delley-Portalban,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2053,Belmont-Broye,FR,La Broye,6287,1563 1564 1580 1772 1773 1776,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Belmont-Broye-,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Belmont-Broye ////»: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2054,Estavayer,FR,La Broye,10812,1470 1473 1475 1486 1489 1541 1542,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Estavayer,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2055,Cheyres-Châbles,FR,La Broye,2545,1468 1474,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Cheyres-Chables,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+2056,Fétigny-Ménières,FR,La Broye,1738,1532 1533,Gemeinde,,offen,,,,,
 2063,Billens-Hennens,FR,La Glâne,910,1681,Gemeinde,,ungeeignet,https://www.memodechets.ch/MemoDechets/Billens-Hennens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Billens-Hennens»: bulky_goods 8; «Billens-Hennens - Default»: bulky_goods 8. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Billens-Hennens: nur Sperrgut (8 Termine) und Déchèterie (3), keine regelmässige Abfuhr. Nicht integriert. Stand 20.12.2026, Zieljahr 2027."
+2067,Le Châtelard,FR,La Glâne,362,1689,Gemeinde,,offen,,,,,
 2068,Châtonnaye,FR,La Glâne,852,1553,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Chatonnaye,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+2079,Grangettes,FR,La Glâne,214,1686,Gemeinde,,offen,,,,,
 2086,Massonnens,FR,La Glâne,605,1692,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Massonnens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Nicht abbildbar: Déchèterie. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2087,Mézières (FR),FR,La Glâne,1217,1680 1684,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Mezieres-MEMOdechets-2026,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Mézières - MEMOdéchets 2026»: keine; «Mézières - MEMOdéchets 2027»: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2096,Romont (FR),FR,La Glâne,6276,1680,Gemeinde,romont-fr,integriert,https://www.memodechets.ch/MemoDechets/Romont,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Romont»: organic 1, waste 104. Unvollständig: organic bis 01/2027. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Gruppe MEMODéchets 2, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id>; Wochentage und Rhythmus der Tour 2027 gegen dieselbe Tour 2026 verglichen (identisch), das PDF memodechets.ch/PDF/<Slug>.2027.pdf ist ein Grafik-Kalender (Termine nicht als Text lesbar, bei Val-de-Charmey Kehrichttage Mo und Di visuell bestätigt). Termine 2027 (alle Gebiete): waste 104. Stationen 1. Zu prüfen: Nur Kehricht (Di und Fr); Déchets de jardin (Typ 20, Weihnachtsbaum-Abholung 7.1.) verworfen. Keine Papier-/Grünabfuhr in der Quelle. Region-Key romont-fr wegen Romont BE (BFS 442). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
@@ -482,6 +674,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 2117,Villaz,FR,La Glâne,2421,1680 1690 1691,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Villaz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2121,Haut-Intyamon,FR,La Gruyère,1772,1669,Gemeinde,haut-intyamon,integriert,https://www.memodechets.ch/MemoDechets/Haut-Intyamon,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: waste 52. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 52. Stationen 1. Zu prüfen: PLZ 1669 aus der MEMODéchets-Ortsangabe angenommen; nicht übernommen: Déchèterie. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2122,Pont-en-Ogoz,FR,La Gruyère,2050,1643 1644 1645,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Pont-en-Ogoz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+2123,Botterens,FR,La Gruyère,748,1652,Gemeinde,,offen,,,,,
 2124,Broc,FR,La Gruyère,2957,1636 1653,Gemeinde,broc,integriert,https://www.memodechets.ch/MemoDechets/Broc,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: waste 52. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 52. Stationen keine (keine Öl/Glas/Metall/Textil-Punkte in MEMODéchets). Zu prüfen: PLZ 1636 aus der MEMODéchets-Ortsangabe angenommen. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2125,Bulle,FR,La Gruyère,27276,1630 1635 1661,Stadt,,recherchiert,https://www.memodechets.ch/MemoDechets/Bulle,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: 2 Tourneen: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2128,Châtel-sur-Montsalvens,FR,La Gruyère,354,1653,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Chatel-sur-Montsalvens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
@@ -490,6 +683,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 2131,Echarlens,FR,La Gruyère,823,1628 1646,Gemeinde,echarlens,integriert,https://www.memodechets.ch/MemoDechets/Echarlens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: waste 52. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 52. Stationen 1. Zu prüfen: PLZ 1646 aus der MEMODéchets-Ortsangabe angenommen. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2134,Grandvillard,FR,La Gruyère,925,1666,Gemeinde,grandvillard,integriert,https://www.memodechets.ch/MemoDechets/Grandvillard,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: waste 52. Nicht abbildbar: Couche-culotte, Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 52. Stationen 1. Zu prüfen: PLZ 1666 aus der MEMODéchets-Ortsangabe angenommen; nicht übernommen: Couche-culotte, Déchèterie. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2135,Gruyères,FR,La Gruyère,2353,1635 1636 1661 1663,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Gruyeres,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+2137,Hauteville,FR,La Gruyère,750,1634 1647 1648,Gemeinde,,offen,,,,,
 2138,Jaun,FR,La Gruyère,659,1637 1656 1657 1716,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Jaun,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Nicht abbildbar: Déchèterie. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2140,Marsens,FR,La Gruyère,2093,1633,Gemeinde,,ungeeignet,https://www.memodechets.ch/MemoDechets/Marsens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: chipping_service 152. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Marsens: nur Déchèterie-Öffnungszeiten (152 Termine) und «Tournée spéciale branches» (152 Termine, di/do/sa = Öffnungszeiten Dépôt de branches laut PDF), kein Kehricht, keine regelmässige Abfuhr. Nicht integriert. Stand 20.12.2026, Zieljahr 2027."
 2143,Morlon,FR,La Gruyère,790,1638,Gemeinde,morlon,integriert,https://www.memodechets.ch/MemoDechets/Morlon,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 131, waste 52. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 52. Stationen 4. Zu prüfen: PLZ 1638 aus der MEMODéchets-Ortsangabe angenommen. «Déchets compostables» (131 Termine, Di/Do/Sa) sind die Öffnungszeiten der Déchetterie verte laut PDF, nicht übernommen. Stationen: Déchèterien und Eco-points in Bulle (Morlon nutzt diese laut PDF), ohne BFS-Filter. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
@@ -497,6 +691,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 2147,Pont-la-Ville,FR,La Gruyère,649,1649,Gemeinde,pont-la-ville,integriert,https://www.memodechets.ch/MemoDechets/Pont-la-Ville,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 4, cardboard 13. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: bulky_goods 4, cardboard 13. Stationen 1. Zu prüfen: PLZ 1649 aus der MEMODéchets-Ortsangabe angenommen. Nur Carton propre (alle 4 Wochen, 13 Termine) und Sperrgut (4); Kehricht in Moloks (keine Haustürabfuhr). Grenzfall, bei Bedarf entfernen. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2148,Riaz,FR,La Gruyère,2924,1628 1632,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Riaz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2149,La Roche,FR,La Gruyère,2083,1634 1733,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/La-Roche,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Nicht abbildbar: Déchèterie. Keine Abfuhrtermine 2027 (nur Feiertage)"
+2152,Sâles,FR,La Gruyère,1478,1625 1626 1627,Gemeinde,,offen,,,,,
 2153,Sorens,FR,La Gruyère,1125,1642,Gemeinde,sorens,integriert,https://www.memodechets.ch/MemoDechets/Sorens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 101, waste 52. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 52. Stationen 1. Zu prüfen: PLZ 1642 aus der MEMODéchets-Ortsangabe angenommen; nicht übernommen: Déchèterie. «Déchets de jardin» (101 Termine) sind die Öffnungszeiten der Déchèterie (Mi, Sa) laut PDF, nicht übernommen. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2155,Vaulruz,FR,La Gruyère,1115,1627 1628 1630,Gemeinde,vaulruz,integriert,https://www.memodechets.ch/MemoDechets/Vaulruz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 63, waste 52. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 52. Stationen 1. Zu prüfen: PLZ 1627 aus der MEMODéchets-Ortsangabe angenommen; nicht übernommen: Déchèterie. «Déchets encombrants» (63 Termine) sind die Öffnungszeiten der Sperrgut-Mulde (Sa, 1. Di) laut PDF, nicht übernommen. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2160,Vuadens,FR,La Gruyère,2580,1628 1630,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Vuadens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Nicht abbildbar: Déchèterie. Keine Abfuhrtermine 2027 (nur Feiertage)"
@@ -516,8 +711,10 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 2208,Matran,FR,La Sarine,2094,1753,Gemeinde,matran,integriert,https://www.memodechets.ch/MemoDechets/Matran,api,MEMODéchets,,"[Claude 23.12.2026] Integriert. || [Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 3, organic 1, waste 52. Unvollständig: bulky_goods bis 10/2027, organic bis 01/2027. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 2211,Neyruz (FR),FR,La Sarine,2874,1740,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Neyruz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Neyruz»: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2216,Pierrafortscha,FR,La Sarine,148,1723,Gemeinde,pierrafortscha,integriert,https://www.memodechets.ch/MemoDechets/Pierrafortscha-francais,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: 2 Tourneen: waste 26. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 26. Stationen 1. Zu prüfen: PLZ 1723 aus der MEMODéchets-Ortsangabe angenommen. Zwei Seiten (deutsch/französisch) mit identischen Terminen, die französische übernommen. Station: Déchèterie Marly (ohne BFS-Filter). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+2220,Le Mouret,FR,La Sarine,3326,1724 1734,Gemeinde,,offen,,,,,
 2226,Treyvaux,FR,La Sarine,1643,1724 1733,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Treyvaux,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2228,Villars-sur-Glâne,FR,La Sarine,12644,1752,Stadt,villars-sur-glane,integriert,https://www.memodechets.ch/MemoDechets/Villars-sur-Glane,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 42, paper+cardboard 52, waste 104. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (PR Gruppe MEMODéchets, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id> je Zone, 2027 gegen PDF «Mes déchets 2027» (memodechets.ch/PDF/<Slug>.2027.pdf) stichprobenartig abgeglichen. Termine 2027: waste 104 (Sacs orange, Di und Fr), paper+cardboard je 52 (Mi), organic 42 (Do). Stationen 6. Zu prüfen: Papier und Carton wöchentlich laut Quelle (PDF: «le mercredi selon plan annuel»); Verre, PET etc. nur als Stationen-Icons. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+2230,Villarsel-sur-Marly,FR,La Sarine,71,1723 1724,Gemeinde,,offen,,,,,
 2233,Hauterive (FR),FR,La Sarine,2674,1725 1730,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Hauterive-FR,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2234,La Brillaz,FR,La Sarine,2239,1745 1754 1756,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/La-Brillaz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Nicht abbildbar: Déchèterie. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2235,La Sonnaz,FR,La Sarine,1481,1782,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/La-Sonnaz-Commune-de-La-Sonnaz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «La Sonnaz - Commune de La Sonnaz»: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
@@ -528,33 +725,83 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 2250,Courgevaux,FR,See,1431,1796 3280,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Courgevaux,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2254,Courtepin,FR,See,5847,1583 1783 1784 1791 1795 3212,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Courtepin,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: 2 Tourneen: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2257,Cressier (FR),FR,See,1120,1785,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Cressier,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Cressier»: keine; «Cressier - Cressier»: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+2258,Fräschels,FR,See,435,3284,Gemeinde,,offen,,,,,
+2261,Greng,FR,See,179,3280,Gemeinde,,offen,,,,,
+2262,Gurmels,FR,See,5139,1792 3179 3205 3206 3212 3213 3214,Gemeinde,,offen,,,,,
+2265,Kerzers,FR,See,5546,3207 3210,Gemeinde,,offen,,,,,
+2266,Kleinbösingen,FR,See,698,3213,Gemeinde,,offen,,,,,
+2271,Meyriez,FR,See,586,3280,Gemeinde,,offen,,,,,
+2272,Misery-Courtion,FR,See,2393,1721,Gemeinde,,offen,,,,,
+2274,Muntelier,FR,See,1020,3286,Gemeinde,,offen,,,,,
 2275,Murten,FR,See,9525,1595 1793 1794 1795 3215 3280 3285,Gemeinde,murten,integriert,https://www.memodechets.ch/MemoDechets/Murten-Morat-Stadt,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Murten / Morat», 18 Tourneen: cardboard 6, chipping_service 5, organic 40, waste 55. Unvollständig: chipping_service bis 10/2027. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Gruppe MEMODéchets 2, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id>; Wochentage und Rhythmus der Tour 2027 gegen dieselbe Tour 2026 verglichen (identisch), das PDF memodechets.ch/PDF/<Slug>.2027.pdf ist ein Grafik-Kalender (Termine nicht als Text lesbar, bei Val-de-Charmey Kehrichttage Mo und Di visuell bestätigt). Termine 2027 (alle Gebiete): cardboard 52, chipping_service 45, organic 362, waste 494. Stationen 2. Zu prüfen: 9 Gebiete (Murten Stadt plus 8 Ortsteile), je zwei Sprachvarianten der Tour (Ortsteil-/Localite-Seiten), nur die deutsche übernommen, französische Duplikate (Buchslen) stichprobenartig als identisch geprüft. PLZ pro Ortsteil aus dem Ortschaftenverzeichnis (Buchslen mit 3280 angenommen). Astabfuhr: 5 Termine. Karton nur in Murten Stadt, Murten Stadt Kehricht Di und Fr (Mo 1x als Feiertagsverschiebung), übrige Ortsteile Do; Clavaleyres alle 2 Wochen. Déchèterie Münchenwiler liegt ausserhalb (nicht übernommen). Gemeinde Murten umfasst seit der Fusion auch Clavaleyres (2022); Strasse -> Ortsteil entfällt (Ortsteilwahl). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+2276,Ried bei Kerzers,FR,See,1285,3210 3216,Gemeinde,,offen,,,,,
 2284,Mont-Vully,FR,See,4551,1786 1787 1788 1789 3236,Gemeinde,mont-vully,integriert,https://www.memodechets.ch/MemoDechets/Mont-Vully,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 23, organic 45, waste 51. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (PR Gruppe MEMODéchets, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id> je Zone, 2027 gegen PDF «Mes déchets 2027» (memodechets.ch/PDF/<Slug>.2027.pdf) stichprobenartig abgeglichen. Termine 2027: waste 51 (Mo), organic 45 (Di). Stationen 2. Zu prüfen: «Déchets encombrants» (23 Samstagstermine in der Tour) sind laut PDF Öffnungstage der Déchèterien (1. Sa Sugiez, 3. Sa Lugnorre), nicht übernommen. PLZ 1786 (Gemeinde hat auch 1787 bis 1789). Gemeinde hat mehrere Dörfer, aber eine Tour für alle. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2292,Brünisried,FR,Sense,738,1719,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Brunisried,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2293,Düdingen,FR,Sense,9333,1700 3186,Gemeinde,duedingen,integriert,https://www.memodechets.ch/MemoDechets/Dudingen,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: 4 Tourneen: organic 43, paper+cardboard 43, waste 38. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (PR Gruppe MEMODéchets, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id> je Zone, 2027 gegen PDF «Mes déchets 2027» (memodechets.ch/PDF/<Slug>.2027.pdf) stichprobenartig abgeglichen. Termine 2027: Zonen 1 bis 4: waste 52 (Fr) / 52 (Di) / 24 (1. und 3. Di) / 24 (2. und 4. Di), paper+cardboard je 17, organic 43 (Mo). Stationen 2. Zu prüfen: Die Seite «Zonen 1 - 4» (Tour 4166) enthält die Freitagsabfuhr, als Zone 1 abgeleitet (PDF: Kehricht jeden Freitag für Quartiere ...). Papier/Karton am Mittwoch (Sammlung für Gewerbe und Industrie, jeden 2. Mittwoch) bewusst verworfen. Papier: Mo für Zonen 2 bis 4, Di für Zone 1 (PDF). Neujahr (Fr 1.1.) in Zone 1 ohne Ersatztermin im Kalender 2027. Strasse->Zone-Zuordnung fehlt (Quartierlisten nur im PDF). Zonen- und Quartiernamen der Tours stammen nur aus dem PDF, keine Adresssuche. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2294,Giffers,FR,Sense,1718,1735,Gemeinde,giffers,integriert,https://www.memodechets.ch/MemoDechets/Giffers,api,MEMODéchets,,"[Claude 23.12.2026] Integriert. Zu prüfen: Häckseldienst am 16.8.2027 fehlt bei der Nachbargemeinde Tentlingen (Guide 2027 von Giffers noch nicht online). || [Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 12, metal 4, waste 52. Unvollständig: metal bis 09/2027. Nicht abbildbar: Appareils électriques et électroniques, Pneus, Souche et tronc d'arbre. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 2295,Bösingen,FR,Sense,3336,3178 3184 3185,Gemeinde,boesingen,integriert,https://www.memodechets.ch/MemoDechets/Bosingen,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: paper 6, waste 52. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Gruppe MEMODéchets 2, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id>; Wochentage und Rhythmus der Tour 2027 gegen dieselbe Tour 2026 verglichen (identisch), das PDF memodechets.ch/PDF/<Slug>.2027.pdf ist ein Grafik-Kalender (Termine nicht als Text lesbar, bei Val-de-Charmey Kehrichttage Mo und Di visuell bestätigt). Termine 2027 (alle Gebiete): paper 6, waste 52. Stationen 1. Zu prüfen: Karton in MEMODéchets nicht aufgeführt. Ersatztermine bei Feiertagen (Mi statt Do) stammen aus der Quelle. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+2296,Heitenried,FR,Sense,1413,1714,Gemeinde,,offen,,,,,
 2299,Plaffeien,FR,Sense,3729,1716 1719 1738,Gemeinde,plaffeien,integriert,https://www.memodechets.ch/MemoDechets/Plaffeien,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 4, organic 40, waste 52. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Gruppe MEMODéchets 2, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id>; Wochentage und Rhythmus der Tour 2027 gegen dieselbe Tour 2026 verglichen (identisch), das PDF memodechets.ch/PDF/<Slug>.2027.pdf ist ein Grafik-Kalender (Termine nicht als Text lesbar, bei Val-de-Charmey Kehrichttage Mo und Di visuell bestätigt). Termine 2027 (alle Gebiete): bulky_goods 4, organic 40, waste 52. Stationen 8. Zu prüfen: Déchèterie (Typ 99, Öffnungstage Mi und Sa) nicht übernommen. Grünabfuhr Mo, im Winter alle 4-5 Wochen (Lücken 28/35 Tage) laut Quelle, Sperrgut 4 Termine (Mo). Seite listet 245 Sammelstellen des ganzen Kantons, gefiltert auf BFS 2299. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2300,Plasselb,FR,Sense,1099,1716 1737,Gemeinde,plasselb,integriert,https://www.memodechets.ch/MemoDechets/Plasselb,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: waste 52. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 52. Stationen 1. Zu prüfen: PLZ 1737 aus der MEMODéchets-Ortsangabe angenommen. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 2301,Rechthalten,FR,Sense,1161,1718 1735,Gemeinde,rechthalten,integriert,https://www.memodechets.ch/MemoDechets/Rechthalten,api,MEMODéchets,,"[Claude 23.12.2026] Integriert. || [Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 1, cardboard 26, metal 1, organic 4, paper 12, waste 52. Unvollständig: bulky_goods bis 04/2027, metal bis 04/2027, organic bis 10/2027. Nicht abbildbar: Appareils électriques et électroniques, Électrique et électronique froid. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 2303,St. Silvester,FR,Sense,1062,1724 1734 1736,Gemeinde,st-silvester,integriert,https://www.memodechets.ch/MemoDechets/St-Silvester-Gemeinde-St-Silvester,api,MEMODéchets,,"[Claude 23.12.2026] Integriert. || [Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «St. Silvester - Gemeinde St. Silvester»: chipping_service 4, waste 52. Unvollständig: chipping_service bis 10/2027. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
+2304,St. Ursen,FR,Sense,1389,1715 1717 1718,Gemeinde,,offen,,,,,
 2305,Schmitten (FR),FR,Sense,4303,1712 1713 3182 3185,Gemeinde,schmitten-fr,integriert,https://www.memodechets.ch/MemoDechets/Schmitten,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Schmitten»: bulky_goods 12, chipping_service 4, waste 52. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Gruppe MEMODéchets 2, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id>; Wochentage und Rhythmus der Tour 2027 gegen dieselbe Tour 2026 verglichen (identisch), das PDF memodechets.ch/PDF/<Slug>.2027.pdf ist ein Grafik-Kalender (Termine nicht als Text lesbar, bei Val-de-Charmey Kehrichttage Mo und Di visuell bestätigt). Termine 2027 (alle Gebiete): bulky_goods 12, chipping_service 4, waste 52. Stationen 1. Zu prüfen: Déchèterie (Typ 99) nicht übernommen. Encombrants combustibles monatlich Sa (Typ 33). Astabfuhr 4 Termine (Di und Mi). Keine Grünabfuhr in der Quelle. Region-Key schmitten-fr wegen Schmitten GR. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+2306,Tafers,FR,Sense,8030,1700 1712 1713 1714 1715 1717 3182 3185,Gemeinde,,offen,,,,,
 2307,Tentlingen,FR,Sense,1374,1734,Gemeinde,tentlingen,integriert,https://www.memodechets.ch/MemoDechets/Tentlingen,api,MEMODéchets,,"[Claude 23.12.2026] Integriert. Kehricht fällt an Auffahrt und Fronleichnam 2027 ohne Ersatz aus (2026 am Vortag). || [Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: 2 Tourneen: bulky_goods 11, metal 4, organic 46, waste 50. Unvollständig: metal bis 09/2027. Nicht abbildbar: Pneus, Souche et tronc d'arbre, Électrique et électronique froid. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 2308,Ueberstorf,FR,Sense,2417,3175 3182,Gemeinde,ueberstorf,integriert,https://www.memodechets.ch/MemoDechets/Ueberstorf,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: paper+cardboard 12, waste 78. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Gruppe MEMODéchets 2, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id>; Wochentage und Rhythmus der Tour 2027 gegen dieselbe Tour 2026 verglichen (identisch), das PDF memodechets.ch/PDF/<Slug>.2027.pdf ist ein Grafik-Kalender (Termine nicht als Text lesbar, bei Val-de-Charmey Kehrichttage Mo und Di visuell bestätigt). Termine 2027 (alle Gebiete): cardboard 24, paper 24, waste 78. Stationen 2. Zu prüfen: Zwei Gebiete beim Kehricht abgeleitet aus Hinweis «Hostettle alle 2 Wochen» (Typ 109, Mi alle 14 Tage) und Typ 98 (Mi wöchentlich) ohne Hinweis = Ueberstorf; Papier und Karton (Typ 11, 1. Mo im Monat) in beiden Gebieten. Strasse/Ortsteil -> Gebiet nicht geprüft (wer ausser Hostettle 14-täglich hat?). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+2309,Wünnewil-Flamatt,FR,Sense,5848,3175 3184 3185,Gemeinde,,offen,,,,,
 2321,Attalens,FR,La Veveyse,3690,1616 1617 1808,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Attalens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2323,Bossonnens,FR,La Veveyse,1661,1615,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Bossonnens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+2325,Châtel-Saint-Denis,FR,La Veveyse,8931,1618 1619,Gemeinde,,offen,,,,,
+2328,Granges (Veveyse),FR,La Veveyse,1012,1614,Gemeinde,,offen,,,,,
 2333,Remaufens,FR,La Veveyse,1462,1617 1618,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Remaufens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+2335,Saint-Martin (FR),FR,La Veveyse,1059,1609,Gemeinde,,offen,,,,,
 2336,Semsales,FR,La Veveyse,1591,1623 1627 1630,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Semsales,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Nicht abbildbar: Déchèterie. Keine Abfuhrtermine 2027 (nur Feiertage)"
 2337,Le Flon,FR,La Veveyse,1221,1699,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Le-Flon,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 62, waste 352. Unvollständig: organic bis 10/2027. Nicht abbildbar: Déchèterie. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
+2338,La Verrerie,FR,La Veveyse,1323,1611 1624,Gemeinde,,offen,,,,,
+6601,Aire-la-Ville,GE,,1161,1288,Gemeinde,,offen,,,,,
+6602,Anières,GE,,2589,1247,Gemeinde,,offen,,,,,
+6603,Avully,GE,,1758,1237,Gemeinde,,offen,,,,,
+6604,Avusy,GE,,1425,1236 1285,Gemeinde,,offen,,,,,
+6605,Bardonnex,GE,,2528,1257 1258,Gemeinde,,offen,,,,,
+6606,Bellevue,GE,,4111,1293,Gemeinde,,offen,,,,,
+6607,Bernex,GE,,11134,1232 1233 1236 1286,Gemeinde,,offen,,,,,
 6608,Carouge (GE),GE,,22783,1227,Stadt,carouge,integriert,https://www.carouge.ch/sites/default/files/2026-11/2027-01-01-vdc-calendrier-collecte-dechets-1.pdf,pdf,eigenes PDF,,"Zonen rouge/jaune/verte ab 1.1.2027 (Karte/Adressliste: carouge.ch/dechets-zones, Google My Maps, nicht übernommen). Zu prüfen (20.12.2026): Glas/PET nicht übernommen (keine Abfallart); Encombrants nur auf Termin (carouge.ch/encombrants), Weihnachtsbäume 4.-29.1.2027 nicht übernommen; Zone verte: Feiertagstabelle meldet «Levée supprimée» für Ordures ménagères am Pfingstmontag, obwohl die Zone montags keine Abfuhr hat (Tabellenfehler?), keine Wirkung; Kalender gilt nur für 2027, im Jahresupdate neues PDF lesen; Stationen aus SITG (18 Écopoints/ESREC Praille, Skript csv/carouge/carouge_stationen.py, nicht in generate_csvs.sh), gegen Écopoint-Liste der Stadt nur grob abgeglichen (PDF nennt Standorte ohne Hausnummern); PLZ 1227 überall."
+6609,Cartigny,GE,,1063,1236,Gemeinde,,offen,,,,,
+6610,Céligny,GE,,837,1298,Gemeinde,,offen,,,,,
+6611,Chancy,GE,,1653,1237 1284 1285,Gemeinde,,offen,,,,,
 6612,Chêne-Bougeries,GE,,14947,1224 1231,Stadt,chene-bougeries,integriert,https://chene-bougeries.ch/download/297/proprete-et-dechets/88937/calendrier-des-levees-des-dechets-2027.pdf,pdf,Eigenes CMS,,"[Claude 22.12.2026] Kalender 2027 publiziert (Text-PDF, 32 Seiten, Regeln als Text auf S. 3, Abfallarten im Kalender nur als Symbole). Ein Gebiet: Ordures Mo/Mi/Fr (nicht 1.1., Karfreitag, Oster-/Pfingstmontag), Gartenabfälle Di/Do (Jan/Feb nur Di, nicht 6.5.), Papier/Karton Mi, Küchenabfälle Fr, Encombrants 1./3. Do, Glas 4. Do, Christbäume 5./12.1. Stationen aus SITG GOL_DECHETTERIE (COMMUNE «Chêne-bougeries», 7 communal). Aufwand niedrig (Regel-Config). Zu prüfen: Gebiet = ganze Gemeinde (eine Zone). Glas (4. Do) nicht übernommen (keine Abfallart). Küchen- und Gartenabfälle zusammen als organic. Aus den Monatsseiten (Symbole) übernommen: Ersatz Sa 27.3. (Ordures, für Karfreitag), Di 18.5. (Ordures, für Pfingstmontag), Encombrants 13.5. und 20.5. (Do 6.5. Auffahrt fällt aus), Sapins-Symbol Mo 27.12. als organic. Symbole nur per Sicht geprüft. Stationen: 7 communal aus SITG (csv/ge-communes/ge_communes_stationen.py), Privatstandorte weggelassen. Jahresupdate: Kalender neu laden (URL enthält Jahr)."
+6613,Chêne-Bourg,GE,,9747,1225,Gemeinde,,offen,,,,,
+6614,Choulex,GE,,1232,1244,Gemeinde,,offen,,,,,
+6615,Collex-Bossy,GE,,1673,1239 1290,Gemeinde,,offen,,,,,
+6616,Collonge-Bellerive,GE,,8655,1222 1245,Gemeinde,,offen,,,,,
+6617,Cologny,GE,,6147,1223,Gemeinde,,offen,,,,,
+6618,Confignon,GE,,4565,1228 1232,Gemeinde,,offen,,,,,
+6619,Corsier (GE),GE,,2270,1246,Gemeinde,,offen,,,,,
+6620,Dardagny,GE,,1846,1283,Gemeinde,,offen,,,,,
 6621,Genève,GE,,211152,1201 1202 1203 1204 1205 1206 1207 1208 1209 1213 1218 1227 1292,Stadt,geneve,integriert,https://www.geneve.ch/document/reports-levees-voirie-2027-ville-geneve,api+pdf,ArcGIS Ville de Genève,,"[Claude 19.12.2026] Neuester Kalender: 2027. Porte-à-porte nur Ordures ménagères, Papier-Karton und déchets organiques (Glas, PET über Écopoints). Abfuhrtage pro Adresse nur in der App «Déchets Genève» (Service Voirie); auf geneve.ch das PDF «reports des levées 2027» mit Feiertagsverschiebungen (nicht geöffnet). Kein ICS gefunden, SITG/Open Data nicht geprüft. Integriert als Regel-Config: Abfuhrtage pro Gebiet aus dem ArcGIS der Stadt (sitv.geneve.ch, VDG_APPL_DATA/MapServer Layer 115 OM, 114 organique, 116 papier), Feiertage aus dem PDF «Reports des levées 2027» (Woche um Neujahr 2027 aus dem PDF 2026). Ein Gebiet = Papier-Sektor (A, B, C, D, X) x Ufer (rive gauche/droite): 7 Kombinationen, kein Strassenverzeichnis (Adresse -> Gebiet nur in der App). Stationen: 133 Écopoints (Layer 117, Skript csv/geneve/geneve_stationen.py, PLZ aus swisstopo-Ortschaftenverzeichnis). Jedes Jahr nur das Feiertags-PDF neu lesen (Wochentage seit 2015 stabil). Zu prüfen: Wochentage der Gebiete nicht gegen eine Adresse in der App geprüft; Sektor-/Ufer-Zuordnung (X beidseitig, C = Malagnou links, Acacias rechts) aus den Layern abgeleitet; 31.12. (Restauration de la République) wird laut PDF 2026 normal gesammelt; Verschiebungen der Montag-Feiertage (29.3., 17.5.) und Do-Feiertage (6.5., 9.9.) als explizite Daten in der Config; das PDF 2027 zeigt nur Mär/Apr, Mai, Sep, übrige Wochen mit Regelrhythmus angenommen; Écopoints mit ACCES=Privé (32) sind in der öffentlichen Layer enthalten und übernommen; Öl fehlt (kein Feld), 20 Écopoints ohne Glas/Alu/Textil nicht aufgenommen; Zip der Region = 1201 (Gebiet muss gewählt werden)."
+6622,Genthod,GE,,2814,1294,Gemeinde,,offen,,,,,
 6623,Le Grand-Saconnex,GE,,12775,1209 1215 1216 1218,Stadt,le-grand-saconnex,integriert,https://www.grand-saconnex.ch/sites/default/files/documents/calendrier-des-dechets-2027-web.pdf,pdf,Eigenes CMS,,"[Claude 22.12.2026] Kalender 2027 publiziert (2 Seiten, Jahrestabelle nur farbig, Legende als Text). Ein Gebiet: Ordures Di+Fr, Papier Do, Küchenabfälle Mo+Do, Gartenabfälle Mo, Encombrants/Ferraille 1. Mi, Christbäume 4./5.1. Feiertagsausfälle und Winterpause Garten nur in der Farbtabelle. Stationen: 8 Écopoints im PDF, SITG 10 communal (COMMUNE «Grand-saconnex»). Aufwand mittel (Regel-Config, Tabelle von Hand lesen). || Zu prüfen: Jahrestabelle nur farbig; per PDF-Zellfarben ausgelesen und für alle 365 Tage mit den Regeln abgeglichen (0 Abweichungen). Ausfälle/Verschiebungen: Fr 1.1. entfällt, Fr 26.3. -> Sa 27.3., Fr 16.4. -> Sa 17.4. (kein Feiertag, wie im PDF), Fr 31.12. -> Do 30.12.; Mo 29.3./19.4./17.5. Gartenabfälle -> Mi 31.3./21.4./19.5. (Küche entfällt), Do 6.5. Papier -> Fr 7.5. (Küche entfällt), Do 9.9. und Do 30.12. Papier+Küche -> Mi 8.9./29.12. Mo 19.4. und Fr 16.4. wirken im PDF wie Ausnahmen ohne Feiertag, ggf. Druckfehler. Christbäume (4./5.1.) nicht als Abfalltyp. Garten und Küche als organic zusammengefasst (Mo+Do). Papier ohne Karton. Encombrants/Ferraille/Matelas als bulky_goods (1. Mi). Stationen: 8 Écopoints aus SITG (Skript ge_communes_stationen.py in PR #530, hier nur die CSV). Jahresupdate 2028: Farbtabelle wieder per pdfplumber (Rechtecke) auslesen."
+6624,Gy,GE,,582,1251 1254,Gemeinde,,offen,,,,,
+6625,Hermance,GE,,1221,1248,Gemeinde,,offen,,,,,
+6626,Jussy,GE,,1253,1254,Gemeinde,,offen,,,,,
+6627,Laconnex,GE,,710,1236 1287,Gemeinde,,offen,,,,,
 6628,Lancy,GE,,37520,1212 1213 1227 1228,Stadt,lancy,integriert,https://www.lancy.ch/sites/default/files/documents/261119_lancy_calendrier27_web.pdf,pdf,eigenes PDF der Gemeinde,,"[Claude 20.12.2026] Integriert (Regel-Config, 2 Gebiete «Petit-Lancy» (1213) und «Grand-Lancy» (1212), Kalender 2027). Quelle: «Calendrier voirie 2027» (grafisches PDF, 24 S., Monatsseiten S. 12-23, blaue Symbole = Petit-Lancy, orange = Grand-Lancy) und barrierefreie Textfassung https://www.lancy.ch/sites/default/files/documents/lancy-calendrier_voirie_2027-version_accessible.pdf (Regeln, Abécédaire, Liste der Éco-points). Ordures ménagères PL Mo+Do, GL Di+Fr; Déchets organiques PL Mo, GL Di; Papier-Karton (paper, cardboard) Mi beide; Encombrants und Ferraille (bulky_goods, metal) PL letzter Mi, GL letzter Do im Monat (Vorabend bis 21 Uhr, in description). Alle 12 Monatsseiten gelesen (Symbole): Ersatztermine Neujahr -> GL Kehricht Sa 2.1., Karfreitag -> GL Sa 27.3., Ostermontag: PL Kehricht Di 30.3., PL und GL Organique Mi 31.3. (GL Di 30.3. fällt ebenfalls aus), Auffahrt: PL Kehricht Fr 7.5., Pfingstmontag: PL Kehricht Di 18.5., PL und GL Organique Mi 19.5., Genfer Bettag: PL Kehricht Fr 10.9.; 31.12. und 25.12. normal bzw. Sa ohne Abfuhr; Papier-Karton ohne Verschiebung. Stationen: SITG GOL_DECHETTERIE (51 Éco-points mit Glas/Alu/Textil, Skript csv/lancy/lancy_stationen.py, manuell; PLZ via swisstopo), Öl überall 0. Zu prüfen: Haustürsammlung wird zugunsten von ca. 70 Unterflur-Éco-points abgebaut, der Kalender gilt nur dort, wo noch Porte-à-porte besteht (keine Strassenliste im PDF), Hinweis nur in der Config. Quartier-Zuordnung der Adressen (PL = 1213, GL = 1212) nicht gegen Strassen geprüft; GL-Organique-Verschiebung (30.3., 18.5.) und PL/GL-Symbole nur grafisch gelesen (Auflösung 70 dpi, Ostern/Pfingsten bei 200 dpi). Nicht übernommen: Glas (Do, keine Abfallart) samt Verschiebungen (5.5., 8.9.), Christbaum-Abfuhr (Januar, Éco-points), Déchets spéciaux/ESREC. Stationen: Liste der Gemeinde zählt ca. 70 Éco-points, SITG nennt Materialien nur für 51 (übrige ohne Angabe oder ohne Glas/Alu/Textil, nicht aufgenommen); vier in SITG als «Privé» markierte, von der Gemeinde gelisteten Orte (Fief-de-Chapitre 6, Troènes 3c, Rampe du Pont-Rouge 1 (Liste: Nr. 4), Terrasses de Lancy) aufgenommen; Adressen teils leicht abweichend von der Gemeindeliste. Nächstes Jahr: grafisches PDF Seiten 12-23 neu lesen (Symbole), Éco-points mit csv/lancy/lancy_stationen.py erneuern."
+6629,Meinier,GE,,2108,1252,Gemeinde,,offen,,,,,
 6630,Meyrin,GE,,27380,1214 1215 1216 1217,Stadt,,ungeeignet,https://www.meyrin.ch/fr/technique-et-voirie/gestion-des-dechets,,Eigenes CMS,,"[Claude 22.12.2026] Stand 22.12.2026 weiterhin kein Abfuhrkalender und keine Abfuhrtage online (nur kantonales Abfallhandbuch, station de tri, Encombrants auf Anmeldung). Neues Abfallreglement seit 1.7.2026. Höchstens Stationen möglich (SITG 74 communal). Später erneut prüfen oder bei Technique et voirie nachfragen. || [Claude 20.12.2026] Kein Abfuhrkalender 2027 gefunden (nur Broschüre 2021, Encombrants-Faltblatt 2024); SITG GOL_DECHETTERIE hat 98 Standorte, vermutlich v.a. Sammelstellen. Separat prüfen."
 6631,Onex,GE,,19101,1212 1213,Stadt,onex,integriert,https://www.onex.ch/media/document/0/levee-des-dechets-2027-3-volets-v3-web.pdf,pdf,Eigenes CMS,,"[Claude 20.12.2026] Kalender 2027 publiziert (Text-PDF mit Regeln und Ausnahmetabellen, z.B. Je 6.5.→Ve 7.5.). 3 Zonen Nord/Centre/Sud, Wochentag je Art (Kehricht, Bio, Papier/Karton). Mobile Déchetterie Sa an 4 Standorten mit Einzeldaten. App «Ville d'Onex». Aufwand mittel. Zu prüfen (21.12.2026): Zonenzuordnung der Strassen nur als Karte im PDF (Nord/Centre/Sud, Sud mit Strassenliste), keine Adressliste. Centre Ordures Fr 1.1.2027 -> Mi 30.12.2026 liegt vor dem Zeitraum und fehlt. Déchetterie mobile (Sa, 4 Standorte, Einzeldaten) als mobile je Standort mit Station, ohne Zonenbezug. Encombrants Mi auf Termin und Glas/PET nicht übernommen. Stationen: 8 Écopoints aus SITG (GOL_DECHETTERIE, Skript csv/onex/onex_stationen.py), ohne Öl. Nächstes Jahr: PDF «levee-des-dechets-<jahr>-3-volets…» neu suchen."
+6632,Perly-Certoux,GE,,3296,1258,Gemeinde,,offen,,,,,
 6633,Plan-les-Ouates,GE,,12644,1212 1228 1257,Stadt,plan-les-ouates,integriert,https://www.plan-les-ouates.ch/files/sites/default/files/misc/calendrier_2027.pdf,pdf,Eigenes CMS,,"[Claude 22.12.2026] Kalender 2027 publiziert (Gemeindekalender, Übersicht «Levées des déchets 2027» auf der letzten Seite als Text). Ein Gebiet: Organiques Mo+Fr (Ersatz 26.3.→25.3., 29.3.→30.3., 17.5.→18.5., 31.12.→30.12.), Ordures Mi (Container an 20 Punkten), Papier/Karton und Glas an Einzeldaten (Do). Encombrants auf Anfrage. Stationen aus SITG (18 communal, COMMUNE «Plan-les-ouates»). Aufwand niedrig. Zu prüfen: Gebiet = ganze Gemeinde. Glas (1 Do/Monat) nicht übernommen (keine Abfallart), Encombrants/Ferraille nur auf Anfrage (nicht übernommen). Organiques: Neujahr (Fr 1.1.) fällt laut Monatskalender ohne Ersatz aus (nicht in der Ersatztabelle). Ordures Mi: keine Feiertagsausfälle 2027. Stationen: 18 communal aus SITG (csv/ge-communes/ge_communes_stationen.py), Privatstandorte weggelassen. Jahresupdate: Übersicht auf der letzten Seite des Gemeindekalenders."
+6634,Pregny-Chambésy,GE,,4249,1202 1292,Gemeinde,,offen,,,,,
+6635,Presinge,GE,,714,1243,Gemeinde,,offen,,,,,
+6636,Puplinge,GE,,2702,1241,Gemeinde,,offen,,,,,
+6637,Russin,GE,,554,1281,Gemeinde,,offen,,,,,
+6638,Satigny,GE,,4811,1214 1242 1281,Gemeinde,,offen,,,,,
+6639,Soral,GE,,935,1286,Gemeinde,,offen,,,,,
 6640,Thônex,GE,,16940,1226,Stadt,,recherchiert,https://www.thonex.ch/vivre-a-thonex/dechets-et-recyclage/levee-des-dechets/,html+pdf,WordPress,,"[Claude 20.12.2026] Neuester Kalender: 2026 (Monatsraster mit Icons). Regeln als Text: 2 Zonen (urbaine/péri-urbaine), z.B. «2e et 4e mercredi du mois». Strassenliste: https://www.thonex.ch/wp-content/uploads/2025/12/liste-des-chemins.pdf. 16 Écopoints mit Adressen (/ecopoints/). Nach Publikation 2027 Regel-Config, Aufwand mittel."
+6641,Troinex,GE,,3358,1256,Gemeinde,,offen,,,,,
+6642,Vandoeuvres,GE,,3087,1253,Gemeinde,,offen,,,,,
 6643,Vernier,GE,,38769,1209 1214 1216 1219 1220,Stadt,vernier,integriert,https://www.vernier.ch/sites/default/files/2026-12/SEU%202027_Calendrier-dechets_WEB.pdf,pdf,eigenes PDF der Gemeinde,,"[Claude 19.12.2026] Neuester Kalender: 2027. Calendrier des déchets 2027 (PDF, 6 MB, Inhalt nicht gelesen) auf https://www.vernier.ch/vie-pratique/proprete-et-dechets/levee-des-dechets. Encombrants 2x pro Monat. Zonen/Sektoren und ICS nicht gesehen. || [Claude 20.12.2026] Integriert (Regel-Config, 2 Gebiete «Immeubles» und «Zone villas», Kalender 2027). Quelle: Calendrier des déchets 2027 (PDF, Service de l'environnement urbain), Haustürsammlung ohne Points de récupération. Kehricht Mo/Mi/Fr (Zone villas ohne Mittwoch), Papier und Karton Mo/Mi/Fr, Organique Di ganzjährig und Do 1.5.-30.11., Encombrants und Ferraille (bulky_goods, metal) 1. und 3. Di im Monat. Stationen: SITG GOL_DECHETTERIE (14 Points de récupération communaux). Zu prüfen: Keine Strassenliste der Zone villas im PDF, die Zuordnung ist für Nutzer offen (area_label erklärt es nur). Papier/Karton am Freitag trägt im PDF wie am Mittwoch das rote *, in der Zone villas daher nur Montag angenommen (Legende uneindeutig). Encombrants/Ferraille nur in dafür bestimmten Zonen, die das PDF nicht nennt, daher für beide Gebiete eingetragen (Hinweis in description). Ersatztermine 2027: Neujahr Fr 1.1. -> Sa 2.1., Karfreitag -> Sa 27.3., Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5., Auffahrt (organic) -> Fr 7.5., Genfer Bettag (organic) -> Fr 10.9., 31.12. normal. Nicht übernommen: Glas und PET (keine Abfallart), Christbaum-Abfuhr (Di im Januar), Déchetterie du Lignon (Sa alle 2 Wochen), Atelier réparation. Nächstes Jahr nur das PDF neu lesen (Seiten 2-3, Symbole); Stationen mit csv/vernier/vernier_stationen.py erneuern."
 6644,Versoix,GE,,14060,1290,Stadt,versoix,integriert,https://www.versoix.ch/media/document/2/calendrier-2027-def_.pdf,pdf,Eigenes CMS,,"[Claude 22.12.2026] Kalender 2027 publiziert (Text-PDF, Monatskalender). Haustür nur Gartenabfälle Di (Jan auch Christbäume) sowie Ferraille/Encombrants 1. Do (ausnahmsweise Mi 5.5.2027); Ordures, Papier, Glas, Küchenabfälle jederzeit in Containern an 57 Punkten. Stationen aus SITG (53 communal) oder Liste S. 7 im PDF. Aufwand niedrig (wenige Abfallarten). Zu prüfen: Nur Gartenabfälle (organic, Di, Jan mit Sapins) und Ferraille/Encombrants (bulky_goods und metal, 1. Do, Mai Mi 5.5.) haben Termine; Ordures, Papier, Glas, PET, Küche nur Container an 57 Points de collecte (nicht erfasst). Ferraille zusätzlich als metal eingetragen (Annahme). Stationen: 14 mit Glas/Metall/Textil/Öl aus SITG (von 53 communal, Rest nur Ordures-/Küchencontainer), csv/ge-communes/ge_communes_stationen.py. Jahresupdate: Monatskalender neu prüfen (Symbole)."
 6645,Veyrier,GE,,12225,1234 1255,Stadt,,recherchiert,https://veyrier.ch/territoire/environnement/traitement-des-dechets/,pdf,WordPress,,"[Claude 22.12.2026] Kalender 2027 laut News im Dezember gedruckt verteilt, online noch nicht (2026 kam im Januar online, Grafik-PDF mit Farben pro Sektor). 2 Sektoren: Village et Campagne / Pinchat et Vessy, Ordures Mo bzw. Di+Fr. Anfang 2027 erneut prüfen, dann Aufwand mittel. Stationen SITG."
@@ -670,6 +917,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 6710,Courtételle,JU,Delémont,2784,2852 2853,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Courtetelle,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 1, waste 52. Unvollständig: bulky_goods bis 03/2027. Nicht abbildbar: Plastiques agricoles. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 6711,Delémont,JU,Delémont,12991,2800 2806 2852,Stadt,,recherchiert,https://www.memodechets.ch/MemoDechets/Delemont-Zone-1-Ville-et-Bellerive,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Delémont - Zone 1 - Ville et Bellerive»: bulky_goods 3, organic 13, paper+cardboard 13, waste 12; «Delémont - Zone 2 - Gare»: bulky_goods 3, organic 13, paper+cardboard 13, waste 12. Unvollständig: bulky_goods bis 03/2027, organic bis 03/2027, paper+cardboard bis 03/2027, waste bis 03/2027. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 6712,Develier,JU,Delémont,1397,2800 2802,Gemeinde,develier,integriert,https://www.memodechets.ch/MemoDechets/Develier-Develier,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Develier - Develier»: organic 51; «Develier - Develier-Dessus»: organic 51. Nicht abbildbar: Conteneur 800 litres. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: organic 51. Stationen 1. Zu prüfen: PLZ 2802 aus der MEMODéchets-Ortsangabe angenommen; nicht übernommen: Conteneur 800 litres. Zonen Develier und Develier-Dessus haben identische Termine, eine Tour ohne Gebiet; Kehricht per Conteneur 800 l nicht abgebildet, organic = Déchets compostables (Mo) + Déchets de jardin (Fr). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+6713,Ederswiler,JU,Delémont,111,2813 2814,Gemeinde,,offen,,,,,
 6715,Mervelier,JU,Delémont,523,2827,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Mervelier,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: metal 1, paper+cardboard 6, waste 52. Unvollständig: metal bis 03/2027, paper+cardboard bis 03/2027. Nicht abbildbar: Déchets inertes (petites quantités). Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 6716,Mettembert,JU,Delémont,109,2806,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Mettembert,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 1. Unvollständig: bulky_goods bis 03/2027. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 6718,Movelier,JU,Delémont,422,2812 2813,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Movelier,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 1, metal 2. Unvollständig: bulky_goods bis 03/2027, metal bis 10/2027. Nicht abbildbar: Appareils électriques et électroniques, Conteneur 800 litres. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
@@ -711,10 +959,27 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 6811,Damphreux-Lugnez,JU,Porrentruy,376,2933,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Damphreux-Lugnez,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 3. Unvollständig: bulky_goods bis 10/2027. Nicht abbildbar: Conteneurs (Molok). Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 6812,Basse-Vendline,JU,Porrentruy,741,2935 2944,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Basse-Vendline-Beurnevesin-Bonfol,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Basse-Vendline - Beurnevésin - Bonfol»: keine. Nicht abbildbar: Conteneur 800 litres. Keine Abfuhrtermine 2027 (nur Feiertage)"
 6831,Moutier,JU,Moutier,7053,2740,Gemeinde,moutier,integriert,https://www.memodechets.ch/MemoDechets/Moutier-Quartier-1,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Moutier - Quartier 1»: bulky_goods 12, cardboard 12, metal 12, organic 43, paper 12, waste 52; «Moutier - Quartier 2»: bulky_goods 12, cardboard 12, metal 12, organic 43, paper 12, waste 52. Nicht abbildbar: Déchets inertes (petites quantités). Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (PR Gruppe MEMODéchets, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id> je Zone, 2027 gegen PDF «Mes déchets 2027» (memodechets.ch/PDF/<Slug>.2027.pdf) stichprobenartig abgeglichen. Termine 2027: Quartier 1 und 2: waste 52 (Mo bzw. Di), organic 43 (Do bzw. Fr), paper, cardboard, metal, bulky_goods je 12. Stationen 4. Zu prüfen: Moutier gehört seit 1.1.2026 zum Kanton Jura (BFS 6831, Kanton JU in der Config); Déchets inertes (24 Termine pro Quartier) nicht übernommen; Strasse->Quartier-Zuordnung fehlt; Feiertage als JU (Allerheiligen-Verschiebung in den Terminen enthalten, geprüft). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+1001,Doppleschwand,LU,Entlebuch,843,6110 6112,Gemeinde,,offen,,,,,
+1002,Entlebuch,LU,Entlebuch,3409,6105 6110 6162 6163 6166 6170,Gemeinde,,offen,,,,,
+1004,Flühli,LU,Entlebuch,1918,6170 6173 6174 6192 6197,Gemeinde,,offen,,,,,
+1005,Hasle (LU),LU,Entlebuch,1841,6162 6166 6170,Gemeinde,,offen,,,,,
+1007,Romoos,LU,Entlebuch,640,6110 6113 6166 6167 6170,Gemeinde,,offen,,,,,
+1008,Schüpfheim,LU,Entlebuch,4287,6170,Gemeinde,,offen,,,,,
+1009,Werthenstein,LU,Entlebuch,2161,6105 6106 6110,Gemeinde,,offen,,,,,
+1010,Escholzmatt-Marbach,LU,Entlebuch,4587,3555 6170 6173 6182 6192 6196 6197,Gemeinde,,offen,,,,,
+1021,Aesch (LU),LU,Hochdorf,1526,6287,Gemeinde,,offen,,,,,
+1023,Ballwil,LU,Hochdorf,2845,6034 6274 6275,Gemeinde,,offen,,,,,
 1024,Emmen,LU,Hochdorf,32777,6020 6023 6032 6206,Stadt,emmen,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
+1025,Ermensee,LU,Hochdorf,1087,6294,Gemeinde,,offen,,,,,
+1026,Eschenbach (LU),LU,Hochdorf,3796,6026 6034 6274,Gemeinde,,offen,,,,,
+1030,Hitzkirch,LU,Hochdorf,6067,6284 6285 6286 6288 6289 6295,Gemeinde,,offen,,,,,
 1031,Hochdorf,LU,Hochdorf,10158,6274 6275 6280 6283,Stadt,hochdorf,integriert,https://www.hochdorf.ch/public/upload/assets/12809/Entsorgungsplan%202027.pdf?fp=1,pdf,GOViS,GALL,"[Claude 22.12.2026] Entsorgungsplan 2027 publiziert (Text-PDF; nicht bei REAL). Gebiete Ost/West (SBB-Linie): Kehricht/Sperrgut Mo (Feiertage vorgezogen auf Sa 27.3., 15.5., 30.10.), Grüngut Di, Karton Mi (Ost letzter, West erster Mi), Papier 11 Termine, Häckseln, Christbäume 8.1. Sammelstellen im PDF. Website antwortet bei schnellen Abrufen mit 429. Regel-Config (niedrig). Zu prüfen: Website hochdorf.ch lieferte beim Abgleich 403 (nur PDF abrufbar), Stationen-Adressen daher nur aus dem PDF (Regionale Sammelstelle Nunwilstrasse 40; Hengstweid, Migros, Junkerwald, Baldegg, Urswil ohne Adresse, Metall nur Hengstweid/Migros als Dosen). Papier-Termin 12.1.2028 nicht übernommen (Zeitraum bis 31.12.2027). Ersatztermine Kehricht (Sa 27.3., 15.5., 30.10.) aus dem Plan, Karton Ost/West und Grüngut als Einzeldaten. Häckseln 17./18.2., 17./18.3., 17./18.11. mit Anmeldung. Fürs nächste Jahresupdate: Entsorgungsplan 2028 (Gebietsgrenze SBB-Linie, keine Strassenliste)."
+1032,Hohenrain,LU,Hochdorf,2467,6275 6276 6277 6280 6283,Gemeinde,,offen,,,,,
 1033,Inwil,LU,Hochdorf,2919,6034 6038,Gemeinde,inwil,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,"Tour pro Strasse (teilweise nach Hausnummer), Strasse als Gebiet; ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch"
+1037,Rain,LU,Hochdorf,3347,6026,Gemeinde,,offen,,,,,
+1039,Römerswil,LU,Hochdorf,1804,6026 6027 6028 6280 6283,Gemeinde,,offen,,,,,
 1040,Rothenburg,LU,Hochdorf,7983,6023 6026 6206,Gemeinde,rothenburg,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,"Tour pro Strasse (teilweise nach Hausnummer), Strasse als Gebiet; ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch"
+1041,Schongau,LU,Hochdorf,1055,6287 6288,Gemeinde,,offen,,,,,
 1051,Adligenswil,LU,Luzern-Land,5704,6030 6043,Gemeinde,adligenswil,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 1052,Buchrain,LU,Luzern-Land,7013,6030 6033 6035,Gemeinde,buchrain,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 1053,Dierikon,LU,Luzern-Land,1691,6036 6037,Gemeinde,dierikon,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
@@ -731,8 +996,47 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 1067,Udligenswil,LU,Luzern-Land,2483,6044,Gemeinde,udligenswil,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 1068,Vitznau,LU,Luzern-Land,1492,6354 6356,Gemeinde,vitznau,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
 1069,Weggis,LU,Luzern-Land,6102,6353 6354 6356,Gemeinde,weggis,integriert,https://real-luzern.ch/abfall/abfallkalender/,ics,REAL-Abfallkalender,REAL,ICS pro Tour und Jahr (csv/real/real.py); Stationen von recycling-map.ch
+1081,Beromünster,LU,Sursee,6963,6025 6028 6215 6221 6222,Gemeinde,,offen,,,,,
+1082,Büron,LU,Sursee,2759,6233,Gemeinde,,offen,,,,,
+1083,Buttisholz,LU,Sursee,3510,6018 6022,Gemeinde,,offen,,,,,
+1084,Eich,LU,Sursee,1779,6205 6214,Gemeinde,,offen,,,,,
+1085,Geuensee,LU,Sursee,3069,6232,Gemeinde,,offen,,,,,
+1086,Grosswangen,LU,Sursee,3492,6022,Gemeinde,,offen,,,,,
+1088,Hildisrieden,LU,Sursee,2468,6024,Gemeinde,,offen,,,,,
+1089,Knutwil,LU,Sursee,2499,6212 6213,Gemeinde,,offen,,,,,
+1091,Mauensee,LU,Sursee,1533,6210 6212 6216 6242,Gemeinde,,offen,,,,,
+1093,Neuenkirch,LU,Sursee,7243,6016 6023 6024 6203 6204 6206 6207,Gemeinde,,offen,,,,,
+1094,Nottwil,LU,Sursee,4104,6207,Gemeinde,,offen,,,,,
 1095,Oberkirch,LU,Sursee,5213,6018 6207 6208 6210 6216,Gemeinde,oberkirch,integriert,https://www.oberkirch.ch/abfalldaten,html+pdf,i-web,,"Tabelle /abfalldaten (Grüngut, Christbäume, Papier/Karton, Häckseldienst, Kehricht Berggebiet/Aussentouren); Kehricht Dorf (Fr) und Haselwart (Do) fehlen in der Tabelle, als Regel aus dem Abfallentsorgungskalender 2027 (PDF, https://www.oberkirch.ch/online-schalter/86113/download); Aussentour 16.4.2027 fehlt in der Tabelle; Neujahr 2027 im PDF ohne Angabe; Giftsammlungen (Luzern, Sempach, Sursee) nicht übernommen"
+1097,Rickenbach (LU),LU,Sursee,3887,5735 6221,Gemeinde,,offen,,,,,
+1098,Ruswil,LU,Sursee,7645,6016 6017 6018 6019 6105 6106 6110 6206 6207,Gemeinde,,offen,,,,,
+1099,Schenkon,LU,Sursee,3163,6210 6214 6222,Gemeinde,,offen,,,,,
+1100,Schlierbach,LU,Sursee,994,6231,Gemeinde,,offen,,,,,
+1102,Sempach,LU,Sursee,4404,6024 6204,Gemeinde,,offen,,,,,
 1103,Sursee,LU,Sursee,11118,6210,Stadt,sursee,integriert,https://www.sursee.ch/abfallsammlung,html+pdf,i-web,GALL,"Tabelle /abfallsammlung (nicht /abfalldaten), Kehricht ab 2027 Stadt jede Woche, Aussentour alle 2 Wochen (Strassen unbekannt, mit Kalender 2027 prüfen); Kehricht Dez. 2026 als Regel gemäss Entsorgungskalender 2026 (PDF auf heyzine)"
+1104,Triengen,LU,Sursee,5051,6213 6234 6235 6236,Gemeinde,,offen,,,,,
+1107,Wolhusen,LU,Entlebuch,4868,6110 6114 6122,Gemeinde,,offen,,,,,
+1121,Alberswil,LU,Willisau,741,6248,Gemeinde,,offen,,,,,
+1122,Altbüron,LU,Willisau,1013,6147,Gemeinde,,offen,,,,,
+1123,Altishofen,LU,Willisau,2040,6144 6244 6245 6246 6247 6263,Gemeinde,,offen,,,,,
+1125,Dagmersellen,LU,Willisau,6144,6211 6235 6246 6252 6253 6260,Gemeinde,,offen,,,,,
+1127,Egolzwil,LU,Willisau,1667,6243 6244,Gemeinde,,offen,,,,,
+1128,Ettiswil,LU,Willisau,2877,6022 6217 6218 6248,Gemeinde,,offen,,,,,
+1129,Fischbach,LU,Willisau,760,6145 6152 6153,Gemeinde,,offen,,,,,
+1131,Grossdietwil,LU,Willisau,923,6145 6146 6147 6245,Gemeinde,,offen,,,,,
+1132,Hergiswil bei Willisau,LU,Willisau,1934,6125 6130 6132 6133 6156,Gemeinde,,offen,,,,,
+1135,Luthern,LU,Willisau,1252,4952 6153 6154 6156,Gemeinde,,offen,,,,,
+1136,Menznau,LU,Willisau,3168,6110 6122 6123 6125 6130,Gemeinde,,offen,,,,,
+1137,Nebikon,LU,Willisau,2959,6244,Gemeinde,,offen,,,,,
+1139,Pfaffnau,LU,Willisau,2792,4915 6147 6264 6265,Gemeinde,,offen,,,,,
+1140,Reiden,LU,Willisau,7690,6252 6260 6262 6263,Gemeinde,,offen,,,,,
+1142,Roggliswil,LU,Willisau,785,6265,Gemeinde,,offen,,,,,
+1143,Schötz,LU,Willisau,4983,6143 6247,Gemeinde,,offen,,,,,
+1145,Ufhusen,LU,Willisau,924,4952 4955 6153,Gemeinde,,offen,,,,,
+1146,Wauwil,LU,Willisau,2683,6242,Gemeinde,,offen,,,,,
+1147,Wikon,LU,Willisau,1491,4806 6260,Gemeinde,,offen,,,,,
+1150,Zell (LU),LU,Willisau,2264,6144 6152 6153,Gemeinde,,offen,,,,,
+1151,Willisau,LU,Willisau,9297,6122 6125 6126 6130 6132 6133 6142 6143 6144 6154 6156 6248,Gemeinde,,offen,,,,,
 6404,Boudry,NE,,6341,2013 2014 2015 2016 2017 2019 2022 2149,Gemeinde,boudry,integriert,https://www.memodechets.ch/MemoDechets/Boudry,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 52. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (PR Gruppe MEMODéchets, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id> je Zone, 2027 gegen PDF «Mes déchets 2027» (memodechets.ch/PDF/<Slug>.2027.pdf) stichprobenartig abgeglichen. Termine 2027: organic 52 (Mi). Stationen 4 (DILAC-Déchèterie in Cortaillod ausgeklammert). Zu prüfen: Kehricht nicht an der Haustür (kein waste). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 6408,Cortaillod,NE,,4769,2016 2022,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Cortaillod,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 6413,Rochefort,NE,,1383,2019 2035 2037 2103 2149 2318,Gemeinde,rochefort,integriert,https://www.memodechets.ch/MemoDechets/Rochefort-Brot-Dessous-Fretereules-Champ-du-Moulin,api,MEMODéchets,,"[Claude 23.12.2026] Integriert. Für Brot-Dessous, Fretereules und Champ-du-Moulin nur Astabfuhr publiziert. || [Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Rochefort - Brot-Dessous / Fretereules / Champ-du-Moulin»: organic 2; «Rochefort - Brot-Dessous / Fretereules / Champ-du-Moulin 2027»: organic 2; «Rochefort - Rochefort»: organic 44, waste 52. Unvollständig: organic bis 10/2027. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
@@ -741,6 +1045,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 6421,La Chaux-de-Fonds,NE,,37858,2300 2314 2322 2616,Stadt,la-chaux-de-fonds,integriert,https://www.memodechets.ch/FR/La-Chaux-de-Fonds,api,MEMODéchets,Arc Jurassien Déchets,"[Claude 20.12.2026] Integriert (Skript csv/memodechets/memodechets.py, generisch für weitere MEMODéchets-Gemeinden). Quelle: JSON /Main/Tournees/<id> pro Zone (A-K, IDs aus /Main/Logo/<id> der Zonen-Seite, Zonenliste aus /Main/Streets). Termine 2027: Déchets compostables ménagers (organic, wöchentlich, 52 pro Zone, Feiertagsverschiebungen schon enthalten), Papier (paper) und Carton propre (cardboard) je 12 pro Zone (Mittwoch). Stationen: 35 (Déchèterie, Ecopoint, Ecopoint+/++). Zu prüfen: Kehricht wird nicht an der Haustür abgeholt (Unterflurcontainer, Gebührensäcke), daher kein waste. Zone «Cabanons des environs» (ID 4417) hat 2027 keine Termine (nur Feiertage), nicht im Cache. Es gibt keine Strassen->Zone-Zuordnung in OpenERZ (6340 Adressen, Zone auf memodechets.ch suchen), area_label weist darauf hin. PLZ aller Zonen als 2300 angenommen (Gemeinde hat auch 2314, 2322, 2616). Stationen: Adresse nur als nächstgelegenes Gebäude (swisstopo GWR, ca. 20 m, teils ohne), Metall = Aluminium/Konservendosen oder Ferraille, Déchèterie Crêt-du-Locle mit PLZ 2322; keine Öffnungszeiten übernommen. Nicht übernommen: sonstige Typen (Sperrgut, Bois, Elektro, PET, Piles etc.) gibt es nur als Stationen-Icons, nicht als Termine. Jahresupdate: Ende Jahr Tournées für das Folgejahr abrufen (OPENERZ_REFRESH=1), end_date in der Config anpassen. Neuchâtel (6458) ist in MEMODéchets als Sammelgemeinde «Neuchatel-Corcelles-Cormondreche-Neuchatel-Peseux-Valangin» (Tournée-ID 4443) vorhanden, hat aber in 2026 und 2027 keine Abfuhrtermine, nur Feiertage."
 6422,Les Planchettes,NE,,187,2325,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Les-Planchettes,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 6423,La Sagne,NE,,1090,2314,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/La-Sagne,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 2, metal 2. Unvollständig: bulky_goods bis 08/2027, metal bis 08/2027. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
+6432,La Brévine,NE,,614,2124 2406,Gemeinde,,offen,,,,,
 6433,Brot-Plamboz,NE,,300,2318,Gemeinde,brot-plamboz,integriert,https://www.memodechets.ch/MemoDechets/Brot-Plamboz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: waste 26. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Sammel-PR MEMODéchets 2, Gruppe kleine Gemeinden; Skript csv/memodechets/memodechets.py). Quelle: JSON /Main/Tournees/<id> je Zone, Wochentage und Frequenz gegen die Quelle geprüft. Termine 2027: waste 26. Stationen 1. Zu prüfen: PLZ 2318 aus der MEMODéchets-Ortsangabe angenommen. Station: Déchetterie intercommunale in Les Ponts-de-Martel (ohne BFS-Filter). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 6434,Le Cerneux-Péquignot,NE,,313,2400 2405 2406 2414,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Le-Cerneux-Pequignot-Le-Cerneux-Pequignot,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Le Cerneux-Péquignot - Le Cerneux-Péquignot»: organic 1, waste 26. Unvollständig: organic bis 10/2027. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 6435,La Chaux-du-Milieu,NE,,494,2400 2405 2406,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/La-Chaux-du-Milieu,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
@@ -753,6 +1058,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 6458,Neuchâtel,NE,,45466,2000 2034 2035 2036 2037 2042 2067 2068,Stadt,,recherchiert,https://www.neuchatelville.ch/vivre-a-neuchatel/habitat/voirie-et-dechets,pdf,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Neuchâtel - Corcelles-Cormondrèche - Neuchâtel - Peseux - Valangin»: keine. Keine Abfuhrtermine 2027 (nur Feiertage) (Stadt Neuchâtel, Tournée 4443) || [Claude 19.12.2026] Neuester Kalender: 2026. PDFs «Memento des déchets 2026» und «Jours de ramassage des déchets compostables 2026» (Tournées DO, Inhalt nicht lesbar). App MEMODéchets ohne Abfuhrkalender. 2027 noch nicht online, ab 2027 neue Biodéchets-Regeln des Kantons."
 6487,Val-de-Ruz,NE,,17543,2019 2037 2042 2043 2046 2052 2053 2054 2056 2057 2058 2063 2065 2067 2206 2207 2208 2314 2518 2523 2616,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Val-de-Ruz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 6504,La Côte-aux-Fées,NE,,467,2115 2117,Gemeinde,,ungeeignet,https://www.memodechets.ch/MemoDechets/La-Cote-aux-Fees,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: bulky_goods 4. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] La Côte-aux-Fées: nur Sperrgut (4 Termine), keine regelmässige Abfuhr. Nicht integriert. Stand 20.12.2026, Zieljahr 2027."
+6511,Les Verrières,NE,,660,2126 2406,Gemeinde,,offen,,,,,
 6512,Val-de-Travers,NE,,10710,2103 2105 2108 2112 2113 2114 2115 2116 2123 2124 2126 2127 2316 2318 2406,Gemeinde,val-de-travers,integriert,https://www.memodechets.ch/MemoDechets/Val-de-Travers-Couvet-Motiers-Travers-Noiraigue,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Val-de-Travers - Couvet - Môtiers - Travers - Noiraigue»: organic 57; «Val-de-Travers - Fleurier - Les Bayards - Boveresse - Buttes - St-Sulpice»: organic 57. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (PR Gruppe MEMODéchets, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id> je Zone, 2027 gegen PDF «Mes déchets 2027» (memodechets.ch/PDF/<Slug>.2027.pdf) stichprobenartig abgeglichen. Termine 2027: organic je 42 pro Zone (Do bzw. Mo; Déchets compostables und Déchets de jardin zusammengeführt, die Gartenabfälle sind eine Teilmenge). Stationen 6. Zu prüfen: Kehricht nicht an der Haustür (kein waste); PLZ Zone Couvet 2108, Zone Fleurier 2114 angenommen (Gemeinde hat 15 PLZ); Strasse->Zone-Zuordnung fehlt; Quelle nicht gegen PDF abgeglichen. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 6513,Laténa,NE,,11752,2067 2068 2072 2073 2074 2075 3236,Stadt,,recherchiert,https://www.memodechets.ch/MemoDechets/Latena,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 103, paper 3, waste 104. Unvollständig: paper bis 10/2027. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Nicht integriert (Gruppe MEMODéchets 2, Stand 20.12.2026): Die Tour «Laténa» (Tour 4500) ist unvollständig und gemischt: Hinweisfeld pro Termin nennt nur 3 Gebiete (Enges: Kehricht Mi; ME/TW = Marin-Epagnier/Thielle-Wavre: Kehricht Do, Kompost Mo; HT/STB = Hauterive/Saint-Blaise: Kompost Fr, Papier 3x Sa). Es fehlen Kehricht für Hauterive/Saint-Blaise, Kompost für Enges und Papier für La Tène. Eine Integration würde falsche bzw. fehlende Termine liefern. Zu prüfen: Anfang 2027 nochmals prüfen; dann Gebiete über das Hinweisfeld (annotation) trennen."
 1501,Beckenried,NW,,3770,6375 6376,Gemeinde,beckenried,integriert,https://www.suibr.ch/wp-content/uploads/suibr-sammeldaten-2027-beckenried.pdf,pdf,WordPress,KVV Nidwalden (suibr),"Stand 10.12.2026: Verband publiziert PDF 2027 (eine Seite, Textebene). Sammelstellen: https://www.suibr.ch/abfall/sammelstellen/. Online-Kalender via sammelkalender.ch nicht verwendet (robots.txt von info.sammelkalender.ch sperrt KI-Agenten). Termine aus Sammeldaten-PDF 2027 als Regel-Config. Zu prüfen: Grüngut-Verschiebung wegen Allerheiligen laut PDF am Do 4.11. (andere Verschiebungen am Mi). Denner Partner (nur PET/Batterien) nicht als Station erfasst."
@@ -1209,44 +1515,296 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 1220,Wassen,UR,,425,6484 6485,Gemeinde,wassen,integriert,https://zaku.sammelkalender.ch/,api,sammelkalender.ch,ZAKU,"Termine 2027 über die JSON-API des Verbands abrufbar (geprüft 2026-12-10). Stand 2026-12-10: integriert mit csv/zaku/zaku.py (JSON-API, GEMid 1-19), Stationen mit zaku_stationen.py (recycling-map.ch, manuell). Zu prüfen: Infoblätter auf zaku.ch erst für 2026 (damit abgeglichen), 2027 ist nur in der API und noch nicht gegen ein Infoblatt geprüft. Karton 2027 fehlt in der API (2026: 6 Termine) - bei Refresh nachprüfen; Meiental ohne Karton und Grüngut."
 5401,Aigle,VD,Aigle,12050,1860 1863,Stadt,aigle,integriert,https://www.aigle.ch/data/dataimages/Upload/Commune-Aigle-DEP-20261116-001-RVB-web.pdf,pdf,Quicksite,,"[Claude 22.12.2026] Kalender 2027 publiziert (Broschüre 16.11.2026, Regeln als Text S. 4). Kehricht Centre ville Di+Fr, Sous gare Mo+Do, Hauts d'Aigle Mo+Do, Les Afforêts Do; Papier/Karton Mi; Ausfälle 26.3. (Ersatz Sa 27.3.), 29.3., 6.5., 17.5., 20.9., 1.1. → Sa 2.1. Glas/Alu an 4 Eco-Points (nur Karte), Déchetterie S. 16. Nicht in MEMODéchets/info-tri. Aufwand niedrig (Regel-Config, 4 Gebiete). Zu prüfen: Regel-Config (4 Gebiete, Kehricht + Papier/Karton) 22.12.2026 gegen PDF S. 4 abgeglichen. Papier und Karton mit gleichen Terminen (Sammlung «Papier et carton»). Ersatz nur für Fr 1.1. -> Sa 2.1. und Karfreitag -> Sa 27.3.; Mo/Do-Ausfälle (29.3., 6.5., 17.5., 20.9.) ohne Ersatz. Nicht übernommen: Glas/Alu/Kapseln (4 Eco-Points, Standorte nur auf Karte, keine Adressen -> keine Stationen), GastroVert-Sammelstellen, Déchetterie (nur Aigle/Yvorne). Strassenzuordnung der Quartiere steht nicht im PDF. Nächstes Jahr: Broschüre neu publiziert ca. November."
 5402,Bex,VD,Aigle,8933,1880 1882,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Bex,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: paper 52, waste 53. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen Nicht integriert (Gruppe MEMODéchets, 20.12.2026): Zu prüfen: Die MEMODéchets-Tour widerspricht dem PDF 2027. waste 53 Termine nur am Freitag (PDF: Sektor gelb Di, Sektor blau Fr, Sektor orange/Bex-Zentrum Di und Fr), paper 52 Termine montags (PDF: nur Sektor Bex-Zentrum am 1. Donnerstag des Monats). Sektoren fehlen in MEMODéchets."
+5403,Chessel,VD,Aigle,525,1846,Gemeinde,,offen,,,,,
+5404,Corbeyrier,VD,Aigle,455,1856,Gemeinde,,offen,,,,,
+5405,Gryon,VD,Aigle,1535,1880 1882,Gemeinde,,offen,,,,,
+5406,Lavey-Morcles,VD,Aigle,1024,1892,Gemeinde,,offen,,,,,
+5407,Leysin,VD,Aigle,3704,1854,Gemeinde,,offen,,,,,
+5408,Noville,VD,Aigle,1210,1845,Gemeinde,,offen,,,,,
+5409,Ollon,VD,Aigle,8297,1860 1866 1867 1884 1885,Gemeinde,,offen,,,,,
+5410,Ormont-Dessous,VD,Aigle,1261,1660 1856 1862 1863 1866,Gemeinde,,offen,,,,,
+5411,Ormont-Dessus,VD,Aigle,1438,1864 1865,Gemeinde,,offen,,,,,
+5412,Rennaz,VD,Aigle,935,1847,Gemeinde,,offen,,,,,
+5413,Roche (VD),VD,Aigle,2039,1852,Gemeinde,,offen,,,,,
+5414,Villeneuve (VD),VD,Aigle,6061,1844,Gemeinde,,offen,,,,,
+5415,Yvorne,VD,Aigle,1119,1853,Gemeinde,,offen,,,,,
+5422,Aubonne,VD,Morges,3887,1170 1172 1174,Gemeinde,,offen,,,,,
+5423,Ballens,VD,Morges,580,1144,Gemeinde,,offen,,,,,
+5424,Berolle,VD,Morges,300,1149,Gemeinde,,offen,,,,,
+5425,Bière,VD,Morges,1696,1145,Gemeinde,,offen,,,,,
+5426,Bougy-Villars,VD,Morges,490,1172,Gemeinde,,offen,,,,,
+5427,Féchy,VD,Morges,911,1166 1173,Gemeinde,,offen,,,,,
+5428,Gimel,VD,Morges,3353,1188,Gemeinde,,offen,,,,,
+5429,Longirod,VD,Nyon,557,1261,Gemeinde,,offen,,,,,
+5430,Marchissy,VD,Nyon,492,1261,Gemeinde,,offen,,,,,
+5431,Mollens (VD),VD,Morges,320,1146,Gemeinde,,offen,,,,,
+5434,Saint-George,VD,Nyon,1080,1188,Gemeinde,,offen,,,,,
+5435,Saint-Livres,VD,Morges,708,1145 1176,Gemeinde,,offen,,,,,
 5451,Avenches,VD,Broye-Vully,4945,1564 1580 1721,Gemeinde,avenches,integriert,https://www.memodechets.ch/MemoDechets/Avenches,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 20, waste 52. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (PR Gruppe MEMODéchets, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id> je Zone, 2027 gegen PDF «Mes déchets 2027» (memodechets.ch/PDF/<Slug>.2027.pdf) stichprobenartig abgeglichen. Termine 2027: waste 52 (Di), organic 20 (Mo, Déchets de jardin, ca. alle 2 bis 4 Wochen). Stationen 4. Zu prüfen: Déchèterie mobile (donnerstags) nicht als Termin übernommen; Abgleich mit dem PDF nur grob (Tournées Di, Grünabfuhr). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
 5456,Cudrefin,VD,Broye-Vully,1915,1588,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Cudrefin,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5458,Faoug,VD,Broye-Vully,899,1595,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Faoug,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5464,Vully-les-Lacs,VD,Broye-Vully,3689,1584 1585 1586 1587 1589 1787,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Vully-les-Lacs,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+5471,Bettens,VD,Gros-de-Vaud,651,1042 1306,Gemeinde,,offen,,,,,
+5472,Bournens,VD,Gros-de-Vaud,612,1035,Gemeinde,,offen,,,,,
+5473,Boussens,VD,Gros-de-Vaud,1016,1034,Gemeinde,,offen,,,,,
+5474,La Chaux (Cossonay),VD,Morges,418,1148 1308 1316,Gemeinde,,offen,,,,,
+5475,Chavannes-le-Veyron,VD,Morges,160,1148,Gemeinde,,offen,,,,,
+5476,Chevilly,VD,Morges,346,1316,Gemeinde,,offen,,,,,
+5477,Cossonay,VD,Morges,4968,1304,Gemeinde,,offen,,,,,
+5479,Cuarnens,VD,Morges,555,1148,Gemeinde,,offen,,,,,
+5480,Daillens,VD,Gros-de-Vaud,1113,1306,Gemeinde,,offen,,,,,
+5481,Dizy,VD,Morges,238,1304,Gemeinde,,offen,,,,,
+5482,Eclépens,VD,Morges,1201,1312,Gemeinde,,offen,,,,,
+5483,Ferreyres,VD,Morges,308,1313,Gemeinde,,offen,,,,,
+5484,Gollion,VD,Morges,1093,1124,Gemeinde,,offen,,,,,
+5485,Grancy,VD,Morges,541,1117,Gemeinde,,offen,,,,,
+5486,L'Isle,VD,Morges,1102,1148,Gemeinde,,offen,,,,,
+5487,Lussery-Villars,VD,Gros-de-Vaud,469,1307,Gemeinde,,offen,,,,,
+5488,Mauraz,VD,Morges,74,1148,Gemeinde,,offen,,,,,
+5489,Mex (VD),VD,Gros-de-Vaud,827,1031,Gemeinde,,offen,,,,,
+5490,Moiry,VD,Morges,295,1148,Gemeinde,,offen,,,,,
+5491,Mont-la-Ville,VD,Morges,503,1148 1325,Gemeinde,,offen,,,,,
+5492,Montricher,VD,Morges,950,1147,Gemeinde,,offen,,,,,
+5493,Orny,VD,Morges,525,1317 1372,Gemeinde,,offen,,,,,
+5495,Penthalaz,VD,Gros-de-Vaud,3197,1305,Gemeinde,,offen,,,,,
+5496,Penthaz,VD,Gros-de-Vaud,1911,1303,Gemeinde,,offen,,,,,
+5497,Pompaples,VD,Morges,916,1318,Gemeinde,,offen,,,,,
+5498,La Sarraz,VD,Morges,2608,1315,Gemeinde,,offen,,,,,
+5499,Senarclens,VD,Morges,503,1304,Gemeinde,,offen,,,,,
+5501,Sullens,VD,Gros-de-Vaud,1283,1036,Gemeinde,,offen,,,,,
+5503,Vufflens-la-Ville,VD,Gros-de-Vaud,1325,1031 1302,Gemeinde,,offen,,,,,
+5511,Assens,VD,Gros-de-Vaud,1749,1042,Gemeinde,,offen,,,,,
+5512,Bercher,VD,Gros-de-Vaud,1354,1038,Gemeinde,,offen,,,,,
+5514,Bottens,VD,Gros-de-Vaud,1388,1041,Gemeinde,,offen,,,,,
+5515,Bretigny-sur-Morrens,VD,Gros-de-Vaud,893,1053,Gemeinde,,offen,,,,,
+5516,Cugy (VD),VD,Gros-de-Vaud,2814,1053,Gemeinde,,offen,,,,,
+5518,Echallens,VD,Gros-de-Vaud,6817,1040,Gemeinde,,offen,,,,,
+5520,Essertines-sur-Yverdon,VD,Gros-de-Vaud,1183,1417,Gemeinde,,offen,,,,,
+5521,Etagnières,VD,Gros-de-Vaud,1169,1037,Gemeinde,,offen,,,,,
+5522,Fey,VD,Gros-de-Vaud,790,1044,Gemeinde,,offen,,,,,
+5523,Froideville,VD,Gros-de-Vaud,2712,1055,Gemeinde,,offen,,,,,
+5527,Morrens (VD),VD,Gros-de-Vaud,1145,1054,Gemeinde,,offen,,,,,
+5529,Oulens-sous-Echallens,VD,Gros-de-Vaud,609,1377,Gemeinde,,offen,,,,,
+5530,Pailly,VD,Gros-de-Vaud,575,1416,Gemeinde,,offen,,,,,
+5531,Penthéréaz,VD,Gros-de-Vaud,446,1375,Gemeinde,,offen,,,,,
+5533,Poliez-Pittet,VD,Gros-de-Vaud,849,1041,Gemeinde,,offen,,,,,
+5534,Rueyres,VD,Gros-de-Vaud,302,1046,Gemeinde,,offen,,,,,
+5535,Saint-Barthélemy (VD),VD,Gros-de-Vaud,837,1040,Gemeinde,,offen,,,,,
+5537,Villars-le-Terroir,VD,Gros-de-Vaud,1334,1040,Gemeinde,,offen,,,,,
+5539,Vuarrens,VD,Gros-de-Vaud,1113,1418,Gemeinde,,offen,,,,,
+5540,Montilliez,VD,Gros-de-Vaud,1856,1041 1043,Gemeinde,,offen,,,,,
+5541,Goumoëns,VD,Gros-de-Vaud,1250,1376,Gemeinde,,offen,,,,,
+5551,Bonvillars,VD,Jura-Nord vaudois,517,1423 1427,Gemeinde,,offen,,,,,
+5552,Bullet,VD,Jura-Nord vaudois,688,1452 1453,Gemeinde,,offen,,,,,
+5553,Champagne,VD,Jura-Nord vaudois,1087,1424,Gemeinde,,offen,,,,,
+5554,Concise,VD,Jura-Nord vaudois,1035,1426 2028,Gemeinde,,offen,,,,,
+5555,Corcelles-près-Concise,VD,Jura-Nord vaudois,439,1426,Gemeinde,,offen,,,,,
+5556,Fiez,VD,Jura-Nord vaudois,421,1420 1453,Gemeinde,,offen,,,,,
+5557,Fontaines-sur-Grandson,VD,Jura-Nord vaudois,228,1421 1453,Gemeinde,,offen,,,,,
+5559,Giez,VD,Jura-Nord vaudois,461,1429,Gemeinde,,offen,,,,,
+5560,Grandevent,VD,Jura-Nord vaudois,241,1421 1453,Gemeinde,,offen,,,,,
 5561,Grandson,VD,Jura-Nord vaudois,3390,1422,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Grandson,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+5562,Mauborget,VD,Jura-Nord vaudois,137,1453,Gemeinde,,offen,,,,,
+5563,Mutrux,VD,Jura-Nord vaudois,138,1428,Gemeinde,,offen,,,,,
+5564,Novalles,VD,Jura-Nord vaudois,105,1431,Gemeinde,,offen,,,,,
+5565,Onnens (VD),VD,Jura-Nord vaudois,527,1425,Gemeinde,,offen,,,,,
+5566,Provence,VD,Jura-Nord vaudois,420,1428 2108,Gemeinde,,offen,,,,,
+5568,Sainte-Croix,VD,Jura-Nord vaudois,5156,1445 1450 1452 1454,Gemeinde,,offen,,,,,
+5571,Tévenon,VD,Jura-Nord vaudois,857,1423 1453,Gemeinde,,offen,,,,,
+5581,Belmont-sur-Lausanne,VD,Lavaux-Oron,3890,1092,Gemeinde,,offen,,,,,
+5582,Cheseaux-sur-Lausanne,VD,Lausanne,4861,1033,Gemeinde,,offen,,,,,
 5583,Crissier,VD,Ouest lausannois,11101,1023 1033,Stadt,,recherchiert,https://www.crissier.ch/crissier-officiel/services-communaux/voirie/gestion-des-dechets/,pdf,WordPress,,"[Claude 22.12.2026] Kalender 2027 noch nicht publiziert (neuestes Recyclo-2026). Regeln als Text: Kehricht Di, Bio Mo, Papier Fr, Glas 1x monatlich Mi. robots.txt sperrt /wp/ (Upload-PDFs) für alle Bots: PDF muss ein Mensch holen. Später erneut prüfen, dann Regel-Config wie Prilly/Ecublens."
+5584,Epalinges,VD,Lausanne,9860,1066,Gemeinde,,offen,,,,,
+5585,Jouxtens-Mézery,VD,Lausanne,1454,1008,Gemeinde,,offen,,,,,
 5586,Lausanne,VD,Lausanne,145596,1000 1003 1004 1005 1006 1007 1010 1011 1012 1018 1023 1032 1033 1053,Stadt,lausanne,integriert,https://www.lausanne.ch/calendrier-des-dechets,pdf+api,eigene App der Stadt,,"[Claude 19.12.2026] Neuester Kalender: 2027. Calendrier des déchets 2027 als PDF (8 MB, Inhalt nicht gelesen), dazu Online-Kalender pro Adresse (Weiterleitung, Ziel nicht gesehen). Kein ICS/Open Data gefunden, Zonen und Abfallarten ungeprüft. || [Claude 19.12.2026] Integriert (Regel-Config, 7 Zonen 1, 2, 3A, 3B, 4, 5, 6). Quelle: Calendrier des déchets 2027 (PDF https://www.lausanne.ch/dam/jcr:1df8a0cc-4c5d-4df1-a0f5-d141e87ac3c5/PUR-LAUSANNE-CALENDRIER-DECHETS-2027.pdf, Strassenindex S. 12-14, Jahresraster S. 16-26) und App-API (https://www.lausanne.ch/apps/ramassage/webview/mobile/ramassage.php?action=getCalendarFor&address=<id>&year=2027, ramassage-web.php für Écopoints). Termine aus den Wochentagen der Zonen, gegen die Jahresraster im PDF abgeglichen (alle Tage 2027, Kehricht, Papier&Karton und Grüngut pro Zone). Zu prüfen: API 2027 Feiertage unvollständig (Z1/Z2 ohne Exclusions, Z4 ohne 20.9., Glas Z5/6 nur bis 18.8.), im Januar 2027 erneut prüfen; mittelfristig Skript aus der API möglich (Adresse -> Zone, Zone-Kalender). Kehricht und Papier&Karton fallen an Feiertagen (1.1., 26.3., 29.3., 6.5., 17.5., 20.9.) ersatzlos aus, Grüngut wird auf Mittwoch verschoben (Z1 6.5.->5.5., Z3 26.3.->24.3., Z4 29.3.->31.3., 17.5.->19.5., 20.9.->22.9.); Z3 Neujahr -> 30.12.2026 liegt vor start_date, nicht enthalten (Daten 2026 prüfen). Bettagsmontag (20.9.) als festes Datum im exclude, nicht in config/holidays.yml (nach Merge von #419 auf den sunday-Typ umstellbar). Glas (Verre, wöchentlich; Z5/6 nur 2. und letzter Mittwoch) und die 29 mobilen Déchèteries (12 Daten je) nicht übernommen (Glas keine Abfallart in OpenERZ). Papier und Karton werden gemeinsam gesammelt, daher paper und cardboard. Strasse->Zone nicht erfasst (area_label verweist auf Zone, Suche über PDF/Online-Kalender). Stationen: 63 Écopoints (alu, fer blanc, huiles, textiles) aus ramassage-web.php, PLZ via swisstopo-Koordinaten (csv/lausanne/lausanne_stationen.py, manuell); kein Glas an den Écopoints, die 6 fixen Déchèteries nicht aufgenommen (App nennt keine Materialien; Vélodrome wird 2027 durch Grandes-Roches ersetzt, Malley liegt in Renens)."
 5587,Le Mont-sur-Lausanne,VD,Lausanne,9790,1052,Stadt,le-mont-sur-lausanne,integriert,https://www.lemontsurlausanne.ch/fileadmin/documents/Tous_documents/4_Le_Mont_officiel/4.5_Services_communaux/4.5.9_SENV/calendrier-dechets-a5_2027_WEB.pdf,pdf,TYPO3,,"[Claude 22.12.2026] Kalender 2027 publiziert (2.12.2026), eine Zone, Kehricht, Grüngut, Papier/Karton, Glas; Abfallarten nur als Icons (Daten als Text), Feiertage eingefärbt. S. 2: Déchèterie Manloud, 5 mobile Déchèteries; Ecopoints auf der Abfallseite. Aufwand mittel (Regel-Config mit abgelesenen Ausnahmen). || Zu prüfen: Abfallarten per Icon-Farbe aller 365 Tage ausgelesen (Ordures Fr, Déchets verts Di inkl. Christbäume, Papier/Karton Mi, Verre Mi meist 14-täglich nicht übernommen, da kein Abfalltyp). Einzige Abweichungen: Fr 1.1. entfällt, Fr 26.3. -> Do 25.3. 5 mobile Déchèteries (je 6 Termine Mi/Sa, Mar-Nov) als mobile mit station. Stationen: Déchèterie Manloud (Adresse nicht publiziert, alle vier Arten angenommen), Écopoints Grand-Mont/Champ-du-Bois/Chemin de la Roche/Place du Châtaignier (Glas), Textilcontainer Grand-Mont/Couchant/Planches; La Viane (nur Grünabfälle) nicht aufgenommen. Jahresupdate: Icon-Farben per pdfplumber auslesen."
+5588,Paudex,VD,Lavaux-Oron,1480,1094 1095,Gemeinde,,offen,,,,,
 5589,Prilly,VD,Ouest lausannois,13037,1008,Stadt,prilly,integriert,https://www.prilly.ch/fileadmin/ville_de_prilly/ENE/D%C3%A9chets/261123-RECYCLE-PRILLY-A3.pdf,pdf,TYPO3,,"[Claude 22.12.2026] Kalender 2027 publiziert (Info-déchets Ouest lausannois, Abfallarten als farbige Kreise). Kehricht Nord Mo / Süd Di (Grenze Route de Cossonay), Papier/Karton Mi, Glas 2x monatlich Do, Bio Nord Do / Süd Fr, Christbäume 2x Januar; Verschiebungen rot umrandet. Mobile Déchèteries Sa. robots.txt: 10 s Crawl-delay. Aufwand mittel. Zu prüfen: Termine aus den Kreisfarben des PDFs gelesen (pdfplumber, Farbe + Position), alle 5 Serien stimmen exakt mit den Regeln überein (Verschiebungen: Nord Mo 29.3./17.5./20.9. und Bio Nord Do 6.5. auf nächsten Tag, Bio Sud Karfreitag auf Do 25.3., Neujahr ohne Ersatz). Nicht übernommen: Glas (kein Abfalltyp), Christbäume (7./8./14./15.1.), Sperrgut auf Anmeldung, mobile Déchèteries (Sa 9-12, Mi 16-19), Vide-grenier 2.10. Stationen: 7 Points de collecte (Textilien + Alu/Fer blanc, nur Strassennamen im PDF, PLZ 1008 angenommen); Déchèterie Malley (Renens) nicht aufgenommen. Zonengrenze Route de Cossonay (Nord gerade, Süd ungerade Hausnummern) nur als area_label, keine Strassenliste. Mit 10 s Pause zwischen Anfragen geladen."
 5590,Pully,VD,Lavaux-Oron,19536,1009 1068,Stadt,,recherchiert,https://www.pully.ch/pully-pratique/energie-dechets/dechets/,pdf+html,Eigenes CMS (Umbraco),,"[Claude 20.12.2026] Neuester Kalender: 2026 (calendrier-déchets-2026.pdf, Farbraster). Regeln als Text auf der Webseite: 2 Sektoren (Süd/Nord der Av. de Lavaux), Kehricht Do/Fr, Grüngut Mo/Di, Papier Mi. Nach Publikation 2027 Regel-Config, Aufwand mittel."
 5591,Renens (VD),VD,Ouest lausannois,21793,1020,Stadt,,recherchiert,https://www.renens.ch/pratique/dechets/collecte-dechets/,,Eigenes CMS (iomedia),,"[Claude 20.12.2026] Nicht geprüft: robots.txt von renens.ch sperrt Claude-User ausdrücklich, Abfallseiten nicht geöffnet. Laut Suchtreffern Infos-Déchets 2026 (PDF), 2 Zonen (Kehricht Di Zone 1, Do Zone 2, Glas Fr monatlich); localcities.ch führt Strasse→Zone, ohne 2027. Muss ein Mensch im Browser prüfen."
 5592,Romanel-sur-Lausanne,VD,Lausanne,4320,1032,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Romanel-sur-Lausanne,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 52, paper+cardboard 104, waste 104. Nicht abbildbar: Verre. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen Nicht integriert (Gruppe MEMODéchets, 20.12.2026): Zu prüfen: Daten widersprechen dem PDF. paper+cardboard 104 Termine (Di/Fr) gleich wie der Kehricht der Nachbargemeinde, im PDF gibt es Papier/Karton nur an den Éco-points; waste 108 enthält zwei Serien (Mo/Do und Di/Fr) ohne Sektorangabe; Verre 26 Termine (kein Abfuhrtermin). PDF-Kalender ist im Dokument mit 2026 beschriftet."
+5601,Chexbres,VD,Lavaux-Oron,2270,1071,Gemeinde,,offen,,,,,
+5604,Forel (Lavaux),VD,Lavaux-Oron,2109,1072 1080 1091,Gemeinde,,offen,,,,,
+5606,Lutry,VD,Lavaux-Oron,10831,1090 1092 1093 1095,Gemeinde,,offen,,,,,
+5607,Puidoux,VD,Lavaux-Oron,3013,1070 1071 1096 1098 1607,Gemeinde,,offen,,,,,
+5609,Rivaz,VD,Lavaux-Oron,330,1071,Gemeinde,,offen,,,,,
+5610,Saint-Saphorin (Lavaux),VD,Lavaux-Oron,391,1071,Gemeinde,,offen,,,,,
+5611,Savigny,VD,Lavaux-Oron,3600,1073 1090 1091,Gemeinde,,offen,,,,,
+5613,Bourg-en-Lavaux,VD,Lavaux-Oron,5561,1070 1091 1095 1096 1097 1098,Gemeinde,,offen,,,,,
+5621,Aclens,VD,Morges,609,1123,Gemeinde,,offen,,,,,
+5622,Bremblens,VD,Morges,595,1121,Gemeinde,,offen,,,,,
+5623,Buchillon,VD,Morges,681,1164,Gemeinde,,offen,,,,,
 5624,Bussigny,VD,Ouest lausannois,12120,1030,Stadt,,recherchiert,https://www.bussigny.ch/guichet-virtuel/environnements/dechets,pdf,Joomla,,"[Claude 22.12.2026] Kalender 2027 noch nicht publiziert (nur Faltblatt Bussitri 2026, Datumsliste mit Icons). Kehricht, Bio, Papier, Glas an Einzeldaten, mobile Déchèteries M1/M2, ECOpoints. Später erneut prüfen, dann Regel-Config mit Ausnahmen."
+5627,Chavannes-près-Renens,VD,Ouest lausannois,10720,1015 1022,Gemeinde,,offen,,,,,
+5628,Chigny,VD,Morges,410,1134,Gemeinde,,offen,,,,,
+5629,Clarmont,VD,Morges,232,1127,Gemeinde,,offen,,,,,
+5631,Denens,VD,Morges,750,1135,Gemeinde,,offen,,,,,
+5632,Denges,VD,Morges,1842,1026,Gemeinde,,offen,,,,,
+5633,Echandens,VD,Morges,3110,1026,Gemeinde,,offen,,,,,
+5634,Echichens,VD,Morges,3243,1112 1113 1114 1125,Gemeinde,,offen,,,,,
 5635,Ecublens (VD),VD,Ouest lausannois,13747,1015 1024,Stadt,ecublens-vd,integriert,https://www.ecublens.ch/images/stories/Greffe/documents/Dechets/2027/Recyclo_2027_calendrier_collecte_dechets.pdf,pdf,Joomla,,"[Claude 22.12.2026] Kalender 2027 publiziert (Vorlage wie Prilly). Kehricht Zone 1 Di / Zone 2 Mo+Do (Strassenliste als Text), Bio Mi, Glas 2x monatlich Mi, Papier/Karton Fr, Christbäume 6./13.1. und 29.12.; Verschiebungen rot umrandet (z.B. 25.3., 30.3., 7.5., 18.5., 21.9.). Déchetterie und Ecopoints in Recyclo_2027_Dechetterie_Ecopoints.pdf. Aufwand mittel. Zu prüfen: Termine aus den Kreisfarben des PDFs gelesen (pdfplumber), alle 4 Serien stimmen exakt mit den Regeln überein (Zone 2: Mo 29.3., Do 6.5., Mo 17.5., Mo 20.9. auf nächsten Tag; Papier Karfreitag -> Do 25.3.; Neujahr ohne Ersatz). Nicht übernommen: Glas (kein Abfalltyp), Christbäume (6.1., 13.1., 29.12.), Encombrants, Déchetterie communale (Chemin de Verney 15, Mo/Mi/Sa) und mobile Déchetterie (letzter Sa im Monat, Ecopoint du Pontet). Stationen: nur die 2 Ecopoints (Pontet, Bochet; Öl, Alu/Fer blanc, Textilien, kein Glas). Strassenlisten der Zonen nicht hinterlegt (area_label), PLZ 1024 für Stationen angenommen (Gemeinde hat auch 1015)."
+5636,Etoy,VD,Morges,3008,1163,Gemeinde,,offen,,,,,
+5637,Lavigny,VD,Morges,1109,1170 1175,Gemeinde,,offen,,,,,
+5638,Lonay,VD,Morges,2707,1027,Gemeinde,,offen,,,,,
+5639,Lully (VD),VD,Morges,820,1132 1162,Gemeinde,,offen,,,,,
+5640,Lussy-sur-Morges,VD,Morges,721,1167,Gemeinde,,offen,,,,,
 5642,Morges,VD,Morges,17803,1110,Stadt,,recherchiert,https://www.morges.ch/vivre-a-morges/trier-ses-dechets/gerer-et-trier-ses-dechets-proprete-urbaine-200984,pdf,Eigenes CMS (allinone.io),,"[Claude 20.12.2026] Kalender 2027 publiziert, aber 4 Bild-PDFs (calendrier-2027-zone-a..d.pdf, «Microsoft Print To PDF», kein Text), Termine nur über Farben. Zonen A–D (Plan-PDF, map.cjl.ch Layer collectage_dechets). Kehricht, Glas, Karton, Grüngut, Muster wirken regelmässig. Aufwand hoch (evtl. mittel, falls Regeln ableitbar)."
 5643,Préverenges,VD,Morges,5222,1028,Gemeinde,preverenges,integriert,https://www.memodechets.ch/MemoDechets/Preverenges,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 52, paper+cardboard 12, waste 104. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (PR Gruppe MEMODéchets, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id> je Zone, 2027 gegen PDF «Mes déchets 2027» (memodechets.ch/PDF/<Slug>.2027.pdf) stichprobenartig abgeglichen. Termine 2027: waste 104 (Di und Fr), paper+cardboard je 12 (3. Mittwoch), organic 52 (Mo). Stationen 7. Zu prüfen: BFS 5643 (nicht 5638); Quelle gegen PDF (Tournées Di und Fr, Papier 3. Mi) abgeglichen. Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+5645,Romanel-sur-Morges,VD,Morges,463,1122,Gemeinde,,offen,,,,,
+5646,Saint-Prex,VD,Morges,5923,1162,Gemeinde,,offen,,,,,
+5648,Saint-Sulpice (VD),VD,Ouest lausannois,5191,1015 1025,Gemeinde,,offen,,,,,
+5649,Tolochenaz,VD,Morges,1926,1131,Gemeinde,,offen,,,,,
+5650,Vaux-sur-Morges,VD,Morges,185,1126,Gemeinde,,offen,,,,,
+5651,Villars-Sainte-Croix,VD,Ouest lausannois,944,1029,Gemeinde,,offen,,,,,
+5652,Villars-sous-Yens,VD,Morges,601,1168,Gemeinde,,offen,,,,,
+5653,Vufflens-le-Château,VD,Morges,881,1134,Gemeinde,,offen,,,,,
+5654,Vullierens,VD,Morges,575,1115,Gemeinde,,offen,,,,,
+5655,Yens,VD,Morges,1478,1169,Gemeinde,,offen,,,,,
+5656,Hautemorges,VD,Morges,4422,1116 1128 1136 1141 1142 1143,Gemeinde,,offen,,,,,
 5661,Boulens,VD,Gros-de-Vaud,371,1038 1063,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Boulens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Nicht abbildbar: Déchèterie. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5663,Bussy-sur-Moudon,VD,Broye-Vully,264,1514,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Bussy-sur-Moudon,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5665,Chavannes-sur-Moudon,VD,Broye-Vully,232,1510 1512,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Chavannes-sur-Moudon,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5671,Dompierre (VD),VD,Broye-Vully,242,1682,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Dompierre-Centre-de-tri-du-Bois-de-Lechaire,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Dompierre - Centre de tri du Bois de Léchaire»: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+5673,Hermenches,VD,Broye-Vully,364,1059 1513,Gemeinde,,offen,,,,,
+5674,Lovatens,VD,Broye-Vully,152,1682,Gemeinde,,offen,,,,,
 5675,Lucens,VD,Broye-Vully,5181,1522 1526 1683,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Lucens-Cremin-Forel-Oulens-Brenles-Chesalles-Sarzens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Lucens - Cremin - Forel - Oulens / Brenles - Chesalles - Sarzens»: waste 155. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen Nicht integriert (Gruppe MEMODéchets, 20.12.2026): Zu prüfen: Eine Tour enthält drei Kehricht-Serien (Do 52 und 52, Mo 51) ohne Zuordnung zu Dörfern (Lucens, Cremin, Forel, Oulens, Brenles, Chesalles, Sarzens), mit Zonen ohne Namen nicht abbildbar. Dörfer und Tage im PDF Lucens-Cremin-...2027 klären."
 5678,Moudon,VD,Broye-Vully,6827,1510,Gemeinde,moudon,integriert,https://www.memodechets.ch/MemoDechets/Moudon,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: organic 2, paper+cardboard 12, waste 104. Unvollständig: organic bis 01/2027. Nicht abbildbar: Couche-culotte. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen [Claude 20.12.2026] Integriert (Gruppe MEMODéchets 2, Skript csv/memodechets/memodechets.py, Stationen csv/memodechets/memodechets_stationen.py). Quelle: JSON /Main/Tournees/<id>; Wochentage und Rhythmus der Tour 2027 gegen dieselbe Tour 2026 verglichen (identisch), das PDF memodechets.ch/PDF/<Slug>.2027.pdf ist ein Grafik-Kalender (Termine nicht als Text lesbar, bei Val-de-Charmey Kehrichttage Mo und Di visuell bestätigt). Termine 2027 (alle Gebiete): cardboard 12, paper 12, waste 104. Stationen 7. Zu prüfen: Déchets de jardin (Typ 20, nur Weihnachtsbaum-Abholung 5.1./8.1.) verworfen; Couche-culotte (Typ 112, gleiche Tage wie Kehricht) nicht übernommen; Kehricht Di und Fr; Papier und Karton monatlich am 1. Mi (Typ 11, ein Eintrag für beide Arten). Keine Grünabfuhr in der Quelle. Eco-points ohne Adresse (nur Name). Jahresupdate: Ende Jahr Tournées des Folgejahrs abrufen (OPENERZ_REFRESH=1), end_date anpassen, Slugs prüfen."
+5680,Ogens,VD,Gros-de-Vaud,343,1045,Gemeinde,,offen,,,,,
+5683,Prévonloup,VD,Broye-Vully,247,1682,Gemeinde,,offen,,,,,
+5684,Rossenges,VD,Broye-Vully,82,1513,Gemeinde,,offen,,,,,
 5688,Syens,VD,Broye-Vully,144,1510,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Syens,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+5690,Villars-le-Comte,VD,Broye-Vully,129,1515,Gemeinde,,offen,,,,,
+5692,Vucherens,VD,Broye-Vully,638,1509,Gemeinde,,offen,,,,,
+5693,Montanaire,VD,Gros-de-Vaud,2857,1038 1063 1409 1410 1515,Gemeinde,,offen,,,,,
+5701,Arnex-sur-Nyon,VD,Nyon,273,1277,Gemeinde,,offen,,,,,
+5702,Arzier-Le Muids,VD,Nyon,2996,1264 1273,Gemeinde,,offen,,,,,
+5703,Bassins,VD,Nyon,1462,1269,Gemeinde,,offen,,,,,
+5704,Begnins,VD,Nyon,2049,1268,Gemeinde,,offen,,,,,
+5705,Bogis-Bossey,VD,Nyon,973,1279,Gemeinde,,offen,,,,,
+5706,Borex,VD,Nyon,1169,1277,Gemeinde,,offen,,,,,
+5707,Chavannes-de-Bogis,VD,Nyon,1418,1279,Gemeinde,,offen,,,,,
+5708,Chavannes-des-Bois,VD,Nyon,990,1290,Gemeinde,,offen,,,,,
+5709,Chéserex,VD,Nyon,1275,1275 1276,Gemeinde,,offen,,,,,
+5710,Coinsins,VD,Nyon,513,1267,Gemeinde,,offen,,,,,
+5711,Commugny,VD,Nyon,2960,1291,Gemeinde,,offen,,,,,
+5712,Coppet,VD,Nyon,3236,1296 1297,Gemeinde,,offen,,,,,
+5713,Crans (VD),VD,Nyon,2479,1299,Gemeinde,,offen,,,,,
+5714,Crassier,VD,Nyon,1281,1263,Gemeinde,,offen,,,,,
+5715,Duillier,VD,Nyon,1122,1266,Gemeinde,,offen,,,,,
+5716,Eysins,VD,Nyon,1808,1262,Gemeinde,,offen,,,,,
+5717,Founex,VD,Nyon,3764,1296 1297,Gemeinde,,offen,,,,,
+5718,Genolier,VD,Nyon,2062,1272,Gemeinde,,offen,,,,,
+5719,Gingins,VD,Nyon,1242,1276,Gemeinde,,offen,,,,,
+5720,Givrins,VD,Nyon,1094,1271 1272,Gemeinde,,offen,,,,,
 5721,Gland,VD,Nyon,14007,1196,Stadt,,recherchiert,https://www.gland.ch/vivre-a-gland/vie-pratique/dechets-decheterie/ramassage-des-dechets,html+pdf,TYPO3,SADEC,"[Claude 22.12.2026] Kalender 2027 noch nicht publiziert (nur Agenda 2026, Grafik). Regeln als Text: Kehricht Nord Mo / Süd Di, Bio Mi, Papier/Karton alle 2 Wochen Do abwechselnd Nord/Süd (Start nur im Kalender). Später erneut prüfen."
+5722,Grens,VD,Nyon,411,1274,Gemeinde,,offen,,,,,
+5723,Mies,VD,Nyon,2211,1290 1295,Gemeinde,,offen,,,,,
 5724,Nyon,VD,Nyon,23768,1260,Stadt,nyon,integriert,https://www.nyon.ch/media/document/2/calendrierdechet-2026-27-print.pdf,pdf,Eigenes CMS,,"[Claude 20.12.2026] Kalender 2027 publiziert (Text-PDF, 3 Seiten) mit Regeln und Ausnahmen («Collecte du 6 mai reportée au 7 mai»). Sektoren Nord/Süd: Kehricht Nord Mo, Süd Fr; Bio Do; Karton Mi (Süd ungerade, Nord gerade Wochen). Keine Strassenliste gesehen. Écopoints auf map.cartolacote.ch. Aufwand mittel (Regel-Config). Zu prüfen: [21.12.2026] Zwei Sektoren (Nord/Süd, Grenze SBB-Linie und Routes de Divonne/Clémenty), keine Strassenliste, nur Kartenskizze im PDF; Gebiete in der Config daher «nord»/«sud» ohne Strassenzuordnung. Karton Nord enthält laut PDF auch Mi 6.1.2027 (ungerade Woche, vermutlich Druckfehler oder Sonderfall), übernommen. Süd-Kehricht Fr 1.1.2027 -> Do 31.12.2026 liegt vor dem Zeitraum, nicht erfasst. Stationen: Liste der 22 Écopoints nur auf map.cartolacote.ch (kein WFS-Zugriff), daher aus recycling-map.ch 10 Écopoints plus Déchèterie übernommen (Öl bei Écopoints nicht offiziell aufgeführt, als False gesetzt; Fosses und Route du Curson nicht übernommen, Zuordnung unklar); Liste unvollständig. Jahresupdate 2028: Kartondaten pro Sektor und Ausnahmen (Feiertagsverschiebungen) neu aus dem PDF lesen."
+5725,Prangins,VD,Nyon,4236,1197 1260,Gemeinde,,offen,,,,,
+5726,La Rippe,VD,Nyon,1222,1275 1278,Gemeinde,,offen,,,,,
+5727,Saint-Cergue,VD,Nyon,3055,1264 1265 1276,Gemeinde,,offen,,,,,
+5728,Signy-Avenex,VD,Nyon,592,1274,Gemeinde,,offen,,,,,
+5729,Tannay,VD,Nyon,1732,1295,Gemeinde,,offen,,,,,
+5730,Trélex,VD,Nyon,1426,1270,Gemeinde,,offen,,,,,
+5731,Le Vaud,VD,Nyon,1372,1261,Gemeinde,,offen,,,,,
+5732,Vich,VD,Nyon,1168,1267,Gemeinde,,offen,,,,,
+5741,L'Abergement,VD,Jura-Nord vaudois,267,1355 1357,Gemeinde,,offen,,,,,
+5742,Agiez,VD,Jura-Nord vaudois,380,1352,Gemeinde,,offen,,,,,
+5743,Arnex-sur-Orbe,VD,Jura-Nord vaudois,698,1321,Gemeinde,,offen,,,,,
+5744,Ballaigues,VD,Jura-Nord vaudois,1231,1338,Gemeinde,,offen,,,,,
+5745,Baulmes,VD,Jura-Nord vaudois,1190,1446 1454,Gemeinde,,offen,,,,,
+5746,Bavois,VD,Jura-Nord vaudois,1055,1372,Gemeinde,,offen,,,,,
+5747,Bofflens,VD,Jura-Nord vaudois,201,1353,Gemeinde,,offen,,,,,
+5748,Bretonnières,VD,Jura-Nord vaudois,265,1329,Gemeinde,,offen,,,,,
+5749,Chavornay,VD,Jura-Nord vaudois,5375,1373 1374 1435,Gemeinde,,offen,,,,,
+5750,Les Clées,VD,Jura-Nord vaudois,195,1356,Gemeinde,,offen,,,,,
+5752,Croy,VD,Jura-Nord vaudois,408,1322,Gemeinde,,offen,,,,,
+5754,Juriens,VD,Jura-Nord vaudois,345,1326,Gemeinde,,offen,,,,,
+5755,Lignerolle,VD,Jura-Nord vaudois,449,1357,Gemeinde,,offen,,,,,
+5756,Montcherand,VD,Jura-Nord vaudois,494,1354,Gemeinde,,offen,,,,,
+5757,Orbe,VD,Jura-Nord vaudois,8005,1350,Gemeinde,,offen,,,,,
+5758,La Praz,VD,Jura-Nord vaudois,213,1148,Gemeinde,,offen,,,,,
+5759,Premier,VD,Jura-Nord vaudois,233,1324,Gemeinde,,offen,,,,,
+5760,Rances,VD,Jura-Nord vaudois,512,1439,Gemeinde,,offen,,,,,
+5761,Romainmôtier-Envy,VD,Jura-Nord vaudois,579,1323,Gemeinde,,offen,,,,,
+5762,Sergey,VD,Jura-Nord vaudois,165,1355,Gemeinde,,offen,,,,,
+5763,Valeyres-sous-Rances,VD,Jura-Nord vaudois,569,1358,Gemeinde,,offen,,,,,
+5764,Vallorbe,VD,Jura-Nord vaudois,4413,1337,Gemeinde,,offen,,,,,
+5765,Vaulion,VD,Jura-Nord vaudois,500,1325,Gemeinde,,offen,,,,,
+5766,Vuiteboeuf,VD,Jura-Nord vaudois,613,1443 1445,Gemeinde,,offen,,,,,
+5785,Corcelles-le-Jorat,VD,Broye-Vully,497,1082 1513,Gemeinde,,offen,,,,,
+5790,Maracon,VD,Lavaux-Oron,562,1613,Gemeinde,,offen,,,,,
+5792,Montpreveyres,VD,Lavaux-Oron,670,1081,Gemeinde,,offen,,,,,
+5798,Ropraz,VD,Broye-Vully,536,1088,Gemeinde,,offen,,,,,
+5799,Servion,VD,Lavaux-Oron,2234,1077 1080,Gemeinde,,offen,,,,,
+5803,Vulliens,VD,Broye-Vully,625,1084 1085,Gemeinde,,offen,,,,,
+5804,Jorat-Menthue,VD,Gros-de-Vaud,1566,1041 1058 1059 1061 1062 1063,Gemeinde,,offen,,,,,
+5805,Oron,VD,Lavaux-Oron,6447,1078 1607 1608 1610 1612,Gemeinde,,offen,,,,,
+5806,Jorat-Mézières,VD,Lavaux-Oron,3210,1076 1083 1084,Gemeinde,,offen,,,,,
 5812,Champtauroz,VD,Broye-Vully,184,1537,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Champtauroz,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5813,Chevroux,VD,Broye-Vully,487,1545,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Chevroux,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Nicht abbildbar: Déchèterie. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5816,Corcelles-près-Payerne,VD,Broye-Vully,3110,1562 1774,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Corcelles-pres-Payerne,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5817,Grandcour,VD,Broye-Vully,970,1543,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Grandcour,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+5819,Henniez,VD,Broye-Vully,464,1525,Gemeinde,,offen,,,,,
+5821,Missy,VD,Broye-Vully,379,1565,Gemeinde,,offen,,,,,
 5822,Payerne,VD,Broye-Vully,10938,1530 1551 1562,Stadt,,recherchiert,https://www.memodechets.ch/MemoDechets/Payerne-2026,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Payerne - 2026»: paper+cardboard 4, waste 258. Integration als Eintrag in csv/memodechets/memodechets.py (PR #433), Typ-IDs ggf. ergänzen"
 5827,Trey,VD,Broye-Vully,305,1552,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Trey,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+5828,Treytorrens (Payerne),VD,Broye-Vully,108,1538,Gemeinde,,offen,,,,,
 5830,Villarzel,VD,Broye-Vully,521,1554 1555,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Villarzel,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5831,Valbroye,VD,Broye-Vully,3409,1485 1523 1524 1525 1534 1535 1536 1682,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Valbroye,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
 5841,Château-d'Oex,VD,Riviera-Pays-d'Enhaut,3681,1659 1660,Gemeinde,,recherchiert,https://www.memodechets.ch/MemoDechets/Chateau-dOex,api,MEMODéchets,,"[Claude 20.12.2026] MEMODéchets, Termine 2027 pro Tour: «Château-d’Oex»: keine. Keine Abfuhrtermine 2027 (nur Feiertage)"
+5842,Rossinière,VD,Riviera-Pays-d'Enhaut,506,1658,Gemeinde,,offen,,,,,
+5843,Rougemont,VD,Riviera-Pays-d'Enhaut,806,1659,Gemeinde,,offen,,,,,
+5851,Allaman,VD,Morges,413,1165,Gemeinde,,offen,,,,,
+5852,Bursinel,VD,Nyon,534,1195,Gemeinde,,offen,,,,,
+5853,Bursins,VD,Nyon,831,1183 1268,Gemeinde,,offen,,,,,
+5854,Burtigny,VD,Nyon,406,1268,Gemeinde,,offen,,,,,
+5855,Dully,VD,Nyon,637,1195,Gemeinde,,offen,,,,,
+5856,Essertines-sur-Rolle,VD,Nyon,769,1180 1185 1186,Gemeinde,,offen,,,,,
+5857,Gilly,VD,Nyon,1430,1180 1182 1183 1186 1195,Gemeinde,,offen,,,,,
+5858,Luins,VD,Nyon,635,1184,Gemeinde,,offen,,,,,
+5859,Mont-sur-Rolle,VD,Nyon,2757,1185,Gemeinde,,offen,,,,,
+5860,Perroy,VD,Nyon,1572,1166,Gemeinde,,offen,,,,,
+5861,Rolle,VD,Nyon,6604,1180,Gemeinde,,offen,,,,,
+5862,Tartegnin,VD,Nyon,246,1180,Gemeinde,,offen,,,,,
+5863,Vinzel,VD,Nyon,385,1184 1268,Gemeinde,,offen,,,,,
+5882,Chardonne,VD,Riviera-Pays-d'Enhaut,3383,1801 1803,Gemeinde,,offen,,,,,
+5883,Corseaux,VD,Riviera-Pays-d'Enhaut,2323,1802,Gemeinde,,offen,,,,,
+5884,Corsier-sur-Vevey,VD,Riviera-Pays-d'Enhaut,3459,1804 1808 1809,Gemeinde,,offen,,,,,
+5885,Jongny,VD,Riviera-Pays-d'Enhaut,1918,1805,Gemeinde,,offen,,,,,
 5886,Montreux,VD,Riviera-Pays-d'Enhaut,27182,1807 1815 1816 1817 1820 1822 1823 1824 1832 1833,Stadt,montreux,integriert,https://info-tri.ch/montreux/calendrier.php,html,info-tri.ch,,"[Claude 20.12.2026] Kalender 2027 publiziert. info-tri.ch liefert serverseitiges HTML mit Einzelterminen pro Monat und Sektor (calendrier.php?secteur=Est|Ouest&month=M&year=2027), Feiertagsverschiebungen eingerechnet (Auffahrt 6.5.→7.5., Pfingstmontag→Di 18.5.). Arten: Kehricht, Papier/Karton, Grüngut. Sektor nur über Karte (map.cartoriviera.ch). Écopoints auf cartoriviera. Gemeinsames Skript mit Vevey möglich (csv/infotri). Bug: 2.1.2027 als «2026» angezeigt. Aufwand niedrig. Zu prüfen: Integriert 21.12.2026 (csv/infotri/infotri.py, Cache cache/montreux.csv, Gebiete Est/Ouest). Termine 2027 aus calendrier.php?secteur=Est|Ouest, Jahr im Datum ignoriert (Datum aus Monat/Jahr-Parameter, Wochentag geprüft). Papier/Karton = paper+cardboard mit denselben Daten. Grüngut/Kompost («Déchets compostables») = organic. Die Zuordnung Adresse -> Sektor Est/Ouest steht nur auf der Karte (map.cartoriviera.ch), in der Config nicht beschrieben (area_label verweist auf die Karte). Mehrere PLZ (1815-1833), Termine mit PLZ 1820. Stationen: 21 Écopoints aus der info-tri-Karte (Materialien aus den Icons, Öl nie; Veytaux-Punkte ausgelassen), mobile Déchèteries und fixe Déchèterie des Foges ohne Materialliste nicht übernommen; PLZ der Stationen aus dem Ortsnamen abgeleitet. Nächstes Jahr: Kalender 2028 abwarten, end_date erweitern, OPENERZ_REFRESH=1. Nachbargemeinde La Tour-de-Peilz ist auch auf info-tri.ch."
 5889,La Tour-de-Peilz,VD,Riviera-Pays-d'Enhaut,13046,1814,Stadt,la-tour-de-peilz,integriert,https://info-tri.ch/la-tour-de-peilz/calendrier.php,html,info-tri.ch,,"Integriert 21.12.2026 (csv/infotri/infotri.py, Cache cache/la-tour-de-peilz.csv). Eine Zone ohne Sektoren: Mo+Do Kehricht, Mi Grüngut (organic, ganzjährig), Fr Papier/Karton; Feiertagsverschiebungen schon im Kalender (Neujahr Fr 1.1. -> Sa 2.1. Papier). Zu prüfen: Quelle ist nur der Monatskalender 2027 auf info-tri.ch; das PDF 2027 lag noch nicht vor (Wochentagsmuster mit PDF 2026 abgeglichen). Stationen aus der Tabelle «Localisation des écopoints» im PDF 2026 (Karte hat keine Materialien): 12 Ecopoints mit Glas und/oder Textilien, Ecopoints nur für Kehricht/Papier und PET nicht übernommen; kein Metall an den Ecopoints; Déchèterie de La Faraz mit Öl, Glas, Metall, Textilien angenommen (Liste «Déchets acceptés», nicht pro Material belegt). Nächstes Jahr: Kalender 2028 und Ecopoint-Tabelle neu prüfen."
 5890,Vevey,VD,Riviera-Pays-d'Enhaut,20147,1800,Stadt,vevey,integriert,https://info-tri.ch/vevey/calendrier.php,html+pdf,info-tri.ch,,"[Claude 20.12.2026] Kalender 2027 publiziert (https://www.vevey.ch/sites/default/files/2026-12/Guide-des-dechets_2027.pdf, info-tri.ch mit Einzelterminen). Eine Zone: Mo Grüngut, Di+Fr Kehricht, Mi Papier/Karton. Écopoints auf cartoriviera. Gemeinsames Skript mit Montreux möglich; La Tour-de-Peilz/Veytaux evtl. auch auf info-tri (nicht geprüft). Aufwand niedrig. Zu prüfen: Integriert 21.12.2026 (csv/infotri/infotri.py, Cache cache/vevey.csv). Termine 2027 aus calendrier.php?month=M&year=2027, gegen PDF Guide-des-dechets_2027 abgeglichen (Feiertage und Wochentage; Neujahr Fr 1.1. -> Sa 2.1., Karfreitag -> Sa 27.3.). Végétaux de jardin (Mo) = organic. Stationen: 27 Sammelpunkte plus Déchèterie Avenue Reller, Materialien aus der PDF-Tabelle (Glas, Alu/Fer blanc, Textilien); Punkte nur für Kehricht/Papier (6, 10, 16, 21) nicht übernommen, Öl nur bei der Déchèterie angenommen (aus der Seite «Déchets acceptés», nicht pro Material in der Tabelle). Nächstes Jahr: Kalender 2028 und PDF abwarten."
+5891,Veytaux,VD,Riviera-Pays-d'Enhaut,1009,1820,Gemeinde,,offen,,,,,
+5892,Blonay - Saint-Légier,VD,Riviera-Pays-d'Enhaut,12608,1806 1807,Gemeinde,,offen,,,,,
+5902,Belmont-sur-Yverdon,VD,Jura-Nord vaudois,457,1432,Gemeinde,,offen,,,,,
+5903,Bioley-Magnoux,VD,Jura-Nord vaudois,252,1045 1407,Gemeinde,,offen,,,,,
+5904,Chamblon,VD,Jura-Nord vaudois,558,1436,Gemeinde,,offen,,,,,
+5905,Champvent,VD,Jura-Nord vaudois,687,1443,Gemeinde,,offen,,,,,
+5907,Chavannes-le-Chêne,VD,Jura-Nord vaudois,327,1464,Gemeinde,,offen,,,,,
+5908,Chêne-Pâquier,VD,Jura-Nord vaudois,172,1464,Gemeinde,,offen,,,,,
+5909,Cheseaux-Noréaz,VD,Jura-Nord vaudois,747,1400,Gemeinde,,offen,,,,,
+5910,Cronay,VD,Jura-Nord vaudois,433,1406,Gemeinde,,offen,,,,,
+5911,Cuarny,VD,Jura-Nord vaudois,244,1400 1404,Gemeinde,,offen,,,,,
+5912,Démoret,VD,Jura-Nord vaudois,181,1415,Gemeinde,,offen,,,,,
+5913,Donneloye,VD,Jura-Nord vaudois,905,1407 1408,Gemeinde,,offen,,,,,
+5914,Ependes (VD),VD,Jura-Nord vaudois,376,1434,Gemeinde,,offen,,,,,
+5921,Molondin,VD,Jura-Nord vaudois,260,1415,Gemeinde,,offen,,,,,
+5922,Montagny-près-Yverdon,VD,Jura-Nord vaudois,765,1442,Gemeinde,,offen,,,,,
+5923,Oppens,VD,Gros-de-Vaud,201,1047,Gemeinde,,offen,,,,,
+5924,Orges,VD,Jura-Nord vaudois,409,1430,Gemeinde,,offen,,,,,
+5925,Orzens,VD,Jura-Nord vaudois,217,1413,Gemeinde,,offen,,,,,
+5926,Pomy,VD,Jura-Nord vaudois,903,1405,Gemeinde,,offen,,,,,
+5928,Rovray,VD,Jura-Nord vaudois,195,1463,Gemeinde,,offen,,,,,
+5929,Suchy,VD,Jura-Nord vaudois,666,1433,Gemeinde,,offen,,,,,
+5931,Treycovagnes,VD,Jura-Nord vaudois,519,1436,Gemeinde,,offen,,,,,
+5932,Ursins,VD,Jura-Nord vaudois,227,1412,Gemeinde,,offen,,,,,
+5933,Valeyres-sous-Montagny,VD,Jura-Nord vaudois,717,1441,Gemeinde,,offen,,,,,
+5934,Valeyres-sous-Ursins,VD,Jura-Nord vaudois,225,1412,Gemeinde,,offen,,,,,
+5935,Villars-Epeney,VD,Jura-Nord vaudois,109,1404,Gemeinde,,offen,,,,,
+5937,Vugelles-La Mothe,VD,Jura-Nord vaudois,142,1431,Gemeinde,,offen,,,,,
 5938,Yverdon-les-Bains,VD,Jura-Nord vaudois,30590,1400 1432,Stadt,,recherchiert,https://www.yverdon-les-bains.ch/vie-quotidienne/dechets,pdf,,STRID,"[Claude 20.12.2026] Neuester Kalender: 2026 (4 Sektor-PDFs secteur_A..D.pdf ohne Jahr in der URL, werden vermutlich überschrieben; 2027 wohl Anfang Januar). Termine als Farbcodes im Jahresraster (pdftotext nur Wochentage), Sektoren nur auf Karte. Stationen: mapnv.ch WFS (poi_eco_point, poi_dechetterie). Ansatz: Regel-Config pro Sektor + Feiertage aus PDF."
+5939,Yvonand,VD,Jura-Nord vaudois,3537,1462,Gemeinde,,offen,,,,,
 6002,Brig-Glis,VS,Brig,14197,3900 3902,Stadt,,recherchiert,https://revo.ch/gemeinde/brig-glis,html+pdf,,REVO,"[Claude 20.12.2026] REVO-Verbandsgemeinde (Oberwallis): Kehrichtabfuhr laut revo.ch/gemeinde/brig-glis: Dienstag und Freitag. Verlinkte Abfallplanung noch 2026 (abfallkalender-2026.pdf), 2027 noch nicht publiziert; Feiertagsregelung publiziert REVO erst 1–2 Wochen vorher. Zurückgestellt, bis der Kalender 2027 da ist (REVO-Gruppe, evtl. gemeinsames Skript für den Kehricht-Wochentag)."
 6007,Naters,VS,Brig,10791,3900 3903 3904 3914,Gemeinde,naters,integriert,https://www.naters.ch/wp-content/uploads/2026/11/naters_abfallkalender2027.pdf,pdf,WordPress,REVO,"[Claude 20.12.2026] Neuester Kalender: 2027. Auf der offiziellen Seite naters.ch (Online-Schalter A-Z) sind PDF-Kalender für 2027 und 2026 verlinkt. [Integriert 20.12.2026, Kalender 2027] Zu prüfen: Regeln aus dem Raster-PDF (Symbole pro Tag): Kehricht Di+Fr (Neujahr und Josefstag ohne Ersatztermin), Küchenabfälle (ganzjährig) und Grünabfuhr (März bis Nov.) beide Do, als eine Sammlung 'organic' geführt (im PDF entfällt die Grünabfuhr an Auffahrt und Fronleichnam, Küchenabfälle am Mi davor; im Winter ist 'organic' nur Küchenabfälle). Papier: 6 Samstage (Jungwacht, Naters und Birgisch) als Einzeltermine. Nicht übernommen: Christbaum-Abfuhr (Di+Fr 5.-29.1. und 28./31.12. mit dem Kehricht), Natischerberg nur Di Kehricht, Mund/Blatten ohne Küchenabfälle/Grünabfuhr (Sammelstellen), Metallsammlung Mund (2. Sa Mai/Okt) und Blatten/Belalp (1. Mo Juli/Sept) nur in den Stationen vermerkt, Kinderkleiderbörse Brig (21.4., 22.9.), Karton/Sperrgut/Bauschutt. Stationen aus der Rückseite des PDF (Glas, Altöl, Kleider), ohne Adressen, PLZ nach Ortsteil angenommen. Jahresupdate 2028: neues PDF ab ca. November 2027 (Dateiname naters_abfallkalender2028.pdf) erwartet."
 6008,Ried-Brig,VS,Brig,2327,3900 3901 3911 3912,Gemeinde,,recherchiert,https://revo.ch/gemeinde/ried-brig,html+pdf,,REVO,"[Claude 20.12.2026] REVO-Verbandsgemeinde (Oberwallis): Kehrichtabfuhr laut revo.ch/gemeinde/ried-brig: Donnerstag. Verlinkte Abfallplanung noch 2026 (ried-brig-was-wie-wo-entsorgen_20260519.pdf), 2027 noch nicht publiziert; Feiertagsregelung publiziert REVO erst 1–2 Wochen vorher. Zurückgestellt, bis der Kalender 2027 da ist (REVO-Gruppe, evtl. gemeinsames Skript für den Kehricht-Wochentag)."

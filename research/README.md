@@ -5,7 +5,7 @@ dass OpenERZ ihn integrieren kann. Die Recherche läuft Kanton für Kanton und d
 
 ## `gemeinden.csv`
 
-Eine Zeile pro Gemeinde. Die Stammdaten stammen aus offiziellen swisstopo-Daten
+Eine Zeile pro Gemeinde, alle Gemeinden der Schweiz sind erfasst (noch nicht angeschaute mit Status `offen`). Die Stammdaten stammen aus offiziellen swisstopo-Daten
 (swissBOUNDARIES3D und Amtliches Ortschaftenverzeichnis) und werden mit
 `build_gemeinden.py` erzeugt:
 
