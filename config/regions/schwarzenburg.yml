@@ -1,0 +1,36 @@
+region: schwarzenburg
+name: Schwarzenburg
+canton: BE
+bfs: 855
+area_label: Dorf Schwarzenburg (Dienstag) oder Aussenbezirke inkl. Albligen (Mittwoch)
+places: [Albligen, Lanzenhäusern, Mamishaus, Milken]
+zip: 3150
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Seite «Abfallentsorgung» der Gemeinde (Abschnitte Hauskehricht, Papiersammlung 2027, Häckseldienst)
+# https://www.schwarzenburg.ch/blog/online_schalter/abfallentsorgung/
+# Sammelstellen: Abfallkalender 2026 (Merkblatt ohne Termine, gemäss Gemeinde laufend aktualisiert)
+# https://www.schwarzenburg.ch/app/uploads/Abfallkalender-2026-3.pdf
+# Kehricht wöchentlich: Dorf Schwarzenburg Di, Aussenbezirke inkl. Albligen Mi.
+# Annahme: Die Quellen nennen keine Feiertagsregelung. 2027 fällt kein Berner Feiertag auf einen Dienstag oder
+# Mittwoch, daher keine Ersatzdaten. Beim nächsten Jahresupdate neu prüfen.
+# Häckseldienst: 2027 noch keine Termine publiziert (Publikation ca. einen Monat im Voraus,
+# https://www.schwarzenburg.ch/blog/haeckseldienst/).
+collections:
+  waste:
+    - area: Dorf Schwarzenburg
+      schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+    - area: Aussenbezirke
+      schedule:
+        - weekly every Wednesday
+      exclude: [holidays]
+  paper:
+    - schedule:
+        - 2027-03-11
+        - 2027-05-27
+        - 2027-08-26
+        - 2027-11-11
