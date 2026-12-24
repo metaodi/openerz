@@ -1,0 +1,41 @@
+region: wohlen-be
+name: Wohlen bei Bern
+canton: BE
+bfs: 360
+area_label: Ortsteil
+places: [Hinterkappelen, Uettligen, Murzelen, Innerberg, Säriswil]
+zip: 3033
+# Der Abfallkalender auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-23
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/wohlen-be.csv
+
+# Alle Termine stammen aus dem Abfallkalender auf der Website (Weblication-Liste, inkl. Feiertagsverschiebungen)
+# https://www.wohlen-be.ch/de/abfallwirtschaft/abfallkalender/ (wohlen-be.py, nur Termine ab heute, ältere kommen aus
+# dem Cache). Abgleich mit dem Abfallkalender 2027 (PDF):
+# https://www.wohlen-be.ch/wAssets/docs/dienstleistungen/Abfallkalender-2027.pdf
+# Die Zonen der Liste (je nach Abfallart andere) sind in wohlen-be.py auf Ortsteile abgebildet. Grüngut: Montag für die
+# ganze Gemeinde, ausser den Einzeladressen der Zone 9 (Donnerstag, Gebiet «Grüngut Zone 9»).
+# Häckseldienst und Sonderabfall stehen nicht in der Liste und sind als Regeln erfasst (Abfallkalender 2027 und
+# Jahresplaner https://www.wohlen-be.ch/wAssets/docs/dienstleistungen/Abfalltermine_2027.pdf). Häckseldienst: je ein
+# Termin am Wochenbeginn (nur auf Anmeldung). Die Website nennt im Herbst noch den 19.10. (Text von 2026), beide PDFs
+# 2027 den 18.10.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~
+  chipping_service:
+    - schedule:
+        - 2027-03-30
+        - 2027-10-18
+      description: "Häckseldienst in der Woche ab diesem Datum, nur auf Anmeldung"
+  special:
+    - schedule:
+        - 2027-11-06
+      station: "Kipferhaus, Hinterkappelen"
+      description: "Haushalt-Sonderabfallsammlung, 9.00-13.00 Uhr"
