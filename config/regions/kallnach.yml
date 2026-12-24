@@ -37,7 +37,7 @@ collections:
     - schedule:
         - every 1st and 3rd Wednesday in Jan
         - every 1st and 3rd Wednesday in Feb
-        - weekly every Wednesday from March until December
+        - weekly every Wednesday from March until end of November
         - every 1st and 3rd Wednesday in Dec
       exclude: [holidays]
   paper:
