@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"oberuzwil",9242,"Werkhof Oberuzwil",True,True,True,True,"Glas, Alu/Weissblech, Öl (grössere Mengen auf Voranmeldung), Textilien und Schuhe; Werkhof, Oberuzwil"
+"oberuzwil",9248,"Primarschule Bichwil",False,True,True,False,"Glas, Alu/Weissblech; Primarschule, Bichwil"
+"oberuzwil",9240,"Sammelstelle Wilen",False,True,True,False,"Glas, Alu/Weissblech; Wilen"
+"oberuzwil",9242,"Schuhmacherei Kapellstrasse",False,False,False,True,"Textilien und Schuhe; Kapellstrasse 3, Oberuzwil"

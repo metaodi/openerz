@@ -1,0 +1,93 @@
+region: niederbueren
+name: Niederbüren
+canton: SG
+bfs: 3422
+area_label: "Niederbüren; Heiden und Husermüli, Mutwil, Gauhusen und Kohlbrunnen, Sorntal (je nur Sperrgut)"
+places: [Heiden, Husermüli, Mutwil, Gauhusen, Kohlbrunnen, Sorntal]
+zip: 9246
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Niederbüren (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/niederbu%E2%95%A0eren2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die Kehrichttour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut jeden Montag; in Heiden und Husermüli am Montag der geraden, in Mutwil, Gauhusen und Kohlbrunnen am Montag
+# der ungeraden Kalenderwochen, in Sorntal (bei Hauptwil) am 1. Montag im Monat.
+# Ersatz: Ostermontag am 5. April, Pfingstmontag am 24. Mai, Allerheiligen am 8. November.
+
+collections:
+  bulky_goods:
+    - area: Niederbüren
+      schedule:
+        - weekly every Monday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: "Heiden, Husermüli"
+      schedule:
+        # gerade Kalenderwochen
+        - every other Monday from 2027-01-11 until 2027-12-31
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      holiday_replacement:
+        2027-05-17: 2027-05-24
+        2027-11-01: 2027-11-08
+      exclude:
+        - holidays
+    - area: "Mutwil, Gauhusen, Kohlbrunnen"
+      schedule:
+        # ungerade Kalenderwochen
+        - every other Monday from 2027-01-04 until 2027-12-31
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      holiday_replacement:
+        2027-03-29: 2027-04-05
+      exclude:
+        - holidays
+    - area: Sorntal
+      schedule:
+        - every first Monday of the month
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      holiday_replacement:
+        2027-11-01: 2027-11-08
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-04-24
+        - 2027-10-30
+
+  cardboard:
+    - schedule: *paper
+
+  metal:
+    - schedule:
+        - 2027-04-02
+        - 2027-10-01
+
+  organic:
+    - schedule:
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-28
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+
+  special:
+    - schedule:
+        - 2027-06-15
+      description: Chemikalien, Gifte und Medikamente, 8.15 bis 9.45 Uhr, gemäss Ankündigung im Mitteilungsblatt
