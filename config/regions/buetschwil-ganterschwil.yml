@@ -15,7 +15,8 @@ status: done
 # Hauskehricht in Unterflurbehältern (UFB), die Kehrichttour nimmt nur Sperrgut (und Gewerbecontainer) mit.
 # Auffahrt (6. Mai): Hauptgebiet ohne Ersatz, übrige Donnerstagstouren am 13. Mai.
 # Karfreitag: Zwiselen am 2. April. Ostermontag/Pfingstmontag (Langensteig): Ersatz am 5. April bzw. 24. Mai
-# (beides reguläre Montage). Allerheiligen (1. November) wird in der Agenda nicht erwähnt.
+# (beides reguläre Montage). Allerheiligen (1. November) fehlt in dieser Agenda; Ausfall mit Ersatz am 8. November
+# wie in den ZAB-Agenden von Wattwil, Lichtensteig, Nesslau, Ober- und Niederbüren und Zuzwil.
 # "Gerade Woche" = gerade ISO-Kalenderwoche; die Daten sind daraus abgeleitet.
 # Nicht übernommen: Annahme am Werkhof Bütschwil (1. Montag im Monat, 17 bis 18 Uhr), Bioabfuhr vom 4.1.2028.
 collections:
@@ -120,6 +121,7 @@ collections:
       exclude:
         - 2027-03-29
         - 2027-05-17
+        - 2027-11-01
 
   paper:
     - schedule: &paper
