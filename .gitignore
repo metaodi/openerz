@@ -485,3 +485,4 @@ docs/**/*.quarto_ipynb
 !csv/flums/flums_stationen.csv
 !csv/mels/mels_stationen.csv
 !csv/sargans/sargans_stationen.csv
+!csv/eschenbach-sg/eschenbach-sg_stationen.csv
