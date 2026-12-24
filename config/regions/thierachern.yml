@@ -1,0 +1,32 @@
+region: thierachern
+name: Thierachern
+canton: BE
+bfs: 941
+zip: 3634
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/thierachern.csv
+
+# Grüngut, Karton, Papier, Häckseldienst und Altmetall stammen aus dem Abfallkalender auf der Website
+# (Weblication-Liste): https://www.thierachern.ch/de/abfallwirtschaft/abfallkalender/ (thierachern.py, nur Termine
+# ab heute, ältere kommen aus dem Cache). Abgleich mit dem Abfuhrkalender 2027 (PDF):
+# https://www.thierachern.ch/wAssets/docs/Abfuhrkalender_2027.pdf
+# Kehricht (nicht in der Liste) laut PDF jeden Mittwoch für die ganze Gemeinde; 2027 fällt kein Feiertag auf einen
+# Mittwoch, das PDF nennt keine Verschiebungen. Gift- und Sondermülltag: 29. Mai 2027 (PDF).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      exclude: ~
+  paper: ~
+  cardboard: ~
+  organic: ~
+  chipping_service: ~
+  metal: ~
+  special:
+    - schedule:
+        - 2027-05-29
+      exclude: ~
+      station: "Parkplatz Schulanlage Kandermatte, 3634 Thierachern"

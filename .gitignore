@@ -486,3 +486,4 @@ docs/**/*.quarto_ipynb
 !csv/mels/mels_stationen.csv
 !csv/sargans/sargans_stationen.csv
 !csv/eschenbach-sg/eschenbach-sg_stationen.csv
+!csv/thierachern/thierachern_stationen.csv
