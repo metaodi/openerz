@@ -1,0 +1,208 @@
+region: eschenbach-sg
+name: Eschenbach SG
+canton: SG
+bfs: 3342
+area_label: "Ortsteil laut Abfuhrplan (Ermenswil, Lütschbach und Diemberg zu Eschenbach; Bürg je nach Strasse)"
+places: [Neuhaus, Ermenswil, Lütschbach, Diemberg, Bürg, Goldingen, Hintergoldingen, St. Gallenkappel, Rüeterswil, Walde]
+zip: 8733
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Eschenbach SG, Abfallkalender 2027 der Gemeinde (Text-PDF, Seite 2 «Abfuhrplan 2027», Sammelstellen auf Seite 1).
+# Quelle: https://www.eschenbach.ch/entsorgung (PDF: https://www.eschenbach.ch/_doc/7439632) und die Tabelle
+# https://www.eschenbach.ch/abfallsammlungen (i-web). Die Tabelle enthält alle Sammlungen ausser dem Kehricht,
+# nur ab heute; ihre Termine 2027 stimmen mit dem PDF überein (abgeglichen am 23.12.2026).
+# Gebiete wie im PDF:
+# - Eschenbach: inkl. Diemberg, Lütschbach, Ermenswil und in Bürg Sennerei-, Brunnen-, Walder- und Delggstrasse
+# - Neuhaus
+# - Goldingen: inkl. Letzi- und Dorfstrasse in Bürg; exkl. Oberholz (laut PDF, ohne Angabe eines anderen Gebiets)
+# - St. Gallenkappel
+# - Rüeterswil und Walde
+# Kehricht (inkl. Sperrgut und Container): Eschenbach Mittwoch, sonst Dienstag, wöchentlich. 2027 fällt kein
+# Termin auf einen Feiertag. Grüngut: 14-täglich (Eschenbach Montag, sonst Freitag), Ersatz am Do 1.4. bzw. Mi 22.12.;
+# die erste Abfuhr im Januar ist im PDF mit einem Christbaum markiert.
+# Häckseldienst: zweimal für die ganze Gemeinde, nur auf telefonische Anmeldung.
+collections:
+  waste:
+    - area: Eschenbach
+      schedule:
+        - weekly every Wednesday
+      description: Kehricht (KSGL-Säcke), Sperrgut mit Sperrgutmarken, Container
+      exclude:
+        - holidays
+    - area: Neuhaus
+      schedule:
+        - weekly every Tuesday
+      description: Kehricht (KSGL-Säcke), Sperrgut mit Sperrgutmarken, Container
+      exclude:
+        - holidays
+    - area: Goldingen
+      schedule:
+        - weekly every Tuesday
+      description: Kehricht (KSGL-Säcke), Sperrgut mit Sperrgutmarken, Container
+      exclude:
+        - holidays
+    - area: St. Gallenkappel
+      schedule:
+        - weekly every Tuesday
+      description: Kehricht (KSGL-Säcke), Sperrgut mit Sperrgutmarken, Container
+      exclude:
+        - holidays
+    - area: Rüeterswil-Walde
+      schedule:
+        - weekly every Tuesday
+      description: Kehricht (KSGL-Säcke), Sperrgut mit Sperrgutmarken, Container
+      exclude:
+        - holidays
+
+  organic:
+    - area: Eschenbach
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-04-01
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      description: "Am 4.1. mit Christbäumen"
+    - area: Neuhaus
+      schedule: &gruen
+        - 2027-01-08
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - 2027-03-05
+        - 2027-03-19
+        - 2027-04-02
+        - 2027-04-16
+        - 2027-04-30
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-25
+        - 2027-07-09
+        - 2027-07-23
+        - 2027-08-06
+        - 2027-08-20
+        - 2027-09-03
+        - 2027-09-17
+        - 2027-10-01
+        - 2027-10-15
+        - 2027-10-29
+        - 2027-11-12
+        - 2027-11-26
+        - 2027-12-10
+        - 2027-12-22
+      description: "Am 8.1. mit Christbäumen"
+    - area: Goldingen
+      schedule: *gruen
+      description: "Am 8.1. mit Christbäumen"
+    - area: St. Gallenkappel
+      schedule: *gruen
+      description: "Am 8.1. mit Christbäumen"
+    - area: Rüeterswil-Walde
+      schedule: *gruen
+      description: "Am 8.1. mit Christbäumen"
+
+  paper:
+    - area: Eschenbach
+      schedule: &papier
+        - 2027-01-16
+        - 2027-03-06
+        - 2027-05-29
+        - 2027-06-26
+        - 2027-09-04
+        - 2027-11-13
+      description: "Sammlung durch die Jubla"
+    - area: Neuhaus
+      schedule: *papier
+      description: "Sammlung durch die Jubla"
+    - area: Goldingen
+      schedule:
+        - 2027-03-20
+        - 2027-08-21
+        - 2027-11-20
+      description: "Papier und Karton, Sammlung durch den Skiclub"
+    - area: St. Gallenkappel
+      schedule:
+        - 2027-02-06
+        - 2027-05-15
+        - 2027-08-21
+        - 2027-11-06
+      description: "Papier und Karton (Blauring, im Mai Guggenmusik)"
+    - area: Rüeterswil-Walde
+      schedule:
+        - 2027-04-24
+        - 2027-10-23
+      description: "Papier und Karton, Sammlung durch die Guggenmusik"
+
+  cardboard:
+    - area: Eschenbach
+      schedule: &karton
+        - 2027-01-05
+        - 2027-03-02
+        - 2027-05-04
+        - 2027-07-06
+        - 2027-09-07
+        - 2027-11-02
+    - area: Neuhaus
+      schedule: *karton
+    - area: Goldingen
+      schedule:
+        - 2027-03-20
+        - 2027-06-03
+        - 2027-08-21
+        - 2027-11-20
+      description: "Papier und Karton (Skiclub). Am 3.6. nur Karton: Platzsammlung, bis 12 Uhr zur Sammelstelle Egligen, Unterdorf oder Mehrzweckgebäude Hintergoldingen bringen"
+    - area: St. Gallenkappel
+      schedule:
+        - 2027-02-06
+        - 2027-05-15
+        - 2027-08-21
+        - 2027-11-06
+      description: "Papier und Karton (Blauring, im Mai Guggenmusik)"
+    - area: Rüeterswil-Walde
+      schedule:
+        - 2027-04-24
+        - 2027-10-23
+      description: "Papier und Karton, Sammlung durch die Guggenmusik"
+
+  chipping_service:
+    - area: Eschenbach
+      schedule: &haecksel
+        - 2027-03-20
+        - 2027-10-23
+      description: "Häckseldienst auf telefonische Anmeldung (Edwin Schirmer, 055 284 26 84), mindestens drei Tage vorher"
+    - area: Neuhaus
+      schedule: *haecksel
+      description: "Häckseldienst auf telefonische Anmeldung (Edwin Schirmer, 055 284 26 84), mindestens drei Tage vorher"
+    - area: Goldingen
+      schedule: *haecksel
+      description: "Häckseldienst auf telefonische Anmeldung (Edwin Schirmer, 055 284 26 84), mindestens drei Tage vorher"
+    - area: St. Gallenkappel
+      schedule: *haecksel
+      description: "Häckseldienst auf telefonische Anmeldung (Edwin Schirmer, 055 284 26 84), mindestens drei Tage vorher"
+    - area: Rüeterswil-Walde
+      schedule: *haecksel
+      description: "Häckseldienst auf telefonische Anmeldung (Edwin Schirmer, 055 284 26 84), mindestens drei Tage vorher"

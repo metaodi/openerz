@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions of the canton of St. Gallen for 2027: 11 KVR municipalities `au-sg`, `balgach`, `berneck`, `diepoldsau`, `eichberg`, `marbach-sg`, `oberriet`, `rebstein`, `rheineck`, `ruethi-sg` and `st-margrethen` based on rules from the KVR Abfallpläne, `buchs-sg`, `eschenbach-sg`, `mels`, `sargans` and `sennwald` based on rules from the PDF calendars, `walenstadt` and `wartau` from the i-web tables and `flums` from the i-web table and rules, all with collection stations
 - New regions `brugg` (five areas by district) and `wuerenlos` (AG) for 2027 based on rules from the PDF calendars: waste, bulky goods, organic waste, paper and cardboard, metal in Brugg and chipping service in Würenlos, with 12 and 5 collection stations
 - New regions of 11 further MEMODéchets municipalities for 2027 (`csv/memodechets/memodechets.py`): `avry`, `giffers`, `matran`, `prez`, `rechthalten`, `st-silvester` and `tentlingen` (FR), `les-genevez-ju`, `soubey` and `val-terbi` (JU, four villages as areas), `rochefort` (NE), with collection stations
 - New region `affoltern-am-albis` (Affoltern am Albis ZH, #229) for 2027 based on rules from the Entsorgungskalender 2027 (PDF): areas `ost` and `west` of the railway line for waste, bulky goods and organic waste, paper, cardboard and hazardous waste, with 1 collection station

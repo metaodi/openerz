@@ -1,0 +1,45 @@
+region: flums
+name: Flums
+canton: SG
+bfs: 3292
+area_label: Gebiet
+places: [Flumserberg, Grossberg, Kleinberg]
+zip: 8890
+# Die Tabelle auf flums.ch enthält nur Termine ab heute.
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/flums.csv
+
+# Flums, Quelle: Abfallsammlungen https://www.flums.ch/abfalldaten (Grünabfuhr, Karton, Papier, Alteisen,
+# siehe csv/flums/flums.py) und Abfallkalender 2027 (Jahresplan und Entsorgungskalender, verlinkt auf
+# https://www.flums.ch/allgemeine-daten-zu-abfallsammlungen, trotz «2026» im Dateinamen für 2027):
+# https://www.flums.ch/_docn/6460874/Abfallplan_2026.pdf
+# https://www.flums.ch/_docn/6460898/Entsorgungskalender_2026.pdf
+# Hauskehricht und Sperrgut: Grossberg und Kleinberg am Montag, Dorf am Dienstag. Fällt der Montag auf
+# einen Feiertag (29.3., 17.5., 1.11.), wird am Dienstag gesammelt.
+# Der Häckseldienst wird nur in der Lokalpresse angekündigt und fehlt.
+collections:
+  waste:
+    - area: Dorf
+      schedule:
+        - weekly every Tuesday
+    - area: Grossberg und Kleinberg
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude: [holidays]
+  bulky_goods:
+    - area: Dorf
+      schedule:
+        - weekly every Tuesday
+    - area: Grossberg und Kleinberg
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude: [holidays]
+  organic: ~
+  paper: ~
+  cardboard: ~
+  metal: ~

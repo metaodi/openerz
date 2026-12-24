@@ -1,0 +1,177 @@
+region: oberriet
+name: Oberriet (SG)
+canton: SG
+bfs: 3254
+area_label: Dorf / Berggebiet
+places: [Kriessern, Montlingen, Eichenwies, Kobelwald, Holzrhode]
+zip: 9463
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Oberriet (SG), Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Oberriet_2027.pdf (Text-PDF)
+# Sammelstellen: https://www.kvr.swiss/gemeinde-oberriet.html
+# Kehricht, Sperrgut und Karton (gegen Gebühr): Kriessern Mo (vorgeholt Fr 29.10., nachgeholt Di 30.3. und 18.5.),
+# Oberriet, Montlingen, Eichenwies und Berggebiet Mi (keine Feiertage am Mittwoch).
+# Altpapier gratis nach Dorf an Samstagen, im Berggebiet am Montagnachmittag (Plan: 11.5., das ist ein Dienstag).
+# Altmetall: Plan nennt «Mittwoch, 2. März» (Kriessern, Montlingen) und «Donnerstag, 3. März» (übrige), 2027 sind das
+# Dienstag und Mittwoch. Übernommen sind die gedruckten Daten (eher zu früh als zu spät bereitstellen).
+# Keine Grüngutabfuhr seit 2025 (Selbstabgabe Ökoville). Christbaumsammlung Di 12.1. im ganzen Gemeindegebiet.
+# Montlingen und Eichenwies haben dasselbe Papierdatum, aber verschiedene Altmetalltage.
+collections:
+  waste:
+    - area: Kriessern
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+    - area: Oberriet
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+    - area: Montlingen
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+    - area: Eichenwies
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+    - area: Berggebiet
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: Kriessern
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Oberriet
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Montlingen
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Eichenwies
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Berggebiet
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  cardboard:
+    - area: Kriessern
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-30
+        2027-05-17: 2027-05-18
+        2027-11-01: 2027-10-29
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Oberriet
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Montlingen
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Eichenwies
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+    - area: Berggebiet
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - area: Kriessern
+      schedule:
+        - 2027-05-22
+        - 2027-11-13
+    - area: Oberriet
+      schedule:
+        - 2027-03-13
+        - 2027-06-12
+        - 2027-10-23
+    - area: Montlingen
+      schedule:
+        - 2027-03-13
+        - 2027-06-19
+        - 2027-11-06
+    - area: Eichenwies
+      schedule:
+        - 2027-03-13
+        - 2027-06-19
+        - 2027-11-06
+    - area: Berggebiet
+      schedule:
+        - 2027-05-11
+        - 2027-11-08
+      description: "Altpapier am Nachmittag; der Plan nennt Montag, der 11.5. ist aber ein Dienstag: Datum vorher prüfen"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+      description: "Christbaumsammlung"
+
+  metal:
+    - area: Kriessern
+      schedule:
+        - 2027-03-02
+      description: "Altmetall ab 6 Uhr; der Plan nennt Mittwoch, der 2.3. ist aber ein Dienstag: am Vorabend des 2.3. bereitstellen"
+    - area: Oberriet
+      schedule:
+        - 2027-03-03
+      description: "Altmetall ab 6 Uhr; der Plan nennt Donnerstag, der 3.3. ist aber ein Mittwoch: am Vorabend des 3.3. bereitstellen"
+    - area: Montlingen
+      schedule:
+        - 2027-03-02
+      description: "Altmetall ab 6 Uhr; der Plan nennt Mittwoch, der 2.3. ist aber ein Dienstag: am Vorabend des 2.3. bereitstellen"
+    - area: Eichenwies
+      schedule:
+        - 2027-03-03
+      description: "Altmetall ab 6 Uhr; der Plan nennt Donnerstag, der 3.3. ist aber ein Mittwoch: am Vorabend des 3.3. bereitstellen"
+    - area: Berggebiet
+      schedule:
+        - 2027-03-03
+      description: "Altmetall ab 6 Uhr; der Plan nennt Donnerstag, der 3.3. ist aber ein Mittwoch: am Vorabend des 3.3. bereitstellen"

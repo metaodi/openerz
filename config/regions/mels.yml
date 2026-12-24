@@ -1,0 +1,103 @@
+region: mels
+name: Mels
+canton: SG
+bfs: 3293
+area_label: Gebiet
+places: [Plons, Heiligkreuz, Weisstannen, Schwendi, Vermol]
+zip: 8887
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Mels, Quellen: Abfallkalender 2027 https://www.mels.ch/_doc/7426717 und
+# Entsorgungskalender 2027 https://www.mels.ch/_doc/7426720 (beide auf https://www.mels.ch/_rtr/dienst_114877)
+# Gebiet «talgebiet»: Mels Talgebiet (exkl. Butz) und Plons (exkl. Tilserstrasse), Kehricht am Dienstag
+# (9.2. vorgeholt auf Montag 8.2.), Papier am Mittwoch.
+# Gebiet «übriges gemeindegebiet»: Kehricht am Mittwoch, Papier am Dienstag.
+# Vermol: Kehricht nur jeden zweiten Mittwoch (im Kalender blau), Papier wie das übrige Gemeindegebiet (angenommen).
+# Kein Sperrgut an Verschiebedaten. Grünabfuhr am Donnerstag (vom 8.4. bis 30.9. wöchentlich, Auffahrt fällt aus).
+# Die Grüngutsammlung beim Werkhof (1.-16.4. und 1.-30.10.) ist eine Abgabestelle und keine Abfuhr.
+collections:
+  waste:
+    - area: Talgebiet
+      schedule:
+        - weekly every Tuesday
+        - 2027-02-08
+      exclude: [2027-02-09]
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - weekly every Wednesday
+    - area: Vermol
+      schedule: &vermol
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+  bulky_goods:
+    - area: Talgebiet
+      schedule:
+        - weekly every Tuesday
+      exclude: [2027-02-09]
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - weekly every Wednesday
+    - area: Vermol
+      schedule: *vermol
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: inkl. Christbäume
+    - schedule:
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - weekly every Thursday from April 8 until September 30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+      exclude: [holidays]
+  paper:
+    - area: Talgebiet
+      schedule:
+        - 2027-02-24
+        - 2027-04-14
+        - 2027-06-23
+        - 2027-08-11
+        - 2027-10-20
+        - 2027-12-15
+    - area: Übriges Gemeindegebiet
+      schedule: &papier
+        - 2027-02-23
+        - 2027-04-13
+        - 2027-06-22
+        - 2027-08-10
+        - 2027-10-19
+        - 2027-12-14
+    - area: Vermol
+      schedule: *papier
