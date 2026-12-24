@@ -88,7 +88,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 372,Evilard,BE,Biel/Bienne,2706,2532 2533,Gemeinde,,offen,,,,,
 381,Arch,BE,Seeland,1713,3296,Gemeinde,,offen,,,,,
 382,Büetigen,BE,Seeland,920,2557 3263,Gemeinde,,offen,,,,,
-383,Büren an der Aare,BE,Seeland,3779,3294,Gemeinde,,recherchiert,https://www.bueren.ch/de/Entsorgungsblatt-2027.pdf,pdf,Weblication,,"[Claude 23.12.2026] Entsorgungsblatt 2027 als Text-PDF: Kehricht/Sperrgut Di, Grünabfälle Mi, Papier monatlich Do. Die Weblication-Liste enthält keine Termine 2027. Feiertage und Einzeldaten noch nicht ausgewertet."
+383,Büren an der Aare,BE,Seeland,3779,3294,Gemeinde,bueren-an-der-aare,integriert,https://www.bueren.ch/de/Entsorgungsblatt-2027.pdf,pdf,Weblication,,"[Claude 23.12.2026] Entsorgungsblatt 2027 als Text-PDF: Kehricht/Sperrgut Di, Grünabfälle Mi, Papier monatlich Do. Die Weblication-Liste enthält keine Termine 2027. Feiertage und Einzeldaten noch nicht ausgewertet. Zu prüfen: Regel-Config 2027 aus dem Entsorgungsblatt (ausgewertet am 23.12.2026). PDF bezeichnet 16.5.2027 als Pfingstmontag (richtig: 17.5.), ohne Folge für die Abfuhrtage; 1. August und Feiertage ohne Verschiebung. Sperrgut als eigene Art mit dem Kehricht (jeden Di). Stationen nur aus dem Entsorgungsblatt, der Ortsplan (QR-Code) wurde nicht ausgewertet; Altöl/Speiseöl bei Schlunegger (auch Rückgabe an Verkaufsstellen). Nächstes Jahr: Entsorgungsblatt-<jahr>.pdf, Karton-Daten einzeln nachführen."
 385,Diessbach bei Büren,BE,Seeland,1064,3264,Gemeinde,,offen,,,,,
 386,Dotzigen,BE,Seeland,1587,3293 3294,Gemeinde,,offen,,,,,
 387,Lengnau (BE),BE,Biel/Bienne,5808,2543,Gemeinde,,offen,,,,,
