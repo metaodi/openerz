@@ -1,0 +1,89 @@
+region: sargans
+name: Sargans
+canton: SG
+bfs: 3296
+area_label: Gebiet (Grünabfuhr)
+zip: 7320
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Sargans, Quelle: Entsorgungskalender 2027 https://www.sargans.ch/_doc/7426543
+# Kehricht und Sperrgut am Donnerstag (Auffahrt: Mittwoch 5.5.). Grünabfuhr am Freitag: Januar, Februar und
+# Dezember alle zwei Wochen, März bis November wöchentlich (Karfreitag: Donnerstag 25.3.). Der Kalender
+# markiert zusätzlich «Grünabfälle Rheinau»: als eigenes Gebiet mit nur diesen Daten erfasst.
+# Karton am letzten Dienstag im Monat, Papier und Häckseldienst an einzelnen Daten.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude: [holidays]
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude: [holidays]
+  organic:
+    - area: Sargans
+      schedule:
+        - 2027-02-12
+        - 2027-02-26
+        - weekly every Friday from March until November 30
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
+      holiday_replacement: previous day
+      exclude: [holidays]
+    - area: Sargans
+      schedule:
+        - 2027-01-15
+        - 2027-01-29
+      description: inkl. Christbäume
+    - area: Rheinau
+      schedule:
+        - 2027-02-26
+        - 2027-03-12
+        - 2027-03-25
+        - 2027-04-23
+        - 2027-05-21
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-08-13
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-11-05
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
+    - area: Rheinau
+      schedule:
+        - 2027-01-29
+      description: inkl. Christbäume
+  cardboard:
+    - schedule:
+        - 2027-01-26
+        - 2027-02-23
+        - 2027-03-30
+        - 2027-04-27
+        - 2027-05-25
+        - 2027-06-29
+        - 2027-07-27
+        - 2027-08-31
+        - 2027-09-28
+        - 2027-10-26
+        - 2027-11-30
+        - 2027-12-28
+  paper:
+    - schedule:
+        - 2027-01-23
+        - 2027-05-01
+        - 2027-09-11
+        - 2027-11-20
+  chipping_service:
+    - schedule:
+        - 2027-03-22
+        - 2027-03-23
+        - 2027-10-18
+        - 2027-10-19

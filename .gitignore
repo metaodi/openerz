@@ -482,3 +482,6 @@ docs/**/*.quarto_ipynb
 !csv/wartau/wartau_stationen.csv
 !csv/buchs-sg/buchs-sg_stationen.csv
 !csv/sennwald/sennwald_stationen.csv
+!csv/flums/flums_stationen.csv
+!csv/mels/mels_stationen.csv
+!csv/sargans/sargans_stationen.csv
