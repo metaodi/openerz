@@ -51,7 +51,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 310,Rapperswil (BE),BE,Seeland,2755,3053 3251 3254 3255 3256,Gemeinde,,offen,,,,,
 311,Schüpfen,BE,Seeland,3778,3053 3054,Gemeinde,,offen,,,,,
 312,Seedorf (BE),BE,Seeland,3280,3035 3266 3267 3268 3270,Gemeinde,,offen,,,,,
-321,Aarwangen,BE,Oberaargau,4873,4912 4922,Gemeinde,,recherchiert,https://www.aarwangen.ch/abfalldaten,html,i-web,,"[Claude 24.12.2026] i-web-Tabelle 2027: Grünabfuhr, Papier, Karton, Häckseln, Weihnachtsbäume, Grünsammelstelle (Bringaktion). Kehrichttag nicht gefunden."
+321,Aarwangen,BE,Oberaargau,4873,4912 4922,Gemeinde,,recherchiert,https://www.aarwangen.ch/abfalldaten,html,i-web,,"[Claude 24.12.2026] i-web-Tabelle 2027: Grünabfuhr, Papier, Karton, Häckseln, Weihnachtsbäume, Grünsammelstelle (Bringaktion). Kehricht (und Sperrgut) wöchentlich am Dienstag gemäss /_rte/regelmaessigeranlass/1255, Ersatztermine an Feiertagen stehen in der Tabelle."
 322,Auswil,BE,Oberaargau,485,4938 4944,Gemeinde,,offen,,,,,
 323,Bannwil,BE,Oberaargau,674,4912 4913,Gemeinde,,offen,,,,,
 324,Bleienbach,BE,Oberaargau,787,3368,Gemeinde,,offen,,,,,
