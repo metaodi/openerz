@@ -494,3 +494,6 @@ docs/**/*.quarto_ipynb
 !csv/wattwil/wattwil_stationen.csv
 !csv/lichtensteig/lichtensteig_stationen.csv
 !csv/ebnat-kappel/ebnat-kappel_stationen.csv
+!csv/neckertal/neckertal_stationen.csv
+!csv/nesslau/nesslau_stationen.csv
+!csv/degersheim/degersheim_stationen.csv
