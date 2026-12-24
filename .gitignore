@@ -480,3 +480,5 @@ docs/**/*.quarto_ipynb
 !csv/ruethi-sg/ruethi-sg_stationen.csv
 !csv/walenstadt/walenstadt_stationen.csv
 !csv/wartau/wartau_stationen.csv
+!csv/buchs-sg/buchs-sg_stationen.csv
+!csv/sennwald/sennwald_stationen.csv
