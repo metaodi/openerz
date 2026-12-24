@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"luetisburg",9604,"Sammelstelle Mehrzweckgebäude",True,True,True,True,"Glas, Alu/Weissblech, Öl, Textilien und Schuhe; Mehrzweckgebäude, Lütisburg"
+"luetisburg",9604,"Sammelstelle Kinder Dörfli",False,True,True,False,"Glas, Alu/Weissblech; Kinder Dörfli, Lütisburg"

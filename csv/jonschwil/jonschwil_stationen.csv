@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"jonschwil",9243,"Sammelstelle beim Kreisel",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; beim Kreisel, Jonschwil"
+"jonschwil",9536,"Sammelstelle Wilerstrasse",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Wilerstrasse beim Tankstellenshop, Schwarzenbach"
+"jonschwil",9243,"Technikcenter Jonschwil AG",True,False,False,False,"Speise- und Motorenöl; Unterdorfstrasse 19, Jonschwil"
