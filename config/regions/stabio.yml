@@ -28,8 +28,8 @@ collections:
         - holidays
   organic:
     - schedule:
-        - weekly every Monday from March until July
-        - weekly every Monday from September until December
+        - weekly every Monday from March until end of June
+        - weekly every Monday from September until end of November
       holiday_replacement: next day
       exclude:
         - holidays

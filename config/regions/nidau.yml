@@ -1,0 +1,26 @@
+region: nidau
+name: Nidau
+canton: BE
+bfs: 743
+area_label: Tour 1-3
+zip: 2560
+# Der Abfallkalender auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-23
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/nidau.csv
+
+# Alle Termine stammen aus dem Abfallkalender auf der Website (Weblication-Liste, inkl. Feiertagsverschiebungen)
+# https://www.nidau.ch/de/abfallwirtschaft/abfallkalender/ (nidau.py, nur Termine ab heute, ältere kommen aus dem Cache).
+# Gebiet = Tour 1-3. Welche Strassen zu welcher Tour gehören, ist auf der Website nicht publiziert.
+# Papier und Karton werden gemeinsam gesammelt. Nicht übernommen: Glas (monatliche Haussammlung, keine Abfallart in
+# OpenERZ). Der Häckseldienst (vier Tage im Jahr) steht nicht in der Liste.
+# Stationen aus den Merkblättern (Stand 18.6.2026):
+# https://www.nidau.ch/wAssets/docs/themen-a-z/tiefbau-umwelt-sicherheit/abfall-und-entsorgung/Merkblaetter-versch.-Abfaelle.pdf
+collections:
+  waste: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  plastic: ~

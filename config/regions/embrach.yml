@@ -37,12 +37,12 @@ collections:
     - area: Ost
       schedule:
         - every other Wednesday in Jan and Feb starting jan 14th
-        - every Wednesday from feb 28th until December 
+        - every Wednesday from feb 28th until end of November
         - every other Wednesday in Dec
     - area: West
       schedule:
         - every other Monday in Jan and Feb starting jan 12th
-        - every Monday from feb 26th until December
+        - every Monday from feb 26th until end of November
         - every other Monday in Dec
       holiday_replacement: next wednesday
 

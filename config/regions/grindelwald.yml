@@ -1,0 +1,498 @@
+region: grindelwald
+name: Grindelwald
+canton: BE
+bfs: 576
+area_label: Ort bzw. Gebiet laut Sammelrouten im Abfallkalender
+area_type: street
+places: [Burglauenen]
+zip: 3818
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Grindelwalder Abfallkalender 2027» (PDF, 2 Seiten), Einwohnergemeinde Grindelwald
+# https://www.gemeinde-grindelwald.ch/wp-content/uploads/2026/11/Entsorgungskalender_2027_D.pdf
+# Englische Ausgabe (Entsorgungskalender_2027_E.pdf) zum Gegenprüfen, Sackfarben im Kalender automatisch ausgelesen.
+# Kehricht nach Sammelrouten (Mo, Di, Mi, Fr), je Ort ein Gebiet:
+#   Hauptsaison:    1.1.-11.4., 17.5.-31.10., 13.-31.12.
+#   Zwischensaison: 12.4.-16.5., 1.11.-12.12. (andere Routen am Di, Mi, Fr)
+# Ersatz laut Kalender: Neujahr Sa 2.1., Karfreitag Sa 27.3., Ostermontag Di 30.3., Pfingstmontag Di 18.5.
+# 4.10. (Grindelwaldmärt): keine Abfuhr entlang der Dorfstrasse (Kirche bis Einfahrt Endweg), hier für Kirche und Dorf
+# ausgeschlossen.
+# Annahme: «Bahnhof – Schwendi» in der Mittwochsroute der Hauptsaison (auch in der englischen und französischen Ausgabe)
+# ist ein Tippfehler für «Bahnhof Schwendi»: So steht es an derselben Stelle der Zwischensaison, analog zu «Bahnhof
+# Burglauenen». Wörtlich hätte «Bahnhof» in der Zwischensaison keine Abfuhr. Daher Bahnhof Schwendi ganzjährig Mi,
+# Schwendi nur Mo und Fr, kein eigenes Gebiet «Bahnhof».
+# Kleinsperrgut (mit Sperrgutmarke) wird mit dem Kehricht abgeholt: bulky_goods wie waste.
+# Papier, Karton, Grünabfuhr: Donnerstag, ganzes Gemeindegebiet. Karton 5.5. statt Auffahrt.
+collections:
+  waste:
+    - area: an der Egg (Itramen)
+      schedule: &g1
+        - weekly every Tuesday
+      holiday_replacement: &ersatz
+        Neujahr: 2027-01-02
+        Karfreitag: 2027-03-27
+        Ostermontag: 2027-03-30
+        Pfingstmontag: 2027-05-18
+        default: none
+      exclude: [holidays]
+    - area: Aspen
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Aspi
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Bahnhof Burglauenen
+      schedule: &g2
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Bahnhof Schwendi
+      schedule: &g3
+        - weekly every Wednesday
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: beim Grossenhaus
+      schedule: &g4
+        - weekly every Wednesday from 2027-01-01 until 2027-04-11
+        - weekly every Wednesday from 2027-05-17 until 2027-10-31
+        - weekly every Wednesday from 2027-12-13 until 2027-12-31
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Boden
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Burglauenen
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Chilchbodenbrücke
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Dorf
+      schedule: &g5
+        - weekly every Monday
+        - weekly every Wednesday from 2027-01-01 until 2027-04-11
+        - weekly every Wednesday from 2027-05-17 until 2027-10-31
+        - weekly every Wednesday from 2027-12-13 until 2027-12-31
+        - weekly every Friday
+      holiday_replacement: *ersatz
+      exclude: [holidays, 2027-10-04]
+    - area: Endweg
+      schedule: &g6
+        - weekly every Monday
+        - weekly every Friday
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Gaggisagi
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Geissstutz
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Gletscherschlucht
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Grabenstrasse
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Grund
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Grund WAB
+      schedule: *g4
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Grundstutz
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Gummenbach
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Herrschaft (bis Schulhaus Bussalp)
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: hinter der Kirche
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Hotel Wetterhorn
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Ischzuun
+      schedule: &g7
+        - weekly every Tuesday
+        - weekly every Friday from 2027-01-01 until 2027-04-11
+        - weekly every Friday from 2027-05-17 until 2027-10-31
+        - weekly every Friday from 2027-12-13 until 2027-12-31
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Kirchbühl
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Kirche
+      schedule: *g5
+      holiday_replacement: *ersatz
+      exclude: [holidays, 2027-10-04]
+    - area: Klusi
+      schedule: *g7
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Landi
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Locherboden
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Mettenberg
+      schedule: *g2
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Männlichenbahn
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Mühlegaden
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Nirggen
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Obere Gletscherstrasse
+      schedule: *g7
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Oberäll
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Pfingstegg
+      schedule: &g8
+        - weekly every Monday
+        - weekly every Wednesday from 2027-01-01 until 2027-04-11
+        - weekly every Wednesday from 2027-05-17 until 2027-10-31
+        - weekly every Wednesday from 2027-12-13 until 2027-12-31
+        - weekly every Friday
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Rollbahnbrücke
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Rothenegg
+      schedule: *g8
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Sand
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Schulhaus Mühlebach
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Schwendi
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Spillstatt
+      schedule: *g8
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Stein
+      schedule: &g9
+        - weekly every Monday
+        - weekly every Friday from 2027-01-01 until 2027-04-11
+        - weekly every Friday from 2027-05-17 until 2027-10-31
+        - weekly every Friday from 2027-12-13 until 2027-12-31
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Stutz Bussalp
+      schedule: *g9
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Terrassenweg
+      schedule: *g7
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Truffersbrunnen
+      schedule: *g8
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Tuftbach
+      schedule: *g8
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: vor dem Holz
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Wychel
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+  bulky_goods:
+    - area: an der Egg (Itramen)
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Aspen
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Aspi
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Bahnhof Burglauenen
+      schedule: *g2
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Bahnhof Schwendi
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: beim Grossenhaus
+      schedule: *g4
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Boden
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Burglauenen
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Chilchbodenbrücke
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Dorf
+      schedule: *g5
+      holiday_replacement: *ersatz
+      exclude: [holidays, 2027-10-04]
+    - area: Endweg
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Gaggisagi
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Geissstutz
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Gletscherschlucht
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Grabenstrasse
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Grund
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Grund WAB
+      schedule: *g4
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Grundstutz
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Gummenbach
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Herrschaft (bis Schulhaus Bussalp)
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: hinter der Kirche
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Hotel Wetterhorn
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Ischzuun
+      schedule: *g7
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Kirchbühl
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Kirche
+      schedule: *g5
+      holiday_replacement: *ersatz
+      exclude: [holidays, 2027-10-04]
+    - area: Klusi
+      schedule: *g7
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Landi
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Locherboden
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Mettenberg
+      schedule: *g2
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Männlichenbahn
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Mühlegaden
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Nirggen
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Obere Gletscherstrasse
+      schedule: *g7
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Oberäll
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Pfingstegg
+      schedule: *g8
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Rollbahnbrücke
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Rothenegg
+      schedule: *g8
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Sand
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Schulhaus Mühlebach
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Schwendi
+      schedule: *g6
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Spillstatt
+      schedule: *g8
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Stein
+      schedule: *g9
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Stutz Bussalp
+      schedule: *g9
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Terrassenweg
+      schedule: *g7
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Truffersbrunnen
+      schedule: *g8
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Tuftbach
+      schedule: *g8
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: vor dem Holz
+      schedule: *g1
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+    - area: Wychel
+      schedule: *g3
+      holiday_replacement: *ersatz
+      exclude: [holidays]
+  cardboard:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-05-05
+        - 2027-06-03
+        - 2027-07-01
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-04
+        - 2027-12-02
+  paper:
+    - schedule:
+        - 2027-01-21
+        - 2027-02-18
+        - 2027-03-18
+        - 2027-04-15
+        - 2027-05-20
+        - 2027-06-17
+        - 2027-07-15
+        - 2027-08-19
+        - 2027-09-16
+        - 2027-10-21
+        - 2027-11-18
+        - 2027-12-16
+  organic:
+    - schedule:
+        - 2027-04-22
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+    - schedule:
+        - 2027-01-14
+      description: "Weihnachtsbäume"
+  special:
+    - schedule:
+        - 2027-05-22
+      description: "Sonderabfallsammlung für Privathaushalte, 8.00-11.30 Uhr"
+      station: "Entsorgungshof Tschingeley, Tschingeleystrasse 24, 3818 Grindelwald"

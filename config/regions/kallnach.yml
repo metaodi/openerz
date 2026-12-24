@@ -1,0 +1,57 @@
+region: kallnach
+name: Kallnach
+canton: BE
+bfs: 304
+places: [Golaten, Niederried]
+zip: 3283
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallmerkblatt 2027 (PDF, 4 Seiten), verlinkt auf https://kallnach.ch/leben-in-kallnach/kehricht-abfall
+# https://kallnach.ch/assets/uploads/Dokumente/Abfallmerkblatt-2027.pdf
+# Ein Kalender für die ganze Gemeinde (Kallnach, Niederried, Golaten).
+# Kehricht und Sperrgut: jeden Freitag, Karfreitag vorverschoben auf Mittwoch 24.3.
+#   Neujahr 2027 wurde laut Abfallmerkblatt 2026 auf den 30.12.2026 vorverschoben (ausserhalb des Zeitraums).
+# Grüngut: mittwochs, Januar, Februar und Dezember 1. und 3. Mittwoch, März bis November wöchentlich
+#   (entspricht der Monatstabelle im PDF).
+# Häckseldienst: nur auf Voranmeldung.
+# Spezialsammlung (Metall, Elektrogeräte usw.) und Altpapier (Schulsammlung): Einzeldaten.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-24
+        default: none
+      exclude: [holidays]
+  # Kleinsperrgut und Sperrgut: freitags zusammen mit dem Kehricht, nur mit Sperrgut-Vignetten
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-24
+        default: none
+      exclude: [holidays]
+  organic:
+    - schedule:
+        - every 1st and 3rd Wednesday in Jan
+        - every 1st and 3rd Wednesday in Feb
+        - weekly every Wednesday from March until end of November
+        - every 1st and 3rd Wednesday in Dec
+      exclude: [holidays]
+  paper:
+    - schedule:
+        - 2027-05-14
+        - 2027-11-05
+  chipping_service:
+    - schedule:
+        - 2027-03-22
+        - 2027-10-18
+  special:
+    - schedule:
+        - 2027-04-15
+        - 2027-04-16
+        - 2027-10-14
+        - 2027-10-15
+      station: "Werkhof Kallnach"

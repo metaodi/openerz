@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(622);
-            response.result.result.length.should.equal(622);
+            response.result._metadata.total_count.should.equal(631);
+            response.result.result.length.should.equal(631);
             response.result.result.should.deepEqual([
                 'aarau',
                 'acquarossa',
@@ -264,6 +264,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bischofszell',
                 'blenio',
                 'boesingen',
+                'bolligen',
                 'bonaduz',
                 'bonstetten',
                 'bottighofen',
@@ -282,6 +283,7 @@ describe('make sure the server is running (test.api)', function() {
                 'buchs-zh',
                 'buehler',
                 'buelach',
+                'bueren-an-der-aare',
                 'buerglen-tg',
                 'buerglen-ur',
                 'buetschwil-ganterschwil',
@@ -399,6 +401,7 @@ describe('make sure the server is running (test.api)', function() {
                 'grandval',
                 'grandvillard',
                 'granges-paccot',
+                'grindelwald',
                 'grolley-ponthaux',
                 'grub-ar',
                 'grueningen',
@@ -412,6 +415,7 @@ describe('make sure the server is running (test.api)', function() {
                 'haut-intyamon',
                 'hefenhofen',
                 'heiden',
+                'heimberg',
                 'hemishofen',
                 'henggart',
                 'herdern',
@@ -441,6 +445,7 @@ describe('make sure the server is running (test.api)', function() {
                 'isenthal',
                 'ittigen',
                 'jonschwil',
+                'kallnach',
                 'kappel-so',
                 'kemmental',
                 'kerns',
@@ -550,6 +555,7 @@ describe('make sure the server is running (test.api)', function() {
                 'nesslau',
                 'neuheim',
                 'neunforn',
+                'nidau',
                 'niederbueren',
                 'niederhasli',
                 'niederhelfenschwil',
@@ -730,6 +736,7 @@ describe('make sure the server is running (test.api)', function() {
                 'thal',
                 'thalheim-an-der-thur',
                 'thalwil',
+                'thierachern',
                 'thun',
                 'thundorf',
                 'thusis',
@@ -810,9 +817,11 @@ describe('make sure the server is running (test.api)', function() {
                 'winterthur',
                 'wittenbach',
                 'wohlen-ag',
+                'wohlen-be',
                 'wolfenschiessen',
                 'wolfhalden',
                 'wollerau',
+                'worb',
                 'wuerenlos',
                 'wuppenau',
                 'zell',

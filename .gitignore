@@ -279,9 +279,6 @@ docs/**/*.quarto_ipynb
 !csv/bettwiesen/bettwiesen_stationen.csv
 !csv/wilen-tg/wilen-tg_stationen.csv
 !csv/wuppenau/wuppenau_stationen.csv
-!csv/kirchberg-sg/kirchberg-sg_stationen.csv
-!csv/jonschwil/jonschwil_stationen.csv
-!csv/luetisburg/luetisburg_stationen.csv
 
 !csv/bettlach/bettlach_stationen.csv
 !csv/breitenbach/breitenbach_stationen.csv
@@ -435,6 +432,8 @@ docs/**/*.quarto_ipynb
 !csv/pratteln/pratteln_stationen.csv
 !csv/muenchenbuchsee/muenchenbuchsee_stationen.csv
 !csv/muensingen/muensingen_stationen.csv
+!csv/nidau/nidau_stationen.csv
+!csv/wohlen-be/wohlen-be_stationen.csv
 !csv/spreitenbach/spreitenbach_stationen.csv
 !csv/rothrist/rothrist_stationen.csv
 !csv/zofingen/zofingen_stationen.csv
@@ -489,6 +488,16 @@ docs/**/*.quarto_ipynb
 !csv/mels/mels_stationen.csv
 !csv/sargans/sargans_stationen.csv
 !csv/eschenbach-sg/eschenbach-sg_stationen.csv
+!csv/thierachern/thierachern_stationen.csv
+!csv/bolligen/bolligen_stationen.csv
+!csv/worb/worb_stationen.csv
+!csv/bueren-an-der-aare/bueren-an-der-aare_stationen.csv
+!csv/heimberg/heimberg_stationen.csv
+!csv/grindelwald/grindelwald_stationen.csv
+!csv/kallnach/kallnach_stationen.csv
+!csv/kirchberg-sg/kirchberg-sg_stationen.csv
+!csv/jonschwil/jonschwil_stationen.csv
+!csv/luetisburg/luetisburg_stationen.csv
 !csv/buetschwil-ganterschwil/buetschwil-ganterschwil_stationen.csv
 !csv/mosnang/mosnang_stationen.csv
 !csv/wattwil/wattwil_stationen.csv

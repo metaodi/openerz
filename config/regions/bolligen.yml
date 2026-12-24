@@ -1,0 +1,74 @@
+region: bolligen
+name: Bolligen
+canton: BE
+bfs: 352
+places: [Habstetten, Ferenberg, Bantigen, Flugbrunnen, Geristein]
+zip: 3065
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 inkl. Abfallratgeber (PDF, 6 Seiten), verlinkt auf https://www.bolligen.ch/abfall
+# https://www.bolligen.ch/verwaltung/dokumente/dokumente/Bolligen_Abfallkalender-2027_WEB.pdf
+# Ein Abfuhrgebiet fuer die ganze Gemeinde. Alle Termine gegen die Monatstabelle abgeglichen.
+# Kehricht und Sperrgut: freitags. Karfreitag (26.3.) wird auf Do 25.3. vorverlegt, Neujahr (1.1.) entfaellt.
+# Gruengut und Speisereste: montags, Dezember bis Februar alle 14 Tage. Ostermontag -> Mi 31.3., Pfingstmontag -> Di 18.5.
+# Papier und Karton: alle 14 Tage am Mittwoch.
+# Altmetall: Mi 17.2., 26.5., 18.8., 24.11. Haeckseldienst (mit Anmeldung): 22.-24.2., 26.-28.4., 8.-10.11.
+# Sonderabfall: Sa 1.5. auf dem Kunz-Areal.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+      exclude: [holidays]
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+      exclude: [holidays]
+
+  organic:
+    - schedule:
+        - every 2 weeks on Monday starting 2027-01-04 until 2027-02-15
+        - weekly every Monday starting 2027-03-01 until 2027-11-29
+        - every 2 weeks on Monday starting 2027-12-06 until 2027-12-31
+      holiday_replacement:
+        Ostermontag: 2027-03-31
+        Pfingstmontag: next day
+      exclude: [holidays]
+
+  paper:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-13 until 2027-12-31
+
+  cardboard:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-13 until 2027-12-31
+
+  metal:
+    - schedule:
+        - 2027-02-17
+        - 2027-05-26
+        - 2027-08-18
+        - 2027-11-24
+
+  chipping_service:
+    - schedule:
+        - 2027-02-22
+        - 2027-02-23
+        - 2027-02-24
+        - 2027-04-26
+        - 2027-04-27
+        - 2027-04-28
+        - 2027-11-08
+        - 2027-11-09
+        - 2027-11-10
+
+  special:
+    - schedule:
+        - 2027-05-01
+      station: "Kunz-Areal, Kirchstrasse 13, 3065 Bolligen"
