@@ -37,7 +37,7 @@ collections:
     - schedule:
         - every 2nd and 4th Monday in Jan
         - every 1st and 3rd Monday in Feb
-        - weekly every Monday from March until December
+        - weekly every Monday from March until end of November
         - every 2nd and 4th Monday in Dec
         - 2024-04-03 # einzelne Ersatzdaten können auch weiterhin direkt im schedule stehen
       exclude: ~
