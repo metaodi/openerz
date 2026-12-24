@@ -1,0 +1,71 @@
+region: zuzwil-sg
+name: Zuzwil (SG)
+canton: SG
+bfs: 3426
+places: [Züberwangen]
+zip: 9524
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Zuzwil (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/zuzwil2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die Kehrichttour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut jeden Montag, Ersatz: Ostermontag am 5. April, Pfingstmontag am 24. Mai, Allerheiligen am 8. November
+# (alles reguläre Montage). Papier, Karton und Metall werden nicht mehr gesammelt (Recyclingcenter, Gewerbestrasse 3);
+# die Sonderabfallsammlung fällt 2027 aus (nur alle zwei Jahre). Der Bioabfuhr-Termin vom 7. Januar 2028 liegt
+# ausserhalb des Zeitraums.
+
+collections:
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - 2027-03-05
+        - 2027-03-19
+        - 2027-04-02
+        - 2027-04-09
+        - 2027-04-16
+        - 2027-04-23
+        - 2027-04-30
+        - 2027-05-07
+        - 2027-05-14
+        - 2027-05-21
+        - 2027-05-28
+        - 2027-06-04
+        - 2027-06-11
+        - 2027-06-18
+        - 2027-06-25
+        - 2027-07-02
+        - 2027-07-09
+        - 2027-07-16
+        - 2027-07-23
+        - 2027-07-30
+        - 2027-08-06
+        - 2027-08-13
+        - 2027-08-20
+        - 2027-08-27
+        - 2027-09-03
+        - 2027-09-10
+        - 2027-09-17
+        - 2027-09-24
+        - 2027-10-01
+        - 2027-10-08
+        - 2027-10-15
+        - 2027-10-22
+        - 2027-10-29
+        - 2027-11-05
+        - 2027-11-12
+        - 2027-11-19
+        - 2027-12-10
+        - 2027-12-24

@@ -1,0 +1,89 @@
+region: niederhelfenschwil
+name: Niederhelfenschwil
+canton: SG
+bfs: 3423
+area_label: "Niederhelfenschwil, Zuckenriet, Lenggenwil; Dietenwil und Sonnenberg, Schloss Zuckenriet (je nur Sperrgut)"
+places: [Zuckenriet, Lenggenwil, Dietenwil, Sonnenberg]
+zip: 9527
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Niederhelfenschwil (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/niederhelfenschwil2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die Kehrichttour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut jeden Freitag; in Dietenwil und Sonnenberg am Freitag der geraden Kalenderwochen, im Schloss Zuckenriet am
+# 1. Freitag im Monat. Ersatz: Neujahr am 24. Dezember 2026 (ausserhalb des Zeitraums, laut Agenda «Mittwoch», der
+# Tag ist ein Donnerstag), Karfreitag am 2. April.
+# Grüngut: Presscontainer beim Oberstufenzentrum Sproochbrugg, Zuckenriet (keine Sammlung);
+# Häckseldienst und Textilsammlung laut Mitteilungsblatt.
+
+collections:
+  bulky_goods:
+    - area: Niederhelfenschwil
+      schedule:
+        - weekly every Friday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Zuckenriet
+      schedule:
+        - weekly every Friday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Lenggenwil
+      schedule:
+        - weekly every Friday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: "Dietenwil, Sonnenberg"
+      schedule:
+        # gerade Kalenderwochen
+        - every other Friday from 2027-01-15 until 2027-12-31
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      holiday_replacement:
+        2027-03-26: 2027-04-02
+      exclude:
+        - holidays
+    - area: Schloss Zuckenriet
+      schedule:
+        - every first Friday of the month
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - area: Niederhelfenschwil
+      schedule: &paper_nh
+        - 2027-03-03
+        - 2027-06-02
+        - 2027-09-08
+        - 2027-12-08
+    - area: Zuckenriet
+      schedule: *paper_nh
+    - area: Lenggenwil
+      schedule: &paper_lenggenwil
+        - 2027-03-20
+        - 2027-06-12
+        - 2027-10-30
+
+  cardboard:
+    - area: Niederhelfenschwil
+      schedule: *paper_nh
+    - area: Zuckenriet
+      schedule: *paper_nh
+    - area: Lenggenwil
+      schedule: *paper_lenggenwil
+
+  metal:
+    - schedule:
+        - 2027-03-16
+        - 2027-09-21
+
+  special:
+    - schedule:
+        - 2027-08-23
+      description: "Sonderabfälle: Niederhelfenschwil 8.15 bis 9.45, Zuckenriet 10.30 bis 12.00, Lenggenwil 14.00 bis 15.30 Uhr"

@@ -486,3 +486,8 @@ docs/**/*.quarto_ipynb
 !csv/mels/mels_stationen.csv
 !csv/sargans/sargans_stationen.csv
 !csv/eschenbach-sg/eschenbach-sg_stationen.csv
+!csv/oberuzwil/oberuzwil_stationen.csv
+!csv/oberbueren/oberbueren_stationen.csv
+!csv/niederbueren/niederbueren_stationen.csv
+!csv/zuzwil-sg/zuzwil-sg_stationen.csv
+!csv/niederhelfenschwil/niederhelfenschwil_stationen.csv
