@@ -1,0 +1,89 @@
+region: balgach
+name: Balgach
+canton: SG
+bfs: 3232
+zip: 9436
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Balgach, Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Balgach_2027.pdf (Text-PDF)
+#
+# Kehricht, Sperrgut Do, nachgeholt Fr 2.4., 7.5., 21.5., 5.11.
+# Annahme: die Donnerstage 1.4., 20.5., 4.11. entfallen (Plan nennt nur die Nachholdaten).
+# Grünabfuhr Mi 5.5. statt Do (Auffahrt 6.5.), so im Plan. Karton gegen Gebühr mit dem Kehricht ist nicht separat erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-11-05
+      exclude:
+        - holidays
+        - 2027-04-01
+        - 2027-05-20
+        - 2027-11-04
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-11-05
+      exclude:
+        - holidays
+        - 2027-04-01
+        - 2027-05-20
+        - 2027-11-04
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-04-10
+        - 2027-06-12
+        - 2027-09-18
+
+  cardboard:
+    - schedule:
+        - 2027-01-09
+        - 2027-04-10
+        - 2027-06-12
+        - 2027-09-18
+      description: "Karton gratis, gebündelt (mit der Altpapiersammlung)"
+
+  organic:
+    - schedule:
+        - 2027-01-14
+      description: "Christbaumsammlung"
+    - schedule:
+        - 2027-03-04
+        - 2027-04-08
+        - 2027-05-05
+        - 2027-06-10
+        - 2027-07-08
+        - 2027-08-05
+        - 2027-09-09
+        - 2027-10-07
+        - 2027-11-11
+        - 2027-12-09
+
+  metal:
+    - schedule:
+        - 2027-02-18
+
+  chipping_service:
+    - schedule:
+        - 2027-03-23
+        - 2027-03-24
+        - 2027-03-25
+        - 2027-03-26
+        - 2027-10-19
+        - 2027-10-20
+        - 2027-10-21
+        - 2027-10-22
+      description: "Häckseltour (Anmeldung erforderlich)"

@@ -1,0 +1,90 @@
+region: diepoldsau
+name: Diepoldsau
+canton: SG
+bfs: 3234
+zip: 9444
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Diepoldsau, Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Diepoldsau_2027.pdf (Text-PDF)
+#
+# Kehricht, Sperrgut Do, nachgeholt Fr 2.4., 7.5., 21.5., 5.11.
+# Annahme: die Donnerstage 1.4., 20.5., 4.11. entfallen (Plan nennt nur die Nachholdaten). Karton gegen Gebühr mit dem Kehricht ist nicht separat erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-11-05
+      exclude:
+        - holidays
+        - 2027-04-01
+        - 2027-05-20
+        - 2027-11-04
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-11-05
+      exclude:
+        - holidays
+        - 2027-04-01
+        - 2027-05-20
+        - 2027-11-04
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - schedule:
+        - 2027-01-16
+        - 2027-03-13
+        - 2027-04-24
+        - 2027-06-19
+        - 2027-09-04
+        - 2027-10-02
+        - 2027-12-04
+
+  cardboard:
+    - schedule:
+        - 2027-01-16
+        - 2027-03-13
+        - 2027-04-24
+        - 2027-06-19
+        - 2027-09-04
+        - 2027-10-02
+        - 2027-12-04
+      description: "Karton gratis, gebündelt (mit der Altpapiersammlung)"
+
+  organic:
+    - schedule:
+        - 2027-01-09
+      description: "Christbaumsammlung"
+    - schedule:
+        - 2027-03-05
+        - 2027-04-09
+        - 2027-05-14
+        - 2027-06-11
+        - 2027-07-09
+        - 2027-08-06
+        - 2027-09-10
+        - 2027-10-08
+        - 2027-11-12
+        - 2027-12-10
+
+  metal:
+    - schedule:
+        - 2027-02-25
+
+  chipping_service:
+    - schedule:
+        - 2027-04-23
+        - 2027-04-24
+        - 2027-10-22
+        - 2027-10-23
+      description: "Häckseltour"

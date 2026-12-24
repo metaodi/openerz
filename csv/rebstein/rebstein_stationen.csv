@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"rebstein",9445,"Werkhof",True,True,True,False,"Feldstrasse 8, 9445 Rebstein. Glas, Aluminium, Alu- und Weissblechdosen, Alt- und Speiseöl"
+"rebstein",9445,"Textilien Park & Ride",False,False,False,True,"Bahnstrasse 4, 9445 Rebstein. Kleider, Wäsche, Schuhe"
+"rebstein",9445,"Textilien Rebster Markt",False,False,False,True,"Staatsstrasse 128, 9445 Rebstein. Kleider, Wäsche, Schuhe"
+"rebstein",9445,"Textilien Sieber Versand GmbH",False,False,False,True,"Staatsstrasse 45, 9445 Rebstein. Kleider, Wäsche, Schuhe"

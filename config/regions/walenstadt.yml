@@ -1,0 +1,26 @@
+region: walenstadt
+name: Walenstadt
+canton: SG
+bfs: 3298
+area_label: Dorf
+places: [Walenstadtberg, Berschis, Tscherlach]
+zip: 8880
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/walenstadt.csv
+
+# Alle Termine kommen aus der Tabelle https://www.walenstadt.ch/abfalldaten (walenstadt.py).
+# Abgeglichen mit dem Abfallkalender 2027 (https://www.walenstadt.ch/_doc/7412065) und dem
+# Entsorgungskalender 2027 (https://www.walenstadt.ch/_doc/7412071).
+# Gebiete: Walenstadt/Walenstadtberg, Berschis und Tscherlach (Kehricht wie Berschis, Altpapier wie Walenstadt).
+# Grünabfuhr, Karton und Häckseldienst gelten für das ganze Gemeindegebiet, Sperrgut kommt mit dem Kehricht.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~

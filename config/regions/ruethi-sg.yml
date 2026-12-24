@@ -1,0 +1,64 @@
+region: ruethi-sg
+name: Rüthi (SG)
+canton: SG
+bfs: 3256
+zip: 9464
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rüthi (SG), Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Ruethi_2027.pdf (Text-PDF)
+# Sammelstellen: https://www.kvr.swiss/gemeinde-ruethi.html
+# Kehricht, Sperrgut und Karton (gegen Gebühr) jeden Donnerstag, nach Auffahrt am Fr 7.5.
+# Altpapier gratis Sa 20.3. und 18.9., Grünabfuhr 8x am Montag ab 12 Uhr, Christbaumsammlung Fr 8.1., Altmetall Mo 8.3.
+# Der zusätzliche Karton-Annahmetag (Sa 2.1., Kompostierplatz ARA) ist eine Selbstabgabe und nicht erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  cardboard:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        2027-05-06: 2027-05-07
+      exclude:
+        - holidays
+      description: "Karton gefaltet und gebündelt mit Gebührenmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - schedule:
+        - 2027-03-20
+        - 2027-09-18
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: "Christbaumsammlung"
+    - schedule:
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-06-07
+        - 2027-07-05
+        - 2027-08-02
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-08
+
+  metal:
+    - schedule:
+        - 2027-03-08
