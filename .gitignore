@@ -279,6 +279,9 @@ docs/**/*.quarto_ipynb
 !csv/bettwiesen/bettwiesen_stationen.csv
 !csv/wilen-tg/wilen-tg_stationen.csv
 !csv/wuppenau/wuppenau_stationen.csv
+!csv/kirchberg-sg/kirchberg-sg_stationen.csv
+!csv/jonschwil/jonschwil_stationen.csv
+!csv/luetisburg/luetisburg_stationen.csv
 
 !csv/bettlach/bettlach_stationen.csv
 !csv/breitenbach/breitenbach_stationen.csv

@@ -1,0 +1,113 @@
+region: luetisburg
+name: Lütisburg
+canton: SG
+bfs: 3393
+area_label: "Lütisburg; Lütisburg Station, Tufertschwil und Weiler (nur Sperrgut)"
+places: [Lütisburg Station, Tufertschwil, Winzenberg, Wildenhof, Dottenwil, Thurstich, Gonzenbach]
+zip: 9604
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Lütisburg (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/lu%E2%95%A0etisburg2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die wöchentliche Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut in Lütisburg am Freitag: Ersatz für Neujahr am 29. Dezember 2026 (ausserhalb des Zeitraums),
+# für Karfreitag am Freitag, 2. April (regulärer Termin).
+# Sperrgut in den Weilern am Donnerstag: Ersatz für Auffahrt (6. Mai) am 13. Mai (regulärer Termin).
+collections:
+  bulky_goods:
+    - area: Lütisburg
+      schedule:
+        - weekly every Friday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Tufertschwil, Winzenberg, Wildenhof, Dottenwil, Thurstich, Gonzenbach und Lütisburg Station
+      schedule:
+        - weekly every Thursday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-02-16
+        - 2027-04-27
+        - 2027-06-22
+        - 2027-08-24
+        - 2027-10-26
+        - 2027-12-14
+
+  cardboard:
+    - schedule: *paper
+
+  metal:
+    - schedule:
+        - 2027-04-05
+        - 2027-09-13
+
+  # gebührenpflichtig
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-13
+        - 2027-04-20
+        - 2027-04-27
+        - 2027-05-04
+        - 2027-05-11
+        - 2027-05-18
+        - 2027-05-25
+        - 2027-06-01
+        - 2027-06-08
+        - 2027-06-15
+        - 2027-06-22
+        - 2027-06-29
+        - 2027-07-06
+        - 2027-07-13
+        - 2027-07-20
+        - 2027-07-27
+        - 2027-08-03
+        - 2027-08-10
+        - 2027-08-17
+        - 2027-08-24
+        - 2027-08-31
+        - 2027-09-07
+        - 2027-09-14
+        - 2027-09-21
+        - 2027-09-28
+        - 2027-10-05
+        - 2027-10-12
+        - 2027-10-19
+        - 2027-10-26
+        - 2027-11-02
+        - 2027-11-09
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: Bioabfuhr (gebührenpflichtig)
+
+  # Giftsammelstelle jeden letzten Mittwoch im Monat (ausser Dezember)
+  special:
+    - schedule:
+        - 2027-01-27
+        - 2027-02-24
+        - 2027-03-31
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-30
+        - 2027-07-28
+        - 2027-08-25
+        - 2027-09-29
+        - 2027-10-27
+        - 2027-11-24
+      station: Giftsammelstelle Ganterschwil (Bauamtsmagazin)
+      description: Chemikalien und Gifte, 18.30 bis 19.00 Uhr

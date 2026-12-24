@@ -1,0 +1,99 @@
+region: kirchberg-sg
+name: Kirchberg
+canton: SG
+bfs: 3392
+area_label: "Kirchberg, Bazenheid und Gähwil"
+places: [Bazenheid, Gähwil]
+zip: 9533
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kirchberg (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/kirchberg2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die wöchentliche Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut jeden Mittwoch im ganzen Gemeindegebiet; 2027 fällt kein Feiertag auf einen Mittwoch.
+collections:
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-01-15
+        - 2027-03-05
+        - 2027-05-14
+        - 2027-07-02
+        - 2027-09-10
+        - 2027-11-26
+      description: Bereitstellung bis 7.00 Uhr bei den Altpapier-Sammelstellen
+
+  cardboard:
+    - schedule: *paper
+      description: Bereitstellung bis 7.00 Uhr bei den Altpapier-Sammelstellen
+
+  # gebührenpflichtig (Jahresmarke, Einzelmarke oder Bündel); die Agenda nennt zusätzlich den 3.1.2028
+  organic:
+    - schedule:
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-30
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-15
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-10-30
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      description: Bioabfuhr (gebührenpflichtig)
+
+  # gebührenpflichtig, mit Anmeldung
+  chipping_service:
+    - schedule:
+        - 2027-04-21
+        - 2027-04-22
+        - 2027-10-20
+        - 2027-10-21
+        - 2027-11-17
+        - 2027-11-18
+      description: Häckseldienst nur mit Anmeldung (gebührenpflichtig)
+    - schedule:
+        - 2027-04-23
+        - 2027-10-22
+        - 2027-11-19
+      description: Häckseldienst Zusatztag, nur mit Anmeldung (gebührenpflichtig)
