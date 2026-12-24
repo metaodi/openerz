@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"eichberg",9453,"Sammelcontainer Dorf",True,True,True,True,"Hinterforsterstrasse 2, 9453 Eichberg. Glas, Aluminium, Alu- und Weissblechdosen, Alt- und Speiseöl, Textilien"
+"eichberg",9453,"Sammelcontainer Au",True,True,True,False,"Oberaustrasse 5, 9453 Eichberg. Glas, Aluminium, Alu- und Weissblechdosen, Alt- und Speiseöl"
+"eichberg",9452,"Sammelcontainer Hinterforst (WohnMOTEL)",False,True,False,False,"Eichbergstrasse 99, 9452 Hinterforst. Glas"

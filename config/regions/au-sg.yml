@@ -1,0 +1,138 @@
+region: au-sg
+name: Au SG
+canton: SG
+bfs: 3231
+area_label: Ortsteil
+places: [Heerbrugg]
+zip: 9434
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Au (SG), Kehrichtverwertung Rheintal (KVR), Abfallentsorgung 2027
+# Quelle: https://www.kvr.swiss/images/ap2027/AP_Au_Heerbrugg_2027.pdf (Text-PDF)
+#
+# Zwei Gebiete: Au Dorf (im Plan «Au») und Heerbrugg (nur der Teil der Gemeinde Au).
+# Kehricht, Sperrgut: Au Mi, nachgeholt Do 1.4., 20.5., 4.11.; Heerbrugg Fr, vorgeholt Do 25.3. (Karfreitag).
+# Annahmen (Plan ohne Angabe): die Mittwoche 31.3., 19.5., 3.11. entfallen in Au; Fr 1.1. (Neujahr) entfällt in Heerbrugg
+# ohne Ersatz. Karton gegen Gebühr mit dem Kehricht ist nicht separat erfasst.
+collections:
+  waste:
+    - area: Au Dorf
+      schedule:
+        - weekly every Wednesday
+        - 2027-04-01
+        - 2027-05-20
+        - 2027-11-04
+      exclude:
+        - holidays
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-11-03
+    - area: Heerbrugg
+      schedule:
+        - weekly every Friday
+        - 2027-03-25
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: Au Dorf
+      schedule:
+        - weekly every Wednesday
+        - 2027-04-01
+        - 2027-05-20
+        - 2027-11-04
+      exclude:
+        - holidays
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-11-03
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: Heerbrugg
+      schedule:
+        - weekly every Friday
+        - 2027-03-25
+      exclude:
+        - holidays
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  paper:
+    - area: Au Dorf
+      schedule:
+        - 2027-02-13
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-08-21
+        - 2027-10-23
+        - 2027-12-11
+    - area: Heerbrugg
+      schedule:
+        - 2027-01-16
+        - 2027-03-13
+        - 2027-05-01
+        - 2027-06-19
+        - 2027-09-25
+        - 2027-11-06
+
+  cardboard:
+    - area: Au Dorf
+      schedule:
+        - 2027-02-13
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-08-21
+        - 2027-10-23
+        - 2027-12-11
+      description: "Karton gratis, gebündelt (mit der Altpapiersammlung)"
+    - area: Heerbrugg
+      schedule:
+        - 2027-01-16
+        - 2027-03-13
+        - 2027-05-01
+        - 2027-06-19
+        - 2027-09-25
+        - 2027-11-06
+      description: "Karton gratis, gebündelt (mit der Altpapiersammlung)"
+
+  organic:
+    - area: Au Dorf
+      schedule:
+        - 2027-01-08
+      description: "Christbaumsammlung"
+    - area: Heerbrugg
+      schedule:
+        - 2027-01-07
+      description: "Christbaumsammlung"
+    - area: Au Dorf
+      schedule:
+        - 2027-03-10
+        - 2027-04-14
+        - 2027-05-12
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-17
+        - 2027-12-15
+    - area: Heerbrugg
+      schedule:
+        - 2027-03-11
+        - 2027-04-15
+        - 2027-05-13
+        - 2027-06-17
+        - 2027-07-15
+        - 2027-08-12
+        - 2027-09-16
+        - 2027-10-14
+        - 2027-11-18
+        - 2027-12-16
+
+  metal:
+    - area: Au Dorf
+      schedule:
+        - 2027-02-19
+    - area: Heerbrugg
+      schedule:
+        - 2027-02-19
