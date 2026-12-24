@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"aarwangen",4912,"Sammelstelle Werkhof",True,True,True,True,"Wynaustrasse 51"
+"aarwangen",4912,"Sammelstelle Mumenthal",False,True,True,True,"Hardstrasse 57"
+"aarwangen",4912,"Brockenstube",False,False,False,True,"Riedgasse 5 (Kleider während den Öffnungszeiten)"
