@@ -131,14 +131,18 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   Die Feiertagsverschiebungen für Kehricht stehen nicht im Plan, sondern in separaten PDFs pro Feiertag
   (`/fileadmin/user_upload/www.kvatg.ch/PDF_s_KVA/Ausfallregelung_Feiertage/`, nach Sammeltour und Gemeinde).
   Nicht dabei sind die Gemeinden im Bezirk Münchwilen (Aadorf, Sirnach, Wängi usw.) sowie Horn.
-- **ZAB Bazenheid** (Zweckverband Abfallverwertung Bazenheid, `zab.ch`): Kehricht im Bezirk Münchwilen und in Wuppenau.
+- **ZAB Bazenheid** (Zweckverband Abfallverwertung Bazenheid, `zab.ch`): Kehricht im Bezirk Münchwilen, in Wuppenau (TG) und in den
+  Bezirken Wil und Toggenburg (SG, ohne Wildhaus-Alt St. Johann).
   Alle Agenden 2027 sind zentral auf https://zab.ch/sammelstellen/ verlinkt (`/wp-content/uploads/<jahr>/12/<gemeinde>2027_1page.pdf`, Umlaute im
   Dateinamen kaputt: Links von der Seite übernehmen). Dazu gibt es die App ZAB von moapp, und jede Gemeinde publiziert eine «Abfall-Agenda» (PDF) im gleichen Layout:
   Zeile «Kehricht (nur Sperrgut, Gewerbecontainer)» mit Wochentag und Feiertagsregeln, Tabelle «Sammlungen» mit einer Spalte pro Monat,
   auf der letzten Seite die Sammelstellen pro Material. Hauskehricht nur noch in Unterflurbehältern (UFB), die wöchentliche Tour
   ist deshalb `bulky_goods`. Text per pdfplumber lesbar, die Monatsspalten aber nur über die x-Position (leere Zellen).
   Integriert (Stand 2026-12-14, Regel-Configs): Bettwiesen, Braunau, Rickenbach, Sirnach, Tobel-Tägerschen, Wängi, Wilen, Wuppenau.
-  Aadorf, Eschlikon, Fischingen und Münchwilen haben die Agenda 2027 noch nicht publiziert; Bichelsee-Balterswil hat keine Abfuhr mehr.
+  Kanton SG (Stand 2026-12-24, Regel-Configs): Bütschwil-Ganterschwil, Degersheim, Ebnat-Kappel, Jonschwil, Kirchberg, Lichtensteig, Lütisburg,
+  Mosnang, Neckertal, Nesslau, Niederbüren, Niederhelfenschwil, Oberbüren, Oberuzwil, Wattwil und Zuzwil.
+  Der Textlayer einzelner Zeilen kann versetzt sein (Papier in Oberbüren): immer mit der gerenderten Seite abgleichen.
+  Aadorf, Eschlikon, Fischingen und Münchwilen: Agenda 2027 seit Dezember 2026 publiziert, noch nicht integriert; Bichelsee-Balterswil hat keine Abfuhr mehr.
 - **MEMODéchets** (Fondation Arc Jurassien Déchets, UDITIS, `www.memodechets.ch`): Abfall-App von 251 Einträgen (Gemeinden,
   teils Zonen oder Jahrgänge) in JU, FR, NE, im Berner Jura und in einzelnen Gemeinden von VD und VS (Liste `/FR/Cities.json`).
   JSON ohne Schlüssel: Strassen -> Zone (`/Main/Streets?lang=FR&commune=<Gemeinde>`), Tournée-ID pro Zone im Logo der Zonenseite
