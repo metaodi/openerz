@@ -493,3 +493,4 @@ docs/**/*.quarto_ipynb
 !csv/worb/worb_stationen.csv
 !csv/bueren-an-der-aare/bueren-an-der-aare_stationen.csv
 !csv/heimberg/heimberg_stationen.csv
+!csv/grindelwald/grindelwald_stationen.csv
