@@ -1,0 +1,157 @@
+region: ebnat-kappel
+name: Ebnat-Kappel
+canton: SG
+bfs: 3352
+area_label: "Touren der Sperrgutabfuhr"
+zip: 9642
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ebnat-Kappel (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 (verlinkt auf https://zab.ch/sammelstellen/)
+# https://zab.ch/wp-content/uploads/2026/12/ebnat-kappel2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die Touren nehmen nur Sperrgut (und Gewerbecontainer) mit.
+# Ersatzdaten wie in der Agenda: Ostermontag -> 5. April, Pfingstmontag -> 24. Mai, Allerheiligen -> 8. November
+# (Allerheiligen nennt die Agenda nur bei Nestenberg; die Dorftour fällt am 1.11. aus).
+# "Ungerade Woche" sind ungerade ISO-Kalenderwochen. Die Bioabfuhr vom 6.1.2028 liegt ausserhalb des Zeitraums.
+collections:
+  bulky_goods:
+    - area: Montag (Dorf bis Horben-Trempel, Scheftenau)
+      schedule:
+        - weekly every Monday
+      description: >-
+        Sperrgut mit ZAB-Sperrgutmarken: Ebnat-Kappel Dorf bis Horben-Trempel, Blomberg, Brandholz, Steinenbach,
+        Thurau, Rohrgartenstrasse bis Scheftenau
+      exclude:
+        - holidays
+    - area: Mittwoch (Grenze Hemberg, Scherb, Bendel)
+      schedule:
+        - weekly every Wednesday
+      description: Sperrgut mit ZAB-Sperrgutmarken, ab Grenze Hemberg, Scherb, Bendel
+      exclude:
+        - holidays
+    - area: Guggenloch
+      schedule:
+        - weekly every Wednesday
+      description: Sperrgut mit ZAB-Sperrgutmarken, jeden Mittwoch ausser am 1. Mittwoch im Monat
+      exclude:
+        - holidays
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-04-07
+        - 2027-05-05
+        - 2027-06-02
+        - 2027-07-07
+        - 2027-08-04
+        - 2027-09-01
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+    - area: Montag ungerade Woche (Dickenstrasse bis Bellevue)
+      schedule:
+        - every other Monday from 2027-01-04 until 2027-12-20
+      holiday_replacement:
+        Ostermontag: 2027-04-05
+      description: Sperrgut mit ZAB-Sperrgutmarken, Dickenstrasse bis Bellevue (ohne Stangen)
+      exclude:
+        - holidays
+    - area: 1. Montag im Monat (Nestenberg)
+      schedule:
+        - every first Monday of the month
+      holiday_replacement:
+        Allerheiligen: 2027-11-08
+      description: Sperrgut mit ZAB-Sperrgutmarken, Nestenberg
+      exclude:
+        - holidays
+    - area: 2. Montag im Monat (Hüsliberg)
+      schedule:
+        - every 2nd Monday of the month
+      description: Sperrgut mit ZAB-Sperrgutmarken, Hüsliberg
+      exclude:
+        - holidays
+    - area: 1. Mittwoch im Monat (Wintersberg)
+      schedule:
+        - every first Wednesday of the month
+      description: Sperrgut mit ZAB-Sperrgutmarken, Wintersberg
+      exclude:
+        - holidays
+    - area: letzter Montag im Monat (Steintal, Flecken)
+      schedule:
+        - every last Monday of the month
+      holiday_replacement:
+        Ostermontag: 2027-04-05
+      description: Sperrgut mit ZAB-Sperrgutmarken, Steintal und Flecken
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-02-12
+        - 2027-04-23
+        - 2027-06-18
+        - 2027-08-20
+        - 2027-10-29
+        - 2027-12-17
+
+  cardboard:
+    - schedule: *paper
+
+  metal:
+    - schedule:
+        - 2027-04-21
+        - 2027-10-20
+      station: Sammelplatz Badistrasse (bis 12 Uhr)
+
+  # im Dorfgebiet, gebührenpflichtig, Anmeldung bei der Dorfkorporation
+  organic:
+    - schedule:
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-22
+        - 2027-04-29
+        - 2027-05-08
+        - 2027-05-13
+        - 2027-05-20
+        - 2027-05-27
+        - 2027-06-03
+        - 2027-06-10
+        - 2027-06-17
+        - 2027-06-24
+        - 2027-07-01
+        - 2027-07-08
+        - 2027-07-15
+        - 2027-07-22
+        - 2027-07-29
+        - 2027-08-05
+        - 2027-08-12
+        - 2027-08-19
+        - 2027-08-26
+        - 2027-09-02
+        - 2027-09-09
+        - 2027-09-16
+        - 2027-09-23
+        - 2027-09-30
+        - 2027-10-07
+        - 2027-10-14
+        - 2027-10-21
+        - 2027-10-28
+        - 2027-11-04
+        - 2027-11-11
+        - 2027-11-18
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+
+  # Häckseltag: Material selbst zum Werkhof bringen
+  chipping_service:
+    - schedule:
+        - 2027-10-23
+      station: Werkhof Bauamt, Stegrütistrasse 17a
+      description: Häckseltag (gratis), 8.30-11.45 und 13.30-15.30 Uhr

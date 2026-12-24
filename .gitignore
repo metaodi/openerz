@@ -491,3 +491,6 @@ docs/**/*.quarto_ipynb
 !csv/eschenbach-sg/eschenbach-sg_stationen.csv
 !csv/buetschwil-ganterschwil/buetschwil-ganterschwil_stationen.csv
 !csv/mosnang/mosnang_stationen.csv
+!csv/wattwil/wattwil_stationen.csv
+!csv/lichtensteig/lichtensteig_stationen.csv
+!csv/ebnat-kappel/ebnat-kappel_stationen.csv
