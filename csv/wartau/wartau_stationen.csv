@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"wartau",9476,"Sammelstelle Weite",False,True,True,False,"Weitegartenweg, bei der Bushaltestelle. Glas, Aluminium, Weissblech"
+"wartau",9477,"Sammelstelle Trübbach",False,True,True,False,"Bahnhofareal. Glas, Aluminium, Weissblech"
+"wartau",9476,"Recycling Pfiffner",True,True,True,True,"Vilnasweg 5. Di-Fr 8-12 und 13.30-17 Uhr, Sa 8-11 Uhr"
+"wartau",9477,"Textilien und Schuhe Samaritertreff",False,False,False,True,"Seidenbaum"
+"wartau",9476,"Textilien und Schuhe Weite",False,False,False,True,"Hauptstrasse 13, beim ehemaligen Kleidergeschäft Müller"
+"wartau",9477,"Textilien und Schuhe Coop",False,False,False,True,"Hauptstrasse 28"
+"wartau",9477,"Textilien und Schuhe Denner",False,False,False,True,"Fuchsbüelstrasse 4"

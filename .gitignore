@@ -478,3 +478,5 @@ docs/**/*.quarto_ipynb
 !csv/marbach-sg/marbach-sg_stationen.csv
 !csv/eichberg/eichberg_stationen.csv
 !csv/ruethi-sg/ruethi-sg_stationen.csv
+!csv/walenstadt/walenstadt_stationen.csv
+!csv/wartau/wartau_stationen.csv

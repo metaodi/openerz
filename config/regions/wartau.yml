@@ -1,0 +1,22 @@
+region: wartau
+name: Wartau
+canton: SG
+bfs: 3276
+places: [Azmoos, Trübbach, Weite, Oberschan, Gretschins, Fontnas, Malans]
+zip: 9478
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/wartau.csv
+
+# Alle Termine kommen aus der Tabelle https://www.wartau.ch/abfalldaten (wartau.py).
+# Sperrgut wird mit dem Hauskehricht abgeholt (dienstags).
+# Ein Entsorgungskalender 2027 war im Dezember 2026 noch nicht publiziert.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
