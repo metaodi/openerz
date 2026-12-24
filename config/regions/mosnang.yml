@@ -1,0 +1,148 @@
+region: mosnang
+name: Mosnang
+canton: SG
+bfs: 3394
+area_label: "Papier und Karton: Mosnang und Dreien, Libingen, Mühlrüti; Kehricht-Touren: Übriges Gemeindegebiet, Dottingen und Chrimberg, Bodmen-Wiesen"
+places: [Dreien, Libingen, Mühlrüti, Dottingen, Chrimberg, Bodmen, Wiesen]
+zip: 9607
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Mosnang (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/mosnang2027_1page.pdf
+# Hauskehricht in Unterflurbehältern (UFB), die Kehrichttour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Neujahr: Ersatz am 2. Januar (Dottingen und Chrimberg am 8. Januar), Karfreitag: Ersatz am 2. April.
+# "Gerade Woche" = gerade ISO-Kalenderwoche; die Daten sind daraus abgeleitet.
+# Nicht übernommen: Bioabfuhr vom 7.1.2028.
+collections:
+  bulky_goods:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - weekly every Friday
+        - 2027-01-02
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+    # 1. Freitag im Monat
+    - area: Dottingen und Chrimberg
+      schedule:
+        - 2027-01-08
+        - 2027-02-05
+        - 2027-03-05
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-06-04
+        - 2027-07-02
+        - 2027-08-06
+        - 2027-09-03
+        - 2027-10-01
+        - 2027-11-05
+        - 2027-12-03
+    # Freitag gerade Woche
+    - area: Bodmen-Wiesen
+      schedule:
+        - 2027-01-15
+        - 2027-01-29
+        - 2027-02-12
+        - 2027-02-26
+        - 2027-03-12
+        - 2027-04-02
+        - 2027-04-09
+        - 2027-04-23
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-06-04
+        - 2027-06-18
+        - 2027-07-02
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-10-22
+        - 2027-11-05
+        - 2027-11-19
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
+
+  paper:
+    - area: Mosnang und Dreien
+      schedule: &paper_mosnang
+        - 2027-03-20
+        - 2027-08-21
+        - 2027-11-13
+    - area: Libingen
+      schedule: &paper_libingen
+        - 2027-05-12
+        - 2027-11-03
+    - area: Mühlrüti
+      schedule: &paper_muehlrueti
+        - 2027-04-24
+        - 2027-10-30
+
+  cardboard:
+    - area: Mosnang und Dreien
+      schedule: *paper_mosnang
+    - area: Libingen
+      schedule: *paper_libingen
+    - area: Mühlrüti
+      schedule: *paper_muehlrueti
+
+  # Bereitstellung Dienstag bis Mittwochmorgen 7.00 Uhr
+  metal:
+    - schedule:
+        - 2027-04-28
+      station: Sammelpunkte Dreien, Libingen und Mühlrüti
+
+  # gebührenpflichtig (Jahresmarke), Container an den offiziellen Sammelstellen bereitstellen
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - 2027-03-05
+        - 2027-03-19
+        - 2027-04-02
+        - 2027-04-09
+        - 2027-04-16
+        - 2027-04-23
+        - 2027-04-30
+        - 2027-05-07
+        - 2027-05-14
+        - 2027-05-21
+        - 2027-05-28
+        - 2027-06-04
+        - 2027-06-11
+        - 2027-06-18
+        - 2027-06-25
+        - 2027-07-02
+        - 2027-07-09
+        - 2027-07-16
+        - 2027-07-23
+        - 2027-07-30
+        - 2027-08-06
+        - 2027-08-13
+        - 2027-08-20
+        - 2027-08-27
+        - 2027-09-03
+        - 2027-09-10
+        - 2027-09-17
+        - 2027-09-24
+        - 2027-10-01
+        - 2027-10-08
+        - 2027-10-15
+        - 2027-10-22
+        - 2027-10-29
+        - 2027-11-05
+        - 2027-11-12
+        - 2027-11-19
+        - 2027-12-10
+        - 2027-12-24
+      description: Bioabfuhr (gebührenpflichtig, Jahresmarke)
