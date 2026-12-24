@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"heimberg",3627,"Werkhof",True,True,True,True,"Werkhof, Bahnhofstrasse 3, 3627 Heimberg"
+"heimberg",3627,"Dornhalde",False,True,True,True,"Sammelstelle Dornhalde, 3627 Heimberg"
+"heimberg",3627,"Schwalbenweg",False,True,True,True,"Sammelstelle Schwalbenweg, 3627 Heimberg"
+"heimberg",3627,"Coop Megastore",False,True,True,True,"Coop Megastore, 3627 Heimberg"
+"heimberg",3627,"Coop Alte Aarestrasse",False,True,True,True,"Coop, Alte Aarestrasse 1, 3627 Heimberg"
+"heimberg",3627,"Pavillon Frauenverein",False,False,False,True,"Pavillon Frauenverein, Stockhornstrasse 1, 3627 Heimberg"
+"heimberg",3627,"REVAG Recycling AG",False,True,True,False,"REVAG Recycling AG, Gewerbezone Töpferweg, 3627 Heimberg, Mo-Fr 07.00-12.00 und 13.00-17.00 Uhr"

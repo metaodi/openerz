@@ -492,3 +492,4 @@ docs/**/*.quarto_ipynb
 !csv/bolligen/bolligen_stationen.csv
 !csv/worb/worb_stationen.csv
 !csv/bueren-an-der-aare/bueren-an-der-aare_stationen.csv
+!csv/heimberg/heimberg_stationen.csv
