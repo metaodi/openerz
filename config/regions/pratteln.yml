@@ -55,7 +55,7 @@ collections:
         - 2027-01-18
         - 2027-02-01
         - 2027-02-15
-        - weekly every Monday from March until December
+        - weekly every Monday from March until end of November
         - 2027-03-31 # Ersatz für Ostermontag
         - 2027-05-19 # Ersatz für Pfingstmontag
         - 2027-12-06

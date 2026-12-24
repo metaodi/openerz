@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"bolligen",3065,"Dorfmärit",True,True,True,True,"Kistlerstrasse 9, 3065 Bolligen"
+"bolligen",3066,"Ferenberg",False,True,False,False,"Beim Schulhaus Ferenberg, 3066 Stettlen"
+"bolligen",3065,"Habstetten (Linde)",False,True,False,False,"Dorfstrasse 93, 3065 Bolligen"

@@ -1,16 +1,17 @@
 ---
-title: "76 weitere Städte und Gemeinden"
+title: "85 weitere Städte und Gemeinden"
 description: "Neu dabei sind unter anderem Rheinfelden, Interlaken, Langenthal, Altstätten, Prilly und Le Grand-Saconnex."
 date: 2026-12-23
 categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 76 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 85 weiteren Städten und Gemeinden:
 
 - **Aargau:** Brugg, Möhlin, Rheinfelden, Rothrist, Spreitenbach, Würenlos, Zofingen
 - **Basel-Landschaft:** Münchenstein, Pratteln
-- **Bern:** Belp, Interlaken, Ittigen, Langenthal, Münchenbuchsee, Münsingen, Muri bei Bern, Spiez und im Berner Jura
+- **Bern:** Belp, Bolligen, Büren an der Aare, Grindelwald, Heimberg, Interlaken, Ittigen, Kallnach, Langenthal,
+  Münchenbuchsee, Münsingen, Muri bei Bern, Nidau, Spiez, Thierachern, Wohlen bei Bern, Worb und im Berner Jura
   Belprahon, Corcelles, Cormoret, Court, Loveresse, Mont-Tramelan, Nods, Orvin, Perrefitte, Péry-La Heutte, Petit-Val,
   Rebévelier, Sonceboz-Sombeval, Sorvilier
 - **Freiburg:** Avry, Giffers, Matran, Prez, Rechthalten, St. Silvester, Tentlingen
