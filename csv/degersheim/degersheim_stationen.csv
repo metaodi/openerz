@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"degersheim",9113,"Sammelstelle Mühlefeldstrasse",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Mühlefeldstrasse, Degersheim"
+"degersheim",9113,"Sammelstelle Feldeggstrasse",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Feldeggstrasse (beim easydrive), Degersheim"
+"degersheim",9113,"easydrive Degersheim",True,False,False,False,"Speise- und Motorenöl; Taastrasse 11, Degersheim; Mi bis Fr 10.00-12.00 und 13.30-17.50 Uhr, Sa 9.00-15.50 Uhr"
+"degersheim",9116,"Sammelstelle Wolfertswil",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Unterdorfstrasse 23, Wolfertswil"

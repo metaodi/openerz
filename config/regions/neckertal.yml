@@ -1,0 +1,334 @@
+region: neckertal
+name: Neckertal
+canton: SG
+bfs: 3396
+area_label: "Sperrgut je Route (Ort oder Weiler) und Bioabfuhr je Gebiet (Bio …), Papier und Metall in der ganzen Gemeinde"
+places: [Brunnadern, Mogelsberg, St. Peterzell, Hemberg, Oberhelfenschwil, Necker, Dicken, Nassen, Hoffeld, Bächli, Metzwil]
+zip: 9125
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfall-Agenda 2027 der Gemeinde (ZAB Bazenheid), verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/neckertal2027_1page.pdf
+# Hauskehricht in den Unterflurbehältern (UFB), die Kehrichttouren (Seite 4 «Sammeltag und Routenbeschreibung»)
+# nehmen nur Sperrgut und Gewerbecontainer mit. Gebiete wie bei den Ökibus-Touren in Dübendorf: man wählt je
+# eine Route für Sperrgut und ein Gebiet für die Bioabfuhr («Bio …»).
+# - «1. Donnerstag im Monat in ungeraden Wochen» (Ebersol-Schönegeten) ist als erster Donnerstag des Monats mit
+#   ungerader Kalenderwoche gelesen.
+# - Bio Hemberg: die Agenda nennt Sonntag, 29. August (vermutlich 26. August) und Samstag, 8. Mai (nach
+#   Auffahrt); beide wie gedruckt übernommen. Der 6.1.2028 liegt ausserhalb des Zeitraums.
+# - Häckseltour: nur «gemäss Bekanntmachung im Mitteilungsblatt», keine Termine.
+collections:
+  bulky_goods:
+    - area: "Mogelsberg, Brunnadern, St. Peterzell und Dicken"
+      schedule:
+        - weekly every Thursday
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer; Donnerstag: Dieselbach, Buechholz, Nassen, Böschenbach, Aach, Hoffeld, Dicken, St. Peterzell, Wald, Furt, Brunnadern, Necker, Mogelsberg"
+      exclude:
+        - holidays
+    - area: "Rüti-Oberstofel, Tüfi und Auboden"
+      schedule:
+        - every other Thursday from 2027-01-14 until 2027-12-31
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer; Rüti-Oberstofel, Tüfi, Steigstrasse Brunnadern, Auboden"
+      exclude:
+        - holidays
+      holiday_replacement:
+        Auffahrt: 2027-05-13
+    - area: "Ebersol, Rüti-Schönenbüel-Stofel und Chäseren"
+      schedule:
+        - every other Thursday from 2027-01-07 until 2027-12-31
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Ebersol-Schönegeten"
+      schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-05-13
+        - 2027-06-10
+        - 2027-07-08
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-14
+        - 2027-11-11
+        - 2027-12-09
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Austrasse, Speerstrasse und Siggetschwil"
+      schedule:
+        - every second Thursday of the month
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer; Austrasse Brunnadern, Speerstrasse Mogelsberg, Siggetschwil"
+      exclude:
+        - holidays
+    - area: "Wolfensberg-Wolfhag"
+      schedule:
+        - weekly every Wednesday
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Mämetschwil"
+      schedule:
+        - every other Wednesday from 2027-01-06 until 2027-12-31
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer; bei Schnee Nachholung in der geraden Woche"
+      exclude:
+        - holidays
+    - area: "Hemberg"
+      schedule:
+        - weekly every Wednesday
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Lemberg und Bächli bis Schwandsbrugg"
+      schedule:
+        - weekly every Thursday
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Bächli-Halden"
+      schedule:
+        - every first Thursday of the month
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+      holiday_replacement:
+        Auffahrt: 2027-05-13
+    - area: "Mistelegg"
+      schedule:
+        - every last Wednesday of the month
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Oberhelfenschwil und Necker"
+      schedule:
+        - weekly every Thursday
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Metzwil"
+      schedule:
+        - every other Thursday from 2027-01-14 until 2027-12-31
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+      holiday_replacement:
+        Auffahrt: 2027-05-13
+    - area: "Wasserfluh"
+      schedule:
+        - every other Monday from 2027-01-04 until 2027-12-31
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+      holiday_replacement:
+        Ostermontag: 2027-04-05
+
+  paper:
+    - schedule: &paper
+        - 2027-02-02
+        - 2027-05-04
+        - 2027-08-31
+        - 2027-11-23
+      description: "Bereitstellung bei den Unterflurbehältern bis 7.00 Uhr"
+
+  cardboard:
+    - schedule: *paper
+      description: "Bereitstellung bei den Unterflurbehältern bis 7.00 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-04-14
+        - 2027-09-29
+      description: "Metallsammelstelle Looser AG, Nassen (Hemberg und Bächli bis 12.00 Uhr); Oberhelfenschwil: Sammelplätze gemäss Mitteilungsblatt, bis 8.00 Uhr"
+
+  organic:
+    - area: "Bio Neckertal ohne Hemberg"
+      schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-13
+        - 2027-04-20
+        - 2027-04-27
+        - 2027-05-04
+        - 2027-05-11
+        - 2027-05-18
+        - 2027-05-25
+        - 2027-06-01
+        - 2027-06-08
+        - 2027-06-15
+        - 2027-06-22
+        - 2027-06-29
+        - 2027-07-06
+        - 2027-07-13
+        - 2027-07-20
+        - 2027-07-27
+        - 2027-08-03
+        - 2027-08-10
+        - 2027-08-17
+        - 2027-08-24
+        - 2027-08-31
+        - 2027-09-07
+        - 2027-09-14
+        - 2027-09-21
+        - 2027-09-28
+        - 2027-10-05
+        - 2027-10-12
+        - 2027-10-19
+        - 2027-10-26
+        - 2027-11-02
+        - 2027-11-09
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Bioabfuhr (gebührenpflichtig), Biotonnen an den offiziellen Sammelpunkten"
+    - area: "Bio Hemberg"
+      schedule:
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-22
+        - 2027-04-29
+        - 2027-05-08
+        - 2027-05-13
+        - 2027-05-20
+        - 2027-05-27
+        - 2027-06-03
+        - 2027-06-10
+        - 2027-06-17
+        - 2027-06-24
+        - 2027-07-01
+        - 2027-07-08
+        - 2027-07-15
+        - 2027-07-22
+        - 2027-07-29
+        - 2027-08-05
+        - 2027-08-12
+        - 2027-08-19
+        - 2027-08-29
+        - 2027-09-02
+        - 2027-09-09
+        - 2027-09-16
+        - 2027-09-23
+        - 2027-09-30
+        - 2027-10-07
+        - 2027-10-14
+        - 2027-10-21
+        - 2027-10-28
+        - 2027-11-04
+        - 2027-11-11
+        - 2027-11-18
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+      description: "Bioabfuhr (gebührenpflichtig), Biotonnen an den offiziellen Sammelpunkten"
+    - area: "Bio Hoffeld"
+      schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-20
+        - 2027-08-03
+        - 2027-08-17
+        - 2027-08-31
+        - 2027-09-14
+        - 2027-09-28
+        - 2027-10-12
+        - 2027-10-26
+        - 2027-11-09
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Bioabfuhr (gebührenpflichtig), Biotonnen an den offiziellen Sammelpunkten"
+    - area: "Bio Metzwil und Bächli-Halden"
+      schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-29
+        - 2027-07-13
+        - 2027-07-27
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Bioabfuhr (gebührenpflichtig), Biotonnen an den offiziellen Sammelpunkten"
+    - area: "Bio Dicken und Ebersol"
+      schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-03-30
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-20
+        - 2027-08-03
+        - 2027-08-17
+        - 2027-08-31
+        - 2027-09-14
+        - 2027-09-28
+        - 2027-10-12
+        - 2027-10-26
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+      description: "Bioabfuhr (gebührenpflichtig), Biotonnen an den offiziellen Sammelpunkten"
+
+  special:
+    - schedule:
+        - 2027-03-15
+        - 2027-06-21
+      station: "Feuerwehrdepot Brunnadern, Furtstrasse 3"
+      description: "Gift- und Sonderabfälle, Haushalt- und Unterhaltungselektronik, 13.00 bis 15.00 Uhr"
+    - schedule:
+        - 2027-10-09
+      station: "Feuerwehrdepot Brunnadern, Furtstrasse 3"
+      description: "Gift- und Sonderabfälle, Haushalt- und Unterhaltungselektronik, 10.00 bis 12.00 Uhr"

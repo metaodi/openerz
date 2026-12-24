@@ -1,0 +1,131 @@
+region: nesslau
+name: Nesslau
+canton: SG
+bfs: 3360
+area_label: "Nesslau, Neu St. Johann und Bühl; Ennetbühl und Krummenau; Lutenwil; Laad; Stein; Schlatt und Schneit; Rietbach und Rietbad; Aemelsberg"
+places: [Neu St. Johann, Ennetbühl, Krummenau, Stein, Lutenwil, Laad, Schlatt, Schneit, Rietbad, Aemelsberg, Bühl, Germen, Krümmenswil, Brunnen]
+zip: 9650
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfall-Agenda 2027 der Gemeinde (ZAB Bazenheid), verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/nesslau2027_1page.pdf
+# Hauskehricht in den Unterflurbehältern (UFB), die Kehrichttour nimmt nur Sperrgut und Gewerbecontainer mit.
+# Die Gebiete kombinieren die Kehrichttouren mit den beiden Papiergruppen der Agenda (Fussnoten 1 und 2).
+# Feiertagsersatz wie in der Agenda (jeweils der Montag der Folgewoche).
+# «Bühl-Krümmenswil-Brunnen» fährt mit Nesslau; für Krümmenswil und Brunnen nennt die Agenda keine Papiergruppe,
+# Germen (Papiergruppe 1) kommt bei den Kehrichttouren nicht vor. «Rietbach» (Kehricht) und «Rietbad» (Papier)
+# sind als ein Gebiet geführt. Grüngut: nur Sammelstelle beim Werkhof Berstel (keine Abfuhr).
+collections:
+  bulky_goods:
+    - area: "Nesslau, Neu St. Johann und Bühl"
+      schedule:
+        - weekly every Monday
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Ennetbühl und Krummenau"
+      schedule:
+        - weekly every Monday
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Lutenwil"
+      schedule:
+        - every other Monday from 2027-01-04 until 2027-12-31
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+      holiday_replacement:
+        Ostermontag: 2027-04-05
+    - area: "Laad"
+      schedule:
+        - every other Monday from 2027-01-11 until 2027-12-31
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+      holiday_replacement:
+        Pfingstmontag: 2027-05-24
+        Allerheiligen: 2027-11-08
+    - area: "Stein"
+      schedule:
+        - every other Monday from 2027-01-11 until 2027-12-31
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+      holiday_replacement:
+        Pfingstmontag: 2027-05-24
+        Allerheiligen: 2027-11-08
+    - area: "Schlatt und Schneit"
+      schedule:
+        - every first Monday of the month
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+      holiday_replacement:
+        Allerheiligen: 2027-11-08
+    - area: "Rietbach und Rietbad"
+      schedule:
+        - every second Monday of the month
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+    - area: "Aemelsberg"
+      schedule:
+        - weekly every Wednesday
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+        - every first Wednesday of the month
+
+  paper:
+    - area: "Nesslau, Neu St. Johann und Bühl"
+      schedule: &paper_1
+        - 2027-02-05
+        - 2027-04-09
+        - 2027-06-04
+        - 2027-08-27
+        - 2027-10-15
+        - 2027-12-10
+    - area: "Ennetbühl und Krummenau"
+      schedule: &paper_2
+        - 2027-03-02
+        - 2027-06-01
+        - 2027-11-16
+    - area: "Lutenwil"
+      schedule: *paper_1
+    - area: "Laad"
+      schedule: *paper_1
+    - area: "Stein"
+      schedule: *paper_2
+    - area: "Schlatt und Schneit"
+      schedule: *paper_1
+    - area: "Rietbach und Rietbad"
+      schedule: *paper_2
+    - area: "Aemelsberg"
+      schedule: *paper_2
+
+  cardboard:
+    - area: "Nesslau, Neu St. Johann und Bühl"
+      schedule: *paper_1
+    - area: "Ennetbühl und Krummenau"
+      schedule: *paper_2
+    - area: "Lutenwil"
+      schedule: *paper_1
+    - area: "Laad"
+      schedule: *paper_1
+    - area: "Stein"
+      schedule: *paper_2
+    - area: "Schlatt und Schneit"
+      schedule: *paper_1
+    - area: "Rietbach und Rietbad"
+      schedule: *paper_2
+    - area: "Aemelsberg"
+      schedule: *paper_2
+
+  metal:
+    - schedule:
+        - 2027-04-28
+        - 2027-10-13
+      description: "Altmetall, Bereitstellung nur am Sammeltag an den separat publizierten Sammelstellen"

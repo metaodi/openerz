@@ -1,0 +1,106 @@
+region: degersheim
+name: Degersheim
+canton: SG
+bfs: 3401
+area_label: "Degersheim; Wolfertswil (Papier und Karton)"
+places: [Wolfertswil, Magdenau]
+zip: 9113
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfall-Agenda 2027 der Gemeinde (ZAB Bazenheid), verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/degersheim2027_1page.pdf
+# Hauskehricht in den Unterflurbehältern (UFB), die wöchentliche Tour (Mittwoch) nimmt nur Sperrgut und
+# Gewerbecontainer mit. 2027 fällt kein Feiertag auf einen Mittwoch.
+# Bioabfuhr neu ab 2027 am Dienstag. Der 4.1.2028 liegt ausserhalb des Zeitraums.
+# Wolfertswil, Papier im Oktober: die Agenda nennt Montag, 11. Oktober (sonst immer Samstag), so übernommen.
+collections:
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Sperrgut mit ZAB-Sperrgutmarken, Gewerbecontainer"
+      exclude:
+        - holidays
+
+  paper:
+    - area: "Degersheim"
+      schedule: &paper_degersheim
+        - 2027-02-20
+        - 2027-04-03
+        - 2027-06-12
+        - 2027-08-21
+        - 2027-10-30
+        - 2027-12-11
+    - area: "Wolfertswil"
+      schedule: &paper_wolfertswil
+        - 2027-02-20
+        - 2027-06-12
+        - 2027-10-11
+
+  cardboard:
+    - area: "Degersheim"
+      schedule: *paper_degersheim
+    - area: "Wolfertswil"
+      schedule: *paper_wolfertswil
+
+  metal:
+    - schedule:
+        - 2027-04-07
+      station: "Mühlefeldstrasse, Degersheim; Unterdorfstrasse 23, Wolfertswil; Kiesplatz neben Fussballplatz, Magdenau"
+
+  organic:
+    - schedule:
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-03-30
+        - 2027-04-13
+        - 2027-04-20
+        - 2027-04-27
+        - 2027-05-04
+        - 2027-05-11
+        - 2027-05-18
+        - 2027-05-25
+        - 2027-06-01
+        - 2027-06-08
+        - 2027-06-15
+        - 2027-06-22
+        - 2027-06-29
+        - 2027-07-06
+        - 2027-07-13
+        - 2027-07-20
+        - 2027-07-27
+        - 2027-08-03
+        - 2027-08-10
+        - 2027-08-17
+        - 2027-08-24
+        - 2027-08-31
+        - 2027-09-07
+        - 2027-09-14
+        - 2027-09-21
+        - 2027-09-28
+        - 2027-10-05
+        - 2027-10-12
+        - 2027-10-19
+        - 2027-10-26
+        - 2027-11-02
+        - 2027-11-09
+        - 2027-11-16
+        - 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+      description: "Bioabfuhr (gebührenpflichtig)"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-17
+        - 2027-04-21
+        - 2027-05-12
+        - 2027-09-15
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-10-27
+      description: "Häckseldienst nur auf Anmeldung (liegenschaften-werke@degersheim.ch oder 071 372 07 78)"
