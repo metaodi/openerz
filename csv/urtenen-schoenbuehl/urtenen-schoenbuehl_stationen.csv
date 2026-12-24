@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"urtenen-schoenbuehl",3322,"Werkhof",True,True,True,True,"Holzgasse 57, 3322 Urtenen-Schönbühl. Werktags 07.00-20.00 Uhr. Öl und Fett, Glas, Konservendosen, Textilien, Batterien, Entladungslampen, Steine"
+"urtenen-schoenbuehl",3322,"Coop",False,True,True,True,"Beim Coop, 3322 Urtenen-Schönbühl. Glas, Dosen, Textilien"
+"urtenen-schoenbuehl",3322,"Grubenstrasse",False,True,False,False,"Grubenstrasse, 3322 Urtenen-Schönbühl. Glas"
+"urtenen-schoenbuehl",3322,"Feldegg",False,True,False,False,"Feldegg, 3322 Urtenen-Schönbühl. Glas"
