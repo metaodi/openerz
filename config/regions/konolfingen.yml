@@ -22,11 +22,20 @@ collections:
     - area: Nördlich Bahnlinie SBB
       schedule:
         - weekly every Tuesday
-      description: "Kehricht und Sperrgut (mit Sperrgutmarken)"
+      description: "Kehricht"
     - area: Südlich Bahnlinie SBB
       schedule:
         - weekly every Wednesday
-      description: "Kehricht und Sperrgut (mit Sperrgutmarken)"
+      description: "Kehricht"
+  bulky_goods:
+    - area: Nördlich Bahnlinie SBB
+      schedule:
+        - weekly every Tuesday
+      description: "Mit Sperrgutmarken, zusammen mit dem Kehricht"
+    - area: Südlich Bahnlinie SBB
+      schedule:
+        - weekly every Wednesday
+      description: "Mit Sperrgutmarken, zusammen mit dem Kehricht"
   paper:
     - schedule:
         - 2027-01-11
