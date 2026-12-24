@@ -473,3 +473,8 @@ docs/**/*.quarto_ipynb
 !csv/val-terbi/val-terbi_stationen.csv
 !csv/brugg/brugg_stationen.csv
 !csv/wuerenlos/wuerenlos_stationen.csv
+!csv/oberriet/oberriet_stationen.csv
+!csv/rebstein/rebstein_stationen.csv
+!csv/marbach-sg/marbach-sg_stationen.csv
+!csv/eichberg/eichberg_stationen.csv
+!csv/ruethi-sg/ruethi-sg_stationen.csv
