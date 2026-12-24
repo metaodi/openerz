@@ -200,10 +200,11 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(615);
-            response.result.result.length.should.equal(615);
+            response.result._metadata.total_count.should.equal(622);
+            response.result.result.length.should.equal(622);
             response.result.result.should.deepEqual([
                 'aarau',
+                'aarwangen',
                 'acquarossa',
                 'adligenswil',
                 'adliswil',
@@ -447,9 +448,11 @@ describe('make sure the server is running (test.api)', function() {
                 'kerns',
                 'kesswil',
                 'kilchberg',
+                'kirchberg-be',
                 'kleinandelfingen',
                 'kloten',
                 'koeniz',
+                'konolfingen',
                 'kradolf-schoenenberg',
                 'kreuzlingen',
                 'kriens',
@@ -477,6 +480,7 @@ describe('make sure the server is running (test.api)', function() {
                 'le-locle',
                 'le-mont-sur-lausanne',
                 'le-noirmont',
+                'lengnau-be',
                 'lengwil',
                 'les-bois',
                 'les-breuleux',
@@ -662,6 +666,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schoenenwerd',
                 'schoenholzerswilen',
                 'schwarzenberg',
+                'schwarzenburg',
                 'schwellbrunn',
                 'schwerzenbach',
                 'schwyz',
@@ -744,9 +749,11 @@ describe('make sure the server is running (test.api)', function() {
                 'untereggen',
                 'unterengstringen',
                 'unterschaechen',
+                'unterseen',
                 'urdorf',
                 'urmein',
                 'urnaesch',
+                'urtenen-schoenbuehl',
                 'uster',
                 'uttwil',
                 'uzwil',

@@ -15,6 +15,7 @@ The calendar must be available as CSV with the following structure to ensure the
 
 1. `region`, region/municipality of the waste collection
     - `aarau`
+    - `aarwangen`
     - `acquarossa`
     - `adligenswil`
     - `adliswil`
@@ -258,9 +259,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kerns`
     - `kesswil`
     - `kilchberg`
+    - `kirchberg-be`
     - `kleinandelfingen`
     - `kloten`
     - `koeniz`
+    - `konolfingen`
     - `kradolf-schoenenberg`
     - `kreuzlingen`
     - `kriens`
@@ -288,6 +291,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `le-locle`
     - `le-mont-sur-lausanne`
     - `le-noirmont`
+    - `lengnau-be`
     - `lengwil`
     - `les-bois`
     - `les-breuleux`
@@ -473,6 +477,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schoenenwerd`
     - `schoenholzerswilen`
     - `schwarzenberg`
+    - `schwarzenburg`
     - `schwellbrunn`
     - `schwerzenbach`
     - `schwyz`
@@ -555,9 +560,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `untereggen`
     - `unterengstringen`
     - `unterschaechen`
+    - `unterseen`
     - `urdorf`
     - `urmein`
     - `urnaesch`
+    - `urtenen-schoenbuehl`
     - `uster`
     - `uttwil`
     - `uzwil`
@@ -659,6 +666,7 @@ The collection stations must be available as CSV with the following structure:
 
 1. `region`
     - `aarau`
+    - `aarwangen`
     - `adligenswil`
     - `adliswil`
     - `aesch-bl`
@@ -838,8 +846,10 @@ The collection stations must be available as CSV with the following structure:
     - `kappel-so`
     - `kerns`
     - `kilchberg`
+    - `kirchberg-be`
     - `kloten`
     - `koeniz`
+    - `konolfingen`
     - `kriens`
     - `kuesnacht`
     - `la-chaux-de-fonds`
@@ -860,6 +870,7 @@ The collection stations must be available as CSV with the following structure:
     - `le-locle`
     - `le-mont-sur-lausanne`
     - `le-noirmont`
+    - `lengnau-be`
     - `les-bois`
     - `les-breuleux`
     - `les-enfers`
@@ -1008,6 +1019,7 @@ The collection stations must be available as CSV with the following structure:
     - `schoenengrund`
     - `schoenenwerd`
     - `schwarzenberg`
+    - `schwarzenburg`
     - `schwellbrunn`
     - `schwerzenbach`
     - `schwyz`
@@ -1071,8 +1083,10 @@ The collection stations must be available as CSV with the following structure:
     - `untereggen`
     - `unterengstringen`
     - `unterschaechen`
+    - `unterseen`
     - `urdorf`
     - `urnaesch`
+    - `urtenen-schoenbuehl`
     - `uster`
     - `uzwil`
     - `val-de-charmey`
@@ -1721,6 +1735,16 @@ Rules from the calendars 2027 (PDF), collection stations from the same documents
 - [Grindelwald](https://www.gemeinde-grindelwald.ch/dienstleistung/abfallentsorgung/): 48 localities of the collection routes as areas, with different routes in the main and the intermediate season. «Bahnhof – Schwendi» is read as the stop Bahnhof Schwendi. The stations come from the map and have no street addresses.
 - [Heimberg](https://www.heimberg.ch/verwaltung/abteilungen/abteilung-bau/tiefbau-und-betriebe/abfallentsorgung.html): scanned PDF with faulty OCR text, the dates were read from the rendered page.
 - [Kallnach](https://kallnach.ch/leben-in-kallnach/kehricht-abfall): one calendar for Kallnach, Niederried and Golaten.
+
+### Aarwangen, Kirchberg BE, Konolfingen, Lengnau BE, Schwarzenburg, Unterseen and Urtenen-Schönbühl
+
+- [Aarwangen](https://www.aarwangen.ch/abfalldaten) (`csv/aarwangen/aarwangen.py`): i-web table with organic waste, paper, cardboard and the chipping service, waste and bulky goods as a [rule](https://www.aarwangen.ch/_rte/regelmaessigeranlass/1255).
+- [Urtenen-Schönbühl](https://www.urtenen-schoenbuehl.ch/abfalldaten) (`csv/urtenen-schoenbuehl/urtenen-schoenbuehl.py`): i-web table, compared with the [Abfuhrplan 2027](https://www.urtenen-schoenbuehl.ch/_doc/7334536) (PDF), which also lists the dates for incombustibles.
+- [Kirchberg BE](https://www.kirchberg-be.ch/abfalldaten): rules for organic waste compared with the i-web table, waste from the [Kehrichtflyer 2026](https://www.kirchberg-be.ch/_doc/6454196) (assumed for 2027), paper and chipping service 2027 not published yet.
+- [Konolfingen](https://www.konolfingen.ch/verwaltung/bau-2/abfall): rules from the Abfallkalender 2027 (PDF, dates only as colours and symbols in a grid).
+- [Lengnau BE](https://www.lengnau.ch/themen/abfall/abfuhrkalender/): rules compared with the ICS file and the PDF calendar 2027. The glass collection is missing (no waste type in OpenERZ).
+- [Schwarzenburg](https://www.schwarzenburg.ch/blog/online_schalter/abfallentsorgung/): rules from the website, the chipping service is published about one month in advance.
+- [Unterseen](https://www.unterseen.ch/informationen/abfallentsorgung_unterseen.html): rules from the Abfallratgeber 2027 (PDF), areas Ost and West. Tschingeley 22-30 follows the calendar of `interlaken`.
 
 ### Belp, Interlaken, Ittigen, Langenthal, Muri bei Bern and Spiez
 
