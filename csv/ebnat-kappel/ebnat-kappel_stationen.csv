@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"ebnat-kappel",9642,"Badistrasse",False,True,True,True,"Badistrasse (gegenüber Mehrzweckgebäude)"
+"ebnat-kappel",9642,"Bachstrasse",False,True,False,False,"Bachstrasse (gegenüber Kindergarten)"
+"ebnat-kappel",9642,"Steinenbachbrücke",False,True,False,False,"Steinenbachbrücke"
+"ebnat-kappel",9642,"Dorfkorporation",True,False,False,False,"Hofstrasse 5, Speise- und Frittieröle"
+"ebnat-kappel",9642,"Kuster-Recycling AG",True,False,False,False,"Steinenbachstrasse 13, Motorenöle"
