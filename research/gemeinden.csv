@@ -445,7 +445,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 746,Safnern,BE,Biel/Bienne,2049,2553,Gemeinde,,offen,,,,,
 747,Scheuren,BE,Biel/Bienne,538,2556,Gemeinde,,offen,,,,,
 748,Schwadernau,BE,Biel/Bienne,697,2556,Gemeinde,,offen,,,,,
-749,Studen (BE),BE,Seeland,3590,2557,Gemeinde,,offen,,,,,
+749,Studen (BE),BE,Seeland,3590,2557,Gemeinde,studen,integriert,https://www.studen.ch/index.php?apid=1561440477&apparentid=352264948,pdf,anthrazit,,"[Claude 25.12.2026] Integriert: Abfallmerkblatt 2027 (PDF) und Online-Abfallkalender (apid=48289527), Daten je Abfallart identisch. Zu prüfen: Sonderabfälle laut Merkblatt «zweimal jährlich», online «einmal pro Jahr», nur Sa 23.10.2027 übernommen; Ersatz Neujahr (Do 31.12.2026) und Kunststoff 31.12.2026 nur online, nicht im Merkblatt (start_date deshalb 2026-12-31); Sammelstelle: online Schwalbenweg 4, Öffnung Di ab 13.00 (Merkblatt 13.30), kein Altöl genannt. Jahresupdate: neues Merkblatt auf der Abfallseite, Grüngut/Papier/Karton sind Einzeldaten; Server drosselt (429)."
 750,Sutz-Lattrigen,BE,Biel/Bienne,1409,2572,Gemeinde,,offen,,,,,
 751,Täuffelen,BE,Seeland,3070,2575,Gemeinde,,offen,,,,,
 754,Walperswil,BE,Seeland,1036,3272,Gemeinde,,offen,,,,,
