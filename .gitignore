@@ -510,3 +510,4 @@ docs/**/*.quarto_ipynb
 !csv/sumiswald/sumiswald_stationen.csv
 !csv/huttwil/huttwil_stationen.csv
 !csv/sigriswil/sigriswil_stationen.csv
+!csv/bruegg/bruegg_stationen.csv
