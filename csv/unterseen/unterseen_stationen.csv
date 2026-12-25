@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"unterseen",3800,"Werkhof Unterseen",False,True,True,True,"Beatenbergstrasse 30, 3800 Unterseen (Altmetall max. 10 kg, Freitag 13.15-16.00 Uhr)"
+"unterseen",3800,"Wertstoffsammelstelle Schulhaus Steindler",False,True,True,False,"Schulhaus Steindler, 3800 Unterseen"
+"unterseen",3800,"AVAG Entsorgungszentrum",True,False,True,True,"Geissgasse 36, 3800 Interlaken (Altöl kostenpflichtig)"
+"unterseen",3800,"BeO Recycling AG Geissgasse",False,False,True,False,"Geissgasse 26, 3800 Interlaken"
+"unterseen",3800,"BeO Recycling AG Lütscherenstrasse",False,False,True,False,"Lütscherenstrasse 30, 3800 Interlaken"

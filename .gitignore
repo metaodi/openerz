@@ -461,6 +461,7 @@ docs/**/*.quarto_ipynb
 !csv/rebevelier/rebevelier_stationen.csv
 !csv/cormoret/cormoret_stationen.csv
 !csv/interlaken/interlaken_stationen.csv
+!csv/unterseen/unterseen_stationen.csv
 !csv/muri-bei-bern/muri-bei-bern_stationen.csv
 !csv/affoltern-am-albis/affoltern-am-albis_stationen.csv
 !csv/avry/avry_stationen.csv
