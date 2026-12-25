@@ -505,3 +505,4 @@ docs/**/*.quarto_ipynb
 !csv/kirchberg-be/kirchberg-be_stationen.csv
 !csv/jegenstorf/jegenstorf_stationen.csv
 !csv/vechigen/vechigen_stationen.csv
+!csv/fraubrunnen/fraubrunnen_stationen.csv
