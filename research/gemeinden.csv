@@ -276,7 +276,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 389,Meienried,BE,Seeland,56,3294,Gemeinde,,offen,,,,,
 390,Meinisberg,BE,Biel/Bienne,1513,2554,Gemeinde,,offen,,,,,
 391,Oberwil bei Büren,BE,Seeland,895,3298,Gemeinde,,offen,,,,,
-392,Pieterlen,BE,Biel/Bienne,5255,2542,Gemeinde,,offen,,,,,"[Claude 24.12.2026] www.pieterlen.ch bricht die Verbindung ab (auch nach Wiederholungen), 2027 ungeklärt."
+392,Pieterlen,BE,Biel/Bienne,5255,2542,Gemeinde,pieterlen,integriert,https://www.pieterlen.ch/,pdf,,,"[Claude 24.12.2026] www.pieterlen.ch bricht die Verbindung ab (auch nach Wiederholungen), 2027 ungeklärt. Quelle: Recyclingkalender 2027 (PDF), manuell heruntergeladen, weil www.pieterlen.ch die Verbindung aus der Cloud-Umgebung abbricht. Zu prüfen: genaue PDF-URL nicht bekannt; Grüngut 31.3. und 19.5. (Mittwoch) als Ersatz für 29.3./17.5. angenommen (Daten stehen ohne Erläuterung in den Monatsspalten März/Mai); Weihnachtsbäume nur als Beschreibung am 4.1.; Altmetall und mineralische Abfälle als Annahmedaten im Gemeindewerkhof (Do 16-18, Sa 10-12 Uhr) erfasst; Sonderabfall und Elektrogeräte nur Rückgabe bei Verkaufsstellen, nicht erfasst; Kunststoff (RecyBag) und Kaffeekapseln nur in der Stationsbeschreibung."
 393,Rüti bei Büren,BE,Seeland,872,3295,Gemeinde,,offen,,,,,
 394,Wengi,BE,Seeland,643,3251 3257,Gemeinde,,offen,,,,,
 401,Aefligen,BE,Emmental,1154,3426,Gemeinde,,offen,,,,,

@@ -506,3 +506,4 @@ docs/**/*.quarto_ipynb
 !csv/jegenstorf/jegenstorf_stationen.csv
 !csv/vechigen/vechigen_stationen.csv
 !csv/fraubrunnen/fraubrunnen_stationen.csv
+!csv/pieterlen/pieterlen_stationen.csv

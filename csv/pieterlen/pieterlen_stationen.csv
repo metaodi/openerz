@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"pieterlen",2542,"Sammelstelle Mattenweg",True,True,True,True,"Mattenweg: Altöl (keine Gewerbeabfälle), Altglas, Alu/Weissblech, Textilien, Kaffeekapseln, Kunststoff (RecyBag); werktags 07.30-18.00 Uhr"
+"pieterlen",2542,"Sammelstelle Gräuschenweg",False,True,True,True,"Gräuschenweg: Altglas, Alu/Weissblech, Textilien; werktags 07.30-18.00 Uhr"
