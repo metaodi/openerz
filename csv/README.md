@@ -14,6 +14,7 @@ There are two entities needed for each municipality:
 The calendar must be available as CSV with the following structure to ensure the seamless import in the database:
 
 1. `region`, region/municipality of the waste collection
+    - `aadorf`
     - `aarau`
     - `acquarossa`
     - `adligenswil`
@@ -168,6 +169,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `eschenbach-sg`
     - `eschenz`
     - `eschert`
+    - `eschlikon`
     - `evionnaz`
     - `faellanden`
     - `faido`
@@ -176,6 +178,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `felsberg`
     - `ferrera`
     - `feuerthalen`
+    - `fischingen`
     - `flaach`
     - `flawil`
     - `flerden`
@@ -350,6 +353,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muellheim`
     - `muenchenbuchsee`
     - `muenchenstein`
+    - `muenchwilen-tg`
     - `muensingen`
     - `muensterlingen`
     - `muntogna-da-schons`
@@ -674,6 +678,7 @@ The calendar must be available as CSV with the following structure to ensure the
 The collection stations must be available as CSV with the following structure:
 
 1. `region`
+    - `aadorf`
     - `aarau`
     - `adligenswil`
     - `adliswil`
@@ -786,11 +791,13 @@ The collection stations must be available as CSV with the following structure:
     - `erstfeld`
     - `eschenbach-sg`
     - `eschert`
+    - `eschlikon`
     - `evionnaz`
     - `faellanden`
     - `fehraltorf`
     - `felsberg`
     - `feuerthalen`
+    - `fischingen`
     - `flawil`
     - `flerden`
     - `flueelen`
@@ -928,6 +935,7 @@ The collection stations must be available as CSV with the following structure:
     - `moutier`
     - `muenchenbuchsee`
     - `muenchenstein`
+    - `muenchwilen-tg`
     - `muensingen`
     - `muntogna-da-schons`
     - `muolen`
@@ -2107,7 +2115,7 @@ The data is transferred manually into rules in one config file per municipality:
 `bettwiesen`, `braunau`, `rickenbach-tg`, `sirnach` (paper per area), `tobel-taegerschen` (area `Thor` only on the first Thursday of the month),
 `waengi`, `wilen-tg` (area `Ägelsee` only on the first Wednesday of the month) and `wuppenau` (hamlets every other week).
 The stations are taken from the page «gezielt abliefern» of the Abfall-Agenda (`<region>_stationen.csv`).
-Aadorf, Eschlikon, Fischingen and Münchwilen use the same layout, but had not published the Abfall-Agenda 2027 yet (December 2026).
+`aadorf` (still with a weekly street collection of household waste), `eschlikon`, `fischingen` and `muenchwilen-tg` use the same layout, their Abfall-Agenden 2027 are linked on [zab.ch/sammelstellen](https://zab.ch/sammelstellen/).
 
 ### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glarus, Glarus Nord, Glarus Süd, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach, Rickenbach (SO), Lostorf, Zuchwil, Bettlach, Gerlafingen, Breitenbach and Solothurn
 

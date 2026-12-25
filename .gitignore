@@ -511,3 +511,7 @@ docs/**/*.quarto_ipynb
 !csv/niederbueren/niederbueren_stationen.csv
 !csv/zuzwil-sg/zuzwil-sg_stationen.csv
 !csv/niederhelfenschwil/niederhelfenschwil_stationen.csv
+!csv/aadorf/aadorf_stationen.csv
+!csv/eschlikon/eschlikon_stationen.csv
+!csv/fischingen/fischingen_stationen.csv
+!csv/muenchwilen-tg/muenchwilen-tg_stationen.csv

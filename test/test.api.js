@@ -200,9 +200,10 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(631);
-            response.result.result.length.should.equal(631);
+            response.result._metadata.total_count.should.equal(635);
+            response.result.result.length.should.equal(635);
             response.result.result.should.deepEqual([
+                'aadorf',
                 'aarau',
                 'acquarossa',
                 'adligenswil',
@@ -357,6 +358,7 @@ describe('make sure the server is running (test.api)', function() {
                 'eschenbach-sg',
                 'eschenz',
                 'eschert',
+                'eschlikon',
                 'evionnaz',
                 'faellanden',
                 'faido',
@@ -365,6 +367,7 @@ describe('make sure the server is running (test.api)', function() {
                 'felsberg',
                 'ferrera',
                 'feuerthalen',
+                'fischingen',
                 'flaach',
                 'flawil',
                 'flerden',
@@ -539,6 +542,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muellheim',
                 'muenchenbuchsee',
                 'muenchenstein',
+                'muenchwilen-tg',
                 'muensingen',
                 'muensterlingen',
                 'muntogna-da-schons',

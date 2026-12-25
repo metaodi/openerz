@@ -1,12 +1,12 @@
 ---
-title: "101 weitere Städte und Gemeinden"
+title: "105 weitere Städte und Gemeinden"
 description: "Neu dabei sind unter anderem Rheinfelden, Interlaken, Langenthal, Altstätten, Prilly und Le Grand-Saconnex."
 date: 2026-12-23
 categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 101 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 105 weiteren Städten und Gemeinden:
 
 - **Aargau:** Brugg, Möhlin, Rheinfelden, Rothrist, Spreitenbach, Würenlos, Zofingen
 - **Basel-Landschaft:** Münchenstein, Pratteln
@@ -24,6 +24,7 @@ OpenERZ hat für 2027 die Abfuhrtermine von 101 weiteren Städten und Gemeinden:
   Eichberg, Eschenbach, Flawil, Flums, Jonschwil, Kirchberg, Lichtensteig, Lütisburg, Marbach, Mels, Mosnang, Neckertal,
   Nesslau, Niederbüren, Niederhelfenschwil, Oberbüren, Oberriet, Oberuzwil, Rebstein, Rheineck, Rüthi, Sargans,
   Sennwald, St. Margrethen, Uzwil, Walenstadt, Wartau, Wattwil, Widnau, Zuzwil
+- **Thurgau:** Aadorf, Eschlikon, Fischingen, Münchwilen
 - **Waadt:** Aigle, Ecublens, Le Mont-sur-Lausanne, Prilly
 - **Zürich:** Affoltern am Albis
 

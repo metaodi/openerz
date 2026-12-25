@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"eschlikon",8360,"InnoRecycling",True,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe, Speise- und Motorenöl; bei der InnoRecycling, Eschlikon"
+"eschlikon",8360,"Textilcontainer Trafostation Herdern",False,False,False,True,"Textilien und Schuhe; Trafostation Herdern, Eschlikon"
+"eschlikon",8360,"Textilcontainer Bahnhof",False,False,False,True,"Textilien und Schuhe; Bahnhof, Eschlikon"

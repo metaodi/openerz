@@ -138,11 +138,11 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
   Zeile «Kehricht (nur Sperrgut, Gewerbecontainer)» mit Wochentag und Feiertagsregeln, Tabelle «Sammlungen» mit einer Spalte pro Monat,
   auf der letzten Seite die Sammelstellen pro Material. Hauskehricht nur noch in Unterflurbehältern (UFB), die wöchentliche Tour
   ist deshalb `bulky_goods`. Text per pdfplumber lesbar, die Monatsspalten aber nur über die x-Position (leere Zellen).
-  Integriert (Stand 2026-12-14, Regel-Configs): Bettwiesen, Braunau, Rickenbach, Sirnach, Tobel-Tägerschen, Wängi, Wilen, Wuppenau.
+  Integriert (Stand 2026-12-14, Regel-Configs): Aadorf, Bettwiesen, Braunau, Eschlikon, Fischingen, Münchwilen, Rickenbach, Sirnach, Tobel-Tägerschen, Wängi, Wilen, Wuppenau.
   Kanton SG (Stand 2026-12-24, Regel-Configs): Bütschwil-Ganterschwil, Degersheim, Ebnat-Kappel, Jonschwil, Kirchberg, Lichtensteig, Lütisburg,
   Mosnang, Neckertal, Nesslau, Niederbüren, Niederhelfenschwil, Oberbüren, Oberuzwil, Wattwil und Zuzwil.
   Der Textlayer einzelner Zeilen kann versetzt sein (Papier in Oberbüren): immer mit der gerenderten Seite abgleichen.
-  Aadorf, Eschlikon, Fischingen und Münchwilen: Agenda 2027 seit Dezember 2026 publiziert, noch nicht integriert; Bichelsee-Balterswil hat keine Abfuhr mehr.
+  Bichelsee-Balterswil hat keine Abfuhr mehr.
 - **MEMODéchets** (Fondation Arc Jurassien Déchets, UDITIS, `www.memodechets.ch`): Abfall-App von 251 Einträgen (Gemeinden,
   teils Zonen oder Jahrgänge) in JU, FR, NE, im Berner Jura und in einzelnen Gemeinden von VD und VS (Liste `/FR/Cities.json`).
   JSON ohne Schlüssel: Strassen -> Zone (`/Main/Streets?lang=FR&commune=<Gemeinde>`), Tournée-ID pro Zone im Logo der Zonenseite
