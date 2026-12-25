@@ -1,0 +1,70 @@
+region: huttwil
+name: Huttwil
+canton: BE
+bfs: 954
+area_label: Gebiet (nur Papier)
+places: [Schwarzenbach, Nyffel]
+zip: 4950
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Huttwil (PLZ 4950 Huttwil, 4953 Schwarzenbach; Gemeinde BFS 954).
+# Quelle: Abfuhrkalender inkl. Abfallkonzept 2027 der Gemeinde (PDF), https://www.huttwil.ch/ (genaue URL nicht bekannt)
+#
+# Kehricht und Sperrgut (mit Sperrgutmarke, zusammen mit dem Kehricht): ganzes Gemeindegebiet, jeden Donnerstag,
+# Auffahrt 6.5. vorgeholt auf Mittwoch 5.5.
+# Grüngut: Montag, Januar bis März und Dezember alle 14 Tage, April bis November wöchentlich,
+# Pfingstmontag 17.5. verschoben auf Dienstag 18.5.
+# Häckseldienst: nur gegen Anmeldung bis eine Woche im Voraus (kostenpflichtig).
+# Papier (Schulsammlung): 18.3. und 17.9. im ganzen Gemeindegebiet, 9.6. und 13.12. nur im Städtli. Damit ein Gebiet
+# alle eigenen Termine liefert, stehen die Termine für das ganze Gemeindegebiet in beiden Gebieten.
+# Karton wird nicht abgeholt (Entsorgungshof der Heilsarmee).
+# Der Januar 2028 aus dem Kalender ist nicht erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude: [holidays]
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude: [holidays]
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - weekly every Monday from April until end of November
+        - 2027-12-06
+        - 2027-12-20
+      holiday_replacement: next day
+      exclude: [holidays]
+
+  chipping_service:
+    - description: "Nur gegen Anmeldung bis eine Woche im Voraus (Website der Gemeinde oder bau@huttwil.ch), kostenpflichtig."
+      schedule:
+        - 2027-04-14
+        - 2027-05-19
+        - 2027-09-15
+        - 2027-10-20
+        - 2027-11-17
+
+  paper:
+    - area: Städtlibezirk
+      schedule:
+        - 2027-03-18
+        - 2027-06-09
+        - 2027-09-17
+        - 2027-12-13
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - 2027-03-18
+        - 2027-09-17
