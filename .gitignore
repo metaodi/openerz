@@ -495,3 +495,4 @@ docs/**/*.quarto_ipynb
 !csv/heimberg/heimberg_stationen.csv
 !csv/grindelwald/grindelwald_stationen.csv
 !csv/kallnach/kallnach_stationen.csv
+!csv/sigriswil/sigriswil_stationen.csv
