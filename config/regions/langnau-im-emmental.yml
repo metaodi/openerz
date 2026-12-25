@@ -1,0 +1,140 @@
+region: langnau-im-emmental
+name: Langnau im Emmental
+canton: BE
+bfs: 902
+area_label: Route
+places: [Bärau, Gohl, Oberfrittenbach]
+zip: 3550
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen: Broschüre «Kehrichtentsorgung 2027» (Kehrichtrouten S. 3, Abfallkalender S. 4)
+# https://www.langnau-ie.ch/public/upload/assets/5026/Kehrichtentsorgung%202027%20Brosch%C3%BCre%20Gh%C3%BCderfr%C3%A4sserli.pdf?fp=2
+# und Abfallkalender 2027 https://www.langnau-ie.ch/public/upload/assets/5027/Abfallkalender%202027.pdf?fp=1
+# Zwei Kehrichtrouten (area): Dienstag und Donnerstag. Die Route der Strassen im Dorf zeigt nur die Karte (S. 3).
+# Auffahrt (Do 6.5.): Die Quellen nennen keinen Ersatztermin, deshalb fällt die Abfuhr hier ohne Ersatz aus.
+# Sperrgut (mit Sperrgutmarke) wird mit dem Kehricht abgeholt.
+# Papier, Karton, Altmetall, Grüngut und Sonderabfall gelten für die ganze Gemeinde und stehen bei beiden Routen.
+# Grüngut: keine Abfuhr, nur Annahme im Werkhof (während der Öffnungszeiten und an den aufgeführten Samstagen).
+collections:
+  waste:
+    - area: dienstag
+      schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+      description: "Dienstagsroute: Bärau, Gohl und die im Plan der Broschüre rot markierten Strassen in Langnau."
+    - area: donnerstag
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+      description: "Donnerstagsroute: übriges Langnau und Oberfrittenbach."
+  bulky_goods:
+    - area: dienstag
+      schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+      description: "Dienstagsroute: Bärau, Gohl und die im Plan der Broschüre rot markierten Strassen in Langnau. Sperrgut mit Sperrgutmarke."
+    - area: donnerstag
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+      description: "Donnerstagsroute: übriges Langnau und Oberfrittenbach. Sperrgut mit Sperrgutmarke."
+  paper:
+    - area: dienstag
+      schedule: &paper
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-31
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      description: "Gebündelt bei den Kehricht-Sammelstandorten (gelbes K-Symbol) bereitstellen"
+    - area: donnerstag
+      schedule: *paper
+      description: "Gebündelt bei den Kehricht-Sammelstandorten (gelbes K-Symbol) bereitstellen"
+  cardboard:
+    - area: dienstag
+      schedule: &cardboard
+        - 2027-01-11
+        - 2027-02-08
+        - 2027-03-08
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-05-31
+        - 2027-07-12
+        - 2027-08-09
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-01
+        - 2027-12-13
+      description: "Gebündelt bei den Kehricht-Sammelstandorten (gelbes K-Symbol) bereitstellen"
+    - area: donnerstag
+      schedule: *cardboard
+      description: "Gebündelt bei den Kehricht-Sammelstandorten (gelbes K-Symbol) bereitstellen"
+  metal:
+    - area: dienstag
+      schedule: &metal
+        - 2027-04-14
+        - 2027-10-13
+      description: "Bei den Kehricht-Sammelstandorten (gelbes K-Symbol) bereitstellen"
+    - area: donnerstag
+      schedule: *metal
+      description: "Bei den Kehricht-Sammelstandorten (gelbes K-Symbol) bereitstellen"
+  organic:
+    - area: dienstag
+      schedule: &organic
+        - 2027-04-03
+        - 2027-04-17
+        - 2027-05-01
+        - 2027-05-15
+        - 2027-05-29
+        - 2027-06-12
+        - 2027-06-26
+        - 2027-07-10
+        - 2027-07-24
+        - 2027-08-07
+        - 2027-08-21
+        - 2027-09-04
+        - 2027-09-18
+        - 2027-10-02
+        - 2027-10-16
+        - 2027-10-30
+        - 2027-11-13
+        - 2027-11-27
+      station: "Werkhof Bauverwaltung, Güterstrasse 27, 3550 Langnau i.E."
+      description: "Annahme im Werkhof (keine Abfuhr), Samstag 10.00–11.30 Uhr, zusätzlich zu den Öffnungszeiten"
+    - area: donnerstag
+      schedule: *organic
+      station: "Werkhof Bauverwaltung, Güterstrasse 27, 3550 Langnau i.E."
+      description: "Annahme im Werkhof (keine Abfuhr), Samstag 10.00–11.30 Uhr, zusätzlich zu den Öffnungszeiten"
+  special:
+    - area: dienstag
+      schedule: &special
+        - 2027-09-08
+      station: "Werkhof Bauverwaltung, Güterstrasse 27, 3550 Langnau i.E."
+      description: "Sonderabfallannahme im Werkhof, 14.00–16.30 Uhr"
+    - area: donnerstag
+      schedule: *special
+      station: "Werkhof Bauverwaltung, Güterstrasse 27, 3550 Langnau i.E."
+      description: "Sonderabfallannahme im Werkhof, 14.00–16.30 Uhr"
