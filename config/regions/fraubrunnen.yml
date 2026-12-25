@@ -1,0 +1,165 @@
+region: fraubrunnen
+name: Fraubrunnen
+canton: BE
+bfs: 538
+area_label: Abfuhrkreis
+places: [Büren zum Hof, Schalunen, Etzelkofen, Limpach, Mülchi, Grafenried, Zauggenried]
+zip: 3312
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Fraubrunnen (PLZ 3306 Etzelkofen, 3308 Grafenried, 3309 Zauggenried, 3312 Fraubrunnen, 3313 Büren zum Hof,
+# 3314 Schalunen, 3317 Limpach und Mülchi).
+# Quelle: Abfallkalender 2027 (PDF) und iCalendar-Dateien pro Abfuhrkreis der Gemeinde,
+# https://www.fraubrunnen.ch/ (genaue URLs nicht bekannt).
+# Kehricht inkl. Sperrgut: wöchentlich, Kreis A Donnerstag (Auffahrt 6.5. -> Fr 7.5.), B Dienstag, C Mittwoch.
+# Grüngut: 27 Termine, Kreis A und C Dienstag, B Montag (Pfingstmontag -> Mi 19.5.).
+# Papier: Freitag, 6x; Karton: 6x, Kreis A und C Freitag, B Montag.
+# Altmetall (9.6.) und Häckseldienst: ganzes Gemeindegebiet.
+# Häckseldienst: Im iCalendar fehlen die Apriltermine; 12.-15.4. und 15.-17.11. gemäss Text im PDF (Anmeldung nötig,
+# bis 7.4. bzw. 10.11.). Die Anmeldeschlüsse sind keine Abfuhrtermine und nicht erfasst.
+# Nicht erfasst: Sammelstelle für Kunststoff (RecyBag, keine Abfuhr).
+collections:
+  waste:
+    - area: "A (Fraubrunnen, Büren zum Hof, Schalunen)"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day  # Auffahrt 6.5. -> Fr 7.5.
+      exclude: [holidays]
+    - area: "B (Etzelkofen, Limpach, Mülchi)"
+      schedule:
+        - weekly every Tuesday
+    - area: "C (Grafenried, Zauggenried)"
+      schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - area: "A (Fraubrunnen, Büren zum Hof, Schalunen)"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day  # Auffahrt 6.5. -> Fr 7.5.
+      exclude: [holidays]
+    - area: "B (Etzelkofen, Limpach, Mülchi)"
+      schedule:
+        - weekly every Tuesday
+    - area: "C (Grafenried, Zauggenried)"
+      schedule:
+        - weekly every Wednesday
+
+  organic:
+    - area: "A (Fraubrunnen, Büren zum Hof, Schalunen)"
+      schedule: &organic_ac
+        - 2027-01-12
+        - 2027-02-02
+        - 2027-02-23
+        - 2027-03-16
+        - 2027-03-30
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-20
+        - 2027-08-03
+        - 2027-08-17
+        - 2027-08-31
+        - 2027-09-14
+        - 2027-09-28
+        - 2027-10-12
+        - 2027-10-19
+        - 2027-10-26
+        - 2027-11-02
+        - 2027-11-09
+        - 2027-11-16
+        - 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+    - area: "B (Etzelkofen, Limpach, Mülchi)"
+      schedule:
+        - 2027-01-11
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-19
+        - 2027-05-31
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-01
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+    - area: "C (Grafenried, Zauggenried)"
+      schedule: *organic_ac
+
+  paper:
+    - area: "A (Fraubrunnen, Büren zum Hof, Schalunen)"
+      schedule: &paper_ac
+        - 2027-02-26
+        - 2027-04-30
+        - 2027-07-02
+        - 2027-08-27
+        - 2027-10-22
+        - 2027-12-24
+    - area: "B (Etzelkofen, Limpach, Mülchi)"
+      schedule:
+        - 2027-02-12
+        - 2027-04-16
+        - 2027-06-11
+        - 2027-08-13
+        - 2027-10-08
+        - 2027-12-10
+    - area: "C (Grafenried, Zauggenried)"
+      schedule: *paper_ac
+
+  cardboard:
+    - area: "A (Fraubrunnen, Büren zum Hof, Schalunen)"
+      schedule: &cardboard_ac
+        - 2027-01-22
+        - 2027-03-19
+        - 2027-05-21
+        - 2027-07-23
+        - 2027-09-24
+        - 2027-11-26
+    - area: "B (Etzelkofen, Limpach, Mülchi)"
+      schedule:
+        - 2027-01-18
+        - 2027-03-15
+        - 2027-05-10
+        - 2027-07-05
+        - 2027-09-13
+        - 2027-11-08
+    - area: "C (Grafenried, Zauggenried)"
+      schedule: *cardboard_ac
+
+  metal:
+    - schedule:
+        - 2027-06-09
+
+  chipping_service:
+    - description: "Nur mit Anmeldung (bis 7.4. bzw. 10.11.) bei der Bauverwaltung, gebührenpflichtig."
+      schedule:
+        - 2027-04-12
+        - 2027-04-13
+        - 2027-04-14
+        - 2027-04-15
+        - 2027-11-15
+        - 2027-11-16
+        - 2027-11-17
