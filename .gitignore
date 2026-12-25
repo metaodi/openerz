@@ -502,3 +502,4 @@ docs/**/*.quarto_ipynb
 !csv/konolfingen/konolfingen_stationen.csv
 !csv/lengnau-be/lengnau-be_stationen.csv
 !csv/kirchberg-be/kirchberg-be_stationen.csv
+!csv/jegenstorf/jegenstorf_stationen.csv
