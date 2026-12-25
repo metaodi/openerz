@@ -1,0 +1,31 @@
+region: aarwangen
+name: Aarwangen
+canton: BE
+bfs: 321
+places: [Mumenthal]
+zip: 4912
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/aarwangen.csv
+
+# Grünabfuhr, Weihnachtsbäume, Papier, Karton und Häckseldienst kommen aus der Tabelle
+# https://www.aarwangen.ch/abfalldaten (aarwangen.py).
+# Hauskehricht und Sperrgut jeden Dienstag: https://www.aarwangen.ch/_rte/regelmaessigeranlass/1255 und
+# https://www.aarwangen.ch/abfallarten/6489 (Sperrgut zusammen mit dem Hauskehricht).
+# Ersatztermine wegen Feiertagen publiziert die Gemeinde unter /abfalldaten; 2027 fällt kein Feiertag
+# (Liste BE in config/holidays.yml) auf einen Dienstag. Beim nächsten Jahresupdate neu prüfen.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday

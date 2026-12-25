@@ -9,6 +9,7 @@ csv/**/*.csv
 csv/**/*.ics
 .claude/worktrees/*
 !csv/aarau/aarau_stationen.csv
+!csv/neuenegg/neuenegg_stationen.csv
 !csv/adligenswil/adligenswil_stationen.csv
 !csv/adliswil/adliswil_stationen.csv
 !csv/bassersdorf/bassersdorf_stationen.csv
@@ -103,6 +104,7 @@ csv/**/*.ics
 !csv/moenchaltorf/moenchaltorf_stationen.csv
 !csv/oberwil-bl/oberwil-bl_stationen.csv
 !csv/aesch-bl/aesch-bl_stationen.csv
+!csv/aarwangen/aarwangen_stationen.csv
 !csv/muttenz/muttenz_stationen.csv
 !csv/pfeffingen/pfeffingen_stationen.csv
 !csv/unterengstringen/unterengstringen_stationen.csv
@@ -431,6 +433,7 @@ docs/**/*.quarto_ipynb
 !csv/muenchenstein/muenchenstein_stationen.csv
 !csv/pratteln/pratteln_stationen.csv
 !csv/muenchenbuchsee/muenchenbuchsee_stationen.csv
+!csv/urtenen-schoenbuehl/urtenen-schoenbuehl_stationen.csv
 !csv/muensingen/muensingen_stationen.csv
 !csv/nidau/nidau_stationen.csv
 !csv/wohlen-be/wohlen-be_stationen.csv
@@ -460,6 +463,7 @@ docs/**/*.quarto_ipynb
 !csv/rebevelier/rebevelier_stationen.csv
 !csv/cormoret/cormoret_stationen.csv
 !csv/interlaken/interlaken_stationen.csv
+!csv/unterseen/unterseen_stationen.csv
 !csv/muri-bei-bern/muri-bei-bern_stationen.csv
 !csv/affoltern-am-albis/affoltern-am-albis_stationen.csv
 !csv/avry/avry_stationen.csv
@@ -495,6 +499,18 @@ docs/**/*.quarto_ipynb
 !csv/heimberg/heimberg_stationen.csv
 !csv/grindelwald/grindelwald_stationen.csv
 !csv/kallnach/kallnach_stationen.csv
+!csv/schwarzenburg/schwarzenburg_stationen.csv
+!csv/konolfingen/konolfingen_stationen.csv
+!csv/lengnau-be/lengnau-be_stationen.csv
+!csv/kirchberg-be/kirchberg-be_stationen.csv
+!csv/jegenstorf/jegenstorf_stationen.csv
+!csv/vechigen/vechigen_stationen.csv
+!csv/fraubrunnen/fraubrunnen_stationen.csv
+!csv/pieterlen/pieterlen_stationen.csv
+!csv/sumiswald/sumiswald_stationen.csv
+!csv/huttwil/huttwil_stationen.csv
+!csv/sigriswil/sigriswil_stationen.csv
+!csv/bruegg/bruegg_stationen.csv
 !csv/kirchberg-sg/kirchberg-sg_stationen.csv
 !csv/jonschwil/jonschwil_stationen.csv
 !csv/luetisburg/luetisburg_stationen.csv

@@ -1,0 +1,91 @@
+region: jegenstorf
+name: Jegenstorf
+canton: BE
+bfs: 540
+area_label: Ortsteil
+places: [Ballmoos, Münchringen, Scheunen]
+zip: 3303
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallmerkblatt 2027 der Gemeinde (PDF, 8 Seiten), https://www.jegenstorf.ch/ (genaue URL nicht bekannt)
+# Alle Termine gegen die Seiten «Kommunale Abfuhrdaten 2027» und die Listen auf Seite 1 abgeglichen (deckungsgleich).
+# Gebiete: «Jegenstorf und Ballmoos» (Je), «Münchringen» (Mü), «Scheunen» (Sc).
+# Kehricht und brennbares Sperrgut: Je dienstags, Mü donnerstags (Auffahrt 6.5. -> Fr 7.5.), Sc 14-täglich mittwochs.
+# Grünabfuhr mittwochs für Je und Mü (Annahme: Münchringen gehört dazu, das Merkblatt nennt nur Scheunen als
+# Ausnahme), für Scheunen nur an den mit * markierten Daten.
+# Papier und Karton: 14-täglich donnerstags (Auffahrt -> Mi 5.5.), für alle Ortsteile.
+# Altmetall Mi 22.9. (Annahme: alle Ortsteile). Sonderabfall (Farbreste, Lösungsmittel) Sa 5.6. im Entsorgungshof.
+# Häckselservice nur auf Anmeldung ohne fixe Daten: nicht erfasst.
+collections:
+  waste:
+    - area: "Jegenstorf und Ballmoos"
+      schedule:
+        - weekly every Tuesday
+    - area: "Münchringen"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: next day
+      exclude: [holidays]
+    - area: "Scheunen"
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-13 until 2027-12-31
+
+  bulky_goods:
+    - area: "Jegenstorf und Ballmoos"
+      schedule:
+        - weekly every Tuesday
+    - area: "Münchringen"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: next day
+      exclude: [holidays]
+    - area: "Scheunen"
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-13 until 2027-12-31
+
+  organic:
+    - area: "Jegenstorf und Ballmoos"
+      schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-17
+        - weekly every Wednesday starting 2027-03-03 until 2027-12-08
+    - area: "Münchringen"
+      schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-17
+        - weekly every Wednesday starting 2027-03-03 until 2027-12-08
+    - area: "Scheunen"
+      schedule:
+        - 2027-04-21
+        - 2027-10-06
+        - 2027-10-27
+
+  paper:
+    - schedule:
+        - every 2 weeks on Thursday starting 2027-01-14 until 2027-12-31
+      holiday_replacement:
+        Auffahrt: previous day
+      exclude: [holidays]
+
+  cardboard:
+    - schedule:
+        - every 2 weeks on Thursday starting 2027-01-14 until 2027-12-31
+      holiday_replacement:
+        Auffahrt: previous day
+      exclude: [holidays]
+
+  metal:
+    - schedule:
+        - 2027-09-22
+
+  special:
+    - schedule:
+        - 2027-06-05
+      station: "Entsorgungshof Gruebe, Jegenstorf"
+      description: "Farbreste, Lösungsmittel usw. (Entrümpelungsaktion), 9.00-11.00 Uhr"

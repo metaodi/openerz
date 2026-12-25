@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"kirchberg-be",3422,"Parkplatz Saalbau",False,True,True,True,"Parkplatz Saalbau, 3422 Kirchberg (Sammelcontainer für Altglas, Weissblech und Alu, Altkleider)"
+"kirchberg-be",3422,"Parkplatz Coop-Center",False,True,False,True,"Parkplatz Coop-Center, 3422 Kirchberg (Sammelcontainer für Altglas und Altkleider)"
+"kirchberg-be",3422,"Kinderkleiderbörse Pippi Langstrumpf",False,False,False,True,"Parkplatz Solothurnstrasse 3, 3422 Kirchberg (Altkleider)"
+"kirchberg-be",3422,"brings",True,True,True,True,"Industrie Neuhof 40, 3422 Kirchberg (Mo-Fr 10.00-11.45 und 13.15-18.00, Sa 09.00-16.00)"
+"kirchberg-be",3422,"FALLAG",True,True,True,True,"Industrie Neuhof 19b, 3422 Kirchberg (Mo-Fr 07.00-12.00 und 13.00-17.00, Sa 08.00-11.30)"
+"kirchberg-be",3400,"Hauptsammelstelle Baudirektion Burgdorf",True,True,True,True,"Lyssachstrasse 92, 3400 Burgdorf (nur für Einwohner mit Postleitzahl 3400; Di-Fr 09.00-12.00 und 14.00-17.00, Sa 09.00-15.00)"

@@ -1,0 +1,113 @@
+region: unterseen
+name: Unterseen
+canton: BE
+bfs: 593
+area_label: Ostkehr oder Westkehr (Plan im Abfallratgeber), Tschingeley 22–30 siehe Interlaken West
+zip: 3800
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Abfallratgeber 2027» (Text-PDF, 3 Seiten, Einwohnergemeinde Unterseen)
+# https://www.unterseen.ch/images/files/dokumente/informationen/abfallentsorgung/Abfallratgeber_2027.pdf
+# Übersicht: https://www.unterseen.ch/informationen/abfallentsorgung_unterseen.html (Karton- und Papierdaten)
+# Gebiete (Seite 2, Plan auf Seite 3):
+#   Ost:  Mo+Do. Östlich Bahnhofstrasse inkl. Bahnhofstrasse, östlich Scheidgasse inkl. Scheidgasse, Mühleholz,
+#         Lombachzaunweg, im Muri (Kreuzung), Stadtfeldstrasse 1–10, Gummenstrasse 20–25, Spielhölzli
+#   West: Di+Fr. Westlich Bahnhofstrasse und Scheidgasse
+# Tschingeley 22–30: Kehricht, Grüngut, Karton und Papier gemäss Abfallkalender Interlaken (Region interlaken, West);
+# hier nicht als eigenes Gebiet erfasst.
+# Sperrgut (mit Sperrgutmarke, max. 30 kg) kann mit dem Kehricht bereitgestellt werden.
+# Ausfallende Abfuhren ohne Ersatz (laut Ratgeber): Ost 29.3., 6.5., 17.5.; West 1.1., 26.3.
+# Das sind genau die Feiertage, die 2027 auf die jeweiligen Abfuhrtage fallen.
+# Weihnachtsbäume gehören zur Grünabfuhr.
+# Ohne konkrete Daten, nicht übernommen: Häckseldienst (auf Anmeldung, Januar bis April bis Woche 16,
+# November und Dezember), Sonderabfallsammlung (im Mai, Flugblatt). Altmetall nur Bringsammelstellen.
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
+collections:
+  waste:
+    - area: Ost
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: none
+      exclude:
+        - holidays
+    - area: West
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: none
+      exclude:
+        - holidays
+  bulky_goods:
+    - area: Ost
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: none
+      exclude:
+        - holidays
+    - area: West
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: none
+      exclude:
+        - holidays
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-21
+        - 2027-04-28
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-05-26
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-23
+        - 2027-06-30
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-07-28
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-08-25
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-22
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-20
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-08
+  cardboard:
+    - schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-04-07
+        - 2027-05-12
+        - 2027-06-09
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+  paper:
+    - schedule:
+        - 2027-02-16
+        - 2027-04-27
+        - 2027-06-22
+        - 2027-08-24
+        - 2027-10-26
+        - 2027-12-21

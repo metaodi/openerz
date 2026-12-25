@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `aarwangen` and `urtenen-schoenbuehl` in Bern for 2027 from the i-web tables, partly with rules, with 3 and 4 collection stations
+- New regions `kirchberg-be` (Burgdorfseite/Juraseite), `konolfingen` (north and south of the railway line), `lengnau-be`, `schwarzenburg` (Dorf/Aussenbezirke) and `unterseen` (Ost/West) in Bern for 2027 based on rules, with 6, 8, 1, 9 and 5 collection stations
+- New regions `bruegg`, `fraubrunnen` (Abfuhrkreise A, B, C), `huttwil`, `jegenstorf` (with Münchringen and Scheunen), `neuenegg`, `pieterlen`, `sigriswil`, `sumiswald` (with Horn/Riedbad and Lüdern) and `vechigen` (four waste zones) in Bern for 2027 based on rules, with 4, 8, 6, 3, 3, 2, 6, 4 and 1 collection stations
 - New regions `aadorf` (areas by village for paper, cardboard and organic waste), `eschlikon`, `fischingen` and `muenchwilen-tg` (TG) for 2027 based on rules from the Abfall-Agenden (PDFs) of the ZAB Bazenheid, with 6, 3, 3 and 2 collection stations
 - New regions of 16 municipalities of the districts of Wil and Toggenburg (SG) for 2027 based on rules from the Abfall-Agenden (PDFs) of the ZAB Bazenheid: `buetschwil-ganterschwil`, `degersheim`, `ebnat-kappel`, `jonschwil`, `kirchberg-sg`, `lichtensteig`, `luetisburg`, `mosnang`, `neckertal`, `nesslau`, `niederbueren`, `niederhelfenschwil`, `oberbueren`, `oberuzwil`, `wattwil` and `zuzwil-sg`, all with collection stations
 - New regions `worb` (Kreis 1 to 4), `nidau` (Tour 1 to 3), `thierachern` and `wohlen-be` (Wohlen bei Bern, localities as areas) in Bern for 2027 from the Weblication lists, partly with rules from the PDF calendars, with 10, 8, 4 and 7 collection stations

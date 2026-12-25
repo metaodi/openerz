@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"sumiswald",3455,"Entsorgungshof Sumiswald",True,True,True,True,"Trachselwaldstrasse 17, 3455 Grünen. Mittwoch 13-17 Uhr, Samstag 8-12 Uhr"
+"sumiswald",3455,"Nebensammelstelle Bahnhof Sumiswald-Grünen",False,True,True,True,"Bahnhof Sumiswald-Grünen, 3455 Grünen. Montag bis Samstag 8-20 Uhr"
+"sumiswald",3454,"Nebensammelstelle Dorfplatz Sumiswald",False,True,True,False,"Dorfplatz, 3454 Sumiswald. Montag bis Samstag 8-20 Uhr"
+"sumiswald",3457,"Nebensammelstelle Oberstufenschulhaus Wasen",False,True,True,True,"Oberstufenschulhaus, 3457 Wasen im Emmental. Montag bis Samstag 8-20 Uhr"

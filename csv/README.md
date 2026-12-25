@@ -16,6 +16,7 @@ The calendar must be available as CSV with the following structure to ensure the
 1. `region`, region/municipality of the waste collection
     - `aadorf`
     - `aarau`
+    - `aarwangen`
     - `acquarossa`
     - `adligenswil`
     - `adliswil`
@@ -86,6 +87,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `breitenbach`
     - `broc`
     - `brot-plamboz`
+    - `bruegg`
     - `brugg`
     - `bubikon`
     - `buch-am-irchel`
@@ -184,6 +186,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `flerden`
     - `flueelen`
     - `flums`
+    - `fraubrunnen`
     - `frauenfeld`
     - `freienbach`
     - `freienstein-teufen`
@@ -252,12 +255,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `huettlingen`
     - `huettwilen`
     - `hundwil`
+    - `huttwil`
     - `illnau-effretikon`
     - `ingenbohl`
     - `interlaken`
     - `inwil`
     - `isenthal`
     - `ittigen`
+    - `jegenstorf`
     - `jonschwil`
     - `kallnach`
     - `kappel-so`
@@ -265,10 +270,12 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kerns`
     - `kesswil`
     - `kilchberg`
+    - `kirchberg-be`
     - `kirchberg-sg`
     - `kleinandelfingen`
     - `kloten`
     - `koeniz`
+    - `konolfingen`
     - `kradolf-schoenenberg`
     - `kreuzlingen`
     - `kriens`
@@ -296,6 +303,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `le-locle`
     - `le-mont-sur-lausanne`
     - `le-noirmont`
+    - `lengnau-be`
     - `lengwil`
     - `les-bois`
     - `les-breuleux`
@@ -368,6 +376,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `neerach`
     - `neftenbach`
     - `nesslau`
+    - `neuenegg`
     - `neuheim`
     - `neunforn`
     - `nidau`
@@ -405,6 +414,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pfungen`
     - `pfyn`
     - `pierrafortscha`
+    - `pieterlen`
     - `plaffeien`
     - `plan-les-ouates`
     - `plasselb`
@@ -491,6 +501,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schoenenwerd`
     - `schoenholzerswilen`
     - `schwarzenberg`
+    - `schwarzenburg`
     - `schwellbrunn`
     - `schwerzenbach`
     - `schwyz`
@@ -501,6 +512,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `serravalle`
     - `seuzach`
     - `sierre`
+    - `sigriswil`
     - `silenen`
     - `sils-im-domleschg`
     - `sils-im-engadin`
@@ -541,6 +553,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `stgallen`
     - `sufers`
     - `sulgen`
+    - `sumiswald`
     - `sursee`
     - `surses`
     - `taegerwilen`
@@ -573,9 +586,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `untereggen`
     - `unterengstringen`
     - `unterschaechen`
+    - `unterseen`
     - `urdorf`
     - `urmein`
     - `urnaesch`
+    - `urtenen-schoenbuehl`
     - `uster`
     - `uttwil`
     - `uzwil`
@@ -586,6 +601,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `valbirse`
     - `vallon`
     - `vaulruz`
+    - `vechigen`
     - `vernayaz`
     - `vernier`
     - `verossaz`
@@ -680,6 +696,7 @@ The collection stations must be available as CSV with the following structure:
 1. `region`
     - `aadorf`
     - `aarau`
+    - `aarwangen`
     - `adligenswil`
     - `adliswil`
     - `aesch-bl`
@@ -723,6 +740,7 @@ The collection stations must be available as CSV with the following structure:
     - `braunau`
     - `breitenbach`
     - `brot-plamboz`
+    - `bruegg`
     - `brugg`
     - `bubikon`
     - `buch-am-irchel`
@@ -802,6 +820,7 @@ The collection stations must be available as CSV with the following structure:
     - `flerden`
     - `flueelen`
     - `flums`
+    - `fraubrunnen`
     - `freienbach`
     - `freienstein-teufen`
     - `fribourg`
@@ -855,19 +874,23 @@ The collection stations must be available as CSV with the following structure:
     - `huenenberg`
     - `huentwangen`
     - `hundwil`
+    - `huttwil`
     - `illnau-effretikon`
     - `interlaken`
     - `inwil`
     - `isenthal`
     - `ittigen`
+    - `jegenstorf`
     - `jonschwil`
     - `kallnach`
     - `kappel-so`
     - `kerns`
     - `kilchberg`
+    - `kirchberg-be`
     - `kirchberg-sg`
     - `kloten`
     - `koeniz`
+    - `konolfingen`
     - `kriens`
     - `kuesnacht`
     - `la-chaux-de-fonds`
@@ -888,6 +911,7 @@ The collection stations must be available as CSV with the following structure:
     - `le-locle`
     - `le-mont-sur-lausanne`
     - `le-noirmont`
+    - `lengnau-be`
     - `les-bois`
     - `les-breuleux`
     - `les-enfers`
@@ -948,6 +972,7 @@ The collection stations must be available as CSV with the following structure:
     - `neerach`
     - `neftenbach`
     - `nesslau`
+    - `neuenegg`
     - `neuheim`
     - `nidau`
     - `niederbueren`
@@ -982,6 +1007,7 @@ The collection stations must be available as CSV with the following structure:
     - `pfeffingen`
     - `pfungen`
     - `pierrafortscha`
+    - `pieterlen`
     - `plaffeien`
     - `plan-les-ouates`
     - `plasselb`
@@ -1046,6 +1072,7 @@ The collection stations must be available as CSV with the following structure:
     - `schoenengrund`
     - `schoenenwerd`
     - `schwarzenberg`
+    - `schwarzenburg`
     - `schwellbrunn`
     - `schwerzenbach`
     - `schwyz`
@@ -1055,6 +1082,7 @@ The collection stations must be available as CSV with the following structure:
     - `seon`
     - `seuzach`
     - `sierre`
+    - `sigriswil`
     - `silenen`
     - `sils-im-domleschg`
     - `sils-im-engadin`
@@ -1087,6 +1115,7 @@ The collection stations must be available as CSV with the following structure:
     - `stein-ar`
     - `steinhausen`
     - `stgallen`
+    - `sumiswald`
     - `sursee`
     - `tavannes`
     - `tentlingen`
@@ -1109,8 +1138,10 @@ The collection stations must be available as CSV with the following structure:
     - `untereggen`
     - `unterengstringen`
     - `unterschaechen`
+    - `unterseen`
     - `urdorf`
     - `urnaesch`
+    - `urtenen-schoenbuehl`
     - `uster`
     - `uzwil`
     - `val-de-charmey`
@@ -1120,6 +1151,7 @@ The collection stations must be available as CSV with the following structure:
     - `valbirse`
     - `vallon`
     - `vaulruz`
+    - `vechigen`
     - `vernier`
     - `verossaz`
     - `versoix`
@@ -1761,6 +1793,30 @@ Rules from the calendars 2027 (PDF), collection stations from the same documents
 - [Grindelwald](https://www.gemeinde-grindelwald.ch/dienstleistung/abfallentsorgung/): 48 localities of the collection routes as areas, with different routes in the main and the intermediate season. «Bahnhof – Schwendi» is read as the stop Bahnhof Schwendi. The stations come from the map and have no street addresses.
 - [Heimberg](https://www.heimberg.ch/verwaltung/abteilungen/abteilung-bau/tiefbau-und-betriebe/abfallentsorgung.html): scanned PDF with faulty OCR text, the dates were read from the rendered page.
 - [Kallnach](https://kallnach.ch/leben-in-kallnach/kehricht-abfall): one calendar for Kallnach, Niederried and Golaten.
+
+### Aarwangen, Kirchberg BE, Konolfingen, Lengnau BE, Schwarzenburg, Unterseen and Urtenen-Schönbühl
+
+- [Aarwangen](https://www.aarwangen.ch/abfalldaten) (`csv/aarwangen/aarwangen.py`): i-web table with organic waste, paper, cardboard and the chipping service, waste and bulky goods as a [rule](https://www.aarwangen.ch/_rte/regelmaessigeranlass/1255).
+- [Urtenen-Schönbühl](https://www.urtenen-schoenbuehl.ch/abfalldaten) (`csv/urtenen-schoenbuehl/urtenen-schoenbuehl.py`): i-web table, compared with the [Abfuhrplan 2027](https://www.urtenen-schoenbuehl.ch/_doc/7334536) (PDF), which also lists the dates for incombustibles.
+- [Kirchberg BE](https://www.kirchberg-be.ch/abfalldaten): rules for organic waste compared with the i-web table, waste from the [Kehrichtflyer 2026](https://www.kirchberg-be.ch/_doc/6454196) (assumed for 2027), paper and chipping service 2027 not published yet.
+- [Konolfingen](https://www.konolfingen.ch/verwaltung/bau-2/abfall): rules from the Abfallkalender 2027 (PDF, dates only as colours and symbols in a grid).
+- [Lengnau BE](https://www.lengnau.ch/themen/abfall/abfuhrkalender/): rules compared with the ICS file and the PDF calendar 2027. The glass collection is missing (no waste type in OpenERZ).
+- [Schwarzenburg](https://www.schwarzenburg.ch/blog/online_schalter/abfallentsorgung/): rules from the website, the chipping service is published about one month in advance.
+- [Unterseen](https://www.unterseen.ch/informationen/abfallentsorgung_unterseen.html): rules from the Abfallratgeber 2027 (PDF), areas Ost and West. Tschingeley 22-30 follows the calendar of `interlaken`.
+
+### Brügg, Fraubrunnen, Huttwil, Jegenstorf, Neuenegg, Pieterlen, Sigriswil, Sumiswald and Vechigen
+
+All dates are rules from the calendar 2027 of the municipality (PDF). The websites reset connections from the cloud environment, so the files have to be downloaded manually with a browser.
+
+- [Brügg](https://www.bruegg.ch/): Abfallmerkblatt 2027 (dates) and Entsorgungsmerkblatt 2025 (stations).
+- [Fraubrunnen](https://www.fraubrunnen.ch/): Abfallkalender 2027 (PDF) and one ICS file per Abfuhrkreis (A, B, C). The ICS files lack the chipping service in April, which is only in the PDF.
+- [Huttwil](https://www.huttwil.ch/): Abfuhrkalender inkl. Abfallkonzept 2027, paper with the areas Städtlibezirk and the rest of the municipality.
+- [Jegenstorf](https://www.jegenstorf.ch/): Abfallmerkblatt 2027, areas Jegenstorf und Ballmoos, Münchringen and Scheunen.
+- [Neuenegg](https://www.neuenegg.ch/de/verwaltung/dienstleistungen/1_abfallentsorgung): Entsorgungsplan 2027, stations from [recycling-map.ch](https://recycling-map.ch/).
+- [Pieterlen](https://www.pieterlen.ch/): Recyclingkalender 2027.
+- [Sigriswil](https://www.sigriswil.ch/): Abfallentsorgungsblatt 2027. On the day of the Käseteilet (September) waste is collected one day earlier outside of Gunten and Merligen.
+- [Sumiswald](https://www.sumiswald.ch/de/abfallwirtschaft/abfallkalender): Abfallkalender 2027. The waste dates of the outer districts (Horn/Riedbad, Lüdern) are only marked by the cell colour.
+- [Vechigen](https://www.vechigen.ch/): Einlageblatt 2027 (dates) and Abfallmerkblatt 2027 (zones, drop-off days, stations).
 
 ### Belp, Interlaken, Ittigen, Langenthal, Muri bei Bern and Spiez
 

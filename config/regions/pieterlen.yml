@@ -1,0 +1,131 @@
+region: pieterlen
+name: Pieterlen
+canton: BE
+bfs: 392
+zip: 2542
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Recyclingkalender 2027 der Gemeinde (PDF), https://www.pieterlen.ch/ (genaue URL nicht bekannt)
+# Ein Kalender für die ganze Gemeinde (keine Zonen).
+# Kehricht und Sperrgut/Holz: jeden Dienstag (2027 fällt kein Feiertag auf einen Dienstag).
+# Grüngut: montags, Januar, Februar und Dezember an den aufgeführten Daten, März bis November wöchentlich.
+#   Ausnahmen Ostermontag 29.3. und Pfingstmontag 17.5.: Die Daten 31.3. und 19.5. in den Monatsspalten
+#   sind als Ersatztermine übernommen.
+# Altmetall und mineralische Abfälle: Annahme im Gemeindewerkhof an zwei Daten pro Monat (Do und Sa).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+  organic:
+    - schedule:
+        - 2027-01-04
+      description: "Grüngut und Weihnachtsbäume"
+    - schedule:
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - weekly every Monday from March until end of November
+        - 2027-12-06
+        - 2027-12-20
+      holiday_replacement:
+        2027-03-29: 2027-03-31
+        2027-05-17: 2027-05-19
+        default: none
+      exclude: [holidays]
+  paper:
+    - schedule:
+        - 2027-01-28
+        - 2027-02-25
+        - 2027-03-18
+        - 2027-04-29
+        - 2027-05-27
+        - 2027-06-24
+        - 2027-07-29
+        - 2027-08-26
+        - 2027-09-23
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-16
+  cardboard:
+    - schedule:
+        - 2027-01-29
+        - 2027-02-26
+        - 2027-03-19
+        - 2027-04-30
+        - 2027-05-28
+        - 2027-06-25
+        - 2027-07-30
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-10-29
+        - 2027-11-26
+        - 2027-12-17
+  metal:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-08
+        - 2027-05-13
+        - 2027-06-10
+        - 2027-07-08
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-04
+        - 2027-12-02
+      station: "Gemeindewerkhof Mattenweg"
+      description: "Annahme Donnerstag 16.00-18.00 Uhr"
+    - schedule:
+        - 2027-01-23
+        - 2027-02-20
+        - 2027-03-20
+        - 2027-04-24
+        - 2027-05-29
+        - 2027-06-26
+        - 2027-07-24
+        - 2027-08-21
+        - 2027-09-18
+        - 2027-10-23
+        - 2027-11-20
+        - 2027-12-18
+      station: "Gemeindewerkhof Mattenweg"
+      description: "Annahme Samstag 10.00-12.00 Uhr"
+  incombustibles:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-08
+        - 2027-05-13
+        - 2027-06-10
+        - 2027-07-08
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-04
+        - 2027-12-02
+      station: "Gemeindewerkhof Mattenweg"
+      description: "Annahme Donnerstag 16.00-18.00 Uhr"
+    - schedule:
+        - 2027-01-23
+        - 2027-02-20
+        - 2027-03-20
+        - 2027-04-24
+        - 2027-05-29
+        - 2027-06-26
+        - 2027-07-24
+        - 2027-08-21
+        - 2027-09-18
+        - 2027-10-23
+        - 2027-11-20
+        - 2027-12-18
+      station: "Gemeindewerkhof Mattenweg"
+      description: "Annahme Samstag 10.00-12.00 Uhr"

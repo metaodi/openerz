@@ -1,0 +1,61 @@
+region: bruegg
+name: Brügg
+canton: BE
+bfs: 733
+zip: 2555
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen: Abfallmerkblatt 2027 (massgebend für die Termine) und Entsorgungsmerkblatt (2025, Sammelstellen)
+# der Gemeinde (PDF), https://www.bruegg.ch/ (genaue URLs nicht bekannt)
+# Hauskehricht/Kleinsperrgut jeden Freitag, Karfreitag -> Di 30.3. An Neujahr (Fr 1.1.) keine Abfuhr
+# (Annahme, das Merkblatt nennt keinen Ersatz). Grünabfuhr jeden Dienstag (gebührenpflichtig).
+# Papier und Karton jeden 4. Mittwoch. Sonderabfalltage im Werkhof (auch Metall und Bauschutt).
+# Grobsperrgut (ab 25 kg) nur Anlieferung bei der Müve, nicht erfasst.
+collections:
+  waste:
+    - description: "Hauskehricht, bis 07.00 Uhr bereitstellen"
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-30
+      exclude: [holidays]
+  bulky_goods:
+    - description: "Kleinsperrgut bis 25 kg, zusammen mit dem Hauskehricht"
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-30
+      exclude: [holidays]
+  organic:
+    - description: "Grünabfuhr, gebührenpflichtig (Vignette)"
+      schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+  paper:
+    - schedule:
+        - every 4th Wednesday of the month
+  cardboard:
+    - schedule:
+        - every 4th Wednesday of the month
+  special:
+    - schedule:
+        - 2027-04-24
+        - 2027-10-23
+      station: "Werkhof, Industriestrasse 1, Brügg"
+      description: "09.00-11.30 Uhr, Sonderabfalltag: Elektroschrott, Alt- und Speiseöl, Haushaltsbatterien, Leuchtstoffröhren, Altmedikamente, Farben und Lacke (Kleinmengen)"
+  metal:
+    - schedule:
+        - 2027-04-24
+        - 2027-10-23
+      station: "Werkhof, Industriestrasse 1, Brügg"
+      description: "09.00-11.30 Uhr, Metall am Sonderabfalltag"
+  incombustibles:
+    - schedule:
+        - 2027-04-24
+        - 2027-10-23
+      station: "Werkhof, Industriestrasse 1, Brügg"
+      description: "09.00-11.30 Uhr, Bauschutt in Kleinmengen am Sonderabfalltag"
