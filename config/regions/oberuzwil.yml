@@ -1,0 +1,138 @@
+region: oberuzwil
+name: Oberuzwil
+canton: SG
+bfs: 3407
+area_label: "Oberuzwil (mit Wilen-Watt); Bichwil; Niederglatt"
+places: [Bichwil, Niederglatt, Wilen-Watt]
+zip: 9242
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Oberuzwil (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/oberuzwil2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die Kehrichttour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut in Oberuzwil, Wilen-Watt und Bichwil am Freitag (Ersatz für Neujahr am 29. Dezember 2026, ausserhalb
+# des Zeitraums; für Karfreitag am 2. April, regulärer Termin), in Niederglatt am Dienstag der ungeraden Wochen.
+# Bioabfuhr laut Agenda, der Termin vom 10. Januar 2028 liegt ausserhalb des Zeitraums.
+# Nicht abgebildet: Bring- und Holtag (8. Mai).
+
+collections:
+  bulky_goods:
+    - area: Oberuzwil
+      schedule:
+        - weekly every Friday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Bichwil
+      schedule:
+        - weekly every Friday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Niederglatt
+      schedule:
+        # ungerade Kalenderwochen
+        - every other Tuesday from 2027-01-05 until 2027-12-31
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - area: Oberuzwil
+      schedule: &paper_oberuzwil
+        - 2027-01-16
+        - 2027-02-13
+        - 2027-03-13
+        - 2027-04-10
+        - 2027-05-01
+        - 2027-06-12
+        - 2027-07-10
+        - 2027-09-11
+        - 2027-10-30
+        - 2027-11-27
+    - area: Bichwil
+      schedule: &paper_bichwil
+        - 2027-02-16
+        - 2027-04-27
+        - 2027-06-22
+        - 2027-08-24
+        - 2027-10-26
+        - 2027-12-14
+    - area: Niederglatt
+      schedule: *paper_bichwil
+
+  cardboard:
+    - area: Oberuzwil
+      schedule: *paper_oberuzwil
+    - area: Bichwil
+      schedule: *paper_bichwil
+    - area: Niederglatt
+      schedule: *paper_bichwil
+
+  metal:
+    # Bereitstellung 8.00 bis 12.00 und 13.30 bis 20.00 Uhr
+    - schedule:
+        - 2027-04-13
+        - 2027-09-07
+      station: Sammelplätze Werkhof Oberuzwil, Schützenhaus Bichwil und Vorplatz Käserei Mattholz (Niederglatt)
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-18
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-02
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-29
+        - 2027-12-13
+        - 2027-12-27
+
+  special:
+    - schedule:
+        - 2027-06-14
+      description: Haushalt- und Sonderabfälle, 13.30 bis 17.00 Uhr
+      station: Werkhof Oberuzwil
+
+  # nur auf Voranmeldung bei der Bauverwaltung (071 950 48 55)
+  chipping_service:
+    - schedule:
+        - 2027-04-14
+        - 2027-10-27
+      description: Häckseldienst nur auf Voranmeldung bei der Bauverwaltung

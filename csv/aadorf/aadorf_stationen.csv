@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"aadorf",8355,"Sammelstelle Migros",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; hinter Migros, Stationsstrasse, Aadorf"
+"aadorf",8355,"Sammelstelle Coop",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Coop, Aadorf"
+"aadorf",8355,"Sammelhof Kägi",True,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe, Metall, Speise- und Motorenöl (bis 5 Liter); Heidelbergstrasse, Aadorf"
+"aadorf",8355,"Kläranlage Aadorf",True,False,False,False,"nur Speise- und Frittieröl; Kieswerkstrasse, Aadorf"
+"aadorf",8357,"Sammelstelle Guntershausen",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Hauptstrasse, Guntershausen"
+"aadorf",9547,"Sammelstelle Wittenwil-Weiern",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Zimmerplatzstrasse, Wittenwil"

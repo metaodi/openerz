@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"mosnang",9607,"Werkhof Mosnang",True,True,True,True,"Glas, Altmetall, Alu/Weissblech, Speise- und Motorenöl, Textilien und Schuhe; Werkhof Unterdorf, Mosnang"
+"mosnang",9614,"Sammelstelle Libingen",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Dorf, Libingen"
+"mosnang",9613,"Wertstoffsammelstelle Tell Mühlrüti",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Tell, Mühlrüti"

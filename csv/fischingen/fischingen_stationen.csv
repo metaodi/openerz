@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"fischingen",8374,"Werkhof Fischingen",True,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe, Metall, Speise- und Motorenöl; Frohsinnstrasse 4, Dussnang"
+"fischingen",8376,"Feuerwehrdepot Fischingen",False,True,True,True,"Glas, Alu/Weissblech, Textilien und Schuhe; Schulstrasse, Fischingen"
+"fischingen",8376,"Textilcontainer Scheidweg",False,False,False,True,"Textilien und Schuhe; Fischingerstrasse 70, Fischingen"

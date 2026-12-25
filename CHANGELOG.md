@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `aadorf` (areas by village for paper, cardboard and organic waste), `eschlikon`, `fischingen` and `muenchwilen-tg` (TG) for 2027 based on rules from the Abfall-Agenden (PDFs) of the ZAB Bazenheid, with 6, 3, 3 and 2 collection stations
+- New regions of 16 municipalities of the districts of Wil and Toggenburg (SG) for 2027 based on rules from the Abfall-Agenden (PDFs) of the ZAB Bazenheid: `buetschwil-ganterschwil`, `degersheim`, `ebnat-kappel`, `jonschwil`, `kirchberg-sg`, `lichtensteig`, `luetisburg`, `mosnang`, `neckertal`, `nesslau`, `niederbueren`, `niederhelfenschwil`, `oberbueren`, `oberuzwil`, `wattwil` and `zuzwil-sg`, all with collection stations
 - New regions `worb` (Kreis 1 to 4), `nidau` (Tour 1 to 3), `thierachern` and `wohlen-be` (Wohlen bei Bern, localities as areas) in Bern for 2027 from the Weblication lists, partly with rules from the PDF calendars, with 10, 8, 4 and 7 collection stations
 - New regions `bolligen`, `bueren-an-der-aare`, `grindelwald` (localities of the collection routes as areas), `heimberg` and `kallnach` in Bern for 2027 based on rules from the PDF calendars, with 3, 4, 19, 7 and 3 collection stations
 - All municipalities of the canton of Bern in `research/gemeinden.csv`

@@ -14,6 +14,7 @@ There are two entities needed for each municipality:
 The calendar must be available as CSV with the following structure to ensure the seamless import in the database:
 
 1. `region`, region/municipality of the waste collection
+    - `aadorf`
     - `aarau`
     - `acquarossa`
     - `adligenswil`
@@ -97,6 +98,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bueren-an-der-aare`
     - `buerglen-tg`
     - `buerglen-ur`
+    - `buetschwil-ganterschwil`
     - `buochs`
     - `burgdorf`
     - `bussnang`
@@ -126,6 +128,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `daenikon`
     - `dallenwil`
     - `dalpe`
+    - `degersheim`
     - `develier`
     - `dielsdorf`
     - `diepoldsau`
@@ -144,6 +147,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `duernten`
     - `dulliken`
     - `ebikon`
+    - `ebnat-kappel`
     - `echarlens`
     - `ecublens-vd`
     - `egg`
@@ -165,6 +169,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `eschenbach-sg`
     - `eschenz`
     - `eschert`
+    - `eschlikon`
     - `evionnaz`
     - `faellanden`
     - `faido`
@@ -173,6 +178,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `felsberg`
     - `ferrera`
     - `feuerthalen`
+    - `fischingen`
     - `flaach`
     - `flawil`
     - `flerden`
@@ -252,12 +258,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `inwil`
     - `isenthal`
     - `ittigen`
+    - `jonschwil`
     - `kallnach`
     - `kappel-so`
     - `kemmental`
     - `kerns`
     - `kesswil`
     - `kilchberg`
+    - `kirchberg-sg`
     - `kleinandelfingen`
     - `kloten`
     - `koeniz`
@@ -294,12 +302,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `les-enfers`
     - `les-genevez-ju`
     - `les-ponts-de-martel`
+    - `lichtensteig`
     - `liestal`
     - `lignieres`
     - `lindau`
     - `lommis`
     - `lostorf`
     - `loveresse`
+    - `luetisburg`
     - `lufingen`
     - `lungern`
     - `lutzenberg`
@@ -337,11 +347,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `montreux`
     - `morlon`
     - `morschach`
+    - `mosnang`
     - `moudon`
     - `moutier`
     - `muellheim`
     - `muenchenbuchsee`
     - `muenchenstein`
+    - `muenchwilen-tg`
     - `muensingen`
     - `muensterlingen`
     - `muntogna-da-schons`
@@ -352,24 +364,30 @@ The calendar must be available as CSV with the following structure to ensure the
     - `murten`
     - `muttenz`
     - `naters`
+    - `neckertal`
     - `neerach`
     - `neftenbach`
+    - `nesslau`
     - `neuheim`
     - `neunforn`
     - `nidau`
+    - `niederbueren`
     - `niederhasli`
+    - `niederhelfenschwil`
     - `niederweningen`
     - `nods`
     - `novazzano`
     - `nuerensdorf`
     - `nyon`
     - `oberaegeri`
+    - `oberbueren`
     - `oberdorf-nw`
     - `oberembrach`
     - `oberengstringen`
     - `oberkirch`
     - `oberrieden`
     - `oberriet`
+    - `oberuzwil`
     - `oberwil-bl`
     - `oetwil-an-der-limmat`
     - `olten`
@@ -596,6 +614,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wartau`
     - `warth-weiningen`
     - `wassen`
+    - `wattwil`
     - `weggis`
     - `weiach`
     - `weinfelden`
@@ -629,6 +648,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `zug`
     - `zuoz`
     - `zurich`
+    - `zuzwil-sg`
 2. `zip`, sometimes a zip code is given
     - `8038`
 3. `area`, an area within a region that has the same schedule, this could be a street, a part of town etc.
@@ -658,6 +678,7 @@ The calendar must be available as CSV with the following structure to ensure the
 The collection stations must be available as CSV with the following structure:
 
 1. `region`
+    - `aadorf`
     - `aarau`
     - `adligenswil`
     - `adliswil`
@@ -712,6 +733,7 @@ The collection stations must be available as CSV with the following structure:
     - `buelach`
     - `bueren-an-der-aare`
     - `buerglen-ur`
+    - `buetschwil-ganterschwil`
     - `buochs`
     - `burgdorf`
     - `carouge`
@@ -737,6 +759,7 @@ The collection stations must be available as CSV with the following structure:
     - `daeniken`
     - `daenikon`
     - `dallenwil`
+    - `degersheim`
     - `develier`
     - `dielsdorf`
     - `diepoldsau`
@@ -750,6 +773,7 @@ The collection stations must be available as CSV with the following structure:
     - `duedingen`
     - `dulliken`
     - `ebikon`
+    - `ebnat-kappel`
     - `echarlens`
     - `ecublens-vd`
     - `egg`
@@ -767,11 +791,13 @@ The collection stations must be available as CSV with the following structure:
     - `erstfeld`
     - `eschenbach-sg`
     - `eschert`
+    - `eschlikon`
     - `evionnaz`
     - `faellanden`
     - `fehraltorf`
     - `felsberg`
     - `feuerthalen`
+    - `fischingen`
     - `flawil`
     - `flerden`
     - `flueelen`
@@ -834,10 +860,12 @@ The collection stations must be available as CSV with the following structure:
     - `inwil`
     - `isenthal`
     - `ittigen`
+    - `jonschwil`
     - `kallnach`
     - `kappel-so`
     - `kerns`
     - `kilchberg`
+    - `kirchberg-sg`
     - `kloten`
     - `koeniz`
     - `kriens`
@@ -865,10 +893,12 @@ The collection stations must be available as CSV with the following structure:
     - `les-enfers`
     - `les-genevez-ju`
     - `les-ponts-de-martel`
+    - `lichtensteig`
     - `liestal`
     - `lignieres`
     - `lindau`
     - `lostorf`
+    - `luetisburg`
     - `lufingen`
     - `lungern`
     - `lutzenberg`
@@ -900,10 +930,12 @@ The collection stations must be available as CSV with the following structure:
     - `monthey`
     - `montreux`
     - `morlon`
+    - `mosnang`
     - `moudon`
     - `moutier`
     - `muenchenbuchsee`
     - `muenchenstein`
+    - `muenchwilen-tg`
     - `muensingen`
     - `muntogna-da-schons`
     - `muolen`
@@ -912,23 +944,29 @@ The collection stations must be available as CSV with the following structure:
     - `murten`
     - `muttenz`
     - `naters`
+    - `neckertal`
     - `neerach`
     - `neftenbach`
+    - `nesslau`
     - `neuheim`
     - `nidau`
+    - `niederbueren`
     - `niederhasli`
+    - `niederhelfenschwil`
     - `niederweningen`
     - `nods`
     - `novazzano`
     - `nuerensdorf`
     - `nyon`
     - `oberaegeri`
+    - `oberbueren`
     - `oberdorf-nw`
     - `oberembrach`
     - `oberengstringen`
     - `oberkirch`
     - `oberrieden`
     - `oberriet`
+    - `oberuzwil`
     - `oberwil-bl`
     - `oetwil-an-der-limmat`
     - `olten`
@@ -1106,6 +1144,7 @@ The collection stations must be available as CSV with the following structure:
     - `wangen-bruttisellen`
     - `wartau`
     - `wassen`
+    - `wattwil`
     - `weggis`
     - `weiach`
     - `weiningen-zh`
@@ -1134,6 +1173,7 @@ The collection stations must be available as CSV with the following structure:
     - `zuchwil`
     - `zug`
     - `zurich`
+    - `zuzwil-sg`
 2. `zip`, zip code where the station is located
     - `8815`
 3. `name`
@@ -1762,6 +1802,10 @@ Rules from the 2027 PDFs of [Spreitenbach](https://www.spreitenbach.ch/fileadmin
 - `sennwald`: rules from the [Entsorgungsplan 2027](https://www.sennwald.ch/_doc/7386733), special tours as separate areas.
 - `eschenbach-sg`: rules from the [Abfallkalender 2027](https://www.eschenbach.ch/_doc/7439632), checked against the [i-web table](https://www.eschenbach.ch/abfallsammlungen).
 
+### ZAB Bazenheid: Abfall-Agenden (Wil and Toggenburg, SG)
+
+`buetschwil-ganterschwil`, `degersheim`, `ebnat-kappel`, `jonschwil`, `kirchberg-sg`, `lichtensteig`, `luetisburg`, `mosnang`, `neckertal`, `nesslau`, `niederbueren`, `niederhelfenschwil`, `oberbueren`, `oberuzwil`, `wattwil` and `zuzwil-sg` are rule configs from the Abfall-Agenden 2027 (PDFs) of the Zweckverband Abfallverwertung Bazenheid, all linked on [zab.ch/sammelstellen](https://zab.ch/sammelstellen/). Household waste goes to underground containers, so the weekly tours are `bulky_goods` (separate tours as areas). The collection stations come from the last page of each agenda. The monthly columns of the tables can only be read by x-position, and the text layer is shifted in places: always compare with the rendered page. `flawil`, `uzwil`, `gossau-sg` and `wil-sg` use other sources.
+
 ### Widnau and Altstätten (KVR)
 
 Rules from the KVR Abfallpläne (text PDFs, `kvr.swiss/images/ap<year>/AP_<Gemeinde>_<year>.pdf`): [Widnau](https://www.kvr.swiss/images/ap2027/AP_Widnau_2027.pdf) (one area) and [Altstätten](https://www.kvr.swiss/images/ap2027/AP_Altstaetten_2027.pdf) (12 combined areas from the tours, paper districts and garden waste zones). The collection stations come from the i-web list `/abfallorte`.
@@ -2071,7 +2115,7 @@ The data is transferred manually into rules in one config file per municipality:
 `bettwiesen`, `braunau`, `rickenbach-tg`, `sirnach` (paper per area), `tobel-taegerschen` (area `Thor` only on the first Thursday of the month),
 `waengi`, `wilen-tg` (area `Ägelsee` only on the first Wednesday of the month) and `wuppenau` (hamlets every other week).
 The stations are taken from the page «gezielt abliefern» of the Abfall-Agenda (`<region>_stationen.csv`).
-Aadorf, Eschlikon, Fischingen and Münchwilen use the same layout, but had not published the Abfall-Agenda 2027 yet (December 2026).
+`aadorf` (still with a weekly street collection of household waste), `eschlikon`, `fischingen` and `muenchwilen-tg` use the same layout, their Abfall-Agenden 2027 are linked on [zab.ch/sammelstellen](https://zab.ch/sammelstellen/).
 
 ### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glarus, Glarus Nord, Glarus Süd, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach, Rickenbach (SO), Lostorf, Zuchwil, Bettlach, Gerlafingen, Breitenbach and Solothurn
 

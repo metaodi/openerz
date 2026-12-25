@@ -1,0 +1,34 @@
+region: fischingen
+name: Fischingen
+canton: TG
+bfs: 4726
+places: [Dussnang, Oberwangen, Au, Schurten, Buhwil]
+zip: 8376
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Fischingen (Kanton Thurgau), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/fischingen2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# 2027 fällt kein Feiertag auf einen Mittwoch. Grüngut nur am Sammelplatz beim Forsthof Ifang.
+collections:
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-03-02
+        - 2027-06-15
+        - 2027-09-07
+        - 2027-12-07
+      description: Bereitstellung an den kommunizierten Sammelpunkten
+
+  cardboard:
+    - schedule: *paper
+      description: Bereitstellung an den kommunizierten Sammelpunkten
