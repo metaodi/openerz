@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(630);
-            response.result.result.length.should.equal(630);
+            response.result._metadata.total_count.should.equal(631);
+            response.result.result.length.should.equal(631);
             response.result.result.should.deepEqual([
                 'aarau',
                 'aarwangen',
@@ -275,6 +275,7 @@ describe('make sure the server is running (test.api)', function() {
                 'breitenbach',
                 'broc',
                 'brot-plamboz',
+                'bruegg',
                 'brugg',
                 'bubikon',
                 'buch-am-irchel',

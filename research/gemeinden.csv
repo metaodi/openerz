@@ -470,7 +470,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 794,Zweisimmen,BE,Obersimmental-Saanen,3083,3770 3771 3776 3777,Gemeinde,,offen,,,,,
 841,Gsteig,BE,Obersimmental-Saanen,1036,3784 3785,Gemeinde,,offen,,,,,
 842,Lauenen,BE,Obersimmental-Saanen,851,3782,Gemeinde,,offen,,,,,
-843,Saanen,BE,Obersimmental-Saanen,6967,1657 3777 3778 3780 3781 3783 3792,Gemeinde,,offen,,,,,"[Claude 24.12.2026] www.saanen.ch bricht die Verbindung ab (auch nach Wiederholungen), 2027 ungeklärt."
+843,Saanen,BE,Obersimmental-Saanen,6967,1657 3777 3778 3780 3781 3783 3792,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Online ist erst das Abfallmerkblatt 2026 (manuell im Browser geprüft), 2027 im Januar erneut prüfen. www.saanen.ch bricht die Verbindung aus der Cloud-Umgebung ab."
 852,Guggisberg,BE,Bern-Mittelland,1487,1738 3150 3156 3157 3158 3159,Gemeinde,,offen,,,,,
 853,Rüschegg,BE,Bern-Mittelland,1728,1738 3099 3152 3153 3154 3156 3157,Gemeinde,,offen,,,,,
 855,Schwarzenburg,BE,Bern-Mittelland,6797,3148 3150 3152 3154 3157 3183,Gemeinde,,recherchiert,https://www.schwarzenburg.ch/blog/online_schalter/abfallentsorgung/,html,WordPress,,"[Claude 24.12.2026] Regeln auf der Website: Kehricht Dorf Di, Aussenbezirke inkl. Albligen Mi; Papier 2027: 11.3., 27.5., 26.8., 11.11. Feiertagsregelung nicht gefunden. Der Abfallkalender (PDF 2026) ist ein Merkblatt."

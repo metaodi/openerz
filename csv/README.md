@@ -86,6 +86,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `breitenbach`
     - `broc`
     - `brot-plamboz`
+    - `bruegg`
     - `brugg`
     - `bubikon`
     - `buch-am-irchel`
@@ -718,6 +719,7 @@ The collection stations must be available as CSV with the following structure:
     - `braunau`
     - `breitenbach`
     - `brot-plamboz`
+    - `bruegg`
     - `brugg`
     - `bubikon`
     - `buch-am-irchel`
@@ -1762,10 +1764,11 @@ Rules from the calendars 2027 (PDF), collection stations from the same documents
 - [Schwarzenburg](https://www.schwarzenburg.ch/blog/online_schalter/abfallentsorgung/): rules from the website, the chipping service is published about one month in advance.
 - [Unterseen](https://www.unterseen.ch/informationen/abfallentsorgung_unterseen.html): rules from the Abfallratgeber 2027 (PDF), areas Ost and West. Tschingeley 22-30 follows the calendar of `interlaken`.
 
-### Fraubrunnen, Huttwil, Jegenstorf, Neuenegg, Pieterlen, Sigriswil, Sumiswald and Vechigen
+### Brügg, Fraubrunnen, Huttwil, Jegenstorf, Neuenegg, Pieterlen, Sigriswil, Sumiswald and Vechigen
 
 All dates are rules from the calendar 2027 of the municipality (PDF). The websites reset connections from the cloud environment, so the files have to be downloaded manually with a browser.
 
+- [Brügg](https://www.bruegg.ch/): Abfallmerkblatt 2027 (dates) and Entsorgungsmerkblatt 2025 (stations).
 - [Fraubrunnen](https://www.fraubrunnen.ch/): Abfallkalender 2027 (PDF) and one ICS file per Abfuhrkreis (A, B, C). The ICS files lack the chipping service in April, which is only in the PDF.
 - [Huttwil](https://www.huttwil.ch/): Abfuhrkalender inkl. Abfallkonzept 2027, paper with the areas Städtlibezirk and the rest of the municipality.
 - [Jegenstorf](https://www.jegenstorf.ch/): Abfallmerkblatt 2027, areas Jegenstorf und Ballmoos, Münchringen and Scheunen.
