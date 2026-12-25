@@ -1,0 +1,99 @@
+region: konolfingen
+name: Konolfingen
+canton: BE
+bfs: 612
+area_label: Nördlich und südlich der Bahnlinie SBB
+places: [Stalden, Gysenstein, Ursellen, Herolfingen]
+zip: 3510
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 (PDF, 2 Seiten), https://www.konolfingen.ch/files/Abfallkalender-2027.pdf
+# verlinkt auf https://www.konolfingen.ch/verwaltung/bau-2/abfall
+# Das Kalenderraster wurde nach Farben ausgelesen und Monat für Monat im Bild kontrolliert.
+# Gebiete: nördlich der Bahnlinie SBB (inkl. Leimgrubenstrasse 51 & 53 und Bernstrasse 67) Kehricht Di,
+# südlich (inkl. Mooshausstrasse) Mi. Sperrgut (mit Sperrgutmarken) wird mit dem Kehricht abgeführt.
+# 2027 fällt kein Feiertag auf Di oder Mi, das Raster zeigt jeden Di und Mi.
+# Häckseldienst: je 4 Tage (Mo-Do) gemäss Raster, die Tabelle nennt «ab Montag».
+# Grüngut ist keine Abfuhr (Annahmestelle Lochenbergweg 3), daher ohne Termine.
+collections:
+  waste:
+    - area: Nördlich Bahnlinie SBB
+      schedule:
+        - weekly every Tuesday
+      description: "Kehricht"
+    - area: Südlich Bahnlinie SBB
+      schedule:
+        - weekly every Wednesday
+      description: "Kehricht"
+  bulky_goods:
+    - area: Nördlich Bahnlinie SBB
+      schedule:
+        - weekly every Tuesday
+      description: "Mit Sperrgutmarken, zusammen mit dem Kehricht"
+    - area: Südlich Bahnlinie SBB
+      schedule:
+        - weekly every Wednesday
+      description: "Mit Sperrgutmarken, zusammen mit dem Kehricht"
+  paper:
+    - schedule:
+        - 2027-01-11
+        - 2027-02-08
+        - 2027-03-08
+        - 2027-04-12
+        - 2027-05-10
+        - 2027-06-14
+        - 2027-07-12
+        - 2027-08-09
+        - 2027-09-13
+        - 2027-10-11
+        - 2027-11-08
+        - 2027-12-13
+  cardboard:
+    - schedule:
+        - 2027-01-11
+        - 2027-02-08
+        - 2027-03-08
+        - 2027-04-12
+        - 2027-05-10
+        - 2027-06-14
+        - 2027-07-12
+        - 2027-08-09
+        - 2027-09-13
+        - 2027-10-11
+        - 2027-11-08
+        - 2027-12-13
+  chipping_service:
+    - area: Nördlich Bahnlinie SBB
+      schedule:
+        - 2027-03-15
+        - 2027-03-16
+        - 2027-03-17
+        - 2027-03-18
+        - 2027-10-18
+        - 2027-10-19
+        - 2027-10-20
+        - 2027-10-21
+      description: "Häckseldienst ab Montag entlang der Kehrichtroute, abseits davon bis Freitag vorher bei der Abteilung Bau anmelden"
+    - area: Südlich Bahnlinie SBB
+      schedule:
+        - 2027-03-22
+        - 2027-03-23
+        - 2027-03-24
+        - 2027-03-25
+        - 2027-10-25
+        - 2027-10-26
+        - 2027-10-27
+        - 2027-10-28
+      description: "Häckseldienst ab Montag entlang der Kehrichtroute, abseits davon bis Freitag vorher bei der Abteilung Bau anmelden"
+  metal:
+    - schedule:
+        - 2027-11-06
+      station: "Werkhof Konolfingen, Emmentalstrasse 69, 3510 Konolfingen"
+      description: "Annahme 09.00 bis 11.30 Uhr"
+  special:
+    - schedule:
+        - 2027-11-06
+      station: "Werkhof Konolfingen, Emmentalstrasse 69, 3510 Konolfingen"
+      description: "Annahme 09.00 bis 11.30 Uhr"

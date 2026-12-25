@@ -498,3 +498,4 @@ docs/**/*.quarto_ipynb
 !csv/grindelwald/grindelwald_stationen.csv
 !csv/kallnach/kallnach_stationen.csv
 !csv/schwarzenburg/schwarzenburg_stationen.csv
+!csv/konolfingen/konolfingen_stationen.csv
