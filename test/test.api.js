@@ -200,11 +200,12 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(651);
-            response.result.result.length.should.equal(651);
+            response.result._metadata.total_count.should.equal(664);
+            response.result.result.length.should.equal(664);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
+                'aarburg',
                 'aarwangen',
                 'acquarossa',
                 'adligenswil',
@@ -274,6 +275,7 @@ describe('make sure the server is running (test.api)', function() {
                 'braunau',
                 'bregaglia',
                 'breitenbach',
+                'bremgarten-ag',
                 'broc',
                 'brot-plamboz',
                 'bruegg',
@@ -370,6 +372,7 @@ describe('make sure the server is running (test.api)', function() {
                 'ferrera',
                 'feuerthalen',
                 'fischingen',
+                'fislisbach',
                 'flaach',
                 'flawil',
                 'flerden',
@@ -453,6 +456,7 @@ describe('make sure the server is running (test.api)', function() {
                 'ittigen',
                 'jegenstorf',
                 'jonschwil',
+                'kaiseraugst',
                 'kallnach',
                 'kappel-so',
                 'kemmental',
@@ -566,6 +570,7 @@ describe('make sure the server is running (test.api)', function() {
                 'neftenbach',
                 'nesslau',
                 'neuenegg',
+                'neuenhof',
                 'neuheim',
                 'neunforn',
                 'nidau',
@@ -585,9 +590,11 @@ describe('make sure the server is running (test.api)', function() {
                 'oberkirch',
                 'oberrieden',
                 'oberriet',
+                'obersiggenthal',
                 'oberuzwil',
                 'oberwil-bl',
                 'oetwil-an-der-limmat',
+                'oftringen',
                 'olten',
                 'onex',
                 'opfikon',
@@ -741,6 +748,7 @@ describe('make sure the server is running (test.api)', function() {
                 'stettfurt',
                 'stgallen',
                 'sufers',
+                'suhr',
                 'sulgen',
                 'sumiswald',
                 'sursee',
@@ -799,6 +807,7 @@ describe('make sure the server is running (test.api)', function() {
                 'vezia',
                 'villars-sur-glane',
                 'villeret',
+                'villmergen',
                 'villorsonnens',
                 'visperterminen',
                 'vitznau',
@@ -814,6 +823,7 @@ describe('make sure the server is running (test.api)', function() {
                 'waldkirch',
                 'waldstatt',
                 'walenstadt',
+                'wallbach',
                 'wallisellen',
                 'wangen-bruttisellen',
                 'wartau',
@@ -842,8 +852,10 @@ describe('make sure the server is running (test.api)', function() {
                 'wolfhalden',
                 'wollerau',
                 'worb',
+                'wuerenlingen',
                 'wuerenlos',
                 'wuppenau',
+                'zeiningen',
                 'zell',
                 'zihlschlacht-sitterdorf',
                 'zillis-reischen',
@@ -853,6 +865,7 @@ describe('make sure the server is running (test.api)', function() {
                 'zug',
                 'zuoz',
                 'zurich',
+                'zurzach',
                 'zuzwil-sg'
             ]);
         });
