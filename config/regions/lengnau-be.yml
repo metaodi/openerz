@@ -1,0 +1,86 @@
+region: lengnau-be
+name: Lengnau (BE)
+canton: BE
+bfs: 387
+zip: 2543
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungs- und Abfuhrkalender 2027 (PDF) und ICS «Entsorgungsdaten 2027», verlinkt auf
+# https://www.lengnau.ch/themen/abfall/abfuhrkalender/
+# https://www.lengnau.ch/wp-content/uploads/2026/12/07_Abfuhrkalender_Lengnau_2027.pdf
+# https://www.lengnau.ch/wp-content/uploads/2026/12/Entsorgungsdaten-2027-inkl.-Terminerinnerung.ics
+# Ein Kalender für die ganze Gemeinde.
+# Kehricht und Sperrgut: jeden Donnerstag, Auffahrt (6.5.) am Freitag 7.5.
+# Grünabfuhr: mittwochs, Januar 2. und 4., Februar 2. und 4., März bis November wöchentlich, Dezember 1., 15. und 29.
+#   Am 13. und 27. Januar werden auch die Weihnachtsbäume gratis mitgenommen.
+# Haushalt-Kunststoff: erster Dienstag im Monat.
+# Nicht erfasst: Altglas (17 Montage, keine Abfallart in OpenERZ) und Clean-Up-Day (17./18.9., keine Abfuhr).
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-07
+        default: none
+      exclude: [holidays]
+  # Sperrgut mit Sperrgutmarke: donnerstags zusammen mit dem Kehricht
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-07
+        default: none
+      exclude: [holidays]
+  organic:
+    - schedule:
+        - every 2nd and 4th Wednesday in Feb
+        - weekly every Wednesday from March until end of November
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+      exclude: [holidays]
+    - schedule:
+        - 2027-01-13
+        - 2027-01-27
+      description: "Grünabfuhr und gratis Weihnachtsbaumabfuhr"
+  plastic:
+    - schedule:
+        - every first Tuesday of the month
+      exclude: [holidays]
+  metal:
+    - schedule:
+        - 2027-01-11
+        - 2027-03-08
+        - 2027-05-10
+        - 2027-07-12
+        - 2027-09-20
+        - 2027-11-22
+      description: "Weissblech und Aluminium"
+    - schedule:
+        - 2027-02-15
+        - 2027-05-31
+        - 2027-08-30
+        - 2027-12-13
+      description: "Alteisen"
+  cardboard:
+    - schedule:
+        - 2027-01-25
+        - 2027-03-15
+        - 2027-04-26
+        - 2027-06-07
+        - 2027-07-19
+        - 2027-09-13
+        - 2027-10-25
+        - 2027-12-06
+  paper:
+    - schedule:
+        - 2027-01-29
+        - 2027-04-23
+        - 2027-08-20
+        - 2027-11-26
+  textile:
+    - schedule:
+        - 2027-05-11
+      description: "Strassensammlung Textilien und Schuhe"
