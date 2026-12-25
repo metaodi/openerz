@@ -1,14 +1,14 @@
 bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle_url,format,plattform,verband,notizen
 4001,Aarau,AG,Aarau,22932,5000 5004 5032,Stadt,aarau,integriert,https://www.aarau.ch/_docn/7433032/WEB_WerkhofAarau_Entsorgungskalender27_A4_8S_DE.pdf,pdf,i-web,,"[Claude 20.12.2026] Kalender 2027 publiziert (Text-PDF als Monatsraster, Einträge wie «Kehricht / Süd | Rohr»; zusätzlich Mendix-App https://aarau.apps.eu-1c.mendixcloud.com/p/calendar/Aarau). Gebiete Nord, Süd, Rohr, ganze Stadt; Kehricht, Grüngut, Karton, Papier, Metall, Häckseldienst, Sonderabfall. Gebietskarte nur Grafik. Sammelstellen als HTML (/_rte/thema2/98257). Aufwand mittel (Raster-PDF parsen). Zu prüfen: Gebietskarte nur Grafik (Nord, Süd, Rohr), PDF nennt «Süd | Rohr» gemeinsam (für Süd und Rohr je eigene Gebiete mit gleichen Terminen); Strassenzuordnung nicht übernommen. Ersatztermine bei Feiertagen und Maienzug (Kehricht Fr -> Mi) explizit aus dem Kalender. Nicht übernommen: Hol- und Bringtag/Repair-Café, Flohmarkt, Warenmarkt, Bachfischet, Gratismitnahme Herbstlaub (Markierung), Elektroschrott. Stationen: nur Werkhof und 9 Glas-/Dosensammelstellen (Standorte ohne Strassenadresse, 13 Kleidersammelstellen nur als Karte, deshalb keine Textil-Stationen; Zonen-PLZ 5004/5032 nicht unterschieden). Mendix-App nicht geprüft. Jahresupdate 2028: neuer Kalender auf aarau.ch/entsorgungskalender (_docn-ID ändert)."
 4002,Biberstein,AG,Aarau,1653,5023,Gemeinde,,offen,,,,,
-4003,Buchs (AG),AG,Aarau,8651,5033,Gemeinde,,offen,,,,,
+4003,Buchs (AG),AG,Aarau,8651,5033,Gemeinde,,recherchiert,https://www.buchs-aargau.ch/verwaltung/abteilungen-bereiche/bauamt-werkhof-friedhof.html/104,pdf,GOViS,,"[Claude 25.12.2026] Abfallkalender 2027 (PDF) online (Seite Bauamt/Werkhof), nicht geladen: robots.txt sperrt ClaudeBot und anthropic-ai. PDF von Hand beschaffen."
 4004,Densbüren,AG,Aarau,784,5025 5026,Gemeinde,,offen,,,,,
 4005,Erlinsbach (AG),AG,Aarau,4650,5017 5018,Gemeinde,,offen,,,,,
-4006,Gränichen,AG,Aarau,8699,5722 5723,Gemeinde,,offen,,,,,
+4006,Gränichen,AG,Aarau,8699,5722 5723,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Website aus der Cloud-Umgebung nicht erreichbar (Verbindungsabbrüche), mit mehr Versuchen erneut prüfen, zuerst robots.txt."
 4007,Hirschthal,AG,Aarau,1772,5042,Gemeinde,,offen,,,,,
-4008,Küttigen,AG,Aarau,7025,5022 5024,Gemeinde,,offen,,,,,
+4008,Küttigen,AG,Aarau,7025,5022 5024,Gemeinde,,recherchiert,,,,,"[Claude 25.12.2026] robots.txt sperrt ClaudeBot (und weitere KI-Crawler), Abfallseite nicht geöffnet. Kalender von Hand beschaffen."
 4009,Muhen,AG,Aarau,4099,5037,Gemeinde,,offen,,,,,
-4010,Oberentfelden,AG,Aarau,9061,5036,Gemeinde,,offen,,,,,
+4010,Oberentfelden,AG,Aarau,9061,5036,Gemeinde,,recherchiert,,,i-web,,"[Claude 25.12.2026] i-web, auf /abfall keinen Kalender 2027 gefunden. Im Januar erneut prüfen."
 4012,Suhr,AG,Aarau,11760,5000 5034,Stadt,,recherchiert,https://www.suhr.ch/_docn/6454226/Entsorgungskalender_2026.pdf,pdf,i-web,,"[Claude 22.12.2026] Neuester Kalender: 2026. Der Kalender 2026 liegt als Text-PDF vor. Ich habe ihn diesmal nicht neu geprüft und mich auf die bisherigen Notizen gestützt. Einen Kalender für 2027 oder ein ICS habe ich nicht gefunden. Die Seiten suhr.ch/abfalldaten und suhr.ch/entsorgung konnte ich nicht abrufen, deshalb ist unklar, ob es dort eine Termintabelle gibt. Später auf den Kalender 2027 prüfen. || [Claude 22.12.2026] Neuester Kalender: 2026 (Text-PDF). Kehricht/Sperrgut Do Aarauerfeld, Fr Dorf; Grüngut Mi (Apr–Nov wöchentlich, Dez–März 14-täglich), Papier/Karton 1. Di im Monat; Ersatztermine und Sammelstellen im PDF. Auf 2027 warten, dann Regel-Config (niedrig)."
 4013,Unterentfelden,AG,Aarau,4579,5035,Gemeinde,,offen,,,,,
 4021,Baden,AG,Baden,24012,5300 5400 5404 5405 5406,Stadt,baden,integriert,https://www.baden.ch/_doc/7389700,pdf,i-web,,"[Claude 20.12.2026] Kalender 2027 publiziert (Text-PDF, 2 Seiten; Übersicht /abfall-entsorgung/96679). 3 Gebiete Ost, West, Turgi (Quartiere im Text, Plan als Grafik). Kehricht, Grüngut, Karton fix nach Wochentag; Karton 8× und Altpapier (Sa) mit Daten; Verschiebungstabelle. Sammelstellen im PDF (Glas/Dosen/Textil je Quartier). App reCHycle ohne öffentliche API. Aufwand mittel (Regel-Config). || Zu prüfen (Integration 21.12.2026): Neujahr (Fr 1.1.2027) fehlt in der Verschiebungstabelle 2027; laut Entsorgungskalender 2026 ist die Abfuhr Ost/Turgi auf Do 31.12.2026 verschoben (start_date 2026-12-31). Grüngut ganzjährig wöchentlich angenommen (PDF nennt keine Saison). Sperrgut an den Kehrichtterminen angenommen. Häcksel-Service (Wochen 22.-26.2., 5.-9.4., 18.-22.10., 15.-19.11.2027, auf Anfrage) und Gratis-Komposterde nicht übernommen. Altmetallsammlung Mi 7.4.2027 für alle Gebiete angenommen. Gebietszuordnung der Quartiere nur im Text (Ost: Altstadt, Baden Nord, Bäder/Römer, Burghalde, Innenstadt, Kreuzliberg, Limmat rechts, Martinsberg; West: Allmend, Baldegg, Dättwil, Kappelerhof, Meierhof, Münzlishausen, Rütihof; Turgi), Plan nur als Grafik. Stationen: Glas/Dosen/Textil je Quartier aus dem PDF (Dosen = metal), Öl nur brings Turgi; Textilsammelstellen teils an anderen Standorten als Glas/Dosen (in description). Weitere Altmetall-Annahme brings Turgi nur als metal erfasst. Jahresupdate: PDF Entsorgungskalender auf baden.ch/abfall-entsorgung/96679, Daten fix im Text."
@@ -18,11 +18,11 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4026,Ennetbaden,AG,Baden,3801,5408,Gemeinde,,offen,,,,,
 4027,Fislisbach,AG,Baden,6134,5405 5442,Gemeinde,,offen,,,,,
 4028,Freienwil,AG,Baden,1117,5423,Gemeinde,,offen,,,,,
-4029,Gebenstorf,AG,Baden,5840,5412,Gemeinde,,offen,,,,,
+4029,Gebenstorf,AG,Baden,5840,5412,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Website aus der Cloud-Umgebung nicht erreichbar (Verbindungsabbrüche), mit mehr Versuchen erneut prüfen, zuerst robots.txt."
 4030,Killwangen,AG,Baden,2272,8956,Gemeinde,,offen,,,,,
 4031,Künten,AG,Baden,1978,5444,Gemeinde,,offen,,,,,
 4032,Mägenwil,AG,Baden,2305,5506,Gemeinde,,offen,,,,,
-4033,Mellingen,AG,Baden,6324,5507,Gemeinde,,offen,,,,,
+4033,Mellingen,AG,Baden,6324,5507,Gemeinde,,recherchiert,https://www.mellingen.ch/werke/abfall.html/300,,GOViS,,"[Claude 25.12.2026] Abfallkalender und Abfuhrplan 2027 im Online-Schalter, nicht geladen: robots.txt sperrt ClaudeBot und anthropic-ai. PDF von Hand beschaffen."
 4034,Neuenhof,AG,Baden,9306,5432,Gemeinde,,offen,,,,,
 4035,Niederrohrdorf,AG,Baden,4751,5443,Gemeinde,,offen,,,,,
 4037,Oberrohrdorf,AG,Baden,4265,5452,Gemeinde,,offen,,,,,
@@ -30,14 +30,14 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4039,Remetschwil,AG,Baden,2102,5453,Gemeinde,,offen,,,,,
 4040,Spreitenbach,AG,Baden,13377,8953 8957,Stadt,spreitenbach,integriert,https://www.spreitenbach.ch/fileadmin/00_website/07_Verwaltung/Werke/Abfallentsorgung_Flyer_2027.pdf,pdf,TYPO3,,"[Claude 22.12.2026] Kalender 2027 publiziert (17.12.2026, Text-PDF). Kehricht Heitersberg Do, übriges Gebiet Mo+Do; Grüngut Mo; Ersatz Ostermontag→30.3., Auffahrt→7.5., Pfingstmontag→18.5., Fronleichnam→28.5.; Papier/Karton an 8 Samstagen. Sammelstellen (Glas, Alu, Öl) im PDF. Keine Strassenliste für Heitersberg. Zu prüfen: Grüngut ganzjährig montags angenommen (Merkblatt nennt keinen Winterunterbruch). Gebiet Heitersberg nur als Name (keine Strassenliste). Papier und Karton gemeinsam (8 Samstage) als paper und cardboard. Altöl-Adresse Werkhof Zentrumsstrasse 11 aus der Recherche, nicht im PDF. Textilien an Sammelstellen a-e angenommen. Nicht übernommen: Autobatterien, Medikamente, PET, Elektro usw. (Rückgabe Handel). PDF-Download liefert ohne Browser-User-Agent 403. Jahresupdate: Merkblatt jährlich im Dezember, URL mit Jahreszahl."
 4041,Stetten (AG),AG,Baden,2540,5608,Gemeinde,,offen,,,,,
-4044,Untersiggenthal,AG,Baden,7875,5301 5416 5417,Gemeinde,,offen,,,,,
+4044,Untersiggenthal,AG,Baden,7875,5301 5416 5417,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Website aus der Cloud-Umgebung nicht erreichbar (Verbindungsabbrüche), mit mehr Versuchen erneut prüfen, zuerst robots.txt."
 4045,Wettingen,AG,Baden,22027,5430,Stadt,wettingen,integriert,,,,,
 4046,Wohlenschwil,AG,Baden,1876,5506 5512,Gemeinde,,offen,,,,,
 4047,Würenlingen,AG,Baden,5323,5303,Gemeinde,,offen,,,,,
 4048,Würenlos,AG,Baden,7046,5430 5436 8109,Gemeinde,wuerenlos,integriert,https://www.wuerenlos.ch/fileadmin/00_website/entsorgungskalender/entsorgungskalender_2027.pdf,pdf,TYPO3,,"[Claude 23.12.2026] Integriert, Kalender 2027 als Regel-Config (PDF von Hand geliefert, alle Termine abgeglichen). wuerenlos.ch antwortet aus der Cloud-Umgebung mit 403. || [Claude 22.12.2026] Neuester Kalender: 2027. Auf https://www.wuerenlos.ch/umwelt-verkehr/entsorgung/ ist am 22.12.2026 die PDF-Broschüre 2027 verlinkt, und das PDF ist abrufbar. Ein ICS-Link ist auf der Seite nicht mehr zu finden. Die ICS-URL für 2027 (Muster Entsorgungskalender_Wuerenlos_2027.ics) habe ich nicht bestätigt, sie ist ungeprüft. Der Kehricht wird jeden Donnerstag abgeholt, mit Ausnahmen im Kalender. Zusätzlich gibt es einen PDF-Sammelstellenplan. || [Claude 13.12.2026] Neuester Kalender: 2026. Auf https://www.wuerenlos.ch/umwelt-verkehr/entsorgung/ sind ein ICS (iCalendar) und eine PDF-Broschüre (entsorgungskalender_2026.pdf) verlinkt. Beide gelten für 2026. Die Links habe ich gesehen, die ICS-Datei selbst aber nicht geöffnet, daher sind Inhalt und Abfallarten ungeprüft. Der Kalender für 2027 war am 13.12.2026 noch nicht online. Die URL folgt dem Muster Entsorgungskalender_Wuerenlos_<Jahr>.ics, die gedruckte Version wird laut früherer Meldung Mitte Dezember verteilt. Zusätzlich gibt es einen PDF-Sammelstellenplan."
 4049,Ehrendingen,AG,Baden,4919,5420,Gemeinde,,offen,,,,,
 4061,Arni (AG),AG,Bremgarten,1953,8905,Gemeinde,,offen,,,,,
-4062,Berikon,AG,Bremgarten,5026,8964 8965,Gemeinde,,offen,,,,,
+4062,Berikon,AG,Bremgarten,5026,8964 8965,Gemeinde,,recherchiert,https://www.berikon.ch/abfalldaten,,i-web,,"[Claude 25.12.2026] i-web, unter /abfalldaten keine Termine 2027 und kein Kalender 2027 gefunden. Im Januar erneut prüfen."
 4063,Bremgarten (AG),AG,Bremgarten,8902,5620 5626,Gemeinde,,offen,,,,,
 4064,Büttikon,AG,Bremgarten,1155,5619,Gemeinde,,offen,,,,,
 4065,Dottikon,AG,Bremgarten,4240,5604 5605,Gemeinde,,offen,,,,,
@@ -74,7 +74,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4117,Thalheim (AG),AG,Brugg,984,5112,Gemeinde,,offen,,,,,
 4120,Veltheim (AG),AG,Brugg,1598,5106,Gemeinde,,offen,,,,,
 4121,Villigen,AG,Brugg,2257,5233 5234,Gemeinde,,offen,,,,,
-4123,Windisch,AG,Brugg,8286,5210,Gemeinde,,offen,,,,,
+4123,Windisch,AG,Brugg,8286,5210,Gemeinde,,recherchiert,https://www.windisch.ch/bauen-umwelt/umwelt/entsorgung.html/119,ics+pdf,GOViS,,"[Claude 25.12.2026] Abfallkalender 2027 als PDF und ICS pro Abfallart (Hauskehricht, Grüngut, Papier/Karton, Weihnachtsbaum u.a.) verlinkt. robots.txt liess sich nicht laden (Verbindungsabbrüche); vor der Integration prüfen, andere GOViS-Gemeinden im Aargau sperren ClaudeBot."
 4124,Bözberg,AG,Brugg,1696,5225 5236 5237,Gemeinde,,offen,,,,,
 4125,Schinznach,AG,Brugg,2461,5107 5108,Gemeinde,,offen,,,,,
 4131,Beinwil am See,AG,Kulm,3711,5712,Gemeinde,,offen,,,,,
@@ -84,9 +84,9 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4136,Holziken,AG,Kulm,1768,5043,Gemeinde,,offen,,,,,
 4137,Leimbach (AG),AG,Kulm,529,5733,Gemeinde,,offen,,,,,
 4138,Leutwil,AG,Kulm,763,5706 5725,Gemeinde,,offen,,,,,
-4139,Menziken,AG,Kulm,8909,5736 5737,Gemeinde,,offen,,,,,
+4139,Menziken,AG,Kulm,8909,5736 5737,Gemeinde,,recherchiert,,,GOViS,,"[Claude 25.12.2026] Startseite geladen, Verbindungen brechen oft ab; Kehrichtabfuhr als Veranstaltung im Kalender, Kalender 2027 und robots.txt nicht geprüft."
 4140,Oberkulm,AG,Kulm,3026,5727,Gemeinde,,offen,,,,,
-4141,Reinach (AG),AG,Kulm,9858,5734,Gemeinde,,offen,,,,,
+4141,Reinach (AG),AG,Kulm,9858,5734,Gemeinde,,recherchiert,,,,,"[Claude 25.12.2026] robots.txt sperrt ClaudeBot (und weitere KI-Crawler), Abfallseite nicht geöffnet. Kalender von Hand beschaffen."
 4142,Schlossrued,AG,Kulm,878,5044,Gemeinde,,offen,,,,,
 4143,Schmiedrued,AG,Kulm,1145,5046,Gemeinde,,offen,,,,,
 4144,Schöftland,AG,Kulm,4658,5040,Gemeinde,,offen,,,,,
@@ -94,7 +94,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4146,Unterkulm,AG,Kulm,3807,5722 5723 5726,Gemeinde,,offen,,,,,
 4147,Zetzwil,AG,Kulm,1402,5732,Gemeinde,,offen,,,,,
 4161,Eiken,AG,Laufenburg,2573,5074,Gemeinde,,offen,,,,,
-4163,Frick,AG,Laufenburg,6211,5070,Gemeinde,,offen,,,,,
+4163,Frick,AG,Laufenburg,6211,5070,Gemeinde,,recherchiert,,,i-web,,"[Claude 25.12.2026] i-web, auf /abfall keinen Kalender 2027 gefunden. Im Januar erneut prüfen."
 4164,Gansingen,AG,Laufenburg,1125,5272,Gemeinde,,offen,,,,,
 4165,Gipf-Oberfrick,AG,Laufenburg,3886,5063 5073,Gemeinde,,offen,,,,,
 4169,Kaisten,AG,Laufenburg,3063,5080 5082 5083,Gemeinde,,offen,,,,,
@@ -120,12 +120,12 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4198,Hendschiken,AG,Lenzburg,1399,5604,Gemeinde,,offen,,,,,
 4199,Holderbank (AG),AG,Lenzburg,1610,5113,Gemeinde,,offen,,,,,
 4200,Hunzenschwil,AG,Lenzburg,4472,5502,Gemeinde,,offen,,,,,
-4201,Lenzburg,AG,Lenzburg,11322,5600,Stadt,,recherchiert,https://www.lenzburg.ch/_doc/6439814,pdf+html,i-web,,"[Claude 22.12.2026] Neuester Kalender: 2026. Übernommen aus dem bisherigen Stand, in dieser Sitzung nicht neu geprüft. Der Kalender 2026 liegt als Text-PDF im Monatsraster vor, einen Kalender 2027 habe ich nicht gesehen. Kehricht und Grüngut werden nach den Gebieten Nord, West und Ost abgeführt, Papier und Karton samstags. Verschiebungen stehen nur im PDF, die Gebietskarte gibt es nur als JPG. Ein ICS ist nicht bekannt. Sobald der Kalender 2027 erscheint, nochmals prüfen. || [Claude 22.12.2026] Neuester Kalender: 2026 (Text-PDF Monatsraster). Kehricht Nord Mo, West Di, Ost Do; Grüngut Nord Mo, West Mi, Ost Fr; Papier/Karton an Samstagen; Verschiebungen (Jugendfest, Ostern, Pfingsten, Weihnachten) nur im PDF, Gebietskarte nur JPG. /abfallorte 8 Einträge. Auf 2027 warten, dann Regel-Config (mittel)."
+4201,Lenzburg,AG,Lenzburg,11322,5600,Stadt,,recherchiert,https://www.lenzburg.ch/abfalldaten,pdf,i-web,,"[Claude 25.12.2026] Kalender 2027 noch nicht online (nur Entsorgungskalender 2026, /_doc/6439814; Gebietsplan /_doc/5300695). Im Januar erneut prüfen. || [Claude 22.12.2026] Neuester Kalender: 2026. Übernommen aus dem bisherigen Stand, in dieser Sitzung nicht neu geprüft. Der Kalender 2026 liegt als Text-PDF im Monatsraster vor, einen Kalender 2027 habe ich nicht gesehen. Kehricht und Grüngut werden nach den Gebieten Nord, West und Ost abgeführt, Papier und Karton samstags. Verschiebungen stehen nur im PDF, die Gebietskarte gibt es nur als JPG. Ein ICS ist nicht bekannt. Sobald der Kalender 2027 erscheint, nochmals prüfen. || [Claude 22.12.2026] Neuester Kalender: 2026 (Text-PDF Monatsraster). Kehricht Nord Mo, West Di, Ost Do; Grüngut Nord Mo, West Mi, Ost Fr; Papier/Karton an Samstagen; Verschiebungen (Jugendfest, Ostern, Pfingsten, Weihnachten) nur im PDF, Gebietskarte nur JPG. /abfallorte 8 Einträge. Auf 2027 warten, dann Regel-Config (mittel)."
 4202,Meisterschwanden,AG,Lenzburg,3330,5615 5616 5617,Gemeinde,,offen,,,,,
-4203,Möriken-Wildegg,AG,Lenzburg,5025,5103,Gemeinde,,offen,,,,,
+4203,Möriken-Wildegg,AG,Lenzburg,5025,5103,Gemeinde,,recherchiert,,,,,"[Claude 25.12.2026] robots.txt sperrt ClaudeBot (und weitere KI-Crawler), Abfallseite nicht geöffnet. Kalender von Hand beschaffen."
 4204,Niederlenz,AG,Lenzburg,4998,5103 5702,Gemeinde,,offen,,,,,
 4205,Othmarsingen,AG,Lenzburg,3301,5504 5604,Gemeinde,,offen,,,,,
-4206,Rupperswil,AG,Lenzburg,6317,5102 5103,Gemeinde,,offen,,,,,
+4206,Rupperswil,AG,Lenzburg,6317,5102 5103,Gemeinde,,recherchiert,https://www.rupperswil.ch/abfalldaten,,i-web,,"[Claude 25.12.2026] i-web, unter /abfalldaten keine Termine 2027 und kein Kalender 2027 gefunden. Im Januar erneut prüfen."
 4207,Schafisheim,AG,Lenzburg,3131,5503,Gemeinde,,offen,,,,,
 4208,Seengen,AG,Lenzburg,4516,5707,Gemeinde,,offen,,,,,
 4209,Seon,AG,Lenzburg,5716,5703,Gemeinde,seon,integriert,,,,,
@@ -144,21 +144,21 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4233,Kallern,AG,Muri,419,5625,Gemeinde,,offen,,,,,
 4234,Merenschwand,AG,Muri,3945,5634 5636,Gemeinde,,offen,,,,,
 4235,Mühlau,AG,Muri,1368,5642,Gemeinde,,offen,,,,,
-4236,Muri (AG),AG,Muri,8850,5630,Gemeinde,,offen,,,,,
+4236,Muri (AG),AG,Muri,8850,5630,Gemeinde,,recherchiert,,,,,"[Claude 25.12.2026] robots.txt sperrt ClaudeBot (und weitere KI-Crawler), Abfallseite nicht geöffnet. Kalender von Hand beschaffen."
 4237,Oberrüti,AG,Muri,1631,5647,Gemeinde,,offen,,,,,
 4238,Rottenschwil,AG,Muri,1013,8919,Gemeinde,,offen,,,,,
 4239,Sins,AG,Muri,4561,5643 5645 6034 6275,Gemeinde,,offen,,,,,
 4240,Waltenschwil,AG,Muri,3291,5622,Gemeinde,,offen,,,,,
 4251,Hellikon,AG,Rheinfelden,837,4316 4465,Gemeinde,,offen,,,,,
 4252,Kaiseraugst,AG,Rheinfelden,5985,4303,Gemeinde,,offen,,,,,
-4253,Magden,AG,Rheinfelden,3903,4305 4312,Gemeinde,,offen,,,,,
+4253,Magden,AG,Rheinfelden,3903,4305 4312,Gemeinde,,recherchiert,https://www.magden.ch/abfalldaten,,i-web,,"[Claude 25.12.2026] i-web, unter /abfalldaten keine Termine 2027 und kein Kalender 2027 gefunden. Im Januar erneut prüfen. GAF-Gemeinde: Kalender 2027 der übrigen GAF-Gemeinden als PDF auf der Gemeindeseite; App m.abfall-gaf.ch bricht Verbindungen ab."
 4254,Möhlin,AG,Rheinfelden,11351,4313,Stadt,moehlin,integriert,https://m.abfall-gaf.ch/index.php?apid=1451995317,ics,anthrazit (GAF-App),GAF (Unteres Fricktal),"[Claude 22.12.2026] Kalender 2027 publiziert: ICS pro Tour (/appl/ical.php?apid=) bis 30.12.2027 und Text-PDF. Kehricht Süd Di (apid 280182987), Nord Do (apid 376681184); Grüngut Do, Papier/Karton je 6x, Kunststoff Mi 14-täglich; Fronleichnam kein Feiertag. Sammelstellen moehlin.ch und App (apid 833068466). Skript wie schaffhausen.py zusammen mit Rheinfelden (niedrig); weitere GAF-Gemeinden prüfen. Zu prüfen: Sperrgut-Feeds der App sind leer, Sperrgut brennbar wird laut PDF mit dem Hauskehricht abgeholt: Kehricht-Termine auch als bulky_goods eingetragen. Gebiete Süd/Nord (südlich/nördlich der Bahnlinie): keine Strassenzuordnung, nur Hinweis. Auffahrt: Feed enthält zusätzlich den ausgefallenen Do 6.5. (Nord Kehricht, Grüngut), im Skript entfernt (cancelled). Weihnachtsbäume (7.1./14.1.) laufen mit dem Grüngut, nicht separat. Termine 2026 fehlen (ICS nur ab 22.12.2026, start_date 2027-01-01); ICS nur ab heute, ältere kommen aus dem Cache. Stationen aus PDF (Adressen von der App-Seite Sammelstellen; Bata Park nicht übernommen; Grüngut-Bringsystem Leureko und Kadaver nicht erfasst). Skript csv/gaf/gaf.py: weitere GAF-Gemeinden brauchen nur einen Eintrag. Jahresupdate 2028: end_date erweitern, Refresh-PR prüfen, Auffahrt/Feiertage kontrollieren."
 4255,Mumpf,AG,Rheinfelden,1565,4322,Gemeinde,,offen,,,,,
 4256,Obermumpf,AG,Rheinfelden,1090,4324,Gemeinde,,offen,,,,,
 4257,Olsberg,AG,Rheinfelden,366,4304 4305,Gemeinde,,offen,,,,,
 4258,Rheinfelden,AG,Rheinfelden,14034,4303 4310 4313,Stadt,rheinfelden,integriert,https://m.abfall-gaf.ch/index.php?apid=32056794,ics,anthrazit (GAF-App),GAF (Unteres Fricktal),"[Claude 22.12.2026] Kalender 2027 publiziert: ICS pro Tour bis 30.12.2027 und Text-PDF. Kehricht Sektor A und C Mi (apid 976074179, 321652731), Sektor B und Augarten Do (apid 1157728763; Augarten eigener Kalender apid 1766604213); Grüngut Di, Papier/Karton je 6x, Kunststoff Mi 14-täglich; Strassenwähler in der App. Sammelstellen im PDF. Skript zusammen mit Möhlin (niedrig). Zu prüfen: Sektoren A/B/C: Strassenzuordnung nur im Strassenwähler der App (JavaScript), nicht übernommen; Augarten hat einen eigenen (leeren) Kalender apid 1766604213, die Termine kommen aus Sektor B. Sperrgut-Feed leer, Sperrgut wird mit dem Hauskehricht abgeholt: Kehricht-Termine auch als bulky_goods. Auffahrt: Feed enthält zusätzlich den ausgefallenen Do 6.5. (Sektor B), im Skript entfernt. Weihnachtsbäume: Häckseldienst an den Sammelorten Mo 4.1./11.1. als chipping_service mit eigener Beschreibung, übrige Gebiete mit dem Grüngut (5.1./12.1.). Elektroschrott/Leuchtmittel (Fr, Werkhof) und Presscontainer nicht erfasst. Termine 2026 fehlen (ICS nur ab 22.12.2026, start_date 2027-01-01). Stationen aus PDF und App (Feuerwehrmagazin und Landi Frila ohne Adresse). Skript csv/gaf/gaf.py gemeinsam mit Möhlin."
 4259,Schupfart,AG,Rheinfelden,922,4325,Gemeinde,,offen,,,,,
-4260,Stein (AG),AG,Rheinfelden,3660,4332,Gemeinde,,offen,,,,,
+4260,Stein (AG),AG,Rheinfelden,3660,4332,Gemeinde,,recherchiert,https://www.gemeinde-stein.ch/abfalldaten,,i-web,,"[Claude 25.12.2026] i-web, unter /abfalldaten keine Termine 2027 und kein Kalender 2027 gefunden. Im Januar erneut prüfen. GAF-Gemeinde: Kalender 2027 der übrigen GAF-Gemeinden als PDF auf der Gemeindeseite; App m.abfall-gaf.ch bricht Verbindungen ab."
 4261,Wallbach,AG,Rheinfelden,2084,4323,Gemeinde,,offen,,,,,
 4262,Wegenstetten,AG,Rheinfelden,1008,4317,Gemeinde,,offen,,,,,
 4263,Zeiningen,AG,Rheinfelden,2604,4314 4315 4323,Gemeinde,,offen,,,,,
@@ -167,7 +167,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4273,Bottenwil,AG,Zofingen,862,4813 4814,Gemeinde,,offen,,,,,
 4274,Brittnau,AG,Zofingen,4350,4803 4805 6264,Gemeinde,,offen,,,,,
 4275,Kirchleerau,AG,Zofingen,950,5054,Gemeinde,,offen,,,,,
-4276,Kölliken,AG,Zofingen,5133,4813 5742,Gemeinde,,offen,,,,,
+4276,Kölliken,AG,Zofingen,5133,4813 5742,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Website aus der Cloud-Umgebung nicht erreichbar (Verbindungsabbrüche), mit mehr Versuchen erneut prüfen, zuerst robots.txt."
 4277,Moosleerau,AG,Zofingen,945,5054,Gemeinde,,offen,,,,,
 4279,Murgenthal,AG,Zofingen,3188,4853 4856 4914 4915,Gemeinde,,offen,,,,,
 4280,Oftringen,AG,Zofingen,15198,4656 4665 4800,Stadt,,recherchiert,https://www.oftringen.ch/entsorgung,pdf+html,Eigenes CMS,erzo,"[Claude 22.12.2026] Neuester Kalender: 2026. Auf der Entsorgungsseite (heute geprüft) ist nur der Abfallkalender 2026 als PDF verlinkt (getMedById.cfm?medId=205763). Der Kalender für 2027 ist noch nicht publiziert, nur Grünabfuhr-Vignetten 2027 werden erwähnt. Einzelne Feiertagsverschiebungen stehen als HTML-Text auf der Seite. Weiterhin auf 2027 warten. Ein ICS habe ich nicht gesehen. || [Claude 22.12.2026] Neuester Kalender: 2026 (Text-PDF, Monatsraster). Nord: Kehricht Mo, Grüngut Do; Süd: Kehricht Di, Grüngut Fr; Papier 4x Fr, kein Karton. 4 Quartiersammelstellen (HTML). Auf 2027 warten, dann Regel-Config (niedrig)."
@@ -175,7 +175,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4282,Rothrist,AG,Zofingen,9979,4802 4852,Stadt,rothrist,integriert,https://www.rothrist.ch/_doc/7344385,pdf,i-web,erzo,"[Claude 22.12.2026] Abfallkalender 2027 publiziert (Text-PDF, /abfalldaten leer). Kehricht Nord Di, Süd Fr; Grüngut Mo 25.1., dann wöchentlich 22.2.–6.12. (Oster-/Pfingstmontag ersatzlos); Papier 3.3., 2.6., 1.9., 1.12. Kehricht-Verschiebungen nur als News, Karfreitag 26.3. (Süd) offen. Eine Sammelstelle beim Gemeindehaus. Zu prüfen: Kehricht-Ersatz für Neujahr (Fr 1.1.) und Karfreitag (Fr 26.3., Süd) steht nicht im PDF, in der Config ausgelassen, Verschiebung in News/Website prüfen. Sperrgut (Klein-/Grobsperrgut mit Marke) als bulky_goods am Kehrichttag angenommen. Häckseltour (ab 13.4./ab 23.11.) ohne Enddatum nicht übernommen. Zweite Sammelstelle SPAR (Glas, Dosen) aufgenommen, Adresse nicht im PDF. Gemeindehaus-Adresse nicht im PDF. Zonen Nord/Süd nur als nördlicher/südlicher Dorfteil beschrieben (keine Strassenliste). Kalender-PDF per _doc-ID, ändert jährlich."
 4283,Safenwil,AG,Zofingen,4629,5745,Gemeinde,,offen,,,,,
 4284,Staffelbach,AG,Zofingen,1398,5053,Gemeinde,,offen,,,,,
-4285,Strengelbach,AG,Zofingen,5080,4802,Gemeinde,,offen,,,,,
+4285,Strengelbach,AG,Zofingen,5080,4802,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Website aus der Cloud-Umgebung nicht erreichbar (Verbindungsabbrüche), mit mehr Versuchen erneut prüfen, zuerst robots.txt."
 4286,Uerkheim,AG,Zofingen,1442,4812 4813,Gemeinde,,offen,,,,,
 4287,Vordemwald,AG,Zofingen,2026,4803 4852,Gemeinde,,offen,,,,,
 4288,Wiliberg,AG,Zofingen,175,5058,Gemeinde,,offen,,,,,
