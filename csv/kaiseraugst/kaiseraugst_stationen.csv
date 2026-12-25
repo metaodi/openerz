@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"kaiseraugst",4303,"Friedhofstrasse",False,True,True,True,"Friedhofstrasse, Glas, Alu und Blech, Altkleider"
+"kaiseraugst",4303,"Im Rohr",False,True,True,True,"Im Rohr, Glas, Alu und Blech, Altkleider"
+"kaiseraugst",4303,"Coop Junkholz",False,True,True,True,"Coop Junkholz, Glas, Alu und Blech, Altkleider"
+"kaiseraugst",4303,"Böötme",False,True,True,True,"Böötme, Glas, Alu und Blech, Altkleider"
+"kaiseraugst",4303,"Violahof-Parkplatz",False,True,True,True,"Violahof-Parkplatz, Glas, Alu und Blech, Altkleider"
+"kaiseraugst",4303,"Bahnhof",False,False,False,True,"Bahnhof, Altkleider"
+"kaiseraugst",4303,"Werkhof",True,False,False,False,"Werkhof, Altöl (grosse Mengen anmelden)"

@@ -531,3 +531,6 @@ docs/**/*.quarto_ipynb
 !csv/eschlikon/eschlikon_stationen.csv
 !csv/fischingen/fischingen_stationen.csv
 !csv/muenchwilen-tg/muenchwilen-tg_stationen.csv
+!csv/kaiseraugst/kaiseraugst_stationen.csv
+!csv/wallbach/wallbach_stationen.csv
+!csv/zeiningen/zeiningen_stationen.csv
