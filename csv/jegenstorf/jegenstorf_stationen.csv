@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"jegenstorf",3303,"Sammelstelle Coop Jegenstorf",False,True,True,False,"Beim Coop an der Zuzwilstrasse, 3303 Jegenstorf. Altglas, Weissblech/Alu, Kaffeekapseln, Kork. Werktags 7.00-20.00 Uhr"
+"jegenstorf",3303,"Sammelstelle Münchringen",False,True,True,False,"Münchringen (Lageplan: nahe Hofstatt). Altglas, Weissblech/Alu, Alu-Kaffeekapseln. Werktags 7.00-20.00 Uhr"
+"jegenstorf",3303,"Entsorgungshof Gruebe",True,False,True,False,"Gruebe (beim Gruebeweg), 3303 Jegenstorf. Altöl, Altmetall, Velos, Elektrogeräte, Batterien u.a. 1. und 3. Mittwoch im Monat 14.00-18.00 Uhr (Ausnahme Sommerferien)"
