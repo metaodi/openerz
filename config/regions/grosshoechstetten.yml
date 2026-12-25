@@ -1,0 +1,108 @@
+region: grosshoechstetten
+name: Grosshöchstetten
+canton: BE
+bfs: 608
+area_label: Ortsteil
+places: [Schlosswil]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen (gelesen am 25.12.2026):
+# https://www.grosshoechstetten.ch/abfalldaten (alle Termine 2027 einzeln aufgelistet)
+# https://www.grosshoechstetten.ch/_rtr/dienst_39784 (Entsorgung, Abfallkalender 2026)
+# https://www.grosshoechstetten.ch/_rte/abfallart/16696 (Sperrgut) und /16738 (Häckseldienst)
+# Kehricht: Grosshöchstetten (3506) freitags, Schlosswil (3082) donnerstags. Neujahr (Fr 1.1.) wird am Mo 4.1.
+# nachgeholt, Karfreitag (26.3.) auf Mi 24.3. vorverlegt, Auffahrt (6.5.) auf Fr 7.5. verschoben.
+# Kleinsperrgut (mit Marke) wird mit dem Kehricht mitgenommen (Annahme: gleiche Termine wie Kehricht).
+# Grünabfälle und Altpapier: dieselben Daten für beide Ortsteile.
+# Häckseldienst: Annahme aus dem Regeltext (1. Donnerstag im Februar, April, September und November).
+
+collections:
+  waste:
+    - area: grosshöchstetten
+      zip: 3506
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-24
+        Neujahr: 2027-01-04
+      exclude: [holidays]
+    - area: schlosswil
+      zip: 3082
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: next day
+      exclude: [holidays]
+
+  bulky_goods:
+    - area: grosshöchstetten
+      zip: 3506
+      description: "Nur Kleinsperrgut (bis 1 m, 15 kg) mit Sperrgutmarke"
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-24
+        Neujahr: 2027-01-04
+      exclude: [holidays]
+    - area: schlosswil
+      zip: 3082
+      description: "Nur Kleinsperrgut (bis 1 m, 15 kg) mit Sperrgutmarke"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: next day
+      exclude: [holidays]
+
+  organic:
+    - area: grosshöchstetten
+      zip: 3506
+      schedule:
+        - 2027-01-07
+        - 2027-01-28
+        - 2027-02-11
+        - every 2 weeks on Thursday starting 2027-03-04 until 2027-11-25
+        - 2027-12-09
+    - area: schlosswil
+      zip: 3082
+      schedule:
+        - 2027-01-07
+        - 2027-01-28
+        - 2027-02-11
+        - every 2 weeks on Thursday starting 2027-03-04 until 2027-11-25
+        - 2027-12-09
+
+  paper:
+    - area: grosshöchstetten
+      zip: 3506
+      schedule:
+        - 2027-02-01
+        - 2027-05-03
+        - 2027-08-16
+        - 2027-11-01
+    - area: schlosswil
+      zip: 3082
+      schedule:
+        - 2027-02-01
+        - 2027-05-03
+        - 2027-08-16
+        - 2027-11-01
+
+  chipping_service:
+    - area: grosshöchstetten
+      zip: 3506
+      description: "Mit Voranmeldung bei Maurer Gartenbau, 031 711 33 77 (kostenpflichtig)"
+      schedule:
+        - 2027-02-04
+        - 2027-04-01
+        - 2027-09-02
+        - 2027-11-04
+    - area: schlosswil
+      zip: 3082
+      description: "Mit Voranmeldung bei Maurer Gartenbau, 031 711 33 77 (kostenpflichtig)"
+      schedule:
+        - 2027-02-04
+        - 2027-04-01
+        - 2027-09-02
+        - 2027-11-04

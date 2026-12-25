@@ -377,7 +377,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 605,Bowil,BE,Bern-Mittelland,1316,3531 3533 3534 3538 3673,Gemeinde,,offen,,,,,
 606,Brenzikofen,BE,Bern-Mittelland,535,3671,Gemeinde,,offen,,,,,
 607,Freimettigen,BE,Bern-Mittelland,456,3510,Gemeinde,,offen,,,,,
-608,Grosshöchstetten,BE,Bern-Mittelland,4191,3082 3506,Gemeinde,,offen,,,,,
+608,Grosshöchstetten,BE,Bern-Mittelland,4191,3082 3506,Gemeinde,grosshoechstetten,integriert,https://www.grosshoechstetten.ch/abfalldaten,html,i-web,,"Zu prüfen: (Stand 25.12.2026) Termine 2027 aus der Terminliste /abfalldaten; Abfallkalender 2027 noch nicht verlinkt (nur 2026). Häckseldienst 4.2./1.4./2.9./4.11. aus dem undatierten Regeltext abgeleitet (Annahme, private Firma mit Voranmeldung). Kleinsperrgut mit Kehrichtterminen als bulky_goods angenommen. Sammelstellen-Abfallarten aus Abfallkalender 2026 und Abfallarten-Seiten (die Seite /abfallorte nennt keine). Sondertage des Entsorgungshofs 2027 unbekannt; Feldrandkompostierung Weiergutweg Schlosswil (Nov-April) nicht erfasst."
 609,Häutligen,BE,Bern-Mittelland,262,3510,Gemeinde,,offen,,,,,
 610,Herbligen,BE,Bern-Mittelland,629,3671,Gemeinde,,offen,,,,,
 611,Kiesen,BE,Bern-Mittelland,1008,3114 3629,Gemeinde,,offen,,,,,
