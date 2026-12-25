@@ -1,0 +1,76 @@
+region: oftringen
+name: Oftringen
+canton: AG
+bfs: 4280
+area_label: Nord (nördlich der Autobahn) oder Süd (südlich der Autobahn)
+places: [Küngoldingen]
+# Feiertage im reformierten Bezirk Zofingen: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 4665
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Abfallkalender 2027 der Gemeinde Oftringen (Text-PDF, 1 Seite, Verband erzo; Abweichungstage blau)
+# https://www.oftringen.ch/entsorgung (verlinkt https://www.oftringen.ch/pages/mod/getMedById.cfm?medId=206554)
+# - Kehricht: Nord Montag, Süd Dienstag. Grünabfuhr: Nord Donnerstag, Süd Freitag, von 11./12.3. bis 18./19.11.
+#   wöchentlich, sonst alle 14 Tage. Papier Nord und Süd an vier Freitagen, keine Kartonsammlung.
+# - Süd, Kehricht Mi 31.3.: steht so im Kalender (nicht blau), fehlt in der Liste der Abweichungen auf der Webseite.
+# Nicht übernommen: Daten aus dem Dezember 2026 (ausserhalb des Zeitraums).
+
+collections:
+  waste:
+    - area: Nord
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-30 # Ersatz für Ostermontag
+        - 2027-05-18 # Ersatz für Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+    - area: Süd
+      schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+        - 2027-03-31 # Dienstag nach Ostern (30.3.) verschoben
+        - 2027-05-19 # Dienstag nach Pfingsten (18.5.) verschoben
+      exclude:
+        - 2027-03-30
+        - 2027-05-18
+
+  organic:
+    - area: Nord
+      schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - every Thursday from 2027-03-11 until 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+        - 2027-03-24 # Ersatz für Do 25.3. (Karfreitagswoche)
+        - 2027-05-05 # Ersatz für Auffahrt
+      exclude:
+        - 2027-03-25
+        - 2027-05-06 # Auffahrt
+    - area: Süd
+      schedule:
+        - 2027-01-15
+        - 2027-01-29
+        - 2027-02-12
+        - 2027-02-26
+        - every Friday from 2027-03-12 until 2027-11-19
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
+        - 2027-03-25 # Ersatz für Karfreitag
+      exclude:
+        - 2027-03-26 # Karfreitag
+
+  paper:
+    - schedule:
+        - 2027-02-12
+        - 2027-04-30
+        - 2027-08-13
+        - 2027-11-12
