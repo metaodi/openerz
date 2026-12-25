@@ -1,0 +1,199 @@
+region: neuenegg
+name: Neuenegg
+canton: BE
+bfs: 670
+area_label: Ortsteil
+places: [Thörishaus, Bärfischenhaus, Bramberg, Süri, Landstuhl, Landgarbe]
+zip: 3176
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungsplan 2027 der Gemeinde (PDF, 1 Seite, Stand 10.08.2026)
+# Infoseite: https://www.neuenegg.ch/de/verwaltung/dienstleistungen/1_abfallentsorgung
+# Kehricht: Neuenegg Dorf freitags, Thörishaus und Aussenbezirke (Bärfischenhaus, Bramberg, Süri, Landstuhl) mittwochs.
+# Karfreitag (26.3.) wird auf Do 25.3. vorverlegt. Neujahr (Fr 1.1.) wird auf Mi 30.12.2026 vorverlegt
+# (vor dem Zeitraum, darum nicht erfasst).
+# Sperrgut: nicht jede Woche, nur an den Einzeldaten, zusammen mit dem Kehricht.
+# Lücken im Plan (nicht ergänzt): für Bärfischenhaus keine Papier-/Kartontermine, für Landgarbe kein Kehrichttag
+# (darum dort auch kein Sperrgut).
+# Schnittgut (Baum- und Strauchschnitt) wird ab den Kehrichtsammelstellen abgeführt, darum `organic`.
+# Elektroschrott und Altmetall sind als `metal` erfasst.
+collections:
+  waste:
+    - area: Neuenegg Dorf
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-25
+      exclude: [holidays]
+    - area: Thörishaus
+      schedule:
+        - weekly every Wednesday
+      exclude: [holidays]
+    - area: Landstuhl
+      schedule:
+        - weekly every Wednesday
+      exclude: [holidays]
+    - area: Bramberg/Süri
+      schedule:
+        - weekly every Wednesday
+      exclude: [holidays]
+    - area: Bärfischenhaus
+      schedule:
+        - weekly every Wednesday
+      exclude: [holidays]
+
+  bulky_goods:
+    - area: Neuenegg Dorf
+      schedule:
+        - 2027-01-8
+        - 2027-02-5
+        - 2027-03-12
+        - 2027-04-30
+        - 2027-06-11
+        - 2027-07-16
+        - 2027-09-3
+        - 2027-10-8
+        - 2027-11-19
+      description: "Mit Gebührenmarke, Abfuhr zusammen mit dem Kehricht"
+    - area: Thörishaus
+      schedule:
+        - 2027-01-6
+        - 2027-02-3
+        - 2027-03-10
+        - 2027-04-28
+        - 2027-06-9
+        - 2027-07-14
+        - 2027-09-1
+        - 2027-10-6
+        - 2027-11-17
+      description: "Mit Gebührenmarke, Abfuhr zusammen mit dem Kehricht"
+    - area: Landstuhl
+      schedule:
+        - 2027-01-6
+        - 2027-02-3
+        - 2027-03-10
+        - 2027-04-28
+        - 2027-06-9
+        - 2027-07-14
+        - 2027-09-1
+        - 2027-10-6
+        - 2027-11-17
+      description: "Mit Gebührenmarke, Abfuhr zusammen mit dem Kehricht"
+    - area: Bramberg/Süri
+      schedule:
+        - 2027-01-6
+        - 2027-02-3
+        - 2027-03-10
+        - 2027-04-28
+        - 2027-06-9
+        - 2027-07-14
+        - 2027-09-1
+        - 2027-10-6
+        - 2027-11-17
+      description: "Mit Gebührenmarke, Abfuhr zusammen mit dem Kehricht"
+    - area: Bärfischenhaus
+      schedule:
+        - 2027-01-6
+        - 2027-02-3
+        - 2027-03-10
+        - 2027-04-28
+        - 2027-06-9
+        - 2027-07-14
+        - 2027-09-1
+        - 2027-10-6
+        - 2027-11-17
+      description: "Mit Gebührenmarke, Abfuhr zusammen mit dem Kehricht"
+
+  paper:
+    - area: Neuenegg Dorf
+      schedule:
+        - 2027-01-9
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-09-4
+        - 2027-10-23
+    - area: Thörishaus
+      schedule:
+        - 2027-01-9
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-09-4
+        - 2027-10-23
+    - area: Landstuhl
+      schedule:
+        - 2027-01-9
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-09-4
+        - 2027-10-23
+    - area: Landgarbe
+      schedule:
+        - 2027-01-9
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-09-4
+        - 2027-10-23
+    - area: Bramberg/Süri
+      schedule:
+        - 2027-02-27
+        - 2027-06-12
+        - 2027-10-23
+
+  cardboard:
+    - area: Neuenegg Dorf
+      schedule:
+        - 2027-01-9
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-09-4
+        - 2027-10-23
+    - area: Thörishaus
+      schedule:
+        - 2027-01-9
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-09-4
+        - 2027-10-23
+    - area: Landstuhl
+      schedule:
+        - 2027-01-9
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-09-4
+        - 2027-10-23
+    - area: Landgarbe
+      schedule:
+        - 2027-01-9
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-09-4
+        - 2027-10-23
+    - area: Bramberg/Süri
+      schedule:
+        - 2027-02-27
+        - 2027-06-12
+        - 2027-10-23
+
+  organic:
+    - schedule:
+        - 2027-04-12
+        - 2027-04-13
+        - 2027-10-11
+        - 2027-10-12
+      description: "Schnittgut (Baum- und Strauchschnitt), Abfuhr ab den Kehrichtsammelstellen"
+
+  metal:
+    - schedule:
+        - 2027-02-2
+        - 2027-05-18
+        - 2027-09-7
+      description: "Elektroschrott und Altmetall, Sammlung ab den Kehrichtsammelstellen"
+
+  special:
+    - schedule:
+        - 2027-09-7
+      description: "Sonderabfälle (Farben, Lacke, Gifte etc.), 9.00-12.00 Uhr"
+      station: "Viehschauplatz, Neuenegg"
