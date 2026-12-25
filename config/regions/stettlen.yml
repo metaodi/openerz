@@ -1,0 +1,65 @@
+region: stettlen
+name: Stettlen
+canton: BE
+bfs: 358
+places: [Deisswil]
+zip: 3066
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallsammlungen der Gemeinde, Detailseiten mit den Daten 2027 als Text
+# https://www.stettlen.ch/abfalldaten
+# .../regelmaessigeranlass/5122 (Kehricht und Kleinsperrgut), 5131 (Grünabfälle),
+# 5128 (Papier und Karton), 5137 (Häckseldienst)
+# Ein Abfuhrgebiet für die ganze Gemeinde.
+# Kehricht/Kleinsperrgut jeden Donnerstag, Auffahrt (6.5.) -> Fr 7.5.
+# Grünabfälle montags: April bis November jede Woche, Pfingstmontag (17.5.) -> Fr 14.5.,
+# Januar bis März und Dezember einzelne Daten. Am Ostermontag (29.3.) nennt die Gemeinde keinen Termin.
+# Papier und Karton jeden 4. Mittwoch.
+collections:
+  waste:
+    - description: "Hauskehricht, bis 07.00 Uhr bereitstellen"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        Auffahrt: 2027-05-07
+      exclude: [holidays]
+  bulky_goods:
+    - description: "Kleinsperrgut bis 25 kg mit Gebührenmarke, zusammen mit dem Hauskehricht"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        Auffahrt: 2027-05-07
+      exclude: [holidays]
+  organic:
+    - description: "Gartenabfälle und Speisereste, bis 07.00 Uhr bereitstellen"
+      schedule:
+        - 2027-01-11
+        - 2027-02-08
+        - 2027-03-01
+        - 2027-03-08
+        - 2027-03-15
+        - 2027-03-22
+        - weekly every Monday starting 2027-04-05 until 2027-11-29
+        - 2027-12-13
+        - 2027-12-27
+      holiday_replacement:
+        default: none
+        Pfingstmontag: 2027-05-14
+      exclude: [holidays]
+  paper:
+    - schedule:
+        - every 4th Wednesday of the month
+  cardboard:
+    - schedule:
+        - every 4th Wednesday of the month
+  chipping_service:
+    - schedule:
+        - 2027-03-23
+        - 2027-03-24
+        - 2027-10-26
+        - 2027-10-27
+      description: "Häckseldienst mit Anmeldung, Astmaterial bis 07.00 Uhr am ersten Tag bereitstellen"
