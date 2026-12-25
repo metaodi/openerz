@@ -1,0 +1,111 @@
+region: sumiswald
+name: Sumiswald
+canton: BE
+bfs: 957
+area_label: Sumiswald (mit Grünen und übrigem Gemeindegebiet), Wasen, Horn/Riedbad oder Lüdern
+places: [Grünen, Wasen, Horn, Riedbad, Lüdern]
+zip: 3454
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 der Gemeinde (PDF, 2 Seiten)
+# Infoseite: https://www.sumiswald.ch/de/abfallwirtschaft/abfallkalender
+# Kehricht/Sperrgut «jeweils Dienstag». Die Aussenbezirke sind nur an der Zellenfarbe im Datenraster erkennbar:
+# Horn/Riedbad (orange) 14-täglich ab 5.1., Lüdern (gelb) 14-täglich ab 12.1. Kein Dienstag 2027 ist ein Feiertag.
+# Annahme: Das übrige Gemeindegebiet wird jeden Dienstag bedient.
+# Die Gebiete kombinieren Kehricht und Papiersammlung (Sumiswald bzw. Wasen). Zu welcher Papiersammlung
+# Horn/Riedbad und Lüdern gehören, sagt der Kalender nicht: dort ist kein Papier erfasst.
+# Papiersammlung Wasen am 26.10. (Dienstag, die anderen Termine sind Donnerstage): wie auf beiden Seiten gedruckt.
+# Karton wird nicht gesammelt (nur Entsorgungshof).
+collections:
+  waste:
+    - area: Sumiswald
+      schedule:
+        - weekly every Tuesday
+    - area: Wasen
+      schedule:
+        - weekly every Tuesday
+    - area: Horn/Riedbad
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05 until 2027-12-21
+    - area: Lüdern
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-12 until 2027-12-28
+  bulky_goods:
+    - area: Sumiswald
+      schedule:
+        - weekly every Tuesday
+      description: "Sperrgut mit Sperrgutmarke"
+    - area: Wasen
+      schedule:
+        - weekly every Tuesday
+      description: "Sperrgut mit Sperrgutmarke"
+    - area: Horn/Riedbad
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05 until 2027-12-21
+      description: "Sperrgut mit Sperrgutmarke"
+    - area: Lüdern
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-12 until 2027-12-28
+      description: "Sperrgut mit Sperrgutmarke"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+      description: "Grüne Container mit Transponder, Anmeldung bei der Ernst Gerber AG"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-04
+        - 2027-04-08
+        - 2027-10-07
+        - 2027-11-04
+      description: "Mit Anmeldung bei Bau und Betrieb, 034 432 33 46"
+
+  paper:
+    - area: Sumiswald
+      schedule:
+        - 2027-03-18
+        - 2027-10-28
+    - area: Wasen
+      schedule:
+        - 2027-04-29
+        - 2027-10-26
+
+  metal:
+    - schedule:
+        - 2027-08-26
+      description: "Alteisensammeltag, 8.00-15.00 Uhr"
+      station: "Bauer, 3457 Wasen im Emmental"
+
+  special:
+    - schedule:
+        - 2027-10-02
+      description: "Sonderabfallsammeltag, 8.00-12.00 Uhr"
+      station: "Entsorgungshof Sumiswald, Trachselwaldstrasse 17, 3455 Grünen"
