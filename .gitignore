@@ -500,3 +500,4 @@ docs/**/*.quarto_ipynb
 !csv/schwarzenburg/schwarzenburg_stationen.csv
 !csv/konolfingen/konolfingen_stationen.csv
 !csv/lengnau-be/lengnau-be_stationen.csv
+!csv/kirchberg-be/kirchberg-be_stationen.csv
