@@ -1,0 +1,114 @@
+region: vechigen
+name: Vechigen
+canton: BE
+bfs: 359
+area_label: Zone (Kehricht)
+places: [Boll, Sinneringen, Vechigen, Utzigen, Lindental, Dentenberg, Littiwil, Radelfingen, Diepoldshausen]
+zip: 3067
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen: Einlageblatt 2027 der Gemeinde (PDF, "Abfuhrdaten 2027", Einzeldaten) und Merkblatt 2027 der Gemeinde
+# (PDF, 2 Seiten), https://www.vechigen.ch/ (genaue URLs nicht bekannt)
+# Kehricht: Kernzone Boll jeden Dienstag, Kernzone Utzigen/Lindental jeden Freitag, Randzonen Dentenberg
+# und Ost jeden zweiten Freitag. Karfreitag -> Do 25.3., an Neujahr keine Abfuhr.
+# Kleinsperrgutbündel (mit Marke) werden mit dem brennbaren Kehricht abgeführt (bulky_goods).
+# Kompostierbarer Abfall: nur Kernzonen, Montag, Dezember bis Februar alle zwei Wochen, März bis November
+# wöchentlich, Ostermontag und Pfingstmontag fallen aus. Das Merkblatt nennt nur "ab 4. Jan - Feb" und
+# "März - Nov", die Termine im Dezember stehen im Einlageblatt.
+# Papier und Karton (Kernzonen und Sammelstellen): 2. und 4. Mittwoch im Monat.
+# Altmetall, Steine und Scherben, Sonderabfall: Sammeltage im Werkhof Boll gemäss Merkblatt.
+collections:
+  waste:
+    - area: Kernzone Boll
+      schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+    - area: Kernzone Utzigen/Lindental
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-25
+      exclude: [holidays]
+    - area: Randzone Dentenberg
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-15 until 2027-12-31
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-25
+      exclude: [holidays]
+    - area: Randzone Ost
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-08 until 2027-12-31
+      exclude: [holidays]
+  bulky_goods:
+    - area: Kernzone Boll
+      description: "Kleinsperrgut, max. 1 m und 20 kg, mit Marke, zusammen mit dem Kehricht"
+      schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+    - area: Kernzone Utzigen/Lindental
+      description: "Kleinsperrgut, max. 1 m und 20 kg, mit Marke, zusammen mit dem Kehricht"
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-25
+      exclude: [holidays]
+    - area: Randzone Dentenberg
+      description: "Kleinsperrgut, max. 1 m und 20 kg, mit Marke, zusammen mit dem Kehricht"
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-15 until 2027-12-31
+      holiday_replacement:
+        default: none
+        Karfreitag: 2027-03-25
+      exclude: [holidays]
+    - area: Randzone Ost
+      description: "Kleinsperrgut, max. 1 m und 20 kg, mit Marke, zusammen mit dem Kehricht"
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-08 until 2027-12-31
+      exclude: [holidays]
+  organic:
+    - area: Kernzone Boll
+      schedule:
+        - every 2 weeks on Monday starting 2027-01-04 until 2027-02-15
+        - weekly every Monday from March until end of November
+        - 2027-12-06
+        - 2027-12-20
+      exclude: [holidays]
+    - area: Kernzone Utzigen/Lindental
+      schedule:
+        - every 2 weeks on Monday starting 2027-01-04 until 2027-02-15
+        - weekly every Monday from March until end of November
+        - 2027-12-06
+        - 2027-12-20
+      exclude: [holidays]
+  paper:
+    - description: "Abfuhr in den Kernzonen und an den Sammelstellen, gebündelt oder lose im Container"
+      schedule:
+        - every 2nd and 4th Wednesday of the month
+  cardboard:
+    - description: "Abfuhr in den Kernzonen und an den Sammelstellen, gebündelt oder lose im Container"
+      schedule:
+        - every 2nd and 4th Wednesday of the month
+  metal:
+    - schedule:
+        - 2027-04-22
+        - 2027-08-26
+        - 2027-11-25
+      station: "Werkhof Boll, Stämpbachstrasse 4"
+      description: "07.30-18.00 Uhr, Altmetalle max. 50 kg; auch Öle und Fette in Kleinmengen"
+  incombustibles:
+    - schedule:
+        - 2027-04-22
+        - 2027-08-26
+        - 2027-11-25
+      station: "Werkhof Boll, Stämpbachstrasse 4"
+      description: "07.30-18.00 Uhr, Steine und Scherben in Kleinmengen"
+  special:
+    - schedule:
+        - 2027-08-26
+      station: "Werkhof Boll, Stämpbachstrasse 4"
+      description: "13.00-16.00 Uhr, Quecksilber, Gifte, Säuren, Laugen, Medikamente, Farben und Lacke"
