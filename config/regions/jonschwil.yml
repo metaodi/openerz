@@ -1,0 +1,100 @@
+region: jonschwil
+name: Jonschwil
+canton: SG
+bfs: 3405
+area_label: "Jonschwil, Schwarzenbach und Oberrindal"
+places: [Schwarzenbach, Oberrindal]
+zip: 9243
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Jonschwil (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/jonschwil2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die wöchentliche Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut: Ersatz für Neujahr am Dienstag, 29. Dezember 2026 (ausserhalb des Zeitraums),
+# für Karfreitag am Freitag, 2. April (regulärer Termin).
+collections:
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-05-01
+        - 2027-08-28
+        - 2027-10-23
+        - 2027-12-11
+      description: Sammelstart 7.00 Uhr, Bereitstellung an den offiziellen Sammelpunkten
+
+  cardboard:
+    - schedule: *paper
+      description: Sammelstart 7.00 Uhr, Bereitstellung an den offiziellen Sammelpunkten
+
+  metal:
+    - schedule:
+        - 2027-03-30
+        - 2027-09-14
+      station: Sammelpunkte Schulstrasse (Kiesparkplatz), Jonschwil, und Aeuelistrasse (bei der Kapelle), Schwarzenbach
+
+  # gebührenpflichtig; die Agenda nennt zusätzlich den 6.1.2028
+  organic:
+    - schedule:
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-22
+        - 2027-04-29
+        - 2027-05-08
+        - 2027-05-13
+        - 2027-05-20
+        - 2027-05-27
+        - 2027-06-03
+        - 2027-06-10
+        - 2027-06-17
+        - 2027-06-24
+        - 2027-07-01
+        - 2027-07-08
+        - 2027-07-15
+        - 2027-07-22
+        - 2027-07-29
+        - 2027-08-05
+        - 2027-08-12
+        - 2027-08-19
+        - 2027-08-26
+        - 2027-09-02
+        - 2027-09-09
+        - 2027-09-16
+        - 2027-09-23
+        - 2027-09-30
+        - 2027-10-07
+        - 2027-10-14
+        - 2027-10-21
+        - 2027-10-28
+        - 2027-11-04
+        - 2027-11-11
+        - 2027-11-18
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+      description: Bioabfuhr (gebührenpflichtig)
+
+  special:
+    - schedule:
+        - 2027-06-14
+      station: Schulstrasse (Kiesparkplatz), Jonschwil
+      description: Sonderabfallsammlung Jonschwil, 8.30 bis 11.30 Uhr
+    - schedule:
+        - 2027-06-15
+      station: Aeuelistrasse (hinter der Postautohaltestelle Kapelle), Schwarzenbach
+      description: Sonderabfallsammlung Schwarzenbach, 13.30 bis 15.00 Uhr

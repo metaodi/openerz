@@ -1,0 +1,170 @@
+region: wattwil
+name: Wattwil
+canton: SG
+bfs: 3379
+area_label: "Touren der Sperrgutabfuhr; Papier nach Gebiet; Krinau"
+places: [Krinau, Ricken]
+zip: 9630
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wattwil mit Krinau (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 (verlinkt auf https://zab.ch/sammelstellen/)
+# https://zab.ch/wp-content/uploads/2026/12/wattwil2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die Touren nehmen nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut: Routenplan auf der Rückseite. Touren an Feiertagen werden in der Folgewoche nachgeholt. Bei den
+# wöchentlichen Touren fällt das auf den nächsten regulären Termin (Ostermontag, Pfingstmontag, Allerheiligen,
+# Auffahrt).
+# "Gerade Wochen" sind gerade ISO-Kalenderwochen.
+# Die Metallsammlung ist ab 2027 eingestellt. Die Bioabfuhr vom 5.1.2028 liegt ausserhalb des Zeitraums.
+collections:
+  bulky_goods:
+    - area: Montag (Scheftenau bis SAK-Gebäude)
+      schedule:
+        - weekly every Monday
+      description: Sperrgut mit ZAB-Sperrgutmarken, von Ebnat-Kappel her über Scheftenau bis SAK-Gebäude
+      exclude:
+        - holidays
+    - area: Mittwoch wöchentlich (Ricken, Krinau, Aussengebiete)
+      schedule:
+        - weekly every Wednesday
+      description: >-
+        Sperrgut mit ZAB-Sperrgutmarken: Rickenstrasse ab Abzweiger Brendistrasse, Sedel, Hummelwald, Ricken,
+        Schönenbergstrasse, Würzen, Waisenhausstrasse; ab Wisbachbrücke, Stutz, Untere und Obere Egg;
+        Hembergerstrasse ab Dorfbachbrücke, Tüetlisberg, Eggberg, Fährenstieg, Schulhaus Chrummbach, Heiterswil bis
+        Abzweiger Sartenstein; ARA, Floozstrasse; ab Laubengadenstrasse, Schulhaus Hochsteig, Milchsammelstelle;
+        Bahnhofgebiet Lichtensteig, Schleusenstrasse; ab Rest. Bahnhöfli, Obere Floozstrasse, Anfang Alpbachstrasse,
+        Krinaustrasse, Gurtberg, Krinau (UFB); ab Rickenstrasse, Ibergstrasse, Schlosswies
+      exclude:
+        - holidays
+    - area: Donnerstag (Dorfgebiet)
+      schedule:
+        - weekly every Thursday
+      description: >-
+        Sperrgut mit ZAB-Sperrgutmarken: gesamtes Dorfgebiet mit Brendimatt, Brendi, Wisentalstrasse,
+        Bleikenstrasse, Büelstrasse bis Höhe Schule (nur Gewerbe)
+      exclude:
+        - holidays
+    - area: 2. Mittwoch im Monat (Schwantlen, Sägen)
+      schedule:
+        - every 2nd Wednesday of the month
+      description: Sperrgut mit ZAB-Sperrgutmarken, Schwantlen und Sägen
+      exclude:
+        - holidays
+    - area: Mittwoch gerade Wochen (Ebnaterstrasse, Schmidberg)
+      schedule:
+        - every other Wednesday from 2027-01-13 until 2027-12-29
+      description: Sperrgut mit ZAB-Sperrgutmarken, ab Ebnaterstrasse, Schmidbergstrasse, Schmidberg, Scherrer
+      exclude:
+        - holidays
+    - area: 1. Mittwoch im Monat (Schönenberg)
+      schedule:
+        - every first Wednesday of the month
+      description: >-
+        Sperrgut mit ZAB-Sperrgutmarken, Vorderer und Mittlerer Schönenberg (Katzenschwanztobel)
+      exclude:
+        - holidays
+
+  paper:
+    - area: Wattwil
+      schedule: &paper_wattwil
+        - 2027-01-23
+        - 2027-03-06
+        - 2027-06-05
+        - 2027-08-21
+        - 2027-10-30
+    - area: Schule Schmidberg
+      schedule:
+        - 2027-05-20
+        - 2027-10-28
+    - area: Ricken (Gemeindegebiet Wattwil)
+      schedule: &paper_ricken
+        - 2027-04-03
+        - 2027-10-30
+      description: Selbst in die Container auf dem Kiesplatz beim Restaurant Schweizerhaus bringen
+    - area: Krinau
+      schedule: &paper_krinau
+        - 2027-03-08
+        - 2027-03-09
+        - 2027-09-06
+        - 2027-09-07
+
+  cardboard:
+    - area: Wattwil
+      schedule: *paper_wattwil
+    - area: Ricken (Gemeindegebiet Wattwil)
+      schedule: *paper_ricken
+      description: Selbst in die Container auf dem Kiesplatz beim Restaurant Schweizerhaus bringen
+    - area: Krinau
+      schedule: *paper_krinau
+
+  # gebührenpflichtig, Anmeldung bei der Beratungsstelle der Gemeinde
+  organic:
+    - area: Wattwil
+      schedule:
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-21
+        - 2027-04-28
+        - 2027-05-05
+        - 2027-05-12
+        - 2027-05-19
+        - 2027-05-26
+        - 2027-06-02
+        - 2027-06-09
+        - 2027-06-16
+        - 2027-06-23
+        - 2027-06-30
+        - 2027-07-07
+        - 2027-07-14
+        - 2027-07-21
+        - 2027-07-28
+        - 2027-08-04
+        - 2027-08-11
+        - 2027-08-18
+        - 2027-08-25
+        - 2027-09-01
+        - 2027-09-08
+        - 2027-09-15
+        - 2027-09-22
+        - 2027-09-29
+        - 2027-10-06
+        - 2027-10-13
+        - 2027-10-20
+        - 2027-10-27
+        - 2027-11-03
+        - 2027-11-10
+        - 2027-11-17
+        - 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+    - area: Krinau
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-22

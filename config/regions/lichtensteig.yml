@@ -1,0 +1,103 @@
+region: lichtensteig
+name: Lichtensteig
+canton: SG
+bfs: 3374
+area_label: "Sperrgut: Lichtensteig; Wasserfluhstrasse"
+zip: 9620
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Lichtensteig (Kanton St. Gallen), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 (verlinkt auf https://zab.ch/sammelstellen/)
+# https://zab.ch/wp-content/uploads/2026/12/lichtensteig2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut: Ersatz für Ostermontag am 5. April, für Pfingstmontag am 24. Mai, für Allerheiligen am 8. November
+# (bei der wöchentlichen Tour reguläre Montage). Wasserfluhstrasse nur in ungeraden ISO-Kalenderwochen.
+# Die Bioabfuhr vom 5.1.2028 liegt ausserhalb des Zeitraums.
+collections:
+  bulky_goods:
+    - area: Lichtensteig
+      schedule:
+        - weekly every Monday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Wasserfluhstrasse
+      schedule:
+        - every other Monday from 2027-01-04 until 2027-12-20
+      holiday_replacement:
+        Ostermontag: 2027-04-05
+      description: Sperrgut mit ZAB-Sperrgutmarken, ungerade Wochen
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-01-15
+        - 2027-03-05
+        - 2027-05-14
+        - 2027-07-02
+        - 2027-09-10
+        - 2027-11-26
+
+  cardboard:
+    - schedule: *paper
+
+  metal:
+    - schedule:
+        - 2027-04-14
+        - 2027-09-07
+      station: Gerbestrasse (oberhalb der Sammelstelle), Steigrüti beim UFB, Thurstrasse (Kiesplatz bei den Parkplätzen)
+
+  # gebührenpflichtig, Anmeldung bei der Beratungsstelle der Gemeinde
+  organic:
+    - schedule:
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-21
+        - 2027-04-28
+        - 2027-05-05
+        - 2027-05-12
+        - 2027-05-19
+        - 2027-05-26
+        - 2027-06-02
+        - 2027-06-09
+        - 2027-06-16
+        - 2027-06-23
+        - 2027-06-30
+        - 2027-07-07
+        - 2027-07-14
+        - 2027-07-21
+        - 2027-07-28
+        - 2027-08-04
+        - 2027-08-11
+        - 2027-08-18
+        - 2027-08-25
+        - 2027-09-01
+        - 2027-09-08
+        - 2027-09-15
+        - 2027-09-22
+        - 2027-09-29
+        - 2027-10-06
+        - 2027-10-13
+        - 2027-10-20
+        - 2027-10-27
+        - 2027-11-03
+        - 2027-11-10
+        - 2027-11-17
+        - 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+
+  # Anmeldung beim Werkhof Lichtensteig, 071 985 00 26
+  chipping_service:
+    - schedule:
+        - 2027-04-13
+        - 2027-10-12
+      description: Häckseldienst nur mit Anmeldung beim Werkhof (071 985 00 26)
