@@ -103,6 +103,7 @@ csv/**/*.ics
 !csv/moenchaltorf/moenchaltorf_stationen.csv
 !csv/oberwil-bl/oberwil-bl_stationen.csv
 !csv/aesch-bl/aesch-bl_stationen.csv
+!csv/aarwangen/aarwangen_stationen.csv
 !csv/muttenz/muttenz_stationen.csv
 !csv/pfeffingen/pfeffingen_stationen.csv
 !csv/unterengstringen/unterengstringen_stationen.csv
