@@ -539,7 +539,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 975,Farnern,BE,Oberaargau,224,4539,Gemeinde,,offen,,,,,
 976,Graben,BE,Oberaargau,334,3376,Gemeinde,,offen,,,,,
 977,Heimenhausen,BE,Oberaargau,1199,3372 3373,Gemeinde,,offen,,,,,
-979,Herzogenbuchsee,BE,Oberaargau,7620,3360 3363,Gemeinde,,offen,,,,,"[Claude 24.12.2026] www.herzogenbuchsee.ch bricht die Verbindung ab (auch nach Wiederholungen), 2027 ungeklärt."
+979,Herzogenbuchsee,BE,Oberaargau,7620,3360 3363,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Online ist erst der Abfallkalender 2026 (manuell im Browser geprüft), 2027 im Januar erneut prüfen. www.herzogenbuchsee.ch bricht die Verbindung aus der Cloud-Umgebung ab."
 980,Inkwil,BE,Oberaargau,668,3375,Gemeinde,,offen,,,,,
 981,Niederbipp,BE,Oberaargau,5689,4704,Gemeinde,,offen,,,i-web,,"[Claude 24.12.2026] Auf der Website nur ein Hinweis auf das Merkblatt und die Öffnungszeiten der Sammelstelle gefunden, kein Kalender 2027."
 982,Niederönz,BE,Oberaargau,1784,3362 4556,Gemeinde,,offen,,,,,
