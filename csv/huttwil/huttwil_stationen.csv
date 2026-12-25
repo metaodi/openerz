@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"huttwil",4950,"Fiechtenfeld",False,True,True,True,"Fiechtenfeld, 4950 Huttwil. Metall: Weissblech. Batterien"
+"huttwil",4950,"Weieracker",False,True,True,True,"Weieracker, 4950 Huttwil. Metall: Weissblech. Batterien"
+"huttwil",4950,"Oberdorf",False,True,True,True,"Oberdorf, 4950 Huttwil. Metall: Weissblech. Batterien"
+"huttwil",4950,"Ribimatte",False,True,True,True,"Ribimatte, 4950 Huttwil. Metall: Weissblech. Batterien"
+"huttwil",4950,"Entsorgungshof der Heilsarmee",True,False,True,True,"Langenthalstrasse 17, 4950 Huttwil. Öle, Metalle, Weissblech, Aluminium, Textilien, Karton, Elektrogeräte"
+"huttwil",4950,"Hans Mathys AG",False,False,False,True,"Schwende 9, 4950 Huttwil. Textilien und Schuhe"
