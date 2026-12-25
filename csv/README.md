@@ -179,6 +179,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `flerden`
     - `flueelen`
     - `flums`
+    - `fraubrunnen`
     - `frauenfeld`
     - `freienbach`
     - `freienstein-teufen`
@@ -247,12 +248,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `huettlingen`
     - `huettwilen`
     - `hundwil`
+    - `huttwil`
     - `illnau-effretikon`
     - `ingenbohl`
     - `interlaken`
     - `inwil`
     - `isenthal`
     - `ittigen`
+    - `jegenstorf`
     - `kallnach`
     - `kappel-so`
     - `kemmental`
@@ -358,6 +361,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `naters`
     - `neerach`
     - `neftenbach`
+    - `neuenegg`
     - `neuheim`
     - `neunforn`
     - `nidau`
@@ -391,6 +395,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `pfungen`
     - `pfyn`
     - `pierrafortscha`
+    - `pieterlen`
     - `plaffeien`
     - `plan-les-ouates`
     - `plasselb`
@@ -488,6 +493,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `serravalle`
     - `seuzach`
     - `sierre`
+    - `sigriswil`
     - `silenen`
     - `sils-im-domleschg`
     - `sils-im-engadin`
@@ -528,6 +534,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `stgallen`
     - `sufers`
     - `sulgen`
+    - `sumiswald`
     - `sursee`
     - `surses`
     - `taegerwilen`
@@ -575,6 +582,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `valbirse`
     - `vallon`
     - `vaulruz`
+    - `vechigen`
     - `vernayaz`
     - `vernier`
     - `verossaz`
@@ -784,6 +792,7 @@ The collection stations must be available as CSV with the following structure:
     - `flerden`
     - `flueelen`
     - `flums`
+    - `fraubrunnen`
     - `freienbach`
     - `freienstein-teufen`
     - `fribourg`
@@ -837,11 +846,13 @@ The collection stations must be available as CSV with the following structure:
     - `huenenberg`
     - `huentwangen`
     - `hundwil`
+    - `huttwil`
     - `illnau-effretikon`
     - `interlaken`
     - `inwil`
     - `isenthal`
     - `ittigen`
+    - `jegenstorf`
     - `kallnach`
     - `kappel-so`
     - `kerns`
@@ -925,6 +936,7 @@ The collection stations must be available as CSV with the following structure:
     - `naters`
     - `neerach`
     - `neftenbach`
+    - `neuenegg`
     - `neuheim`
     - `nidau`
     - `niederhasli`
@@ -955,6 +967,7 @@ The collection stations must be available as CSV with the following structure:
     - `pfeffingen`
     - `pfungen`
     - `pierrafortscha`
+    - `pieterlen`
     - `plaffeien`
     - `plan-les-ouates`
     - `plasselb`
@@ -1029,6 +1042,7 @@ The collection stations must be available as CSV with the following structure:
     - `seon`
     - `seuzach`
     - `sierre`
+    - `sigriswil`
     - `silenen`
     - `sils-im-domleschg`
     - `sils-im-engadin`
@@ -1061,6 +1075,7 @@ The collection stations must be available as CSV with the following structure:
     - `stein-ar`
     - `steinhausen`
     - `stgallen`
+    - `sumiswald`
     - `sursee`
     - `tavannes`
     - `tentlingen`
@@ -1096,6 +1111,7 @@ The collection stations must be available as CSV with the following structure:
     - `valbirse`
     - `vallon`
     - `vaulruz`
+    - `vechigen`
     - `vernier`
     - `verossaz`
     - `versoix`
@@ -1745,6 +1761,19 @@ Rules from the calendars 2027 (PDF), collection stations from the same documents
 - [Lengnau BE](https://www.lengnau.ch/themen/abfall/abfuhrkalender/): rules compared with the ICS file and the PDF calendar 2027. The glass collection is missing (no waste type in OpenERZ).
 - [Schwarzenburg](https://www.schwarzenburg.ch/blog/online_schalter/abfallentsorgung/): rules from the website, the chipping service is published about one month in advance.
 - [Unterseen](https://www.unterseen.ch/informationen/abfallentsorgung_unterseen.html): rules from the Abfallratgeber 2027 (PDF), areas Ost and West. Tschingeley 22-30 follows the calendar of `interlaken`.
+
+### Fraubrunnen, Huttwil, Jegenstorf, Neuenegg, Pieterlen, Sigriswil, Sumiswald and Vechigen
+
+All dates are rules from the calendar 2027 of the municipality (PDF). The websites reset connections from the cloud environment, so the files have to be downloaded manually with a browser.
+
+- [Fraubrunnen](https://www.fraubrunnen.ch/): Abfallkalender 2027 (PDF) and one ICS file per Abfuhrkreis (A, B, C). The ICS files lack the chipping service in April, which is only in the PDF.
+- [Huttwil](https://www.huttwil.ch/): Abfuhrkalender inkl. Abfallkonzept 2027, paper with the areas Städtlibezirk and the rest of the municipality.
+- [Jegenstorf](https://www.jegenstorf.ch/): Abfallmerkblatt 2027, areas Jegenstorf und Ballmoos, Münchringen and Scheunen.
+- [Neuenegg](https://www.neuenegg.ch/de/verwaltung/dienstleistungen/1_abfallentsorgung): Entsorgungsplan 2027, stations from [recycling-map.ch](https://recycling-map.ch/).
+- [Pieterlen](https://www.pieterlen.ch/): Recyclingkalender 2027.
+- [Sigriswil](https://www.sigriswil.ch/): Abfallentsorgungsblatt 2027. On the day of the Käseteilet (September) waste is collected one day earlier outside of Gunten and Merligen.
+- [Sumiswald](https://www.sumiswald.ch/de/abfallwirtschaft/abfallkalender): Abfallkalender 2027. The waste dates of the outer districts (Horn/Riedbad, Lüdern) are only marked by the cell colour.
+- [Vechigen](https://www.vechigen.ch/): Einlageblatt 2027 (dates) and Abfallmerkblatt 2027 (zones, drop-off days, stations).
 
 ### Belp, Interlaken, Ittigen, Langenthal, Muri bei Bern and Spiez
 

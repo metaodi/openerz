@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ### Added
 - New regions `aarwangen` and `urtenen-schoenbuehl` in Bern for 2027 from the i-web tables, partly with rules, with 3 and 4 collection stations
 - New regions `kirchberg-be` (Burgdorfseite/Juraseite), `konolfingen` (north and south of the railway line), `lengnau-be`, `schwarzenburg` (Dorf/Aussenbezirke) and `unterseen` (Ost/West) in Bern for 2027 based on rules, with 6, 8, 1, 9 and 5 collection stations
+- New regions `fraubrunnen` (Abfuhrkreise A, B, C), `huttwil`, `jegenstorf` (with Münchringen and Scheunen), `neuenegg`, `pieterlen`, `sigriswil`, `sumiswald` (with Horn/Riedbad and Lüdern) and `vechigen` (four waste zones) in Bern for 2027 based on rules, with 8, 6, 3, 3, 2, 6, 4 and 1 collection stations
 - New regions `worb` (Kreis 1 to 4), `nidau` (Tour 1 to 3), `thierachern` and `wohlen-be` (Wohlen bei Bern, localities as areas) in Bern for 2027 from the Weblication lists, partly with rules from the PDF calendars, with 10, 8, 4 and 7 collection stations
 - New regions `bolligen`, `bueren-an-der-aare`, `grindelwald` (localities of the collection routes as areas), `heimberg` and `kallnach` in Bern for 2027 based on rules from the PDF calendars, with 3, 4, 19, 7 and 3 collection stations
 - All municipalities of the canton of Bern in `research/gemeinden.csv`

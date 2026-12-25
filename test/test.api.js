@@ -200,8 +200,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(622);
-            response.result.result.length.should.equal(622);
+            response.result._metadata.total_count.should.equal(630);
+            response.result.result.length.should.equal(630);
             response.result.result.should.deepEqual([
                 'aarau',
                 'aarwangen',
@@ -368,6 +368,7 @@ describe('make sure the server is running (test.api)', function() {
                 'flerden',
                 'flueelen',
                 'flums',
+                'fraubrunnen',
                 'frauenfeld',
                 'freienbach',
                 'freienstein-teufen',
@@ -436,12 +437,14 @@ describe('make sure the server is running (test.api)', function() {
                 'huettlingen',
                 'huettwilen',
                 'hundwil',
+                'huttwil',
                 'illnau-effretikon',
                 'ingenbohl',
                 'interlaken',
                 'inwil',
                 'isenthal',
                 'ittigen',
+                'jegenstorf',
                 'kallnach',
                 'kappel-so',
                 'kemmental',
@@ -547,6 +550,7 @@ describe('make sure the server is running (test.api)', function() {
                 'naters',
                 'neerach',
                 'neftenbach',
+                'neuenegg',
                 'neuheim',
                 'neunforn',
                 'nidau',
@@ -580,6 +584,7 @@ describe('make sure the server is running (test.api)', function() {
                 'pfungen',
                 'pfyn',
                 'pierrafortscha',
+                'pieterlen',
                 'plaffeien',
                 'plan-les-ouates',
                 'plasselb',
@@ -677,6 +682,7 @@ describe('make sure the server is running (test.api)', function() {
                 'serravalle',
                 'seuzach',
                 'sierre',
+                'sigriswil',
                 'silenen',
                 'sils-im-domleschg',
                 'sils-im-engadin',
@@ -717,6 +723,7 @@ describe('make sure the server is running (test.api)', function() {
                 'stgallen',
                 'sufers',
                 'sulgen',
+                'sumiswald',
                 'sursee',
                 'surses',
                 'taegerwilen',
@@ -764,6 +771,7 @@ describe('make sure the server is running (test.api)', function() {
                 'valbirse',
                 'vallon',
                 'vaulruz',
+                'vechigen',
                 'vernayaz',
                 'vernier',
                 'verossaz',
