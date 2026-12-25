@@ -1,0 +1,57 @@
+region: port
+name: Port
+canton: BE
+bfs: 745
+zip: 2562
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen: Entsorgungskalender 2027 (PDF) https://www.port.ch/_doc/7389775 (via
+# https://www.port.ch/_rte/dienst/27437), Abfuhrdaten https://www.port.ch/abfalldaten,
+# Sammelstellen https://www.port.ch/abfallorte
+# Kehricht inkl. Sperrgut jeden Montag, Oster- und Pfingstmontag -> Mittwoch. Grünabfuhr jeden Dienstag
+# (gebührenpflichtig), Dezember bis Februar nur an den aufgeführten Daten. Papiersammlung der
+# Primarschule, Karton gleichentags zur Selbstanlieferung beim Feuerwehrmagazin.
+collections:
+  waste:
+    - description: "Hauskehricht, ab 07.00 Uhr"
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-31
+        Pfingstmontag: 2027-05-19
+      exclude: [holidays]
+  bulky_goods:
+    - description: "Sperrgut mit Vignetten, zusammen mit dem Hauskehricht"
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-31
+        Pfingstmontag: 2027-05-19
+      exclude: [holidays]
+  organic:
+    - description: "Grünabfuhr ab 07.00 Uhr, gebührenpflichtig (Vignette)"
+      schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - weekly every Tuesday from March until end of November
+        - 2027-12-07
+        - 2027-12-21
+  paper:
+    - description: "Papiersammlung der Primarschule, vor 08.00 Uhr bereitstellen"
+      schedule:
+        - 2027-02-11
+        - 2027-05-25
+        - 2027-09-02
+        - 2027-11-02
+  cardboard:
+    - schedule:
+        - 2027-02-11
+        - 2027-05-25
+        - 2027-09-02
+        - 2027-11-02
+      station: "Feuerwehrmagazin, Spärsstrasse 8, Port"
+      description: "Annahme Karton, 07.00-12.00 und 13.00-18.00 Uhr, selbst anliefern"

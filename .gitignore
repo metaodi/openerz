@@ -511,6 +511,7 @@ docs/**/*.quarto_ipynb
 !csv/huttwil/huttwil_stationen.csv
 !csv/sigriswil/sigriswil_stationen.csv
 !csv/bruegg/bruegg_stationen.csv
+!csv/port/port_stationen.csv
 !csv/kirchberg-sg/kirchberg-sg_stationen.csv
 !csv/jonschwil/jonschwil_stationen.csv
 !csv/luetisburg/luetisburg_stationen.csv
