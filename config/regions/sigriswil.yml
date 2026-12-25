@@ -1,0 +1,111 @@
+region: sigriswil
+name: Sigriswil
+canton: BE
+bfs: 938
+area_label: Ortsteil
+places: [Aeschlen, Endorf, Gunten, Meiersmaad, Merligen, Reust, Ringoldswil, Schwanden, Tschingel, Wiler]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallentsorgungsblatt 2027 der Gemeinde (PDF), https://www.sigriswil.ch/ (genaue URL nicht bekannt)
+# Kehricht und Sperrgut: jeden Freitag, ausser an Feiertagen. Ausweichtage (Dienstag) wie gedruckt:
+#   5.1. (Neujahr), 23.3. und 30.3. (beide rund um Karfreitag, 26.3.).
+# Käseteilet 17.9.: Gunten und Merligen am Freitag, die übrigen Dörfer am Donnerstag, 16.9.
+#   Reust ist in der Aufzählung des Blatts nicht genannt und hier den übrigen Dörfern zugeordnet (Annahme).
+# Die Gebiete unterscheiden sich nur an diesem Datum, alle anderen Termine gelten für die ganze Gemeinde.
+# Karton: Dorf Reust stellt am Vortag bereit (in der Beschreibung).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-30
+      holiday_replacement:
+        Neujahr: 2027-01-05
+        Karfreitag: 2027-03-23
+      exclude: [holidays, 2027-09-17]
+    - area: gunten und merligen
+      schedule:
+        - 2027-09-17
+      description: Käseteilet
+    - area: übrige dörfer
+      schedule:
+        - 2027-09-16
+      description: Ausweichtag wegen Käseteilet
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-30
+      holiday_replacement:
+        Neujahr: 2027-01-05
+        Karfreitag: 2027-03-23
+      exclude: [holidays, 2027-09-17]
+      description: Sperrgut nur mit AVAG-Gebührenmarke
+    - area: gunten und merligen
+      schedule:
+        - 2027-09-17
+      description: Käseteilet, Sperrgut nur mit AVAG-Gebührenmarke
+    - area: übrige dörfer
+      schedule:
+        - 2027-09-16
+      description: Ausweichtag wegen Käseteilet, Sperrgut nur mit AVAG-Gebührenmarke
+
+  organic:
+    - schedule:
+        - 2027-02-10
+        - 2027-03-17
+        - 2027-04-21
+        - 2027-05-19
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-11-17
+      description: Grüngut (gebührenpflichtig, mit Marke)
+    - schedule:
+        - 2027-03-09
+        - 2027-11-09
+      description: Astabfuhr (Baum- und Strauchschnitt, gebündelt, gebührenfrei)
+
+  cardboard:
+    - schedule:
+        - 2027-01-06
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-04-06
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-02
+        - 2027-12-07
+      description: "Dorf Reust: am Vortag bis 07.00 Uhr beim ehem. Schulhaus/Turnplatz bereitstellen"
+
+  paper:
+    - schedule:
+        - 2027-02-23
+        - 2027-06-15
+        - 2027-10-26
+      description: Sammlung der Schule
+
+  metal:
+    - schedule:
+        - 2027-02-22
+        - 2027-06-14
+        - 2027-10-25
+      station: "Viehschauplatz Raft, 3655 Sigriswil"
+      description: Altmetall und Elektroschrott, Annahme 17.00-20.00 Uhr
+    - schedule:
+        - 2027-02-23
+        - 2027-06-15
+        - 2027-10-26
+      station: "Viehschauplatz Raft, 3655 Sigriswil"
+      description: Altmetall und Elektroschrott, Annahme 08.00-12.00 Uhr

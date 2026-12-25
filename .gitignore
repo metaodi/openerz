@@ -509,3 +509,4 @@ docs/**/*.quarto_ipynb
 !csv/pieterlen/pieterlen_stationen.csv
 !csv/sumiswald/sumiswald_stationen.csv
 !csv/huttwil/huttwil_stationen.csv
+!csv/sigriswil/sigriswil_stationen.csv
