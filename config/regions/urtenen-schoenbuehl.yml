@@ -1,0 +1,35 @@
+region: urtenen-schoenbuehl
+name: Urtenen-Schönbühl
+canton: BE
+bfs: 551
+zip: 3322
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-24
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/urtenen-schoenbuehl.csv
+
+# Die Termine kommen aus der Tabelle https://www.urtenen-schoenbuehl.ch/abfalldaten (urtenen-schoenbuehl.py, nur
+# Termine ab heute, ältere kommen aus dem Cache), abgeglichen mit dem Abfuhrplan 2027
+# (https://www.urtenen-schoenbuehl.ch/_doc/7334536).
+# Sperrgut wird mit dem Kehricht gesammelt. Papier und Karton ab 2027 gemeinsam. Laub (Annahme beim Werkhof) ist als
+# Grüngut erfasst. Elektroschrott (3.3., 7.7., 27.10.2027, Werkhof 14-16 Uhr) hat keine passende Abfallart.
+# Die Annahme der Inertstoffe steht nur im Abfuhrplan, nicht in der Tabelle: jährlich aus dem PDF nachführen.
+collections:
+  waste: ~
+  bulky_goods: ~
+  organic: ~
+  paper: ~
+  cardboard: ~
+  plastic: ~
+  metal: ~
+  special: ~
+  chipping_service: ~
+  incombustibles:
+    - schedule:
+        - 2027-03-17
+        - 2027-06-16
+        - 2027-09-15
+        - 2027-12-15
+      description: Abgabe beim Werkhof, Holzgasse 57, 13 - 15 Uhr
