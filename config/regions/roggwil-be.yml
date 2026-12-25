@@ -1,0 +1,65 @@
+region: roggwil-be
+name: Roggwil BE
+canton: BE
+bfs: 337
+zip: 4914
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender Roggwil 2027 (PDF, https://www.roggwil.ch/_doc/7407337, verlinkt auf
+# https://www.roggwil.ch/dokumente/592442), Regeln auch unter https://www.roggwil.ch/abfalldaten.
+# Kehricht jeden Freitag, Karfreitag auf Mittwoch, 24. März vorgezogen. Am 1. Januar keine Abfuhr
+# (Ersatz am 30.12.2026).
+# Sperrgut (mit Kenova-Marken) am gleichen Ort wie der Hauskehricht; der Kalender nennt keine eigenen
+# Termine, angenommen ist die Kehrichtabfuhr.
+# Grünabfuhr alle zwei Wochen dienstags von 2. März bis 7. Dezember, dazu 5. Januar und 2. Februar.
+# Nicht übernommen: Weihnachtsbaum-Verbrennaktion am 9. Januar.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-24
+      exclude: [holidays]
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-24
+      exclude: [holidays]
+
+  organic:
+    - schedule:
+        - 2027-01-05
+      description: "Grüngut und Weihnachtsbäume (Weihnachtsbäume gratis)"
+    - schedule:
+        - 2027-02-02
+        - every 2 weeks on Tuesday starting 2027-03-02 until 2027-12-07
+
+  paper:
+    - schedule:
+        - 2027-03-01
+        - 2027-06-26
+        - 2027-11-01
+
+  cardboard:
+    - schedule:
+        - 2027-01-11
+        - 2027-03-08
+        - 2027-06-07
+        - 2027-08-09
+        - 2027-11-08
+
+  metal:
+    - schedule:
+        - 2027-04-24
+      station: "Werkhof, Sekundarschulstrasse 2a, 4914 Roggwil"
+      description: "Gift- und Altmetallsammlung, 9.00-11.00 Uhr"
+
+  special:
+    - schedule:
+        - 2027-04-24
+      station: "Werkhof, Sekundarschulstrasse 2a, 4914 Roggwil"
+      description: "Gift- und Altmetallsammlung, 9.00-11.00 Uhr"

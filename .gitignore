@@ -531,3 +531,4 @@ docs/**/*.quarto_ipynb
 !csv/eschlikon/eschlikon_stationen.csv
 !csv/fischingen/fischingen_stationen.csv
 !csv/muenchwilen-tg/muenchwilen-tg_stationen.csv
+!csv/roggwil-be/roggwil-be_stationen.csv

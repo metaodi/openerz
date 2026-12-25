@@ -243,7 +243,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 333,Melchnau,BE,Oberaargau,1485,4917 6146 6147,Gemeinde,,offen,,,,,
 335,Oeschenbach,BE,Oberaargau,237,4943,Gemeinde,,offen,,,,,
 336,Reisiswil,BE,Oberaargau,183,4919,Gemeinde,,offen,,,,,
-337,Roggwil (BE),BE,Oberaargau,4514,4914,Gemeinde,,offen,,,,,
+337,Roggwil (BE),BE,Oberaargau,4514,4914,Gemeinde,roggwil-be,integriert,https://www.roggwil.ch/abfalldaten,html+pdf,i-web,,"Stand 25.12.2026: Entsorgungskalender 2027 (https://www.roggwil.ch/_doc/7407337) und /abfalldaten, Regel-Config; Sammelstellen aus /abfallorte. Zu prüfen: Sperrgut ohne eigene Termine, angenommen mit der Kehrichtabfuhr (gleicher Bereitstellungsort); Kehricht 1.1.2027 entfällt (Ersatz 30.12.2026, ausserhalb des Zeitraums); Weihnachtsbaum-Verbrennaktion 9.1. nicht übernommen; Website nennt Grünabfuhr KW 10-49, Kalender 2027 beginnt den 14-Tage-Takt schon am 2.3. (KW 9, Kalender übernommen); Abfuhrzeit Sperrgut 7.00 (Website) statt 6.45; Öffnungszeiten Leinus und Glaseinwurf weichen zwischen Website und Kalender ab (nicht erfasst); Ernst Gerber AG (nur Kunststoff), Kieswerk Guegiloch (Bauschutt) und Kadaversammelstelle nicht als Stationen erfasst; 2028 im Kalender: Freitag, 7. Januar (ohne Erläuterung)."
 338,Rohrbach,BE,Oberaargau,1568,4938,Gemeinde,,offen,,,,,
 339,Rohrbachgraben,BE,Oberaargau,374,4938,Gemeinde,,offen,,,,,
 340,Rütschelen,BE,Oberaargau,597,4933,Gemeinde,,offen,,,,,

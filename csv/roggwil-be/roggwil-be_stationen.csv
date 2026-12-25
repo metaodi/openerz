@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"roggwil-be",4914,"Werkhof Einwohnergemeinde Roggwil",True,True,True,True,"Sekundarschulstrasse 2a"
+"roggwil-be",4914,"Leinus Recycling GmbH",True,True,True,True,"Mumenthalstrasse 17"
+"roggwil-be",4914,"Brockenstube Frauenverein Roggwil",False,False,False,True,"Schmittenstrasse 10a"
