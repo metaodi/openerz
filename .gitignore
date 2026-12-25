@@ -9,6 +9,7 @@ csv/**/*.csv
 csv/**/*.ics
 .claude/worktrees/*
 !csv/aarau/aarau_stationen.csv
+!csv/neuenegg/neuenegg_stationen.csv
 !csv/adligenswil/adligenswil_stationen.csv
 !csv/adliswil/adliswil_stationen.csv
 !csv/bassersdorf/bassersdorf_stationen.csv
