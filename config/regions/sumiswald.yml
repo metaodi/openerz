@@ -2,7 +2,7 @@ region: sumiswald
 name: Sumiswald
 canton: BE
 bfs: 957
-area_label: Sumiswald (mit Grünen und übrigem Gemeindegebiet), Wasen, Horn/Riedbad oder Lüdern
+area_label: Ortsteil
 places: [Grünen, Wasen, Horn, Riedbad, Lüdern]
 zip: 3454
 start_date: 2027-01-01
@@ -13,7 +13,7 @@ status: done
 # Infoseite: https://www.sumiswald.ch/de/abfallwirtschaft/abfallkalender
 # Kehricht/Sperrgut «jeweils Dienstag». Die Aussenbezirke sind nur an der Zellenfarbe im Datenraster erkennbar:
 # Horn/Riedbad (orange) 14-täglich ab 5.1., Lüdern (gelb) 14-täglich ab 12.1. Kein Dienstag 2027 ist ein Feiertag.
-# Annahme: Das übrige Gemeindegebiet wird jeden Dienstag bedient.
+# Annahme: Das übrige Gemeindegebiet wird jeden Dienstag bedient; Grünen und übrige Ortsteile gehören zum Gebiet Sumiswald.
 # Die Gebiete kombinieren Kehricht und Papiersammlung (Sumiswald bzw. Wasen). Zu welcher Papiersammlung
 # Horn/Riedbad und Lüdern gehören, sagt der Kalender nicht: dort ist kein Papier erfasst.
 # Papiersammlung Wasen am 26.10. (Dienstag, die anderen Termine sind Donnerstage): wie auf beiden Seiten gedruckt.
