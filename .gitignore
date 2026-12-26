@@ -561,3 +561,6 @@ docs/**/*.quarto_ipynb
 !csv/kaiseraugst/kaiseraugst_stationen.csv
 !csv/wallbach/wallbach_stationen.csv
 !csv/zeiningen/zeiningen_stationen.csv
+!csv/grossaffoltern/grossaffoltern_stationen.csv
+!csv/rapperswil/rapperswil_stationen.csv
+!csv/wengi/wengi_stationen.csv

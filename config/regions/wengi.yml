@@ -1,0 +1,112 @@
+region: wengi
+name: Wengi
+canton: BE
+bfs: 394
+area_label: Gebiet
+places: [Scheunenberg, Waltwil]
+zip: 3251
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wengi b. Büren (PLZ 3251, 3257).
+# Quellen (abgerufen am 26.12.2026):
+# - Abfallkalender 2027 der Gemeinde: https://wengi-be.ch/wp-content/uploads/2026/12/Abfallkalender-2027.pdf
+#   (verlinkt auf https://wengi-be.ch/abfallentsorgung/)
+# - https://schwendimann.ch/entsorgung-wengi-b-bueren/ (Schwendimann AG führt die Grünabfuhr durch)
+# Grüngut-, Kehricht- und Sammeltermine in beiden Quellen identisch.
+# Kehricht und Sperrgut: Freitag (Karfreitag -> Do 25.3.). Neujahr (Fr 1.1.) ohne publizierten Ersatztermin.
+# Papier, Karton, Textilien (April, Oktober) und Altmetall/Elektrogeräte (April) werden selber gebracht.
+collections:
+  waste:
+    - schedule: &waste
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-25
+      exclude: [holidays]
+      description: "Bis 7.00 Uhr an den Kehricht-Sammelstellen bereitstellen, nicht am Vorabend"
+
+  bulky_goods:
+    - schedule: *waste
+      holiday_replacement:
+        Karfreitag: 2027-03-25
+      exclude: [holidays]
+      description: "Sperrgut mit Müve-Vignetten, zusammen mit dem Kehricht bis 7.00 Uhr an den Kehricht-Sammelstellen"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-28
+        - 2027-02-18
+        - every 2 weeks on Thursday starting 2027-03-18 until 2027-12-09
+      description: "Im Container mit Jahresmarke bis 6.00 Uhr an den Kehrichtstandplätzen oder entlang der Fahrroute"
+
+  paper:
+    - schedule:
+        - 2027-04-23
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 17:00–19:00 Uhr"
+    - schedule:
+        - 2027-04-24
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 10:00–12:00 Uhr"
+    - schedule:
+        - 2027-10-15
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 17:00–18:30 Uhr"
+    - schedule:
+        - 2027-10-16
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 10:00–12:00 Uhr"
+
+  cardboard:
+    - schedule:
+        - 2027-04-23
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 17:00–19:00 Uhr"
+    - schedule:
+        - 2027-04-24
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 10:00–12:00 Uhr"
+    - schedule:
+        - 2027-10-15
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 17:00–18:30 Uhr"
+    - schedule:
+        - 2027-10-16
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 10:00–12:00 Uhr"
+
+  textile:
+    - schedule:
+        - 2027-04-23
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 17:00–19:00 Uhr"
+    - schedule:
+        - 2027-04-24
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 10:00–12:00 Uhr"
+    - schedule:
+        - 2027-10-15
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 17:00–18:30 Uhr"
+    - schedule:
+        - 2027-10-16
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Annahme 10:00–12:00 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-04-23
+      station: "Vorplatz beim Käselager, Bernstrasse 7"
+      description: "Annahme Altmetall sowie Elektro- und Haushaltkleingeräte 17:00–19:00 Uhr"
+    - schedule:
+        - 2027-04-24
+      station: "Vorplatz beim Käselager, Bernstrasse 7"
+      description: "Annahme Altmetall sowie Elektro- und Haushaltkleingeräte 10:00–12:00 Uhr"
+
+  special:
+    - schedule:
+        - 2027-06-19
+      station: "Sammlung in Grossaffoltern"
+      description: "Sonderabfall-Sammlung, Ort und Uhrzeit gemäss Publikation der Gemeinde Grossaffoltern"

@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"rapperswil",3255,"Werkhof Rapperswil",False,True,True,True,True,,,,,,,,"Hauptstrasse 10a, 3255 Rapperswil. Glas, Aluminium, Weissblech, Textilien und Kaffeekapseln. Nur für Einwohner"
+"rapperswil",3053,"Sammelstelle Lätti",False,True,False,True,,,,,,,,,"Gewerbestrasse, 3053 Lätti. Glas, Textilien und Kaffeekapseln. Nur für Einwohner"
+"rapperswil",3251,"Sammelstelle Ruppoldsried",False,True,True,True,True,,,,,,,,"Hauptstrasse, 3251 Ruppoldsried. Glas, Aluminium, Weissblech und Textilien. Nur für Einwohner"

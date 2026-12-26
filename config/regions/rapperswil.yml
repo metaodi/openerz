@@ -1,0 +1,53 @@
+region: rapperswil
+name: Rapperswil (BE)
+canton: BE
+bfs: 310
+area_label: Gebiet
+places: [Bangerten, Bittwil, Dieterswil, Frauchwil, Lätti, Moosaffoltern, Ruppoldsried, Seewil, Vogelsang, Wierezwil, Zimlisberg]
+zip: 3255
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rapperswil BE (PLZ 3053, 3251, 3254, 3255, 3256). Nicht zu verwechseln mit Rapperswil-Jona SG.
+# Quelle (abgerufen am 26.12.2026): https://schwendimann.ch/entsorgung-rapperswil-be/
+# (Schwendimann AG, Entsorgerin im Auftrag der Gemeinde).
+# Kehricht: Dienstag. Grüngut: Donnerstag, je ein Termin im Januar und Dezember, März bis November alle 14 Tage
+# (Auffahrt 6.5. -> Fr 7.5.). Papier und Karton: gemischt am Mittwoch, sechsmal. Weihnachtsbäume: mit dem Kehricht.
+# Ein Abfuhrgebiet für die ganze Gemeinde, Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtsammelplätzen.
+# Keine reguläre Sperrgutabfuhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude: [holidays]
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtsammelplätzen"
+
+  organic:
+    - schedule:
+        - 2027-01-28
+        - every 2 weeks on Thursday starting 2027-03-11 until 2027-11-18
+        - 2027-12-09
+      holiday_replacement:
+        Auffahrt: 2027-05-07
+      exclude: [holidays]
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtsammelplätzen"
+    - schedule:
+        - 2027-01-05
+        - 2027-01-12
+        - 2027-01-19
+      description: "Weihnachtsbäume, mit der Kehrichtabfuhr, bis 6.00 Uhr an den offiziellen Kehrichtsammelplätzen"
+
+  paper:
+    - schedule: &papier
+        - 2027-01-27
+        - 2027-03-31
+        - 2027-06-02
+        - 2027-08-11
+        - 2027-10-20
+        - 2027-12-22
+      description: "Papier und Karton gemischt, bis 6.00 Uhr an den offiziellen Kehrichtsammelplätzen"
+
+  cardboard:
+    - schedule: *papier
+      description: "Papier und Karton gemischt, bis 6.00 Uhr an den offiziellen Kehrichtsammelplätzen"
