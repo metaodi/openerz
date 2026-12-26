@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `chardonne`, `corsier-sur-vevey`, `echandens`, `echichens` (4 villages as areas), `lutry` (sectors Nord, Sud and Bourg) and `saint-sulpice-vd` in Vaud for 2027 based on rules from the PDF calendars and the website of Echandens, with 3, 11, 1, 2, 12 and 5 collection stations
 - New regions `buchegg` (12 villages as areas), `dornach` (Ost/West), `hofstetten-flueh` and `luterbach` in Solothurn for 2027 from the i-web tables, partly with rules, with 6, 6, 3 and 4 collection stations
 - New regions `egerkingen`, `langendorf`, `lommiswil`, `neuendorf`, `niedergoesgen`, `obergoesgen`, `oensingen`, `recherswil`, `subingen`, `trimbach` (Zone rot/blau, with dates of the mobile collection stations), `wangen-bei-olten` and `wolfwil` in Solothurn for 2027 based on rules from the PDF calendars, with 2, 2, 3, 1, 9, 6, 2, 1, 2, 4, 5 and 1 collection stations
 - New waste types of the collection stations (`/api/stations`, fields in `kind` and filters): `cans`, `scrap_metal`, `paper`, `cardboard`, `organic`, `pet`, `batteries` and `plastic` (#567). They are `null` if it is unknown whether a station accepts them; `metal` remains as the umbrella term of `cans` and `scrap_metal`. Filled for the stations from recycling-map.ch (A-Region, REAL, ZAKU, ZEBA, Biel, Thun) and MEMODéchets, which now also include stations without oil, glass, metal or textiles

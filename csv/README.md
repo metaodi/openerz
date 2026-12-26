@@ -120,6 +120,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `celerina`
     - `cham`
     - `champoz`
+    - `chardonne`
     - `chene-bougeries`
     - `chur`
     - `coldrerio`
@@ -128,6 +129,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `corminboeuf`
     - `cormoret`
     - `cornaux`
+    - `corsier-sur-vevey`
     - `cottens-fr`
     - `court`
     - `courtedoux`
@@ -161,7 +163,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dulliken`
     - `ebikon`
     - `ebnat-kappel`
+    - `echandens`
     - `echarlens`
+    - `echichens`
     - `ecublens-vd`
     - `egerkingen`
     - `egg`
@@ -353,6 +357,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lufingen`
     - `lungern`
     - `luterbach`
+    - `lutry`
     - `lutzenberg`
     - `luzern`
     - `lyss`
@@ -527,6 +532,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `saint-brais`
     - `saint-leonard`
     - `saint-maurice`
+    - `saint-sulpice-vd`
     - `salenstein`
     - `salmsach`
     - `samedan`
@@ -843,6 +849,7 @@ The collection stations must be available as CSV with the following structure:
     - `celerina`
     - `cham`
     - `champoz`
+    - `chardonne`
     - `chene-bougeries`
     - `chur`
     - `coldrerio`
@@ -850,6 +857,7 @@ The collection stations must be available as CSV with the following structure:
     - `corcelles-be`
     - `corminboeuf`
     - `cormoret`
+    - `corsier-sur-vevey`
     - `cottens-fr`
     - `court`
     - `courtedoux`
@@ -876,7 +884,9 @@ The collection stations must be available as CSV with the following structure:
     - `dulliken`
     - `ebikon`
     - `ebnat-kappel`
+    - `echandens`
     - `echarlens`
+    - `echichens`
     - `ecublens-vd`
     - `egerkingen`
     - `egg`
@@ -1031,6 +1041,7 @@ The collection stations must be available as CSV with the following structure:
     - `lufingen`
     - `lungern`
     - `luterbach`
+    - `lutry`
     - `lutzenberg`
     - `luzern`
     - `lyss`
@@ -1177,6 +1188,7 @@ The collection stations must be available as CSV with the following structure:
     - `saicourt`
     - `saint-brais`
     - `saint-maurice`
+    - `saint-sulpice-vd`
     - `samnaun`
     - `sargans`
     - `sarnen`
@@ -2059,6 +2071,17 @@ Rules from graphical PDF calendars, read with pdfplumber and compared day by day
 ### Aigle, Prilly and Ecublens VD
 
 Rules from the 2027 PDFs of [Aigle](https://www.aigle.ch/data/dataimages/Upload/Commune-Aigle-DEP-20261116-001-RVB-web.pdf) (brochure p. 4, four areas, no stations: the eco-points are only on a map), [Prilly](https://www.prilly.ch/fileadmin/ville_de_prilly/ENE/D%C3%A9chets/261123-RECYCLE-PRILLY-A3.pdf) (Nord/Sud) and [Ecublens](https://www.ecublens.ch/images/stories/Greffe/documents/Dechets/2027/Recyclo_2027_calendrier_collecte_dechets.pdf) (Zone 1/2). In Prilly and Ecublens the waste types are coloured circles, read from the PDF colours and positions. Glass, Christmas trees, bulky goods on request and the mobile déchèteries are left out. Stations: 7 points de collecte (Prilly) and 2 écopoints (Ecublens).
+
+### Further municipalities in Vaud
+
+Rules from the 2027 calendars of the municipalities, read by colour or symbol where the PDF is graphical. Glass, Christmas trees and collections on request are left out:
+
+- Chardonne: [calendar](https://www.chardonne.ch/wp-content/uploads/2026/12/INFO-DECHETERIE-2027WEB.pdf), stations from the [website](https://www.chardonne.ch/gestion-des-dechets/) (only glass and PET are stated)
+- Corsier-sur-Vevey: [guide and calendar](https://corsier-sur-vevey.ch/wp-content/uploads/bsk-pdf-manager/2026/12/Calendrier-ramassage_2027.pdf), stations from the guide and the communal directive. The intercommunal déchèterie de Praz-Libon (also for Chardonne) is listed here.
+- Echandens: list of dates on the [website](https://echandens.ch/vivre-a-echandens/dechets-environnement-energie) (it has no waste collection on 31.03.), station from the same page
+- Echichens: one calendar per village on the [website](https://www.echichens.ch/infosdechets), the villages are the areas; Colombier and St-Saphorin-sur-Morges have containers for waste without dates
+- Lutry: [Plan de ramassage](https://www.lutry.ch/fileadmin/user_upload/Documents_services/Travaux_et_Domaines/lutry_dechets_2027_web.pdf) (sectors Nord, Sud and Bourg), stations from the same PDF
+- Saint-Sulpice VD: [calendar](https://www.st-sulpice.ch/fileadmin/documents/st-sulpice.ch/pdf/Voirie-D%C3%A9chets/261130_info-d%C3%A9chets_-_calendrier.pdf), stations from the leaflet on the [website](https://www.st-sulpice.ch/prestations-a-la-population/collecte-des-dechets). The organic waste collection on 05.10. follows the printed rule, the symbol is missing in the grid.
 
 ### Spreitenbach, Rothrist and Zofingen
 

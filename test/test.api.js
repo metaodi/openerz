@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(724);
-            response.result.result.length.should.equal(724);
+            response.result._metadata.total_count.should.equal(730);
+            response.result.result.length.should.equal(730);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -351,6 +351,7 @@ describe('make sure the server is running (test.api)', function() {
                 'celerina',
                 'cham',
                 'champoz',
+                'chardonne',
                 'chene-bougeries',
                 'chur',
                 'coldrerio',
@@ -359,6 +360,7 @@ describe('make sure the server is running (test.api)', function() {
                 'corminboeuf',
                 'cormoret',
                 'cornaux',
+                'corsier-sur-vevey',
                 'cottens-fr',
                 'court',
                 'courtedoux',
@@ -392,7 +394,9 @@ describe('make sure the server is running (test.api)', function() {
                 'dulliken',
                 'ebikon',
                 'ebnat-kappel',
+                'echandens',
                 'echarlens',
+                'echichens',
                 'ecublens-vd',
                 'egerkingen',
                 'egg',
@@ -584,6 +588,7 @@ describe('make sure the server is running (test.api)', function() {
                 'lufingen',
                 'lungern',
                 'luterbach',
+                'lutry',
                 'lutzenberg',
                 'luzern',
                 'lyss',
@@ -758,6 +763,7 @@ describe('make sure the server is running (test.api)', function() {
                 'saint-brais',
                 'saint-leonard',
                 'saint-maurice',
+                'saint-sulpice-vd',
                 'salenstein',
                 'salmsach',
                 'samedan',
