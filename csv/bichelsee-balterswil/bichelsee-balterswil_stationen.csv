@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"bichelsee-balterswil",8362,"Werkhof Balterswil",True,True,True,True,True,,False,False,False,True,True,True,"Lohstrasse 7, Balterswil. Glas, Aluminium und Weissblech, Aluminiumkapseln, Speise- und Motorenöl, Textilien und Schuhe, PET, Batterien, gemischte Kunststoffe im Sammelsack; Altmetall nur an den Sammeltagen (Mulde)"
+"bichelsee-balterswil",8363,"Textilcontainer Restaurant Landhaus",False,False,False,True,False,False,False,False,False,False,False,False,"Textilien und Schuhe; Hauptstrasse 28, Bichelsee"
+"bichelsee-balterswil",8362,"Kompostierplatz Rietwies",False,False,False,False,False,False,False,False,True,False,False,False,"Grünabfälle, Rietwies, Balterswil. März bis November: Mo 13.30-14.30, Mi und Fr 17-19, Sa 11-12 und 14-16 Uhr; Dezember bis Februar: Mi 13.30-14.30, Sa 14-16 Uhr"
