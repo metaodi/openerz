@@ -651,3 +651,4 @@ docs/**/*.quarto_ipynb
 !csv/meisterschwanden/meisterschwanden_stationen.csv
 !csv/waltenschwil/waltenschwil_stationen.csv
 !csv/killwangen/killwangen_stationen.csv
+!csv/birr/birr_stationen.csv
