@@ -623,3 +623,4 @@ docs/**/*.quarto_ipynb
 !csv/rupperswil/rupperswil_stationen.csv
 !csv/haegglingen/haegglingen_stationen.csv
 !csv/berikon/berikon_stationen.csv
+!csv/sarmenstorf/sarmenstorf_stationen.csv
