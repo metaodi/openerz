@@ -581,3 +581,5 @@ docs/**/*.quarto_ipynb
 !csv/wangen-bei-olten/wangen-bei-olten_stationen.csv
 !csv/obergoesgen/obergoesgen_stationen.csv
 !csv/wolfwil/wolfwil_stationen.csv
+!csv/buchegg/buchegg_stationen.csv
+!csv/trimbach/trimbach_stationen.csv

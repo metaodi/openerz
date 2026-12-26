@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"buchegg","4578","Sammelstelle Bibern",True,True,True,True,True,False,False,False,False,False,False,False,"Beim alten Feuerwehrmagazin gegenüber altem Schulhaus, Bibern. Montag bis Freitag 08.00-19.00, Samstag 08.00-16.00 Uhr"
+"buchegg","4588","Sammelstelle Brittern",True,True,True,True,True,False,False,False,False,False,False,False,"Vorder Moos, Brittern. Montag bis Freitag 08.00-19.00, Samstag 08.00-16.00 Uhr"
+"buchegg","4577","Sammelstelle Hessigkofen",True,True,True,True,True,False,False,False,False,False,False,False,"Beim alten Landi Areal (beim Spielplatz), Hessigkofen. Montag bis Freitag 08.00-19.00, Samstag 08.00-16.00 Uhr"
+"buchegg","4586","Sammelstelle Kyburg-Buchegg",True,True,True,True,True,False,False,False,False,False,False,False,"Beim Feuerwehrmagazin, Kyburg-Buchegg. Montag bis Freitag 08.00-19.00, Samstag 08.00-16.00 Uhr"
+"buchegg","4584","Sammelstelle Lüterswil-Gächliwil",True,True,True,True,True,False,False,False,False,False,False,True,"Gegenüber alte Gemeindeverwaltung, Lüterswil. Montag bis Freitag 08.00-19.00, Samstag 08.00-16.00 Uhr"
+"buchegg","4583","Sammelstelle Mühledorf",True,True,True,True,True,False,False,False,False,False,False,True,"In der Kohlgrube, Mühledorf. Montag bis Freitag 08.00-19.00, Samstag 08.00-16.00 Uhr"
