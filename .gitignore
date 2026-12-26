@@ -638,3 +638,4 @@ docs/**/*.quarto_ipynb
 !csv/leuggern/leuggern_stationen.csv
 !csv/villigen/villigen_stationen.csv
 !csv/reinach-ag/reinach-ag_stationen.csv
+!csv/moeriken-wildegg/moeriken-wildegg_stationen.csv
