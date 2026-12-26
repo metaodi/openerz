@@ -541,3 +541,6 @@ docs/**/*.quarto_ipynb
 !csv/oftringen/oftringen_stationen.csv
 !csv/aarburg/aarburg_stationen.csv
 !csv/suhr/suhr_stationen.csv
+!csv/kaiseraugst/kaiseraugst_stationen.csv
+!csv/wallbach/wallbach_stationen.csv
+!csv/zeiningen/zeiningen_stationen.csv

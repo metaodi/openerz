@@ -1,0 +1,108 @@
+region: kaiseraugst
+name: Kaiseraugst
+canton: AG
+bfs: 4252
+area_label: Liebrüti oder übriges Gemeindegebiet
+places: [Liebrüti]
+zip: 4303
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Kaiseraugst, Quelle: GAF Entsorgungs- und Recyclingkalender 2027 (Gemeindeverband Abfallbewirtschaftung unteres
+# Fricktal), Kalender Kaiseraugst und separater Kalender für das Quartier Liebrüti:
+# https://www.kaiseraugst.ch/_docn/7441231/Kaiseraugst_Kalender_2027.pdf
+# https://www.kaiseraugst.ch/_docn/7441234/Liebr%C3%BCti_Kalender_2027.pdf
+# Kehricht jeweils Montag (Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5., Allerheiligen -> Di 2.11.),
+# Sperrgut brennbar wird mit dem Hauskehricht abgeholt. Grüngut jeweils Freitag (Neujahr -> Sa 2.1.,
+# Karfreitag -> Sa 27.3.), Weihnachtsbäume am 8. und 15.1. mit der Grünabfuhr. Papier (Mi) und Karton (Fr) je 6x.
+# Liebrüti: Kehricht in Presscontainern (keine Abfuhr), Papier/Karton in Containern, kein Grüngut durch den GAF,
+# Sperrgut montags ausser Feiertagen mit Anmeldung, Weihnachtsbäume Häckseldienst Mo 4. und 11.1.
+collections:
+  waste:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - weekly every Monday
+      exclude: [2027-03-29, 2027-05-17, 2027-11-01]
+      holiday_replacement: next day
+      description: "Hauskehricht und Container, Bereitstellung spätestens bis 07.00 Uhr des Abfuhrtages (nicht am Vorabend)"
+  bulky_goods:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - weekly every Monday
+      exclude: [2027-03-29, 2027-05-17, 2027-11-01]
+      holiday_replacement: next day
+      description: "Sperrgut brennbar, gebührenpflichtig mit GAF-Vignetten, Abfuhr mit dem Hauskehricht. Bereitstellung spätestens bis 07.00 Uhr des Abfuhrtages"
+    - area: Liebrüti
+      schedule:
+        - weekly every Monday
+      exclude: [2027-03-29, 2027-05-17, 2027-11-01]
+      description: "Sperrgut brennbar (Liebrüti), gebührenpflichtig mit GAF-Vignetten, nur mit Anmeldung bis Freitag 16.00 Uhr bei info@gaf-zuzgen.ch, Bereitstellung bis 07.00 Uhr"
+  organic:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - weekly every Friday
+      exclude: [2027-01-01, 2027-03-26]
+      holiday_replacement:
+        2027-01-01: 2027-01-02
+        2027-03-26: 2027-03-27
+      description: "Grüngutcontainer mit Datenträger (Chip), Weihnachtsbäume am 8. und 15.1. mit der Grünabfuhr, nur herausstellen, wenn sich die Leerung lohnt"
+  paper:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - 2027-01-20
+        - 2027-03-03
+        - 2027-06-09
+        - 2027-08-18
+        - 2027-10-27
+        - 2027-12-08
+      description: "Papier gebündelt (kein Karton, nicht in Papiertaschen), bis 07.00 Uhr gut sichtbar bereitstellen"
+  cardboard:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - 2027-01-22
+        - 2027-03-05
+        - 2027-06-11
+        - 2027-08-20
+        - 2027-10-29
+        - 2027-12-10
+      description: "Karton gebündelt (kein Papier), bis 07.00 Uhr gut sichtbar bereitstellen"
+  chipping_service:
+    - schedule:
+        - 2027-03-19
+        - 2027-10-22
+      description: "Häckseldienst, gebührenpflichtig (GAF-Vignetten), Anmeldung bis 3 Arbeitstage vorher bei Kämpfer Forst GmbH (www.kaempferforst.ch, 078 224 49 51), Bereitstellung bis 07.00 Uhr"
+    - area: Liebrüti
+      schedule:
+        - 2027-01-04
+        - 2027-01-11
+      description: "Weihnachtsbäume: Häckseldienst durch Kämpfer Forst, Liebrüti"
+  plastic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-29
+        - 2027-07-13
+        - 2027-07-27
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Kunststoff in gelben GAF-Gebührensäcken, alle 14 Tage, spätestens bis 07.00 Uhr"
