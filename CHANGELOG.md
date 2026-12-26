@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `courtepin` (5 villages as areas) and `tafers` (Tafers, Alterswil and St. Antoni with zones) in Fribourg for 2027 based on rules from the PDF calendars, with 2 and 7 collection stations
+- New regions `bulle` and `saint-aubin-fr` in Fribourg for 2027 from MEMODéchets, with 4 and 1 collection stations
 - New region `deitingen` in Solothurn for 2027 based on rules from the PDF calendar, with 1 collection station
 - New regions `erlinsbach-ag` and `erlinsbach-so` for 2027 based on rules from the common PDF calendar, with 3 and 2 collection stations
 - New region `obfelden` (ZH) for 2027 based on rules from the PDF calendar, with 3 collection stations

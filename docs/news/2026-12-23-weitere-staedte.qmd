@@ -6,7 +6,7 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 211 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 215 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Bremgarten, Brugg, Buchs, Erlinsbach, Fislisbach, Kaiseraugst, Mellingen, Möhlin, Neuenhof, Obersiggenthal,
   Oftringen, Rheinfelden, Rothrist, Spreitenbach, Suhr, Villmergen, Wallbach, Windisch, Würenlingen, Würenlos, Zeiningen,
@@ -21,7 +21,7 @@ OpenERZ hat für 2027 die Abfuhrtermine von 211 weiteren Städten und Gemeinden:
   Vechigen, Wengi, Wohlen bei Bern, Worb, Zollikofen, Zuzwil und im Berner Jura Belprahon, Corcelles, Cormoret, Court,
   Loveresse, Mont-Tramelan, Nods, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Rebévelier, Sonceboz-Sombeval,
   Sorvilier
-- **Freiburg:** Avry, Giffers, Matran, Prez, Rechthalten, St. Silvester, Tentlingen
+- **Freiburg:** Avry, Bulle, Courtepin, Giffers, Matran, Prez, Rechthalten, Saint-Aubin, St. Silvester, Tafers, Tentlingen
 - **Genf:** Chêne-Bougeries, Le Grand-Saconnex, Plan-les-Ouates, Versoix
 - **Jura:** Les Genevez, Soubey, Val Terbi
 - **Luzern:** Hochdorf

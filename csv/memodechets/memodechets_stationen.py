@@ -12,7 +12,7 @@ Amtliches Ortschaftenverzeichnis, the address of the nearest building (GWR, abou
 Only points with at least one of the materials in MATERIALS are included. Points for organic waste only are skipped:
 they are mostly containers along the streets (e.g. 183 in Plaffeien, 37 in Lajoux) and not collection stations.
 Some pages list the points of a whole perimeter (several municipalities). With `bfs` only the points inside these
-municipalities (swisstopo boundaries) are kept. La Chaux-de-Fonds has no `bfs`: the déchèterie Intercommunale
+municipalities (swisstopo boundaries) are kept. With `skip_only` points which take only these types are skipped, too. La Chaux-de-Fonds has no `bfs`: the déchèterie Intercommunale
 du Crêt-du-Locle is in Le Locle (zip code 2400), but serves La Chaux-de-Fonds.
 
 Not run by generate_csvs.sh: run it manually to update csv/<region>/<region>_stationen.csv.
@@ -158,6 +158,11 @@ REGIONS = {
     'st-silvester': {'slug': 'St-Silvester-Gemeinde-St-Silvester', 'bfs': [2303]},
     'tentlingen': {'slug': 'Tentlingen'},  # gemeinsame Sammelstelle mit Giffers, deshalb ohne bfs
     'val-terbi': {'slug': 'Val-Terbi-Vicques', 'bfs': [6730]},
+    # Gruppe 5 (Freiburg)
+    # Bulle: rund 100 Container für Kehrichtsäcke und Papier an der Strasse, keine Sammelstellen
+    'bulle': {'slug': 'Bulle-Bulle-Nord', 'bfs': [2125], 'skip_only': {'paper', 'cardboard'}},
+    'courtepin': {'slug': 'Courtepin-Courtepin-francais', 'bfs': [2254]},
+    'saint-aubin-fr': {'slug': 'Saint-Aubin', 'bfs': [2041]},
 }
 
 CANS = {'Aluminium et boîtes de conserve', 'Aluminium', 'Boîtes de conserve (fer-blanc / tôle d’acier)'}
@@ -259,9 +264,9 @@ def station(region, point):
     }
 
 
-def is_station(point):
+def is_station(point, skip_only=()):
     types = {t for t in STATION_TYPES if point['kinds'] & MATERIALS[t]}
-    return bool(types - {'organic'})
+    return bool(types - {'organic', *skip_only})
 
 
 def generate_stations(region):
@@ -273,7 +278,7 @@ def generate_stations(region):
     rows = []
     for point in points:
         # first the cheap check on the materials, then the municipality
-        if not is_station(point):
+        if not is_station(point, options.get('skip_only', ())):
             continue
         if options.get('bfs') and not in_municipality(point, options['bfs']):
             log.info(f"{region}: skip {point['kind']} {point['name']} (outside of {options['bfs']})")

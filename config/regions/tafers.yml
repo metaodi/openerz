@@ -1,0 +1,48 @@
+region: tafers
+name: Tafers
+canton: FR
+bfs: 2306
+area_label: Ortsteil und Zone
+places: [Alterswil, St. Antoni]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Tafers: Abfallkalender 2027 (PDF pro Ortsteil), https://www.tafers.ch/_rtr/publikation_653926
+# Tafers: jeden Montag, an Feiertagen Dienstag (30.3., 18.5., 2.11. laut PDF).
+# Alterswil und St. Antoni dienstags: Zone 1 wöchentlich («an Feiertagen Mittwoch», 2027 fällt kein Feiertag auf einen Dienstag),
+# Zone 2 alle zwei Wochen, Zone 3 (nur Alterswil) am ersten Dienstag des Monats. Die Zonen sind Strassen auf dem Routenplan im PDF.
+# Häckseldienst: nur auf Voranmeldung, ab Woche 11 und Woche 44 «bis fertig», ohne feste Daten, deshalb nicht erfasst.
+# Grüngut, Papier und Karton nur über die Sammelstellen.
+collections:
+  waste:
+    - area: Tafers
+      zip: 1712
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+    - area: Alterswil Zone 1
+      zip: 1715
+      schedule:
+        - weekly every Tuesday
+      holiday_replacement: next day
+    - area: Alterswil Zone 2
+      zip: 1715
+      schedule:
+        - every other Tuesday from 2027-01-05 until 2027-12-31
+    - area: Alterswil Zone 3
+      zip: 1715
+      schedule:
+        - every first Tuesday of the month
+    - area: St. Antoni Zone 1
+      zip: 1713
+      schedule:
+        - weekly every Tuesday
+      holiday_replacement: next day
+    - area: St. Antoni Zone 2
+      zip: 1713
+      schedule:
+        - every other Tuesday from 2027-01-05 until 2027-12-31
+
+exclude:
+  - holidays

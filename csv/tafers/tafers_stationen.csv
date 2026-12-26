@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"tafers",1712,"Sammelplatz Tannweg, Tafers",True,True,True,True,True,True,True,True,True,True,True,True,"Tannweg 14, 1712 Tafers. November bis März: Mi 15.00-18.00, Fr 14.30-18.00, Sa 9.00-11.30 Uhr; April bis Oktober: Mo 17.30-18.30, Mi 15.30-18.30, Fr 14.30-18.00, Sa 9.00-11.30 Uhr"
+"tafers",1713,"Sammelstelle Burgbühl, St. Antoni",True,True,True,True,True,True,True,True,True,True,True,False,"Burgbühl 54b, 1713 St. Antoni. Mo-Fr 8.00-11.30 und 13.30-19.00, Sa 8.00-16.00 Uhr"
+"tafers",1715,"Sammelstelle beim Mehrzweckgebäude, Alterswil",True,True,True,True,True,False,False,False,True,True,True,,"Oberdorfstrasse 19, 1715 Alterswil. Mo-Fr 8.00-11.30 und 13.30-19.00, Sa 8.00-16.00 Uhr. Auch Milchflaschen"
+"tafers",1712,"Entsorgungscenter Küffer AG, Galteren",True,True,True,True,True,True,True,True,False,True,True,True,"Galteren 21, 1712 Tafers"
+"tafers",1715,"Entsorgungscenter Angelo Raetzo AG, Alterswil",True,True,True,True,True,True,True,True,False,True,True,True,"Schlossacher 10, 1715 Alterswil"
+"tafers",1712,"Andrey AG, Tafers",False,False,False,False,False,False,True,True,False,False,False,False,"Mariahilfstrasse 51, 1712 Tafers"
+"tafers",1712,"Sammelcontainer Landi Tafers",,,,True,,,,,,,,,"Landi Tafers, 1712 Tafers. Altkleider und Schuhe"

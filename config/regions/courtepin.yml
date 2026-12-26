@@ -1,0 +1,206 @@
+region: courtepin
+name: Courtepin
+canton: FR
+bfs: 2254
+area_label: nach Dorf
+places: [Barberêche, Courtaman, Pensier, Villarepos, Wallenried]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Courtepin (Kanton Freiburg): «Plan de ramassage des déchets 2027», ein PDF pro Dorf (Haldimann AG),
+# https://courtepin.ch/gestion-des-dechets/ -> https://courtepin.ch/wp-content/uploads/2026/12/Plan-de-ramassage-<Dorf>-2027-fr.pdf
+# Die Symbole wurden mit pdfplumber Feld für Feld ausgelesen, rote Felder sind Ersatztermine.
+# Ordures ménagères (nur Container) alle zwei Wochen. In Barberêche, Villarepos und Wallenried werden die Objets encombrants
+# am gleichen Tag mitgenommen, in Courtaman und Courtepin einmal pro Monat (Di). Déchets verts: Datumslisten.
+# Wochentage der Ersatztermine sind im PDF uneinheitlich (vor oder nach dem Feiertag).
+collections:
+  waste:
+    - area: Barberêche
+      zip: 1783
+      schedule:
+        - every other Friday from 2027-01-15 until 2027-12-31
+      exclude: [holidays]
+      holiday_replacement: previous day
+    - area: Courtaman
+      zip: 1791
+      schedule:
+        - every other Friday from 2027-01-15 until 2027-12-31
+      exclude: [holidays]
+      holiday_replacement: previous day
+    - area: Courtepin
+      zip: 1784
+      schedule:
+        - every other Friday from 2027-01-08 until 2027-12-31
+    - area: Villarepos
+      zip: 1583
+      schedule:
+        - every other Wednesday from 2027-01-06 until 2027-12-31
+        - 2027-12-07 # Ersatz für Immaculée Conception
+      exclude: [2027-12-08]
+    - area: Wallenried
+      zip: 1784
+      schedule:
+        - every other Thursday from 2027-01-07 until 2027-12-31
+      exclude: [holidays]
+      holiday_replacement: next day
+  bulky_goods:
+    - area: Barberêche
+      zip: 1783
+      schedule:
+        - every other Friday from 2027-01-15 until 2027-12-31
+      exclude: [holidays]
+      holiday_replacement: previous day
+    - area: Courtaman
+      zip: 1791
+      schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-04-06
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-09
+        - 2027-12-07
+    - area: Courtepin
+      zip: 1784
+      schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-04-06
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-09
+        - 2027-12-07
+    - area: Villarepos
+      zip: 1583
+      schedule:
+        - every other Wednesday from 2027-01-06 until 2027-12-31
+        - 2027-12-07 # Ersatz für Immaculée Conception
+      exclude: [2027-12-08]
+    - area: Wallenried
+      zip: 1784
+      schedule:
+        - every other Thursday from 2027-01-07 until 2027-12-31
+      exclude: [holidays]
+      holiday_replacement: next day
+  organic:
+    - area: Barberêche
+      zip: 1783
+      schedule:
+        - 2027-01-08
+        - 2027-02-26
+        - 2027-03-24
+        - 2027-04-23
+        - 2027-05-10
+        - 2027-05-21
+        - 2027-06-04
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-10-22
+        - 2027-11-05
+        - 2027-11-19
+        - 2027-12-03
+    - area: Courtaman
+      zip: 1791
+      schedule:
+        - 2027-01-18
+        - 2027-02-22
+        - 2027-03-22
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-18
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-02
+        - 2027-11-15
+        - 2027-12-13
+    - area: Courtepin
+      zip: 1784
+      schedule:
+        - 2027-01-18
+        - 2027-02-22
+        - 2027-03-22
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-18
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-02
+        - 2027-11-15
+        - 2027-12-13
+    - area: Villarepos
+      zip: 1583
+      schedule:
+        - 2027-01-08
+        - 2027-02-26
+        - 2027-03-24
+        - 2027-04-23
+        - 2027-05-10
+        - 2027-05-21
+        - 2027-06-04
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-10-22
+        - 2027-11-05
+        - 2027-11-19
+        - 2027-12-03
+    - area: Wallenried
+      zip: 1784
+      schedule:
+        - 2027-01-18
+        - 2027-02-22
+        - 2027-03-22
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-18
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-02
+        - 2027-11-15
+        - 2027-12-13

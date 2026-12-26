@@ -606,6 +606,10 @@ docs/**/*.quarto_ipynb
 !csv/wildhaus-alt-st-johann/wildhaus-alt-st-johann_stationen.csv
 !csv/gams/gams_stationen.csv
 !csv/buchs-ag/buchs-ag_stationen.csv
+!csv/bulle/bulle_stationen.csv
+!csv/courtepin/courtepin_stationen.csv
+!csv/saint-aubin-fr/saint-aubin-fr_stationen.csv
+!csv/tafers/tafers_stationen.csv
 !csv/windisch/windisch_stationen.csv
 !csv/mellingen/mellingen_stationen.csv
 !csv/obfelden/obfelden_stationen.csv

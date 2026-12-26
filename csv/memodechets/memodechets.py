@@ -544,6 +544,17 @@ municipalities = {
             {'slug': 'Val-Terbi-Vicques', 'area': 'Vicques'},
         ],
     },
+    # Gruppe 5 (Freiburg)
+    'bulle': {
+        'zip': '1630',
+        # Secteur A (Bulle Nord) und B (Bulle Sud / La Tour-de-Trême) haben 2027 genau die gleichen Termine (App und PDF)
+        'tours': [{'slug': 'Bulle-Bulle-Nord'}],
+    },
+    'saint-aubin-fr': {
+        'zip': '1566',
+        # 33: Öffnungszeiten der Encombrants-Mulde in der Déchèterie, keine Abfuhr
+        'tours': [{'slug': 'Saint-Aubin', 'skip_types': [33]}],
+    },
 }
 
 # TypeDechetId -> waste_type, 0 sind Feiertage
@@ -568,8 +579,8 @@ multi_type_map = {
     11: ('paper', 'cardboard'),
 }
 # keine Abfuhr oder keine Abfallart: Déchèterie (99), Conteneur 800 litres (128), Molok (111), Verre (19),
-# Déchets inertes (7), ...
-ignored_types = {99, 128, 111, 29, 30, 7, 112, 123, 16, 120, 19}
+# Déchets inertes (7), Plantes à incinérer (114), ...
+ignored_types = {99, 128, 111, 29, 30, 7, 112, 123, 16, 120, 19, 114}
 
 
 def zone_slugs(commune):

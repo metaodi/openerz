@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(741);
-            response.result.result.length.should.equal(741);
+            response.result._metadata.total_count.should.equal(745);
+            response.result.result.length.should.equal(745);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -343,6 +343,7 @@ describe('make sure the server is running (test.api)', function() {
                 'buerglen-tg',
                 'buerglen-ur',
                 'buetschwil-ganterschwil',
+                'bulle',
                 'buochs',
                 'burgdorf',
                 'bussnang',
@@ -367,6 +368,7 @@ describe('make sure the server is running (test.api)', function() {
                 'court',
                 'courtedoux',
                 'courtelary',
+                'courtepin',
                 'cremines',
                 'cressier-ne',
                 'dachsen',
@@ -770,6 +772,7 @@ describe('make sure the server is running (test.api)', function() {
                 's-chanf',
                 'sachseln',
                 'saicourt',
+                'saint-aubin-fr',
                 'saint-brais',
                 'saint-leonard',
                 'saint-maurice',
@@ -862,6 +865,7 @@ describe('make sure the server is running (test.api)', function() {
                 'sursee',
                 'surses',
                 'taegerwilen',
+                'tafers',
                 'tamins',
                 'tavannes',
                 'tentlingen',
