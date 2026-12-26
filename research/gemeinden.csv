@@ -189,7 +189,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4310,Koblenz,AG,Zurzach,1835,5322,Gemeinde,,offen,,,,,
 4311,Leibstadt,AG,Zurzach,1639,5325,Gemeinde,,offen,,,,,
 4312,Lengnau (AG),AG,Zurzach,2944,5426,Gemeinde,,recherchiert,https://www.lengnau-ag.ch/abfallsammlung,html,i-web,,"[Claude 26.12.2026] Nur Regeltexte ohne Jahr, kein Kalender 2027 gefunden. Im Januar erneut prüfen."
-4313,Leuggern,AG,Zurzach,2442,5316 5317,Gemeinde,,recherchiert,https://www.leuggern.ch/abfallsammlung,html,i-web,,"[Claude 26.12.2026] Tabelle /abfallsammlung mit Terminen 2027 (Kehricht, Grüngut u.a.). Noch nicht übernommen."
+4313,Leuggern,AG,Zurzach,2442,5316 5317,Gemeinde,leuggern,integriert,https://www.leuggern.ch/abfallsammlung,html,i-web,,"[Claude 26.12.2026] Kehricht und Grüngut 2027 aus der Tabelle /abfallsammlung. Zu prüfen: Papier/Karton, Häckseldienst, Textilsammlung 2027 noch nicht publiziert (nur Entsorgungsplan 2026, /_doc/6366977), beim Update nachtragen; Klein-/Grobsperrgut laut Plan 2026 mit dem Kehricht, nicht als bulky_goods erfasst; Kleidercontainer (Garage Meisel, Altes Michhüsli Gippingen, Hauptstrasse 39) nur im Plan 2026, nicht als Stationen erfasst; Häfeli-Brügger (Klingnau) nicht als Station von Leuggern; config-zip nur 5316."
 4314,Mellikon,AG,Zurzach,227,5465,Gemeinde,,offen,,,,,
 4318,Schneisingen,AG,Zurzach,1551,5425,Gemeinde,,offen,,,,,
 4319,Siglistorf,AG,Zurzach,871,5462,Gemeinde,,offen,,,,,

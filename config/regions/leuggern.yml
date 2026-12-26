@@ -1,0 +1,36 @@
+region: leuggern
+name: Leuggern
+canton: AG
+bfs: 4313
+zip: 5316
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Leuggern, Bezirk Zurzach.
+# Quelle: Tabelle https://www.leuggern.ch/abfallsammlung (Termine bis 30.12.2027, abgerufen 26.12.2026).
+# Kehricht: jeden Mittwoch (52 Termine, kein Feiertag fällt auf einen Mittwoch).
+# Grüngut: donnerstags, von Januar bis März und im Dezember meist alle zwei Wochen, sonst wöchentlich;
+# Auffahrt -> Fr 7.5., Fronleichnam -> Fr 28.5.
+# Für Papier/Karton, Häckseldienst und Textilien sind noch keine Daten 2027 publiziert.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bis 7.00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - every Thursday from 2027-04-01 until 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+      exclude:
+        - holidays
+      holiday_replacement: next day
+      description: "Bis 7.00 Uhr"
