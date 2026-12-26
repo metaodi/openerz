@@ -629,3 +629,7 @@ docs/**/*.quarto_ipynb
 !csv/sarmenstorf/sarmenstorf_stationen.csv
 !csv/fahrwangen/fahrwangen_stationen.csv
 !csv/dintikon/dintikon_stationen.csv
+!csv/oberentfelden/oberentfelden_stationen.csv
+!csv/safenwil/safenwil_stationen.csv
+!csv/schafisheim/schafisheim_stationen.csv
+!csv/othmarsingen/othmarsingen_stationen.csv
