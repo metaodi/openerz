@@ -563,3 +563,4 @@ docs/**/*.quarto_ipynb
 !csv/zeiningen/zeiningen_stationen.csv
 !csv/bad-ragaz/bad-ragaz_stationen.csv
 !csv/pfaefers/pfaefers_stationen.csv
+!csv/vilters-wangs/vilters-wangs_stationen.csv
