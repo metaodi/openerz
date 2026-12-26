@@ -1,4 +1,4 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"schwarzenberg",6103,"Dorf Kirchweg 1",True,True,True,True,"Kirchweg 1, 6103 Schwarzenberg LU"
-"schwarzenberg",6103,"Lifelen",False,True,True,False,"Lifelen, 6103 Schwarzenberg LU"
-"schwarzenberg",6013,"Parkplatz Fuchsbühl",False,True,True,True,"Fuchsbühl, 6013 Eigenthal"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schwarzenberg",6103,"Dorf Kirchweg 1",True,True,True,True,True,False,False,False,False,False,True,False,"Kirchweg 1, 6103 Schwarzenberg LU"
+"schwarzenberg",6103,"Lifelen",False,True,True,False,True,False,False,False,False,False,True,False,"Lifelen, 6103 Schwarzenberg LU"
+"schwarzenberg",6013,"Parkplatz Fuchsbühl",False,True,True,True,True,False,False,False,False,False,False,False,"Fuchsbühl, 6013 Eigenthal"

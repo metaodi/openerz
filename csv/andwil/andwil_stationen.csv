@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"andwil",9204,"Werkhof Wilen Wilenstrasse",False,True,True,True,"Wilenstrasse, 9204 Andwil SG"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"andwil",9204,"Werkhof Wilen Wilenstrasse",False,True,True,True,True,False,False,False,True,False,False,False,"Wilenstrasse, 9204 Andwil SG"

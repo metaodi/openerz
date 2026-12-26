@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"pery-la-heutte",2604,"Eco-point La Heutte - Place du Lion d'Or",False,True,True,True,"Eco-point, bei Route de Sonceboz 2b, Péry-La Heutte (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
-"pery-la-heutte",2603,"Eco-point Péry - Maison communale",True,True,True,True,"Eco-point, bei Grand'Rue 54, Péry-La Heutte (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"pery-la-heutte",2604,"Eco-point La Heutte - Place du Lion d'Or",False,True,True,True,True,False,False,False,False,True,True,False,"Eco-point, bei Route de Sonceboz 2b, Péry-La Heutte (Aluminium et boîtes de conserve, PET, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"
+"pery-la-heutte",2603,"Eco-point Péry - Maison communale",True,True,True,True,True,False,False,False,False,True,True,False,"Eco-point, bei Grand'Rue 54, Péry-La Heutte (Aluminium et boîtes de conserve, Huiles minérales et végétales, PET, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

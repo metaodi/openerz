@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"belprahon",2744,"Eco-point Vers l'ancien Stand",False,True,True,False,"Eco-point (Aluminium et boîtes de conserve, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"belprahon",2744,"Eco-point Vers l'ancien Stand",False,True,True,False,True,False,False,False,False,True,False,False,"Eco-point (Aluminium et boîtes de conserve, PET, Verre)"

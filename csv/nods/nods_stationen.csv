@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"nods",2518,"Déchèterie Route de Lignières 22",True,True,True,True,"Déchèterie, bei Route de Lignières 22, Nods (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"nods",2518,"Déchèterie Route de Lignières 22",True,True,True,True,True,False,False,True,False,True,True,False,"Déchèterie, bei Route de Lignières 22, Nods (Aluminium et boîtes de conserve, Carton propre, Huiles minérales et végétales, PET, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

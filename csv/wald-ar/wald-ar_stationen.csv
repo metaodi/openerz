@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"wald-ar",9044,"hinter Spar Supermarkt Dorf 36",True,True,True,True,"Dorf 36, 9044 Wald AR"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"wald-ar",9044,"hinter Spar Supermarkt Dorf 36",True,True,True,True,True,False,False,False,False,False,True,False,"Dorf 36, 9044 Wald AR"

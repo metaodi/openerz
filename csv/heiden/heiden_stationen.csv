@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"heiden",9410,"Badstrasse",True,True,True,True,"Badstrasse, 9410 Heiden"
-"heiden",9410,"Obereggerstrasse",True,True,True,True,"Obereggerstrasse, 9410 Heiden"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"heiden",9410,"Badstrasse",True,True,True,True,True,False,False,False,False,False,True,False,"Badstrasse, 9410 Heiden"
+"heiden",9410,"Obereggerstrasse",True,True,True,True,True,False,False,False,False,False,True,True,"Obereggerstrasse, 9410 Heiden"

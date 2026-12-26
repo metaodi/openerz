@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"courtedoux",2905,"Déchèterie Eco-point La Grétche",True,True,True,True,"Déchèterie (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"courtedoux",2905,"Déchèterie Eco-point La Grétche",True,True,True,True,True,True,True,True,False,False,False,False,"Déchèterie (Aluminium et boîtes de conserve, Carton propre, Ferraille (objets métalliques), Huiles minérales et végétales, Papier, Textiles et chaussures, Verre)"

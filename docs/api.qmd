@@ -50,7 +50,7 @@ https://openerz.metaodi.ch/api/calendar.json?region=horgen&area=b&types=paper&ty
 | `/api/parameter/regions` | Alle verfügbaren Gemeinden (nur die Werte für `region`) |
 | `/api/parameter/areas?region=…` | Gebiete einer Gemeinde |
 | `/api/parameter/types?region=…` | Abfallarten einer Gemeinde |
-| `/api/stations.json` | Sammelstellen (Glas, Metall, Öl, Textilien) |
+| `/api/stations.json` | [Sammelstellen](#sammelstellen) (Glas, Metall, Öl, Textilien und weitere) |
 
 Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewählt werden (`application/json`, `text/calendar` oder `application/pdf`).
 
@@ -85,6 +85,30 @@ Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewäh
 | `oekibus` | Ökibus (Dübendorf, Bassersdorf) |
 
 Nicht alle Abfallarten gibt es in allen Gemeinden – `/api/parameter/types?region=…` liefert die verfügbaren.
+
+### Sammelstellen
+
+`/api/stations.json` liefert pro Sammelstelle im Feld `kind`, was sie annimmt. Jede Art lässt sich auch als Filter verwenden,
+z.B. `/api/stations.json?region=zug&batteries=true`.
+
+| Wert | Bedeutung |
+|------|-----------|
+| `glass` | Glas |
+| `oil` | Altöl |
+| `textile` | Textilien |
+| `metal` | Metall (Oberbegriff für `cans` und `scrap_metal`) |
+| `cans` | Aluminium, Dosen, Weissblech |
+| `scrap_metal` | Altmetall |
+| `paper` | Altpapier |
+| `cardboard` | Karton |
+| `organic` | Grüngut / Bioabfall |
+| `pet` | PET-Getränkeflaschen |
+| `batteries` | Batterien |
+| `plastic` | Kunststoff |
+
+`true` heisst, die Sammelstelle nimmt die Art an, `false`, sie nimmt sie nicht an. Ausser bei `glass`, `oil`, `textile` und `metal`
+kann der Wert auch `null` sein: Dann ist nicht bekannt, ob die Art angenommen wird. Filter mit `true` oder `false` liefern
+diese Sammelstellen nicht. Erfasst sind Sammelstellen der Gemeinden, in der Regel nicht die Rücknahme in Läden.
 
 ## Beispiele
 

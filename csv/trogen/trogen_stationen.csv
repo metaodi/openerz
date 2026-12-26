@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"trogen",9043,"Sammelcontainer hinter der Kirche",True,True,True,True,"9043 Trogen"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"trogen",9043,"Sammelcontainer hinter der Kirche",True,True,True,True,True,False,False,False,False,False,True,False,"9043 Trogen"

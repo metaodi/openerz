@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"hospental",6493,"Beim Mehrzweckgebäude",True,True,True,True,"6493 Hospental"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hospental",6493,"Beim Mehrzweckgebäude",True,True,True,True,True,False,False,False,False,False,False,False,"6493 Hospental"

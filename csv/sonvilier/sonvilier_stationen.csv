@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"sonvilier",2610,"Eco-point Ecole Les Pruats Mont-Soleil",False,True,True,False,"Eco-point, bei Aux Pruats 35a, Sonvilier (Aluminium et boîtes de conserve, Verre)"
-"sonvilier",2615,"Eco-point Sonvilier - Rue des Brues 3",False,True,True,True,"Eco-point, bei Rue des Brues 4, Sonvilier (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"sonvilier",2610,"Eco-point Ecole Les Pruats Mont-Soleil",False,True,True,False,True,False,True,True,False,True,False,False,"Eco-point, bei Aux Pruats 35, Sonvilier (Aluminium et boîtes de conserve, PET, Papier et carton, Verre)"
+"sonvilier",2615,"Eco-point Sonvilier - Rue des Brues 3",False,True,True,True,True,False,True,True,False,True,False,False,"Eco-point, bei Rue des Brues 2, Sonvilier (Aluminium et boîtes de conserve, PET, Papier et carton, Textiles et chaussures, Verre)"

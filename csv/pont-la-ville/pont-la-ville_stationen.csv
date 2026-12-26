@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"pont-la-ville",1649,"Déchetterie Déchetterie du centre communal",False,True,True,True,"Déchetterie, bei Route de Treyvaux 2a, Pont-la-Ville (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"pont-la-ville",1649,"Déchetterie Déchetterie du centre communal",True,True,True,True,True,False,False,False,False,True,True,False,"Déchetterie, bei Route de Treyvaux 2a, Pont-la-Ville (Aluminium et boîtes de conserve, Huiles minérales, Huiles végétales, PET, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

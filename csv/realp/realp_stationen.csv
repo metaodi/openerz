@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"realp",6491,"Bahnhofstrasse",False,True,True,False,"Bahnhofstrasse, 6491 Realp"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"realp",6491,"Bahnhofstrasse",False,True,True,False,True,False,False,False,False,False,False,False,"Bahnhofstrasse, 6491 Realp"

@@ -22,6 +22,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from openerzpy import download as dl
 from openerzpy import csv_file
+from openerzpy.stations import RECYCLING_MAP_MATERIALS
 
 
 __location__ = os.path.realpath(
@@ -71,13 +72,7 @@ regions = {
     'Weggis': 'weggis',
 }
 
-# materials (slug on recycling-map.ch) of the station types of OpenERZ
-materials = {
-    'oil': {'altoel'},
-    'glass': {'glas'},
-    'metal': {'aluminium', 'stahlblech', 'metalle'},
-    'textile': {'textilien'},
-}
+materials = RECYCLING_MAP_MATERIALS
 
 
 def detail(point_id):
@@ -121,7 +116,11 @@ def station(point):
     if re.match(r'(Ökihof|Recyclingcenter)\b', name):
         # according to the Merkblatt Ökihöfe REAL all Ökihöfe and the Recyclingcenter take
         # oil, glass, metal and textiles (recycling-map.ch misses oil for some of them)
-        types = {t: True for t in materials}
+        # the other types are only known if they are listed there
+        types = {
+            t: True if t in ('oil', 'glass', 'metal', 'textile') or listed else ''
+            for t, listed in types.items()
+        }
     return {
         'region': region,
         'zip': int(city['zip']) if city.get('zip') else '',

@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"schoenengrund",9105,"bei der Post Hauptstrasse",True,True,True,True,"Hauptstrasse, 9105 Schönengrund"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schoenengrund",9105,"bei der Post Hauptstrasse",True,True,True,True,True,False,False,False,False,False,True,False,"Hauptstrasse, 9105 Schönengrund"

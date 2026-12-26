@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"rehetobel",9038,"Parkplatz Gemeindezentrum St. Gallerstrasse",True,True,True,True,"St. Gallerstrasse, 9038 Rehetobel"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"rehetobel",9038,"Parkplatz Gemeindezentrum St. Gallerstrasse",True,True,True,True,True,False,False,False,False,False,True,False,"St. Gallerstrasse, 9038 Rehetobel"

@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"le-noirmont",2340,"Eco-point Centre, Rue de la Croix 8 (hangar voirie)",True,True,False,True,"Eco-point, bei Rue de la Croix 8a, Le Noirmont (Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"le-noirmont",2340,"Eco-point Centre, Rue de la Croix 8 (hangar voirie)",True,True,True,True,True,False,True,True,True,False,False,False,"Eco-point, bei Rue de la Croix 10a, Le Noirmont (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), Carton propre, Déchets compostables ménagers, Huiles minérales et végétales, Papier en vrac, Textiles et chaussures, Verre)"

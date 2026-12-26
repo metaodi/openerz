@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"vallon",1543,"Déchèterie Déchèterie de Grandcour",True,True,True,True,"Déchèterie (Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"vallon",1543,"Déchèterie Déchèterie de Grandcour",True,True,True,True,True,True,True,True,True,True,True,True,"Déchèterie (Aluminium, Déchets de jardin, Ferraille (objets métalliques), Flacons en plastique avec bouchon, Gazon, Huiles minérales et végétales, PET, Papier et carton, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"
