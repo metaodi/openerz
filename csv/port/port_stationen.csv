@@ -1,4 +1,4 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"port",2562,"Spittelplatz",False,True,True,True,"Spittelplatz (vis-à-vis Gemeindeverwaltung, Lohngasse 12), 2562 Port. Glas, Metall, Textilien, Batterien, Kaffeekapseln"
-"port",2562,"Trafostation Gummenstrasse",False,True,True,True,"Gummenstrasse 27, 2562 Port. Glas, Metall, Textilien, Batterien"
-"port",2562,"Mattenstrasse/Neumattstrasse",False,True,True,True,"Kreuzung Mattenstrasse/Neumattstrasse, 2562 Port. Glas, Metall, Textilien"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"port",2562,"Spittelplatz",False,True,True,True,True,True,False,False,False,False,True,False,"Spittelplatz (vis-à-vis Gemeindeverwaltung, Lohngasse 12), 2562 Port. Glas, Metall, Textilien, Batterien, Kaffeekapseln"
+"port",2562,"Trafostation Gummenstrasse",False,True,True,True,True,True,False,False,False,False,True,False,"Gummenstrasse 27, 2562 Port. Glas, Metall, Textilien, Batterien"
+"port",2562,"Mattenstrasse/Neumattstrasse",False,True,True,True,True,True,False,False,False,False,False,False,"Kreuzung Mattenstrasse/Neumattstrasse, 2562 Port. Glas, Metall, Textilien"

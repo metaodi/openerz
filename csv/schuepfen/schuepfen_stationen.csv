@@ -1,4 +1,4 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"schuepfen",3054,"Werkhof",True,True,True,True,"Ziegeleistrasse 11, 3054 Schüpfen. Glas, Aluminium, Konservendosen, Kleider und Schuhe werktags 7.00-20.00 Uhr. Öl: Speise- und Mineralöl. Metall: Weissblech-, Stahl- und Aludosen"
-"schuepfen",3054,"Badiparkplatz",False,True,True,True,"Badiparkplatz, Schüpfen. Glas, Aluminium, Konservendosen, Kleider und Schuhe werktags 7.00-20.00 Uhr. Metall: Weissblech-, Stahl- und Aludosen"
-"schuepfen",3054,"Landi Schüpfen",False,True,True,True,"Landi Schüpfen. Glas, Aluminium, Konservendosen, Kleider und Schuhe werktags 7.00-20.00 Uhr. Metall: Weissblech-, Stahl- und Aludosen"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schuepfen",3054,"Werkhof",True,True,True,True,True,False,False,False,False,False,True,True,"Ziegeleistrasse 11, 3054 Schüpfen. Glas, Aluminium, Konservendosen, Kleider und Schuhe werktags 7.00-20.00 Uhr. Öl: Speise- und Mineralöl. Metall: Weissblech-, Stahl- und Aludosen"
+"schuepfen",3054,"Badiparkplatz",False,True,True,True,True,False,False,False,False,False,True,False,"Badiparkplatz, Schüpfen. Glas, Aluminium, Konservendosen, Kleider und Schuhe werktags 7.00-20.00 Uhr. Metall: Weissblech-, Stahl- und Aludosen"
+"schuepfen",3054,"Landi Schüpfen",False,True,True,True,True,False,False,False,False,False,True,False,"Landi Schüpfen. Glas, Aluminium, Konservendosen, Kleider und Schuhe werktags 7.00-20.00 Uhr. Metall: Weissblech-, Stahl- und Aludosen"

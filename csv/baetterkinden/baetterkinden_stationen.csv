@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"baetterkinden",3315,"Sammelstelle Saal Anlage Bätterkinden",False,True,True,True,"Areal der Saal Anlage, Landshutstrasse 27 (Sammelcontainer tagsüber zugänglich)"
-"baetterkinden",3315,"Sammelstelle Schulhaus Kräiligen",False,True,True,True,"Schulhaus Kräiligen (Sammelcontainer tagsüber zugänglich)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"baetterkinden",3315,"Sammelstelle Saal Anlage Bätterkinden",False,True,True,True,True,False,False,False,False,False,False,False,"Areal der Saal Anlage, Landshutstrasse 27 (Sammelcontainer tagsüber zugänglich)"
+"baetterkinden",3315,"Sammelstelle Schulhaus Kräiligen",False,True,True,True,True,False,False,False,False,False,False,False,"Schulhaus Kräiligen (Sammelcontainer tagsüber zugänglich)"
