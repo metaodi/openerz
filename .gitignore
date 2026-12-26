@@ -643,3 +643,4 @@ docs/**/*.quarto_ipynb
 !csv/gebenstorf/gebenstorf_stationen.csv
 !csv/koelliken/koelliken_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
+!csv/niederrohrdorf/niederrohrdorf_stationen.csv
