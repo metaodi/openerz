@@ -172,17 +172,15 @@ collections:
       schedule:
         - 2027-12-27
 
+  # Papier gemäss Website (https://www.trimbach.ch/abfallkalender): das PDF nennt Do 11.3. und Do 8.7. statt Mi 10.3.
+  # und Mi 7.7., alle anderen Papiersammlungen sind mittwochs.
   paper:
     - schedule:
+        - 2027-03-10
         - 2027-05-05
+        - 2027-07-07
         - 2027-09-08
         - 2027-11-10
-    - description: "Datum gemäss Abfallkalender (PDF); die Website der Gemeinde nennt den 10.03."
-      schedule:
-        - 2027-03-11
-    - description: "Datum gemäss Abfallkalender (PDF); die Website der Gemeinde nennt den 07.07."
-      schedule:
-        - 2027-07-08
 
   cardboard:
     - schedule:
