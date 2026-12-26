@@ -9,19 +9,23 @@ end_date: 2027-12-31
 status: done
 
 # Zollikofen (PLZ 3052, Gemeinde BFS 361). Entsorger im Auftrag der Gemeinde: Schwendimann AG.
-# Quelle: Abfallkalender 2027 der Schwendimann AG, https://schwendimann.ch/entsorgung-zollikofen/
-# (Terminliste und Abfuhr-Ratgeber, abgerufen am 26.12.2026). Alle Termine 2027 dagegen abgeglichen.
-# Die Gemeindeseite https://www.zollikofen.ch/abfalldaten war nicht abrufbar.
-# Kehricht und Sperrgut: Montag und Freitag. Neujahr (Fr 1.1.), Ostermontag (29.3.) und Pfingstmontag (17.5.) entfallen
-# ohne Ersatz, Karfreitag (26.3.) wird auf Sa 27.3. verschoben. 24.12. und 31.12. werden normal abgeholt.
+# Quellen (abgerufen am 26.12.2026):
+# - Regeln und Ausfälle 2027: https://www.zollikofen.ch/abfalldaten
+# - Papier/Karton 2027 (PDF «Papierabfuhrdaten 2027»): https://www.zollikofen.ch/_doc/7441114
+# - Strassenzuteilung Papier: https://www.zollikofen.ch/_docn/4057208/Papierabfuhr_nach_Strassennamen.pdf
+# - Terminliste (auch Häckseldienst Herbst): https://schwendimann.ch/entsorgung-zollikofen/
+# Kehricht und Sperrgut: Montag und Freitag. Neujahr (Fr 1.1.) und Pfingstmontag (17.5.) entfallen ohne Ersatz,
+# Karfreitag (26.3.) und Ostermontag (29.3.) werden auf Sa 27.3. verlegt. 24.12. und 31.12. werden normal abgeholt.
 # Grüngut: Mittwoch, im Januar, Februar und Dezember alle zwei Wochen, von März bis November wöchentlich.
-# Papier und Karton: Dienstag alle zwei Wochen, abwechselnd «Oberer Gemeindeteil» (bei der Gemeinde Zone A) und
-# «Unterer Gemeindeteil» (Zone B). Strassenzuteilung:
-# https://www.zollikofen.ch/_docn/4057208/Papierabfuhr_nach_Strassennamen.pdf
-# Häckseldienst: freitags, gestaffelt nach den Häckselzonen 1.-3. Teil (Zonenplan:
-# https://www.zollikofen.ch/abfallarten/2687). Die Zuordnung der Strassen ist hier nicht erfasst, deshalb gelten die
-# Termine für beide Gebiete und die Zone steht in der Beschreibung.
-# Bereitstellung bis 06:00 Uhr (Häckselgut 07:00 Uhr) an den offiziellen Kehrichtstandplätzen.
+# Papier und Karton: Dienstag alle zwei Wochen. «Oberer Gemeindeteil» (Teil A) ab 5.1., «Unterer Gemeindeteil»
+# (Teil B) ab 12.1. Das Gebiet ergibt sich aus der Strasse (Strassenliste, siehe oben), bei Bernstrasse,
+# Häberlimatteweg, Kirchweg und Schulhausstrasse auch aus der Hausnummer.
+# Der Regeltext auf /abfalldaten (oberer Teil in geraden Wochen) gilt für 2027 nicht: Laut PDF 2027 liegt der obere
+# Teil in ungeraden Kalenderwochen (2026 hatte 53 Wochen).
+# Häckseldienst: freitags, gestaffelt nach den Häckselzonen A, B, C (nicht identisch mit den Papierteilen).
+# Die Zuordnung der Strassen ist nicht publiziert, deshalb gelten die Termine für beide Gebiete und die Zone steht
+# in der Beschreibung.
+# Bereitstellung bis 06:00 Uhr (Häckselgut 07:00 Uhr).
 collections:
   waste:
     - schedule: &waste
@@ -29,12 +33,14 @@ collections:
         - weekly every Friday
       holiday_replacement:
         Karfreitag: 2027-03-27
+        Ostermontag: 2027-03-27
       exclude: [holidays]
 
   bulky_goods:
     - schedule: *waste
       holiday_replacement:
         Karfreitag: 2027-03-27
+        Ostermontag: 2027-03-27
       exclude: [holidays]
 
   organic:
@@ -58,15 +64,15 @@ collections:
       schedule: *unten
 
   chipping_service:
-    - description: Häckseldienst 1. Teil, Zone gemäss Zonenplan der Gemeinde
+    - description: Häckseldienst Zone A
       schedule:
         - 2027-03-05
         - 2027-10-29
-    - description: Häckseldienst 2. Teil, Zone gemäss Zonenplan der Gemeinde
+    - description: Häckseldienst Zone B
       schedule:
         - 2027-03-12
         - 2027-11-05
-    - description: Häckseldienst 3. Teil, Zone gemäss Zonenplan der Gemeinde
+    - description: Häckseldienst Zone C
       schedule:
         - 2027-03-19
         - 2027-11-12
