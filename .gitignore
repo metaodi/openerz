@@ -586,3 +586,5 @@ docs/**/*.quarto_ipynb
 !csv/dornach/dornach_stationen.csv
 !csv/hofstetten-flueh/hofstetten-flueh_stationen.csv
 !csv/luterbach/luterbach_stationen.csv
+!csv/subingen/subingen_stationen.csv
+!csv/neuendorf/neuendorf_stationen.csv
