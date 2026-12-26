@@ -1,0 +1,65 @@
+region: oensingen
+name: Oensingen
+canton: SO
+bfs: 2407
+zip: 4702
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallmerkblatt 2027, https://www.oensingen.ch/_doc/7393051 (verlinkt auf https://www.oensingen.ch/abfallmerkblatt).
+# Kehricht und brennbares Sperrgut jeden Donnerstag, an Auffahrt und Fronleichnam am Freitag (laut Kalender).
+# Grüngut montags: Januar bis März und Dezember alle zwei Wochen, April bis November wöchentlich.
+# Ausnahmen laut Kalender: Mi 19.5. statt Pfingstmontag, Di 2.11. statt Allerheiligen, am 29.11. keine Sammlung
+# eingetragen. Die «Kompogas»-Samstage (Abgabe bei der Kompostieranlage) sind keine Abfuhr.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - weekly every Monday from April until end of November
+        - 2027-05-19
+        - 2027-11-02
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - holidays
+        - 2027-11-29
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-03-13
+        - 2027-06-12
+        - 2027-09-04
+        - 2027-11-06
+
+  chipping_service:
+    - schedule:
+        - 2027-04-12
+        - 2027-11-08
+      description: "Häckseldienst von Haus zu Haus, nur mit Anmeldung"
+
+  special:
+    - schedule:
+        - 2027-04-10
+      description: "Giftmobil, zentrale Sammelstelle Nordringstrasse 41, 08.00-12.00 Uhr"
