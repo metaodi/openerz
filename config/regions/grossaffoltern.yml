@@ -1,0 +1,74 @@
+region: grossaffoltern
+name: Grossaffoltern
+canton: BE
+bfs: 303
+area_label: Gebiet
+places: [Ammerzwil, Kosthofen, Ottiswil, Suberg, Vorimholz]
+zip: 3257
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Grossaffoltern (PLZ 3257, 3262).
+# Quelle (abgerufen am 26.12.2026): https://schwendimann.ch/entsorgung-grossaffoltern/
+# Die Schwendimann AG führt die Grünabfuhr durch; die übrigen Termine der Gemeindeabfuhren stehen auf derselben Seite.
+# Kehricht und Sperrgut: Donnerstag. Auffahrt (6.5.) wird verschoben, der Ersatztermin ist noch nicht publiziert
+# (Anzeiger Aarberg), deshalb ohne Ersatz ausgeschlossen.
+# Grüngut: Montag, Januar und Februar monatlich, ab März alle 14 Tage (Pfingstmontag -> Mi 19.5.).
+# Ein Abfuhrgebiet für die ganze Gemeinde.
+collections:
+  waste:
+    - schedule: &waste
+        - weekly every Thursday
+      description: "Kehricht frühestens am Vorabend an den Kehrichtsammelstellen bereitstellen"
+      exclude: [holidays]
+
+  bulky_goods:
+    - schedule: *waste
+      description: "Sperrgut mit Müve-Vignetten, zusammen mit dem Kehricht"
+      exclude: [holidays]
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-02-08
+        - every 2 weeks on Monday starting 2027-03-08 until 2027-12-13
+      holiday_replacement:
+        Pfingstmontag: 2027-05-19
+      exclude: [holidays]
+      description: "Container mit Jahresmarke bis 6.00 Uhr an der Abfuhrroute bereitstellen"
+
+  paper:
+    - schedule: &papier
+        - 2027-02-19
+        - 2027-05-14
+        - 2027-08-20
+        - 2027-11-12
+      description: "Gebündelt vor 7.00 Uhr an den Kehrichtsammelstellen"
+
+  cardboard:
+    - schedule: *papier
+      description: "Gebündelt vor 7.00 Uhr an den Kehrichtsammelstellen"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-04
+        - 2027-03-05
+      description: "Häckseldienst nur mit Anmeldung bis 26. Februar (Gartenbau Weibel), kostenpflichtig"
+    - schedule:
+        - 2027-04-08
+        - 2027-04-09
+      description: "Häckseldienst nur mit Anmeldung bis 2. April (Gartenbau Weibel), kostenpflichtig"
+    - schedule:
+        - 2027-06-17
+        - 2027-06-18
+      description: "Häckseldienst nur mit Anmeldung bis 11. Juni (Gartenbau Weibel), kostenpflichtig"
+    - schedule:
+        - 2027-11-18
+        - 2027-11-19
+      description: "Häckseldienst nur mit Anmeldung bis 12. November (Gartenbau Weibel), kostenpflichtig"
+
+  special:
+    - schedule:
+        - 2027-06-19
+      description: "Sonderabfall-Sammeltag (Farben, Lösungsmittel, Chemikalien, Medikamente), Ort und Zeit gemäss Publikation der Gemeinde"
