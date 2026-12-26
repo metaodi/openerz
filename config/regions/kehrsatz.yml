@@ -1,0 +1,93 @@
+region: kehrsatz
+name: Kehrsatz
+canton: BE
+bfs: 870
+zip: 3122
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 (PDF, 2 Seiten) der Gemeinde Kehrsatz
+# https://www.kehrsatz.ch/public/upload/assets/3712/Abfallkalender%202027.pdf?fp=1795685370735
+# Ein Gebiet. Hauskehricht und Sperrgut jeden Freitag; einzige genannte Ausnahme: Do 25.3. (vor Karfreitag).
+# Neujahr (Fr 1.1.2027) wird im Kalender nicht erwaehnt: kein Termin am Feiertag, kein Ersatz (Annahme).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-25
+      exclude: [holidays]
+      description: Bis 07.00 Uhr bereitstellen (Juni bis August bis 06.00 Uhr)
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-25
+      exclude: [holidays]
+      description: Bis 07.00 Uhr bereitstellen (Juni bis August bis 06.00 Uhr)
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-13
+        - 2027-10-20
+        - 2027-10-27
+        - 2027-11-03
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-08
+      description: "Bis 07.00 Uhr bereitstellen (Juni bis August bis 06.00 Uhr). Weihnachtsbäume: bei der Abfuhr im Januar gratis"
+  paper:
+    - schedule:
+        - 2027-01-25
+        - 2027-02-22
+        - 2027-03-22
+        - 2027-04-19
+        - 2027-05-12
+        - 2027-06-14
+        - 2027-07-12
+        - 2027-08-09
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-01
+        - 2027-11-29
+        - 2027-12-27
+      description: "Bis 07.00 Uhr bereitstellen (Juni bis August bis 06.00 Uhr)"
+  cardboard:
+    - schedule:
+        - 2027-01-25
+        - 2027-02-22
+        - 2027-03-22
+        - 2027-04-19
+        - 2027-05-12
+        - 2027-06-14
+        - 2027-07-12
+        - 2027-08-09
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-01
+        - 2027-11-29
+        - 2027-12-27
+      description: "Bis 07.00 Uhr bereitstellen (Juni bis August bis 06.00 Uhr)"
+  metal:
+    - schedule:
+        - 2027-04-08
+        - 2027-11-25
+      description: "Bis 07.00 Uhr bereitstellen (Juni bis August bis 06.00 Uhr)"

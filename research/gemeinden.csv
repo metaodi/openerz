@@ -480,7 +480,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 867,Gurzelen,BE,Thun,870,3663 3664,Gemeinde,,offen,,,,,
 868,Jaberg,BE,Bern-Mittelland,299,3629,Gemeinde,,offen,,,,,
 869,Kaufdorf,BE,Bern-Mittelland,1116,3126,Gemeinde,,offen,,,,,
-870,Kehrsatz,BE,Bern-Mittelland,4663,3122 3123,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Website lässt sich aus der Cloud-Umgebung nicht laden (www.kehrsatz.ch, HTTP 403), 2027 ungeklärt."
+870,Kehrsatz,BE,Bern-Mittelland,4663,3122 3123,Gemeinde,kehrsatz,integriert,https://www.kehrsatz.ch/public/upload/assets/3712/Abfallkalender%202027.pdf?fp=1795685370735,pdf,GOViS,,"[Claude 25.12.2026] Website lässt sich aus der Cloud-Umgebung nicht laden (www.kehrsatz.ch, HTTP 403), 2027 ungeklärt. Zu prüfen: Kalender 2027 (PDF) vom Benutzer geliefert (26.12.2026), Website weiterhin 403 aus der Cloud-Umgebung; Neujahr (Fr 1.1.2027) im Kalender nicht erwähnt, für Hauskehricht/Sperrgut kein Termin und kein Ersatz (Annahme); 24.12. und 31.12.2027 normal übernommen (keine Ausnahme genannt); Werkhof (Öl, Kleinmengen) ohne Adresse erfasst, PLZ 3122 angenommen; PLZ der Stationen über swisstopo; Entsorgungshof Zaugg Belp AG nicht erfasst (liegt nicht in Kehrsatz)."
 872,Kirchdorf (BE),BE,Bern-Mittelland,1859,3115 3116 3125 3126 3629,Gemeinde,,offen,,,,,
 877,Niedermuhlern,BE,Bern-Mittelland,513,3086 3087,Gemeinde,,offen,,,,,
 879,Riggisberg,BE,Bern-Mittelland,3078,3099 3128 3132 3664,Gemeinde,,offen,,,,,

@@ -542,3 +542,4 @@ docs/**/*.quarto_ipynb
 !csv/langnau-im-emmental/langnau-im-emmental_stationen.csv
 !csv/adelboden/adelboden_stationen.csv
 !csv/ins/ins_stationen.csv
+!csv/kehrsatz/kehrsatz_stationen.csv
