@@ -10,7 +10,8 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
   `area_type: street|zip`, `places`). API (`/api/regions.json`), Webseite, PDF-Kalender, Editor und
   `research/build_*.py` lesen sie von dort; es gibt keine separaten Listen mehr in `app.js` oder `lib/`.
 - Feiertage pro Kanton stehen in `config/holidays.yml` (PDF-Kalender und Regel-Editor). Weichen die Feiertage einer
-  Region vom Kanton ab (z.B. reformierte Bezirke des Aargaus ohne Fronleichnam), ersetzt die Liste `holidays` der
+  Region vom Kanton ab (z.B. reformierte Bezirke des Aargaus ohne Fronleichnam,
+  reformierte Freiburger Gemeinden wie Murten), ersetzt die Liste `holidays` der
   Region-Config (Namen aus `holidays.yml`) die des Kantons. In `exclude` (oben oder pro Sammlung) steht `holidays`
   für alle Feiertage der Region im Zeitraum, weitere Daten können dazukommen (z.B. `[holidays, 2027-10-02]`).
   Ersatztermine pro Sammlung mit `holiday_replacement` (Regel wie `next day`/`previous friday`/`none`, festes Datum,

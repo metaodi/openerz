@@ -88,7 +88,7 @@ holidays:
   - name: Mariä Empfängnis
     name_en: Immaculate Conception
     date: "12-08"
-    cantons: [AI, LU, NW, OW, SZ, TI, UR, VS, ZG]
+    cantons: [AI, FR, LU, NW, OW, SZ, TI, UR, VS, ZG]
   - name: Weihnachten
     name_en: Christmas Day
     date: "12-25"

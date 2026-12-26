@@ -5,6 +5,9 @@ bfs: 2275
 area_label: Ortsteil (Murten Stadt oder Ortsteil)
 places: ["Murten", "Buchslen", "Clavaleyres", "Courlevon", "Galmiz", "Gempenach", "Jeuss", "Lurtigen", "Salvenach"]
 zip: 3280
+# Reformierte Gemeinde: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Mariä Empfängnis
+# (Liste auf https://www.fr.ch/de/arbeit-und-unternehmen/arbeitnehmer/feiertage)
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
 start_date: 2027-01-01
 end_date: 2027-12-31
 status: done
