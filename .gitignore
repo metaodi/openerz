@@ -562,3 +562,4 @@ docs/**/*.quarto_ipynb
 !csv/wallbach/wallbach_stationen.csv
 !csv/zeiningen/zeiningen_stationen.csv
 !csv/benken-sg/benken-sg_stationen.csv
+!csv/gommiswald/gommiswald_stationen.csv
