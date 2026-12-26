@@ -159,6 +159,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New regions for the 70 municipalities of the Verband KVA Thurgau (cantons of Thurgau and Schaffhausen, e.g. `frauenfeld`, `kreuzlingen`, `weinfelden`, `arbon`, `amriswil`, `romanshorn`, `stein-am-rhein`) based on rules from the Entsorgungspläne 2027 (PDF), with areas where the waste or organic collection differs within the municipality
 
 ### Changed
+- Region `kirchberg-be`: paper collection 2027 added from the calendar of Schwendimann AG
 - `research/gemeinden.csv` now lists all Swiss municipalities, 558 missing ones (mainly VD, AG, LU, FR and GE) are added with the status `offen`
 - `zurich.py` loads the collection stations of the City of Zurich from the geodataset [Sammelstelle](https://data.stadt-zuerich.ch/dataset/geo_sammelstelle) (WFS layer `poi_sammelstelle_view` as GeoJSON, the GeoJSON download as fallback), as the yearly CSV `entsorgungskalender_sammelstellen_<year>.csv` is discontinued. Multiple spaces in the station names are removed. If the geodata servers of the city are not reachable (e.g. from GitHub Actions), the cached stations are kept, so that the calendar is still refreshed. Stations updated (179 instead of 181, some with a new zip code)
 - `staefa`: data for 2027 from the PDF calendar as rules in the config (no ICS for 2027 yet), now with chipping service, leaves (October to December) and Christmas trees (January); the ICS is only used until 31.12.2026

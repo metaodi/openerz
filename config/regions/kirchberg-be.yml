@@ -14,9 +14,12 @@ status: done
 #   Grünabfuhr Montag, März bis November wöchentlich, Dezember bis Februar alle zwei Wochen, an Feiertagen Ausfall.
 #   Hauskehricht wöchentlich Dienstag (Burgdorfseite) bzw. Mittwoch (Juraseite).
 #
-# Annahme: Ein Kehrichtflyer 2027 ist noch nicht publiziert, die Kehrichttage 2026 sind für 2027 weitergeführt.
+# - Abfallkalender 2027 der Schwendimann AG (Entsorgerin im Auftrag der Gemeinde): Altpapier, bestätigt auch die
+#   Kehricht- und Grüngutdaten 2027, https://schwendimann.ch/entsorgung-kirchberg-be/
+#   (dort «Teil Ost» = Dienstag, «Teil West» = Mittwoch)
+#
 # 2027 fällt kein Feiertag auf einen Dienstag oder Mittwoch.
-# Altpapier und Häckseldienst: erst die Termine 2026 sind publiziert, daher hier noch nicht erfasst.
+# Häckseldienst: Die Daten 2027 stehen erst im Kehrichtflyer 2027 (noch nicht publiziert), daher nicht erfasst.
 #
 # Gebiete:
 # - Burgdorfseite: rechte Seite Hauptstrasse, Zürichstrasse, Juraweg, Balmbergweg, Bütikofen, Düttisberg, Ey,
@@ -38,3 +41,19 @@ collections:
         - weekly every Monday from March until end of November
         - every 1st and 3rd Monday in Dec
       exclude: [holidays]
+
+  paper:
+    - schedule:
+        - 2027-01-14
+        - 2027-02-11
+        - 2027-03-11
+        - 2027-04-15
+        - 2027-05-13
+        - 2027-06-17
+        - 2027-07-15
+        - 2027-08-19
+        - 2027-09-16
+        - 2027-10-14
+        - 2027-11-18
+        - 2027-12-16
+      description: Ohne Karton, bis 06.00 Uhr am offiziellen Kehrichtstandplatz bereitstellen
