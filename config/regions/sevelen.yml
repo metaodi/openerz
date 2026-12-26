@@ -1,0 +1,58 @@
+region: sevelen
+name: Sevelen
+canton: SG
+bfs: 3275
+places: [Rans]
+zip: 9475
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Sevelen, Bezirk Werdenberg (Entsorgungsverbund Süd).
+# Quelle: Entsorgungs-Kalender 2027 (Text-PDF, 4 Seiten), https://www.sevelen.ch/_doc/7268908
+# Abgleich: https://www.sevelen.ch/abfalldaten (Sonderabfuhren und regelmässige Abfuhren). Die Website nennt für
+# Februar den 25.2. (Donnerstag); übernommen ist der 22.2. aus dem PDF (Montag).
+# Tal und Berg haben dieselben Termine, die Deponiestandorte am Berg sind keine eigenen Gebiete.
+collections:
+  # Kehricht und Sperrgut jeden Mittwoch (2027 kein Feiertag an einem Mittwoch).
+  waste:
+    - schedule:
+        - &kehricht every Wednesday from 2027-01-06 until 2027-12-29
+
+  bulky_goods:
+    - schedule:
+        - *kehricht
+      description: "Sperrgut mit Gebührenmarke (mit der Kehrichtabfuhr)"
+
+  # Grüngut am Montag: Januar/Februar/Dezember einzelne Termine, März bis 29.11. wöchentlich.
+  # Verschiebungen laut PDF: 29.3. -> 31.3., 17.5. -> 19.5. Die Verschiebung 1.11. -> 3.11. steht im PDF beim
+  # Schrott (der donnerstags gesammelt wird) und betrifft die Montagssammlung.
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - every Monday from 2027-03-01 until 2027-11-29
+        - 2027-12-13
+        - 2027-12-27
+      holiday_replacement:
+        2027-03-29: 2027-03-31
+        2027-05-17: 2027-05-19
+        2027-11-01: 2027-11-03
+      exclude:
+        - holidays
+
+  paper:
+    - schedule:
+        - 2027-03-02
+        - 2027-06-15
+        - 2027-09-18
+        - 2027-11-30
+      description: "Papier ohne Karton"
+
+  metal:
+    - schedule:
+        - 2027-03-11
+        - 2027-09-09
+      description: "Schrottsammlung (Alteisen)"
