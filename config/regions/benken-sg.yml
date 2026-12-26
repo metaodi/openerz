@@ -1,0 +1,85 @@
+region: benken-sg
+name: Benken (SG)
+canton: SG
+bfs: 3312
+area_label: Gebiet
+places: [Doggen]
+zip: 8717
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Benken SG.
+# Termine 2027: https://www.benken.ch/abfallsammlung (i-web-Tabelle mit allen Sammlungen 2027, abgerufen 26.12.2026).
+# Kehricht: Regel derselben Seite («jeweils am Donnerstagmorgen ab 07.00 Uhr, fällt ein Feiertag auf den Donnerstag,
+# erfolgt die Abfuhr am Vortag»); 2027 trifft das nur Auffahrt (Mi 5.5.).
+# Gebiete: «Doggen» erhält von der Grünabfuhr nur die Termine mit dem Zusatz «inkl. Gebiet Doggen»,
+# «Benken» alle. Kehricht und Papier gelten für beide (Papier: Annahme, die Quelle nennt kein Gebiet).
+collections:
+  waste:
+    - area: Benken
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+    - area: Doggen
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+
+  organic:
+    - area: Benken
+      schedule:
+        - 2027-01-05
+      description: "Christbaumsammlung"
+    - area: Doggen
+      schedule:
+        - 2027-01-05
+      description: "Christbaumsammlung"
+    - area: Benken
+      schedule:
+        - 2027-02-09
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-29
+        - 2027-07-13
+        - 2027-07-27
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-16
+      description: "Grünabfuhr, bis 7.00 Uhr bereitstellen"
+    - area: Doggen
+      schedule:
+        - 2027-03-23
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-13
+        - 2027-08-24
+        - 2027-09-21
+        - 2027-11-02
+      description: "Grünabfuhr, bis 7.00 Uhr bereitstellen"
+
+  paper:
+    - area: Benken
+      schedule: &papier
+        - 2027-04-10
+        - 2027-08-07
+        - 2027-11-27
+      description: "Papiersammlung"
+    - area: Doggen
+      schedule: *papier
+      description: "Papiersammlung"
