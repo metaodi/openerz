@@ -1,0 +1,68 @@
+region: wangen-bei-olten
+name: Wangen bei Olten
+canton: SO
+bfs: 2586
+zip: 4612
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027, https://www.wangenbo.ch/images/Abfallkalender_2027.pdf
+# (verlinkt auf https://www.wangenbo.ch/unser-dorf/abfallentsorgung).
+# Kehricht jeden Dienstag (2027 fällt kein Feiertag auf einen Dienstag). Sperrgut ("ca. alle 7 Tage") hat im
+# Kalender keine eigenen Daten und ist mit der Kehrichtabfuhr eingetragen.
+# Grüngut mittwochs: März bis November jede Woche, Dezember bis Februar alle zwei Wochen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - weekly every Wednesday from March until end of November
+        - 2027-12-08
+        - 2027-12-22
+
+  chipping_service:
+    - schedule:
+        - 2027-01-11
+      description: "Häckseln inkl. Weihnachtsbaum"
+    - schedule:
+        - 2027-02-01
+        - 2027-03-01
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-08
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-02-27
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-08-28
+        - 2027-10-30
+
+  cardboard:
+    - schedule:
+        - 2027-01-09
+        - 2027-02-27
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-08-28
+        - 2027-10-30
+
+  special:
+    - schedule:
+        - 2027-06-19
+      description: "Sonderabfall, Werkhof, 09.30-11.30 Uhr"
