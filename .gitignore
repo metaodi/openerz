@@ -538,3 +538,6 @@ docs/**/*.quarto_ipynb
 !csv/wuerenlingen/wuerenlingen_stationen.csv
 !csv/villmergen/villmergen_stationen.csv
 !csv/bremgarten-ag/bremgarten-ag_stationen.csv
+!csv/oftringen/oftringen_stationen.csv
+!csv/aarburg/aarburg_stationen.csv
+!csv/suhr/suhr_stationen.csv
