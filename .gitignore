@@ -603,3 +603,9 @@ docs/**/*.quarto_ipynb
 !csv/vilters-wangs/vilters-wangs_stationen.csv
 !csv/wildhaus-alt-st-johann/wildhaus-alt-st-johann_stationen.csv
 !csv/gams/gams_stationen.csv
+!csv/buchs-ag/buchs-ag_stationen.csv
+!csv/windisch/windisch_stationen.csv
+!csv/mellingen/mellingen_stationen.csv
+!csv/obfelden/obfelden_stationen.csv
+!csv/erlinsbach-ag/erlinsbach-ag_stationen.csv
+!csv/erlinsbach-so/erlinsbach-so_stationen.csv

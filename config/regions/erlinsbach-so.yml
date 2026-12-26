@@ -1,0 +1,67 @@
+region: erlinsbach-so
+name: Erlinsbach (SO)
+canton: SO
+bfs: 2503
+zip: 5015
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# «Offizieller Entsorgungskalender Erlinsbach AG + SO 2027» (Text-PDF, 2 Seiten), gemeinsam für beide Gemeinden
+# https://www.erlinsbach-so.ch/umwelt-entsorgung/abfallkalender.html/228
+# Die robots.txt sperrt Claude: PDF von Hand herunterladen. Gleiche Quelle wie erlinsbach-ag, nur die Daten für
+# Papier und Karton unterscheiden sich.
+# - Kehricht: freitags, Karfreitag -> Mi 24.3., 24.12. -> Mi 22.12., 31.12. -> Mi 29.12.
+# - Grünabfuhr: montags, Januar, Februar und Dezember alle zwei Wochen;
+#   Ostermontag -> Mi 31.3., Pfingstmontag -> Mi 19.5., Allerheiligen -> Mi 3.11.
+# - Papier und Karton: vier Termine pro Jahr (Fr 30.4. ab 17 Uhr).
+# - Metallabfuhr: zwei Mittwoche. Häckseldienst: auf Anmeldung (Talon im Erlinsbach Aktuell oder Bulletin).
+# Nicht übernommen: Laub (Oktober bis Dezember, gratis mit der Grünabfuhr); für Sperrgut nennt der Kalender keine Termine.
+collections:
+  waste:
+    - schedule:
+        - every Friday from 2027-01-08 until 2027-12-17
+        - 2027-03-24 # Ersatz für Karfreitag
+        - 2027-12-22 # Ersatz für 24.12.
+        - 2027-12-29 # Ersatz für 31.12.
+      exclude:
+        - 2027-03-26 # Karfreitag
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - every Monday from 2027-03-01 until 2027-11-29
+        - 2027-03-31 # Ersatz für Ostermontag
+        - 2027-05-19 # Ersatz für Pfingstmontag
+        - 2027-11-03 # Ersatz für Allerheiligen
+        - 2027-12-13
+        - 2027-12-27
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+        - 2027-11-01 # Allerheiligen
+
+  paper:
+    - schedule: &papier
+        - 2027-01-09
+        - 2027-04-30
+        - 2027-06-26
+        - 2027-10-21
+
+  cardboard:
+    - schedule: *papier
+
+  metal:
+    - schedule:
+        - 2027-04-07
+        - 2027-09-15
+
+  chipping_service:
+    - schedule:
+        - 2027-03-17
+        - 2027-03-18
+        - 2027-11-10
+        - 2027-11-11

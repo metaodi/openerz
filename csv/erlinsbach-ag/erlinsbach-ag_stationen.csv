@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"erlinsbach-ag",5018,"Sammelstelle Kalkhof",True,True,True,True,True,True,False,False,False,True,False,True,"Buchhalde. Glas, Alu/Weissblech, Textilien, Öl: Mo-Sa 07.00-20.00 (Mittagsruhe beachten); bediente Annahme (auch Metall, PET, Kunststoff) Sa 09.00-11.00, März bis November auch Mi 18.00-19.00"
+"erlinsbach-ag",5018,"Bläuen",False,True,True,False,True,False,False,False,False,False,False,False,"Bläuenstrasse. Mo-Sa 07.00-20.00 (Mittagsruhe beachten)"
+"erlinsbach-ag",5018,"Werkhof Kilbig",False,True,True,False,True,False,False,False,False,False,False,False,"Kilbigstrasse 10. Mo-Sa 07.00-20.00 (Mittagsruhe beachten)"

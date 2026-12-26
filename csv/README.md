@@ -103,6 +103,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buch-sh`
     - `buchegg`
     - `buchrain`
+    - `buchs-ag`
     - `buchs-sg`
     - `buchs-zh`
     - `buehler`
@@ -178,6 +179,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ennetmoos`
     - `erlen`
     - `erlenbach`
+    - `erlinsbach-ag`
+    - `erlinsbach-so`
     - `ermatingen`
     - `ersigen`
     - `erstfeld`
@@ -377,6 +380,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `meierskappel`
     - `meikirch`
     - `meilen`
+    - `mellingen`
     - `mels`
     - `menzingen`
     - `milvignes`
@@ -440,6 +444,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `obersiggenthal`
     - `oberuzwil`
     - `oberwil-bl`
+    - `obfelden`
     - `oensingen`
     - `oetwil-an-der-limmat`
     - `oftringen`
@@ -711,6 +716,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wil-zh`
     - `wildhaus-alt-st-johann`
     - `wilen-tg`
+    - `windisch`
     - `winkel`
     - `winterthur`
     - `wittenbach`
@@ -828,6 +834,7 @@ The collection stations must be available as CSV with the following structure:
     - `buch-am-irchel`
     - `buchegg`
     - `buchrain`
+    - `buchs-ag`
     - `buchs-sg`
     - `buchs-zh`
     - `buehler`
@@ -891,6 +898,8 @@ The collection stations must be available as CSV with the following structure:
     - `ennetbuergen`
     - `ennetmoos`
     - `erlenbach`
+    - `erlinsbach-ag`
+    - `erlinsbach-so`
     - `ersigen`
     - `erstfeld`
     - `eschenbach-sg`
@@ -1050,6 +1059,7 @@ The collection stations must be available as CSV with the following structure:
     - `meierskappel`
     - `meikirch`
     - `meilen`
+    - `mellingen`
     - `mels`
     - `menzingen`
     - `milvignes`
@@ -1108,6 +1118,7 @@ The collection stations must be available as CSV with the following structure:
     - `obersiggenthal`
     - `oberuzwil`
     - `oberwil-bl`
+    - `obfelden`
     - `oensingen`
     - `oetwil-an-der-limmat`
     - `oftringen`
@@ -1327,6 +1338,7 @@ The collection stations must be available as CSV with the following structure:
     - `wil-zh`
     - `wildhaus-alt-st-johann`
     - `wilen-tg`
+    - `windisch`
     - `winkel`
     - `winterthur`
     - `wittenbach`
@@ -2312,6 +2324,10 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Neuenhof: [Entsorgungskalender 2027](https://www.neuenhof.ch/fileadmin/user_upload/Entsorgungskalender_2027.pdf), [`neuenhof.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/neuenhof.yml)
 - Obersiggenthal: [Entsorgungskalender 2027](https://www.obersiggenthal.ch/fileadmin/user_upload/Entsorgungskalender_2027_Homepage.pdf), [`obersiggenthal.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/obersiggenthal.yml)
 - Oftringen: Abfallkalender 2027 linked on the [municipality website](https://www.oftringen.ch/entsorgung), [`oftringen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oftringen.yml) (Nord and Süd). The `robots.txt` disallows the directory of the PDF, it has to be downloaded manually.
+- Buchs AG: leaflet «Abfall-Entsorgung 2027» (graphical year grid, linked on the [website](https://www.buchs-aargau.ch/verwaltung/abteilungen-bereiche/bauamt-werkhof-friedhof.html/104); `robots.txt` disallows Claude, download the PDF manually), [`buchs-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buchs-ag.yml) (Dorfteil West and Ost for paper and cardboard), stations from the same PDF
+- Erlinsbach AG and Erlinsbach SO: common Entsorgungskalender 2027 (PDF, linked on the [website of Erlinsbach SO](https://www.erlinsbach-so.ch/umwelt-entsorgung/abfallkalender.html/228); `robots.txt` disallows Claude, download the PDF manually), [`erlinsbach-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/erlinsbach-ag.yml) and [`erlinsbach-so.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/erlinsbach-so.yml). Only the dates of paper and cardboard differ. The collection station Kalkhof is used by both municipalities and listed in Erlinsbach AG.
+- Mellingen: Abfallkalender and Abfuhrplan 2027 (PDFs in the Online-Schalter, linked on the [website](https://www.mellingen.ch/werke/abfall.html/300); `robots.txt` disallows Claude, download the PDFs manually), [`mellingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/mellingen.yml), stations from the same PDF. Oil and scrap metal are only taken in Birr.
+- Windisch: Abfallkalender 2027 (PDF and one iCalendar file per waste type) on the [website](https://www.windisch.ch/bauen-umwelt/umwelt/entsorgung.html/119) (the server drops connections, download the files manually), [`windisch.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/windisch.yml), checked against the iCalendar files, stations from [recycling-map.ch](https://recycling-map.ch/)
 - Suhr: [Entsorgungskalender 2027](https://www.suhr.ch/_docn/7441003/Entsorgungskalender_2027.pdf), [`suhr.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/suhr.yml) (Dorf and Aarauerfeld). Organic waste is partly collected on Thursday in Aarauerfeld, the calendar does not name the streets, so only Wednesday is included.
 - Villmergen: [table and rules on the municipality website](https://www.villmergen.ch/abfalldaten) (i-web), [`villmergen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/villmergen.yml). The replacement dates for holidays on Monday are published later and still missing.
 - Würenlingen: [Entsorgungsplan 2027](https://www.wuerenlingen.ch/fileadmin/wue_entsorgungsplan_27_WEB.pdf), [`wuerenlingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wuerenlingen.yml)
@@ -2324,6 +2340,11 @@ The servers of Fislisbach, Neuenhof, Obersiggenthal and Würenlingen answer some
 Affoltern am Albis publishes a yearly [Entsorgungskalender as PDF](https://www.stadtaffoltern.ch/_doc/7357378) (year grid, east and west of the railway line as areas `ost` and `west`).
 The data is transferred manually into rules in the config file [`affoltern-am-albis.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/affoltern-am-albis.yml) and was checked against every day of the grid.
 The collection station comes from the [list on the municipality website](https://www.stadtaffoltern.ch/abfallorte), the stops of the Öki-Mobil are not included.
+
+### Obfelden
+
+Obfelden publishes a yearly Abfallkalender as PDF on the [website](https://www.obfelden.ch/) (the server answers with 403 in the cloud, download the PDF manually).
+The rules are in the config file [`obfelden.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/obfelden.yml), the stations come from the same PDF.
 
 ### Rifferswil
 

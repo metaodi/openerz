@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(724);
-            response.result.result.length.should.equal(724);
+            response.result._metadata.total_count.should.equal(730);
+            response.result.result.length.should.equal(730);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -334,6 +334,7 @@ describe('make sure the server is running (test.api)', function() {
                 'buch-sh',
                 'buchegg',
                 'buchrain',
+                'buchs-ag',
                 'buchs-sg',
                 'buchs-zh',
                 'buehler',
@@ -409,6 +410,8 @@ describe('make sure the server is running (test.api)', function() {
                 'ennetmoos',
                 'erlen',
                 'erlenbach',
+                'erlinsbach-ag',
+                'erlinsbach-so',
                 'ermatingen',
                 'ersigen',
                 'erstfeld',
@@ -608,6 +611,7 @@ describe('make sure the server is running (test.api)', function() {
                 'meierskappel',
                 'meikirch',
                 'meilen',
+                'mellingen',
                 'mels',
                 'menzingen',
                 'milvignes',
@@ -671,6 +675,7 @@ describe('make sure the server is running (test.api)', function() {
                 'obersiggenthal',
                 'oberuzwil',
                 'oberwil-bl',
+                'obfelden',
                 'oensingen',
                 'oetwil-an-der-limmat',
                 'oftringen',
@@ -942,6 +947,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wil-zh',
                 'wildhaus-alt-st-johann',
                 'wilen-tg',
+                'windisch',
                 'winkel',
                 'winterthur',
                 'wittenbach',
