@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(773);
-            response.result.result.length.should.equal(773);
+            response.result._metadata.total_count.should.equal(774);
+            response.result.result.length.should.equal(774);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -870,6 +870,7 @@ describe('make sure the server is running (test.api)', function() {
                 'stans',
                 'stansstad',
                 'starrkirch-wil',
+                'staufen',
                 'steckborn',
                 'steffisburg',
                 'stein-am-rhein',

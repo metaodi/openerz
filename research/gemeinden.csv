@@ -129,7 +129,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4207,Schafisheim,AG,Lenzburg,3131,5503,Gemeinde,schafisheim,integriert,https://www.schafisheim.ch/online-schalter/147797/download,pdf,i-web,,"[Claude 26.12.2026] Recycling-Kalender 2027 (PDF) und Sammelstellenseite übernommen. Zu prüfen: PDF nennt für Papier und Karton zusätzlich «Abholung gemäss Publikation Lenzburger Bezirksanzeiger» (Termine 20.3., 28.8., 27.11. laut PDF übernommen); Grüngut nur Sammelmulden, keine Abfuhrtermine; Sperrgut-Höchstmass 150 x 50 x 50 cm laut PDF."
 4208,Seengen,AG,Lenzburg,4516,5707,Gemeinde,,offen,,,,,
 4209,Seon,AG,Lenzburg,5716,5703,Gemeinde,seon,integriert,,,,,
-4210,Staufen,AG,Lenzburg,4411,5603,Gemeinde,,recherchiert,,,,,"[Claude 26.12.2026] robots.txt sperrt KI-Crawler, Abfallseite nicht geöffnet. Kalender 2027 von Hand beschaffen."
+4210,Staufen,AG,Lenzburg,4411,5603,Gemeinde,staufen,integriert,https://www.staufen.ch/public/upload/assets/4880/Entsorgungskalender_2027.pdf?fp=1,pdf,GOViS,,"[Claude 26.12.2026] Entsorgungsplan 2027 (PDF) von Hand geladen, robots.txt sperrt KI-Crawler. Keine Grünabfuhr, die fünf Grünmulden sind als Stationen erfasst. Zu prüfen: Kehricht am 1.1.2027, der Plan nennt nur die Verschiebung vom Karfreitag. Private Annahmestellen in Niederlenz und Hunzenschwil nicht erfasst."
 4221,Abtwil,AG,Muri,1107,5646,Gemeinde,,offen,,,,,
 4222,Aristau,AG,Muri,1655,5628 5630,Gemeinde,,offen,,,,,
 4223,Auw,AG,Muri,2325,5637 5642 5643 5644 6277,Gemeinde,,offen,,,,,
