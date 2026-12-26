@@ -1,0 +1,84 @@
+region: moosseedorf
+name: Moosseedorf
+canton: BE
+bfs: 544
+zip: 3302
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender und Abfallmerkblatt 2027 der Schwendimann AG (PDF, 8 Seiten)
+# https://schwendimann.ch/wp-content/uploads/Moosseedorf_Abfallkalender_Abfallmerkblatt-2027.pdf
+# Ein Abfuhrgebiet fuer die ganze Gemeinde, Bereitstellung bis 6 Uhr an den offiziellen Kehrichtstandplaetzen.
+# Alle Termine gegen die Kalenderseiten 2-3 abgeglichen. Kein Abfuhrtag faellt 2027 auf einen Feiertag.
+# Kehricht und brennbares Sperrgut: mittwochs. Gruengut: dienstags, Januar bis Anfang Maerz und im Dezember seltener.
+# Altoel: Annahme am 1. Dienstag im Monat beim Werkhof (keine Uhrzeit angegeben).
+# Separatsammlung Werkhof: 10.3. (Metall, Elektroschrott) und 8.9. (zusaetzlich Sonderabfaelle, Lampen, Velos).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Brennbares Sperrgut bis 25 kg mit Sperrgutmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05 until 2027-03-02
+        - weekly every Tuesday starting 2027-03-09 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+
+  paper:
+    - schedule: &papier
+        - 2027-01-15
+        - 2027-02-19
+        - 2027-03-19
+        - 2027-04-16
+        - 2027-05-14
+        - 2027-06-18
+        - 2027-07-23
+        - 2027-08-20
+        - 2027-09-17
+        - 2027-10-15
+        - 2027-11-12
+        - 2027-12-17
+
+  cardboard:
+    - schedule: *papier
+
+  metal:
+    - schedule:
+        - 2027-03-10
+        - 2027-09-08
+      station: "Werkhof, Schulhausstrasse 1, 3302 Moosseedorf"
+      description: "Separatsammlung 10-12 Uhr: Metalle und Elektroschrott"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-08
+        - 2027-11-08
+      description: "Häckseldienst auf Anmeldung bei der Gemeindeverwaltung, CHF 200 pro Stunde"
+
+  special:
+    - schedule:
+        - 2027-09-08
+      station: "Werkhof (Seite Tannackerstrasse), Schulhausstrasse 1, 3302 Moosseedorf"
+      description: "Separatsammlung 10-12 Uhr: Sonderabfälle, Sparlampen und Neonröhren, Velos"
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-04-06
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-02
+        - 2027-12-07
+      station: "Werkhof (Seite Tannackerstrasse), Schulhausstrasse 1, 3302 Moosseedorf"
+      description: "Annahme Altöl sowie Speiseöle und -fette, getrennt in Gebinden"
