@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"oensingen",4702,"Zentrale Sammelstelle Nordringstrasse",True,True,True,True,True,True,True,True,False,True,True,False,"Nordringstrasse 41 (Eggenschwiler Transporte AG). Mo 10-12 und 13.30-17, Di/Do 10-12 und 13.30-18.30, Fr 13.30-18.30, Sa 08-12 Uhr"
+"oensingen",4702,"Kompostieranlage Fröschenlochstrasse",False,False,False,False,False,False,False,False,True,False,False,False,"Fröschenlochstrasse 11 (Grüngut gegen Gebühr). Mo-Fr 07.00-11.45 und 13.00-17.00 Uhr (Dezember bis März ab 08.00, Freitag bis 16.00)"

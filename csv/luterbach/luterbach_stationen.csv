@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"luterbach",4542,"Gemeindeverwaltung Parkplatz",False,True,True,False,True,False,False,False,False,False,False,False,"Hauptstrasse 20, Glas- und Dosensammelstelle, Mo-Fr 07.00-12.00 und 13.00-20.00 Uhr, Sa 08.00-12.00 und 13.00-17.00 Uhr"
+"luterbach",4542,"Muldenanlage Werkgebäude",True,True,True,True,True,True,False,True,True,False,True,True,"Alpenstrasse 40, Mo und Mi 17.30-18.30 Uhr, Sa 09.30-11.30 Uhr (Feiertage geschlossen)"
+"luterbach",4542,"Glas- und Dosensammelstelle Werkgebäude",False,True,True,False,True,False,False,False,False,False,False,False,"Alpenstrasse 40, Mo-Fr 07.00-12.00 und 13.00-20.00 Uhr, Sa 08.00-12.00 und 13.00-17.00 Uhr"
+"luterbach",4542,"Clubhaus FC Luterbach",False,False,False,True,False,False,False,False,False,False,False,False,"Schützenweg 9, Textilien und Schuhe"

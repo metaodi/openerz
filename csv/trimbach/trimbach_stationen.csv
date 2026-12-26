@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"trimbach","4632","Recycling-Center Trimbach",True,True,True,True,True,True,,,,True,True,True,"Rippstein Transport AG, Industriestrasse 27. Für einzelne Abfallarten kann ein Entgelt verlangt werden"
+"trimbach","4632","Mobile Sammelstelle Lidl",False,True,True,,True,False,False,False,False,False,False,False,"Alle 14 Tage am Montag, 07.30 bis 17.00 Uhr (Termine im Kalender)"
+"trimbach","4632","Mobile Sammelstelle Coop",False,True,True,,True,False,False,False,False,False,False,False,"Alle 14 Tage am Montag, 07.30 bis 17.00 Uhr (Termine im Kalender)"
+"trimbach","4632","Roland Deiss Recycling",,,True,,,True,,,,,,,"Winznauerstrasse 189. Metalle und Elektrogeräte"

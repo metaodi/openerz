@@ -1,0 +1,21 @@
+region: buchegg
+name: Buchegg
+canton: SO
+bfs: 2465
+area_label: nach Dorf
+places: [Aetigkofen, Aetingen, Bibern, Brittern, Brügglen, Gossliwil, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüterswil-Gächliwil, Mühledorf, Tscheppach]
+# Bucheggberg ist reformiert: ohne Fronleichnam, Mariä Himmelfahrt und Allerheiligen
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
+# Die Tabelle enthält nur Termine ab heute (erstmals erfasst am 26.12.2026)
+start_date: 2026-12-26
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/buchegg.csv
+
+# Quelle: https://www.buchegg-so.ch/abfalldaten (buchegg.py). Kehricht alle 14 Tage in drei Gruppen von Dörfern,
+# Grüngut am Samstag in zwei anderen Gruppen; Gebiet ist deshalb das Dorf.
+# Papiersammlung (Schulen) und Häckseldienst (je 2x jährlich) sind für 2027 nicht publiziert.
+collections:
+  waste: ~
+  organic: ~

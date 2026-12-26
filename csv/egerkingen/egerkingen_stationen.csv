@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"egerkingen",4622,"Unterflursammelstelle beim Werkhof",False,True,True,True,True,False,False,False,False,False,False,False,"Rainackerstrasse 8, westlich des Werkhofs. Werktags 07.00-20.00 Uhr"
+"egerkingen",4625,"Rysor AG Recycling Center",True,True,True,True,True,True,True,True,True,True,True,True,"Industriestrasse 16, Oberbuchsiten. Mo-Do 07-12 und 13-17, Fr 07-12 und 13-16.45, Sa 08-12 Uhr. Teilweise gebührenpflichtig"
