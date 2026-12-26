@@ -625,3 +625,4 @@ docs/**/*.quarto_ipynb
 !csv/berikon/berikon_stationen.csv
 !csv/sarmenstorf/sarmenstorf_stationen.csv
 !csv/fahrwangen/fahrwangen_stationen.csv
+!csv/dintikon/dintikon_stationen.csv

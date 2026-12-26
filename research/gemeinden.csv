@@ -113,7 +113,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4191,Ammerswil,AG,Lenzburg,801,5600,Gemeinde,,offen,,,,,
 4192,Boniswil,AG,Lenzburg,1795,5706 5708,Gemeinde,,offen,,,,,
 4193,Brunegg,AG,Lenzburg,971,5505,Gemeinde,,offen,,,,,
-4194,Dintikon,AG,Lenzburg,2405,5606,Gemeinde,,recherchiert,https://www.dintikon.ch/files/get-file/1275,pdf,,,"[Claude 26.12.2026] Kalender 2027 online (PDF), Termine noch nicht übernommen."
+4194,Dintikon,AG,Lenzburg,2405,5606,Gemeinde,dintikon,integriert,https://www.dintikon.ch/files/get-file/1275,pdf,,,"[Claude 26.12.2026] Zu prüfen: Entsorgungskalender 2027 (PDF) übernommen. Kehricht jeden Mittwoch ohne genannte Ausnahme. Christbaum am 7.1. mit der Grünabfuhr. Sammelstelle brings in Villmergen (Nachbargemeinde) nicht als Station erfasst; Coop-Tankstelle am Gartenweg nur Altkleider. Volg: Liste «gängige Produkte», PET/Plastik unbekannt. Container-Waschtermine der Website nicht übernommen."
 4195,Egliswil,AG,Lenzburg,1627,5703 5704,Gemeinde,,offen,,,,,
 4196,Fahrwangen,AG,Lenzburg,2587,5615,Gemeinde,fahrwangen,integriert,https://www.fahrwangen.ch/online-schalter/58601/download,pdf,i-web,,"[Claude 26.12.2026] Zu prüfen: Entsorgungsplan 2027 (PDF) übernommen. Verschiebungen nur Ostermontag und Pfingstmontag genannt, Allerheiligen Mo 1.11. mit Abfuhr. Keine Papiersammlung (Entsorgungsplatz). /abfalldaten liefert 404. Grüngut-Anlieferung Wangenhölzli (nach Anmeldung bzw. zu Servicezeiten) als Station, nicht als Termine. Textilcontainer neben Metzgerei Thalmann ohne Adresse."
 4197,Hallwil,AG,Lenzburg,1040,5705,Gemeinde,,offen,,,,,
