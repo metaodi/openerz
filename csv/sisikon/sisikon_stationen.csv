@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"sisikon",6452,"Hauptstrasse / bei Schulhaus / Eingang Dorf Axenstrasse 2",True,True,True,True,"Axenstrasse 2, 6452 Sisikon"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"sisikon",6452,"Hauptstrasse / bei Schulhaus / Eingang Dorf Axenstrasse 2",True,True,True,True,True,False,False,False,False,False,True,False,"Axenstrasse 2, 6452 Sisikon"

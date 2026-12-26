@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"mont-tramelan",2723,"Eco-point Ecole",False,True,True,False,"Eco-point, bei Métairie des Princes 13c, Mont-Tramelan (Aluminium et boîtes de conserve, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"mont-tramelan",2723,"Eco-point Ecole",False,True,True,False,True,False,True,True,False,True,False,False,"Eco-point, bei Métairie des Princes 13c, Mont-Tramelan (Aluminium et boîtes de conserve, Carton propre, PET, Papier, Verre)"

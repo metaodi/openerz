@@ -1,2 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"rechthalten",1718,"Eco-point Sammelstelle Stadtgasse",True,True,True,True,"Eco-point, bei Stadtgasse 3, Rechthalten (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"rechthalten",1718,"Déchèterie Sammelstelle Sportplatz Entemoos",False,False,False,False,False,False,True,False,False,False,False,False,"Déchèterie, bei Entemoos 155a, Rechthalten (Papier)"
+"rechthalten",1718,"Eco-point Sammelstelle Stadtgasse",True,True,True,True,True,False,False,True,False,False,False,False,"Eco-point, bei Stadtgasse 3b, Rechthalten (Aluminium et boîtes de conserve, Carton propre, Huiles minérales et végétales, Textiles et chaussures, Verre)"

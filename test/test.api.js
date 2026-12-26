@@ -7,6 +7,11 @@ var should = require('should'),
 
 var server;
 
+// station types with unknown value (null)
+const UNKNOWN_KINDS = {
+    cans: null, scrap_metal: null, paper: null, cardboard: null, organic: null, pet: null, batteries: null, plastic: null
+};
+
 describe('make sure the server is running (test.api)', function() {
     before(async function() {
         server = await liftOff();
@@ -46,7 +51,7 @@ describe('make sure the server is running (test.api)', function() {
             response.result.result[0].should.deepEqual({
                 zip: 8003,
                 name: 'Aegertenstrasse vis-à-vis 16',
-                kind: { oil: false, metal: true, glass: true, textile: true },
+                kind: { oil: false, metal: true, glass: true, textile: true, ...UNKNOWN_KINDS },
                 region: 'zurich',
                 description: ''
                      
@@ -61,7 +66,7 @@ describe('make sure the server is running (test.api)', function() {
             response.result.result[0].should.deepEqual({
                 zip: 4125,
                 name: 'Bahnhofstrasse',
-                kind: { oil: false, metal: true, glass: true, textile: false },
+                kind: { oil: false, metal: true, glass: true, textile: false, ...UNKNOWN_KINDS },
                 region: 'basel',
                 description: ''
                      
@@ -76,7 +81,7 @@ describe('make sure the server is running (test.api)', function() {
             response.result.result[0].should.deepEqual({
                 zip: '',
                 name: 'Ahornstrasse',
-                kind: { oil: false, metal: true, glass: true, textile: true },
+                kind: { oil: false, metal: true, glass: true, textile: true, ...UNKNOWN_KINDS },
                 region: 'stgallen',
                 description: ''
                      
@@ -91,7 +96,7 @@ describe('make sure the server is running (test.api)', function() {
             response.result.result[0].should.deepEqual({
                 zip: 8800,
                 name: 'Alter Schiessstand, Dorfstrasse 71',
-                kind: { oil: true, metal: true, glass: true, textile: true },
+                kind: { oil: true, metal: true, glass: true, textile: true, ...UNKNOWN_KINDS },
                 region: 'thalwil',
                 description: ''
                      
@@ -101,6 +106,43 @@ describe('make sure the server is running (test.api)', function() {
             var response = await server.inject({
                 method: 'GET',
                 url: '/api/stations?region=xyz'
+            });
+            response.statusCode.should.equal(400);
+        });
+    });
+
+    describe('/api/stations API with the optional station types', function() {
+        it('should return true and false for zug', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/stations?region=zug'
+            });
+            response.statusCode.should.equal(200);
+            response.result.result.length.should.be.above(0);
+            response.result.result.forEach((s) => {
+                Object.keys(UNKNOWN_KINDS).forEach((type) => s.kind[type].should.be.a.Boolean());
+                s.kind.metal.should.equal(s.kind.cans || s.kind.scrap_metal);
+            });
+        });
+        Object.keys(UNKNOWN_KINDS).forEach((type) => {
+            [true, false].forEach((value) => {
+                it(`should filter by ${type}=${value} without the unknown ones`, async function() {
+                    var response = await server.inject({
+                        method: 'GET',
+                        url: `/api/stations?${type}=${value}&sort=${type}`
+                    });
+                    response.statusCode.should.equal(200);
+                    response.result.result.forEach((s) => {
+                        s.region.should.equal('zug');
+                        s.kind[type].should.equal(value);
+                    });
+                });
+            });
+        });
+        it('should reject an invalid value', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/stations?batteries=maybe'
             });
             response.statusCode.should.equal(400);
         });
@@ -116,7 +158,7 @@ describe('make sure the server is running (test.api)', function() {
             response.result.result[0].should.deepEqual({
                 zip: 8800,
                 name: 'Tödistrasse, beim Schulhaus Feld',
-                kind: { oil: false, metal: true, glass: true, textile: true },
+                kind: { oil: false, metal: true, glass: true, textile: true, ...UNKNOWN_KINDS },
                 region: 'thalwil',
                 description: ''
                      

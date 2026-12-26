@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"lajoux-ju",2718,"Déchèterie Centre Lajoux",False,True,True,True,"Déchèterie, bei Combatte Marepos 66g, Lajoux (JU) (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"lajoux-ju",2718,"Déchèterie Centre Lajoux",True,True,True,True,True,True,True,True,False,True,True,False,"Déchèterie, bei Combatte Marepos 66g, Lajoux (JU) (Aluminium et boîtes de conserve, Carton propre, Ferraille (objets métalliques), Huiles minérales, PET, Papier, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

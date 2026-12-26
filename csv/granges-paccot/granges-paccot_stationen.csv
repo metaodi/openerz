@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"granges-paccot",1762,"Déchèterie Déchetterie intercommunale",True,False,True,True,"Déchèterie (Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures)"
-"granges-paccot",1762,"Eco-point Thommen SA",False,False,True,False,"Eco-point (Ferraille (objets métalliques))"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"granges-paccot",1762,"Déchèterie Déchetterie intercommunale",True,False,True,True,True,True,True,True,True,True,True,True,"Déchèterie (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), Déchets compostables ménagers, Déchets de jardin, Ferraille (objets métalliques), Flacons en plastique avec bouchon, Gazon, Huiles minérales et végétales, PET, Papier et carton, Piles, batteries et accumulateurs, Textiles et chaussures)"
+"granges-paccot",1762,"Eco-point Thommen SA",False,False,True,False,False,True,False,False,False,False,False,False,"Eco-point (Ferraille (objets métalliques))"

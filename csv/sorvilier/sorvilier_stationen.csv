@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"sorvilier",2736,"Eco-point Sorvilier",False,True,False,True,"Eco-point, bei Prés des Colons 4, Sorvilier (Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"sorvilier",2736,"Eco-point Sorvilier",True,True,True,True,True,False,False,False,False,True,False,False,"Eco-point, bei Prés des Colons 4, Sorvilier (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), Huiles végétales, PET, Textiles et chaussures, Verre)"

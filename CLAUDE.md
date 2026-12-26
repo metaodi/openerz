@@ -28,7 +28,10 @@ mit Webseite unter `docs/` (Quarto). Node-API in `lib/`, Datenaufbereitung in Py
   `<region>_tours.csv` und `<region>_areas.csv`; `compare_data.py` vergleicht diese statt `<region>.csv`.
   Auf der Webseite brauchen solche Regionen `area_type: street` in der Config (Strasse muss gewählt werden).
 - Stationen: `csv/<region>/<region>_stationen.csv`, Spalten
-  `"region","zip","name","oil","glass","metal","textile","description"` (Booleans als `True`/`False`).
+  `"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"`
+  (Booleans als `True`/`False`). Die Spalten ab `cans` dürfen leer sein oder fehlen: leer heisst «unbekannt» (API: `null`), `False` nur
+  setzen, wenn die Quelle die Annahme ausschliesst bzw. eine vollständige Liste führt. `metal` ist der Oberbegriff: `True`, sobald `cans`
+  (Alu, Dosen, Weissblech) oder `scrap_metal` (Altmetall) `True` ist. Arten: `lib/station_types.js` und `openerzpy/stations.py`.
   `export_parquet.js` liest sie für jede Region aus der Config. `csv/**/*.csv` ist gitignored, deshalb braucht
   **jede Stationen-Datei eine Ausnahme in `.gitignore`** (`!csv/<region>/<region>_stationen.csv`).
 - Änderungen an `cache/` oder `config/regions/` auf `main` lösen das Deployment auf fly.io aus.
@@ -79,7 +82,8 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
 2. **Stationen**: `csv/<region>/<region>_stationen.csv` anlegen **und** die Ausnahme in `.gitignore` ergänzen. Quellen:
    - i-web: `/abfallorte` (Tabelle `icmsTable-abfallstandortList`, Abfallarten auf der Detailseite `/_rte/abfallstandort/<id>`);
    - sonst Sammelstellen-Seite, Abfallkalender oder Merkblatt.
-   Nur Orte mit mindestens einer der vier Arten (Öl, Glas, Metall, Textilien) aufnehmen. Adresse kommt in `description`.
+   Nur Orte mit mindestens einer der Arten aufnehmen (siehe oben, neue Arten miterfassen, soweit die Quelle sie nennt),
+   keine Verkaufsstellen, die nur PET oder Batterien zurücknehmen. Adresse kommt in `description`.
 3. **Nachführen**:
    - Weicht der Regionsname vom Gemeindenamen ab (z.B. `altdorf-ur`, `biel`), die Karte neu erzeugen (Aufruf in
      `research/build_karte.py`), sonst bleibt die Gemeinde dort grau (`test/test.karte.js` prüft das);

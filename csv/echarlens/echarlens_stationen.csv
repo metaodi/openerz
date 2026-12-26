@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"echarlens",1646,"Déchèterie Déchetterie",True,True,True,True,"Déchèterie, bei Belle Place 2, Echarlens (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"echarlens",1646,"Déchèterie Déchetterie",True,True,True,True,True,True,True,True,False,True,True,False,"Déchèterie, bei Belle Place 2, Echarlens (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, PET, Papier et carton, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

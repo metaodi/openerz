@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"cottens-fr",1741,"Déchèterie Déchèterie communale",True,True,True,True,"Déchèterie, bei Route de Chavailles 41a, Cottens (FR) (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"cottens-fr",1741,"Déchèterie Déchèterie communale",True,True,True,True,True,True,True,True,True,True,True,False,"Déchèterie, bei Route de Chavailles 41a, Cottens (FR) (Aluminium et boîtes de conserve, Déchets compostables ménagers, Déchets de jardin, Ferraille (objets métalliques), Gazon, Huiles minérales et végétales, PET, Papier et carton, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

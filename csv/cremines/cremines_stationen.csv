@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"cremines",2746,"Eco-point Halle de gymnastique",True,True,True,True,"Eco-point, bei Grand-Rue 5c, Crémines (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"cremines",2746,"Eco-point Halle de gymnastique",True,True,True,True,True,True,False,False,False,True,False,True,"Eco-point, bei Grand-Rue 5c, Crémines (Aluminium et boîtes de conserve, Autres déchets plastiques (objet), Ferraille (objets métalliques), Huiles minérales et végétales, PET, Textiles et chaussures, Verre)"

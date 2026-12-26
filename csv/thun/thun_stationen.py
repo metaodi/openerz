@@ -22,6 +22,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from openerzpy import download as dl
 from openerzpy import csv_file
+from openerzpy.stations import RECYCLING_MAP_MATERIALS
 
 
 __location__ = os.path.realpath(
@@ -57,13 +58,7 @@ places = {
     'Goldiwil (Thun)': 'thun',
 }
 
-# materials (slug on recycling-map.ch) of the station types of OpenERZ
-materials = {
-    'oil': {'altoel'},
-    'glass': {'glas'},
-    'metal': {'aluminium', 'stahlblech', 'metalle'},
-    'textile': {'textilien'},
-}
+materials = RECYCLING_MAP_MATERIALS
 
 
 def detail(point_id):

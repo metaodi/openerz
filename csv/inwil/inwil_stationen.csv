@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"inwil",6034,"Lättiwil Ballwilerstrasse",True,True,True,True,"Ballwilerstrasse, 6034 Inwil"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"inwil",6034,"Lättiwil Ballwilerstrasse",True,True,True,True,True,False,False,False,False,True,True,False,"Ballwilerstrasse, 6034 Inwil"

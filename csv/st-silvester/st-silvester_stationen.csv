@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"st-silvester",1736,"Déchèterie Sammelstelle St. Silvester / Sportplatz",True,True,True,True,"Déchèterie, bei Chrüzgässli 15, St. Silvester (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"st-silvester",1736,"Déchèterie Sammelstelle St. Silvester / Sportplatz",True,True,True,True,True,True,True,True,True,False,False,False,"Déchèterie, bei Chrüzgässli 15, St. Silvester (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Gazon, Huiles minérales et végétales, Papier et carton, Textiles et chaussures, Verre)"

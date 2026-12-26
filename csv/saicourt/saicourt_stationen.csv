@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"saicourt",2712,"Eco-point Halle de gym / Le Fuet",False,True,False,True,"Eco-point, bei Pré Paroz 1a, Saicourt (Textiles et chaussures, Verre)"
-"saicourt",2732,"Eco-point Place de sports / Saicourt",False,True,False,False,"Eco-point, bei Route de la Scierie 15, Saicourt (Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"saicourt",2712,"Eco-point Halle de gym / Le Fuet",False,True,True,True,True,False,True,False,False,True,True,False,"Eco-point, bei Pré Paroz 1a, Saicourt (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), PET, Papier en vrac, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"
+"saicourt",2732,"Eco-point Place de sports / Saicourt",False,True,True,False,True,False,False,False,False,True,False,False,"Eco-point, bei Route de la Scierie 15, Saicourt (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), PET, Verre)"

@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"walchwil",6318,"Ökihof Bahnhofstrasse 5",True,True,True,True,"Bahnhofstrasse 5, 6318 Walchwil"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"walchwil",6318,"Ökihof Bahnhofstrasse 5",True,True,True,True,True,True,True,True,False,True,True,True,"Bahnhofstrasse 5, 6318 Walchwil"

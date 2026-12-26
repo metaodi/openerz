@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"les-enfers",2363,"Eco-point Poste de collecte moloks",True,False,True,True,"Eco-point, bei Ecole 8d, Les Enfers (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"les-enfers",2363,"Eco-point Poste de collecte moloks",True,False,True,True,True,False,True,True,True,False,False,False,"Eco-point, bei Ecole 8d, Les Enfers (Aluminium, Aluminium et boîtes de conserve, Boîtes de conserve (fer-blanc / tôle d’acier), Déchets compostables ménagers, Déchets de jardin, Gazon, Huiles minérales et végétales, Papier et carton, Textiles et chaussures)"

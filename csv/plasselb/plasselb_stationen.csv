@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"plasselb",1737,"Déchèterie Wertstoffanlage Sageboden",False,True,True,False,"Déchèterie, bei Sageboden 52a, Plasselb (Aluminium et boîtes de conserve, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"plasselb",1737,"Déchèterie Wertstoffanlage Sageboden",False,True,True,False,True,False,True,True,True,True,False,False,"Déchèterie, bei Sageboden 52a, Plasselb (Aluminium et boîtes de conserve, Carton propre, Déchets compostables ménagers, Déchets de jardin, PET, Papier et carton, Verre)"

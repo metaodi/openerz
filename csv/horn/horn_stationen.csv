@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"horn",9326,"Bahnhofplatz",True,True,True,True,"9326 Horn"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"horn",9326,"Bahnhofplatz",True,True,True,True,True,False,False,False,False,False,True,False,"9326 Horn"

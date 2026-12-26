@@ -1,2 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"goeschenen",6487,"bei Gemeindekanzlei Göschenen Göscheneralpstrasse",True,True,True,True,"Göscheneralpstrasse, 6487 Göschenen"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"goeschenen",6487,"bei Gemeindekanzlei Göschenen Göscheneralpstrasse",True,True,True,True,True,False,False,False,False,False,True,False,"Göscheneralpstrasse, 6487 Göschenen"
+"goeschenen",6487,"SBB und MGB Bahnhof",False,False,False,False,False,False,False,False,False,True,False,False,"6487 Göschenen"

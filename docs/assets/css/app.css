@@ -797,8 +797,16 @@ body.quarto-dark .empty-state__logo { filter: invert(1); }
 .stations__more { margin-top: 1rem; }
 .t-glass { --c: #059669; }
 .t-oil   { --c: #a16207; }
+.t-cans  { --c: #0891b2; }
+.t-scrap_metal { --c: #57534e; }
+.t-pet   { --c: #0284c7; }
+.t-batteries { --c: #dc2626; }
 body.quarto-dark .t-glass { --c: #34d399; }
 body.quarto-dark .t-oil { --c: #eab308; }
+body.quarto-dark .t-cans { --c: #22d3ee; }
+body.quarto-dark .t-scrap_metal { --c: #a8a29e; }
+body.quarto-dark .t-pet { --c: #38bdf8; }
+body.quarto-dark .t-batteries { --c: #f87171; }
 
 /* link for the municipality */
 .share { margin: 1.5rem 0; }
