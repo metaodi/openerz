@@ -549,3 +549,4 @@ docs/**/*.quarto_ipynb
 !csv/oberdiessbach/oberdiessbach_stationen.csv
 !csv/schuepfen/schuepfen_stationen.csv
 !csv/iffwil/iffwil_stationen.csv
+!csv/kernenried/kernenried_stationen.csv
