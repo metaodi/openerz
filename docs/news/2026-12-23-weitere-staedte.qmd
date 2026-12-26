@@ -1,23 +1,25 @@
 ---
-title: "151 weitere Städte und Gemeinden"
+title: "166 weitere Städte und Gemeinden"
 description: "Neu dabei sind unter anderem Rheinfelden, Interlaken, Langenthal, Altstätten, Prilly und Le Grand-Saconnex."
 date: 2026-12-23
 categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 151 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 166 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Bremgarten, Brugg, Fislisbach, Kaiseraugst, Möhlin, Neuenhof, Obersiggenthal, Oftringen, Rheinfelden,
   Rothrist, Spreitenbach, Suhr, Villmergen, Wallbach, Würenlingen, Würenlos, Zeiningen, Zofingen, Zurzach
 - **Basel-Landschaft:** Münchenstein, Pratteln
-- **Bern:** Aarwangen, Adelboden, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Fraubrunnen, Grindelwald,
-  Grosshöchstetten, Heimberg, Huttwil, Ins, Interlaken, Ittigen, Jegenstorf, Kallnach, Kehrsatz, Kirchberg,
-  Konolfingen, Langenthal, Langnau im Emmental, Lengnau, Lützelflüh, Moosseedorf, Münchenbuchsee, Münsingen, Muri bei
-  Bern, Neuenegg, Nidau, Oberdiessbach, Pieterlen, Port, Roggwil, Schüpfen, Schwarzenburg, Sigriswil, Spiez, Stettlen,
-  Studen, Sumiswald, Thierachern, Thunstetten, Uetendorf, Unterseen, Urtenen-Schönbühl, Vechigen, Wohlen bei Bern,
-  Worb, Zollikofen und im Berner Jura Belprahon, Corcelles, Cormoret, Court, Loveresse, Mont-Tramelan, Nods, Orvin,
-  Perrefitte, Péry-La Heutte, Petit-Val, Rebévelier, Sonceboz-Sombeval, Sorvilier
+- **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Ersigen,
+  Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Heimberg, Hindelbank, Huttwil, Iffwil, Ins, Interlaken,
+  Ittigen, Jegenstorf, Kallnach, Kehrsatz, Kernenried, Kirchberg, Kirchlindach, Konolfingen, Krauchthal, Langenthal,
+  Langnau im Emmental, Lengnau, Lützelflüh, Mattstetten, Meikirch, Moosseedorf, Münchenbuchsee, Münsingen, Muri bei
+  Bern, Neuenegg, Nidau, Oberdiessbach, Pieterlen, Port, Rapperswil, Roggwil, Rumendingen, Schüpfen, Schwarzenburg,
+  Sigriswil, Spiez, Stettlen, Studen, Sumiswald, Thierachern, Thunstetten, Uetendorf, Unterseen, Urtenen-Schönbühl,
+  Vechigen, Wengi, Wohlen bei Bern, Worb, Zollikofen, Zuzwil und im Berner Jura Belprahon, Corcelles, Cormoret, Court,
+  Loveresse, Mont-Tramelan, Nods, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Rebévelier, Sonceboz-Sombeval,
+  Sorvilier
 - **Freiburg:** Avry, Giffers, Matran, Prez, Rechthalten, St. Silvester, Tentlingen
 - **Genf:** Chêne-Bougeries, Le Grand-Saconnex, Plan-les-Ouates, Versoix
 - **Jura:** Les Genevez, Soubey, Val Terbi
