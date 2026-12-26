@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"saint-sulpice-vd",1025,"Déchèterie communale",True,True,True,True,True,True,True,True,True,True,True,True,"Déchèterie, Rue du Centre 138, Zone industrielle des Jordils (été 1.4.-31.10.: lu et me 16h-18h45, sa 8h15-12h; hiver: me 15h-16h45, sa 8h15-12h)"
+"saint-sulpice-vd",1025,"Point de collecte Rue du Centre 60",True,False,False,False,False,False,False,False,False,True,False,False,"Point de collecte, Rue du Centre 60 (huiles, PET)"
+"saint-sulpice-vd",1025,"Point de collecte Chemin du Bochet 1",False,False,False,False,False,False,False,False,False,True,False,False,"Point de collecte, Chemin du Bochet 1 (PET)"
+"saint-sulpice-vd",1025,"Point de collecte Chemin du Russel 23",True,False,False,False,False,False,False,False,False,True,False,False,"Point de collecte, Chemin du Russel 23 (huiles, PET)"
+"saint-sulpice-vd",1025,"Point de collecte Chemin des Pierrettes 26",True,False,False,False,False,False,False,False,False,True,False,False,"Point de collecte, Chemin des Pierrettes 26 (huiles, PET)"

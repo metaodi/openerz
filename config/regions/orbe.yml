@@ -1,0 +1,43 @@
+region: orbe
+name: Orbe
+canton: VD
+bfs: 5757
+zip: 1350
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Orbe (Kanton Waadt): «Infodéchets, Calendrier de ramassage des déchets 2027» (Grafik-PDF, 2 Seiten)
+# https://www.orbe.ch/images/documents/Services_techniques/Calendrier_InfoD%C3%A9chets_2027.pdf
+# Seite: https://www.orbe.ch/officiel/services-communaux/services-techniques/dechets.html
+# Die robots.txt sperrt /images/ für Bots: PDF von Hand herunterladen.
+# Farben Tag für Tag aus dem Seitenbild gelesen: Grau = Ordures ménagères, Grün = Déchets organiques, Gelb = Papier/Karton.
+# - Kehricht: Di und Fr, Karfreitag -> Sa 27.3., 1.1. ohne Ersatz. Die Säcke kommen in die Container der Gemeinde
+#   (jederzeit zugänglich), die Daten sind die Abfuhrtage laut Kalender.
+# - Déchets organiques: Mo; Ostermontag, Pfingstmontag und Lundi du Jeûne jeweils auf den Mittwoch verschoben.
+# - Papier und Karton: zweiter Mittwoch im Monat.
+# Nicht übernommen: Encombrants auf Anmeldung. Minidéchetterie Place de la Gare wegen Bauarbeiten geschlossen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+        - 2027-03-27 # Ersatz für Karfreitag
+
+  organic:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-31 # Ersatz für Ostermontag
+        - 2027-05-19 # Ersatz für Pfingstmontag
+        - 2027-09-22 # Ersatz für Lundi du Jeûne
+
+  paper:
+    - schedule: &papier
+        - every 2nd Wednesday of the month
+
+  cardboard:
+    - schedule: *papier
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)

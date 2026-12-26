@@ -452,6 +452,8 @@ docs/**/*.quarto_ipynb
 !csv/lachen/lachen_stationen.csv
 !csv/prilly/prilly_stationen.csv
 !csv/ecublens-vd/ecublens-vd_stationen.csv
+!csv/lutry/lutry_stationen.csv
+!csv/saint-sulpice-vd/saint-sulpice-vd_stationen.csv
 !csv/le-grand-saconnex/le-grand-saconnex_stationen.csv
 !csv/le-mont-sur-lausanne/le-mont-sur-lausanne_stationen.csv
 !csv/spiez/spiez_stationen.csv
@@ -603,3 +605,11 @@ docs/**/*.quarto_ipynb
 !csv/vilters-wangs/vilters-wangs_stationen.csv
 !csv/wildhaus-alt-st-johann/wildhaus-alt-st-johann_stationen.csv
 !csv/gams/gams_stationen.csv
+!csv/echandens/echandens_stationen.csv
+!csv/echichens/echichens_stationen.csv
+!csv/chardonne/chardonne_stationen.csv
+!csv/corsier-sur-vevey/corsier-sur-vevey_stationen.csv
+!csv/morges/morges_stationen.csv
+!csv/chavannes-pres-renens/chavannes-pres-renens_stationen.csv
+!csv/orbe/orbe_stationen.csv
+!csv/echallens/echallens_stationen.csv

@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"morges",1110,"Déchèterie intercommunale",True,False,True,False,True,True,False,False,False,True,False,False,"Avenue de Riond-Bosson 9, 1110 Morges; lundi-vendredi 13h45-18h, samedi 8h-12h"
+"morges",1110,"Ecopoint Avenue de la Vogeaz",True,True,True,False,True,False,True,False,False,True,True,False,"Avenue de la Vogeaz 2, 1110 Morges"
+"morges",1110,"Ecopoint Avenue du Delay",True,False,True,False,True,False,False,False,False,True,True,False,"Avenue du Delay, 1110 Morges"
+"morges",1110,"Ecopoint Chemin de Bellevue",True,True,True,False,True,False,True,False,False,True,True,False,"Chemin de Bellevue, 1110 Morges"
+"morges",1110,"Ecopoint Chemin de la Grosse Pierre",True,False,True,False,True,False,True,True,False,True,True,False,"Chemin de la Grosse Pierre, 1110 Morges"
+"morges",1110,"Ecopoint Chemin du Banc-Vert",True,False,True,False,True,False,False,False,False,True,True,False,"Chemin du Banc-Vert, 1110 Morges"
+"morges",1110,"Ecopoint Chemin du Bochet",True,True,True,False,True,False,True,True,True,True,True,False,"Chemin du Bochet, 1110 Morges"

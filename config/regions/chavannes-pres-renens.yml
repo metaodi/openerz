@@ -1,0 +1,54 @@
+region: chavannes-pres-renens
+name: Chavannes-près-Renens
+canton: VD
+bfs: 5627
+zip: 1022
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Chavannes-près-Renens (Kanton Waadt): «Calendrier 2027 de collecte des déchets» (Info-déchets Ouest lausannois, A3-PDF)
+# https://www.chavannes.ch/images/pdf/Pages_de_261123-RECYCLE-CHAVANNES-A3-calendrier2027.pdf
+# Seite: https://www.chavannes.ch/mes-demarches/mes-demarches-de-a-a-z/dechets-carte.html
+# Die robots.txt sperrt /images/ für Bots: PDF von Hand herunterladen.
+# Die Abfallarten sind farbige Kreise (verschobene Abfuhren rot umrandet), nach Farbe und Position aus dem PDF gelesen.
+# Biodéchets (Küche und Garten) Mo, Kehricht Di, Papier/Karton Fr, ganze Gemeinde. In den Wochen mit Ostermontag,
+# Pfingstmontag und Lundi du Jeûne Biodéchets am Di und Kehricht am Mi; Karfreitag -> Do 25.3., 1.1. ohne Ersatz.
+# Nicht übernommen: Christbäume (Mo 4.1.), Encombrants auf Anmeldung (Do), mobile Déchèteries: Caudray (Av. de la
+# Concorde 6, 3. Mi im Monat 14-18 Uhr) und Plaine (Rte de la Plaine, meist 1. Sa im Monat 8-12 Uhr).
+# Déchèterie seit 2026: Centre intercommunal de gestion des déchets (CID) Malley, chemin de l'Usine à Gaz 20, 1020 Renens
+# (nicht auf Gemeindegebiet, nicht in den Stationen).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-09-22
+      exclude:
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-09-21
+
+  organic:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+
+  paper:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+
+  cardboard:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)
