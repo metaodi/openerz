@@ -1,0 +1,56 @@
+region: iffwil
+name: Iffwil
+canton: BE
+bfs: 541
+zip: 3305
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen: Abfallkalender und Abfallmerkblatt 2027 der Schwendimann AG (Entsorgerin im Auftrag der Gemeinde)
+# https://schwendimann.ch/wp-content/uploads/Iffwil_Abfallkalender_Abfallmerkblatt-2027.pdf
+# und https://schwendimann.ch/entsorgung-iffwil/
+# Gemeinde: https://iffwil.ch/entsorgung/ (Grünabfuhr-Daten 2027 dort identisch)
+# Kehricht inkl. Sperrgut: mittwochs (2027 fällt kein Mittwoch auf einen Feiertag). Grüngut: montags.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Brennbares Sperrgut mit Marken (bis 45 kg), zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-18
+        - 2027-02-15
+        - 2027-03-15
+        - 2027-03-31  # Mittwoch nach Ostern
+        - every 2 weeks on Monday starting 2027-04-12 until 2027-11-22
+        - 2027-11-29
+        - 2027-12-20
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+
+  paper:
+    - schedule:
+        - 2027-01-21
+        - 2027-04-15
+        - 2027-07-08
+        - 2027-10-21
+      description: "Papier und Karton gemischt, im Container oder gebündelt (max. 20 kg), bis 6.00 Uhr"
+
+  cardboard:
+    - schedule:
+        - 2027-01-21
+        - 2027-04-15
+        - 2027-07-08
+        - 2027-10-21
+      description: "Papier und Karton gemischt, im Container oder gebündelt (max. 20 kg), bis 6.00 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-09-22
+      description: "Altmetall, Teile max. 1,5 m und 50 kg, bis 6.00 Uhr am Kehrichtstandplatz"
