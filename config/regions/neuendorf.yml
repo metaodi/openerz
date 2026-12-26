@@ -17,6 +17,10 @@ collections:
     - schedule:
         - weekly every Wednesday
 
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+
   organic:
     - schedule:
         - 2027-01-19
