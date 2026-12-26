@@ -296,7 +296,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 415,Lyssach,BE,Emmental,1491,3324 3421 3422,Gemeinde,,offen,,,,,
 418,Oberburg,BE,Emmental,2972,3414 3421,Gemeinde,,offen,,,,,
 420,Rüdtligen-Alchenflüh,BE,Emmental,2479,3422,Gemeinde,,offen,,,,,
-421,Rumendingen,BE,Emmental,99,3472,Gemeinde,,offen,,,,,
+421,Rumendingen,BE,Emmental,99,3472,Gemeinde,rumendingen,integriert,https://schwendimann.ch/entsorgung-rumendingen/,html,Schwendimann AG (WordPress),Schwendimann AG,"[Claude 26.12.2026] Termine aus Schwendimann-Seite, mit Abfallkalender 2027 der Gemeinde abgeglichen (www.rumendingen.ch/_doc/7425943). Keine eigene Sammelstelle: Merkblatt und /abfallorte verweisen auf die Multisammelstelle Bleumatte in Wynigen (keine Stationen-Datei). Repair-Café nicht erfasst. Zu prüfen: Stationen allenfalls bei der Integration von Wynigen ergänzen."
 422,Rüti bei Lyssach,BE,Emmental,155,3421,Gemeinde,,offen,,,,,
 423,Willadingen,BE,Emmental,198,3425,Gemeinde,,offen,,,,,
 424,Wynigen,BE,Emmental,2101,3464 3472 3474,Gemeinde,,offen,,,,,
