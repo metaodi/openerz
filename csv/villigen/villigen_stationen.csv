@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"villigen","5234","Entsorgungsplatz Werkhof im Winkel","True","True","True","True","True","True","","","","","True","","Im Winkel. Mo-Fr 7.30-11.45 und 13.30-18.00, Sa 10.00-12.00 Uhr. Auch Kaffeekapseln, Leuchtstoffröhren, Styropor; Bauschutt nur Sa"
+"villigen","5233","Sammelstelle Stilli Haldenstrasse","True","True","False","False","","","","","","","","","Haldenstrasse, Stilli. Mo-Fr 7.30-11.45 und 13.30-18.00, Sa 10.00-12.00 Uhr"
+"villigen","5233","Kleidersammelstelle Stilli","False","False","False","True","","","","","","","","","Hinter dem Schulhaus, Stilli"

@@ -73,7 +73,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4112,Rüfenach,AG,Brugg,869,5200 5235,Gemeinde,,offen,,,,,
 4117,Thalheim (AG),AG,Brugg,984,5112,Gemeinde,,offen,,,,,
 4120,Veltheim (AG),AG,Brugg,1598,5106,Gemeinde,,offen,,,,,
-4121,Villigen,AG,Brugg,2257,5233 5234,Gemeinde,,recherchiert,https://www.villigen.ch/media/abfallkalender_2027.pdf,pdf,,,"[Claude 26.12.2026] Kalender 2027 online (PDF), Termine noch nicht übernommen."
+4121,Villigen,AG,Brugg,2257,5233 5234,Gemeinde,villigen,integriert,https://www.villigen.ch/media/abfallkalender_2027.pdf,pdf,,,[Claude 26.12.2026] Termine 2027 aus Entsorgungsplan und Kehrichtblatt. Zu prüfen: «Wäschbär»-Daten nicht übernommen; Bauschutt-Annahme nur als Stationsbeschreibung; PET nur beim Volg (nicht als Station); Papier/Grüngut an den Sammelstellen unbekannt; externe Sammelstellen in Nachbargemeinden nicht erfasst; Feiertage des reformierten Bezirks Brugg gesetzt.
 4123,Windisch,AG,Brugg,8286,5210,Gemeinde,windisch,integriert,https://www.windisch.ch/bauen-umwelt/umwelt/entsorgung.html/119,ics+pdf,GOViS,,"Stand 26.12.2026: Abfallkalender 2027 (PDF) und ICS pro Abfallart von Hand geladen (Server bricht Verbindungen ab, robots.txt nicht lesbar), Regeln mit den ICS verglichen, ICS mit dem PDF-Raster. Altmetall/Öl: Annahme im Werkhof Dägerli als `metal` erfasst. Stationen aus recycling-map.ch (die Quartiersammelstellen stehen im PDF ohne Adresse)."
 4124,Bözberg,AG,Brugg,1696,5225 5236 5237,Gemeinde,,offen,,,,,
 4125,Schinznach,AG,Brugg,2461,5107 5108,Gemeinde,,offen,,,,,
