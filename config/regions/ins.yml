@@ -1,0 +1,31 @@
+region: ins
+name: Ins
+canton: BE
+bfs: 496
+zip: 3232
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Regel von der Website (Text am 26.12.2026 übermittelt, ohne Jahresangabe, für 2027 als gültig angenommen):
+# https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=2
+# Kehricht wöchentlich am Montag, auf Feiertage fallende Abfuhren am darauf folgenden Dienstag.
+# Merkblatt «Abfallinformation» (Stand November 2018, Kleinsperrgut mit dem Kehricht, Sammelstellen):
+# https://www.ins.ch/wAssets/docs/dokumente/Abfallinformation.pdf
+# Papier, Karton, Grüngut und Metall werden nicht abgeholt (Abgabe in der Abfallsammelstelle Fauggersgrube).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+      description: MÜVE-Säcke oder Säcke mit MÜVE-Vignette, am Abfuhrtag bis 07.00 Uhr bereitstellen
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+      description: Kleinsperrgut, zusammengebunden und mit MÜVE-Vignetten, zusammen mit dem Kehricht
