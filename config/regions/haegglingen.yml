@@ -1,0 +1,50 @@
+region: haegglingen
+name: Hägglingen
+canton: AG
+bfs: 4068
+zip: 5607
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Hägglingen, Bezirk Bremgarten.
+# Quelle: Entsorgungsplan 2027 (Text-PDF, 2 Seiten, von Hand geladen), Seite https://www.haegglingen.ch/entsorgung
+# Kehricht: jeden Freitag, als Ausnahme nennt der Plan nur Karfreitag (Do 25.3.).
+# Der 1.1.2027 ist ein Freitag, der Plan sagt dazu nichts: als Feiertag ohne Abfuhr erfasst.
+# Sperrgut kommt mit Sperrgutmarke in die normale Kehrichtabfuhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Ab 7.00 Uhr"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Brennbarer Hausrat bis 150 cm, 70 cm Durchmesser und 25 kg, mit Sperrgutmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - every 2 weeks on Tuesday starting 2027-03-02 until 2027-12-07
+      description: "Ab 7.00 Uhr"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-23
+        - 2027-04-10
+        - 2027-07-03
+        - 2027-09-11
+        - 2027-11-27
+      description: "Papier und Karton, bis 8.00 Uhr bereitstellen"
+
+  cardboard: *papier

@@ -621,3 +621,4 @@ docs/**/*.quarto_ipynb
 !csv/orbe/orbe_stationen.csv
 !csv/echallens/echallens_stationen.csv
 !csv/rupperswil/rupperswil_stationen.csv
+!csv/haegglingen/haegglingen_stationen.csv
