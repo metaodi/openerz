@@ -1,0 +1,64 @@
+region: lommiswil
+name: Lommiswil
+canton: SO
+bfs: 2551
+zip: 4514
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender Lommiswil 2027,
+# https://www.lommiswil.ch/files/Gemeinde-Lommiswil/Wohnen/2027%20Abfallkalender%20Lommiswil%20NEU.pdf
+# (verlinkt auf https://www.lommiswil.ch/abfallkalender.html).
+# Kehricht und Sperrgut jeden Dienstag ab 13 Uhr (2027 fällt kein Feiertag auf einen Dienstag).
+# Keine Grünabfuhr (Kompostierplatz beim Werkhof).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  metal:
+    - schedule:
+        - 2027-02-15
+        - 2027-06-14
+        - 2027-10-11
+
+  incombustibles:
+    - schedule:
+        - 2027-03-01
+        - 2027-07-05
+        - 2027-11-08
+      description: "Steine, max. 20 kg pro Gebinde"
+
+  paper:
+    - schedule:
+        - 2027-03-03
+        - 2027-06-02
+        - 2027-09-08
+        - 2027-12-01
+
+  cardboard:
+    - schedule:
+        - 2027-02-05
+        - 2027-05-31
+        - 2027-08-06
+        - 2027-10-22
+
+  chipping_service:
+    - schedule:
+        - 2027-03-23
+        - 2027-04-27
+        - 2027-05-25
+        - 2027-06-22
+        - 2027-08-24
+        - 2027-09-21
+        - 2027-10-26
+        - 2027-11-16

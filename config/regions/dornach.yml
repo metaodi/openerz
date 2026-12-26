@@ -1,0 +1,54 @@
+region: dornach
+name: Dornach
+canton: SO
+bfs: 2473
+area_label: Gebiet Ost und West
+zip: 4143
+# ab 28.12.2026, damit die verschobenen Kehrichttermine zum Jahreswechsel enthalten sind
+start_date: 2026-12-28
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/dornach.csv
+
+# Grünabfuhr, Altpapier und Karton kommen aus der Tabelle https://www.dornach.ch/abfallsammlung (dornach.py).
+# Kehricht und Kleinsperrgut: https://www.dornach.ch/_rte/regelmaessigeranlass/3077, Gebiet Ost freitags, Gebiet West
+# dienstags (Grenze: Bahnhofstrasse - Bruggweg - Hauptstrasse - Schmiedegasse, Ost oberhalb). 2027 fällt kein Feiertag
+# auf einen Dienstag. Neujahr Ost: 31.12.2026 (https://www.dornach.ch/_rte/information/3087601).
+# Für Karfreitag (26.3.2027, Ost) ist noch keine Verschiebung publiziert, deshalb kein Ersatztermin.
+collections:
+  paper: ~
+  cardboard: ~
+  organic: ~
+
+  waste:
+    - area: Ost
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        2027-01-01: 2026-12-31
+      exclude:
+        - holidays
+    - area: West
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: Ost
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        2027-01-01: 2026-12-31
+      description: Kleinsperrgut mit Gebührenmarke
+      exclude:
+        - holidays
+    - area: West
+      schedule:
+        - weekly every Tuesday
+      description: Kleinsperrgut mit Gebührenmarke
+      exclude:
+        - holidays

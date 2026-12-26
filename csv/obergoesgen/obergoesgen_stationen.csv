@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"obergoesgen",4653,"Werkhof",True,False,True,True,False,True,True,True,False,False,True,False,"Unterdorfstrasse 5. Öffnungszeiten gemäss Abfallkalender (meist Mi 17.00-18.30 Uhr, einzelne Sa 09.00-11.00 Uhr). Öl und Eisen nur in kleinen Mengen, auch Bauschutt, Kaffeekapseln, Elektronik, Leuchtstoffröhren, Druckerpatronen"
+"obergoesgen",4653,"Dorfkern",False,True,True,False,True,False,False,False,False,False,False,False,"Glas, Alu und Weissblech"
+"obergoesgen",4653,"Weiermattstrasse",False,True,True,False,True,False,False,False,False,False,False,False,"Glas, Alu und Weissblech"
+"obergoesgen",4653,"Restaurant Fähre",False,True,True,False,True,False,False,False,False,False,False,False,"Glas, Alu und Weissblech"
+"obergoesgen",4653,"Schachenstrasse",False,False,True,False,True,False,False,False,False,False,False,False,"Alu und Weissblech"
+"obergoesgen",4653,"Fermeto AG",,,True,,,True,,,,,,,"Dänikerstrasse 44, Zufahrt via Walkenstrasse. Mo-Do 07.00-12.00 und 13.00-16.30, Fr 07.00-12.00 und 13.00-15.00 Uhr. Gratis: Eisen, Buntmetalle, Unterhaltungselektronik, Haushalt-, Kühl- und Gefriergeräte"

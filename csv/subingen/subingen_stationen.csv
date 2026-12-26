@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"subingen",4553,"Entsorgungsplatz Sammelstelle",True,True,True,True,True,False,False,False,False,,True,True,"Gewerbestrasse gegenüber Werkhof, täglich 07.00-20.00 Uhr (Glas, Speise- und Motorenöl, Aluminium- und Weissblechdosen, Alu-Kapseln, Kleinbatterien, Kleider, Korkzapfen, Haushaltskunststoff im Sammelsack)"
+"subingen",4553,"Entsorgungsplatz Muldenplatz",False,False,True,False,True,True,False,True,False,False,False,False,"Gewerbestrasse gegenüber Werkhof, Mi 17.00-18.00 Uhr und letzter Samstag im Monat 11.00-12.00 Uhr (Alu und Chromstahl, Altmetall, Karton, Bauschutt, Eternit)"

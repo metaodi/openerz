@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"lommiswil",4514,"Mehrzweckgebäude",True,True,True,True,True,False,False,False,True,False,False,False,"Gemeindesammelstelle: Weissblech und Alu, Altglas, Textilien, Gartenabfälle, Altöl"
+"lommiswil",4514,"Altes Feuerwehrmagazin",False,True,True,True,True,False,False,False,False,False,False,False,"Gemeindesammelstelle: Weissblech und Alu, Altglas, Textilien"
+"lommiswil",4514,"Kompostierplatz beim Werkhof",,,,,,,,,True,,,,"Garten- und Küchenabfälle (keine Speisereste), Häckselgut"

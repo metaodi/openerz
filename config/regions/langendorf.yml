@@ -1,0 +1,74 @@
+region: langendorf
+name: Langendorf
+canton: SO
+bfs: 2550
+zip: 4513
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Recycling- und Entsorgungsplan 2027,
+# https://langendorf-so.ch/assets/Onlineschalter/262678_EWG_Langendorf_Entsorgungskalender_2027-web.pdf
+# Hauskehricht/Normalsperrgut jeden Freitag, für Karfreitag am Donnerstag 25.3.; am 1.1. (Neujahr) keine Abfuhr.
+# Grüngut am Dienstag: 5./19.1., 2./16.2., März bis November wöchentlich (ausser 2.3. und 16.11., laut Jahreskalender
+# "nur Häckseln"), 7.12.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - weekly every Tuesday from March until end of November
+        - 2027-12-07
+      exclude:
+        - 2027-03-02 # nur Häckseln
+        - 2027-11-16 # nur Häckseln
+
+  chipping_service:
+    - schedule:
+        - 2027-03-02
+        - 2027-11-16
+        - 2027-12-21
+      description: "nur auf Voranmeldung bis 1 Tag vorher bei Schneider Reisen & Transporte AG"
+
+  paper:
+    - schedule:
+        - 2027-02-22
+        - 2027-05-10
+        - 2027-08-30
+        - 2027-11-22
+
+  cardboard:
+    - schedule:
+        - 2027-01-11
+        - 2027-03-08
+        - 2027-05-03
+        - 2027-06-28
+        - 2027-09-06
+        - 2027-11-15
+
+  metal:
+    - schedule:
+        - 2027-08-23
+
+  incombustibles:
+    - schedule:
+        - 2027-09-20
+      description: "Steine/Keramik, Gefässe bis max. 20 kg"

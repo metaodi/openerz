@@ -1,0 +1,35 @@
+region: hofstetten-flueh
+name: Hofstetten-Flüh
+canton: SO
+bfs: 2476
+area_label: Hofstetten und Flüh (Häckseldienst)
+places: [Hofstetten, Flüh]
+zip: 4114
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/hofstetten-flueh.csv
+
+# Papier, Karton, Häckseldienst, Weihnachtsbäume und Metall kommen aus der Tabelle
+# https://www.hofstettenflueh.ch/abfalldaten (hofstetten-flueh.py).
+# Kehricht jeden Montag mit den dort publizierten Verschiebedaten, gleich wie im Abfallkalender 2027
+# (https://www.hofstettenflueh.ch/_doc/7426858).
+# Grüngut wird nicht abgeholt (Sammelstelle).
+# Sonderabfallsammlung im Juni 2027: Datum noch offen (KELSAG).
+collections:
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  organic: ~
+  metal: ~
+
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-27
+        Pfingstmontag: 2027-05-15
+        Allerheiligen: 2027-10-30
+      exclude:
+        - holidays

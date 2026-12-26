@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"dornach",4143,"Sammelstelle Ramstel",True,True,True,True,True,True,True,True,True,True,False,False,"Gempenstrasse 48, Sa 10.00-16.00 Uhr (ausser Feiertage), Ramstel-Ausweis für Einwohner und Gewerbe von Dornach, Auswärtige gegen Eintrittsgebühr"
+"dornach",4143,"Solothurnerstrasse/Werbhollenstrasse",False,True,True,True,True,False,False,False,True,False,False,False,"Einmündung Solothurnerstrasse/Werbhollenstrasse, Mo-Sa 07.00-19.00 Uhr (nicht an Sonn- und Feiertagen)"
+"dornach",4143,"Sammelstelle Bahnhof",False,True,True,False,True,False,False,False,False,False,False,False,"Bahnhof, Mo-Sa 07.00-19.00 Uhr (nicht an Sonn- und Feiertagen)"
+"dornach",4143,"Parkplatz Goetheanum",False,True,True,False,True,False,False,False,True,False,False,False,"Parkplatz Kaffee- und Speisehaus am Goetheanum, Mo-Sa 07.00-19.00 Uhr (nicht an Sonn- und Feiertagen)"
+"dornach",4143,"Parkplatz Ingelstein-Kreuzweg",False,True,True,True,True,False,False,False,True,False,False,False,"Parkplatz Ingelstein-Kreuzweg, Mo-Sa 07.00-19.00 Uhr (nicht an Sonn- und Feiertagen)"
+"dornach",4143,"Parkplatz Weidenstrasse BLG",False,True,True,True,True,False,False,False,True,False,False,False,"Parkplatz Weidenstrasse BLG, Mo-Sa 07.00-19.00 Uhr (nicht an Sonn- und Feiertagen)"

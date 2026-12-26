@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `buchegg` (12 villages as areas), `dornach` (Ost/West), `hofstetten-flueh` and `luterbach` in Solothurn for 2027 from the i-web tables, partly with rules, with 6, 6, 3 and 4 collection stations
+- New regions `egerkingen`, `langendorf`, `lommiswil`, `neuendorf`, `niedergoesgen`, `obergoesgen`, `oensingen`, `recherswil`, `subingen`, `trimbach` (Zone rot/blau, with dates of the mobile collection stations), `wangen-bei-olten` and `wolfwil` in Solothurn for 2027 based on rules from the PDF calendars, with 2, 2, 3, 1, 9, 6, 2, 1, 2, 4, 5 and 1 collection stations
 - New waste types of the collection stations (`/api/stations`, fields in `kind` and filters): `cans`, `scrap_metal`, `paper`, `cardboard`, `organic`, `pet`, `batteries` and `plastic` (#567). They are `null` if it is unknown whether a station accepts them; `metal` remains as the umbrella term of `cans` and `scrap_metal`. Filled for the stations from recycling-map.ch (A-Region, REAL, ZAKU, ZEBA, Biel, Thun) and MEMODéchets, which now also include stations without oil, glass, metal or textiles
 - New regions `aarburg`, `bremgarten-ag` (Zone I, Zone II, Hermetschwil-Staffeln), `fislisbach`, `neuenhof`, `obersiggenthal`, `oftringen` (Nord/Süd), `suhr` (Dorf/Aarauerfeld), `villmergen`, `wuerenlingen` and `zurzach` in Aargau for 2027 based on rules, with 8, 9, 2, 9, 5, 4, 6, 5, 6 and 9 collection stations
 - New regions `kaiseraugst` (with Liebrüti as area), `wallbach` and `zeiningen` (AG) for 2027 based on rules from the PDF calendars of the GAF, with 10, 2 and 2 collection stations

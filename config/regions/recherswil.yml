@@ -1,0 +1,100 @@
+region: recherswil
+name: Recherswil
+canton: SO
+bfs: 2530
+zip: 4565
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027, https://www.recherswil.ch/_doc/7446142 (verlinkt auf
+# https://www.recherswil.ch/abfall), gegengeprüft mit dem Gemeindekalender 2027 (/_doc/7368292).
+# Hauskehricht und Kleinsperrgut jeden Mittwoch (2027 fällt kein Feiertag auf einen Mittwoch).
+# Grünabfuhr donnerstags an den aufgeführten Daten (28.5. ist ein Freitag, wegen Fronleichnam).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-21
+        - 2027-02-18
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-13
+        - 2027-05-28
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-16
+      description: "Weihnachtsbäume können mitgegeben werden; bei Schneefall und Minustemperaturen entfällt die Abfuhr"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-25
+        - 2027-04-22
+        - 2027-10-14
+        - 2027-11-11
+      description: "nur auf Voranmeldung bei Schneider Reisen & Transporte AG"
+
+  paper:
+    - schedule:
+        - 2027-02-17
+        - 2027-05-26
+        - 2027-09-01
+        - 2027-11-17
+
+  cardboard:
+    - schedule:
+        - 2027-01-07
+        - 2027-03-18
+        - 2027-06-03
+        - 2027-08-12
+        - 2027-10-07
+        - 2027-12-02
+
+  metal:
+    - schedule:
+        - 2027-03-19
+        - 2027-09-17
+      station: "Sammelstelle Werkhofareal"
+      description: "Freitag 14.00-17.00 Uhr, keine Konservendosen"
+    - schedule:
+        - 2027-03-20
+      station: "Sammelstelle Werkhofareal"
+      description: "Samstag 09.30-12.00 Uhr, keine Konservendosen"
+    - schedule:
+        - 2027-09-18
+      station: "Sammelstelle Werkhofareal"
+      description: "Samstag 09.00-11.00 Uhr, keine Konservendosen"
+
+  special:
+    - schedule:
+        - 2027-03-19
+      station: "Sammelstelle Werkhofareal"
+      description: "Elektroschrott, 14.00-17.00 Uhr"
+    - schedule:
+        - 2027-03-20
+      station: "Sammelstelle Werkhofareal"
+      description: "Elektroschrott und Sondermüll, 09.30-12.00 Uhr"
