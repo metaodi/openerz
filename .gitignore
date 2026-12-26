@@ -412,6 +412,7 @@ docs/**/*.quarto_ipynb
 !csv/schwyz/schwyz_stationen.csv
 !csv/ostermundigen/ostermundigen_stationen.csv
 !csv/ittigen/ittigen_stationen.csv
+!csv/zollikofen/zollikofen_stationen.csv
 !csv/lindau/lindau_stationen.csv
 !csv/geroldswil/geroldswil_stationen.csv
 !csv/oetwil-an-der-limmat/oetwil-an-der-limmat_stationen.csv
@@ -511,6 +512,8 @@ docs/**/*.quarto_ipynb
 !csv/huttwil/huttwil_stationen.csv
 !csv/sigriswil/sigriswil_stationen.csv
 !csv/bruegg/bruegg_stationen.csv
+!csv/uetendorf/uetendorf_stationen.csv
+!csv/port/port_stationen.csv
 !csv/kirchberg-sg/kirchberg-sg_stationen.csv
 !csv/jonschwil/jonschwil_stationen.csv
 !csv/luetisburg/luetisburg_stationen.csv
@@ -531,6 +534,20 @@ docs/**/*.quarto_ipynb
 !csv/eschlikon/eschlikon_stationen.csv
 !csv/fischingen/fischingen_stationen.csv
 !csv/muenchwilen-tg/muenchwilen-tg_stationen.csv
+!csv/stettlen/stettlen_stationen.csv
+!csv/roggwil-be/roggwil-be_stationen.csv
+!csv/baetterkinden/baetterkinden_stationen.csv
+!csv/grosshoechstetten/grosshoechstetten_stationen.csv
+!csv/studen/studen_stationen.csv
+!csv/thunstetten/thunstetten_stationen.csv
+!csv/langnau-im-emmental/langnau-im-emmental_stationen.csv
+!csv/adelboden/adelboden_stationen.csv
+!csv/ins/ins_stationen.csv
+!csv/kehrsatz/kehrsatz_stationen.csv
+!csv/luetzelflueh/luetzelflueh_stationen.csv
+!csv/moosseedorf/moosseedorf_stationen.csv
+!csv/oberdiessbach/oberdiessbach_stationen.csv
+!csv/schuepfen/schuepfen_stationen.csv
 !csv/zurzach/zurzach_stationen.csv
 !csv/fislisbach/fislisbach_stationen.csv
 !csv/neuenhof/neuenhof_stationen.csv

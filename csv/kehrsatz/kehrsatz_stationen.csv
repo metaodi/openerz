@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"kehrsatz",3122,"Coop Kehrsatz",False,True,True,True,True,,,,,,True,True,"Bernstrasse 17, 3122 Kehrsatz. Glas, Aluminium, Stahlblech, Textilien"
+"kehrsatz",3122,"Bahnhof Kehrsatz Nord",False,True,True,True,True,False,False,False,False,False,True,False,"Bahnhof Kehrsatz Nord. Glas, Aluminium, Stahlblech, Textilien"
+"kehrsatz",3122,"Talstrasse 1",False,True,True,True,True,False,False,False,False,False,True,False,"Talstrasse 1, 3122 Kehrsatz. Glas, Aluminium, Stahlblech, Textilien"
+"kehrsatz",3122,"Werkhof der Gemeinde",True,False,False,False,,,,,,,,,"Motoren- und Speiseöl (nur Kleinmengen), getrennt in beschrifteten Behältern"

@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"adelboden",3715,"Areal Alte Kehrichtmühle",True,True,True,True,True,True,True,True,True,True,True,True,"Mo, Mi, Fr 13.15–17 Uhr, zusätzlich Sa 17.4., 19.6., 21.8. und 30.10.2027 9–13 Uhr; geschlossen an Feiertagen, 24.12., 31.12., Bergrechnung und Märit"
+"adelboden",3715,"Sammelstelle Zelgstrasse",False,True,True,True,True,False,True,True,False,True,False,True,"Zelgstrasse, bei der Gemeindeverwaltung; keine Entsorgung von 22 bis 8 Uhr"
+"adelboden",3715,"Sammelstelle Schlössliplatz",False,True,True,False,True,False,False,False,False,True,False,True,"Schlössliplatz; keine Entsorgung von 22 bis 8 Uhr"
