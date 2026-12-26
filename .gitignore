@@ -622,3 +622,4 @@ docs/**/*.quarto_ipynb
 !csv/echallens/echallens_stationen.csv
 !csv/rupperswil/rupperswil_stationen.csv
 !csv/haegglingen/haegglingen_stationen.csv
+!csv/klingnau/klingnau_stationen.csv

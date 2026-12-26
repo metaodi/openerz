@@ -185,7 +185,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4305,Endingen,AG,Zurzach,2758,5304 5305,Gemeinde,,recherchiert,https://www.endingen.ch/abfallsammlung,html,i-web,,"[Claude 26.12.2026] Tabelle /abfallsammlung mit Terminen 2027 (Kehricht, Grüngut u.a.). Noch nicht übernommen."
 4306,Fisibach,AG,Zurzach,595,5467,Gemeinde,,offen,,,,,
 4307,Full-Reuenthal,AG,Zurzach,1021,5324,Gemeinde,,offen,,,,,
-4309,Klingnau,AG,Zurzach,3710,5313 5322,Gemeinde,,recherchiert,https://www.klingnau.ch/files/Abfallkalender_2027.pdf,pdf,,,"[Claude 26.12.2026] Kalender 2027 online (PDF), Termine noch nicht übernommen."
+4309,Klingnau,AG,Zurzach,3710,5313 5322,Gemeinde,klingnau,integriert,https://www.klingnau.ch/files/Abfallkalender_2027.pdf,pdf,,,[Claude 26.12.2026] Termine 2027 aus dem Merkblatt übernommen. Zu prüfen: Astabfälle (Werkdienst) als chipping_service erfasst; 1.1. ohne Ersatz (Kehricht beginnt laut Merkblatt am 8.1.); 24./31.12. als normale Freitage; zweite Sammelstelle «Industriestrasse» ohne Hausnummer; Sonderabfall (Apotheke/Drogerie Döttingen) und Kadaverstelle Lengnau liegen ausserhalb; config-zip nur 5313.
 4310,Koblenz,AG,Zurzach,1835,5322,Gemeinde,,offen,,,,,
 4311,Leibstadt,AG,Zurzach,1639,5325,Gemeinde,,offen,,,,,
 4312,Lengnau (AG),AG,Zurzach,2944,5426,Gemeinde,,recherchiert,https://www.lengnau-ag.ch/abfallsammlung,html,i-web,,"[Claude 26.12.2026] Nur Regeltexte ohne Jahr, kein Kalender 2027 gefunden. Im Januar erneut prüfen."
