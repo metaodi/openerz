@@ -1768,7 +1768,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 5861,Rolle,VD,Nyon,6604,1180,Gemeinde,,recherchiert,https://www.rolle.ch/N447/dechets-dechetterie.html,html,,,"[Claude 26.12.2026] Kein Kalender 2027 gefunden. Regeln auf der Website: Déchets organiques dienstags, Kehricht freitags (porte-à-porte). Feiertage nicht geregelt, deshalb nicht integriert."
 5862,Tartegnin,VD,Nyon,246,1180,Gemeinde,,offen,,,,,
 5863,Vinzel,VD,Nyon,385,1184 1268,Gemeinde,,offen,,,,,
-5882,Chardonne,VD,Riviera-Pays-d'Enhaut,3383,1801 1803,Gemeinde,,offen,,,,,
+5882,Chardonne,VD,Riviera-Pays-d'Enhaut,3383,1801 1803,Gemeinde,chardonne,integriert,https://www.chardonne.ch/gestion-des-dechets/,pdf,WordPress,,"[Claude 26.12.2026] Kalender 2027 (graphisches PDF INFO-DECHETERIE-2027WEB) als Regel-Config, Farbpunkte Tag für Tag abgeglichen. Zu prüfen: Stationen nur mit Glas und PET (Kalender S. 2), Papier/Karton der Sammelpunkte leer, obwohl der Flyer Kartons an den kommunalen Punkten erwähnt; Punkt «au-dessus de la place Cendrillon» keinem der drei Punkte der Website zugeordnet; Punkt Grande Salle 2027 provisorisch an der Rue du Village; dechetscerclecorsier.ch war durch die Netzwerkfreigabe blockiert; Praz-Libon steht bei Corsier-sur-Vevey."
 5883,Corseaux,VD,Riviera-Pays-d'Enhaut,2323,1802,Gemeinde,,recherchiert,https://www.corseaux.ch/calendrier,pdf,i-web,,[Claude 26.12.2026] Nur Kalender 2026 online (/calendrier leitet auf das PDF). Im Januar erneut prüfen.
 5884,Corsier-sur-Vevey,VD,Riviera-Pays-d'Enhaut,3459,1804 1808 1809,Gemeinde,,offen,,,,,
 5885,Jongny,VD,Riviera-Pays-d'Enhaut,1918,1805,Gemeinde,,offen,,,,,
