@@ -544,3 +544,4 @@ docs/**/*.quarto_ipynb
 !csv/ins/ins_stationen.csv
 !csv/kehrsatz/kehrsatz_stationen.csv
 !csv/luetzelflueh/luetzelflueh_stationen.csv
+!csv/moosseedorf/moosseedorf_stationen.csv

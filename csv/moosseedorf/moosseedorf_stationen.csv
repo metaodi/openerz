@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","description"
+"moosseedorf",3302,"Werkhof",True,True,True,True,"Schulhausstrasse 1, 3302 Moosseedorf. Einwurf Glas und Dosen Mo-Sa 7-20 Uhr, Öl nur am 1. Dienstag im Monat (Seite Tannackerstrasse)"
+"moosseedorf",3302,"Moosstrasse",False,True,True,True,"Moosstrasse, 3302 Moosseedorf. Einwurf Glas und Dosen Mo-Sa 7-20 Uhr"
+"moosseedorf",3322,"Shoppyland",False,True,True,False,"Shoppyland Schönbühl, 3322 Urtenen-Schönbühl. Einwurf Mo-Sa 7-20 Uhr"
