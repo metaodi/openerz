@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"meikirch",3045,"Schulanlage Gassacker",False,True,True,False,True,,False,False,False,False,True,False,"Grächwilstrasse 14, 3045 Meikirch. Altglas, Aluminium und Weissblech, Batterien. Glas Mo-Fr 8-19 Uhr, Sa 8-17 Uhr"
+"meikirch",3042,"Schulanlage Ortschwaben",False,True,True,False,True,,False,False,False,False,True,False,"Kirchlindachstrasse 7, 3042 Ortschwaben. Altglas, Aluminium und Weissblech, Batterien. Glas Mo-Fr 8-19 Uhr, Sa 8-17 Uhr"
+"meikirch",3046,"Dorfstrasse Wahlendorf",False,True,True,False,True,,False,False,False,False,True,False,"Dorfstrasse 11, 3046 Wahlendorf. Altglas, Aluminium und Weissblech, Batterien. Glas Mo-Fr 8-19 Uhr, Sa 8-17 Uhr"
+"meikirch",3045,"Container bei Gemeindehaus",True,False,False,False,False,False,False,False,False,False,False,False,"Wahlendorfstrasse 10, 3045 Meikirch. Altöl (Speise- und Mineralöl)"

@@ -570,3 +570,6 @@ docs/**/*.quarto_ipynb
 !csv/iffwil/iffwil_stationen.csv
 !csv/kernenried/kernenried_stationen.csv
 !csv/zuzwil-be/zuzwil-be_stationen.csv
+!csv/kirchlindach/kirchlindach_stationen.csv
+!csv/mattstetten/mattstetten_stationen.csv
+!csv/meikirch/meikirch_stationen.csv
