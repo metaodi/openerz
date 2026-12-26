@@ -536,3 +536,4 @@ docs/**/*.quarto_ipynb
 !csv/stettlen/stettlen_stationen.csv
 !csv/roggwil-be/roggwil-be_stationen.csv
 !csv/baetterkinden/baetterkinden_stationen.csv
+!csv/grosshoechstetten/grosshoechstetten_stationen.csv
