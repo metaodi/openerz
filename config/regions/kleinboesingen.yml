@@ -1,0 +1,19 @@
+region: kleinboesingen
+name: Kleinbösingen
+canton: FR
+bfs: 2266
+zip: 3213
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/kleinboesingen.csv
+
+# Kleinbösingen: Abfuhrplan 2027 der Haldimann AG (Kleinbösingen), https://www.haldimannag.ch/removal-plans
+# Die Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Kehricht mittwochs, Grüngut alle zwei Wochen dienstags.
+# Häckseldienst, Papier/Karton (3x) und Alteisen/Elektro (1x) stehen nur im Abfallkalender der Gemeinde
+# (https://www.kleinboesingen.ch/entsorgung-abfall.html, PDF durch robots.txt gesperrt, am 26.12.2026 erst 2026 online).
+collections:
+  waste: ~
+  organic: ~

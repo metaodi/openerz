@@ -1,0 +1,16 @@
+region: cressier-fr
+name: Cressier (FR)
+canton: FR
+bfs: 2257
+zip: 1785
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/cressier-fr.csv
+
+# Cressier (FR): Abfuhrplan 2027 der Haldimann AG (Cressier), https://www.haldimannag.ch/removal-plans
+# Die Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Nur Kehricht (mittwochs). Cressier im Kanton Neuenburg ist die Region cressier-ne.
+collections:
+  waste: ~

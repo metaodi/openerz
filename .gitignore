@@ -610,6 +610,17 @@ docs/**/*.quarto_ipynb
 !csv/courtepin/courtepin_stationen.csv
 !csv/saint-aubin-fr/saint-aubin-fr_stationen.csv
 !csv/tafers/tafers_stationen.csv
+!csv/courgevaux/courgevaux_stationen.csv
+!csv/cressier-fr/cressier-fr_stationen.csv
+!csv/fraeschels/fraeschels_stationen.csv
+!csv/greng/greng_stationen.csv
+!csv/gurmels/gurmels_stationen.csv
+!csv/kerzers/kerzers_stationen.csv
+!csv/kleinboesingen/kleinboesingen_stationen.csv
+!csv/meyriez/meyriez_stationen.csv
+!csv/misery-courtion/misery-courtion_stationen.csv
+!csv/muntelier/muntelier_stationen.csv
+!csv/ried-bei-kerzers/ried-bei-kerzers_stationen.csv
 !csv/windisch/windisch_stationen.csv
 !csv/mellingen/mellingen_stationen.csv
 !csv/obfelden/obfelden_stationen.csv

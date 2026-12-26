@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(745);
-            response.result.result.length.should.equal(745);
+            response.result._metadata.total_count.should.equal(756);
+            response.result.result.length.should.equal(756);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -365,11 +365,13 @@ describe('make sure the server is running (test.api)', function() {
                 'cornaux',
                 'corsier-sur-vevey',
                 'cottens-fr',
+                'courgevaux',
                 'court',
                 'courtedoux',
                 'courtelary',
                 'courtepin',
                 'cremines',
+                'cressier-fr',
                 'cressier-ne',
                 'dachsen',
                 'daegerlen',
@@ -443,6 +445,7 @@ describe('make sure the server is running (test.api)', function() {
                 'flerden',
                 'flueelen',
                 'flums',
+                'fraeschels',
                 'fraubrunnen',
                 'frauenfeld',
                 'freienbach',
@@ -477,6 +480,7 @@ describe('make sure the server is running (test.api)', function() {
                 'grandval',
                 'grandvillard',
                 'granges-paccot',
+                'greng',
                 'grindelwald',
                 'grolley-ponthaux',
                 'grossaffoltern',
@@ -485,6 +489,7 @@ describe('make sure the server is running (test.api)', function() {
                 'grueningen',
                 'guettingen',
                 'gunzgen',
+                'gurmels',
                 'gurtnellen',
                 'haegendorf',
                 'haeggenschwil',
@@ -537,12 +542,14 @@ describe('make sure the server is running (test.api)', function() {
                 'kemmental',
                 'kernenried',
                 'kerns',
+                'kerzers',
                 'kesswil',
                 'kilchberg',
                 'kirchberg-be',
                 'kirchberg-sg',
                 'kirchlindach',
                 'kleinandelfingen',
+                'kleinboesingen',
                 'kloten',
                 'koeniz',
                 'konolfingen',
@@ -624,7 +631,9 @@ describe('make sure the server is running (test.api)', function() {
                 'mellingen',
                 'mels',
                 'menzingen',
+                'meyriez',
                 'milvignes',
+                'misery-courtion',
                 'moehlin',
                 'moenchaltorf',
                 'moerschwil',
@@ -646,6 +655,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muenchwilen-tg',
                 'muensingen',
                 'muensterlingen',
+                'muntelier',
                 'muntogna-da-schons',
                 'muolen',
                 'muotathal',
@@ -744,6 +754,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rickenbach-tg',
                 'rickenbach-zh',
                 'riddes',
+                'ried-bei-kerzers',
                 'riehen',
                 'rifferswil',
                 'risch',
@@ -989,7 +1000,7 @@ describe('make sure the server is running (test.api)', function() {
                 'zurich',
                 'zurzach',
                 'zuzwil-be',
-                'zuzwil-sg'
+                'zuzwil-sg',
             ]);
         });
     });

@@ -1,0 +1,16 @@
+region: misery-courtion
+name: Misery-Courtion
+canton: FR
+bfs: 2272
+zip: 1721
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/misery-courtion.csv
+
+# Misery-Courtion: Abfuhrplan 2027 der Haldimann AG (Misery-Courtion), https://www.haldimannag.ch/removal-plans
+# Die Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Nur Kehricht (donnerstags, Ersatzdaten 24.3., 7.5. und 28.5.).
+collections:
+  waste: ~

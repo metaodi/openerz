@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- Script `csv/haldimann/haldimann.py` for the PDF plans of Haldimann AG (abfuhrplan.haldimannag.ch, needs `pypdf`) with new regions in Fribourg for 2027: `courgevaux`, `cressier-fr`, `fraeschels`, `greng`, `gurmels`, `kerzers`, `kleinboesingen`, `meyriez`, `misery-courtion`, `muntelier`, `ried-bei-kerzers` (`gurmels` with 6 villages as areas), with 14 collection stations
 - Immaculate Conception (8 December) as holiday of the canton of Fribourg; own holiday lists for the reformed municipalities `murten` and `mont-vully`
 - New regions `courtepin` (5 villages as areas) and `tafers` (Tafers, Alterswil and St. Antoni with zones) in Fribourg for 2027 based on rules from the PDF calendars, with 2 and 7 collection stations
 - New regions `bulle` and `saint-aubin-fr` in Fribourg for 2027 from MEMODéchets, with 4 and 1 collection stations

@@ -134,11 +134,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `cornaux`
     - `corsier-sur-vevey`
     - `cottens-fr`
+    - `courgevaux`
     - `court`
     - `courtedoux`
     - `courtelary`
     - `courtepin`
     - `cremines`
+    - `cressier-fr`
     - `cressier-ne`
     - `dachsen`
     - `daegerlen`
@@ -212,6 +214,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `flerden`
     - `flueelen`
     - `flums`
+    - `fraeschels`
     - `fraubrunnen`
     - `frauenfeld`
     - `freienbach`
@@ -246,6 +249,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `grandval`
     - `grandvillard`
     - `granges-paccot`
+    - `greng`
     - `grindelwald`
     - `grolley-ponthaux`
     - `grossaffoltern`
@@ -254,6 +258,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `grueningen`
     - `guettingen`
     - `gunzgen`
+    - `gurmels`
     - `gurtnellen`
     - `haegendorf`
     - `haeggenschwil`
@@ -306,12 +311,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kemmental`
     - `kernenried`
     - `kerns`
+    - `kerzers`
     - `kesswil`
     - `kilchberg`
     - `kirchberg-be`
     - `kirchberg-sg`
     - `kirchlindach`
     - `kleinandelfingen`
+    - `kleinboesingen`
     - `kloten`
     - `koeniz`
     - `konolfingen`
@@ -393,7 +400,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `mellingen`
     - `mels`
     - `menzingen`
+    - `meyriez`
     - `milvignes`
+    - `misery-courtion`
     - `moehlin`
     - `moenchaltorf`
     - `moerschwil`
@@ -415,6 +424,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muenchwilen-tg`
     - `muensingen`
     - `muensterlingen`
+    - `muntelier`
     - `muntogna-da-schons`
     - `muolen`
     - `muotathal`
@@ -513,6 +523,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rickenbach-tg`
     - `rickenbach-zh`
     - `riddes`
+    - `ried-bei-kerzers`
     - `riehen`
     - `rifferswil`
     - `risch`
@@ -877,11 +888,13 @@ The collection stations must be available as CSV with the following structure:
     - `cormoret`
     - `corsier-sur-vevey`
     - `cottens-fr`
+    - `courgevaux`
     - `court`
     - `courtedoux`
     - `courtelary`
     - `courtepin`
     - `cremines`
+    - `cressier-fr`
     - `dachsen`
     - `daegerlen`
     - `daeniken`
@@ -940,6 +953,7 @@ The collection stations must be available as CSV with the following structure:
     - `flerden`
     - `flueelen`
     - `flums`
+    - `fraeschels`
     - `fraubrunnen`
     - `freienbach`
     - `freienstein-teufen`
@@ -968,6 +982,7 @@ The collection stations must be available as CSV with the following structure:
     - `grandval`
     - `grandvillard`
     - `granges-paccot`
+    - `greng`
     - `grindelwald`
     - `grolley-ponthaux`
     - `grossaffoltern`
@@ -975,6 +990,7 @@ The collection stations must be available as CSV with the following structure:
     - `grub-ar`
     - `grueningen`
     - `gunzgen`
+    - `gurmels`
     - `gurtnellen`
     - `haegendorf`
     - `haeggenschwil`
@@ -1017,10 +1033,12 @@ The collection stations must be available as CSV with the following structure:
     - `kehrsatz`
     - `kernenried`
     - `kerns`
+    - `kerzers`
     - `kilchberg`
     - `kirchberg-be`
     - `kirchberg-sg`
     - `kirchlindach`
+    - `kleinboesingen`
     - `kloten`
     - `koeniz`
     - `konolfingen`
@@ -1087,7 +1105,9 @@ The collection stations must be available as CSV with the following structure:
     - `mellingen`
     - `mels`
     - `menzingen`
+    - `meyriez`
     - `milvignes`
+    - `misery-courtion`
     - `moehlin`
     - `moenchaltorf`
     - `moerschwil`
@@ -1106,6 +1126,7 @@ The collection stations must be available as CSV with the following structure:
     - `muenchenstein`
     - `muenchwilen-tg`
     - `muensingen`
+    - `muntelier`
     - `muntogna-da-schons`
     - `muolen`
     - `muri-bei-bern`
@@ -1191,6 +1212,7 @@ The collection stations must be available as CSV with the following structure:
     - `rickenbach-so`
     - `rickenbach-tg`
     - `rickenbach-zh`
+    - `ried-bei-kerzers`
     - `riehen`
     - `rifferswil`
     - `risch`
@@ -2592,3 +2614,14 @@ The dates are icons in a day grid, red cells are replacement dates. The rules an
 
 Tafers publishes a yearly Abfallkalender as PDF per Ortsteil (Tafers, Alterswil, St. Antoni) on the [website](https://www.tafers.ch/_rtr/publikation_653926).
 The rules are in the config file [`tafers.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/tafers.yml), the stations come from the overview PDF («Wohin mit den Abfällen?») and `/abfallorte`.
+
+### Haldimann AG (Seebezirk)
+
+Municipalities: Courgevaux, Cressier (FR), Fräschels, Greng, Gurmels, Kerzers, Kleinbösingen, Meyriez, Misery-Courtion, Muntelier, Ried bei Kerzers.
+
+[Haldimann AG](https://www.haldimannag.ch/removal-plans) in Murten collects the waste in the Seebezirk (Fribourg) and in neighbouring municipalities in the canton of Bern.
+Its portal `abfuhrplan.haldimannag.ch` creates a PDF per place and year. `csv/haldimann/haldimann.py` reads the positions of the symbols in the PDF and their meaning from the legend (with `pypdf`), an unknown symbol is an error.
+To add a municipality, add the id of the place (value in the form) to the script and create the config.
+Gurmels has one plan per village (area), including Ulmiz, which is part of Gurmels since 2026.
+
+The stations come from [recycling-map.ch](https://recycling-map.ch/), except the Multisammelstelle Chatoney for Meyriez and Greng ([website of Greng](https://www.greng.ch/de/informationen/abfallentsorgung)); plastic in Muntelier and Kerzers is taken from their website and leaflet.

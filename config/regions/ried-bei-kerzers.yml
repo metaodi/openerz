@@ -1,0 +1,21 @@
+region: ried-bei-kerzers
+name: Ried bei Kerzers
+canton: FR
+bfs: 2276
+places: [Agriswil]
+zip: 3216
+# Reformierte Gemeinde: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Mariä Empfängnis
+# (Liste auf https://www.fr.ch/de/arbeit-und-unternehmen/arbeitnehmer/feiertage)
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/ried-bei-kerzers.csv
+
+# Ried bei Kerzers: Abfuhrplan 2027 der Haldimann AG (Ried b. Kerzers), https://www.haldimannag.ch/removal-plans
+# Die Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Kehricht donnerstags, Grüngut dienstags. Agriswil hat einen eigenen Plan mit denselben Terminen (geprüft).
+collections:
+  waste: ~
+  organic: ~

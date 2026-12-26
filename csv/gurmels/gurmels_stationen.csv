@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"gurmels",3213,"Bei der Zivilschutzanlage",False,False,False,True,False,False,False,False,False,False,False,False,"Dorfstrasse 23, 3213 Liebistorf"
+"gurmels",3214,"Beim Schützenhaus",True,True,True,True,True,False,True,False,False,True,True,False,"Hübeliweg, 3214 Ulmiz"
+"gurmels",3212,"Gemeindesammelstelle",True,True,True,True,True,True,True,True,True,True,True,True,"Peitschmatte 20, 3212 Gurmels"
