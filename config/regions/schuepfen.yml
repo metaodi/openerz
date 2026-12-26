@@ -1,0 +1,168 @@
+region: schuepfen
+name: Schüpfen
+canton: BE
+bfs: 311
+area_label: Gebiet
+places: [Bundkofen, Ziegelried, Schwanden, Schüpberg, Winterswil, Kaltberg, Hard, Bütschwil, Saurenhorn, Allenwil, Gsteig]
+zip: 3054
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Schüpfen (PLZ 3053, 3054).
+# Quellen: Abfallkalender der Gemeinde (anthrazit-App)
+# https://m.schuepfen.ch/index.php?apid=13372465
+# sowie Abfallkalender und Abfallmerkblatt 2027 der Schwendimann AG (Entsorgerin im Auftrag der Gemeinde)
+# https://schwendimann.ch/wp-content/uploads/Schuepfen_Abfallkalender_Abfallmerkblatt-2027.pdf
+# und https://schwendimann.ch/entsorgung-schuepfen/
+# Kehricht-, Grüngut-, Papier-, Häcksel- und Christbaumdaten in App und PDF identisch.
+# Kehricht inkl. Sperrgut: Donnerstag, Dorf wöchentlich (Auffahrt 6.5. -> Fr 7.5.), Aussendörfer (im PDF «Umgebung»)
+# alle 14 Tage. Aussendörfer: Bundkofen, Ziegelried, Schwanden, Schüpberg, Winterswil, Kaltberg, Hard, Bütschwil,
+# Saurenhorn, Allenwil, Gsteig (Merkblatt; die App nennt Hard und Gsteig nicht). Die übrigen Sammlungen gelten für beide Gebiete.
+# Nicht erfasst: private Grüngutabgabe (Samstage, kostenpflichtig), Bring- und Holtag (24.4.).
+collections:
+  waste:
+    - area: Dorf
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day  # Auffahrt 6.5. -> Fr 7.5.
+      exclude: [holidays]
+    - area: Aussendörfer
+      description: "Bereitstellung bis 10.00 Uhr an den offiziellen Kehrichtstandplätzen"
+      schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+
+  bulky_goods:
+    - area: Dorf
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day  # Auffahrt 6.5. -> Fr 7.5.
+      exclude: [holidays]
+    - area: Aussendörfer
+      description: "Bereitstellung bis 10.00 Uhr an den offiziellen Kehrichtstandplätzen"
+      schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+
+  organic:
+    - description: "Bereitstellung bis 7.00 Uhr an den offiziellen Kehrichtstandplätzen"
+      schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+    - station: "Werkhof oder Badiparkplatz"
+      description: "Annahme Weihnachtsbäume (ohne Schmuck und Kerzenwachs)"
+      schedule:
+        - 2027-01-08
+        - 2027-01-09
+
+  paper:
+    - description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-12
+        - 2027-06-16
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-15
+
+  cardboard:
+    - description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+      schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-12
+        - 2027-06-16
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-15
+
+  chipping_service:
+    - description: "Nur mit Anmeldung gemäss Merkblatt der Gemeinde, kostenpflichtig"
+      schedule:
+        - 2027-02-17
+        - 2027-04-14
+        - 2027-09-15
+        - 2027-11-10
