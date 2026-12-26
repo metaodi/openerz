@@ -1,0 +1,64 @@
+region: rupperswil
+name: Rupperswil
+canton: AG
+bfs: 4206
+zip: 5102
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rupperswil, Bezirk Lenzburg.
+# Quellen (von Hand geladen, auf https://www.rupperswil.ch/abfalldaten noch nicht verlinkt gefunden):
+# - «Sammelkalender 2027, korrekte Version» (Text-PDF, 2 Seiten)
+# - «Sammelkalender komplett 2027» (ICS), Termine identisch mit dem PDF
+# Kehricht: jeden Donnerstag, einzige Verschiebung Auffahrt 6.5. -> Mi 5.5. Fronleichnam (27.5.) findet normal statt.
+# Sperrgut wird mit dem Kehricht mitgenommen (gelbe Gebührenmarke).
+# Papier und Karton am gleichen Tag, separat gebündelt.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-05  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Bis 7.00 Uhr, in offiziellen Abfallsäcken der Gemeinde"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-05  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Brennbare Einzelstücke bis 100 x 50 x 50 cm und 25 kg, mit gelber Gebührenmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+      description: "Grünabfuhr mit Weihnachtsbaum-Entsorgung (Weihnachtsbaum gratis)"
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-26 until 2027-12-14
+      description: "Grünabfuhr, im Grüncontainer mit Jahresvignette oder mit Pink-Plombe; fällt bei starkem Schneefall oder Minustemperaturen aus"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-27
+        - 2027-02-24
+        - 2027-03-24
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-30
+        - 2027-07-28
+        - 2027-08-25
+        - 2027-09-29
+        - 2027-10-27
+        - 2027-11-24
+        - 2027-12-22
+      description: "Bis 7.00 Uhr, Papier und Karton separat gebündelt"
+
+  cardboard: *papier
+
+  textile:
+    - schedule:
+        - 2027-09-21
+        - 2027-09-22
+      description: "Altkleidersammlung, bis 8.00 Uhr bereitstellen"

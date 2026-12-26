@@ -125,7 +125,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4203,Möriken-Wildegg,AG,Lenzburg,5025,5103,Gemeinde,,recherchiert,,,,,"[Claude 25.12.2026] robots.txt sperrt ClaudeBot (und weitere KI-Crawler), Abfallseite nicht geöffnet. Kalender von Hand beschaffen."
 4204,Niederlenz,AG,Lenzburg,4998,5103 5702,Gemeinde,,recherchiert,https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf,pdf,,,"[Claude 26.12.2026] Kalender 2027 online (PDF), Termine noch nicht übernommen."
 4205,Othmarsingen,AG,Lenzburg,3301,5504 5604,Gemeinde,,recherchiert,https://www.othmarsingen.ch/online-schalter/163012/download,pdf,i-web,,"[Claude 26.12.2026] Kalender 2027 online (PDF), Termine noch nicht übernommen."
-4206,Rupperswil,AG,Lenzburg,6317,5102 5103,Gemeinde,,recherchiert,https://www.rupperswil.ch/abfalldaten,,i-web,,"[Claude 25.12.2026] i-web, unter /abfalldaten keine Termine 2027 und kein Kalender 2027 gefunden. Im Januar erneut prüfen."
+4206,Rupperswil,AG,Lenzburg,6317,5102 5103,Gemeinde,rupperswil,integriert,https://www.rupperswil.ch/abfalldaten,pdf,i-web,,"[Claude 26.12.2026] Sammelkalender 2027 («korrekte Version») als PDF und ICS von Hand geladen, beide mit identischen Terminen. Regel-Config, einzige Verschiebung Auffahrt 6.5. auf Mi 5.5. Annahme: Stapfenackerhaus im Merkblatt ist die «Sammelstelle Poststrasse» der Website."
 4207,Schafisheim,AG,Lenzburg,3131,5503,Gemeinde,,recherchiert,https://www.schafisheim.ch/online-schalter/147797/download,pdf,i-web,,"[Claude 26.12.2026] Kalender 2027 online (PDF), Termine noch nicht übernommen."
 4208,Seengen,AG,Lenzburg,4516,5707,Gemeinde,,offen,,,,,
 4209,Seon,AG,Lenzburg,5716,5703,Gemeinde,seon,integriert,,,,,
