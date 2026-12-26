@@ -16,7 +16,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4023,Bergdietikon,AG,Baden,2993,8962 8967,Gemeinde,,offen,,,,,
 4024,Birmenstorf (AG),AG,Baden,3053,5406 5413,Gemeinde,,offen,,,,,
 4026,Ennetbaden,AG,Baden,3801,5408,Gemeinde,,offen,,,,,
-4027,Fislisbach,AG,Baden,6134,5405 5442,Gemeinde,,offen,,,,,
+4027,Fislisbach,AG,Baden,6134,5405 5442,Gemeinde,fislisbach,integriert,https://www.fislisbach.ch/verwaltung/entsorgung/,pdf,,,"Zu prüfen (Stand 25.12.2026): Abfuhrkalender 2027 (PDF, Textlayer enthält Reste 2024/2025, massgebend ist die sichtbare Seite); fislisbach.ch antwortet auf Webseiten-Abrufe aus der Cloud mit HTTP 403 (auch robots.txt), PDF lag bereits heruntergeladen vor; Feiertage wie Bezirk Baden angenommen; Termine 2028 (Grünabfuhr 3.1., Papier/Karton 8.1.) nicht übernommen; Altkleider-Strassensammlungen ohne Daten; Neophyten-Aktionstag 5.6. nicht übernommen."
 4028,Freienwil,AG,Baden,1117,5423,Gemeinde,,offen,,,,,
 4029,Gebenstorf,AG,Baden,5840,5412,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Website aus der Cloud-Umgebung nicht erreichbar (Verbindungsabbrüche), mit mehr Versuchen erneut prüfen, zuerst robots.txt."
 4030,Killwangen,AG,Baden,2272,8956,Gemeinde,,offen,,,,,
@@ -194,7 +194,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4318,Schneisingen,AG,Zurzach,1551,5425,Gemeinde,,offen,,,,,
 4319,Siglistorf,AG,Zurzach,871,5462,Gemeinde,,offen,,,,,
 4320,Tegerfelden,AG,Zurzach,1326,5306,Gemeinde,,offen,,,,,
-4324,Zurzach,AG,Zurzach,8346,5323 5330 5332 5333 5334 5463 5464 5466,Gemeinde,,offen,,,,,
+4324,Zurzach,AG,Zurzach,8346,5323 5330 5332 5333 5334 5463 5464 5466,Gemeinde,zurzach,integriert,https://www.zurzach.ch/abfallkalender,pdf,i-web,,"Zu prüfen (Stand 25.12.2026): Entsorgungskalender 2027 (https://www.zurzach.ch/_doc/7355569), gleiche Termine für alle Ortschaften, PLZ der Config 5330; Feiertage nach Kantonsliste AG (für die Termine ohne Wirkung, Bezirk nicht geprüft); Häckseldienst als einzelne Tage 8.-12. März und November (auf Voranmeldung); Stationen aus der Kalender-Vorderseite, Strassenangaben der Quartiersammelstellen teils nur Ortschaft; Tierkadaver nicht übernommen."
 3101,Appenzell,AI,,6191,9050 9056,Gemeinde,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,"Innerer Landesteil (Bezirke Appenzell, Schwende-Rüte, Schlatt-Haslen, Gonten); Gebiete = Ortsteile; ICS der A-Region-App"
 3102,Gonten,AI,,1480,9050 9108,Gemeinde,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,Teil der Region appenzell (Innerer Landesteil der A-Region)
 3104,Schlatt-Haslen,AI,,1091,9050 9052 9053 9054 9055 9056 9108,Gemeinde,appenzell,integriert,https://www.a-region.ch/index.php?apid=13875680,ics,anthrazit,A-Region,Teil der Region appenzell (Innerer Landesteil der A-Region)

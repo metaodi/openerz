@@ -1,0 +1,85 @@
+region: fislisbach
+name: Fislisbach
+canton: AG
+bfs: 4027
+# Feiertage wie im Bezirk Baden (siehe baden.yml); am Allerheiligen (Mo 1.11.2027) wird laut Kalender gesammelt
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5442
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Abfuhrkalender 2027 der Gemeinde Fislisbach (PDF, 4 Seiten):
+# https://www.fislisbach.ch/fileadmin/00_website/Online-Schalter/Bau_und_Planung/Abfuhrkalender_2027.pdf
+# Der Textlayer des PDF enthält Reste älterer Kalender, massgebend ist die sichtbare Seite.
+# Die Termine 2028 (Grünabfuhr 3.1.2028, Papier/Karton 8.1.2028) liegen ausserhalb des Zeitraums.
+collections:
+  # jeden Dienstag, Sperrgut an denselben Tagen
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: Hauskehricht und Sperrgut
+  # montags; Ausnahmen laut Kalender: Mi 31.3. (statt Ostermontag) und Mi 19.5. (statt Pfingstmontag)
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-08
+        - 2027-03-15
+        - 2027-03-22
+        - 2027-03-31
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-19
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-01
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-22
+        - 2027-11-29
+        - 2027-12-06
+        - 2027-12-20
+  # samstags, gemeinsame Sammlung von Papier und Karton
+  paper:
+    - schedule: &papier
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-06-19
+        - 2027-08-14
+        - 2027-09-18
+        - 2027-11-13
+      description: Papier und Karton (Karton separat gebündelt)
+  cardboard:
+    - schedule: *papier
+      description: Papier und Karton (Karton separat gebündelt)
