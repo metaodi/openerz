@@ -561,3 +561,4 @@ docs/**/*.quarto_ipynb
 !csv/kaiseraugst/kaiseraugst_stationen.csv
 !csv/wallbach/wallbach_stationen.csv
 !csv/zeiningen/zeiningen_stationen.csv
+!csv/langendorf/langendorf_stationen.csv
