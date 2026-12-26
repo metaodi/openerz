@@ -43,7 +43,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 4065,Dottikon,AG,Bremgarten,4240,5604 5605,Gemeinde,,nicht-publiziert,https://www.dottikon.ch/abfallentsorgung-5/,pdf,,,"[Claude 26.12.2026] Online ist erst der Kalender 2026, dazu einzelne Daten bis Anfang März 2027. Im Januar erneut prüfen."
 4066,Eggenwil,AG,Bremgarten,1063,5445,Gemeinde,,offen,,,,,
 4067,Fischbach-Göslikon,AG,Bremgarten,1887,5525,Gemeinde,,offen,,,,,
-4068,Hägglingen,AG,Bremgarten,2707,5522 5607,Gemeinde,,recherchiert,,,,,[Claude 26.12.2026] Auf der Startseite und den Abfallseiten keinen Kalender 2027 gefunden. Im Januar erneut prüfen.
+4068,Hägglingen,AG,Bremgarten,2707,5522 5607,Gemeinde,haegglingen,integriert,https://www.haegglingen.ch/entsorgung,pdf,i-web,,"[Claude 26.12.2026] Entsorgungsplan 2027 (PDF) von Hand geladen, auf der Entsorgungsseite nicht verlinkt gefunden. Annahme: keine Kehrichtabfuhr am Freitag 1.1.2027, der Plan nennt als Ausnahme nur Karfreitag (25.3.)."
 4071,Jonen,AG,Bremgarten,2333,8916,Gemeinde,,offen,,,,,
 4072,Niederwil (AG),AG,Bremgarten,3030,5524,Gemeinde,,nicht-publiziert,https://www.niederwil.ch/verwaltung/entsorgungen,pdf,,,[Claude 26.12.2026] Online ist erst der Kalender 2026. Im Januar erneut prüfen.
 4073,Oberlunkhofen,AG,Bremgarten,2196,8917,Gemeinde,,offen,,,,,
