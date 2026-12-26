@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"killwangen",8956,"Sammelstelle Werkgebäude",True,True,True,True,True,False,False,False,False,False,True,False,"Brühlstrasse 2. Mo-Sa 7.00-12.00 und 13.00-19.00 Uhr, an Feiertagen geschlossen"
+"killwangen",8956,"Glassammelstelle ARA",False,True,False,False,False,False,False,False,False,False,False,False,"Würenloserstrasse 3, neben der Abwasserreinigungsanlage. Durchgehend geöffnet"
+"killwangen",8956,"SBB Parkplatz",False,False,False,True,False,False,False,False,False,False,False,False,"Altkleider und Schuhe"

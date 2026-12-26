@@ -649,3 +649,5 @@ docs/**/*.quarto_ipynb
 !csv/oberrohrdorf/oberrohrdorf_stationen.csv
 !csv/ennetbaden/ennetbaden_stationen.csv
 !csv/meisterschwanden/meisterschwanden_stationen.csv
+!csv/waltenschwil/waltenschwil_stationen.csv
+!csv/killwangen/killwangen_stationen.csv

@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(770);
-            response.result.result.length.should.equal(770);
+            response.result._metadata.total_count.should.equal(772);
+            response.result.result.length.should.equal(772);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -545,6 +545,7 @@ describe('make sure the server is running (test.api)', function() {
                 'kerns',
                 'kesswil',
                 'kilchberg',
+                'killwangen',
                 'kirchberg-be',
                 'kirchberg-sg',
                 'kirchlindach',
@@ -966,6 +967,7 @@ describe('make sure the server is running (test.api)', function() {
                 'walenstadt',
                 'wallbach',
                 'wallisellen',
+                'waltenschwil',
                 'wangen-bei-olten',
                 'wangen-bruttisellen',
                 'wartau',

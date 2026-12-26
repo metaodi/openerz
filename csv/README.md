@@ -314,6 +314,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kerns`
     - `kesswil`
     - `kilchberg`
+    - `killwangen`
     - `kirchberg-be`
     - `kirchberg-sg`
     - `kirchlindach`
@@ -735,6 +736,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `walenstadt`
     - `wallbach`
     - `wallisellen`
+    - `waltenschwil`
     - `wangen-bei-olten`
     - `wangen-bruttisellen`
     - `wartau`
@@ -1049,6 +1051,7 @@ The collection stations must be available as CSV with the following structure:
     - `kernenried`
     - `kerns`
     - `kilchberg`
+    - `killwangen`
     - `kirchberg-be`
     - `kirchberg-sg`
     - `kirchlindach`
@@ -1400,6 +1403,7 @@ The collection stations must be available as CSV with the following structure:
     - `walenstadt`
     - `wallbach`
     - `wallisellen`
+    - `waltenschwil`
     - `wangen-bei-olten`
     - `wangen-bruttisellen`
     - `wartau`
@@ -2440,6 +2444,8 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Oberrohrdorf: [Entsorgungskalender 2027](https://www.oberrohrdorf.ch/fileadmin/00_website/Online-Schalter/datasheet/Abfallentsorgung/Abfallkalender_2027_-_Vorlage_mit_Kunststoffterminen.pdf) (table with dates; the server rejects requests from the cloud, download the PDF manually), [`oberrohrdorf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberrohrdorf.yml), stations from the same PDF
 - Ennetbaden: [Entsorgungskalender 2027](https://www.ennetbaden.ch/fileadmin/gemeinde-ennetbaden/00_website/07_Verwaltung/Abfallkalender2027.pdf) (rules and dates; the server rejects requests from the cloud, download the PDF manually), [`ennetbaden.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/ennetbaden.yml), stations from the same PDF
 - Meisterschwanden: [Entsorgungskalender 2027](https://www.meisterschwanden.ch/public/upload/assets/7167/Entsorgungskalender%202027.pdf) (table with dates; the server drops connections from the cloud, download the PDF manually), [`meisterschwanden.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/meisterschwanden.yml), stations from the same PDF
+- Waltenschwil: [Abfuhrdaten 2027](https://www.waltenschwil.ch/public/upload/assets/630/Abfuhrdaten%202027.pdf?fp=1) (lists of dates; the server drops connections from the cloud, download the PDF manually), [`waltenschwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/waltenschwil.yml), stations from [recycling-map.ch](https://recycling-map.ch/)
+- Killwangen: [Entsorgungskalender 2027](https://www.killwangen.ch/fileadmin/00_website/02_Leben___Wohnen/Entsorgung/Entsorgungskalender_2027.pdf) (rules and dates, green waste only until November; the server rejects requests from the cloud, download the PDF manually), [`killwangen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/killwangen.yml), stations from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)
