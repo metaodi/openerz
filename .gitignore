@@ -583,3 +583,6 @@ docs/**/*.quarto_ipynb
 !csv/wolfwil/wolfwil_stationen.csv
 !csv/buchegg/buchegg_stationen.csv
 !csv/trimbach/trimbach_stationen.csv
+!csv/dornach/dornach_stationen.csv
+!csv/hofstetten-flueh/hofstetten-flueh_stationen.csv
+!csv/luterbach/luterbach_stationen.csv

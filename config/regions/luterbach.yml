@@ -1,0 +1,26 @@
+region: luterbach
+name: Luterbach
+canton: SO
+bfs: 2527
+zip: 4542
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/luterbach.csv
+
+# Grünabfuhr, Laub, Papier, Karton, Häckselaktion und Sondermüll kommen aus der Tabelle
+# https://www.luterbach.ch/abfalldaten (luterbach.py).
+# Kehricht jeden Dienstag (gleiche Seite, regelmässige Abfuhr). 2027 fällt kein Feiertag auf einen Dienstag.
+collections:
+  cardboard: ~
+  paper: ~
+  organic: ~
+  chipping_service: ~
+  special: ~
+
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays

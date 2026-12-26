@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hofstetten-flueh",4112,"Sammelstelle Flüh",True,True,True,True,True,False,False,False,True,False,False,False,"Talstrasse 75 (beim Salzsilo), werktags 07.00-12.00 und 14.00-18.30 Uhr, Samstagnachmittag und Sonntag geschlossen; Container für Gras, Laub und Astmaterial (befristeter Versuch), Bioabfälle"
+"hofstetten-flueh",4114,"Sammelstelle Büneweg",False,True,True,False,True,,,,,,,,"Büneweg 2, Hofstetten (versuchsweise)"
+"hofstetten-flueh",4114,"Bioabfall Rauracherweg",False,False,False,False,False,False,False,False,True,False,False,False,"Parkplatz Rauracherweg (oberhalb Kirche), Hofstetten, organische Haushaltabfälle"
