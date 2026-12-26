@@ -181,7 +181,7 @@ anchor-sections: false
   <div class="oe-container">
     <div class="oe-section__head">
       <h2 id="sammelstellen-title">Sammelstellen</h2>
-      <p class="muted">Für Glas, Metall, Altöl und Textilien.</p>
+      <p class="muted">Für Glas, Metall, Altöl, Textilien und weitere Abfälle.</p>
     </div>
     <ul class="stations" id="stations"></ul>
   </div>

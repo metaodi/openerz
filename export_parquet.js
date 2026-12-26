@@ -14,6 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 const { DuckDBInstance } = require('@duckdb/node-api');
+const { ALWAYS, OPTIONAL } = require('./lib/station_types');
 
 const DIR = __dirname;
 
@@ -72,18 +73,27 @@ function bool(col) {
     return `(lower(trim(${col})) IN ('true', 't', '1', 'yes')) AS ${col}`;
 }
 
+// an empty value stays NULL (unknown)
+function optionalBool(col) {
+    return `(lower(nullif(trim(${col}), '')) IN ('true', 't', '1', 'yes')) AS ${col}`;
+}
+
 function stationSelect(source) {
+    // the columns exist even if none of the CSVs has them
+    const optionalColumns = OPTIONAL.map((col) => `NULL::VARCHAR AS ${col}`).join(', ');
     return `
         SELECT
             region,
             coalesce(zip, '') AS zip,
             name,
-            ${bool('oil')},
-            ${bool('metal')},
-            ${bool('glass')},
-            ${bool('textile')},
+            ${ALWAYS.map(bool).join(',\n            ')},
+            ${OPTIONAL.map(optionalBool).join(',\n            ')},
             coalesce(description, '') AS description
-        FROM ${source}
+        FROM (
+            SELECT * FROM ${source}
+            UNION ALL BY NAME
+            SELECT ${optionalColumns} WHERE false
+        )
         WHERE region IS NOT NULL AND name IS NOT NULL
         QUALIFY row_number() OVER (PARTITION BY region, name) = 1
         ORDER BY region, name
