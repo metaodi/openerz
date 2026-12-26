@@ -1,0 +1,84 @@
+region: kirchlindach
+name: Kirchlindach
+canton: BE
+bfs: 354
+places: [Oberlindach, Herrenschwanden, Thalmatt]
+zip: 3038
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kirchlindach (PLZ 3037, 3038, 3042, BFS 354). Entsorger im Auftrag der Gemeinde: Schwendimann AG.
+# Quelle (abgerufen am 26.12.2026): https://schwendimann.ch/entsorgung-kirchlindach/
+# Ein Abfuhrgebiet fuer die ganze Gemeinde. Kehricht und Sperrgut jeden Dienstag bis 07:00 Uhr, am 30.3.
+# ausnahmsweise ab 06:00 Uhr. Kein Abfuhrtag faellt 2027 auf einen Feiertag.
+# Gruengut: Montag, meist alle zwei Wochen, nach Ostern am Dienstag (30.3.). Uebrige Abfaelle bis 06:00 Uhr,
+# Haeckseldienst bis 07:00 Uhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - 2027-03-30
+      description: "Bereitstellung bis 07:00 Uhr"
+    - schedule:
+        - 2027-03-30
+      description: "Ausnahmsweise Bereitstellung bereits bis 06:00 Uhr"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - 2027-03-30
+      description: "Brennbares Sperrgut mit Gebührenmarken, zusammen mit dem Kehricht, bis 07:00 Uhr"
+    - schedule:
+        - 2027-03-30
+      description: "Brennbares Sperrgut mit Gebührenmarken, ausnahmsweise bereits bis 06:00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-02-15
+        - 2027-03-15
+        - 2027-03-30
+        - every 2 weeks on Monday starting 2027-04-12 until 2027-10-25
+        - 2027-11-01
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      description: "Container mit Grüngutmarke oder Bündel mit Grüngutbanderole, bis 06:00 Uhr"
+
+  paper:
+    - schedule: &papier
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-12
+        - 2027-06-16
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-15
+
+  cardboard:
+    - schedule: *papier
+
+  metal:
+    - schedule:
+        - 2027-03-11
+        - 2027-09-30
+      description: "Altmetallabfuhr, Teile max. 1.5 m und 50 kg, bis 06:00 Uhr"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-17
+        - 2027-03-18
+        - 2027-04-29
+        - 2027-10-27
+        - 2027-10-28
+        - 2027-12-01
+        - 2027-12-02
+      description: "Nur mit Anmeldung bei der Schwendimann AG spätestens 5 Arbeitstage vorher, Häufen bis 07:00 Uhr"

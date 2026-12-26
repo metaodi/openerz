@@ -1,0 +1,97 @@
+region: baeriswil
+name: Bäriswil
+canton: BE
+bfs: 403
+zip: 3323
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender und Abfuhr-Ratgeber 2027 der Schwendimann AG (Entsorgerin im Auftrag der Gemeinde)
+# https://schwendimann.ch/entsorgung-baeriswil/
+# Ein Abfuhrgebiet fuer die ganze Gemeinde. Kehricht donnerstags (Auffahrt 6.5. -> Fr 7.5.).
+# Die Gemeindeseite www.baeriswil.ch war nicht erreichbar, die Termine sind nicht gegen die Gemeinde geprueft.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+      description: "Kehricht und brennbares Sperrgut bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+      description: "Sperrgut mit Gebühr pro Stück, zusammen mit dem Kehricht, bis 6.00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-02-09
+        - every 2 weeks on Tuesday starting 2027-03-09 until 2027-10-19
+        - 2027-10-26
+        - 2027-11-02
+        - 2027-11-09
+        - 2027-11-23
+        - 2027-12-07
+      description: "Grüngut im Container mit Jahresmarke oder als Bündel mit Marke, bis 6.00 Uhr"
+
+  paper:
+    - schedule:
+        - 2027-01-15
+        - 2027-02-12
+        - 2027-03-19
+        - 2027-04-16
+        - 2027-05-14
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-08-20
+        - 2027-09-17
+        - 2027-10-22
+        - 2027-11-19
+        - 2027-12-17
+      description: "Papier und Karton zusammen, gebündelt oder im Container, bis 6.00 Uhr"
+
+  cardboard:
+    - schedule:
+        - 2027-01-15
+        - 2027-02-12
+        - 2027-03-19
+        - 2027-04-16
+        - 2027-05-14
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-08-20
+        - 2027-09-17
+        - 2027-10-22
+        - 2027-11-19
+        - 2027-12-17
+      description: "Papier und Karton zusammen, gebündelt oder im Container, bis 6.00 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-05-01
+        - 2027-11-27
+      station: "Schulhaus, Bäriswil"
+      description: "Annahme Elektroschrott und Altmetall 9.00-11.00 Uhr, Mulde unter Aufsicht"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-03-16
+        - 2027-11-09
+        - 2027-11-10
+      description: "Häckseldienst nur mit Anmeldung bei der Gemeindeverwaltung (Frühling bis 8.3., Herbst bis 2.11.)"
+
+  special:
+    - schedule:
+        - 2027-01-25
+        - 2027-03-22
+        - 2027-05-31
+        - 2027-07-26
+        - 2027-09-27
+        - 2027-11-29
+      station: "Sammelstelle beim Gemeindehaus, Hubelweg 10, 3323 Bäriswil"
+      description: "Annahme Altöl, Speiseöle und -fette 16.30-17.00 Uhr, getrennt"

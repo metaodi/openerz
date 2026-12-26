@@ -1,0 +1,66 @@
+region: mattstetten
+name: Mattstetten
+canton: BE
+bfs: 543
+zip: 3322
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Mattstetten (PLZ 3322, BFS 543). Entsorger im Auftrag der Gemeinde: Schwendimann AG.
+# Quelle (abgerufen am 26.12.2026): https://schwendimann.ch/entsorgung-mattstetten/
+# Ein Abfuhrgebiet fuer die ganze Gemeinde. Kehricht und Sperrgut donnerstags, Auffahrt (6.5.) wird auf
+# Freitag, 7.5. verschoben. Gruengut montags, meist alle zwei Wochen von Maerz bis November, statt Ostermontag
+# am Mittwoch, 31.3. Papier sammelt die Schule.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+      description: "Bereitstellung bis 06:00 Uhr"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+      description: "Brennbares Sperrgut bis 30 kg mit Sperrgutmarke, zusammen mit dem Kehricht, bis 06:00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-03-15
+        - 2027-03-31
+        - every 2 weeks on Monday starting 2027-04-12 until 2027-11-22
+        - 2027-11-29
+      description: "Container oder Bündel mit Marke, bis 06:00 Uhr"
+
+  cardboard:
+    - schedule:
+        - 2027-03-01
+        - 2027-06-28
+        - 2027-10-25
+      description: "Gebündelt oder im Container, bis 06:00 Uhr"
+
+  paper:
+    - schedule:
+        - 2027-03-03
+        - 2027-08-25
+      description: "Sammlung durch die Schule, leichte Bündel bis 5 kg, bis 07:30 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-04-30
+        - 2027-10-15
+      description: "Altmetallabfuhr, Teile max. 1.5 m und 50 kg, bis 07:00 Uhr"
+
+  special:
+    - schedule:
+        - 2027-03-03
+        - 2027-10-27
+      station: "Gemeindeparkplatz Mattstetten"
+      description: "Annahme Elektroschrott 17:30-18:00 Uhr"
+    - schedule:
+        - 2027-09-08
+      station: "Werkhof Urtenen-Schönbühl, Holzgasse 57"
+      description: "Annahme Sonderabfälle, Öle und Fette 13:30-16:00 Uhr"

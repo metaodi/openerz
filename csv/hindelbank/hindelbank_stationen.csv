@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hindelbank",3324,"Sammelstelle Feuerwehrmagazin",True,False,True,False,True,True,True,True,False,False,False,False,"Münchringenstrasse 7, 3324 Hindelbank. Betreut Mi 13-15 Uhr und 1. Samstag im Monat 9-11 Uhr (Januar 2027: 9.1.). Nur für Einwohner"
+"hindelbank",3324,"Werkhof",False,True,True,True,True,False,False,False,False,True,True,True,"Münchringenstrasse 8A, 3324 Hindelbank. Werktags 7-19 Uhr, Kunststoff nur im Bring-Plastic-Back-Sack. Nur für Einwohner"

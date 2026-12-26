@@ -1,0 +1,78 @@
+region: meikirch
+name: Meikirch
+canton: BE
+bfs: 307
+places: [Ortschwaben, Wahlendorf]
+zip: 3045
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Meikirch (PLZ 3042, 3045, 3046, BFS 307). Entsorger im Auftrag der Gemeinde: Schwendimann AG.
+# Quellen (abgerufen am 26.12.2026):
+# - https://schwendimann.ch/entsorgung-meikirch/
+# - https://www.meikirch.ch/abfalldaten (Termine identisch)
+# Die Termine gelten fuer die ganze Gemeinde. Kehricht und Sperrgut jeden Dienstag, kein Feiertag faellt 2027
+# auf einen Dienstag. Gruengut montags (nach Ostern am Dienstag, 30.3.), meist alle zwei Wochen, im Oktober und
+# Anfang November woechentlich, im Januar keine Abfuhr. Bereitstellung bis 06:00 Uhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Bereitstellung ab 06:00 Uhr, nicht am Vorabend"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Brennbares Sperrgut mit Gebührenmarken, zusammen mit dem Kehricht, bis 06:00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-02-15
+        - 2027-03-15
+        - 2027-03-30
+        - every 2 weeks on Monday starting 2027-04-12 until 2027-10-11
+        - weekly every Monday starting 2027-10-18 until 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      description: "Nur Container mit Jahresmarke und Astbündel, bis 06:00 Uhr"
+
+  paper:
+    - schedule: &papier
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-12
+        - 2027-06-16
+        - 2027-07-21
+        - 2027-08-18
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-15
+
+  cardboard:
+    - schedule: *papier
+
+  metal:
+    - schedule:
+        - 2027-03-17
+        - 2027-05-19
+        - 2027-08-04
+        - 2027-10-20
+      description: "Metallsammlung; Ort und Zeit bei der Gemeinde erfragen"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-08
+        - 2027-04-09
+        - 2027-10-28
+        - 2027-10-29
+      description: "Nur mit Anmeldung über das Online-Formular der Gemeinde, Kosten nach Aufwand"
+
+  special:
+    - schedule:
+        - 2027-10-15
+      description: "Sammlung Gifte und Sonderabfälle; Ort und Zeit bei der Gemeinde erfragen"

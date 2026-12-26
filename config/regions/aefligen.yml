@@ -1,0 +1,38 @@
+region: aefligen
+name: Aefligen
+canton: BE
+bfs: 401
+zip: 3426
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Aefligen (PLZ 3426). Entsorger im Auftrag der Gemeinde: Schwendimann AG.
+# Quellen (abgerufen am 26.12.2026):
+# - Kehrichtmerkblatt 2027 der Gemeinde (Stand 24.11.2026):
+#   https://www.aefligen.ch/inhalte/dateien/05_Verwaltung/Schalter/2026_Gemeinde_Aefligen_Kehrichtmerkblatt_2027.pdf
+# - https://schwendimann.ch/entsorgung-aefligen/
+# Kehricht: Mittwoch der ungeraden Wochen. Grüngut: Donnerstag, März bis Anfang Dezember alle 14 Tage
+# (Auffahrt 6.5. -> Fr 7.5.), Januar und Februar je einmal. Papier: Schulsammlung, dreimal im Jahr.
+# Keine Sperrgutabfuhr. Häckseldienst nur auf Anfrage bei der GAST AG Utzenstorf (keine festen Termine).
+collections:
+  waste:
+    - description: "Bis 7.00 Uhr im Container der Gemeinde bei der Quartiersammelstelle"
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-13 until 2027-12-29
+
+  organic:
+    - description: "Abfuhr ab 13.00 Uhr bei der Quartiersammelstelle, im grünen Container mit Gebührenmarke oder als Bündel"
+      schedule:
+        - 2027-01-07
+        - 2027-02-11
+        - every 2 weeks on Thursday starting 2027-03-11 until 2027-12-02
+      holiday_replacement: next day  # Auffahrt 6.5. -> Fr 7.5.
+      exclude: [holidays]
+
+  paper:
+    - description: "Schulsammlung, vor 7.30 Uhr klein gebündelt am Strassenrand, kein Karton"
+      schedule:
+        - 2027-01-19
+        - 2027-05-25
+        - 2027-10-26

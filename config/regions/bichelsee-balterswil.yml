@@ -1,0 +1,97 @@
+region: bichelsee-balterswil
+name: Bichelsee-Balterswil
+canton: TG
+bfs: 4721
+area_label: "Bichelsee-Balterswil und Ifwil (nur Sperrgut)"
+places: [Bichelsee, Balterswil, Ifwil]
+zip: 8362
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bichelsee-Balterswil (Kanton Thurgau), Kehrichtabfuhr durch den Zweckverband Abfallverwertung Bazenheid (ZAB).
+# Quelle: Abfall-Agenda 2027 der Gemeinde (die Website lehnt automatisierte Abrufe mit 403 ab)
+# https://www.bichelsee-balterswil.ch/gemeinde/dienstleistungen.html/463/service/391
+# https://www.bichelsee-balterswil.ch/public/upload/assets/6554/Abfall-Agenda%202027.pdf
+# Gleicher Inhalt beim ZAB, verlinkt auf https://zab.ch/sammelstellen/
+# https://zab.ch/wp-content/uploads/2026/12/bichelsee-balterswil2027_1page.pdf
+# Hauskehricht nur in den Unterflurbehältern (UFB), die wöchentliche Tour nimmt nur Sperrgut (und Gewerbecontainer) mit.
+# Sperrgut jeden Donnerstag (Ausfall an Auffahrt, 6. Mai, kein Ersatz), in Ifwil jeden Dienstag.
+# Grüngut: Kompostierplatz Rietwies (siehe Stationen), dazu neu die Bioabfuhr an definierten Sammelpunkten.
+collections:
+  bulky_goods:
+    - area: Bichelsee-Balterswil
+      schedule:
+        - weekly every Thursday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+    - area: Ifwil
+      schedule:
+        - weekly every Tuesday
+      description: Sperrgut mit ZAB-Sperrgutmarken (Hauskehricht in den Unterflurbehältern)
+      exclude:
+        - holidays
+
+  paper:
+    - schedule: &paper
+        - 2027-02-25
+        - 2027-04-22
+        - 2027-06-24
+        - 2027-09-02
+        - 2027-11-25
+
+  cardboard:
+    - schedule: *paper
+
+  metal:
+    - schedule:
+        - 2027-03-24
+        - 2027-09-15
+      description: Mulde beim Werkhof
+      station: "Werkhof, Lohstrasse 7, 8362 Balterswil"
+
+  organic:
+    - schedule:
+        - 2027-01-15
+        - 2027-01-29
+        - 2027-02-12
+        - 2027-02-26
+        - 2027-03-12
+        - 2027-04-09
+        - 2027-04-16
+        - 2027-04-23
+        - 2027-04-30
+        - 2027-05-07
+        - 2027-05-14
+        - 2027-05-21
+        - 2027-05-28
+        - 2027-06-04
+        - 2027-06-11
+        - 2027-06-18
+        - 2027-06-25
+        - 2027-07-02
+        - 2027-07-09
+        - 2027-07-16
+        - 2027-07-23
+        - 2027-07-30
+        - 2027-08-06
+        - 2027-08-13
+        - 2027-08-20
+        - 2027-08-27
+        - 2027-09-03
+        - 2027-09-10
+        - 2027-09-17
+        - 2027-09-24
+        - 2027-10-01
+        - 2027-10-08
+        - 2027-10-15
+        - 2027-10-22
+        - 2027-10-29
+        - 2027-11-05
+        - 2027-11-12
+        - 2027-11-19
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
+      description: Bioabfuhr (gebührenpflichtig), Bereitstellung an definierten Sammelpunkten

@@ -22,6 +22,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `adelboden`
     - `adligenswil`
     - `adliswil`
+    - `aefligen`
     - `aesch-bl`
     - `aesch-zh`
     - `affeltrangen`
@@ -51,6 +52,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `baar`
     - `bachs`
     - `baden`
+    - `baeriswil`
     - `baetterkinden`
     - `balgach`
     - `basadingen-schlattingen`
@@ -73,6 +75,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bettwiesen`
     - `bever`
     - `biasca`
+    - `bichelsee-balterswil`
     - `biel`
     - `bioggio`
     - `birmensdorf`
@@ -171,6 +174,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `erlen`
     - `erlenbach`
     - `ermatingen`
+    - `ersigen`
     - `erstfeld`
     - `eschenbach-sg`
     - `eschenz`
@@ -225,6 +229,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `granges-paccot`
     - `grindelwald`
     - `grolley-ponthaux`
+    - `grossaffoltern`
     - `grosshoechstetten`
     - `grub-ar`
     - `grueningen`
@@ -245,6 +250,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `hergiswil`
     - `herisau`
     - `herrliberg`
+    - `hindelbank`
     - `hinwil`
     - `hochdorf`
     - `hochfelden`
@@ -262,6 +268,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `huettwilen`
     - `hundwil`
     - `huttwil`
+    - `iffwil`
     - `illnau-effretikon`
     - `ingenbohl`
     - `ins`
@@ -276,16 +283,19 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kappel-so`
     - `kehrsatz`
     - `kemmental`
+    - `kernenried`
     - `kerns`
     - `kesswil`
     - `kilchberg`
     - `kirchberg-be`
     - `kirchberg-sg`
+    - `kirchlindach`
     - `kleinandelfingen`
     - `kloten`
     - `koeniz`
     - `konolfingen`
     - `kradolf-schoenenberg`
+    - `krauchthal`
     - `kreuzlingen`
     - `kriens`
     - `kuesnacht`
@@ -348,10 +358,12 @@ The calendar must be available as CSV with the following structure to ensure the
     - `masein`
     - `massongex`
     - `matran`
+    - `mattstetten`
     - `matzingen`
     - `maur`
     - `meggen`
     - `meierskappel`
+    - `meikirch`
     - `meilen`
     - `mels`
     - `menzingen`
@@ -447,6 +459,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `quinto`
     - `ramsen`
     - `raperswilen`
+    - `rapperswil`
     - `rapperswil-jona`
     - `realp`
     - `rebevelier`
@@ -489,6 +502,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rueschlikon`
     - `ruethi-sg`
     - `rueti-zh`
+    - `rumendingen`
     - `s-chanf`
     - `sachseln`
     - `saicourt`
@@ -661,6 +675,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `weiach`
     - `weinfelden`
     - `weiningen-zh`
+    - `wengi`
     - `wettingen`
     - `wettswil`
     - `wetzikon`
@@ -694,6 +709,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `zuoz`
     - `zurich`
     - `zurzach`
+    - `zuzwil-be`
     - `zuzwil-sg`
 2. `zip`, sometimes a zip code is given
     - `8038`
@@ -731,6 +747,7 @@ The collection stations must be available as CSV with the following structure:
     - `adelboden`
     - `adligenswil`
     - `adliswil`
+    - `aefligen`
     - `aesch-bl`
     - `aesch-zh`
     - `affoltern-am-albis`
@@ -749,6 +766,7 @@ The collection stations must be available as CSV with the following structure:
     - `baar`
     - `bachs`
     - `baden`
+    - `baeriswil`
     - `baetterkinden`
     - `balgach`
     - `basel`
@@ -763,6 +781,7 @@ The collection stations must be available as CSV with the following structure:
     - `bettlach`
     - `bettwiesen`
     - `bever`
+    - `bichelsee-balterswil`
     - `biel`
     - `bioggio`
     - `birmensdorf`
@@ -840,6 +859,7 @@ The collection stations must be available as CSV with the following structure:
     - `ennetbuergen`
     - `ennetmoos`
     - `erlenbach`
+    - `ersigen`
     - `erstfeld`
     - `eschenbach-sg`
     - `eschert`
@@ -883,6 +903,7 @@ The collection stations must be available as CSV with the following structure:
     - `granges-paccot`
     - `grindelwald`
     - `grolley-ponthaux`
+    - `grossaffoltern`
     - `grosshoechstetten`
     - `grub-ar`
     - `grueningen`
@@ -898,6 +919,7 @@ The collection stations must be available as CSV with the following structure:
     - `hergiswil`
     - `herisau`
     - `herrliberg`
+    - `hindelbank`
     - `hinwil`
     - `hochdorf`
     - `hochfelden`
@@ -911,6 +933,7 @@ The collection stations must be available as CSV with the following structure:
     - `huentwangen`
     - `hundwil`
     - `huttwil`
+    - `iffwil`
     - `illnau-effretikon`
     - `ins`
     - `interlaken`
@@ -923,13 +946,16 @@ The collection stations must be available as CSV with the following structure:
     - `kallnach`
     - `kappel-so`
     - `kehrsatz`
+    - `kernenried`
     - `kerns`
     - `kilchberg`
     - `kirchberg-be`
     - `kirchberg-sg`
+    - `kirchlindach`
     - `kloten`
     - `koeniz`
     - `konolfingen`
+    - `krauchthal`
     - `kriens`
     - `kuesnacht`
     - `la-chaux-de-fonds`
@@ -979,9 +1005,11 @@ The collection stations must be available as CSV with the following structure:
     - `masein`
     - `massongex`
     - `matran`
+    - `mattstetten`
     - `maur`
     - `meggen`
     - `meierskappel`
+    - `meikirch`
     - `meilen`
     - `mels`
     - `menzingen`
@@ -1065,6 +1093,7 @@ The collection stations must be available as CSV with the following structure:
     - `preverenges`
     - `prez`
     - `prilly`
+    - `rapperswil`
     - `rapperswil-jona`
     - `realp`
     - `rebevelier`
@@ -1236,6 +1265,7 @@ The collection stations must be available as CSV with the following structure:
     - `weggis`
     - `weiach`
     - `weiningen-zh`
+    - `wengi`
     - `wettingen`
     - `wettswil`
     - `wetzikon`
@@ -1265,6 +1295,7 @@ The collection stations must be available as CSV with the following structure:
     - `zug`
     - `zurich`
     - `zurzach`
+    - `zuzwil-be`
     - `zuzwil-sg`
 2. `zip`, zip code where the station is located
     - `8815`
@@ -1865,7 +1896,7 @@ Rules from the calendars 2027 (PDF), collection stations from the same documents
 
 - [Aarwangen](https://www.aarwangen.ch/abfalldaten) (`csv/aarwangen/aarwangen.py`): i-web table with organic waste, paper, cardboard and the chipping service, waste and bulky goods as a [rule](https://www.aarwangen.ch/_rte/regelmaessigeranlass/1255).
 - [Urtenen-Schönbühl](https://www.urtenen-schoenbuehl.ch/abfalldaten) (`csv/urtenen-schoenbuehl/urtenen-schoenbuehl.py`): i-web table, compared with the [Abfuhrplan 2027](https://www.urtenen-schoenbuehl.ch/_doc/7334536) (PDF), which also lists the dates for incombustibles.
-- [Kirchberg BE](https://www.kirchberg-be.ch/abfalldaten): rules for organic waste compared with the i-web table, waste from the [Kehrichtflyer 2026](https://www.kirchberg-be.ch/_doc/6454196) (assumed for 2027), paper and chipping service 2027 not published yet.
+- [Kirchberg BE](https://www.kirchberg-be.ch/abfalldaten): rules for organic waste compared with the i-web table, waste from the [Kehrichtflyer 2026](https://www.kirchberg-be.ch/_doc/6454196) and paper from the [calendar 2027 of Schwendimann AG](https://schwendimann.ch/entsorgung-kirchberg-be/), which also confirms the other dates. The chipping service 2027 is not published yet.
 - [Konolfingen](https://www.konolfingen.ch/verwaltung/bau-2/abfall): rules from the Abfallkalender 2027 (PDF, dates only as colours and symbols in a grid).
 - [Lengnau BE](https://www.lengnau.ch/themen/abfall/abfuhrkalender/): rules compared with the ICS file and the PDF calendar 2027. The glass collection is missing (no waste type in OpenERZ).
 - [Schwarzenburg](https://www.schwarzenburg.ch/blog/online_schalter/abfallentsorgung/): rules from the website, the chipping service is published about one month in advance.
@@ -1909,13 +1940,20 @@ Rules from the calendars 2027, compared with the tables of the website where the
 - [Studen BE](https://www.studen.ch/index.php?apid=1561440477&apparentid=352264948): waste calendar of the website, stations from the [collection point page](https://www.studen.ch/index.php?apid=48289527).
 - [Thunstetten](https://www.thunstetten.ch/abfalldaten): i-web table and Entsorgungsmerkblatt.
 
-### Moosseedorf, Schüpfen and Zollikofen (Schwendimann AG)
+### Schwendimann AG (Kanton Bern)
 
 The disposal company [Schwendimann AG](https://schwendimann.ch/) publishes the calendars of about 30 municipalities around Bern. The pages `https://schwendimann.ch/entsorgung-<municipality>/` contain all dates of the year as JSON in the page source, some also link a PDF. The dates are maintained as rules in the config files:
 
 - [Moosseedorf](https://schwendimann.ch/wp-content/uploads/Moosseedorf_Abfallkalender_Abfallmerkblatt-2027.pdf): calendar and leaflet 2027 (PDF).
 - [Schüpfen](https://schwendimann.ch/wp-content/uploads/Schuepfen_Abfallkalender_Abfallmerkblatt-2027.pdf): calendar and leaflet 2027 (PDF), identical to the [app of the municipality](https://m.schuepfen.ch/index.php?apid=13372465) (anthrazit), areas Dorf and Aussendörfer.
 - [Zollikofen](https://www.zollikofen.ch/abfalldaten): rules and the paper dates 2027 (PDF) of the municipality, chipping service from [Schwendimann](https://schwendimann.ch/entsorgung-zollikofen/), stations from [/abfallorte](https://www.zollikofen.ch/abfallorte). Areas Oberer and Unterer Gemeindeteil, the parity of the calendar weeks for paper can change every year.
+- [Aefligen](https://schwendimann.ch/entsorgung-aefligen/): stations from the [leaflet 2027](https://www.aefligen.ch/inhalte/dateien/05_Verwaltung/Schalter/2026_Gemeinde_Aefligen_Kehrichtmerkblatt_2027.pdf) of the municipality.
+- [Ersigen](https://schwendimann.ch/entsorgung-ersigen/): areas Ersigen and Niederösch/Oberösch, stations from recycling-map.ch.
+- [Meikirch](https://schwendimann.ch/entsorgung-meikirch/): compared with the [table](https://www.meikirch.ch/abfalldaten) of the municipality, stations from [/abfallorte](https://www.meikirch.ch/abfallorte).
+- [Rumendingen](https://schwendimann.ch/entsorgung-rumendingen/): compared with the documents of the [municipality](https://www.rumendingen.ch/abfall), no collection station of its own (Wynigen is used).
+- [Wengi](https://schwendimann.ch/entsorgung-wengi-b-bueren/): compared with the [calendar 2027](https://wengi-be.ch/wp-content/uploads/2026/12/Abfallkalender-2027.pdf) (PDF) of the municipality, stations from its [website](https://wengi-be.ch/abfallentsorgung/).
+- [Iffwil](https://schwendimann.ch/entsorgung-iffwil/), [Kernenried](https://schwendimann.ch/entsorgung-kernenried/) and [Zuzwil BE](https://schwendimann.ch/entsorgung-zuzwil/): page and PDF of Schwendimann AG, including the stations.
+- [Bäriswil](https://schwendimann.ch/entsorgung-baeriswil/), [Grossaffoltern](https://schwendimann.ch/entsorgung-grossaffoltern/), [Hindelbank](https://schwendimann.ch/entsorgung-hindelbank/), [Kirchlindach](https://schwendimann.ch/entsorgung-kirchlindach/), [Krauchthal](https://schwendimann.ch/entsorgung-krauchthal/), [Mattstetten](https://schwendimann.ch/entsorgung-mattstetten/) and [Rapperswil BE](https://schwendimann.ch/entsorgung-rapperswil-be/): the websites of the municipalities reset connections from the cloud environment, so the dates are not compared with them. The stations come from Schwendimann AG and, for Hindelbank, Kirchlindach, Krauchthal and Rapperswil BE, from recycling-map.ch.
 
 ### Belp, Interlaken, Ittigen, Langenthal, Muri bei Bern and Spiez
 
@@ -2293,6 +2331,7 @@ The data is transferred manually into rules in one config file per municipality:
 `waengi`, `wilen-tg` (area `Ägelsee` only on the first Wednesday of the month) and `wuppenau` (hamlets every other week).
 The stations are taken from the page «gezielt abliefern» of the Abfall-Agenda (`<region>_stationen.csv`).
 `aadorf` (still with a weekly street collection of household waste), `eschlikon`, `fischingen` and `muenchwilen-tg` use the same layout, their Abfall-Agenden 2027 are linked on [zab.ch/sammelstellen](https://zab.ch/sammelstellen/).
+`bichelsee-balterswil` ([Abfall-Agenda 2027](https://www.bichelsee-balterswil.ch/public/upload/assets/6554/Abfall-Agenda%202027.pdf), also on zab.ch) has the bulky goods tour on Thursday, in the area `Ifwil` on Tuesday, and since 2027 a collection of organic waste. The website of the municipality blocks automated requests (403).
 
 ### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glarus, Glarus Nord, Glarus Süd, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach, Rickenbach (SO), Lostorf, Zuchwil, Bettlach, Gerlafingen, Breitenbach and Solothurn
 
