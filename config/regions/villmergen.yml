@@ -1,0 +1,68 @@
+region: villmergen
+name: Villmergen
+canton: AG
+bfs: 4080
+area_label: "Papier/Karton: Dorf, Industrie und Hilfikon oder Bally West"
+places: [Hilfikon]
+zip: 5612
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Villmergen (Bezirk Bremgarten), i-web.
+# Quellen: https://www.villmergen.ch/abfalldaten (Tabelle mit allen Einzelterminen 2027 und Regeltexte),
+# https://www.villmergen.ch/_rte/regelmaessigeranlass/142 (Kehricht/Sperrgut: Montag),
+# https://www.villmergen.ch/_rte/regelmaessigeranlass/143 (Grüngut: Mittwoch, April bis November wöchentlich,
+# Dezember bis März alle zwei Wochen).
+# Regel-Config statt Skript: Die Tabelle enthält für 2027 alle Termine, die nicht aus den Regeltexten folgen
+# (Grüngut Januar bis März und Dezember, Papiersammlungen).
+# Verschiebungen werden laut Quelle erst im amtlichen Publikationsorgan bekannt gegeben. Für die Feiertage am
+# Montag (Ostermontag, Pfingstmontag, Allerheiligen) ist deshalb weder ein Termin noch ein Ersatz erfasst.
+collections:
+  waste:
+    - schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+      exclude: &feiertage_montag
+        - 2027-03-29  # Ostermontag, Ersatztermin noch nicht publiziert
+        - 2027-05-17  # Pfingstmontag, Ersatztermin noch nicht publiziert
+        - 2027-11-01  # Allerheiligen, Ersatztermin noch nicht publiziert
+
+  bulky_goods:
+    - schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+      exclude: *feiertage_montag
+
+  organic:
+    - schedule:
+        # Januar bis März und Dezember: Termine aus der Tabelle
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - every Wednesday from 2027-04-07 until 2027-11-24
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+
+  paper:
+    - area: Dorf, Industrie und Hilfikon
+      schedule: &dorf
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-05-29
+        - 2027-08-21
+        - 2027-10-23
+        - 2027-12-11
+    - area: Bally West
+      schedule: &bally
+        - 2027-03-20
+        - 2027-08-21
+        - 2027-12-11
+
+  cardboard:
+    - area: Dorf, Industrie und Hilfikon
+      schedule: *dorf
+    - area: Bally West
+      schedule: *bally

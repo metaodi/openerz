@@ -1,0 +1,66 @@
+region: wuerenlingen
+name: Würenlingen
+canton: AG
+bfs: 4047
+# Feiertage im Bezirk Baden (ohne Bergdietikon), wie baden.yml
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5303
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Entsorgungsplan 2027 der Gemeinde Würenlingen (PDF, 4 Seiten)
+# https://www.wuerenlingen.ch/fileadmin/wue_entsorgungsplan_27_WEB.pdf
+collections:
+  # Graugut (Kehricht) jeden Freitag, bei einem Feiertag am Donnerstag davor
+  waste:
+    - &kehricht
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+      holiday_replacement:
+        2027-01-01: 2026-12-31 # Neujahr
+        2027-03-26: 2027-03-25 # Karfreitag
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+
+  # Kleinsperrgut (mit Gebührenmarke) wie Graugut
+  bulky_goods:
+    - *kehricht
+
+  # Grüngut mittwochs: April bis November wöchentlich, Dezember bis März die genannten Daten
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - every Wednesday from 2027-04-01 until 2027-11-30
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+    - schedule:
+        - 2027-01-06
+      description: "Sonderabfuhr Weihnachtsbäume (ohne Schmuck)"
+
+  # Papier und Karton getrennt gebündelt
+  paper:
+    - schedule: &papier
+        - 2027-03-20
+        - 2027-08-14
+        - 2027-11-20
+
+  cardboard:
+    - schedule: *papier
+
+  # Häckselaktion (kostenpflichtig), ab dem genannten Montag, mit Anmeldung
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-05-03
+        - 2027-10-18
+        - 2027-11-15
+      description: "Häckselservice ab diesem Montag, Anmeldung bei forstbetrieb@wuerenlingen.ch"

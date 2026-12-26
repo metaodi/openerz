@@ -1,0 +1,95 @@
+region: suhr
+name: Suhr
+canton: AG
+bfs: 4012
+area_label: Dorf oder Aarauerfeld (ab Waldhofweg)
+places: [Aarauerfeld]
+# Feiertage im reformierten Bezirk Aarau: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5034
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Gemeinde Suhr (Text-PDF, 2 Seiten)
+# https://www.suhr.ch/_docn/7441003/Entsorgungskalender_2027.pdf (Übersicht: https://www.suhr.ch/abfall)
+# - Kehricht und Sperrgut: Aarauerfeld donnerstags, Dorf freitags; Karfreitag -> Do 25.3., Auffahrt -> Fr 7.5.
+#   Neujahr (Fr 1.1.): laut Kalender 2026 auf Do 31.12.2026 vorgezogen.
+# - Grünabfuhr: mittwochs im ganzen Gemeindegebiet (im Aarauerfeld teilweise donnerstags, Strassen nicht genannt),
+#   April bis November wöchentlich, Dezember bis März alle 14 Tage in den ungeraden Wochen
+#   (2027 ab KW 3, siehe Kalender 2026). Auffahrt: Mi 5.5. (ohnehin ein Mittwoch).
+# - Papier und Karton: erster Dienstag im Monat.
+
+collections:
+  waste:
+    - area: Dorf
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2027-03-25 # Ersatz für Karfreitag
+      exclude:
+        - 2027-01-01 # Neujahr, auf 31.12.2026 vorgezogen (Kalender 2026)
+        - 2027-03-26 # Karfreitag
+    - area: Aarauerfeld
+      schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-07 # Ersatz für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  bulky_goods:
+    - area: Dorf
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2027-03-25 # Ersatz für Karfreitag
+      exclude:
+        - 2027-01-01 # Neujahr, auf 31.12.2026 vorgezogen (Kalender 2026)
+        - 2027-03-26 # Karfreitag
+    - area: Aarauerfeld
+      schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-07 # Ersatz für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  organic:
+    - schedule:
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - every Wednesday from 2027-04-07 until 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+
+  paper:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-04-06
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-02
+        - 2027-12-07
+
+  cardboard:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-04-06
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-02
+        - 2027-12-07

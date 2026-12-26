@@ -16,6 +16,7 @@ The calendar must be available as CSV with the following structure to ensure the
 1. `region`, region/municipality of the waste collection
     - `aadorf`
     - `aarau`
+    - `aarburg`
     - `aarwangen`
     - `acquarossa`
     - `adelboden`
@@ -87,6 +88,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `braunau`
     - `bregaglia`
     - `breitenbach`
+    - `bremgarten-ag`
     - `broc`
     - `brot-plamboz`
     - `bruegg`
@@ -183,6 +185,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ferrera`
     - `feuerthalen`
     - `fischingen`
+    - `fislisbach`
     - `flaach`
     - `flawil`
     - `flerden`
@@ -268,6 +271,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ittigen`
     - `jegenstorf`
     - `jonschwil`
+    - `kaiseraugst`
     - `kallnach`
     - `kappel-so`
     - `kehrsatz`
@@ -385,6 +389,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `neftenbach`
     - `nesslau`
     - `neuenegg`
+    - `neuenhof`
     - `neuheim`
     - `neunforn`
     - `nidau`
@@ -405,9 +410,11 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberkirch`
     - `oberrieden`
     - `oberriet`
+    - `obersiggenthal`
     - `oberuzwil`
     - `oberwil-bl`
     - `oetwil-an-der-limmat`
+    - `oftringen`
     - `olten`
     - `onex`
     - `opfikon`
@@ -566,6 +573,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `stgallen`
     - `studen`
     - `sufers`
+    - `suhr`
     - `sulgen`
     - `sumiswald`
     - `sursee`
@@ -626,6 +634,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `vezia`
     - `villars-sur-glane`
     - `villeret`
+    - `villmergen`
     - `villorsonnens`
     - `visperterminen`
     - `vitznau`
@@ -641,6 +650,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `waldkirch`
     - `waldstatt`
     - `walenstadt`
+    - `wallbach`
     - `wallisellen`
     - `wangen-bruttisellen`
     - `wartau`
@@ -669,8 +679,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wolfhalden`
     - `wollerau`
     - `worb`
+    - `wuerenlingen`
     - `wuerenlos`
     - `wuppenau`
+    - `zeiningen`
     - `zell`
     - `zihlschlacht-sitterdorf`
     - `zillis-reischen`
@@ -681,6 +693,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `zug`
     - `zuoz`
     - `zurich`
+    - `zurzach`
     - `zuzwil-sg`
 2. `zip`, sometimes a zip code is given
     - `8038`
@@ -713,6 +726,7 @@ The collection stations must be available as CSV with the following structure:
 1. `region`
     - `aadorf`
     - `aarau`
+    - `aarburg`
     - `aarwangen`
     - `adelboden`
     - `adligenswil`
@@ -758,6 +772,7 @@ The collection stations must be available as CSV with the following structure:
     - `boudry`
     - `braunau`
     - `breitenbach`
+    - `bremgarten-ag`
     - `brot-plamboz`
     - `bruegg`
     - `brugg`
@@ -835,6 +850,7 @@ The collection stations must be available as CSV with the following structure:
     - `felsberg`
     - `feuerthalen`
     - `fischingen`
+    - `fislisbach`
     - `flawil`
     - `flerden`
     - `flueelen`
@@ -903,6 +919,7 @@ The collection stations must be available as CSV with the following structure:
     - `ittigen`
     - `jegenstorf`
     - `jonschwil`
+    - `kaiseraugst`
     - `kallnach`
     - `kappel-so`
     - `kehrsatz`
@@ -998,6 +1015,7 @@ The collection stations must be available as CSV with the following structure:
     - `neftenbach`
     - `nesslau`
     - `neuenegg`
+    - `neuenhof`
     - `neuheim`
     - `nidau`
     - `niederbueren`
@@ -1017,9 +1035,11 @@ The collection stations must be available as CSV with the following structure:
     - `oberkirch`
     - `oberrieden`
     - `oberriet`
+    - `obersiggenthal`
     - `oberuzwil`
     - `oberwil-bl`
     - `oetwil-an-der-limmat`
+    - `oftringen`
     - `olten`
     - `onex`
     - `opfikon`
@@ -1146,6 +1166,7 @@ The collection stations must be available as CSV with the following structure:
     - `stettlen`
     - `stgallen`
     - `studen`
+    - `suhr`
     - `sumiswald`
     - `sursee`
     - `tavannes`
@@ -1192,6 +1213,7 @@ The collection stations must be available as CSV with the following structure:
     - `vezia`
     - `villars-sur-glane`
     - `villeret`
+    - `villmergen`
     - `villorsonnens`
     - `visperterminen`
     - `vitznau`
@@ -1205,6 +1227,7 @@ The collection stations must be available as CSV with the following structure:
     - `waldkirch`
     - `waldstatt`
     - `walenstadt`
+    - `wallbach`
     - `wallisellen`
     - `wangen-bruttisellen`
     - `wartau`
@@ -1230,8 +1253,10 @@ The collection stations must be available as CSV with the following structure:
     - `wolfhalden`
     - `wollerau`
     - `worb`
+    - `wuerenlingen`
     - `wuerenlos`
     - `wuppenau`
+    - `zeiningen`
     - `zell`
     - `zofingen`
     - `zollikofen`
@@ -1239,6 +1264,7 @@ The collection stations must be available as CSV with the following structure:
     - `zuchwil`
     - `zug`
     - `zurich`
+    - `zurzach`
     - `zuzwil-sg`
 2. `zip`, zip code where the station is located
     - `8815`
@@ -2141,6 +2167,28 @@ The website resets automated connections from the cloud environment, the PDF has
 Würenlos publishes a yearly [Entsorgungskalender as PDF](https://www.wuerenlos.ch/fileadmin/00_website/entsorgungskalender/entsorgungskalender_2027.pdf) (symbols in a grid per month).
 The data is transferred manually into rules in the config file [`wuerenlos.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wuerenlos.yml).
 The website answers automated requests from the cloud environment with 403, the PDF has to be downloaded manually. The collection stations come from the map in the PDF.
+
+### Kaiseraugst, Wallbach and Zeiningen (GAF)
+
+The rule configs are based on the GAF Entsorgungs- und Recyclingkalender 2027 as PDF, all with the same layout (route plan with a column per month): [Kaiseraugst](https://www.kaiseraugst.ch/_docn/7441231/Kaiseraugst_Kalender_2027.pdf) with a [separate calendar for the Liebrüti quarter](https://www.kaiseraugst.ch/_docn/7441234/Liebr%C3%BCti_Kalender_2027.pdf) (own area), [Wallbach](https://www.wallbach.ch/_doc/7395649) and [Zeiningen](https://www.zeiningen.ch/_doc/7440961).
+In Liebrüti the household waste goes into press containers, bulky goods are only collected after registration. The collection stations come from the calendars and the municipality websites.
+
+### Further municipalities in Aargau
+
+These rule configs are transferred manually from the yearly PDF calendars, the collection stations come from the calendars or the municipality websites:
+
+- Aarburg: [Abfallkalender 2027](https://www.aarburg.ch/_docn/7355998/Abfallkalender_2027_-_pdf.pdf), [`aarburg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/aarburg.yml)
+- Bremgarten AG: [Recycling- und Terminkalender 2027](https://www.bremgarten.ch/_rtr/publikation_44252), [`bremgarten-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bremgarten-ag.yml) (waste zones I and II, Hermetschwil-Staffeln). The zones are only shown on a map in the PDF.
+- Fislisbach: [Abfuhrkalender 2027](https://www.fislisbach.ch/fileadmin/00_website/Online-Schalter/Bau_und_Planung/Abfuhrkalender_2027.pdf), [`fislisbach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/fislisbach.yml). The text layer contains remains of older calendars, only the rendered page counts.
+- Neuenhof: [Entsorgungskalender 2027](https://www.neuenhof.ch/fileadmin/user_upload/Entsorgungskalender_2027.pdf), [`neuenhof.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/neuenhof.yml)
+- Obersiggenthal: [Entsorgungskalender 2027](https://www.obersiggenthal.ch/fileadmin/user_upload/Entsorgungskalender_2027_Homepage.pdf), [`obersiggenthal.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/obersiggenthal.yml)
+- Oftringen: Abfallkalender 2027 linked on the [municipality website](https://www.oftringen.ch/entsorgung), [`oftringen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oftringen.yml) (Nord and Süd). The `robots.txt` disallows the directory of the PDF, it has to be downloaded manually.
+- Suhr: [Entsorgungskalender 2027](https://www.suhr.ch/_docn/7441003/Entsorgungskalender_2027.pdf), [`suhr.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/suhr.yml) (Dorf and Aarauerfeld). Organic waste is partly collected on Thursday in Aarauerfeld, the calendar does not name the streets, so only Wednesday is included.
+- Villmergen: [table and rules on the municipality website](https://www.villmergen.ch/abfalldaten) (i-web), [`villmergen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/villmergen.yml). The replacement dates for holidays on Monday are published later and still missing.
+- Würenlingen: [Entsorgungsplan 2027](https://www.wuerenlingen.ch/fileadmin/wue_entsorgungsplan_27_WEB.pdf), [`wuerenlingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wuerenlingen.yml)
+- Zurzach: [Entsorgungskalender 2027](https://www.zurzach.ch/abfallkalender), [`zurzach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zurzach.yml) (same dates for all localities)
+
+The servers of Fislisbach, Neuenhof, Obersiggenthal and Würenlingen answer some automated requests with 403, the PDFs may have to be downloaded manually.
 
 ### Affoltern am Albis
 

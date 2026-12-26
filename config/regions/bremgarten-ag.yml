@@ -1,0 +1,124 @@
+region: bremgarten-ag
+name: Bremgarten AG
+canton: AG
+bfs: 4063
+area_label: "Ortsteil Bremgarten: Kehricht Zone I (Montag) oder Zone II (Freitag) gemäss Plan im Recyclingkalender; Ortsteil Hermetschwil-Staffeln"
+places: [Hermetschwil-Staffeln]
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Bremgarten AG (Bezirk Bremgarten), i-web.
+# Quelle: Recycling- und Terminkalender 2027 (PDF, https://www.bremgarten.ch/_doc/7373050, Seite 1 Ortsteil
+# Bremgarten, Seite 2 Ortsteil Hermetschwil-Staffeln), Seite https://www.bremgarten.ch/_rtr/publikation_44252
+# Der Ersatz für Neujahr (Do 31.12.2026, Zone II und Hermetschwil-Staffeln) steht im Kalender 2026
+# (https://www.bremgarten.ch/_doc/6394274) und unter https://www.bremgarten.ch/abfalldaten
+# Sperrgut: wöchentlich mit der Kehrichtabfuhr.
+# Allerheiligen (Mo 1.11.2027): Der Kalender nennt keine Verschiebung, der Montag bleibt deshalb als Termin erfasst.
+collections:
+  waste:
+    - area: Zone I
+      zip: 5620
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-30  # Ersatzdatum für Ostermontag
+        - 2027-05-18  # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29  # Ostermontag
+        - 2027-05-17  # Pfingstmontag
+    - area: Zone II
+      zip: 5620
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31  # Ersatzdatum für Neujahr (Fr 1.1.2027)
+        - 2027-03-27  # Ersatzdatum für Karfreitag (Sa)
+      exclude:
+        - 2027-01-01  # Neujahr
+        - 2027-03-26  # Karfreitag
+    - area: Hermetschwil-Staffeln
+      zip: 5626
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31  # Ersatzdatum für Neujahr (Fr 1.1.2027)
+        - 2027-03-27  # Ersatzdatum für Karfreitag (Sa)
+      exclude:
+        - 2027-01-01  # Neujahr
+        - 2027-03-26  # Karfreitag
+
+  bulky_goods:
+    - area: Zone I
+      zip: 5620
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - 2027-03-30  # Ersatzdatum für Ostermontag
+        - 2027-05-18  # Ersatzdatum für Pfingstmontag
+      exclude:
+        - 2027-03-29  # Ostermontag
+        - 2027-05-17  # Pfingstmontag
+    - area: Zone II
+      zip: 5620
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31  # Ersatzdatum für Neujahr (Fr 1.1.2027)
+        - 2027-03-27  # Ersatzdatum für Karfreitag (Sa)
+      exclude:
+        - 2027-01-01  # Neujahr
+        - 2027-03-26  # Karfreitag
+    - area: Hermetschwil-Staffeln
+      zip: 5626
+      schedule:
+        - every Friday from 2027-01-01 until 2027-12-31
+        - 2026-12-31  # Ersatzdatum für Neujahr (Fr 1.1.2027)
+        - 2027-03-27  # Ersatzdatum für Karfreitag (Sa)
+      exclude:
+        - 2027-01-01  # Neujahr
+        - 2027-03-26  # Karfreitag
+
+  # Grüngut: jeden Mittwoch in beiden Ortsteilen
+  organic:
+    - area: Zone I
+      zip: 5620
+      schedule: &mittwoch
+        - every Wednesday from 2027-01-01 until 2027-12-31
+    - area: Zone II
+      zip: 5620
+      schedule: *mittwoch
+    - area: Hermetschwil-Staffeln
+      zip: 5626
+      schedule: *mittwoch
+
+  # Papier und Karton: Ortsteil Bremgarten 8x (Samstag), Hermetschwil-Staffeln 5x (Donnerstag)
+  paper:
+    - area: Zone I
+      zip: 5620
+      schedule: &bremgarten
+        - 2027-01-16
+        - 2027-03-06
+        - 2027-04-10
+        - 2027-05-22
+        - 2027-06-26
+        - 2027-08-21
+        - 2027-09-25
+        - 2027-11-06
+    - area: Zone II
+      zip: 5620
+      schedule: *bremgarten
+    - area: Hermetschwil-Staffeln
+      zip: 5626
+      schedule: &hermetschwil
+        - 2027-02-18
+        - 2027-04-29
+        - 2027-06-24
+        - 2027-09-09
+        - 2027-11-25
+
+  cardboard:
+    - area: Zone I
+      zip: 5620
+      schedule: *bremgarten
+    - area: Zone II
+      zip: 5620
+      schedule: *bremgarten
+    - area: Hermetschwil-Staffeln
+      zip: 5626
+      schedule: *hermetschwil

@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"villmergen",5612,"brings Sammelstelle Villmergen",True,True,True,True,True,True,True,True,False,True,True,True,"Anglikerstrasse 105, 5612 Villmergen, Mo-Fr 07.00-11.45 und 13.15-18.00, Sa 08.00-16.00 Uhr (Altglas, Altmetall, Aluminium/Weissblech, Öle, Altkleider/Schuhe); Karte «brings» nötig"
+"villmergen",5612,"Sammelstelle Dorfplatz",False,True,True,False,True,False,False,False,False,False,False,False,"Dorfplatz, 5612 Villmergen (Altglas, Aluminium/Weissblech)"
+"villmergen",5612,"Kindergarten Bündten",False,True,True,False,True,False,False,False,False,False,False,False,"Bündtenstrasse 6, 5612 Villmergen (Altglas, Aluminium/Weissblech)"
+"villmergen",5613,"Hilfikon (ehemaliges Gemeindehaus)",False,True,True,False,True,False,False,False,False,False,False,False,"Poststrasse 2, 5613 Hilfikon (Altglas, Aluminium/Weissblech)"
+"villmergen",5605,"Sammelstelle Bahnhof Dottikon / Dintikon",False,True,True,False,True,False,False,False,False,False,False,False,"Bahnhof Dottikon-Dintikon (Altglas, Aluminium/Weissblech)"
