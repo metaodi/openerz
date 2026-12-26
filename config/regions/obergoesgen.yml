@@ -1,0 +1,88 @@
+region: obergoesgen
+name: Obergösgen
+canton: SO
+bfs: 2497
+zip: 4653
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027, https://www.obergoesgen.ch/_doc/7378816
+# (verlinkt auf https://www.obergoesgen.ch/abfallkalender).
+# Kehricht jeden Dienstag (2027 fällt kein Feiertag auf einen Dienstag).
+# Grünabfuhr montags gemäss Jahresraster, an Feiertagen verschoben (31.3., 19.5., 3.11. sind Mittwoche).
+# Die Öffnungszeiten des Werkhofs stehen bei den Sammelstellen, nicht im Kalender.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - 2027-01-11
+      description: "Grünabfuhr und gratis Weihnachtsbaumabfuhr"
+    - schedule:
+        - 2027-02-08
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-03-31
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-19
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-03
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-29
+        - 2027-12-13
+
+  chipping_service:
+    - schedule:
+        - 2027-03-04
+        - 2027-04-22
+        - 2027-09-23
+        - 2027-10-28
+      description: "nur auf Anmeldung bis Dienstag bei der Gemeinde, Häckselgut wird nicht abgeführt"
+
+  paper:
+    - schedule:
+        - 2027-04-15
+        - 2027-08-19
+        - 2027-12-16
+
+  cardboard:
+    - schedule:
+        - 2027-04-15
+        - 2027-08-19
+        - 2027-12-16
+
+  special:
+    - schedule:
+        - 2027-08-28
+      description: "Sonderabfallmobil im Werkhof, 09.00-11.00 Uhr"

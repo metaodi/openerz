@@ -562,3 +562,4 @@ docs/**/*.quarto_ipynb
 !csv/wallbach/wallbach_stationen.csv
 !csv/zeiningen/zeiningen_stationen.csv
 !csv/wangen-bei-olten/wangen-bei-olten_stationen.csv
+!csv/obergoesgen/obergoesgen_stationen.csv
