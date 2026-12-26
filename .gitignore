@@ -637,3 +637,4 @@ docs/**/*.quarto_ipynb
 !csv/endingen/endingen_stationen.csv
 !csv/leuggern/leuggern_stationen.csv
 !csv/villigen/villigen_stationen.csv
+!csv/reinach-ag/reinach-ag_stationen.csv

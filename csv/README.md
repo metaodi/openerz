@@ -512,6 +512,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rechthalten`
     - `regensdorf`
     - `rehetobel`
+    - `reinach-ag`
     - `renan`
     - `rhaezuens`
     - `rheinau`
@@ -1207,6 +1208,7 @@ The collection stations must be available as CSV with the following structure:
     - `rechthalten`
     - `regensdorf`
     - `rehetobel`
+    - `reinach-ag`
     - `renan`
     - `rheineck`
     - `rheinfelden`
@@ -2404,6 +2406,7 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Villmergen: [table and rules on the municipality website](https://www.villmergen.ch/abfalldaten) (i-web), [`villmergen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/villmergen.yml). The replacement dates for holidays on Monday are published later and still missing.
 - Würenlingen: [Entsorgungsplan 2027](https://www.wuerenlingen.ch/fileadmin/wue_entsorgungsplan_27_WEB.pdf), [`wuerenlingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wuerenlingen.yml)
 - Zurzach: [Entsorgungskalender 2027](https://www.zurzach.ch/abfallkalender), [`zurzach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zurzach.yml) (same dates for all localities)
+- Reinach AG: [Abfallkalender 2027](https://www.reinach.ch/public/upload/assets/6574/Abfallkalender%202027.pdf?fp=1797427435233) (year grid with colors; `robots.txt` disallows Claude, download the PDF manually), [`reinach-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/reinach-ag.yml), station from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)

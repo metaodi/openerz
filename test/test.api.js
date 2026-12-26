@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(758);
-            response.result.result.length.should.equal(758);
+            response.result._metadata.total_count.should.equal(759);
+            response.result.result.length.should.equal(759);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -743,6 +743,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rechthalten',
                 'regensdorf',
                 'rehetobel',
+                'reinach-ag',
                 'renan',
                 'rhaezuens',
                 'rheinau',
