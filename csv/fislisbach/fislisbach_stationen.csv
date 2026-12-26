@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"fislisbach",5442,"Sammelstelle Birmenstorferstrasse",False,True,True,True,"Glas, Stahlblech und Aluminium, Altkleider und Schuhe; Birmenstorferstrasse (oberhalb Kindergarten), Fislisbach"
-"fislisbach",5442,"Werkhof Bernardastrasse",True,False,True,False,"Speise- und Motorenöl, Altmetall; Bernardastrasse 10, Fislisbach"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"fislisbach",5442,"Sammelstelle Birmenstorferstrasse",False,True,True,True,True,False,False,False,False,False,False,False,"Glas, Stahlblech und Aluminium, Altkleider und Schuhe; Birmenstorferstrasse (oberhalb Kindergarten), Fislisbach"
+"fislisbach",5442,"Werkhof Bernardastrasse",True,False,True,False,False,True,False,False,False,False,True,False,"Speise- und Motorenöl, Altmetall; Bernardastrasse 10, Fislisbach"
