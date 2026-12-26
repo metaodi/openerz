@@ -549,3 +549,4 @@ docs/**/*.quarto_ipynb
 !csv/oberdiessbach/oberdiessbach_stationen.csv
 !csv/schuepfen/schuepfen_stationen.csv
 !csv/grossaffoltern/grossaffoltern_stationen.csv
+!csv/rapperswil/rapperswil_stationen.csv
