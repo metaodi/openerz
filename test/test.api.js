@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(762);
-            response.result.result.length.should.equal(762);
+            response.result._metadata.total_count.should.equal(763);
+            response.result.result.length.should.equal(763);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -550,6 +550,7 @@ describe('make sure the server is running (test.api)', function() {
                 'kleinandelfingen',
                 'klingnau',
                 'kloten',
+                'koelliken',
                 'koeniz',
                 'konolfingen',
                 'kradolf-schoenenberg',

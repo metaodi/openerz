@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"koelliken",5742,"entsorgBar Kölliken",True,True,True,True,True,True,True,True,,True,True,True,"Obermatten 12. Mo-Fr 7.30-11.45 und 13.00-17.00, Sa 8.00-11.45 Uhr. Altöl, Kunststoffe, Styropor, Getränkekartons, Sperrgut und Bauschutt kostenpflichtig; auch Nespresso-Kapseln und Elektrogeräte"
+"koelliken",5742,"Sammelstelle Coop-Parkplatz",False,True,True,,True,False,False,False,False,False,False,False,"Coop-Parkplatz. Wochentags 7.00-20.00 Uhr frei zugänglich, auch Nespresso-Kapseln"
