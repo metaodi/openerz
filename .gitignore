@@ -609,3 +609,7 @@ docs/**/*.quarto_ipynb
 !csv/echichens/echichens_stationen.csv
 !csv/chardonne/chardonne_stationen.csv
 !csv/corsier-sur-vevey/corsier-sur-vevey_stationen.csv
+!csv/morges/morges_stationen.csv
+!csv/chavannes-pres-renens/chavannes-pres-renens_stationen.csv
+!csv/orbe/orbe_stationen.csv
+!csv/echallens/echallens_stationen.csv

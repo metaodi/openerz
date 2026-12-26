@@ -121,6 +121,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `cham`
     - `champoz`
     - `chardonne`
+    - `chavannes-pres-renens`
     - `chene-bougeries`
     - `chur`
     - `coldrerio`
@@ -163,6 +164,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dulliken`
     - `ebikon`
     - `ebnat-kappel`
+    - `echallens`
     - `echandens`
     - `echarlens`
     - `echichens`
@@ -394,6 +396,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `monthey`
     - `montreux`
     - `moosseedorf`
+    - `morges`
     - `morlon`
     - `morschach`
     - `mosnang`
@@ -451,6 +454,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `olten`
     - `onex`
     - `opfikon`
+    - `orbe`
     - `orvin`
     - `ossingen`
     - `ostermundigen`
@@ -850,6 +854,7 @@ The collection stations must be available as CSV with the following structure:
     - `cham`
     - `champoz`
     - `chardonne`
+    - `chavannes-pres-renens`
     - `chene-bougeries`
     - `chur`
     - `coldrerio`
@@ -884,6 +889,7 @@ The collection stations must be available as CSV with the following structure:
     - `dulliken`
     - `ebikon`
     - `ebnat-kappel`
+    - `echallens`
     - `echandens`
     - `echarlens`
     - `echichens`
@@ -1073,6 +1079,7 @@ The collection stations must be available as CSV with the following structure:
     - `monthey`
     - `montreux`
     - `moosseedorf`
+    - `morges`
     - `morlon`
     - `mosnang`
     - `moudon`
@@ -1125,6 +1132,7 @@ The collection stations must be available as CSV with the following structure:
     - `olten`
     - `onex`
     - `opfikon`
+    - `orbe`
     - `orvin`
     - `ossingen`
     - `ostermundigen`
@@ -2077,10 +2085,14 @@ Rules from the 2027 PDFs of [Aigle](https://www.aigle.ch/data/dataimages/Upload/
 Rules from the 2027 calendars of the municipalities, read by colour or symbol where the PDF is graphical. Glass, Christmas trees and collections on request are left out:
 
 - Chardonne: [calendar](https://www.chardonne.ch/wp-content/uploads/2026/12/INFO-DECHETERIE-2027WEB.pdf), stations from the [website](https://www.chardonne.ch/gestion-des-dechets/) (only glass and PET are stated)
+- Chavannes-près-Renens: [calendar](https://www.chavannes.ch/images/pdf/Pages_de_261123-RECYCLE-CHAVANNES-A3-calendrier2027.pdf) (`robots.txt` disallows `/images/`, download the PDF manually), station from [recycling-map.ch](https://recycling-map.ch/)
 - Corsier-sur-Vevey: [guide and calendar](https://corsier-sur-vevey.ch/wp-content/uploads/bsk-pdf-manager/2026/12/Calendrier-ramassage_2027.pdf), stations from the guide and the communal directive. The intercommunal déchèterie de Praz-Libon (also for Chardonne) is listed here.
+- Echallens: [leaflet](https://www.echallens.ch/images/Zero_d%C3%A9chets_-_Newsletters/Depliant-2027-Echallens_WEB.pdf) with the rules in words (`robots.txt` disallows `/images/`, download the PDF manually), stations from the leaflet without the glass containers, which are only on a map
 - Echandens: list of dates on the [website](https://echandens.ch/vivre-a-echandens/dechets-environnement-energie) (it has no waste collection on 31.03.), station from the same page
 - Echichens: one calendar per village on the [website](https://www.echichens.ch/infosdechets), the villages are the areas; Colombier and St-Saphorin-sur-Morges have containers for waste without dates
 - Lutry: [Plan de ramassage](https://www.lutry.ch/fileadmin/user_upload/Documents_services/Travaux_et_Domaines/lutry_dechets_2027_web.pdf) (sectors Nord, Sud and Bourg), stations from the same PDF
+- Morges: one graphical calendar per zone (A to D) on the [website](https://www.morges.ch/vivre-a-morges/trier-ses-dechets/gerer-et-trier-ses-dechets-proprete-urbaine-200984) (`robots.txt` disallows Claude, download the PDFs manually). The «zones ecopoint» only have the organic waste collection, the city centre also paper and cardboard. Stations from [recycling-map.ch](https://recycling-map.ch/), the other eco-points are only on the map of the zones, without addresses.
+- Orbe: [calendar](https://www.orbe.ch/images/documents/Services_techniques/Calendrier_InfoD%C3%A9chets_2027.pdf) (`robots.txt` disallows `/images/`, download the PDF manually), stations from the same PDF, addresses and waste types of the déchetterie from [recycling-map.ch](https://recycling-map.ch/)
 - Saint-Sulpice VD: [calendar](https://www.st-sulpice.ch/fileadmin/documents/st-sulpice.ch/pdf/Voirie-D%C3%A9chets/261130_info-d%C3%A9chets_-_calendrier.pdf), stations from the leaflet on the [website](https://www.st-sulpice.ch/prestations-a-la-population/collecte-des-dechets). The organic waste collection on 05.10. follows the printed rule, the symbol is missing in the grid.
 
 ### Spreitenbach, Rothrist and Zofingen

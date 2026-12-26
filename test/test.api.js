@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(730);
-            response.result.result.length.should.equal(730);
+            response.result._metadata.total_count.should.equal(734);
+            response.result.result.length.should.equal(734);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -352,6 +352,7 @@ describe('make sure the server is running (test.api)', function() {
                 'cham',
                 'champoz',
                 'chardonne',
+                'chavannes-pres-renens',
                 'chene-bougeries',
                 'chur',
                 'coldrerio',
@@ -394,6 +395,7 @@ describe('make sure the server is running (test.api)', function() {
                 'dulliken',
                 'ebikon',
                 'ebnat-kappel',
+                'echallens',
                 'echandens',
                 'echarlens',
                 'echichens',
@@ -625,6 +627,7 @@ describe('make sure the server is running (test.api)', function() {
                 'monthey',
                 'montreux',
                 'moosseedorf',
+                'morges',
                 'morlon',
                 'morschach',
                 'mosnang',
@@ -682,6 +685,7 @@ describe('make sure the server is running (test.api)', function() {
                 'olten',
                 'onex',
                 'opfikon',
+                'orbe',
                 'orvin',
                 'ossingen',
                 'ostermundigen',
