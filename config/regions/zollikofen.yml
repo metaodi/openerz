@@ -1,0 +1,78 @@
+region: zollikofen
+name: Zollikofen
+canton: BE
+bfs: 361
+area_label: Gebiet
+zip: 3052
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Zollikofen (PLZ 3052, Gemeinde BFS 361). Entsorger im Auftrag der Gemeinde: Schwendimann AG.
+# Quellen (abgerufen am 26.12.2026):
+# - Regeln und Ausfälle 2027: https://www.zollikofen.ch/abfalldaten
+# - Papier/Karton 2027 (PDF «Papierabfuhrdaten 2027»): https://www.zollikofen.ch/_doc/7441114
+# - Strassenzuteilung Papier: https://www.zollikofen.ch/_docn/4057208/Papierabfuhr_nach_Strassennamen.pdf
+# - Terminliste (auch Häckseldienst Herbst): https://schwendimann.ch/entsorgung-zollikofen/
+# Kehricht und Sperrgut: Montag und Freitag. Neujahr (Fr 1.1.) und Pfingstmontag (17.5.) entfallen ohne Ersatz,
+# Karfreitag (26.3.) und Ostermontag (29.3.) werden auf Sa 27.3. verlegt. 24.12. und 31.12. werden normal abgeholt.
+# Grüngut: Mittwoch, im Januar, Februar und Dezember alle zwei Wochen, von März bis November wöchentlich.
+# Papier und Karton: Dienstag alle zwei Wochen. «Oberer Gemeindeteil» (Teil A) ab 5.1., «Unterer Gemeindeteil»
+# (Teil B) ab 12.1. Das Gebiet ergibt sich aus der Strasse (Strassenliste, siehe oben), bei Bernstrasse,
+# Häberlimatteweg, Kirchweg und Schulhausstrasse auch aus der Hausnummer.
+# Der Regeltext auf /abfalldaten (oberer Teil in geraden Wochen) gilt für 2027 nicht: Laut PDF 2027 liegt der obere
+# Teil in ungeraden Kalenderwochen (2026 hatte 53 Wochen).
+# Häckseldienst: freitags, gestaffelt nach den Häckselzonen A, B, C (nicht identisch mit den Papierteilen).
+# Die Zuordnung der Strassen ist nicht publiziert, deshalb gelten die Termine für beide Gebiete und die Zone steht
+# in der Beschreibung.
+# Bereitstellung bis 06:00 Uhr (Häckselgut 07:00 Uhr).
+collections:
+  waste:
+    - schedule: &waste
+        - weekly every Monday
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-27
+        Ostermontag: 2027-03-27
+      exclude: [holidays]
+
+  bulky_goods:
+    - schedule: *waste
+      holiday_replacement:
+        Karfreitag: 2027-03-27
+        Ostermontag: 2027-03-27
+      exclude: [holidays]
+
+  organic:
+    - schedule:
+        - every 1st and 3rd Wednesday in Jan and Feb
+        - weekly every Wednesday from March until end of November
+        - every 2nd and 4th Wednesday in Dec
+
+  paper:
+    - area: Oberer Gemeindeteil
+      schedule: &oben
+        - every 2 weeks on Tuesday starting 2027-01-05 until 2027-12-31
+    - area: Unterer Gemeindeteil
+      schedule: &unten
+        - every 2 weeks on Tuesday starting 2027-01-12 until 2027-12-31
+
+  cardboard:
+    - area: Oberer Gemeindeteil
+      schedule: *oben
+    - area: Unterer Gemeindeteil
+      schedule: *unten
+
+  chipping_service:
+    - description: Häckseldienst Zone A
+      schedule:
+        - 2027-03-05
+        - 2027-10-29
+    - description: Häckseldienst Zone B
+      schedule:
+        - 2027-03-12
+        - 2027-11-05
+    - description: Häckseldienst Zone C
+      schedule:
+        - 2027-03-19
+        - 2027-11-12
