@@ -1,0 +1,63 @@
+region: neuenhof
+name: Neuenhof
+canton: AG
+bfs: 4034
+# Feiertage im Bezirk Baden (ohne Bergdietikon), wie baden.yml
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5432
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Gemeinde Neuenhof (Jahresraster, 1 Seite) und Abfallkalender (Broschüre)
+# https://www.neuenhof.ch/fileadmin/user_upload/Entsorgungskalender_2027.pdf
+# https://www.neuenhof.ch/fileadmin/user_upload/Abfallkalender_2027.pdf
+# Massgebend für die Termine ist das Jahresraster.
+collections:
+  # Hauskehricht und Sperrgut jeden Montag, Ostermontag -> Sa 27.3., Pfingstmontag -> Sa 15.5.
+  waste:
+    - &kehricht
+      schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-27 # Ostermontag
+        2027-05-17: 2027-05-15 # Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  bulky_goods:
+    - *kehricht
+
+  # Grünabfuhr mittwochs: vom 10.3. bis 17.11. wöchentlich, sonst die Daten aus dem Raster
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - every Wednesday from 2027-03-10 until 2027-11-17
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+
+  # Papier und Karton getrennt gebündelt
+  paper:
+    - schedule: &papier
+        - 2027-01-23
+        - 2027-04-03
+        - 2027-06-12
+        - 2027-08-14
+        - 2027-09-25
+        - 2027-11-27
+
+  cardboard:
+    - schedule: *papier
+
+  # Häckseldienst auf Anmeldung bei der Abteilung Bau und Planung
+  chipping_service:
+    - schedule:
+        - 2027-03-01
+        - 2027-11-08
+      description: "Anmeldung bei der Abteilung Bau und Planung bis Freitag der Vorwoche, 14.30 Uhr"

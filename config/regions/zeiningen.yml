@@ -1,0 +1,73 @@
+region: zeiningen
+name: Zeiningen
+canton: AG
+bfs: 4263
+zip: 4314
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Zeiningen, Quelle: GAF Entsorgungs- und Recyclingkalender 2027 (Gemeindeverband Abfallbewirtschaftung unteres
+# Fricktal), https://www.zeiningen.ch/_doc/7440961
+# Kehricht jeweils Donnerstag (Auffahrt Do 6.5. -> Fr 7.5.), Sperrgut brennbar wird mit dem Hauskehricht abgeholt.
+# Grüngut jeweils Mittwoch, Weihnachtsbäume am 6. und 13.1. mit der Grünabfuhr. Papier (Mo) 2x,
+# Karton in den Presscontainer im Werkhof (keine Abfuhr), Kunststoff (gelbe Säcke) Do alle 14 Tage,
+# Häckseldienst 4x (Mo). Werkhof-Annahme (Do, 1. Sa im Monat) steht bei den Sammelstellen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      exclude: [2027-05-06]
+      holiday_replacement: 2027-05-07
+      description: "Hauskehricht und Container, Bereitstellung spätestens bis 07.00 Uhr des Abfuhrtages"
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      exclude: [2027-05-06]
+      holiday_replacement: 2027-05-07
+      description: "Sperrgut brennbar, gebührenpflichtig mit GAF-Vignetten, Abfuhr mit dem Hauskehricht. Bereitstellung spätestens bis 07.00 Uhr des Abfuhrtages"
+  organic:
+    - schedule:
+        - weekly every Wednesday
+      description: "Grüngutcontainer mit Datenträger (Chip), gebührenpflichtig, Weihnachtsbäume am 6. und 13.1. mit der Grünabfuhr, nur herausstellen, wenn sich die Leerung lohnt"
+  paper:
+    - schedule:
+        - 2027-05-10
+        - 2027-12-06
+      description: "Papier gebündelt (kein Karton, nicht in Papiertaschen), bis 07.00 Uhr gut sichtbar bereitstellen"
+  chipping_service:
+    - schedule:
+        - 2027-03-01
+        - 2027-05-24
+        - 2027-10-18
+        - 2027-11-15
+      description: "Häckseldienst, gebührenpflichtig (GAF-Vignetten), Anmeldung bis 3 Arbeitstage vorher bei Kämpfer Forst GmbH (www.kaempferforst.ch, 078 224 49 51), Bereitstellung bis 07.00 Uhr"
+  plastic:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+      description: "Kunststoff in gelben GAF-Gebührensäcken, alle 14 Tage, spätestens bis 07.00 Uhr"

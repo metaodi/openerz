@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"zeiningen",4314,"Werkhof Heugässli",True,True,True,True,True,True,True,True,False,True,True,False,"Heugässli 9, Altöl, Glas, Metall, Altkleider; Do 16.00-18.00 Uhr und 1. Sa im Monat 09.00-11.00 Uhr"
+"zeiningen",4314,"Sammelstelle Mitteldorf",False,True,True,True,True,False,False,False,False,False,False,False,"Mühlegasse 2 (hinter der Mehrzweckhalle), Glas, Alu und Blech, Altkleider"

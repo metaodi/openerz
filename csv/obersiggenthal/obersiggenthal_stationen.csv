@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"obersiggenthal",5415,"Technisches Zentrum Nussbaumen",False,True,True,True,True,True,False,False,False,False,False,True,"Überwachte Sammelstelle, Altmetall im Vorplatz des Baudienstes (Sa 9.00-11.30 Uhr)"
+"obersiggenthal",5415,"Einkaufszentrum Markthof",True,True,True,True,True,False,False,False,False,True,,True,"Markthof, Nussbaumen"
+"obersiggenthal",5415,"Parkplatz Gemeindehaus",True,True,True,True,True,False,False,False,False,False,False,False,"Gemeindehaus, Nussbaumen"
+"obersiggenthal",5416,"Parkplatz Restaurant Hirschen",True,True,True,False,True,False,False,False,False,False,False,False,"Restaurant Hirschen, Kirchdorf"
+"obersiggenthal",5416,"Buswartehäuschen Kirchdorf",False,False,False,True,False,False,False,False,False,False,False,False,"Altkleider: Rückseite Buswartehäuschen, Kirchdorf"

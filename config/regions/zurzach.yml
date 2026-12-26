@@ -1,0 +1,57 @@
+region: zurzach
+name: Zurzach
+canton: AG
+bfs: 4324
+area_label: alle Ortschaften
+places: [Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Mellstorf, Rekingen, Rietheim, Rümikon, Wislikofen]
+zip: 5330
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Gemeinde Zurzach (PDF, 2 Seiten A3): https://www.zurzach.ch/_doc/7355569
+# Übersicht: https://www.zurzach.ch/abfallkalender
+# Die Termine gelten für die ganze Gemeinde (alle Ortschaften). Alle Termine wurden mit dem PDF abgeglichen.
+collections:
+  # jeden Mittwoch (52 Termine, kein Feiertag fällt auf einen Mittwoch)
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: Hauskehricht und Kleinsperrgut
+  # Grünabfuhr freitags: Januar bis März und Dezember alle zwei Wochen, April bis November wöchentlich
+  organic:
+    - schedule:
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - 2027-03-05
+        - 2027-03-19
+        - weekly every Friday from April until end of November
+        - 2027-12-10
+        - 2027-12-24
+    - schedule:
+        - 2027-01-08
+      description: Grünabfuhr inkl. Weihnachtsbäume (abgeschmückt, max. 2 m)
+  chipping_service:
+    - schedule:
+        - 2027-03-08
+        - 2027-03-09
+        - 2027-03-10
+        - 2027-03-11
+        - 2027-03-12
+        - 2027-11-08
+        - 2027-11-09
+        - 2027-11-10
+        - 2027-11-11
+        - 2027-11-12
+      description: Häckseldienst (8. bis 12. des Monats), auf Voranmeldung
+  paper:
+    - schedule:
+        - 2027-01-12
+        - 2027-05-11
+        - 2027-09-07
+  cardboard:
+    - schedule:
+        - 2027-01-19
+        - 2027-05-18
+        - 2027-09-14

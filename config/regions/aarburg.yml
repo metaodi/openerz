@@ -1,0 +1,54 @@
+region: aarburg
+name: Aarburg
+canton: AG
+bfs: 4271
+# Feiertage im reformierten Bezirk Zofingen: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 4663
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Abfallkalender 2027 der Stadt Aarburg (Text-PDF, 2 Seiten)
+# https://www.aarburg.ch/_docn/7355998/Abfallkalender_2027_-_pdf.pdf (Einzeltermine: https://www.aarburg.ch/abfalldaten)
+# - Kehricht und Sperrgut: donnerstags, Auffahrt 6.5. -> Fr 7.5.
+# - Grünabfuhr: montags; 4.1., 25.1., 8.2., 22.2., dann wöchentlich 8.3. bis 29.11. und 13.12.;
+#   Ostermontag 29.3. -> Di 30.3., Pfingstmontag 17.5. -> Di 18.5.
+# - Häckseldienst: Di 2.3., 22.6., 19.10. «und folgende Tage» (nur der erste Tag erfasst, Anmeldung nötig).
+# - Papier und Karton werden nicht abgeholt (nur Hauptsammelstelle).
+
+collections:
+  waste:
+    - schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-07 # Ersatz für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  bulky_goods:
+    - schedule:
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-07 # Ersatz für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  organic:
+    - schedule:
+        - 2027-01-04 # inkl. Weihnachtsbäume
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - every Monday from 2027-03-08 until 2027-11-29
+        - 2027-03-30 # Ersatz für Ostermontag
+        - 2027-05-18 # Ersatz für Pfingstmontag
+        - 2027-12-13
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  chipping_service:
+    - schedule:
+        - 2027-03-02
+        - 2027-06-22
+        - 2027-10-19
