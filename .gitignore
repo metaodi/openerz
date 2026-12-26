@@ -549,3 +549,4 @@ docs/**/*.quarto_ipynb
 !csv/oberdiessbach/oberdiessbach_stationen.csv
 !csv/schuepfen/schuepfen_stationen.csv
 !csv/kirchlindach/kirchlindach_stationen.csv
+!csv/mattstetten/mattstetten_stationen.csv
