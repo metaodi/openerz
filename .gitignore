@@ -539,3 +539,4 @@ docs/**/*.quarto_ipynb
 !csv/grosshoechstetten/grosshoechstetten_stationen.csv
 !csv/studen/studen_stationen.csv
 !csv/thunstetten/thunstetten_stationen.csv
+!csv/langnau-im-emmental/langnau-im-emmental_stationen.csv
