@@ -624,3 +624,4 @@ docs/**/*.quarto_ipynb
 !csv/haegglingen/haegglingen_stationen.csv
 !csv/oberentfelden/oberentfelden_stationen.csv
 !csv/safenwil/safenwil_stationen.csv
+!csv/schafisheim/schafisheim_stationen.csv

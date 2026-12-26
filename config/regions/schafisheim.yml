@@ -1,0 +1,46 @@
+region: schafisheim
+name: Schafisheim
+canton: AG
+bfs: 4207
+zip: 5503
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Schafisheim, Bezirk Lenzburg.
+# Quelle: Recycling-Kalender 2027 (PDF, 2 Seiten), https://www.schafisheim.ch/online-schalter/147797/download
+# Kehricht wöchentlich am Mittwoch «ausser an Feiertagen» (2027 fällt kein Feiertag auf einen Mittwoch).
+# Grüngut wird nicht abgeholt (Sammelmulden, siehe Stationen). Bauschutt = incombustibles.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Ab 7.00 Uhr, nicht am Vorabend bereitstellen; Neophytensäcke werden mitgenommen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Sperrgut bis 25 kg und 150 x 50 x 50 cm, mit Sperrgutmarke, zusammen mit dem Kehricht"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-20
+        - 2027-08-28
+        - 2027-11-27
+      description: "Papier und Karton getrennt gebündelt an den Kehrichtsammelplätzen"
+
+  cardboard: *papier
+
+  metal:
+    - schedule:
+        - 2027-03-11
+        - 2027-09-23
+      description: "Altmetall, Bereitstellung an den Kehrichtsammelplätzen"
+
+  incombustibles:
+    - schedule:
+        - 2027-03-22
+        - 2027-06-07
+        - 2027-08-16
+        - 2027-10-25
+      description: "Bauschutt, Bereitstellung an den Kehrichtsammelplätzen"

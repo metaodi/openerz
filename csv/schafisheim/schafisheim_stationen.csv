@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schafisheim","5503","Unterflursammelplatz Mehrzweckhalle","True","True","True","True","True","","False","False","True","False","True","","Seetalstrasse 120 (hinter der Mehrzweckhalle); auch Grüngut-Sammelmulde"
+"schafisheim","5503","Grüngutmulde Eichweg","False","False","False","False","","","","","True","","","","Eichweg, bei der Trafostation"
+"schafisheim","5503","Grüngutmulde Mattenweg","False","False","False","False","","","","","True","","","","Mattenweg, Richtung Lotten (Wald)"
+"schafisheim","5503","Grüngutmulde Lenzburgerstrasse","False","False","False","False","","","","","True","","","","Lenzburgerstrasse, beim Holzschopf"
+"schafisheim","5503","Grüngutmulde Grienlochstrasse","False","False","False","False","","","","","True","","","","Grienlochstrasse, Gemeindebündten"
+"schafisheim","5503","Grüngutmulde Talgasse","False","False","False","False","","","","","True","","","","Talgasse, bei der Trafostation"
