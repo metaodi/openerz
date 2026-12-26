@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"echallens",1040,"Déchetterie de la Clopette",True,True,True,True,True,True,True,True,True,True,True,True,"Chemin de la Clopette 2; lu, ma, je, ve 9h-11h30 et 13h30-16h30, me 9h-11h30 et 13h30-20h, sa 8h-16h (carte d’accès)"
+"echallens",1040,"Ecopoint de la Villaire",False,True,True,True,True,False,True,True,True,True,False,True,"Chemin de la Villaire 8; lu-je 7h30-17h, ve 7h30-16h (accessible à pied, petites quantités)"

@@ -1,0 +1,42 @@
+region: chardonne
+name: Chardonne
+canton: VD
+bfs: 5882
+zip: 1803
+places: [Le Mont-Pèlerin]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Chardonne (Kanton Waadt): Calendrier de ramassage 2027 (PDF, S. 2)
+# https://www.chardonne.ch/wp-content/uploads/2026/12/INFO-DECHETERIE-2027WEB.pdf
+# Seite: https://www.chardonne.ch/gestion-des-dechets/
+# Das Raster zeigt farbige Punkte (grau = Sacs taxés, gelb = Papier et carton, grün = Déchets compostables); sie wurden
+# nach Farbe und Position aus dem PDF gelesen und stimmen Tag für Tag mit den Regeln unten überein.
+# «Jours fériés: pas de ramassage»; einzig die Kehrichttour von Auffahrt (Do 6.5.) wird auf Mi 5.5. vorgezogen.
+# Nicht übernommen: Verre und PET (Sammelstellen, kein Abfalltyp für Glas), Encombrants (nur Déchetterie).
+# Die Déchetterie intercommunale du Cercle de Corsier (Praz-Libon, Fenil-sur-Corsier) liegt auf dem Gebiet von
+# Corsier-sur-Vevey und steht deshalb in csv/corsier-sur-vevey/corsier-sur-vevey_stationen.csv.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        Auffahrt: previous day
+
+  organic:
+    - schedule:
+        - weekly every Tuesday
+
+  paper:
+    - schedule:
+        - every other Wednesday from 2027-01-13 until 2027-12-29
+
+  cardboard:
+    - schedule:
+        - every other Wednesday from 2027-01-13 until 2027-12-29
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)

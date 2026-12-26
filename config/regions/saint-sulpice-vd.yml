@@ -1,0 +1,57 @@
+region: saint-sulpice-vd
+name: Saint-Sulpice (VD)
+canton: VD
+bfs: 5648
+zip: 1025
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Saint-Sulpice VD (Kanton Waadt): Info-déchets «Calendrier 2027 de collecte des déchets» (A3-PDF)
+# https://www.st-sulpice.ch/fileadmin/documents/st-sulpice.ch/pdf/Voirie-D%C3%A9chets/261130_info-d%C3%A9chets_-_calendrier.pdf
+# Das PDF ist ein Raster mit allen 365 Tagen; die Symbole wurden pro Tag nach Farbe ausgelesen und mit den
+# gedruckten Regeln verglichen. Ganze Gemeinde, keine Sektoren.
+# Kehricht: Mo + Do. Ostermontag 29.3. wird abgeholt; Auffahrt (Do 6.5.), Pfingstmontag (17.5.) und
+# Lundi du Jeûne (20.9.) ohne Ersatz.
+# Biodéchets (Küche und Garten): April bis Oktober jeden Dienstag, November bis März jeden zweiten.
+# Abweichung: Im Raster fehlt am Di 5.10. das Symbol, die gedruckte Regel («tous les mardis avril - octobre»)
+# nennt ihn; er ist hier enthalten.
+# Papier/Karton: 2. Mi; das Raster zeigt zusätzlich Mi 29.12.
+# Nicht übernommen: Glas (1. Mi, kein Abfalltyp), Christbäume (5. und 12.1.), Encombrants auf Anmeldung.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        Ostermontag: 2027-03-29
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - weekly every Tuesday from 2027-04-01 until 2027-10-31
+        - 2027-11-02
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+
+  paper:
+    - schedule:
+        - every second Wednesday of the month
+        - 2027-12-29
+
+  cardboard:
+    - schedule:
+        - every second Wednesday of the month
+        - 2027-12-29
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)

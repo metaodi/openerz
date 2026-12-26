@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"orbe",1350,"Minidéchetterie Hôpital",False,True,True,True,True,False,True,False,False,True,False,False,"Avenue de Thienne 18, minidéchetterie, lu-sa 7h-20h sauf jours fériés"
+"orbe",1350,"Minidéchetterie Rue Neuve",False,True,True,True,True,False,True,False,False,True,False,False,"Rue Neuve, minidéchetterie, lu-sa 7h-20h sauf jours fériés"
+"orbe",1350,"Minidéchetterie Creux-de-Rave",False,True,True,True,True,False,True,False,False,True,False,False,"Chemin du Ruz-d’Agiez 10, minidéchetterie, lu-sa 7h-20h sauf jours fériés"
+"orbe",1350,"Minidéchetterie Chantemerle",False,True,True,True,True,False,True,False,False,True,False,False,"Chemin de Chantemerle, minidéchetterie, lu-sa 7h-20h sauf jours fériés"
+"orbe",1350,"Minidéchetterie Gruvatiez",False,True,True,False,True,False,True,False,False,False,False,False,"Gruvatiez, minidéchetterie, lu-sa 7h-20h sauf jours fériés"
+"orbe",1350,"Déchetterie",True,True,True,True,True,True,True,True,True,True,True,False,"Chemin de Passon 9; mars-octobre lu-ve 15h-18h (me 9h-12h et 14h-18h), novembre-février lu-ve 15h-17h30 (me 9h-12h et 14h-17h30), sa 9h-15h"

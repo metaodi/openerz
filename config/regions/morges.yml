@@ -1,0 +1,103 @@
+region: morges
+name: Morges
+canton: VD
+bfs: 5642
+area_label: Zones A, B, C et D
+zip: 1110
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Morges (Kanton Waadt): «Calendrier zone A/B/C/D 2027, Collecte au porte-à-porte» (vier Grafik-PDFs ohne Text) und
+# «Plan général de collecte: zones A B C D et zones ecopoint»
+# https://www.morges.ch/vivre-a-morges/trier-ses-dechets/gerer-et-trier-ses-dechets-proprete-urbaine-200984
+# Die robots.txt sperrt Claude: PDFs von Hand herunterladen.
+# Farben Tag für Tag aus dem Seitenbild gelesen: Orange = Kehricht, Gelb = Papier/Karton, Grün = Déchets organiques,
+# Blau = Glas (nicht übernommen, kein Abfalltyp). Geteilte Felder = mehrere Abfuhren am gleichen Tag.
+# Kehricht: A und B Do (Auffahrt 6.5. -> Fr 7.5.), C und D Di. Papier/Karton alle zwei Wochen: A und D Mi, B und C Do
+# (B: Auffahrt -> Fr 7.5.). Déchets organiques: A und B Di, C und D Mo.
+# In den Wochen mit Ostermontag, Pfingstmontag und Lundi du Jeûne verschiebt sich das Grüngut in allen Zonen um einen Tag
+# (C und D auf Di, A und B auf Mi).
+# Zonen (Plan): A = Westen, B = zwischen Autobahn und See, C = Nordosten, D = Norden.
+# Die «zones ecopoint» (rot umrandet) haben nur die Abfuhr der Déchets organiques, das Centre-Ville zusätzlich
+# Papier/Karton (Rhythmus der Zone B).
+collections:
+  waste:
+    - area: A
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+    - area: B
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+    - area: C
+      schedule:
+        - weekly every Tuesday
+    - area: D
+      schedule:
+        - weekly every Tuesday
+
+  organic:
+    - area: A
+      schedule:
+        - weekly every Tuesday
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-09-22
+      exclude:
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-09-21
+    - area: B
+      schedule:
+        - weekly every Tuesday
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-09-22
+      exclude:
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-09-21
+    - area: C
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+    - area: D
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+
+  paper:
+    - area: A
+      schedule:
+        - every other Wednesday from 2027-01-13 until 2027-12-29
+    - area: B
+      schedule:
+        - every other Thursday from 2027-01-14 until 2027-12-30
+      holiday_replacement: next day
+    - area: C
+      schedule:
+        - every other Thursday from 2027-01-07 until 2027-12-23
+    - area: D
+      schedule:
+        - every other Wednesday from 2027-01-06 until 2027-12-22
+
+  cardboard:
+    - area: A
+      schedule:
+        - every other Wednesday from 2027-01-13 until 2027-12-29
+    - area: B
+      schedule:
+        - every other Thursday from 2027-01-14 until 2027-12-30
+      holiday_replacement: next day
+    - area: C
+      schedule:
+        - every other Thursday from 2027-01-07 until 2027-12-23
+    - area: D
+      schedule:
+        - every other Wednesday from 2027-01-06 until 2027-12-22
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)

@@ -1,0 +1,96 @@
+region: echichens
+name: Echichens
+canton: VD
+bfs: 5634
+area_label: Colombier, Echichens, Monnaz, St-Saphorin-sur-Morges
+places: [Colombier, Monnaz, St-Saphorin-sur-Morges]
+zip: 1112
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Echichens (Kanton Waadt): Kalender 2027 der vier Dörfer (grafische PDFs, Termine aus den Zellfarben Tag für Tag
+# gelesen) und Seite «Infos déchets», Stand 26.12.2026
+# https://www.echichens.ch/infosdechets
+# https://www.echichens.ch/_doc/7407553 (Colombier), /_doc/7407556 (Echichens),
+# /_doc/7407559 (Monnaz), /_doc/7407562 (St-Saphorin)
+# Kehricht: Echichens Donnerstag (Auffahrt: Mi 5.5.), Monnaz Dienstag an den Sammelpunkten; Colombier und
+# St-Saphorin haben nur Container ohne Termin.
+# Déchets compostables (in allen vier Kalendern gleich): Montag, von April bis Oktober jede Woche, sonst alle zwei Wochen;
+# statt Ostermontag, Pfingstmontag und Lundi du Jeûne am Mittwoch (31.3., 19.5., 22.9.).
+# Kein Glas, Papier oder Karton ab Haus (Déchetterie und Ecopoint, siehe Sammelstellen).
+collections:
+  waste:
+    - area: Echichens
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+    - area: Monnaz
+      schedule:
+        - weekly every Tuesday
+
+  organic:
+    - area: Colombier
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-31 # statt Ostermontag
+        - weekly every Monday from 2027-04-01 until 2027-10-31
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      holiday_replacement: next wednesday
+    - area: Echichens
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-31 # statt Ostermontag
+        - weekly every Monday from 2027-04-01 until 2027-10-31
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      holiday_replacement: next wednesday
+    - area: Monnaz
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-31 # statt Ostermontag
+        - weekly every Monday from 2027-04-01 until 2027-10-31
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      holiday_replacement: next wednesday
+    - area: St-Saphorin-sur-Morges
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-31 # statt Ostermontag
+        - weekly every Monday from 2027-04-01 until 2027-10-31
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      holiday_replacement: next wednesday
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)
