@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(682);
-            response.result.result.length.should.equal(682);
+            response.result._metadata.total_count.should.equal(697);
+            response.result.result.length.should.equal(697);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -253,6 +253,7 @@ describe('make sure the server is running (test.api)', function() {
                 'adelboden',
                 'adligenswil',
                 'adliswil',
+                'aefligen',
                 'aesch-bl',
                 'aesch-zh',
                 'affeltrangen',
@@ -282,6 +283,7 @@ describe('make sure the server is running (test.api)', function() {
                 'baar',
                 'bachs',
                 'baden',
+                'baeriswil',
                 'baetterkinden',
                 'balgach',
                 'basadingen-schlattingen',
@@ -403,6 +405,7 @@ describe('make sure the server is running (test.api)', function() {
                 'erlen',
                 'erlenbach',
                 'ermatingen',
+                'ersigen',
                 'erstfeld',
                 'eschenbach-sg',
                 'eschenz',
@@ -457,6 +460,7 @@ describe('make sure the server is running (test.api)', function() {
                 'granges-paccot',
                 'grindelwald',
                 'grolley-ponthaux',
+                'grossaffoltern',
                 'grosshoechstetten',
                 'grub-ar',
                 'grueningen',
@@ -477,6 +481,7 @@ describe('make sure the server is running (test.api)', function() {
                 'hergiswil',
                 'herisau',
                 'herrliberg',
+                'hindelbank',
                 'hinwil',
                 'hochdorf',
                 'hochfelden',
@@ -494,6 +499,7 @@ describe('make sure the server is running (test.api)', function() {
                 'huettwilen',
                 'hundwil',
                 'huttwil',
+                'iffwil',
                 'illnau-effretikon',
                 'ingenbohl',
                 'ins',
@@ -508,16 +514,19 @@ describe('make sure the server is running (test.api)', function() {
                 'kappel-so',
                 'kehrsatz',
                 'kemmental',
+                'kernenried',
                 'kerns',
                 'kesswil',
                 'kilchberg',
                 'kirchberg-be',
                 'kirchberg-sg',
+                'kirchlindach',
                 'kleinandelfingen',
                 'kloten',
                 'koeniz',
                 'konolfingen',
                 'kradolf-schoenenberg',
+                'krauchthal',
                 'kreuzlingen',
                 'kriens',
                 'kuesnacht',
@@ -580,10 +589,12 @@ describe('make sure the server is running (test.api)', function() {
                 'masein',
                 'massongex',
                 'matran',
+                'mattstetten',
                 'matzingen',
                 'maur',
                 'meggen',
                 'meierskappel',
+                'meikirch',
                 'meilen',
                 'mels',
                 'menzingen',
@@ -679,6 +690,7 @@ describe('make sure the server is running (test.api)', function() {
                 'quinto',
                 'ramsen',
                 'raperswilen',
+                'rapperswil',
                 'rapperswil-jona',
                 'realp',
                 'rebevelier',
@@ -721,6 +733,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rueschlikon',
                 'ruethi-sg',
                 'rueti-zh',
+                'rumendingen',
                 's-chanf',
                 'sachseln',
                 'saicourt',
@@ -893,6 +906,7 @@ describe('make sure the server is running (test.api)', function() {
                 'weiach',
                 'weinfelden',
                 'weiningen-zh',
+                'wengi',
                 'wettingen',
                 'wettswil',
                 'wetzikon',
@@ -926,6 +940,7 @@ describe('make sure the server is running (test.api)', function() {
                 'zuoz',
                 'zurich',
                 'zurzach',
+                'zuzwil-be',
                 'zuzwil-sg'
             ]);
         });

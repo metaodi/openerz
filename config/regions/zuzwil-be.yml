@@ -1,0 +1,57 @@
+region: zuzwil-be
+name: Zuzwil (BE)
+canton: BE
+bfs: 557
+zip: 3303
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen: Abfallkalender und Abfallmerkblatt 2027 der Schwendimann AG (Entsorgerin im Auftrag der Gemeinde)
+# https://schwendimann.ch/wp-content/uploads/Zuzwil_Abfallkalender_Abfallmerkblatt-2027.pdf
+# und https://schwendimann.ch/entsorgung-zuzwil/
+# Die Gemeindewebsite www.zuzwil-be.ch war nicht erreichbar.
+# Kehricht inkl. Sperrgut: mittwochs (2027 fällt kein Mittwoch auf einen Feiertag). Grüngut: montags.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Brennbares Sperrgut mit Gebührenmarken, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-18
+        - 2027-02-15
+        - 2027-03-15
+        - 2027-03-31  # Mittwoch nach Ostern
+        - every 2 weeks on Monday starting 2027-04-12 until 2027-11-22
+        - 2027-11-29
+        - 2027-12-20
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+
+  paper:
+    - schedule:
+        - 2027-02-19
+        - 2027-05-28
+        - 2027-08-13
+        - 2027-11-12
+      description: "Papier und Karton im Container oder gebündelt (max. 20 kg), bis 6.00 Uhr"
+
+  cardboard:
+    - schedule:
+        - 2027-02-19
+        - 2027-05-28
+        - 2027-08-13
+        - 2027-11-12
+      description: "Papier und Karton im Container oder gebündelt (max. 20 kg), bis 6.00 Uhr"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-11
+        - 2027-11-19
+      description: "Häckseldienst nur nach Voranmeldung bei der Gemeindeverwaltung, kostenpflichtig; Baum- und Heckenschnitt bis 15 cm Durchmesser"
