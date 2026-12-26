@@ -11,6 +11,7 @@ csv/**/*.ics
 !csv/aarau/aarau_stationen.csv
 !csv/baeriswil/baeriswil_stationen.csv
 !csv/hindelbank/hindelbank_stationen.csv
+!csv/krauchthal/krauchthal_stationen.csv
 !csv/neuenegg/neuenegg_stationen.csv
 !csv/adligenswil/adligenswil_stationen.csv
 !csv/adliswil/adliswil_stationen.csv

@@ -1,0 +1,82 @@
+region: krauchthal
+name: Krauchthal
+canton: BE
+bfs: 414
+places: [Hettiswil, Hub]
+zip: 3326
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender und Abfuhr-Ratgeber 2027 der Schwendimann AG (Entsorgerin im Auftrag der Gemeinde)
+# https://schwendimann.ch/entsorgung-krauchthal/
+# Ein Abfuhrgebiet fuer die ganze Gemeinde inkl. Hettiswil. Kehricht freitags (Karfreitag -> Do 25.3.),
+# Gruengut montags (Ostermontag -> Mi 31.3.). Haeckseltour: Beginn Montag, je nach Menge bis Dienstag.
+# Die Gemeindeseite www.krauchthal.ch war nicht erreichbar, die Termine sind nicht gegen die Gemeinde geprueft.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement: previous day
+      exclude: [holidays]
+      description: "Bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement: previous day
+      exclude: [holidays]
+      description: "Brennbares Sperrgut mit Gebührenmarken, zusammen mit dem Kehricht, bis 6.00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-18
+        - 2027-02-15
+        - every 2 weeks on Monday starting 2027-03-15 until 2027-10-25
+        - every 2 weeks on Monday starting 2027-11-01 until 2027-12-13
+      holiday_replacement:
+        Ostermontag: 2027-03-31
+      exclude: [holidays]
+      description: "Grüngut im Container mit Jahresmarke, bis 6.00 Uhr"
+
+  paper:
+    - schedule:
+        - 2027-01-14
+        - 2027-03-18
+        - 2027-05-13
+        - 2027-07-08
+        - 2027-09-09
+        - 2027-11-11
+      description: "Papier und Karton gebündelt oder lose im Container, bis 6.00 Uhr"
+
+  cardboard:
+    - schedule:
+        - 2027-01-14
+        - 2027-03-18
+        - 2027-05-13
+        - 2027-07-08
+        - 2027-09-09
+        - 2027-11-11
+      description: "Papier und Karton gebündelt oder lose im Container, bis 6.00 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-04-30
+        - 2027-05-01
+      description: "Altmetallsammlung, Annahmezeiten und Ort bei der Gemeindeverwaltung erfragen"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-22
+        - 2027-10-25
+      description: "Häckselgut bis 7.00 Uhr bereitstellen, Anmeldung bis Freitagmittag davor (online oder bei der Gemeinde)"
+    - schedule:
+        - 2027-03-23
+        - 2027-10-26
+      description: "Fortsetzung der Häckseltour je nach Menge: Häckselgut muss schon am Montag um 7.00 Uhr bereitstehen"
+
+  special:
+    - schedule:
+        - 2027-05-01
+      station: "Schulhausplatz, Krauchthal"
+      description: "Annahme Sonderabfälle 8.00-10.00 Uhr (SOVAG-Mobil), Coupon aus dem gedruckten Abfallkalender mitbringen"
