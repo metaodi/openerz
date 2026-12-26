@@ -609,3 +609,4 @@ docs/**/*.quarto_ipynb
 !csv/obfelden/obfelden_stationen.csv
 !csv/erlinsbach-ag/erlinsbach-ag_stationen.csv
 !csv/erlinsbach-so/erlinsbach-so_stationen.csv
+!csv/deitingen/deitingen_stationen.csv

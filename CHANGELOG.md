@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `deitingen` in Solothurn for 2027 based on rules from the PDF calendar, with 1 collection station
 - New regions `erlinsbach-ag` and `erlinsbach-so` for 2027 based on rules from the common PDF calendar, with 3 and 2 collection stations
 - New region `obfelden` (ZH) for 2027 based on rules from the PDF calendar, with 3 collection stations
 - New regions `buchs-ag` (paper and cardboard for Dorfteil West/Ost), `mellingen` and `windisch` in Aargau for 2027 based on rules from the PDF calendars, with 4, 6 and 5 collection stations

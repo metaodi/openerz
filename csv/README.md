@@ -142,6 +142,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dallenwil`
     - `dalpe`
     - `degersheim`
+    - `deitingen`
     - `develier`
     - `dielsdorf`
     - `diepoldsau`
@@ -868,6 +869,7 @@ The collection stations must be available as CSV with the following structure:
     - `daenikon`
     - `dallenwil`
     - `degersheim`
+    - `deitingen`
     - `develier`
     - `dielsdorf`
     - `diepoldsau`
@@ -2325,6 +2327,7 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Obersiggenthal: [Entsorgungskalender 2027](https://www.obersiggenthal.ch/fileadmin/user_upload/Entsorgungskalender_2027_Homepage.pdf), [`obersiggenthal.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/obersiggenthal.yml)
 - Oftringen: Abfallkalender 2027 linked on the [municipality website](https://www.oftringen.ch/entsorgung), [`oftringen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oftringen.yml) (Nord and Süd). The `robots.txt` disallows the directory of the PDF, it has to be downloaded manually.
 - Buchs AG: leaflet «Abfall-Entsorgung 2027» (graphical year grid, linked on the [website](https://www.buchs-aargau.ch/verwaltung/abteilungen-bereiche/bauamt-werkhof-friedhof.html/104); `robots.txt` disallows Claude, download the PDF manually), [`buchs-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buchs-ag.yml) (Dorfteil West and Ost for paper and cardboard), stations from the same PDF
+- Deitingen (SO): Entsorgungsinformationen 2027 (PDF, linked on the [website](https://www.deitingen.ch/verwaltung/abfall-entsorgung), download it manually), [`deitingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/deitingen.yml), station from the same PDF. The special waste collection is left out, the list (08.04.) and the grid (08.05.) contradict each other.
 - Erlinsbach AG and Erlinsbach SO: common Entsorgungskalender 2027 (PDF, linked on the [website of Erlinsbach SO](https://www.erlinsbach-so.ch/umwelt-entsorgung/abfallkalender.html/228); `robots.txt` disallows Claude, download the PDF manually), [`erlinsbach-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/erlinsbach-ag.yml) and [`erlinsbach-so.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/erlinsbach-so.yml). Only the dates of paper and cardboard differ. The collection station Kalkhof is used by both municipalities and listed in Erlinsbach AG.
 - Mellingen: Abfallkalender and Abfuhrplan 2027 (PDFs in the Online-Schalter, linked on the [website](https://www.mellingen.ch/werke/abfall.html/300); `robots.txt` disallows Claude, download the PDFs manually), [`mellingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/mellingen.yml), stations from the same PDF. Oil and scrap metal are only taken in Birr.
 - Windisch: Abfallkalender 2027 (PDF and one iCalendar file per waste type) on the [website](https://www.windisch.ch/bauen-umwelt/umwelt/entsorgung.html/119) (the server drops connections, download the files manually), [`windisch.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/windisch.yml), checked against the iCalendar files, stations from [recycling-map.ch](https://recycling-map.ch/)
