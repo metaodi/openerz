@@ -452,6 +452,8 @@ docs/**/*.quarto_ipynb
 !csv/lachen/lachen_stationen.csv
 !csv/prilly/prilly_stationen.csv
 !csv/ecublens-vd/ecublens-vd_stationen.csv
+!csv/lutry/lutry_stationen.csv
+!csv/saint-sulpice-vd/saint-sulpice-vd_stationen.csv
 !csv/le-grand-saconnex/le-grand-saconnex_stationen.csv
 !csv/le-mont-sur-lausanne/le-mont-sur-lausanne_stationen.csv
 !csv/spiez/spiez_stationen.csv
