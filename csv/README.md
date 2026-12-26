@@ -211,6 +211,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gais`
     - `gaiserwald`
     - `galgenen`
+    - `gams`
     - `geneve`
     - `gerlafingen`
     - `geroldswil`
@@ -914,6 +915,7 @@ The collection stations must be available as CSV with the following structure:
     - `gais`
     - `gaiserwald`
     - `galgenen`
+    - `gams`
     - `geneve`
     - `gerlafingen`
     - `geroldswil`
@@ -2082,6 +2084,7 @@ Rules from the 2027 PDFs of [Spreitenbach](https://www.spreitenbach.ch/fileadmin
 - `steinach`: rules and stations from the [Abfall-Info 2027](https://steinach.ch/download/abfallinfo-2027/) (PDF), area Aussengebiete with waste only on the 1st and 3rd Thursday. Listed in the A-Region app, but without data there.
 - `vilters-wangs`: rules from the [Entsorgungskalender 2027](https://www.vilters-wangs.ch/_doc/7418827) (PDF), Wednesday for Wangser- and Vilterserberg from the website, stations also from [/abfallorte](https://www.vilters-wangs.ch/abfallorte).
 - `wildhaus-alt-st-johann`: rules and stations from the [Abfallmerkblatt 2027](https://www.wildhaus-altstjohann.ch/public/upload/assets/3236/Abfallmerkblatt%202027.pdf?fp=2) (PDF, the website blocks requests from the cloud environment). Waste goes to Moloks at any time or to private chip containers, Monday is derived from the replacement dates.
+- `gams`: rules from the [Entsorgungskalender 2026](https://www.gams.ch/public/upload/assets/6937/Entsorgungskalender%202026_acrobat.pdf?fp=1767003019988) carried over to 2027, dates for the remote areas from [Kehrichtabfuhr 2027](https://www.gams.ch/public/upload/assets/7467/Kehrichtabfuhr%202027%2C%20Internet.pdf?fp=1) (PDF, the website blocks requests from the cloud environment). Stations from the calendar.
 
 ### ZAB Bazenheid: Abfall-Agenden (Wil and Toggenburg, SG)
 

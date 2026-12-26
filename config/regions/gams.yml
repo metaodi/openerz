@@ -1,0 +1,73 @@
+region: gams
+name: Gams
+canton: SG
+bfs: 3272
+zip: 9473
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gams, Bezirk Werdenberg.
+# Quellen (von Hand geladen, die Website sperrt die Cloud-Umgebung):
+# - Entsorgungskalender 2026 (Text-PDF, 3 Seiten), nennt für 2027 bereits Grüngut 5.1. und 2.2. und Christbäume 13.1.
+#   https://www.gams.ch/public/upload/assets/6937/Entsorgungskalender%202026_acrobat.pdf?fp=1767003019988
+# - Kehrichtabfuhr 2027 / Spezialdaten für Schönenberg, Müntschenberg, Schützenhalde und Rotenberg
+#   https://www.gams.ch/public/upload/assets/7467/Kehrichtabfuhr%202027%2C%20Internet.pdf?fp=1
+# Ein Entsorgungskalender 2027 ist noch nicht publiziert, die Regeln von 2026 sind auf 2027 übertragen. Die Grüngutdaten
+# stimmen mit den 40 Terminen 2027 auf localcities.ch (/de/entsorgung/gams/4373) überein.
+# Kehricht: «Ist der Montag ein Feiertag, wird die Abfuhr am Samstag vor dem Feiertag vorgeholt».
+# Sperrgut kommt am Abfuhrtag des Kehrichts mit.
+# Nicht erfasst: Papiersammlung der Schule (Daten erst für 2026 bekannt).
+collections:
+  waste:
+    - area: Gams
+      schedule:
+        - weekly every Monday
+      exclude: [holidays]
+      holiday_replacement: previous saturday
+      description: "Ab 6.00 Uhr, in Gebührensäcken oder Containern mit Chip"
+    - area: Schönenberg, Müntschenberg und Schützenhalde
+      schedule:
+        - every 2 weeks on Monday starting 2027-01-11 until 2027-12-27
+      exclude: [holidays]
+      holiday_replacement: previous saturday
+      description: "Ab 6.00 Uhr, in Gebührensäcken oder Containern mit Chip"
+    - area: Rotenberg
+      schedule:
+        - every last Monday of the month
+      exclude: [holidays]
+      holiday_replacement: previous saturday
+      description: "Ab 6.00 Uhr, in Gebührensäcken oder Containern mit Chip, an der Strasse bis zum Abzweiger Richtung Obwald, Stoggweid; sonst beim Kehrichtsammelhäuschen"
+
+  bulky_goods:
+    - area: Gams
+      schedule:
+        - weekly every Monday
+      exclude: [holidays]
+      holiday_replacement: previous saturday
+      description: "Ab 6.00 Uhr, nur brennbares Sperrgut bis 20 kg mit Gebührenmarken"
+    - area: Schönenberg, Müntschenberg und Schützenhalde
+      schedule:
+        - every 2 weeks on Monday starting 2027-01-11 until 2027-12-27
+      exclude: [holidays]
+      holiday_replacement: previous saturday
+      description: "Ab 6.00 Uhr, nur brennbares Sperrgut bis 20 kg mit Gebührenmarken"
+    - area: Rotenberg
+      schedule:
+        - every last Monday of the month
+      exclude: [holidays]
+      holiday_replacement: previous saturday
+      description: "Ab 6.00 Uhr, nur brennbares Sperrgut bis 20 kg mit Gebührenmarken"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-03-16
+        - weekly every Tuesday starting 2027-04-06 until 2027-11-30
+        - 2027-12-07
+      description: "Grünabfuhr ab 6.00 Uhr, im Container oder gebündelt; kann bei schlechten Strassenverhältnissen ausfallen"
+    - schedule:
+        - 2027-01-13
+      description: "Christbaumabfuhr"
