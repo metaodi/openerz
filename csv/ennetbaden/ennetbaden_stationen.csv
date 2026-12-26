@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"ennetbaden",5408,"Wertstoffsammelstelle Werkhof",True,False,True,False,False,True,,True,False,False,False,False,"Geissbergstrasse 6. Fr 13.00-16.00, Sa 9.00-11.00 Uhr, an Feiertagen und am 17.9.2027 geschlossen. Auch Grubengut, Styropor und Nespresso-Kapseln"
+"ennetbaden",5408,"Vorplatz Feuerwehrmagazin",False,True,True,True,True,False,False,False,False,False,True,False,"Geissbergstrasse 6. Glaseinwurf nicht an Sonn- und Feiertagen, 12-13 und 20-7 Uhr. Auch Nespresso-Kapseln und Korken"
+"ennetbaden",5408,"Höhtalstrasse",False,True,True,False,True,False,False,False,False,False,True,False,"Höhtalstrasse. Glaseinwurf nicht an Sonn- und Feiertagen, 12-13 und 20-7 Uhr"

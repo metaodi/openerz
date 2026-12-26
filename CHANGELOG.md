@@ -5,6 +5,25 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `bergdietikon` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `widen` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `staufen` in Aargau for 2027 based on rules from the PDF calendar, with 8 collection stations
+- New region `birr` in Aargau for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `killwangen` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `waltenschwil` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `meisterschwanden` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `ennetbaden` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `oberrohrdorf` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `sins` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `unterentfelden` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `niederrohrdorf` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `strengelbach` in Aargau for 2027 based on rules from the PDF calendar, with 5 collection stations
+- New region `koelliken` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `gebenstorf` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `menziken` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `moeriken-wildegg` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `reinach-ag` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New regions `berikon`, `dintikon`, `endingen` (Endingen/Unterendingen for paper and cardboard), `fahrwangen`, `gipf-oberfrick`, `haegglingen`, `klingnau`, `leuggern`, `maegenwil`, `niederlenz`, `oberentfelden` (Dorfteil West/Ost), `othmarsingen`, `rupperswil`, `safenwil`, `sarmenstorf`, `schafisheim` and `villigen` in Aargau for 2027 based on rules from the calendars of the municipalities, with 3, 2, 1, 3, 4, 3, 2, 1, 1, 2, 2, 4, 3, 5, 1, 6 and 3 collection stations
 - New region `deitingen` in Solothurn for 2027 based on rules from the PDF calendar, with 1 collection station
 - New regions `erlinsbach-ag` and `erlinsbach-so` for 2027 based on rules from the common PDF calendar, with 3 and 2 collection stations
 - New region `obfelden` (ZH) for 2027 based on rules from the PDF calendar, with 3 collection stations

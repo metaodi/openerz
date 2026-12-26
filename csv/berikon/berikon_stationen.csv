@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"berikon",8965,"Sammelstelle hinter dem Gemeindehaus",True,True,True,True,True,,,,,,,,"Bahnhofstrasse 69. Glas und Alu/Weissblech: werktags 7-20 Uhr, Samstag 8-17 Uhr. Altöl (Ölraum): werktags 8-12 und 14-17 Uhr. Textilien und Schuhe."
+"berikon",8965,"Glassammelstelle hinter Beri-Märt",,True,,,,,,,,,,,"Werktags 7-20 Uhr, Samstag 8-17 Uhr"
+"berikon",8965,"Garage Mutschellen AG",True,,,,,,,,,,,,"Bernstrasse 4. Altöl, werktags 8-12 und 14-17 Uhr"

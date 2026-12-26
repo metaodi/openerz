@@ -1,0 +1,92 @@
+region: oberrohrdorf
+name: Oberrohrdorf
+canton: AG
+bfs: 4037
+zip: 5452
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Oberrohrdorf, Bezirk Baden.
+# Quelle: Entsorgungskalender 2027 (PDF mit Datumstabelle, von Hand geladen: Website sperrt Zugriffe aus der Cloud)
+#   https://www.oberrohrdorf.ch/fileadmin/00_website/Online-Schalter/datasheet/Abfallentsorgung/Abfallkalender_2027_-_Vorlage_mit_Kunststoffterminen.pdf
+# Kehricht und Sperrgut: Freitag, Karfreitag 26.3. -> Mi 24.3. Der 1.1. fehlt im Kalender, erster Termin ist der 8.1.
+# Kinderkleiderbörse, Velobörse und Gratiskompost sind keine Sammlungen.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+        - 2027-03-24  # statt Karfreitag
+      exclude: &feiertage
+        - 2027-01-01
+        - 2027-03-26
+      description: "Bis 7.00 Uhr, Säcke erst am Sammeltag bereitstellen"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      description: "Sperrgut mit Sperrgutmarke, bis 150 cm Länge und 25 kg, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - every Wednesday from 2027-03-03 until 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+      description: "Bis 7.00 Uhr in Containern mit Vignette, Äste und Stauden gebündelt bis 150 cm"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-20
+        - 2027-04-03
+        - 2027-06-05
+        - 2027-08-14
+        - 2027-10-23
+        - 2027-12-11
+      description: "Papier und Karton bis 7.00 Uhr, getrennt gebündelt und verschnürt"
+
+  cardboard: *papier
+
+  plastic:
+    - schedule:
+        - 2027-01-09
+        - 2027-01-23
+        - 2027-02-06
+        - 2027-02-20
+        - 2027-03-06
+        - 2027-03-20
+        - 2027-04-03
+        - 2027-04-17
+        - 2027-05-01
+        - 2027-05-15
+        - 2027-05-29
+        - 2027-06-12
+        - 2027-06-26
+        - 2027-07-10
+        - 2027-07-24
+        - 2027-08-07
+        - 2027-08-21
+        - 2027-09-04
+        - 2027-09-18
+        - 2027-10-02
+        - 2027-10-16
+        - 2027-10-30
+        - 2027-11-13
+        - 2027-11-27
+        - 2027-12-11
+        - 2027-12-18
+      station: "Werkhof Oberrohrdorf, Hinterbächlistrasse 3"
+      description: "Annahme von Kunststoff in gebührenpflichtigen Säcken, 9.00-11.00 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-10-28
+      description: "Altmetall bis 7.00 Uhr, max. 25 kg. Grosse Haushaltgeräte gegen Transportgebühr"
+
+  incombustibles:
+    - schedule:
+        - 2027-10-21
+      description: "Steine, Keramik, Ton, Erde und Flachglasscherben bis 7.00 Uhr, max. 25 kg, kein Bauschutt"

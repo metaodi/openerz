@@ -1,0 +1,64 @@
+region: gebenstorf
+name: Gebenstorf
+canton: AG
+bfs: 4029
+zip: 5412
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gebenstorf, Bezirk Baden.
+# Quelle: Entsorgungsplan 2027 (Text-PDF, 3 Seiten, von Hand geladen: Website aus der Cloud nicht erreichbar)
+#   https://www.gebenstorf.ch/wAssets/docs/dorf-wirtschaft/entsorgung/abfallkalender/Abfallkalender-2027.pdf
+# Verschiebungen: Kehricht nur Auffahrt 6.5. -> Fr 7.5.; Grüngut Ostermontag -> Mi 31.3., Pfingstmontag -> Mi 19.5.
+# Sperrgut: nur die beiden Grosssperrgut-Sammlungen. Für Kleinsperrgut nennt der Plan Marken, aber keinen Abfuhrtag.
+# Der Waschservice («Waschbär») ist keine Abfuhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Bis 7.00 Uhr, in gebührenpflichtigen Abfallsäcken"
+
+  bulky_goods:
+    - schedule:
+        - 2027-03-11
+        - 2027-09-30
+      description: "Grosssperrgut bis 7.00 Uhr, brennbare Einzelstücke ohne Metallteile, zwei Sperrgutmarken pro Stück"
+
+  organic:
+    - schedule:
+        - 2027-01-11
+      description: "Grüngut und Weihnachtsbäume, bis 7.00 Uhr"
+    - schedule:
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - every Monday from 2027-03-01 until 2027-11-29
+        - 2027-03-31  # statt Ostermontag
+        - 2027-05-19  # statt Pfingstmontag
+        - 2027-12-13
+        - 2027-12-27
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Bis 7.00 Uhr, mit Grüngutbändel, in Eimern mit Deckel oder grünen Containern"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-13
+        - 2027-06-05
+        - 2027-09-18
+        - 2027-11-27
+      description: "Papier und Karton bis 8.00 Uhr, getrennt gebündelt"
+
+  cardboard: *papier
+
+  textile:
+    - schedule:
+        - 2027-07-01
+        - 2027-07-02
+        - 2027-07-05
+      description: "Altkleider und Schuhe in den dafür verteilten Säcken"

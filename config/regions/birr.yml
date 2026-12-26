@@ -1,0 +1,69 @@
+region: birr
+name: Birr
+canton: AG
+bfs: 4092
+zip: 5242
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Birr, Bezirk Brugg.
+# Quellen (PDF, von Hand geladen: robots.txt sperrt KI-Crawler):
+#   Abfuhr und Entsorgung 2027 (Scan): https://www.birr.ch/public/upload/assets/4945/Abfuhr%20und%20Entsorgung%202027.pdf?fp=2
+#   Kehrichttouren 2027 (Datumsliste): https://www.birr.ch/public/upload/assets/4802/Abfuhrdaten%202027.pdf?fp=2
+# Grüngut: März bis November jeden Montag, Feiertage am Dienstag nachgeholt (Ostermontag -> 30.3., Pfingstmontag -> 18.5.2027).
+# Der 1.11.2027 (Allerheiligen) ist im Bezirk Brugg kein Feiertag und bleibt am Montag.
+collections:
+  waste:
+    - schedule:
+        - 2027-01-05
+      description: "Ab 6.30 Uhr, auch Weihnachtsbäume. Säcke nicht am Vorabend bereitstellen"
+    - schedule:
+        - every Tuesday from 2027-01-12 until 2027-12-28
+      description: "Ab 6.30 Uhr, Säcke nicht am Vorabend bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Sperrgut bis 150 x 50 x 50 cm und 25 kg mit zwei Marken, zusammen mit dem Kehricht ab 6.30 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - every Monday from 2027-03-01 until 2027-11-29
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+        - 2027-12-13
+        - 2027-12-27
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Ab 13.00 Uhr, Container mit Marke oder Vignette, Bündel bis 140 cm und 25 kg"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-11
+        - 2027-03-22
+        - 2027-06-07
+        - 2027-08-16
+        - 2027-10-25
+      description: "Papier und Karton getrennt gebündelt vor 8.00 Uhr am Strassenrand"
+
+  cardboard: *papier
+
+  textile:
+    - schedule:
+        - 2027-09-13
+        - 2027-09-14
+      description: "Altkleidersammlung"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-08
+        - 2027-04-26
+        - 2027-10-18
+        - 2027-11-15
+      description: "Beginn der Häckseltour (ab diesem Montag), nur mit Voranmeldung beim Werkhof Birrfeld, Telefon 056 464 68 00"

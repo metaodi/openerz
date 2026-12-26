@@ -1,0 +1,78 @@
+region: oberentfelden
+name: Oberentfelden
+canton: AG
+bfs: 4010
+zip: 5036
+area_label: Dorfteil
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Oberentfelden, Bezirk Aarau.
+# Quelle: Entsorgungs-Kalender 2027 (PDF, 2 Seiten), https://www.oberentfelden.ch/_doc/7421944
+# Zwei Dorfteile (Grenze siehe Ortsplan auf Seite 2):
+# Kehricht West Dienstag, Ost Freitag; Grünabfuhr West Montag, Ost Donnerstag (Dezember bis Februar alle 14 Tage).
+# Verschiebungen gemäss Monatsraster: Ost 26.3. (Karfreitag) -> Mi 24.3., 1.1. ohne Ersatz im Kalender 2027;
+# Grünabfuhr West 29.3. -> Mi 31.3., 17.5. -> Mi 19.5.; Grünabfuhr Ost 6.5. -> Mi 5.5.
+# Sperrgut wird nicht abgeholt (Multisammelstelle).
+collections:
+  waste:
+    - area: west
+      schedule:
+        - weekly every Tuesday
+      description: "Dorfteil West, bis 7.00 Uhr auf den ordentlichen Kehrichtplätzen bereitstellen"
+    - area: ost
+      schedule:
+        - weekly every Friday
+        - 2027-03-24  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Dorfteil Ost, bis 7.00 Uhr auf den ordentlichen Kehrichtplätzen bereitstellen"
+
+  organic:
+    - area: west
+      schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - weekly every Monday starting 2027-03-08 until 2027-11-29
+        - 2027-03-31  # statt Ostermontag
+        - 2027-05-19  # statt Pfingstmontag
+        - 2027-12-13
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Dorfteil West, bis 7.00 Uhr bereitstellen, keine Biosäcke"
+    - area: ost
+      schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - weekly every Thursday starting 2027-03-04 until 2027-12-02
+        - 2027-05-05  # statt Auffahrt
+        - 2027-12-16
+      exclude:
+        - 2027-05-06
+      description: "Dorfteil Ost, bis 7.00 Uhr bereitstellen, keine Biosäcke"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-04-07
+        - 2027-05-12
+        - 2027-06-02
+        - 2027-07-07
+        - 2027-08-04
+        - 2027-09-01
+        - 2027-10-06
+        - 2027-11-03
+        - 2027-12-01
+      description: "Papier und Karton, kreuzweise geschnürt, bis 7.00 Uhr bereitstellen"
+
+  cardboard: *papier

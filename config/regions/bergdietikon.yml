@@ -1,0 +1,98 @@
+region: bergdietikon
+name: Bergdietikon
+canton: AG
+bfs: 4023
+area_label: Langenmoos und Schönenberg oder übriges Gemeindegebiet, nur für Papier und Karton
+zip: 8962
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bergdietikon, Bezirk Baden.
+# Quelle: Abfallkalender 2027 (PDF mit Jahresraster, von Hand geladen: robots.txt sperrt KI-Crawler)
+#   https://www.bergdietikon.ch/public/upload/assets/816/Abfallkalender%202027.pdf?fp=3
+# Kehricht und Sperrgut: Freitag, Neujahr -> Mo 4.1.2027, Karfreitag -> Sa 27.3.2027.
+# Papier und Karton: 1. Donnerstag im Monat, Auffahrt -> 13.5.2027. In Langenmoos und Schönenberg nur an den mit * bezeichneten Daten.
+# Die Steingutmulde beim Werkhof ist am 1. Donnerstag jedes ungeraden Monats offen. Der Mai fehlt, weil der Donnerstag auf Auffahrt fällt.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+        - 2027-01-04  # statt Neujahr
+        - 2027-03-27  # statt Karfreitag
+      exclude: &feiertage
+        - 2027-01-01
+        - 2027-03-26
+      description: "Ab 7.00 Uhr, nicht am Vortag bereitstellen"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      description: "Brennbares Sperrgut bis 200 x 100 x 100 cm und 50 kg, eine Marke pro 6 kg, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+      description: "Grüngut und Christbäume (gratis), ab 7.00 Uhr"
+    - schedule:
+        - 2027-02-02
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-07
+      description: "Ab 7.00 Uhr in Containern mit Jahresvignette, Bündel bis 150 cm und 15 kg"
+
+  paper: &papier
+    - area: Langenmoos und Schönenberg
+      schedule:
+        - 2027-02-04
+        - 2027-04-01
+        - 2027-06-03
+        - 2027-08-05
+        - 2027-10-07
+        - 2027-12-02
+      description: &papiertext "Papier und Karton separat gebündelt, ab 7.00 Uhr an den gewohnten Abstellplätzen"
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-05-13
+        - 2027-06-03
+        - 2027-07-01
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-04
+        - 2027-12-02
+      description: *papiertext
+
+  cardboard: *papier
+
+  metal:
+    - schedule:
+        - 2027-05-13
+        - 2027-11-04
+      station: "Werkhof"
+      description: "Annahme von Alteisen und Altmetall in Haushaltmengen, 8.00-12.00 und 13.00-18.30 Uhr"
+
+  incombustibles:
+    - schedule:
+        - 2027-01-07
+        - 2027-03-04
+        - 2027-07-01
+        - 2027-09-02
+        - 2027-11-04
+      station: "Werkhof"
+      description: "Steingutmulde für Steine, Geschirr, Flachglas und Tontöpfe in Kleinmengen, 8.00-12.00 und 13.00-18.30 Uhr"
+
+  special:
+    - schedule:
+        - 2027-05-13
+      station: "Werkhof"
+      description: "Mobile Annahme von Sonderabfällen (Farben, Lösungsmittel, Medikamente), 14.00-18.00 Uhr"
+
+  textile:
+    - schedule:
+        - 2027-04-01
+        - 2027-04-02
+      description: "Kleidersammlung in den verteilten Säcken"

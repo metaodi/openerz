@@ -1,0 +1,56 @@
+region: dintikon
+name: Dintikon
+canton: AG
+bfs: 4194
+zip: 5606
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Dintikon, Bezirk Lenzburg.
+# Quellen:
+# - Entsorgungskalender 2027 (PDF, 4 Seiten), https://www.dintikon.ch/files/get-file/1275
+# - Seite https://www.dintikon.ch/umwelt/entsorgung
+# Kehricht und Sperrgut: jeden Mittwoch, keine Ausnahme genannt.
+# Grüngut: Donnerstag laut Raster, Auffahrt (6.5.) -> Mi 5.5.; Fronleichnam (27.5.) findet statt.
+# Die Container-Waschtermine der Website sind keine Abfuhren.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Ab 7.00 Uhr, nicht am Vorabend bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Ab 7.00 Uhr, mit Sperrgutmarken, gleiche Daten wie Hauskehricht, kein Metall"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: "Grünabfuhr, Entsorgung des Weihnachtsbaums möglich, ab 7.00 Uhr"
+    - schedule:
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - every Thursday from 2027-03-04 until 2027-04-29
+        - 2027-05-05  # statt Auffahrt
+        - every Thursday from 2027-05-13 until 2027-11-25
+        - 2027-12-09
+      description: "Grünabfuhr, ab 7.00 Uhr"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-09
+        - 2027-04-10
+        - 2027-07-17
+        - 2027-10-23
+      description: "Sammlung durch die Vereine, gut tragbare Bündel, Karton separat"
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-03-02
+        - 2027-11-09
+      description: "Häckseldienst, nur an angemeldeten Adressen: Anmeldung bei der Gemeindekanzlei bis Freitag davor (26.2. bzw. 5.11.)"

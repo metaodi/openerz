@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"safenwil","5745","Sammelstelle Güterstrasse","False","True","True","True","True","","","","","","","","Güterstrasse"
+"safenwil","5745","Sammelstelle Sumpfstrasse","False","True","False","True","","","","","","","","","Sumpfstrasse"
+"safenwil","5745","Sammelstelle Eienstrasse","False","True","False","True","","","","","","","","","Eienstrasse"
+"safenwil","5745","Sammelstelle Luterbächliweg","False","False","True","False","True","","","","","","","","Luterbächliweg; Weissblechdosen, auch Ablagerungsplatz für Äste"
+"safenwil","5745","Sammelstelle Färbi","False","False","False","True","","","","","","","","","Färbi; Textilien und Schuhe"

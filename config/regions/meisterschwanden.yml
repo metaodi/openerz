@@ -1,0 +1,77 @@
+region: meisterschwanden
+name: Meisterschwanden
+canton: AG
+bfs: 4202
+zip: 5616
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Meisterschwanden (mit Tennwil), Bezirk Lenzburg.
+# Quelle: Entsorgungskalender 2027 (PDF mit Datumstabelle, von Hand geladen: Website aus der Cloud nicht erreichbar)
+#   https://www.meisterschwanden.ch/public/upload/assets/7167/Entsorgungskalender%202027.pdf
+# Kehricht und Sperrgut: Montag, Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5.2027.
+# Grüngut: jeden zweiten Donnerstag, Auffahrt -> Mi 5.5.2027.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Monday
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+      exclude: &feiertage
+        - 2027-03-29
+        - 2027-05-17
+      description: "Bis 7.00 Uhr, frühestens am Vorabend nach 20.00 Uhr. Im Januar auch Weihnachtsbäume (gratis)"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      description: "Brennbares Sperrgut mit Gebührenmarke, bis 100 x 50 cm und 25 kg, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-05
+        - 2027-05-20
+        - 2027-06-03
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+      description: "Bis 7.00 Uhr im Container mit Vignette, Bündel mit Naturschnur und Einzelmarke"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-21
+        - 2027-02-18
+        - 2027-03-18
+        - 2027-04-15
+        - 2027-05-13
+        - 2027-06-10
+        - 2027-07-22
+        - 2027-08-19
+        - 2027-09-30
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-23
+      description: "Papier und Karton bis 7.00 Uhr, gebündelt oder lose in Papiercontainern"
+
+  cardboard: *papier

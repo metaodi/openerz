@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"bergdietikon",8962,"Sammelstelle Werkhof",True,True,True,True,True,False,False,False,False,False,True,False,"Hinter dem Gemeindehaus. Mo-Fr 8.00-12.00 und 14.00-19.00, Sa 8.00-12.00 und 14.00-17.00 Uhr. Auch Alu-Kaffeekapseln. Altmetall nur am 13.5. und 4.11.2027"
+"bergdietikon",8962,"Sammelstelle Industriestrasse",False,True,True,True,True,False,False,False,False,False,True,False,"Industriestrasse. Mo-Fr 8.00-12.00 und 14.00-19.00, Sa 8.00-12.00 und 14.00-17.00 Uhr"

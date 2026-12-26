@@ -1,0 +1,53 @@
+region: berikon
+name: Berikon
+canton: AG
+bfs: 4062
+zip: 8965
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Berikon, Bezirk Bremgarten.
+# Quelle: Entsorgungsplan 2027 (PDF, 1 Seite), https://www.berikon.ch/online-schalter/163168/download
+# Kehricht und Sperrgut: jeden Freitag, der Plan nennt als Ausnahme nur Karfreitag (Do 25.3.).
+# Der 1.1.2027 ist ein Freitag: laut https://www.berikon.ch/abfalldaten findet die Abfuhr schon am 31.12.2026 statt
+# (ausserhalb des Zeitraums).
+# Grüngut: Daten aus dem Raster (jeweils Dienstag).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Ab 6.30 Uhr"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Ab 6.30 Uhr, mit Sperrgutmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-02-09
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-07
+        - 2027-12-21
+      description: "Ab 6.30 Uhr, in geschlossenen Behältern oder gebündelt"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-06-26
+        - 2027-09-25
+        - 2027-11-20
+      description: "Bis 7.00 Uhr, Bündel bis 5 kg, Karton kann separat gebündelt mitgegeben werden"
+
+  cardboard: *papier

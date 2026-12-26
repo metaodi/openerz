@@ -1,0 +1,101 @@
+region: menziken
+name: Menziken
+canton: AG
+bfs: 4139
+zip: 5737
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Menziken (mit Ortsteil Burg), Bezirk Kulm.
+# Quelle: Entsorgungskalender 2027 (PDF mit Farbraster und Datumslisten, von Hand geladen)
+#   https://www.menziken.ch/public/upload/assets/21618/Entsorgungskalender%202027.pdf?fp=2
+# Kehricht: Montag, nach Feiertagen am nächsten Werktag (Di 30.3. und Di 18.5.). Allerheiligen (1.11.) normal.
+# Sperrgut geht mit Gebührenmarke in die normale Kehrichtabfuhr.
+# Altöl: betreute Annahme an vier Tagen in beiden Werkhöfen.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Monday
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+      exclude: &feiertage
+        - 2027-03-29
+        - 2027-05-17
+      description: "Um 7.00 Uhr bereit, ausserhalb von Containern erst am Abfuhrtag"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      description: "Brennbares Sperrgut bis 1 m, 50 cm Durchmesser und 25 kg, mit Sperrgut-Gebührenmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-06
+      description: "Grüngut bis 7.00 Uhr, Weihnachtsbäume gratis"
+    - schedule:
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+      description: "Bis 7.00 Uhr, in Behältern mit Jahresvignette oder Einzelplombe"
+    - schedule:
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-03
+        - 2027-11-10
+        - 2027-11-17
+        - 2027-12-01
+        - 2027-12-15
+      description: "Grüngut bis 7.00 Uhr, Laub gratis (nicht in Säcken)"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-04-06
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-02
+        - 2027-12-07
+      description: "Altpapier und Karton bis 7.00 Uhr, gebündelt oder in Containern, max. 25 kg"
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-03-24
+        - 2027-03-25
+        - 2027-04-21
+        - 2027-04-22
+        - 2027-10-20
+        - 2027-10-21
+      description: "Nur mit Anmeldung, Häckselgut am ersten der beiden Tage um 7.00 Uhr bereitstellen"
+
+  special:
+    - schedule:
+        - 2027-02-26
+        - 2027-05-28
+        - 2027-08-27
+        - 2027-11-26
+      station: "Werkhof Menziken, Russirainstrasse 3, und Werkhof Ortsteil Burg, Hintergasse"
+      description: "Annahme Altöl und Speiseöl 15.00-17.00 Uhr, getrennt"

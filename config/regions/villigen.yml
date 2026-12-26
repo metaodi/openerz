@@ -1,0 +1,59 @@
+region: villigen
+name: Villigen
+canton: AG
+bfs: 4121
+# Feiertage im reformierten Bezirk Brugg: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5234
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Villigen (mit Stilli), Bezirk Brugg.
+# Quellen:
+# - «Entsorgungsplan 2027» (PDF, 8 Seiten) https://www.villigen.ch/media/abfallkalender_2027.pdf
+# - «Kehrichtabfuhr 2027» (PDF, 1 Seite) https://www.villigen.ch/media/kehrichtabfuhr_2027.pdf
+# Kehricht: donnerstags, Auffahrt -> Fr 7.5. Sperrgut geht mit Sperrgutmarke mit dem Kehricht mit.
+# Nicht übernommen: «Wäschbär»-Daten (keine Abfallart).
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Thursday
+        - 2027-05-07  # statt Auffahrt
+      exclude: &auffahrt
+        - 2027-05-06
+      description: "Ab 13.00 Uhr"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *auffahrt
+      description: "Sperrgut mit Sperrgutmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - 2027-03-05
+        - 2027-03-19
+        - every Friday from 2027-04-02 until 2027-11-26
+        - 2027-12-10
+        - 2027-12-24
+      description: "Bis 7.00 Uhr, im Container mit Identifikationschip"
+
+  paper: &papier
+    - schedule:
+        - 2027-04-24
+        - 2027-10-30
+      description: "Papier und Karton gebündelt"
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-04-08
+        - 2027-10-14
+        - 2027-11-18
+      description: "Häckseldienst, nur auf Voranmeldung"

@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"meisterschwanden",5616,"Entsorgungsanlage Werkhof",True,True,True,True,True,True,False,True,True,True,True,True,"Flückenstrasse 2a. Di 13.30-18.00, Sa 8.00-12.00 Uhr, Unterflursammelstelle täglich 7.00-22.00 Uhr. Grüngut, Motorenöl und Sperrgut kostenpflichtig, Kunststoff im Wertstoffsack. Auch Elektroschrott"
+"meisterschwanden",5616,"Unterflursammelstelle Dorfzentrum",False,True,True,True,True,False,False,False,False,False,True,False,"Lindenmattstrasse. Täglich 7.00-22.00 Uhr, auch Einwurf für gebührenpflichtige Abfallsäcke"
+"meisterschwanden",5617,"Unterflursammelstelle Altes Schulhaus Tennwil",False,True,True,True,True,False,False,False,False,False,True,False,"Moosgasse 2, Tennwil. Täglich 7.00-22.00 Uhr"

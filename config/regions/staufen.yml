@@ -1,0 +1,34 @@
+region: staufen
+name: Staufen
+canton: AG
+bfs: 4210
+zip: 5603
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Staufen, Bezirk Lenzburg.
+# Quelle: Entsorgungsplan 2027 (PDF, von Hand geladen: robots.txt sperrt KI-Crawler)
+#   https://www.staufen.ch/public/upload/assets/4880/Entsorgungskalender_2027.pdf?fp=1
+# Kehricht: Freitag, Karfreitag -> Sa 27.3.2027. Zum 1.1.2027 steht nichts im Plan, keine Abfuhr angenommen.
+# Grüngut wird nicht abgeholt, sondern in fünf Grünmulden gesammelt (Stationen). Sperrgut nur bei privaten Annahmestellen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-27  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Bis 12.00 Uhr bei den Sammelstellen, nicht am Vortag bereitstellen"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-20
+        - 2027-03-20
+        - 2027-06-12
+        - 2027-08-18
+        - 2027-10-30
+      description: "Altpapier und Karton zusammen gebündelt, vor 7.30 Uhr bei den Sammelstellen"
+
+  cardboard: *papier

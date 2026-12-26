@@ -1,0 +1,73 @@
+region: niederrohrdorf
+name: Niederrohrdorf
+canton: AG
+bfs: 4035
+zip: 5443
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Niederrohrdorf, Bezirk Baden.
+# Quelle: Abfallkalender 2027 (PDF mit Kürzeln im Jahresraster, von Hand geladen: Website aus der Cloud nicht erreichbar)
+#   https://www.niederrohrdorf.ch/wAssets/docs/Abfallkalender-2027.pdf
+# Kehricht und Sperrgut: Freitag, Neujahr -> Do 31.12.2026, Karfreitag -> Do 25.3.2027.
+# Velobörse, Kompostabgabe und die Aktionstage Neophyten sind keine Abfuhrtermine.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+        - 2026-12-31  # statt Neujahr
+        - 2027-03-25  # statt Karfreitag
+      exclude: &feiertage
+        - 2027-01-01
+        - 2027-03-26
+      description: "Bis 7.00 Uhr am Strassenrand"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      description: "Sperrgut mit Gebührenmarke, bis 100 x 50 cm und 22 kg eine Marke, bis 200 x 100 cm und 44 kg zwei Marken, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+      description: "Grüngut und Weihnachtsbäume (gratis), bis 7.00 Uhr am Strassenrand"
+    - schedule:
+        - 2027-02-02
+        - 2027-02-16
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Bis 7.00 Uhr am Strassenrand, mit Jahres- oder Einzelmarke"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-27
+        - 2027-05-01
+        - 2027-06-19
+        - 2027-08-28
+        - 2027-10-23
+        - 2027-12-18
+      description: "Papier und Karton getrennt und gebündelt am Strassenrand, nicht in Säcken oder Schachteln"
+
+  cardboard: *papier
+
+  textile:
+    - schedule:
+        - 2027-08-12
+        - 2027-08-13
+      description: "Kleidersammlung, Strassensammlung"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-08
+      description: "Baum- und Sträucherschnitt, Anmeldung bis Freitag davor um 12.00 Uhr bei der Gemeindekanzlei"
+
+  special:
+    - schedule:
+        - 2027-01-09
+        - 2027-03-20
+        - 2027-06-26
+        - 2027-09-25
+      description: "Aktionstag Elektrorecycling, Ort und Zeit gemäss Angaben der Gemeinde"
