@@ -1,0 +1,115 @@
+region: studen
+name: Studen (BE)
+canton: BE
+bfs: 749
+zip: 2557
+# ab 31.12.2026: Ersatztermin für Neujahr
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Abfallmerkblatt 2027 der Gemeinde Studen (Text-PDF, 3 Seiten)
+# https://www.studen.ch/appl/download.php?objid=1561440477&id=1129162024&nr=1&filename=Abfallmerkblatt_2027.pdf&cmd=viewinline
+# Online-Abfallkalender: https://www.studen.ch/index.php?apid=48289527
+# Hauskehricht und Sperrgut jeden Freitag. Das Merkblatt nennt nur den Ersatztermin für Karfreitag; der Ersatz für
+# Neujahr (Do 31.12.2026) steht im Online-Kalender, ebenso die Kunststoffsammlung vom 31.12.2026.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude: [holidays]
+      holiday_replacement:
+        Neujahr: 2026-12-31
+        Karfreitag: previous day
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude: [holidays]
+      holiday_replacement:
+        Neujahr: 2026-12-31
+        Karfreitag: previous day
+
+  # Montag; 30.3. und 18.5. am Dienstag
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-25
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-30
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-18
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-01
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+
+  cardboard:
+    - schedule:
+        - 2027-01-06
+        - 2027-02-10
+        - 2027-04-07
+        - 2027-05-05
+        - 2027-07-07
+        - 2027-08-11
+        - 2027-10-06
+        - 2027-11-10
+
+  paper:
+    - schedule:
+        - 2027-03-10
+        - 2027-06-02
+        - 2027-09-08
+        - 2027-12-08
+
+  # gebührenpflichtiger Sammelsack, letzter Donnerstag des Monats
+  plastic:
+    - schedule:
+        - 2026-12-31
+        - 2027-01-28
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-04-29
+        - 2027-05-27
+        - 2027-06-24
+        - 2027-07-29
+        - 2027-08-26
+        - 2027-09-30
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-30
+
+  special:
+    - schedule:
+        - 2027-10-23 # Sa, 9-11 Uhr
+      station: "Werkhof, Hauptstrasse 61, 2557 Studen"
