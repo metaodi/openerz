@@ -1,0 +1,58 @@
+region: unterentfelden
+name: Unterentfelden
+canton: AG
+bfs: 4013
+zip: 5035
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Unterentfelden, Bezirk Aarau.
+# Quelle: Entsorgungsplan 2027 (PDF, 2 Seiten, von Hand geladen: Website aus der Cloud nicht erreichbar)
+#   https://www.unterentfelden.ch/public/upload/assets/4988/Entsorgungskalender%202027.pdf?fp=1
+# Kehricht: Freitag, einzige Verschiebung Karfreitag 26.3. -> Mi 24.3. Im Plan steht der 1.1. nicht, erster Termin ist der 8.1.
+# Sperrgut geht mit Marke in die normale Kehrichtabfuhr.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+        - 2027-03-24  # statt Karfreitag
+      exclude: &feiertage
+        - 2027-01-01
+        - 2027-03-26
+      description: "Bis 7.00 Uhr am Strassenrand, lose Säcke nicht am Vorabend"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      description: "Sperrgut bis 140 x 60 cm und 25 kg, mit Sperrgutmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Bis 7.00 Uhr am Strassenrand, in Norm-Containern mit Jahresvignette oder Einzelmarke"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-14
+        - 2027-05-19
+        - 2027-06-09
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-15
+        - 2027-10-13
+        - 2027-11-10
+        - 2027-12-15
+      description: "Papier und Karton bis 7.00 Uhr, gebündelt oder lose in Papiercontainern"
+
+  cardboard: *papier

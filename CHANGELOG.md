@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `unterentfelden` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `niederrohrdorf` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `strengelbach` in Aargau for 2027 based on rules from the PDF calendar, with 5 collection stations
 - New region `koelliken` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations

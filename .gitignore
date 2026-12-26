@@ -644,3 +644,4 @@ docs/**/*.quarto_ipynb
 !csv/koelliken/koelliken_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
+!csv/unterentfelden/unterentfelden_stationen.csv
