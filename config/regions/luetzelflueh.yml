@@ -1,0 +1,73 @@
+region: luetzelflueh
+name: Lützelflüh
+canton: BE
+bfs: 955
+places: [Grünenmatt, Ramsei, Ranflüh, Egg, Lauterbach, Oberried]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfall-Merkblatt 2027 der Gemeinde (PDF, Stand September 2026)
+# https://www.luetzelflueh.ch/de/verwaltung/dokumente/dokumente/Abfallmerkblatt-2027.pdf
+# Hauskehricht und Sperrgut (mit Sperrgutmarke): jeden Mittwoch. 2027 fällt kein Berner Feiertag auf einen
+#   Mittwoch, das Merkblatt nennt keine Verschiebungsregel.
+# Containerstandorte Aussenbezirke: Abfuhr nur jeden 2. Mittwoch (Wochen nicht angegeben), kein eigenes Gebiet.
+# April-Sammlung (12.-17.4.) von Karton und Altmetall: an Parkplatz Emmenschachen, Oberried, Lauterbach, Ranflüh,
+#   Egg und Grünenmatt; welcher Ort an welchem Tag, wird erst später bekanntgegeben. Alle sechs Tage sind
+#   erfasst (Annahme), ohne Angabe eines Standorts.
+# Grünsammelstelle: nur Öffnungszeiten (keine Abfuhr), steht bei den Sammelstellen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bereitstellung am Abfuhrtag ab 07.00 Uhr. Containerstandorte in den Aussenbezirken werden nur jeden 2. Mittwoch geleert"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Mit Sperrgutmarke in der Kehrichtabfuhr, max. 1.50 x 0.50 x 0.50 m und 50 kg"
+
+  paper:
+    - schedule:
+        - 2027-05-18
+        - 2027-11-16
+      description: Sammlung durch die Schulen, gebündelt bereitstellen (kein Karton)
+
+  cardboard:
+    - schedule:
+        - 2027-01-20
+        - 2027-10-20
+      station: "Parkplatz Emmenschachen, Lützelflüh"
+      description: Annahme 15.00-17.00 Uhr
+    - schedule:
+        - 2027-04-12
+        - 2027-04-13
+        - 2027-04-14
+        - 2027-04-15
+        - 2027-04-16
+        - 2027-04-17
+      description: "Annahme 09.00-11.00 Uhr. Standorte Emmenschachen, Oberried, Lauterbach, Ranflüh, Egg und Grünenmatt: welcher an diesem Tag, gemäss vorgängiger Bekanntgabe der Gemeinde"
+    - schedule:
+        - 2027-06-23
+      station: "Parkplatz Emmenschachen, Lützelflüh"
+      description: Annahme 19.00-20.00 Uhr
+
+  metal:
+    - schedule:
+        - 2027-04-12
+        - 2027-04-13
+        - 2027-04-14
+        - 2027-04-15
+        - 2027-04-16
+        - 2027-04-17
+      description: "Altmetall, Elektrogeräte, Autobatterien, Pneus, 09.00-11.00 Uhr. Standorte Emmenschachen, Oberried, Lauterbach, Ranflüh, Egg und Grünenmatt: welcher an diesem Tag, gemäss vorgängiger Bekanntgabe der Gemeinde"
+    - schedule:
+        - 2027-10-20
+      station: "Parkplatz Emmenschachen, Lützelflüh"
+      description: "Altmetall, Elektrogeräte, Autobatterien, Pneus, 15.00-17.00 Uhr"
+
+  special:
+    - schedule:
+        - 2027-10-20
+      station: "Parkplatz Emmenschachen, Lützelflüh"
+      description: "Sonderabfälle, 15.00-17.00 Uhr"

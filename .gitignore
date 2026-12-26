@@ -543,3 +543,4 @@ docs/**/*.quarto_ipynb
 !csv/adelboden/adelboden_stationen.csv
 !csv/ins/ins_stationen.csv
 !csv/kehrsatz/kehrsatz_stationen.csv
+!csv/luetzelflueh/luetzelflueh_stationen.csv
