@@ -1,0 +1,74 @@
+region: lutry
+name: Lutry
+canton: VD
+bfs: 5606
+area_label: Secteurs Nord, Sud et Bourg
+places: [La Conversion, La Croix-sur-Lutry, Savuit]
+zip: 1095
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Lutry (Kanton Waadt): «2027 Plan de ramassage des déchets»
+# https://www.lutry.ch/fileadmin/user_upload/Documents_services/Travaux_et_Domaines/lutry_dechets_2027_web.pdf
+# S. 2 listet alle Daten, die Regeln unten wurden gegen jede Spalte abgeglichen.
+# Sektoren (Plan S. 1, keine Strassenlisten): Nord = oberer Teil der Gemeinde (Écopoints 1-5: Echerins, Conversion,
+# La Croix, Les Moines, Mâcheret), Sud = Gebiet zwischen Sektor Nord und See (Écopoints 6-11: Quai Vaudaire, La Combe,
+# Taillepied, Pâles, Savuit, Châtelard), Bourg = Altstadt am See (Detailplan).
+# Kehricht: Nord Mo (Ostermontag, Pfingstmontag und Lundi du Jeûne: Do danach), Sud Di, Bourg Di + Fr
+# (1.1. und Karfreitag fallen ohne Ersatz aus).
+# Papier/Karton: 1. und 3. Do, alle Sektoren; laut Liste 2027 zusätzlich 29.4. und 30.12., im Mai nur 13.5.
+# (6.5. Auffahrt; am 20.5. keine Abfuhr).
+# Encombrants (nur was nicht in einen 60-l-Sack passt): Nord 2. Mi, Sud und Bourg 1. Mi.
+# Nicht übernommen: Glas (nur Quartier Taillepied, kein Abfalltyp), Christbäume (im Januar mit dem Kehricht, ohne Daten).
+# Keine Grünabfuhr: Rüstabfälle in die Écopoints, Gartenabfälle in die Déchèterie oder Compostière de la Coulette.
+collections:
+  waste:
+    - area: Nord
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next thursday
+    - area: Sud
+      schedule:
+        - weekly every Tuesday
+    - area: Bourg
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+
+  paper:
+    - schedule:
+        - every first Thursday of the month
+        - every third Thursday of the month
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-12-30
+      exclude:
+        - holidays
+        - 2027-05-20
+
+  cardboard:
+    - schedule:
+        - every first Thursday of the month
+        - every third Thursday of the month
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-12-30
+      exclude:
+        - holidays
+        - 2027-05-20
+
+  bulky_goods:
+    - area: Nord
+      schedule:
+        - every second Wednesday of the month
+    - area: Sud
+      schedule:
+        - every first Wednesday of the month
+    - area: Bourg
+      schedule:
+        - every first Wednesday of the month
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)
