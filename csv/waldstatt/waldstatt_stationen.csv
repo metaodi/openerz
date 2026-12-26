@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"waldstatt",9104,"Gemeindesammelstelle Dorfstrasse 43",True,True,True,True,"Dorfstrasse 43, 9104 Waldstatt"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"waldstatt",9104,"Gemeindesammelstelle Dorfstrasse 43",True,True,True,True,True,False,False,False,False,True,True,False,"Dorfstrasse 43, 9104 Waldstatt"

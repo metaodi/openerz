@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"dietwil",6042,"Ökihof Vorderdorfstrasse 5",True,True,True,True,"Vorderdorfstrasse 5, 6042 Dietwil"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"dietwil",6042,"Ökihof Vorderdorfstrasse 5",True,True,True,True,True,True,"","",True,True,True,"","Vorderdorfstrasse 5, 6042 Dietwil"

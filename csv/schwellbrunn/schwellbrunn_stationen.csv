@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"schwellbrunn",9103,"ARA Sommertal",True,True,True,True,"9103 Schwellbrunn"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schwellbrunn",9103,"ARA Sommertal",True,True,True,True,True,False,False,False,False,True,True,False,"9103 Schwellbrunn"

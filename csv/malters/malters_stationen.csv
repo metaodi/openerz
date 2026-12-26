@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"malters",6102,"Ökihof Industriestrasse 18",True,True,True,True,"Industriestrasse 18, 6102 Malters"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"malters",6102,"Ökihof Industriestrasse 18",True,True,True,True,True,True,True,True,"",True,"","","Industriestrasse 18, 6102 Malters"

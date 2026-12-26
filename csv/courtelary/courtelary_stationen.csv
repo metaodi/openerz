@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"courtelary",2608,"Eco-point Fleur de Lys / place des abattoirs",True,True,True,True,"Eco-point, bei Fleur de Lys 17, Courtelary (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"courtelary",2608,"Eco-point Fleur de Lys / place des abattoirs",True,True,True,True,True,False,True,True,False,False,False,False,"Eco-point, bei Fleur de Lys 17, Courtelary (Aluminium et boîtes de conserve, Huiles minérales et végétales, Papier et carton, Textiles et chaussures, Verre)"

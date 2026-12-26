@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"tavannes",2710,"Eco-point Parking Migros à la rue des Eaux",False,True,False,True,"Eco-point, bei Rue des Eaux 11, Tavannes (Textiles et chaussures, Verre)"
-"tavannes",2710,"Eco-point Rue du Quai",False,True,True,True,"Eco-point (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"tavannes",2710,"Eco-point Parking Migros à la rue des Eaux",False,True,False,True,False,False,False,False,False,False,False,False,"Eco-point, bei Rue des Eaux 13, Tavannes (Textiles et chaussures, Verre)"
+"tavannes",2710,"Eco-point Rue du Quai",False,True,True,True,True,False,False,False,False,False,False,False,"Eco-point (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"

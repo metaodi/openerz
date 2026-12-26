@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"tuebach",9327,"Aachstrasse",True,True,True,True,"Aachstrasse, 9327 Tübach"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"tuebach",9327,"Aachstrasse",True,True,True,True,True,False,False,False,False,True,True,False,"Aachstrasse, 9327 Tübach"

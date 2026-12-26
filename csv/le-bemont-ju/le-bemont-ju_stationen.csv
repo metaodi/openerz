@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"le-bemont-ju",2360,"Eco-point Abri PC",False,True,True,True,"Eco-point, bei Au Village 27d, Le Bémont (JU) (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"le-bemont-ju",2360,"Eco-point Abri PC",False,True,True,True,True,False,True,True,False,False,False,False,"Eco-point, bei Au Village 27d, Le Bémont (JU) (Aluminium et boîtes de conserve, Papier et carton, Textiles et chaussures, Verre)"

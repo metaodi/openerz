@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"val-de-charmey",1654,"Déchèterie Déchèterie de Cerniat - Entre deux Ruz 2",False,True,True,False,"Déchèterie, bei Entre deux Ruz 2, Val-de-Charmey (Aluminium et boîtes de conserve, Verre)"
-"val-de-charmey",1637,"Déchèterie Déchèterie de Charmey - Route de Motélon 2",True,True,True,False,"Déchèterie, bei Route de Motélon 2, Val-de-Charmey (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"val-de-charmey",1654,"Déchèterie Déchèterie de Cerniat - Entre deux Ruz 2",False,True,True,False,True,False,True,True,False,False,False,False,"Déchèterie, bei Entre deux Ruz 2, Val-de-Charmey (Aluminium et boîtes de conserve, Papier et carton, Verre)"
+"val-de-charmey",1637,"Déchèterie Déchèterie de Charmey - Route de Motélon 2",True,True,True,False,True,True,True,True,True,True,True,False,"Déchèterie, bei Route de Motélon 2, Val-de-Charmey (Aluminium et boîtes de conserve, Déchets de jardin, Ferraille (objets métalliques), Gazon, Huiles minérales et végétales, PET, Papier et carton, Piles, batteries et accumulateurs, Verre)"

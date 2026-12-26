@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"lignieres",2523,"Déchetterie Déchetterie communale (Ancien Battoir)",False,True,True,True,"Déchetterie, bei Chemin des Condémines 3, Lignières (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
-"lignieres",2523,"Eco-point Parking du camping",False,True,False,False,"Eco-point (Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"lignieres",2523,"Déchetterie Déchetterie communale (Ancien Battoir)",False,True,True,True,True,False,True,True,True,True,False,False,"Déchetterie, bei Chemin des Condémines 3, Lignières (Aluminium et boîtes de conserve, Déchets compostables ménagers, PET, Papier, Papier et carton, Textiles et chaussures, Verre)"
+"lignieres",2523,"Eco-point Parking du camping",False,True,False,False,False,False,False,False,False,False,False,False,"Eco-point (Verre)"

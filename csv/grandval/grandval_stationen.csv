@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"grandval",2745,"Déchetterie Grand-Rue",True,True,True,True,"Déchetterie, bei Grand-Rue 24, Grandval (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"grandval",2745,"Déchetterie Grand-Rue",True,True,True,True,True,True,False,False,False,True,True,False,"Déchetterie, bei Grand-Rue 24, Grandval (Aluminium, Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, PET, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

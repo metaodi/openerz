@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"cormoret",2612,"Eco-point Eco point - Route Principale",False,True,True,True,"Eco-point (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"cormoret",2612,"Eco-point Eco point - Route Principale",False,True,True,True,True,False,True,True,False,True,True,False,"Eco-point (Aluminium, Aluminium et boîtes de conserve, Boîtes de conserve (fer-blanc / tôle d’acier), Carton propre, PET, Papier en vrac, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"
