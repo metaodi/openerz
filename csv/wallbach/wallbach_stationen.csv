@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"wallbach",4323,"Sammelstelle Zentrum",True,True,True,True,True,False,False,False,True,False,,False,"Zentrum Wallbach, Altöl, Glas, Alu und Blech, Altkleider; Glas, Alu und Blech 08.00-12.00 und 13.00-19.00 Uhr"
+"wallbach",4323,"Entsorgungsplatz Stelli",False,False,True,False,False,True,False,False,True,False,,False,"Stelli, Altmetall; Öffnungszeiten am Mittwoch- und Samstagnachmittag, im Winter einmal im Monat (siehe www.wallbach.ch)"

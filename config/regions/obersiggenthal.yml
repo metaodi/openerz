@@ -1,0 +1,71 @@
+region: obersiggenthal
+name: Obersiggenthal
+canton: AG
+bfs: 4038
+# Feiertage im Bezirk Baden (ohne Bergdietikon), wie baden.yml
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+places: [Nussbaumen, Kirchdorf, Rieden]
+zip: 5415
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Gemeinde Obersiggenthal (PDF, 4 Seiten)
+# https://www.obersiggenthal.ch/fileadmin/user_upload/Entsorgungskalender_2027_Homepage.pdf
+collections:
+  # Hauskehricht jeden Donnerstag, Auffahrt -> Sa 8.5., Fronleichnam -> Sa 29.5.
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next saturday
+      exclude:
+        - 2027-05-06 # Auffahrt
+        - 2027-05-27 # Fronleichnam
+
+  # Sperrgut (mit Sperrgutmarke) zusammen mit dem Kehricht. Am 1.4. und 30.9. zusätzlich
+  # sperrige Einzelstücke, deshalb tragen diese beiden Termine eine eigene Beschreibung.
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next saturday
+      exclude:
+        - 2027-04-01
+        - 2027-05-06 # Auffahrt
+        - 2027-05-27 # Fronleichnam
+        - 2027-09-30
+    - schedule:
+        - 2027-04-01
+        - 2027-09-30
+      description: "Sperrgut und sperrige Einzelstücke (mit Sperrgutmarke)"
+
+  # Grünabfuhr dienstags: März bis November wöchentlich, sonst die genannten Daten
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-01 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+
+  # Papier und Karton getrennt gebündelt, samstags
+  paper:
+    - schedule: &papier
+        - 2027-01-16
+        - 2027-03-20
+        - 2027-06-12
+        - 2027-08-21
+        - 2027-10-16
+        - 2027-12-11
+
+  cardboard:
+    - schedule: *papier
+
+  # Aktion Giftzwerg: Sammelmobil der Chiresa AG
+  special:
+    - schedule:
+        - 2027-06-05
+      station: "Werkhof Zelgli, Zelglistrasse 40, 5417 Untersiggenthal"
+      description: "Sonderabfallsammlung (Aktion Giftzwerg), 9.00-11.30 Uhr"
