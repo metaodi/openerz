@@ -1,0 +1,53 @@
+region: safenwil
+name: Safenwil
+canton: AG
+bfs: 4283
+zip: 5745
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Safenwil, Bezirk Zofingen.
+# Quellen: «Entsorgungsplan für das Jahr 2027» (PDF, 3 Seiten),
+# https://www.safenwil.ch/_docn/7323085/Entsorgungsplan_2027.pdf
+# und Merkblatt Sperrgut https://www.safenwil.ch/_docn/5374213/Merkblatt_Sperrgut_Safenwil_neu.pdf
+# Kehricht jeden Mittwoch, Grünabfuhr Dienstag (Einzeldaten im Winter), keine Feiertagsverschiebungen im Plan
+# (kein Feiertag fällt 2027 auf einen dieser Tage).
+# Karton: die Zeile «Papiersammlung» nennt nur Papier, unter «Altpapier / Karton» steht «Sammlung durch Werkhof».
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Ab 7.00 Uhr am Abfuhrtag bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Brennbares Sperrgut bis 100 x 50 x 50 cm und 25 kg, mit Sperrgutmarke, zusammen mit dem Kehricht (Merkblatt Sperrgut)"
+
+  organic:
+    - schedule:
+        - 2027-01-19
+        - 2027-02-09
+        - 2027-03-02
+        - 2027-03-16
+        - weekly every Tuesday starting 2027-04-06 until 2027-10-26
+        - 2027-11-02
+        - 2027-11-16
+        - 2027-12-07
+        - 2027-12-28
+      description: "Grünabfuhr am Dienstagmorgen, mit Gebührenkleber oder Jahresvignette; Weihnachtsbaum kostenlos"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-25
+        - 2027-08-19
+      description: "Papier und Karton separat gebündelt an der Kehrichtsammelstelle bereitstellen"
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-04-05
+        - 2027-10-18
+      description: "Häckselwoche ab diesem Tag, Anmeldung bis Sonntag davor bei der Gemeindekanzlei"

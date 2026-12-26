@@ -623,3 +623,4 @@ docs/**/*.quarto_ipynb
 !csv/rupperswil/rupperswil_stationen.csv
 !csv/haegglingen/haegglingen_stationen.csv
 !csv/oberentfelden/oberentfelden_stationen.csv
+!csv/safenwil/safenwil_stationen.csv
