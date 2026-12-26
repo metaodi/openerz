@@ -1,0 +1,61 @@
+region: oberdiessbach
+name: Oberdiessbach
+canton: BE
+bfs: 619
+places: [Aeschlen, Bleiken]
+zip: 3672
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfall-/Recyclingmerkblatt 2027 der Gemeinde Oberdiessbach (PDF),
+# https://www.oberdiessbach.ch/public/upload/assets/2013/Abfallmerkblatt%202027.pdf?fp=1
+# Hauskehricht/Kleinsperrgut jeden Donnerstag; Fr 16.4. statt Do 15.4. (kein Grund genannt), Mi 5.5. statt Auffahrt.
+# Di 27.4. hat die Farbe der Grobsperrgutsammlung, aber das Symbol «Unbrennbare Abfälle»: als Grobsperrgut erfasst.
+# Keine Grünabfuhr (Grüngut-Sammelstelle). Reparaturtage sind nicht erfasst.
+collections:
+  waste:
+    - description: "Hauskehricht"
+      schedule:
+        - weekly every Thursday
+        - 2027-04-16
+      holiday_replacement:
+        default: none
+        Auffahrt: 2027-05-05
+      exclude: [holidays, 2027-04-15]
+  bulky_goods:
+    - description: "Kleinsperrgut, zusammen mit dem Hauskehricht"
+      schedule:
+        - weekly every Thursday
+        - 2027-04-16
+      holiday_replacement:
+        default: none
+        Auffahrt: 2027-05-05
+      exclude: [holidays, 2027-04-15]
+    - description: "Grobsperrgutsammlung, gebührenpflichtig (Grobsperrgutmarke, max. 30 kg)"
+      schedule:
+        - 2027-04-27
+  cardboard:
+    - schedule:
+        - 2027-01-13
+        - 2027-03-10
+        - 2027-05-12
+        - 2027-07-14
+        - 2027-09-08
+        - 2027-11-10
+  paper:
+    - schedule:
+        - 2027-02-10
+        - 2027-04-14
+        - 2027-06-09
+        - 2027-08-11
+        - 2027-10-13
+        - 2027-12-08
+  chipping_service:
+    - schedule:
+        - 2027-04-06
+        - 2027-04-07
+  special:
+    - description: "Sondersammlung (Sonderabfall in Kleinmengen), gratis, alle zwei Jahre"
+      schedule:
+        - 2027-06-12

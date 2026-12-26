@@ -545,3 +545,4 @@ docs/**/*.quarto_ipynb
 !csv/kehrsatz/kehrsatz_stationen.csv
 !csv/luetzelflueh/luetzelflueh_stationen.csv
 !csv/moosseedorf/moosseedorf_stationen.csv
+!csv/oberdiessbach/oberdiessbach_stationen.csv
