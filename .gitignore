@@ -562,3 +562,4 @@ docs/**/*.quarto_ipynb
 !csv/wallbach/wallbach_stationen.csv
 !csv/zeiningen/zeiningen_stationen.csv
 !csv/subingen/subingen_stationen.csv
+!csv/neuendorf/neuendorf_stationen.csv
