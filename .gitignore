@@ -564,3 +564,6 @@ docs/**/*.quarto_ipynb
 !csv/grossaffoltern/grossaffoltern_stationen.csv
 !csv/rapperswil/rapperswil_stationen.csv
 !csv/wengi/wengi_stationen.csv
+!csv/iffwil/iffwil_stationen.csv
+!csv/kernenried/kernenried_stationen.csv
+!csv/zuzwil-be/zuzwil-be_stationen.csv
