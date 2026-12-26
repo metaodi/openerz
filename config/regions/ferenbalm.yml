@@ -1,0 +1,16 @@
+region: ferenbalm
+name: Ferenbalm
+canton: BE
+bfs: 662
+zip: 3206
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/ferenbalm.csv
+
+# Ferenbalm: Abfuhrplan 2027 der Haldimann AG, https://www.haldimannag.ch/removal-plans
+# Diese Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Nur Grüngut (mittwochs, Termine wie in Gurbrü). Kehricht fehlt: Haldimann führt hier nur die Grünabfuhr, die Website www.ferenbalm.ch war am 26.12.2026 nicht erreichbar.
+collections:
+  organic: ~

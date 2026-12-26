@@ -621,6 +621,13 @@ docs/**/*.quarto_ipynb
 !csv/misery-courtion/misery-courtion_stationen.csv
 !csv/muntelier/muntelier_stationen.csv
 !csv/ried-bei-kerzers/ried-bei-kerzers_stationen.csv
+!csv/ferenbalm/ferenbalm_stationen.csv
+!csv/finsterhennen/finsterhennen_stationen.csv
+!csv/gurbrue/gurbrue_stationen.csv
+!csv/kriechenwil/kriechenwil_stationen.csv
+!csv/muenchenwiler/muenchenwiler_stationen.csv
+!csv/siselen/siselen_stationen.csv
+!csv/treiten/treiten_stationen.csv
 !csv/windisch/windisch_stationen.csv
 !csv/mellingen/mellingen_stationen.csv
 !csv/obfelden/obfelden_stationen.csv

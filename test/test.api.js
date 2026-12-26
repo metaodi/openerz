@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(756);
-            response.result.result.length.should.equal(756);
+            response.result._metadata.total_count.should.equal(764);
+            response.result.result.length.should.equal(764);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -436,8 +436,10 @@ describe('make sure the server is running (test.api)', function() {
                 'fehraltorf',
                 'felben-wellhausen',
                 'felsberg',
+                'ferenbalm',
                 'ferrera',
                 'feuerthalen',
+                'finsterhennen',
                 'fischingen',
                 'fislisbach',
                 'flaach',
@@ -489,6 +491,7 @@ describe('make sure the server is running (test.api)', function() {
                 'grueningen',
                 'guettingen',
                 'gunzgen',
+                'gurbrue',
                 'gurmels',
                 'gurtnellen',
                 'haegendorf',
@@ -556,6 +559,7 @@ describe('make sure the server is running (test.api)', function() {
                 'kradolf-schoenenberg',
                 'krauchthal',
                 'kreuzlingen',
+                'kriechenwil',
                 'kriens',
                 'kuesnacht',
                 'kuessnacht',
@@ -652,6 +656,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muellheim',
                 'muenchenbuchsee',
                 'muenchenstein',
+                'muenchenwiler',
                 'muenchwilen-tg',
                 'muensingen',
                 'muensterlingen',
@@ -832,6 +837,7 @@ describe('make sure the server is running (test.api)', function() {
                 'sils-im-engadin',
                 'silvaplana',
                 'sirnach',
+                'siselen',
                 'sisikon',
                 'solothurn',
                 'sommeri',
@@ -892,6 +898,7 @@ describe('make sure the server is running (test.api)', function() {
                 'tobel-taegerschen',
                 'torricella-taverne',
                 'tramelan',
+                'treiten',
                 'trimbach',
                 'trin',
                 'trogen',
@@ -973,6 +980,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wil-zh',
                 'wildhaus-alt-st-johann',
                 'wilen-tg',
+                'wileroltigen',
                 'windisch',
                 'winkel',
                 'winterthur',

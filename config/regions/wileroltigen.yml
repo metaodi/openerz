@@ -1,0 +1,17 @@
+region: wileroltigen
+name: Wileroltigen
+canton: BE
+bfs: 671
+zip: 3207
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/wileroltigen.csv
+
+# Wileroltigen: Abfuhrplan 2027 der Haldimann AG, https://www.haldimannag.ch/removal-plans
+# Diese Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Nur Grüngut (mittwochs, nur nach Anmeldung bei Haldimann). Kehricht (alle zwei Wochen freitags), Papier und Alteisen stehen im
+# Abfuhrkalender der Gemeinde (https://www.wileroltigen.ch/verwaltung/downloads), am 26.12.2026 erst für 2026 publiziert.
+collections:
+  organic: ~

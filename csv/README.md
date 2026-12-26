@@ -205,8 +205,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `fehraltorf`
     - `felben-wellhausen`
     - `felsberg`
+    - `ferenbalm`
     - `ferrera`
     - `feuerthalen`
+    - `finsterhennen`
     - `fischingen`
     - `fislisbach`
     - `flaach`
@@ -258,6 +260,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `grueningen`
     - `guettingen`
     - `gunzgen`
+    - `gurbrue`
     - `gurmels`
     - `gurtnellen`
     - `haegendorf`
@@ -325,6 +328,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kradolf-schoenenberg`
     - `krauchthal`
     - `kreuzlingen`
+    - `kriechenwil`
     - `kriens`
     - `kuesnacht`
     - `kuessnacht`
@@ -421,6 +425,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muellheim`
     - `muenchenbuchsee`
     - `muenchenstein`
+    - `muenchenwiler`
     - `muenchwilen-tg`
     - `muensingen`
     - `muensterlingen`
@@ -601,6 +606,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sils-im-engadin`
     - `silvaplana`
     - `sirnach`
+    - `siselen`
     - `sisikon`
     - `solothurn`
     - `sommeri`
@@ -661,6 +667,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `tobel-taegerschen`
     - `torricella-taverne`
     - `tramelan`
+    - `treiten`
     - `trimbach`
     - `trin`
     - `trogen`
@@ -742,6 +749,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wil-zh`
     - `wildhaus-alt-st-johann`
     - `wilen-tg`
+    - `wileroltigen`
     - `windisch`
     - `winkel`
     - `winterthur`
@@ -946,7 +954,9 @@ The collection stations must be available as CSV with the following structure:
     - `faellanden`
     - `fehraltorf`
     - `felsberg`
+    - `ferenbalm`
     - `feuerthalen`
+    - `finsterhennen`
     - `fischingen`
     - `fislisbach`
     - `flawil`
@@ -990,6 +1000,7 @@ The collection stations must be available as CSV with the following structure:
     - `grub-ar`
     - `grueningen`
     - `gunzgen`
+    - `gurbrue`
     - `gurmels`
     - `gurtnellen`
     - `haegendorf`
@@ -1043,6 +1054,7 @@ The collection stations must be available as CSV with the following structure:
     - `koeniz`
     - `konolfingen`
     - `krauchthal`
+    - `kriechenwil`
     - `kriens`
     - `kuesnacht`
     - `la-chaux-de-fonds`
@@ -1124,6 +1136,7 @@ The collection stations must be available as CSV with the following structure:
     - `moutier`
     - `muenchenbuchsee`
     - `muenchenstein`
+    - `muenchenwiler`
     - `muenchwilen-tg`
     - `muensingen`
     - `muntelier`
@@ -1275,6 +1288,7 @@ The collection stations must be available as CSV with the following structure:
     - `sils-im-engadin`
     - `silvaplana`
     - `sirnach`
+    - `siselen`
     - `sisikon`
     - `solothurn`
     - `sonceboz-sombeval`
@@ -1321,6 +1335,7 @@ The collection stations must be available as CSV with the following structure:
     - `thusis`
     - `tobel-taegerschen`
     - `tramelan`
+    - `treiten`
     - `trimbach`
     - `trogen`
     - `truellikon`
@@ -2615,13 +2630,20 @@ The dates are icons in a day grid, red cells are replacement dates. The rules an
 Tafers publishes a yearly Abfallkalender as PDF per Ortsteil (Tafers, Alterswil, St. Antoni) on the [website](https://www.tafers.ch/_rtr/publikation_653926).
 The rules are in the config file [`tafers.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/tafers.yml), the stations come from the overview PDF («Wohin mit den Abfällen?») and `/abfallorte`.
 
-### Haldimann AG (Seebezirk)
+### Haldimann AG (Seebezirk and Bern)
 
-Municipalities: Courgevaux, Cressier (FR), Fräschels, Greng, Gurmels, Kerzers, Kleinbösingen, Meyriez, Misery-Courtion, Muntelier, Ried bei Kerzers.
+Municipalities (Fribourg): Courgevaux, Cressier (FR), Fräschels, Greng, Gurmels, Kerzers, Kleinbösingen, Meyriez, Misery-Courtion, Muntelier, Ried bei Kerzers.
+
+Municipalities (Bern): Ferenbalm, Finsterhennen, Gurbrü, Kriechenwil, Münchenwiler, Siselen, Treiten, Wileroltigen.
 
 [Haldimann AG](https://www.haldimannag.ch/removal-plans) in Murten collects the waste in the Seebezirk (Fribourg) and in neighbouring municipalities in the canton of Bern.
 Its portal `abfuhrplan.haldimannag.ch` creates a PDF per place and year. `csv/haldimann/haldimann.py` reads the positions of the symbols in the PDF and their meaning from the legend (with `pypdf`), an unknown symbol is an error.
 To add a municipality, add the id of the place (value in the form) to the script and create the config.
 Gurmels has one plan per village (area), including Ulmiz, which is part of Gurmels since 2026.
 
+In Ferenbalm, Finsterhennen, Gurbrü, Siselen, Treiten and Wileroltigen the portal only has the organic waste. The other dates are rules in the config, based on the
+[calendar of Gurbrü](https://www.gurbrue.ch/Leben-Wohnen/Abfallentsorgung/) and the pages of [Siselen](https://www.siselen.ch/verwaltung/dienstleistungen) and [Finsterhennen](https://finsterhennen.ch/entsorgung/hauskehricht).
+For Ferenbalm, Treiten and Wileroltigen there is no published source for 2027 yet, so **the dates for waste are missing**.
+
 The stations come from [recycling-map.ch](https://recycling-map.ch/), except the Multisammelstelle Chatoney for Meyriez and Greng ([website of Greng](https://www.greng.ch/de/informationen/abfallentsorgung)); plastic in Muntelier and Kerzers is taken from their website and leaflet.
+Finsterhennen and Siselen share one station, its list comes from the leaflet of the two municipalities. For Wileroltigen no station is known.

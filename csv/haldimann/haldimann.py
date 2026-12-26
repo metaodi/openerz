@@ -55,7 +55,9 @@ waste_type_map = {
     'Haushaltkehricht': 'waste',
     'Grüngut': 'organic',
     CHRISTMAS_TREE: 'organic',
+    'Grüngut - Extern': 'organic',  # monatliche Sammlung am Samstag (Kriechenwil)
     'Sperrgut': 'bulky_goods',
+    'Eisen': 'metal',
     'Sperrgut - Extern': 'bulky_goods',  # Mulde an einem Standort in der Gemeinde (Greng)
     'Häckseldienst': 'chipping_service',
     'Container Spülung': None,
@@ -67,8 +69,11 @@ waste_type_map = {
 municipalities = {
     'courgevaux': {'zip': '1796', 'tours': [{'location': 27}]},  # Gurwolf
     'cressier-fr': {'zip': '1785', 'tours': [{'location': 14}]},
+    'ferenbalm': {'zip': '3206', 'tours': [{'location': 17}]},
+    'finsterhennen': {'zip': '2577', 'tours': [{'location': 18}]},
     'fraeschels': {'zip': '3284', 'tours': [{'location': 20}]},
     'greng': {'zip': '3280', 'tours': [{'location': 24}]},
+    'gurbrue': {'zip': '3208', 'tours': [{'location': 25}]},
     'gurmels': {
         'zip': '3212',
         'tours': [
@@ -82,10 +87,15 @@ municipalities = {
     },
     'kerzers': {'zip': '3210', 'tours': [{'location': 32}]},
     'kleinboesingen': {'zip': '3213', 'tours': [{'location': 33}]},
+    'kriechenwil': {'zip': '3179', 'tours': [{'location': 34}]},
     'meyriez': {'zip': '3280', 'tours': [{'location': 39}]},  # Merlach
     'misery-courtion': {'zip': '1721', 'tours': [{'location': 42}]},
+    'muenchenwiler': {'zip': '1797', 'tours': [{'location': 47}]},
     'muntelier': {'zip': '3286', 'tours': [{'location': 43}]},
     'ried-bei-kerzers': {'zip': '3216', 'tours': [{'location': 49}]},  # Agriswil hat dieselben Termine
+    'siselen': {'zip': '2577', 'tours': [{'location': 52}]},
+    'treiten': {'zip': '3226', 'tours': [{'location': 105}]},
+    'wileroltigen': {'zip': '3207', 'tours': [{'location': 59}]},
 }
 
 
