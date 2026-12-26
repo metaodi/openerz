@@ -1,0 +1,51 @@
+region: gipf-oberfrick
+name: Gipf-Oberfrick
+canton: AG
+bfs: 4165
+zip: 5073
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gipf-Oberfrick, Bezirk Laufenburg.
+# Quellen: Entsorgungs-Kalender 2027 https://www.gipf-oberfrick.ch/_doc/7441657
+# Sammelstellen https://www.gipf-oberfrick.ch/abfallorte
+# Kehricht: Donnerstag; «Fällt ein Feiertag auf den Donnerstag, wird die Ersatz-Abfuhr publiziert.»
+# Für Auffahrt 6.5. und Fronleichnam 27.5. ist noch kein Ersatz publiziert (2026 jeweils am Freitag).
+# Grüngut-Hausabfuhr (P. Pfister AG, nach Gewicht): keine Daten publiziert, daher nicht erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+      description: "Bis 7.00 Uhr. Die Ersatzabfuhr für Auffahrt und Fronleichnam publiziert die Gemeinde separat"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+      description: "Kleinsperrgut bis 140 x 50 cm und 25 kg, mit zwei Gebührenmarken, zusammen mit dem Kehricht"
+
+  paper:
+    - schedule:
+        - 2027-03-23
+        - 2027-09-28
+      description: "Bis 7.00 Uhr, nur gebündelt und verschnürt"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-22
+        - 2027-04-26
+        - 2027-10-25
+        - 2027-11-22
+      description: "Häckseldienst, Anmeldung bis Donnerstag vorher bei der Gemeindekanzlei"
+
+  textile:
+    - schedule:
+        - 2027-01-11
+      description: "Annahme durch die Missionsgruppe, Abgabe bis 15.00 Uhr"
+      station: "Garage Pfarrhaus"
