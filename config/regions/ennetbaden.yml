@@ -1,0 +1,64 @@
+region: ennetbaden
+name: Ennetbaden
+canton: AG
+bfs: 4026
+zip: 5408
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Ennetbaden, Bezirk Baden.
+# Quelle: Entsorgungskalender 2027 (PDF, von Hand geladen: Website sperrt Zugriffe aus der Cloud)
+#   https://www.ennetbaden.ch/fileadmin/gemeinde-ennetbaden/00_website/07_Verwaltung/Abfallkalender2027.pdf
+# Kehricht und Sperrgut: Freitag, Neujahr -> Do 31.12.2026, Karfreitag -> Sa 27.3.2027.
+# Der Kalender nennt für das Grüngut zusätzlich den 4.1. und 18.1.2028.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+        - 2026-12-31  # statt Neujahr
+        - 2027-03-27  # statt Karfreitag
+      exclude: &feiertage
+        - 2027-01-01
+        - 2027-03-26
+      description: "Bis 7.00 Uhr, Säcke erst am Sammeltag bereitstellen. Neophyten gratis in Spezialsäcken"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      description: "Sperrgut ohne Metallteile mit Gebührenmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-07
+        - 2027-12-21
+      description: "Bis 7.00 Uhr in grünen Containern oder Komposteimern mit Deckel, Bündel bis 120 cm und 25 kg. Weihnachtsbäume gratis"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-13
+        - 2027-08-14
+        - 2027-11-27
+      description: "Papier und Karton bis 7.00 Uhr an den üblichen Kehrichtstandplätzen, separate Bündel bis 8 kg"
+
+  cardboard: *papier
+
+  textile:
+    - schedule:
+        - 2027-04-30
+        - 2027-05-03
+        - 2027-05-04
+      description: "Altkleider und Schuhe, Strassensammlung in den verteilten Säcken"
+
+  chipping_service:
+    - schedule:
+        - 2027-01-20
+        - 2027-03-24
+        - 2027-09-01
+        - 2027-11-10
+      description: "Ab 7.00 Uhr, Baum- und Strauchschnitt bis 15 cm Astdicke, bis 10 Minuten gratis"

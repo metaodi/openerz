@@ -646,3 +646,5 @@ docs/**/*.quarto_ipynb
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
 !csv/sins/sins_stationen.csv
+!csv/oberrohrdorf/oberrohrdorf_stationen.csv
+!csv/ennetbaden/ennetbaden_stationen.csv

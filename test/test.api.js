@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(767);
-            response.result.result.length.should.equal(767);
+            response.result._metadata.total_count.should.equal(769);
+            response.result.result.length.should.equal(769);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -416,6 +416,7 @@ describe('make sure the server is running (test.api)', function() {
                 'emmetten',
                 'endingen',
                 'engelberg',
+                'ennetbaden',
                 'ennetbuergen',
                 'ennetmoos',
                 'erlen',
@@ -697,6 +698,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberkirch',
                 'oberrieden',
                 'oberriet',
+                'oberrohrdorf',
                 'obersiggenthal',
                 'oberuzwil',
                 'oberwil-bl',
