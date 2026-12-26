@@ -578,3 +578,6 @@ docs/**/*.quarto_ipynb
 !csv/oensingen/oensingen_stationen.csv
 !csv/egerkingen/egerkingen_stationen.csv
 !csv/niedergoesgen/niedergoesgen_stationen.csv
+!csv/wangen-bei-olten/wangen-bei-olten_stationen.csv
+!csv/obergoesgen/obergoesgen_stationen.csv
+!csv/wolfwil/wolfwil_stationen.csv

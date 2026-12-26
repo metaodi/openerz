@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"wangen-bei-olten",4612,"Am Kreuzbach",False,True,True,True,True,False,False,False,False,False,False,False,"Mo-Fr 08.00-12.00 und 13.00-19.00, Sa 08.00-12.00 und 13.00-17.00 Uhr (Alu, Stahlblech, Glas, Textilien)"
+"wangen-bei-olten",4612,"Danzmatt / Bärenzunft",False,True,True,False,True,False,False,False,False,False,False,False,"Mo-Fr 08.00-12.00 und 13.00-19.00, Sa 08.00-12.00 und 13.00-17.00 Uhr (Alu, Stahlblech, Glas)"
+"wangen-bei-olten",4612,"Bahnhofplatz",False,True,True,True,True,False,False,False,False,False,False,False,"Mo-Fr 08.00-12.00 und 13.00-19.00, Sa 08.00-12.00 und 13.00-17.00 Uhr (Alu, Stahlblech, Glas, Textilien)"
+"wangen-bei-olten",4612,"Werkhof",False,False,False,False,False,False,False,False,False,False,False,True,"Beim Velounterstand: Kunststoffsammelsäcke (Plastik und Getränkekartons). Sonderabfälle nur am Sammeltag"
+"wangen-bei-olten",4612,"Landi",False,False,False,True,False,False,False,False,False,True,True,False,"Textilien, Batterien, PET (Top Shop), Elektrogeräte, Leuchtmittel"
