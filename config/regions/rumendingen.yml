@@ -1,0 +1,52 @@
+region: rumendingen
+name: Rumendingen
+canton: BE
+bfs: 421
+zip: 3472
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rumendingen (PLZ 3472). Entsorger im Auftrag der Gemeinde: Schwendimann AG.
+# Quellen (abgerufen am 26.12.2026):
+# - Abfallkalender 2027: https://www.rumendingen.ch/_doc/7425943
+# - Abfallmerkblatt 2027: https://www.rumendingen.ch/_doc/7425949
+# - https://schwendimann.ch/entsorgung-rumendingen/
+# Kehricht jeden zweiten Dienstag, Papier zweimal (Schulsammlung). Karton und Elektrogeräte: Annahme in der
+# Multisammelstelle Bleumatte in Wynigen (Nachbargemeinde), dort auch Glas, Metall usw.; keine eigene Sammelstelle.
+# Nicht erfasst: Repair-Café (20.3., 16.10.). Sperrgut nur über private Recyclingfirmen.
+collections:
+  waste:
+    - description: "Bis 7.00 Uhr im Container an der Abfuhrroute"
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05 until 2027-12-21
+
+  paper:
+    - description: "Schulsammlung, sauber gebündelt an der Abfuhrroute"
+      schedule:
+        - 2027-04-28
+        - 2027-10-29
+
+  cardboard:
+    - station: "Bleumatte beim Werkhof, Kappelenstrasse 24, 3472 Wynigen"
+      description: "Annahme Karton 9.00-11.00 Uhr"
+      schedule:
+        - 2027-01-16
+        - 2027-05-08
+        - 2027-08-28
+    - station: "Bleumatte beim Werkhof, Kappelenstrasse 24, 3472 Wynigen"
+      description: "Annahme Karton 13.00-15.00 Uhr"
+      schedule:
+        - 2027-03-03
+        - 2027-06-23
+        - 2027-10-27
+
+  special:
+    - station: "Bleumatte beim Werkhof, Kappelenstrasse 24, 3472 Wynigen"
+      description: "Annahme Haushalt-, Kühl- und Elektronikgeräte 13.00-15.00 Uhr"
+      schedule:
+        - 2027-03-03
+    - station: "Bleumatte beim Werkhof, Kappelenstrasse 24, 3472 Wynigen"
+      description: "Annahme Haushalt-, Kühl- und Elektronikgeräte 9.00-11.00 Uhr"
+      schedule:
+        - 2027-08-28
