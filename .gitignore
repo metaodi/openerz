@@ -580,3 +580,5 @@ docs/**/*.quarto_ipynb
 !csv/steinach/steinach_stationen.csv
 !csv/kaltbrunn/kaltbrunn_stationen.csv
 !csv/schmerikon/schmerikon_stationen.csv
+!csv/benken-sg/benken-sg_stationen.csv
+!csv/gommiswald/gommiswald_stationen.csv
