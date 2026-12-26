@@ -1,0 +1,65 @@
+region: othmarsingen
+name: Othmarsingen
+canton: AG
+bfs: 4205
+zip: 5504
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Othmarsingen, Bezirk Lenzburg.
+# Quelle: «Abfuhr und Entsorgung 2027» (PDF, 1 Seite), https://www.othmarsingen.ch/online-schalter/163012/download
+# Kehricht jeden Freitag; Ausnahmen 1.1. -> Do 31.12.2026 (deshalb beginnt start_date früher) und 26.3. -> Sa 27.3.
+# Küchenabfälle/Grüngut jeden 2. Montag (Einzeldaten aus der Quelle, Di 30.3. statt Ostermontag).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2026-12-31  # statt Neujahr
+        - 2027-03-27  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Ab 11.00 Uhr, am Sammeltag bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+        - 2026-12-31  # statt Neujahr
+        - 2027-03-27  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Brennbares Kleinsperrgut, 1 Gebührenmarke pro 8 kg, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+      description: "Küchenabfälle und Grüngut ab 12.00 Uhr; Weihnachtsbäume gratis"
+    - schedule:
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-30
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      description: "Küchenabfälle und Grüngut ab 12.00 Uhr"
