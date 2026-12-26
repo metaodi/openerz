@@ -75,6 +75,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bettwiesen`
     - `bever`
     - `biasca`
+    - `bichelsee-balterswil`
     - `biel`
     - `bioggio`
     - `birmensdorf`
@@ -780,6 +781,7 @@ The collection stations must be available as CSV with the following structure:
     - `bettlach`
     - `bettwiesen`
     - `bever`
+    - `bichelsee-balterswil`
     - `biel`
     - `bioggio`
     - `birmensdorf`
@@ -2329,6 +2331,7 @@ The data is transferred manually into rules in one config file per municipality:
 `waengi`, `wilen-tg` (area `Ägelsee` only on the first Wednesday of the month) and `wuppenau` (hamlets every other week).
 The stations are taken from the page «gezielt abliefern» of the Abfall-Agenda (`<region>_stationen.csv`).
 `aadorf` (still with a weekly street collection of household waste), `eschlikon`, `fischingen` and `muenchwilen-tg` use the same layout, their Abfall-Agenden 2027 are linked on [zab.ch/sammelstellen](https://zab.ch/sammelstellen/).
+`bichelsee-balterswil` ([Abfall-Agenda 2027](https://www.bichelsee-balterswil.ch/public/upload/assets/6554/Abfall-Agenda%202027.pdf), also on zab.ch) has the bulky goods tour on Thursday, in the area `Ifwil` on Tuesday, and since 2027 a collection of organic waste. The website of the municipality blocks automated requests (403).
 
 ### Stations of Dietlikon, Bülach, Höri, Nürensdorf, Rorbas, Kloten, Erlenbach, Herrliberg, Männedorf, Stäfa, Uetikon am See, Wallisellen, Hochfelden, Glarus, Glarus Nord, Glarus Süd, Glattfelden, Wil ZH, Schöfflisdorf, Unterengstringen, Schlieren, Oberengstringen, Birmensdorf, Urdorf, Volketswil, Schwerzenbach, Wollerau, Freienbach, Lufingen, Oberembrach, Opfikon, Feuerthalen, Dachsen, Buch am Irchel, Henggart, Stallikon, Wettswil am Albis, Rifferswil, Bonstetten, Wald ZH, Hinwil, Zollikon, Wettingen, Olten, Hägendorf, Starrkirch-Wil, Gunzgen, Schönenwerd, Däniken, Kappel (SO), Dulliken, Fulenbach, Rickenbach (SO), Lostorf, Zuchwil, Bettlach, Gerlafingen, Breitenbach and Solothurn
 

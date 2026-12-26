@@ -575,3 +575,4 @@ docs/**/*.quarto_ipynb
 !csv/kirchlindach/kirchlindach_stationen.csv
 !csv/mattstetten/mattstetten_stationen.csv
 !csv/meikirch/meikirch_stationen.csv
+!csv/bichelsee-balterswil/bichelsee-balterswil_stationen.csv
