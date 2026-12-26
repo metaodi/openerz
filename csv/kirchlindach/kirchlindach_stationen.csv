@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"kirchlindach",3038,"Schulhaus Kirchlindach",False,True,True,False,True,,,,,,,,"Schulhaus Kirchlindach, 3038 Kirchlindach. Altglas und Konservendosen"
+"kirchlindach",3038,"Feuerweiher Oberlindach",False,True,True,False,True,,,,,,,,"Feuerweiher, Oberlindach, 3038 Kirchlindach. Altglas und Konservendosen"
+"kirchlindach",3037,"Altes Schulhaus Herrenschwanden",False,True,True,False,True,,,,,,,,"Altes Schulhaus, 3037 Herrenschwanden. Altglas und Konservendosen"
+"kirchlindach",3037,"Postautohaltestelle Thalmatt",False,True,False,False,False,,,,,,,,"Postautohaltestelle Thalmatt, 3037 Herrenschwanden. Nur Altglas"
