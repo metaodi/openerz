@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"grub-ar",9035,"Beim Dorfladen Dorf 340",True,True,True,True,"Dorf 340, 9035 Grub AR"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"grub-ar",9035,"Beim Dorfladen Dorf 340",True,True,True,True,True,False,False,False,False,False,False,False,"Dorf 340, 9035 Grub AR"

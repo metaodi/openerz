@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"unterschaechen",6465,"Schulhausplatz Dorfstrasse",True,True,True,True,"Dorfstrasse, 6465 Unterschächen"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"unterschaechen",6465,"Schulhausplatz Dorfstrasse",True,True,True,True,True,False,False,False,False,False,True,False,"Dorfstrasse, 6465 Unterschächen"

@@ -1,4 +1,4 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"eggersriet",9034,"Container beim Bauamtsmagazin Heidenerstrasse 29",True,False,False,True,"Heidenerstrasse 29, 9034 Eggersriet"
-"eggersriet",9034,"Gegenüber Gemeindehaus Obere Zelgstrasse",False,True,True,False,"Obere Zelgstrasse, 9034 Eggersriet"
-"eggersriet",9036,"Gruberhof",False,True,True,False,"Gruberhof, 9036 Grub SG"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"eggersriet",9034,"Container beim Bauamtsmagazin Heidenerstrasse 29",True,False,False,True,False,False,False,False,False,False,True,False,"Heidenerstrasse 29, 9034 Eggersriet"
+"eggersriet",9034,"Gegenüber Gemeindehaus Obere Zelgstrasse",False,True,True,False,True,False,False,False,False,False,False,False,"Obere Zelgstrasse, 9034 Eggersriet"
+"eggersriet",9036,"Gruberhof",False,True,True,False,True,False,False,False,False,False,True,False,"Gruberhof, 9036 Grub SG"

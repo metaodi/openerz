@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"romont-fr",1680,"Déchèterie Déchetterie communale",True,True,True,True,"Déchèterie, bei Route de Massonnens 4a, Romont (FR) (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"romont-fr",1680,"Déchèterie Déchetterie communale",True,True,True,True,True,True,False,False,True,True,False,False,"Déchèterie, bei Route de Massonnens 4a, Romont (FR) (Aluminium et boîtes de conserve, Déchets compostables ménagers, Déchets de jardin, Ferraille (objets métalliques), Huiles minérales et végétales, PET, Textiles et chaussures, Verre)"

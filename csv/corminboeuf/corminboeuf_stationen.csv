@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"corminboeuf",1720,"Déchetterie Route Jo-Siffert",True,True,True,True,"Déchetterie (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"corminboeuf",1720,"Déchetterie Route Jo-Siffert",True,True,True,True,True,True,True,True,True,True,False,False,"Déchetterie (Aluminium et boîtes de conserve, Carton propre, Déchets compostables ménagers, Déchets de jardin, Ferraille (objets métalliques), Gazon, Huiles minérales et végétales, PET, Papier et carton, Textiles et chaussures, Verre)"

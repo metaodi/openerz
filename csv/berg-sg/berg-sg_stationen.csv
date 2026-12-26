@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"berg-sg",9305,"Beim Dorfladen",True,True,True,False,"9305 Berg SG"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"berg-sg",9305,"Beim Dorfladen",True,True,True,False,True,False,False,False,False,False,False,False,"9305 Berg SG"

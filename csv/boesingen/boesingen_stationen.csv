@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"boesingen",3178,"Déchèterie Sammelstelle ""Mehrzweckgebäude""",False,True,True,True,"Déchèterie, bei Fendringenstrasse 9e, Bösingen (Ferraille (objets métalliques), Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"boesingen",3178,"Déchèterie Sammelstelle ""Mehrzweckgebäude""",True,True,True,True,True,True,True,True,True,False,True,True,"Déchèterie, bei Fendringenstrasse 9e, Bösingen (Aluminium, Autres déchets plastiques (objet), Déchets compostables ménagers, Ferraille (objets métalliques), Huiles minérales, Huiles végétales, Papier et carton, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

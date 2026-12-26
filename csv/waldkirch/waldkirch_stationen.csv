@@ -1,4 +1,4 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"waldkirch",9304,"Depot Bernhardzell Dickenweg",False,True,True,True,"Dickenweg, 9304 Bernhardzell"
-"waldkirch",9205,"Sammelstelle bei Werkhof Bernhardzellerstrasse 59",False,True,True,True,"Bernhardzellerstrasse 59, 9205 Waldkirch"
-"waldkirch",9205,"Werkhof Bernhardzellerstrasse 59",True,False,True,False,"Bernhardzellerstrasse 59, 9205 Waldkirch"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"waldkirch",9304,"Depot Bernhardzell Dickenweg",False,True,True,True,True,False,False,False,False,False,False,False,"Dickenweg, 9304 Bernhardzell"
+"waldkirch",9205,"Sammelstelle bei Werkhof Bernhardzellerstrasse 59",False,True,True,True,True,False,False,False,False,False,False,False,"Bernhardzellerstrasse 59, 9205 Waldkirch"
+"waldkirch",9205,"Werkhof Bernhardzellerstrasse 59",True,False,True,False,False,True,False,False,False,False,False,False,"Bernhardzellerstrasse 59, 9205 Waldkirch"

@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"haeggenschwil",9312,"Werkhof",True,True,True,True,"9312 Häggenschwil"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"haeggenschwil",9312,"Werkhof",True,True,True,True,True,False,False,False,False,False,False,False,"9312 Häggenschwil"

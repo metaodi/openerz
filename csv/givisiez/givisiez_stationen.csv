@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"givisiez",1763,"Déchetterie Déchetterie de Givisiez",True,True,True,True,"Déchetterie, bei Pont de Chantemerle 1c, Granges-Paccot (Ferraille (objets métalliques), Huiles minérales et végétales, Textiles et chaussures, Verre)"
-"givisiez",1762,"Eco-point Thommen SA",False,False,True,False,"Eco-point (Ferraille (objets métalliques))"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"givisiez",1763,"Déchetterie Déchetterie de Givisiez",True,True,True,True,True,True,True,True,True,True,True,True,"Déchetterie, bei Pont de Chantemerle 1, Granges-Paccot (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), Carton propre, Déchets compostables ménagers, Déchets de jardin, Ferraille (objets métalliques), Flacons en plastique avec bouchon, Gazon, Huiles minérales et végétales, PET, Papier et carton, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"
+"givisiez",1762,"Eco-point Thommen SA",False,False,True,False,False,True,False,False,False,False,False,False,"Eco-point (Ferraille (objets métalliques))"

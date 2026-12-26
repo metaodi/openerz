@@ -1248,6 +1248,13 @@ The collection stations must be available as CSV with the following structure:
 7. `textile`
     - `true`
     - `false`
+8. Further types: `cans` (aluminium, tinplate), `scrap_metal`, `paper`, `cardboard`, `organic`, `pet`, `batteries`, `plastic`
+    - `true`
+    - `false`, only if the source rules it out or has a complete list of the accepted materials
+    - empty (or no such column): unknown
+9. `description`
+
+`metal` is the umbrella term of `cans` and `scrap_metal`: it is `true` if one of them is `true`.
 
 
 ## Municipalities
@@ -1715,7 +1722,7 @@ Municipalities: La Chaux-de-Fonds, Villars-sur-Glâne, Marly, Düdingen, Mont-Vu
 `csv/memodechets/memodechets.py` reads the zones of a municipality from its street list (`/Main/Streets`), the tour of every zone from its page (`/Main/Logo/<id>`) and the dates from the JSON of the tour (`/Main/Tournees/<id>`, holidays are ignored).
 To add a municipality, an entry in the dict `municipalities` of the script and a config with `cache:` are enough (further waste types may need an entry in `waste_type_map`). Municipalities without a street list or with several entries (e.g. Le Locle and Les Brenets, Moutier Quartier 1/2, Düdingen with four tours) list their tours explicitly (`tours`: page, area, zip, ignored waste types, area per weekday).
 The check of all MEMODéchets entries for 2027 is noted per municipality in `research/gemeinden.csv`; Bex, Lucens and Romanel-sur-Lausanne are not integrated because their data does not match the PDF of the municipality.
-In La Chaux-de-Fonds the household waste goes into underground containers, so only organic waste, paper and cardboard are collected door to door (zones A–K). The collection stations of all MEMODéchets regions come from the map of MEMODéchets (`csv/memodechets/memodechets_stationen.py`, only places within the municipality, zip codes from swisstopo).
+In La Chaux-de-Fonds the household waste goes into underground containers, so only organic waste, paper and cardboard are collected door to door (zones A–K). The collection stations of all MEMODéchets regions come from the map of MEMODéchets (`csv/memodechets/memodechets_stationen.py`, only places within the municipality, zip codes from swisstopo). Points for organic waste only (mostly containers along the streets, e.g. in Plaffeien and Lajoux) are skipped.
 
 Some tours carry an annotation (`annotation`) with the area they apply to (e.g. Ueberstorf «Hostettle»); Murten has duplicate tours in German and French (the German one is used); type 11 «Papier et carton» yields both paper and cardboard. Several entries also list opening hours of a déchèterie or a skip (e.g. Sorens, Vaulruz, Morlon, Marsens); they are not collections and are ignored with `skip_types`. Some municipalities collect household waste only in containers or Moloks, so MEMODéchets has no door-to-door household waste for them (e.g. Tramelan, Valbirse, Porrentruy, Eschert, Romont BE, Develier). Stations of municipalities whose déchèterie belongs to the association and lies in another municipality are taken without the BFS filter (e.g. Granges-Paccot, Givisiez, Morlon, Pierrafortscha, Vallon, Brot-Plamboz). The tour option `type_map` maps a type only for one tour: in Loveresse the weekly «Conteneur 800 litres» is the household waste. In Giffers, Tentlingen, Rechthalten and Rochefort the branch collections (types «Souche et tronc d'arbre» or «Déchets de jardin») are mapped to `chipping_service`. In Val Terbi only the first bulky goods collection of 2027 was published in December 2026. For Perrefitte, Belprahon and Cormoret (Village) MEMODéchets lists no household waste. Not integrated (see `research/gemeinden.csv`): Laténa (tour incomplete), Saignelégier (mixed localities), Marsens, Billens-Hennens, La Côte-aux-Fées, Pleigne, Courchavon (no regular collection), Delémont, Haute-Sorne, Courrendlin (dates only until March 2027) and the municipalities whose waste types end early in the year.
 
@@ -2169,7 +2176,7 @@ The feeds only contain dates from today on (the first dates of 2027 are already 
 Steinach has no categories in the app yet and is not included, in Gais the feeds of two areas have no dates yet.
 
 The map of the app has no collection points (the category «Sammelstellen» is empty in all municipalities), the stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `a-region_stationen.py` (run manually).
-The municipal collection points with oil, glass, metal or textiles are assigned to the region by the community of the point. The list may be incomplete (e.g. the Giftsammelstelle in Trogen has none of these materials, Oberegg is not part of the regions).
+The municipal collection points with at least one of the station types (mapping of the materials in `openerzpy/stations.py`) are assigned to the region by the community of the point. The list may be incomplete (e.g. the Giftsammelstelle in Trogen has none of these materials, Oberegg is not part of the regions).
 
 ### ZAKU (Kanton Uri)
 
@@ -2248,7 +2255,7 @@ To keep the cache small, these regions cache the calendar per tour (`cache: cale
 `csv/<region>/<region>.csv` (one row per street) is generated from both, the refresh workflow compares `<region>_tours.csv` and `<region>_areas.csv` with the cache (see `compare_data.py`).
 
 The stations are taken from [recycling-map.ch](https://recycling-map.ch/), which REAL refers to for its collection points, with the script `real_stationen.py` (run manually).
-According to the [Merkblatt Ökihöfe](https://real-luzern.ch/wp-content/uploads/2025/06/Merkblatt_Oekihoefe_REAL_2025.pdf) all Ökihöfe and the Recyclingcenter Ibach take oil, glass, metal and textiles.
+According to the [Merkblatt Ökihöfe](https://real-luzern.ch/wp-content/uploads/2025/06/Merkblatt_Oekihoefe_REAL_2025.pdf) all Ökihöfe and the Recyclingcenter Ibach take oil, glass, metal and textiles. The other types are only set if they are listed on recycling-map.ch, otherwise they stay empty (unknown).
 
 ### ZEBA (Kanton Zug)
 

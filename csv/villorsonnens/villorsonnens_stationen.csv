@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"villorsonnens",1694,"Déchetterie Déchetterie Champbovon",True,True,True,False,"Déchetterie (Aluminium et boîtes de conserve, Ferraille (objets métalliques), Huiles minérales et végétales, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"villorsonnens",1694,"Déchetterie Déchetterie Champbovon",True,True,True,False,True,True,True,True,False,True,True,False,"Déchetterie (Aluminium et boîtes de conserve, Boîtes de conserve (fer-blanc / tôle d’acier), Ferraille (objets métalliques), Huiles minérales et végétales, PET, Papier et carton, Piles, batteries et accumulateurs, Verre)"

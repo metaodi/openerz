@@ -1,3 +1,4 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"les-breuleux",2345,"Eco-point Centre",False,True,False,False,"Eco-point, bei Rue des Esserts 7b, Les Breuleux (Verre)"
-"les-breuleux",2345,"Eco-point Les Vacheries",True,True,False,True,"Eco-point, bei Rue des Vacheries 13, Les Breuleux (Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"les-breuleux",2345,"Eco-point Centre",False,True,True,False,True,False,True,False,False,False,True,False,"Eco-point, bei Rue des Esserts 7b, Les Breuleux (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), Papier, Piles, batteries et accumulateurs, Verre)"
+"les-breuleux",2345,"Eco-point Les Vacheries",True,True,True,True,True,False,True,True,False,False,True,False,"Eco-point, bei Rue des Vacheries 13, Les Breuleux (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), Carton propre, Huiles minérales et végétales, Papier, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"
+"les-breuleux",2345,"Eco-point Magasin COOP",False,False,False,False,False,False,False,False,False,True,True,True,"Eco-point, bei Rue de la Gare 24, Les Breuleux (Flacons en plastique avec bouchon, PET, Piles, batteries et accumulateurs)"

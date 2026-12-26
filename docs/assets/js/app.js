@@ -833,7 +833,9 @@
         }
     }
 
-    var STATION_KINDS = [['glass', 'Glas'], ['metal', 'Metall'], ['oil', 'Altöl'], ['textile', 'Textilien']];
+    var STATION_KINDS = [['glass', 'Glas'], ['cans', 'Alu/Dosen'], ['scrap_metal', 'Altmetall'], ['metal', 'Metall'],
+        ['oil', 'Altöl'], ['textile', 'Textilien'], ['paper', 'Papier'], ['cardboard', 'Karton'], ['pet', 'PET'],
+        ['plastic', 'Kunststoff'], ['batteries', 'Batterien'], ['organic', 'Grüngut']];
     var STATIONS_SHOWN = 12;
 
     // page of a municipality: collection stations (Sammelstellen) of the region
@@ -845,7 +847,11 @@
                 var rows = data.result || [];
                 if (!rows.length) { return; }
                 list.innerHTML = rows.map(function (r, i) {
-                    var kinds = STATION_KINDS.filter(function (k) { return r.kind && r.kind[k[0]]; });
+                    var kinds = STATION_KINDS.filter(function (k) {
+                        // «Metall» only if it is not known which kind of metal
+                        if ('metal' === k[0] && r.kind && (r.kind.cans || r.kind.scrap_metal)) { return false; }
+                        return r.kind && r.kind[k[0]];
+                    });
                     return '<li class="station"' + (i >= STATIONS_SHOWN ? ' hidden' : '') + '><strong>' + esc(r.name) +
                         '</strong>' + (r.description ? '<span class="muted small">' + esc(r.description) + '</span>' : '') +
                         '<span class="station__kinds">' + kinds.map(function (k) {

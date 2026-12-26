@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"champoz",2735,"Eco-point Hangar des pompes",True,True,True,False,"Eco-point, bei Clos Vautier 24, Champoz (Aluminium et boîtes de conserve, Huiles minérales et végétales, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"champoz",2735,"Eco-point Hangar des pompes",True,True,True,False,True,False,True,False,False,True,False,False,"Eco-point, bei Clos Vautier 24, Champoz (Aluminium et boîtes de conserve, Huiles minérales et végétales, PET, Papier en vrac, Verre)"

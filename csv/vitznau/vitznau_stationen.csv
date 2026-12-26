@@ -1,4 +1,4 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"vitznau",6354,"Camping Altdorfstrasse",False,True,True,False,"Altdorfstrasse, 6354 Vitznau"
-"vitznau",6354,"Parkhotel Seestrasse",False,True,True,False,"Seestrasse, 6354 Vitznau"
-"vitznau",6354,"Schulhaus Zihl",False,True,True,True,"Zihl, 6354 Vitznau"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"vitznau",6354,"Camping Altdorfstrasse",False,True,True,False,True,False,False,False,False,False,False,False,"Altdorfstrasse, 6354 Vitznau"
+"vitznau",6354,"Parkhotel Seestrasse",False,True,True,False,True,False,False,False,False,False,False,False,"Seestrasse, 6354 Vitznau"
+"vitznau",6354,"Schulhaus Zihl",False,True,True,True,True,False,False,False,False,False,True,False,"Zihl, 6354 Vitznau"
