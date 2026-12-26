@@ -533,3 +533,4 @@ docs/**/*.quarto_ipynb
 !csv/fischingen/fischingen_stationen.csv
 !csv/muenchwilen-tg/muenchwilen-tg_stationen.csv
 !csv/stettlen/stettlen_stationen.csv
+!csv/roggwil-be/roggwil-be_stationen.csv
