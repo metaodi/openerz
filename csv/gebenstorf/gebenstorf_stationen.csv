@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"gebenstorf",5412,"Sammelstelle Wiesenstrasse",True,True,True,True,True,False,False,False,False,True,False,False,"Wiesenstrasse, bei den Technischen Werken. Mo-Sa 7.00-20.00 Uhr, nicht an Feiertagen. Altöl bis 10 Liter, auch Nespresso-Kapseln"
+"gebenstorf",5412,"Sammelstelle Schulstrasse",False,True,True,True,True,False,False,False,False,False,False,False,"Schulstrasse, beim Kornweg. Mo-Sa 7.00-20.00 Uhr, nicht an Feiertagen"
+"gebenstorf",5412,"Sammelstelle Unterriedenstrasse",False,True,True,False,True,False,False,False,False,False,False,False,"Unterriedenstrasse. Mo-Sa 7.00-20.00 Uhr, nicht an Feiertagen"

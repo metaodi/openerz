@@ -6,13 +6,13 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 231 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 232 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Berikon, Bremgarten, Brugg, Buchs, Dintikon, Endingen, Erlinsbach, Fahrwangen, Fislisbach,
-  Gipf-Oberfrick, Hägglingen, Kaiseraugst, Klingnau, Leuggern, Mägenwil, Mellingen, Menziken, Möhlin, Möriken-Wildegg,
-  Neuenhof, Niederlenz, Oberentfelden, Obersiggenthal, Oftringen, Othmarsingen, Reinach, Rheinfelden, Rothrist,
-  Rupperswil, Safenwil, Sarmenstorf, Schafisheim, Spreitenbach, Suhr, Villigen, Villmergen, Wallbach, Windisch,
-  Würenlingen, Würenlos, Zeiningen, Zofingen, Zurzach
+  Gebenstorf, Gipf-Oberfrick, Hägglingen, Kaiseraugst, Klingnau, Leuggern, Mägenwil, Mellingen, Menziken, Möhlin,
+  Möriken-Wildegg, Neuenhof, Niederlenz, Oberentfelden, Obersiggenthal, Oftringen, Othmarsingen, Reinach, Rheinfelden,
+  Rothrist, Rupperswil, Safenwil, Sarmenstorf, Schafisheim, Spreitenbach, Suhr, Villigen, Villmergen, Wallbach,
+  Windisch, Würenlingen, Würenlos, Zeiningen, Zofingen, Zurzach
 - **Basel-Landschaft:** Münchenstein, Pratteln
 - **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Ersigen,
   Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Heimberg, Hindelbank, Huttwil, Iffwil, Ins, Interlaken,
