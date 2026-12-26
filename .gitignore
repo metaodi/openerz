@@ -562,3 +562,4 @@ docs/**/*.quarto_ipynb
 !csv/wallbach/wallbach_stationen.csv
 !csv/zeiningen/zeiningen_stationen.csv
 !csv/kaltbrunn/kaltbrunn_stationen.csv
+!csv/schmerikon/schmerikon_stationen.csv
