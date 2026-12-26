@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"benken-sg",8717,"Entsorgungspark Mahr",True,True,True,True,True,True,True,True,True,True,True,True,"Stationsstrasse 10, 8717 Benken (H. Mahr AG; unter anderem Altmetall, Karton, Kunststoff und Grüngut gebührenpflichtig)"
+"benken-sg",8717,"Container Bushaltestelle Dorf",,,,True,,,,,,,,,"Altkleider-Container, Bushaltestelle Dorf, 8717 Benken"
+"benken-sg",8717,"Container Parkplatz Giessen",,,,True,,,,,,,,,"Altkleider-Container, Parkplatz Giessen, 8717 Benken"

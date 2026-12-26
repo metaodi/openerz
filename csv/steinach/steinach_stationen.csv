@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"steinach",9323,"Sammelstelle Feuerwehrdepot",True,True,True,True,True,False,False,False,False,False,True,True,"Werftstrasse 4. Alu, Konservendosen, Speise- und Motorenöl, Kunststoff (Kuh-Bag); Glas: Mo-Fr 08.00-12.00 und 13.30-18.30, Sa 09.00-12.00 Uhr"
+"steinach",9323,"Feuerwehrdepot Obersteinach",False,True,False,True,False,False,False,False,False,False,False,False,"Aachweg 6, Obersteinach. Glas (Mo-Fr 08.00-12.00 und 13.30-18.30, Sa 09.00-12.00 Uhr) und Textilien"

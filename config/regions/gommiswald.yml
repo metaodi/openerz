@@ -1,0 +1,128 @@
+region: gommiswald
+name: Gommiswald
+canton: SG
+bfs: 3341
+area_label: Gebiet
+places: [Uetliburg, Ernetschwil, Gebertingen, Ricken, Rieden]
+zip: 8737
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gommiswald, Entsorgungsseite der Gemeinde mit den Angaben 2027 (abgerufen 26.12.2026).
+# Quelle: https://gommiswald.ch/infos/entsorgung/
+# Kehricht und Sperrgut «jeden Dienstag»; 2027 fällt kein Feiertag auf einen Dienstag.
+# Grüngut: Termine je Gebiet wie publiziert (inkl. verschobener Daten), Christbäume mit der ersten Abfuhr.
+collections:
+  waste:
+    - area: Gommiswald-Uetliburg
+      schedule:
+        - weekly every Tuesday
+      description: "Kehricht in gebührenpflichtigen Säcken oder Containern mit Gebührenmarke"
+    - area: Ernetschwil-Gebertingen-Ricken-Rieden
+      schedule:
+        - weekly every Tuesday
+      description: "Kehricht in gebührenpflichtigen Säcken oder Containern mit Gebührenmarke"
+
+  bulky_goods:
+    - area: Gommiswald-Uetliburg
+      schedule:
+        - weekly every Tuesday
+      description: "Brennbares Sperrgut mit Sperrgutmarke in Bündeln, max. 40 x 60 x 150 cm und 30 kg, keine Elektrogeräte"
+    - area: Ernetschwil-Gebertingen-Ricken-Rieden
+      schedule:
+        - weekly every Tuesday
+      description: "Brennbares Sperrgut mit Sperrgutmarke in Bündeln, max. 40 x 60 x 150 cm und 30 kg, keine Elektrogeräte"
+
+  organic:
+    - area: Gommiswald-Uetliburg
+      schedule:
+        - 2027-01-11
+      description: "Garten- und Küchenabfälle, mit Gebührenmarke oder Jahresvignette. Mit Christbäumen (kostenlos)"
+    - area: Gommiswald-Uetliburg
+      schedule:
+        - 2027-02-08
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-13
+        - 2027-05-31
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-05
+        - 2027-11-15
+        - 2027-12-13
+      description: "Garten- und Küchenabfälle, mit Gebührenmarke oder Jahresvignette"
+    - area: Ernetschwil-Gebertingen-Ricken-Rieden
+      schedule:
+        - 2027-01-14
+      description: "Garten- und Küchenabfälle, mit Gebührenmarke oder Jahresvignette. Mit Christbäumen (kostenlos)"
+    - area: Ernetschwil-Gebertingen-Ricken-Rieden
+      schedule:
+        - 2027-02-11
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-06-03
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-16
+      description: "Garten- und Küchenabfälle, mit Gebührenmarke oder Jahresvignette"
+
+  paper:
+    - area: Gommiswald-Uetliburg
+      schedule: &papier
+        - 2027-04-17
+        - 2027-10-23
+      description: "Altpapiersammlung durch Vereine: gebündelt an den Kehrichtsammelplätzen, kein Karton"
+    - area: Ernetschwil-Gebertingen-Ricken-Rieden
+      schedule: *papier
+      description: "Altpapiersammlung durch Vereine: gebündelt an den Kehrichtsammelplätzen, kein Karton"
+
+  chipping_service:
+    - area: Gommiswald-Uetliburg
+      schedule: &haecksel
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+      description: "Häckseldienst, Anmeldung beim Werkdienst"
+    - area: Ernetschwil-Gebertingen-Ricken-Rieden
+      schedule: *haecksel
+      description: "Häckseldienst, Anmeldung beim Werkdienst"
+
+  special:
+    - area: Gommiswald-Uetliburg
+      schedule: &gift
+        - 2027-03-20
+        - 2027-10-23
+      description: "Annahme Gifte und Chemikalien in Originalverpackung, 08.30–11.00 Uhr"
+      station: "Entsorgungspark Gommiswald, Dorfplatz 17, 8737 Gommiswald"
+    - area: Ernetschwil-Gebertingen-Ricken-Rieden
+      schedule: *gift
+      description: "Annahme Gifte und Chemikalien in Originalverpackung, 08.30–11.00 Uhr"
+      station: "Entsorgungspark Gommiswald, Dorfplatz 17, 8737 Gommiswald"

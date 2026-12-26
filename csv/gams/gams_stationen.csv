@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"gams",9473,"Multisammelstelle Karmaad",True,True,True,True,True,True,True,True,False,True,False,False,"Karmaad 25. Glas, Dosen, PET und Textilien jederzeit; Öl, Altmetall, Papier und Karton Mi 17.00-18.00 Uhr (Sommerzeit bis 19.00 Uhr), Sa 10.00-12.00 Uhr. Bei den Batterien nur Autobatterien"
+"gams",9473,"Sammelstelle beim VOLG",False,True,True,False,True,False,False,False,False,False,False,False,"Haagerstrasse 4. Glas, Aluminium und Weissblech"
+"gams",9473,"Parkplatz Bahnhof Haag-Gams",False,False,False,True,False,False,False,False,False,False,False,False,"Textilien und Schuhe"

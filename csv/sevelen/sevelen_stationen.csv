@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"sevelen",9475,"Entsorgung Zinslihof (Werkhof)",True,True,True,True,True,True,,True,,,True,,"Büelstrasse. Altöl: Mi 15.00-18.00, Sa 09.00-12.00 Uhr; Alteisen und Karton: Mo/Di/Do/Fr 07.30-11.30 und 13.30-17.00, Mi 07.30-11.30 und 13.30-18.00, Sa 09.00-12.00 Uhr; Glas, Alu und Weissblech werktags 07.30-20.00 Uhr"
+"sevelen",9475,"Entsorgung Rans",False,True,True,True,True,False,,False,,,,,"Badstrasse, Rans. Glas, Alu, Weissblech, Textilien; werktags 07.30-20.00 Uhr"
+"sevelen",9475,"Textilcontainer Bahnhofstrasse (Volg)",False,False,False,True,False,False,,False,,,,,"Bahnhofstrasse, beim Volg. Textilien und Schuhe"

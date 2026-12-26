@@ -1,0 +1,104 @@
+region: bad-ragaz
+name: Bad Ragaz
+canton: SG
+bfs: 3291
+zip: 7310
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 inkl. Merkblatt (PDF, Jahresraster mit Symbolen)
+# https://www.badragaz.ch/_doc/7392214
+# Kehricht und Sperrgut: Montag und Freitag. Verschiebedaten laut Merkblatt: Karfreitag -> Do 25.3.,
+# Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5., Allerheiligen ohne Ersatz; an Neujahr ist im Raster nichts
+# eingetragen. Im August zeigt das Raster Do 26.8. statt Fr 27.8. (im Merkblatt nicht erwähnt).
+# Grünabfuhr als Einzeldaten (kein durchgehendes 14-Tage-Muster). Der Bring- und Holtag (24.4.) ist keine
+# Abfallsammlung und nicht erfasst.
+
+collections:
+
+  waste:
+    - schedule: &kehricht
+        - weekly every Monday
+        - weekly every Friday
+        - 2027-08-26  # statt Fr 27.8. (Raster)
+      holiday_replacement: &kehricht_ersatz
+        Karfreitag: 2027-03-25
+        Ostermontag: 2027-03-30
+        Pfingstmontag: 2027-05-18
+      exclude: &kehricht_exclude
+        - holidays
+        - 2027-08-27
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+      exclude: *kehricht_exclude
+      description: "Sperrgut mit Sperrgutmarken, mit der Kehrichtabfuhr"
+
+  organic:
+    - schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+
+  cardboard:
+    - schedule:
+        - every first Tuesday of the month
+
+  paper:
+    - schedule:
+        - 2027-01-09
+        - 2027-02-27
+        - 2027-04-10
+        - 2027-05-29
+        - 2027-07-10
+        - 2027-09-04
+        - 2027-10-23
+        - 2027-12-04
+
+  metal:
+    - schedule:
+        - 2027-04-20
+        - 2027-10-12
+      description: "Altmetallsammlung"
+
+  textile:
+    - schedule:
+        - 2027-05-01
+      description: "Textiliensammlung durch den Samariterverein"
+
+  plastic:
+    - schedule:
+        - every 1st and 3rd Wednesday of the month
+      station: "Werkhof"
+      description: "Annahme Supersack / RecyBag, 16.30-18.00 Uhr"
+
+  special:
+    - schedule:
+        - every first Wednesday of the month
+      station: "Werkhof"
+      description: "Annahme Giftabfälle und Tonerkartuschen (nur Privathaushalte), 16.30-18.00 Uhr"

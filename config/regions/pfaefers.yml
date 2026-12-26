@@ -1,0 +1,68 @@
+region: pfaefers
+name: Pfäfers
+canton: SG
+bfs: 3294
+places: [Valens, Vättis, Vasön, St. Margrethenberg, Vadura]
+zip: 7312
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Kehricht-Abfuhrplan 2027 (PDF)
+# https://www.pfaefers.ch/_doc/7368415 (Publikation https://www.pfaefers.ch/publikationen/652012)
+# Christbaumabholung: Mitteilung der Gemeinde https://www.pfaefers.ch/_rte/information/3098632
+# Kehricht und Sperrgut: Donnerstag, Auffahrt 6.5. -> Fr 7.5. Altpapier, Karton und Grüngut: gleiche Daten für
+# alle Ortsteile (das Altpapier ist je Ort aufgeführt, mit identischen Daten). Gifte holt der Werkmeister auf
+# Anfrage ab (keine Termine).
+
+collections:
+
+  waste:
+    - schedule: &kehricht
+        - weekly every Thursday
+      holiday_replacement: &kehricht_ersatz
+        Auffahrt: 2027-05-07
+      exclude: &kehricht_exclude
+        - holidays
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+      exclude: *kehricht_exclude
+      description: "Brennbares Sperrgut mit der Kehrichtabfuhr"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: "Christbaumabholung entlang der Kehrichtroute (voraussichtlich, bei schlechtem Wetter verschoben)"
+    - schedule:
+        - 2027-03-09
+        - 2027-04-13
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-27
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-12
+        - 2027-10-26
+        - 2027-11-09
+        - 2027-11-23
+
+  paper:
+    - schedule:
+        - 2027-04-30
+        - 2027-10-29
+
+  cardboard:
+    - schedule:
+        - 2027-01-12
+        - 2027-03-16
+        - 2027-05-11
+        - 2027-07-13
+        - 2027-09-07
+        - 2027-11-02

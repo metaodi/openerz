@@ -1,0 +1,66 @@
+region: kaltbrunn
+name: Kaltbrunn
+canton: SG
+bfs: 3313
+zip: 8722
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kaltbrunn, «Abfallbeseitigung 2027 in Kaltbrunn» (Text-PDF, 2 Seiten, Stand 17.11.2026, gelesen am 26.12.2026).
+# Quelle: https://www.kaltbrunn.ch/verwaltung/abfall
+# PDF: https://www.kaltbrunn.ch/verwaltung/abfall?file=files/downloads-gemeinde/dokumente_online-schalter_dienstleistungen_publikationen_1/Abfallkalender%202027.pdf&cid=20312
+# Kehricht: jeden Freitag, ausgenommen Neujahr (Ersatz Mo 4.1.), Karfreitag (Do 25.3.) und
+# Weihnachtsfeiertage (Do 23.12. statt Fr 24.12., Do 30.12. statt Fr 31.12.).
+# Grüngut: jeden zweiten Dienstag vom 16.2. bis 7.12. (Daten auf Seite 2).
+# Die Christbaumabfuhr vom 11.1.2028 liegt ausserhalb des Zeitraums.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-01-04 # Ersatz für Neujahr
+        - 2027-03-25 # Ersatz für Karfreitag
+        - 2027-12-23 # Ersatz für Fr 24.12.
+        - 2027-12-30 # Ersatz für Fr 31.12.
+      description: "Kehricht in offiziellen Säcken oder in Containern mit Gebührenmarken, ab 07.00 Uhr entlang der Sammelroute"
+      exclude:
+        - holidays
+        - 2027-12-24
+        - 2027-12-31
+
+  organic:
+    - schedule:
+        - 2027-01-12
+      description: "Christbaumabfuhr"
+    - schedule:
+        - 2027-02-16
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-03-30
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-20
+        - 2027-08-03
+        - 2027-08-17
+        - 2027-08-31
+        - 2027-09-14
+        - 2027-09-28
+        - 2027-10-12
+        - 2027-10-26
+        - 2027-11-09
+        - 2027-11-23
+        - 2027-12-07
+      description: "Grünabfuhr, in offenen Behältern (max. 30 kg) oder gebündelt (max. 1.50 m), ab 07.00 Uhr"
+
+  paper:
+    - schedule:
+        - 2027-03-13
+        - 2027-06-12
+        - 2027-09-04
+        - 2027-11-27
+      description: "Gebündelt (kein Karton), ab 07.00 Uhr entlang der Sammelroute"
