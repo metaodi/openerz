@@ -563,3 +563,4 @@ docs/**/*.quarto_ipynb
 !csv/zeiningen/zeiningen_stationen.csv
 !csv/langendorf/langendorf_stationen.csv
 !csv/lommiswil/lommiswil_stationen.csv
+!csv/recherswil/recherswil_stationen.csv
