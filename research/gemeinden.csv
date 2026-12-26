@@ -321,7 +321,7 @@ bfs_nr,gemeinde,kanton,bezirk,einwohner,plz,raumtyp,openerz_region,status,quelle
 493,Finsterhennen,BE,Seeland,570,2577,Gemeinde,,offen,,,,,
 494,Gals,BE,Seeland,878,2525 3235 3238,Gemeinde,,offen,,,,,
 495,Gampelen,BE,Seeland,1047,3236,Gemeinde,,offen,,,,,
-496,Ins,BE,Seeland,3800,3232 3236,Gemeinde,,offen,,,,,"[Claude 25.12.2026] Website lässt sich aus der Cloud-Umgebung nicht laden (www.ins.ch, Verbindungsabbruch), 2027 ungeklärt."
+496,Ins,BE,Seeland,3800,3232 3236,Gemeinde,ins,integriert,https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=2,html+pdf,Weblication,,"[Claude 25.12.2026] Website lässt sich aus der Cloud-Umgebung nicht laden (www.ins.ch, Verbindungsabbruch), 2027 ungeklärt. Stand 26.12.2026: 2027 integriert aus vom User übermitteltem Website-Text und Merkblatt (www.ins.ch weiterhin nicht abrufbar). Zu prüfen: Regel (Montag, Feiertag auf Dienstag) ohne Jahresangabe, für 2027 angenommen (29.3. auf 30.3., 17.5. auf 18.5.); Kleinsperrgut als bulky_goods mit denselben Terminen (laut Merkblatt mit dem Kehricht); keine Abfuhr für Papier, Karton, Grüngut und Metall (nur Abgabe Fauggersgrube); Spezialsammlungen (Textilien, Sonderabfälle) ohne Daten, nicht erfasst; Sammelstellen und Öffnungszeiten aus Merkblatt von November 2018; Glas- und Textilcontainer ohne Adresse, Standortangaben aus dem Übersichtsplan 2018 abgelesen (nur Strasse/Einmündung, ohne Hausnummer); Sammelstellen Detailhandel/Verkaufsstellen ohne Standorte, nicht erfasst; PLZ 3232 für alle Stationen."
 497,Lüscherz,BE,Seeland,576,2575 2576,Gemeinde,,offen,,,,,
 498,Müntschemier,BE,Seeland,1683,3225,Gemeinde,,offen,,,,,
 499,Siselen,BE,Seeland,640,2577,Gemeinde,,offen,,,,,
