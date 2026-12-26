@@ -605,3 +605,5 @@ docs/**/*.quarto_ipynb
 !csv/gams/gams_stationen.csv
 !csv/echandens/echandens_stationen.csv
 !csv/echichens/echichens_stationen.csv
+!csv/chardonne/chardonne_stationen.csv
+!csv/corsier-sur-vevey/corsier-sur-vevey_stationen.csv
