@@ -1,0 +1,40 @@
+region: fahrwangen
+name: Fahrwangen
+canton: AG
+bfs: 4196
+zip: 5615
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Fahrwangen, Bezirk Lenzburg.
+# Quelle: Entsorgungsplan 2027 (PDF, 4 Seiten), https://www.fahrwangen.ch/online-schalter/58601/download
+# Kehricht: jeden Montag, verschoben nur Ostermontag (Di 30.3.) und Pfingstmontag (Di 18.5.).
+# Allerheiligen (Mo 1.11.) nennt der Plan nicht: die Abfuhr findet statt.
+# Keine Papier- und Kartonsammlung (Abgabe auf dem Entsorgungsplatz).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Ab 12.30 Uhr, erst am Abfuhrtag bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Ab 12.30 Uhr, mit höchstens 2 Gebührenmarken, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - every 2 weeks on Tuesday starting 2027-02-09 until 2027-12-14
+      description: "Grüngutabfuhr, ab 7.00 Uhr bereitstellen"

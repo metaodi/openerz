@@ -625,3 +625,7 @@ docs/**/*.quarto_ipynb
 !csv/niederlenz/niederlenz_stationen.csv
 !csv/maegenwil/maegenwil_stationen.csv
 !csv/gipf-oberfrick/gipf-oberfrick_stationen.csv
+!csv/berikon/berikon_stationen.csv
+!csv/sarmenstorf/sarmenstorf_stationen.csv
+!csv/fahrwangen/fahrwangen_stationen.csv
+!csv/dintikon/dintikon_stationen.csv
