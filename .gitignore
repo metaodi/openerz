@@ -550,3 +550,4 @@ docs/**/*.quarto_ipynb
 !csv/schuepfen/schuepfen_stationen.csv
 !csv/iffwil/iffwil_stationen.csv
 !csv/kernenried/kernenried_stationen.csv
+!csv/zuzwil-be/zuzwil-be_stationen.csv
