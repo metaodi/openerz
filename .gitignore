@@ -633,3 +633,7 @@ docs/**/*.quarto_ipynb
 !csv/safenwil/safenwil_stationen.csv
 !csv/schafisheim/schafisheim_stationen.csv
 !csv/othmarsingen/othmarsingen_stationen.csv
+!csv/klingnau/klingnau_stationen.csv
+!csv/endingen/endingen_stationen.csv
+!csv/leuggern/leuggern_stationen.csv
+!csv/villigen/villigen_stationen.csv

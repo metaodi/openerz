@@ -1,0 +1,59 @@
+region: klingnau
+name: Klingnau
+canton: AG
+bfs: 4309
+zip: 5313
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Klingnau, Bezirk Zurzach.
+# Quelle: Merkblatt «Abfallentsorgung 2027» (PDF, 1 Seite) https://www.klingnau.ch/files/Abfallkalender_2027.pdf
+# Kehricht: freitags ab 8.1. (1.1. ohne Abfuhr), Karfreitag auf Do 25.3. vorverlegt.
+# Grünabfuhr: montags, an den drei genannten Feiertagen keine Abfuhr.
+collections:
+  waste:
+    - schedule:
+        - every Friday from 2027-01-08 until 2027-12-31
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-03-26
+      description: "Ab 7.00 Uhr, mit Entsorgungsmarken; Kleinsperrgut bis 25 kg"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+      description: "Ab 13.00 Uhr, mit Gebührenplombe oder Jahresvignette; Christbäume gratis"
+    - schedule:
+        - 2027-02-01
+        - 2027-02-15
+        - every Monday from 2027-03-01 until 2027-11-29
+        - 2027-12-13
+        - 2027-12-27
+      exclude:
+        - 2027-03-29  # Ostermontag
+        - 2027-05-17  # Pfingstmontag
+        - 2027-11-01  # Allerheiligen
+      description: "Ab 13.00 Uhr, mit Gebührenplombe oder Jahresvignette"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-16
+        - 2027-10-19
+      description: "Entsorgung Astabfälle ab 7.00 Uhr (Werkdienst), Anmeldung bei der Stadtkanzlei bis 1 Woche vorher"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-06
+        - 2027-06-19
+        - 2027-10-23
+      description: "Ab 8.00 Uhr, Papier und Karton separat gebündelt"
+
+  cardboard: *papier
+
+  bulky_goods:
+    - schedule:
+        - 2027-03-31
+        - 2027-09-29
+      description: "Sperrgutabfuhr ab 13.00 Uhr, mit Sperrgutmarke"

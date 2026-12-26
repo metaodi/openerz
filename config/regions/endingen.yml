@@ -1,0 +1,63 @@
+region: endingen
+name: Endingen
+canton: AG
+bfs: 4305
+area_label: Ortsteil (nur für Papier und Karton)
+zip: 5304
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Endingen (mit Unterendingen), Bezirk Zurzach.
+# Quellen:
+# - «Entsorgungsdaten 2027» (PDF, 2 Seiten) https://www.endingen.ch/_doc/7442104 (Seite https://www.endingen.ch/entsorgungsdaten)
+# - Tabelle https://www.endingen.ch/abfallsammlung (Stand 26.12.2026: Kehricht bis 17.12., Grüngut bis 30.11.)
+# Nach dem Ende der Tabelle gelten die Regeln des PDFs: Kehricht jeden Freitag (auch 24.12. und 31.12.),
+# Grüngut von Dezember bis Februar alle zwei Wochen (14.12. und 28.12., vom 30.11. aus weitergezählt).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-27
+      description: "Bis 8.00 Uhr, inkl. Kleinsperrgut bis 25 kg"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+      description: "Grünabfuhr, Christbäume gratis"
+    - schedule:
+        - 2027-02-02
+        - 2027-02-16
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+
+  paper: &papier
+    - area: Endingen
+      schedule:
+        - 2027-01-09
+        - 2027-03-06
+        - 2027-05-08
+        - 2027-08-21
+        - 2027-11-06
+      description: "Bis 8.00 Uhr, Karton separat gebündelt"
+    - area: Unterendingen
+      schedule:
+        - 2027-03-10
+        - 2027-08-11
+        - 2027-11-10
+      description: "Bis 8.00 Uhr, Karton separat gebündelt"
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-04-15
+        - 2027-11-11
+      description: "Häckseldienst, mit Anmeldetalon bei den Technischen Betrieben anmelden"
