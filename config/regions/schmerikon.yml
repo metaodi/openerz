@@ -1,0 +1,62 @@
+region: schmerikon
+name: Schmerikon
+canton: SG
+bfs: 3338
+zip: 8716
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Schmerikon, Abfallkalender 2027 (Text-PDF, 2 Seiten, Version v20251202, gelesen am 26.12.2026).
+# Quelle: https://www.schmerikon.ch/abfallkalenderschmerikon (PDF: https://www.schmerikon.ch/_doc/7405087)
+# Kehricht und brennbares Sperrgut: Montag und Donnerstag, an Feiertagen ersatzlos.
+# Grüngut: mittwochs laut Datumsliste (nicht durchgehend 14-täglich: 2.6. -> 23.6. und 15.9. -> 6.10.).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      description: "Kehricht in gebührenpflichtigen Säcken oder Normcontainern, bis 07.00 Uhr"
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      description: "Brennbares Sperrgut mit dem Kehricht (max. 1.50 x 1.00 x 0.50 m und 30 kg, eine Gebührenmarke je 5 kg)"
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-01
+      description: "Nur in Normcontainern (60 bis 400 Liter) an den üblichen Sammelstellen"
+
+  paper:
+    - schedule:
+        - 2027-03-06
+        - 2027-06-05
+        - 2027-09-04
+        - 2027-12-04
+      description: "Gebündelt (ohne Karton) an den üblichen Sammelstellen, bis 08.30 Uhr"

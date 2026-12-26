@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"kaltbrunn",8722,"Entsorgungspark Kaltbrunn",True,True,True,True,True,False,False,True,False,,True,True,"Gasterstrasse 5. Aluminium, Glas, Konservendosen, Textilien: Mo-Fr 07.00-18.30, Sa 09.00-16.00 Uhr. Kunststoff, Getränkekartons, Karton, Grubengut, Altöl, Batterien, Kaffeekapseln: Mi 13.00-15.00, Sa 09.00-12.00 Uhr. Sonn- und Feiertage geschlossen"
+"kaltbrunn",8722,"Restaurant Löwen",,,,True,,,,,,,,,"Textilien und Schuhe beim Restaurant Löwen"

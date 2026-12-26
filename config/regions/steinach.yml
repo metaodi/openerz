@@ -1,0 +1,89 @@
+region: steinach
+name: Steinach
+canton: SG
+bfs: 3217
+area_label: "Gebiet (Aussengebiete: Haslen, Glinzburg, Buholz, Engensberg, Karrersholz)"
+places: [Obersteinach, Haslen, Glinzburg, Buholz, Engensberg, Karrersholz]
+zip: 9323
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Steinach (SG), Bezirk Rorschach.
+# Quelle: Abfall-Info 2027 (PDF, 3 Seiten), https://steinach.ch/download/abfallinfo-2027/
+# (Seite https://steinach.ch/mobilitaet-umwelt-sicherheit/abfallentsorgung/)
+# Nicht erfasst: Bring- und Holtag am Sa 8.5. (keine passende Abfallart).
+collections:
+  # Kehricht und Sperrgut am Donnerstag, in den Aussengebieten am 1. und 3. Donnerstag im Monat.
+  # Auffahrt: Di 4.5. statt Do 6.5. (laut PDF beim Gemeindegebiet; auch für die Aussengebiete übernommen).
+  waste:
+    - area: gemeindegebiet
+      schedule: &gemeinde
+        - every Thursday from 2027-01-07 until 2027-12-30
+      holiday_replacement: &auffahrt
+        2027-05-06: 2027-05-04
+      exclude: &feiertage
+        - holidays
+    - area: aussengebiete
+      schedule: &aussen
+        - every 1st and 3rd Thursday of the month
+      holiday_replacement: *auffahrt
+      exclude: *feiertage
+
+  bulky_goods:
+    - area: gemeindegebiet
+      schedule: *gemeinde
+      holiday_replacement: *auffahrt
+      exclude: *feiertage
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+    - area: aussengebiete
+      schedule: *aussen
+      holiday_replacement: *auffahrt
+      exclude: *feiertage
+      description: "Sperrgut mit Sperrgutmarke (mit der Kehrichtabfuhr)"
+
+  organic:
+    - schedule:
+        - every 2 weeks on Friday starting 2027-03-19 until 2027-11-26
+    - schedule:
+        - 2027-01-08
+      description: "Christbäume (nur komplett abgeräumt)"
+
+  paper:
+    - schedule: &papier
+        - 2027-02-13
+        - 2027-05-08
+        - 2027-08-14
+        - 2027-11-06
+
+  cardboard:
+    - schedule: *papier
+
+  metal:
+    - schedule:
+        - 2027-04-06
+      station: "Parkplatz Gemeindesaal, Schulstrasse 14a"
+      description: "Eisen- und Metallwaren: Mulde 08.00-16.30 Uhr, am Vorabend 16.00-18.30 Uhr"
+
+  incombustibles:
+    - schedule:
+        - 2027-04-06
+      station: "Parkplatz Gemeindesaal, Schulstrasse 14a"
+      description: "Bauschutt (Kleinstmengen): Mulde 08.00-16.30 Uhr, am Vorabend 16.00-18.30 Uhr"
+
+  special:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-11
+        - 2027-04-08
+        - 2027-05-13
+        - 2027-06-10
+        - 2027-07-08
+        - 2027-08-05
+        - 2027-09-09
+        - 2027-10-07
+        - 2027-11-11
+        - 2027-12-09
+      station: "Bauamt, Schulstrasse 3"
+      description: "Annahme Sonder- und Giftabfälle, 13.00-16.30 Uhr, nur auf telefonische Voranmeldung"

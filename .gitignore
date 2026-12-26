@@ -592,3 +592,12 @@ docs/**/*.quarto_ipynb
 !csv/lommiswil/lommiswil_stationen.csv
 !csv/recherswil/recherswil_stationen.csv
 !csv/bichelsee-balterswil/bichelsee-balterswil_stationen.csv
+!csv/sevelen/sevelen_stationen.csv
+!csv/steinach/steinach_stationen.csv
+!csv/kaltbrunn/kaltbrunn_stationen.csv
+!csv/schmerikon/schmerikon_stationen.csv
+!csv/benken-sg/benken-sg_stationen.csv
+!csv/gommiswald/gommiswald_stationen.csv
+!csv/bad-ragaz/bad-ragaz_stationen.csv
+!csv/pfaefers/pfaefers_stationen.csv
+!csv/vilters-wangs/vilters-wangs_stationen.csv
