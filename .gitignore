@@ -534,3 +534,4 @@ docs/**/*.quarto_ipynb
 !csv/muenchwilen-tg/muenchwilen-tg_stationen.csv
 !csv/stettlen/stettlen_stationen.csv
 !csv/roggwil-be/roggwil-be_stationen.csv
+!csv/baetterkinden/baetterkinden_stationen.csv
