@@ -533,3 +533,6 @@ docs/**/*.quarto_ipynb
 !csv/muenchwilen-tg/muenchwilen-tg_stationen.csv
 !csv/zurzach/zurzach_stationen.csv
 !csv/fislisbach/fislisbach_stationen.csv
+!csv/neuenhof/neuenhof_stationen.csv
+!csv/obersiggenthal/obersiggenthal_stationen.csv
+!csv/wuerenlingen/wuerenlingen_stationen.csv
