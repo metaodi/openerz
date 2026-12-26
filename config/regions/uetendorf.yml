@@ -1,0 +1,131 @@
+region: uetendorf
+name: Uetendorf
+canton: BE
+bfs: 944
+area_label: Quartier
+zip: 3661
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 der Gemeinde Uetendorf (PDF),
+# https://www.uetendorf.ch/public/upload/assets/4192/Abfallkalender%202027.pdf?fp=2
+# Hauskehricht und Sperrgut jeden Donnerstag, Auffahrt -> Mi 5.5.2027 (ganze Gemeinde, keine Zonen).
+# Karton, Papier und Grünabfuhr mit den Daten aus der Tabelle; am 5.1. zusätzlich Weihnachtsbäume.
+# Bringtag im Werkhof (26.10.): Altmetall und Sonderabfälle (laut Kalender; als ein Termin je Art erfasst).
+# Häckseldienst nach Quartieren (Gebiete) mit Anmeldetalon: Der Kalender nennt nur Zeiträume,
+# erfasst ist jeder Werktag des Zeitraums (Annahme).
+# Nicht erfasst: Kunststoffsack (nur Sammelstellen), Ablesen der Wasseruhren.
+collections:
+  waste:
+    - description: "Hauskehricht, bis 07.00 Uhr bereitstellen"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        Auffahrt: 2027-05-05
+      exclude: [holidays]
+  bulky_goods:
+    - description: "Sperrgut, zusammen mit dem Hauskehricht, bis 07.00 Uhr bereitstellen"
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        default: none
+        Auffahrt: 2027-05-05
+      exclude: [holidays]
+  cardboard:
+    - schedule:
+        - 2027-01-12
+        - 2027-02-09
+        - 2027-03-09
+        - 2027-04-06
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-06-29
+        - 2027-08-10
+        - 2027-09-21
+        - 2027-10-19
+        - 2027-11-16
+        - 2027-12-14
+  paper:
+    - schedule:
+        - 2027-01-26
+        - 2027-03-23
+        - 2027-05-18
+        - 2027-07-13
+        - 2027-09-07
+        - 2027-11-02
+        - 2027-12-07
+  organic:
+    - description: "Grünabfuhr und Abfuhr Weihnachtsbäume"
+      schedule:
+        - 2027-01-05
+    - schedule:
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-03-30
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-20
+        - 2027-08-03
+        - 2027-08-17
+        - 2027-08-31
+        - 2027-09-14
+        - 2027-09-28
+        - 2027-10-12
+        - 2027-10-26
+        - 2027-11-09
+        - 2027-11-23
+  metal:
+    - schedule:
+        - 2027-10-26
+      station: "Werkhof, Riedernstrasse 7, Uetendorf"
+      description: "08.00-18.30 Uhr, Bringtag: Altmetall"
+  special:
+    - schedule:
+        - 2027-10-26
+      station: "Werkhof, Riedernstrasse 7, Uetendorf"
+      description: "08.00-18.30 Uhr, Bringtag: Sonderabfälle aus dem Haushalt (gegen Gebühr)"
+  chipping_service:
+    - area: Allmend
+      schedule:
+        - 2027-03-15
+        - 2027-03-16
+        - 2027-03-17
+        - 2027-03-18
+        - 2027-03-19
+        - 2027-11-01
+        - 2027-11-02
+        - 2027-11-03
+        - 2027-11-04
+        - 2027-11-05
+      description: "Häckseldienst, Anmeldung mit Talon (Flugblatt in jeder Haushaltung)"
+    - area: "Kandermatte, Brügg, Dorf und Aegerten"
+      schedule:
+        - 2027-03-22
+        - 2027-03-23
+        - 2027-03-24
+        - 2027-03-25
+        - 2027-11-08
+        - 2027-11-09
+        - 2027-11-10
+        - 2027-11-11
+        - 2027-11-12
+      description: "Häckseldienst, Anmeldung mit Talon (Flugblatt in jeder Haushaltung)"
+    - area: "Berg, Buchshalde und Schulrain"
+      schedule:
+        - 2027-03-30
+        - 2027-03-31
+        - 2027-04-01
+        - 2027-04-02
+        - 2027-11-15
+        - 2027-11-16
+        - 2027-11-17
+        - 2027-11-18
+        - 2027-11-19
+      description: "Häckseldienst, Anmeldung mit Talon (Flugblatt in jeder Haushaltung)"
