@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"kernenried",3309,"Sammelstelle beim Gasthof Löwen",False,True,True,True,True,False,False,False,False,True,False,False,"Hauptstrasse 3, 3309 Kernenried. Glas, Aluminium- und Weissblechdosen, PET-Getränkeflaschen, Textilien und Schuhe; für Einwohner von Kernenried und Zauggenried"
+"kernenried",3309,"Kompostierplatz Bühl",False,False,False,False,False,False,False,False,True,False,False,False,"Bühl, 3309 Kernenried. Kompostierbare Gartenabfälle in Haushaltsmengen, nur für Einwohner von Kernenried; April bis Oktober jeden Montag 18.00-19.00 Uhr, November bis März am 1. und 3. Montag 17.30-18.30 Uhr"

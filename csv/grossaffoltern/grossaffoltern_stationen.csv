@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"grossaffoltern",3257,"Werkhof",True,True,True,True,True,True,True,True,True,True,,True,"Farnigasse 7, Grossaffoltern. Mo, Mi und Fr 17-18 Uhr, Mi und Sa 9-11 Uhr. Metall: Alteisen in Kleinmengen, Alu und Blechbüchsen; ferner Bauschutt in Kleinmengen, Kunststoff im RecyBag, Kaffeekapseln, Neophyten (ausser Ambrosia), Leuchtstoffröhren und Energiesparlampen"
+"grossaffoltern",3257,"Schulhaus Ammerzwil",False,True,False,False,,,,,,,,,"Schulhaus, Ammerzwil. Glas nach Farben getrennt"
+"grossaffoltern",3262,"Ziegelriedstrasse Kosthofen",False,True,False,False,,,,,,,,,"Ziegelriedstrasse, Kosthofen. Glas nach Farben getrennt"
+"grossaffoltern",3257,"Feuerwehrmagazin Ottiswil",False,True,False,False,,,,,,,,,"Feuerwehrmagazin, Ottiswil. Glas nach Farben getrennt"
+"grossaffoltern",3257,"Feuerweiher Vorimholz",False,True,False,False,,,,,,,,,"Feuerweiher, Vorimholz. Glas nach Farben getrennt"
+"grossaffoltern",3262,"Bahnhof",False,False,False,True,,,,,,,,,"Am Bahnhof Suberg-Grossaffoltern. Textilsammelcontainer"
+"grossaffoltern",3257,"Textilcontainer Ammerzwil",False,False,False,True,,,,,,,,,"Ammerzwil (genauer Standort nicht angegeben). Textilsammelcontainer"

@@ -1,0 +1,56 @@
+region: ersigen
+name: Ersigen
+canton: BE
+bfs: 405
+area_label: Gebiet
+places: [Niederösch, Oberösch]
+zip: 3423
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ersigen mit Niederösch und Oberösch (PLZ 3423, 3424). Entsorger im Auftrag der Gemeinde: Schwendimann AG.
+# Quellen (abgerufen am 26.12.2026):
+# - Abfallkalender 2027 und «Grünabfuhr 2027», verlinkt auf
+#   https://www.ersigen.ch/topics/gemeindeleben/ver-und-entsorgung/entsorgung
+# - https://schwendimann.ch/entsorgung-ersigen/
+# Kehricht alle 14 Tage: Niederösch und Oberösch Dienstag, Ersigen Mittwoch.
+# Grüngut montags (Pfingstmontag 17.5. -> Mi 19.5.). Häckseldienst montags, Anmeldung bis Freitag davor
+# (der Anmeldeschluss ist kein Termin). Sperrgut nur über die Sammelstelle brings! in Kirchberg.
+collections:
+  waste:
+    - area: Ersigen
+      description: "Bis 6.00 Uhr im schwarzen Container am Sammelplatz"
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-22
+    - area: Niederösch und Oberösch
+      description: "Bis 6.00 Uhr im schwarzen Container am Sammelplatz"
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05 until 2027-12-21
+
+  organic:
+    - description: "Bis 6.00 Uhr im grünen Container mit Jahresmarke am Sammelplatz"
+      schedule:
+        - 2027-01-18
+        - 2027-02-15
+        - 2027-03-22
+        - every 2 weeks on Monday starting 2027-04-05 until 2027-12-13
+      holiday_replacement:
+        2027-05-17: 2027-05-19  # Pfingstmontag -> Mittwoch
+      exclude: [holidays]
+
+  paper:
+    - description: "Schulsammlung, bis 8.00 Uhr am Sammelplatz, kein Karton"
+      schedule:
+        - 2027-01-20
+        - 2027-08-25
+
+  chipping_service:
+    - description: "Anmeldung bis Freitag davor, 16.00 Uhr, bei der Gemeindeverwaltung Ersigen; Häckseln auf dem Grundstück"
+      schedule:
+        - 2027-02-22
+        - 2027-03-15
+        - 2027-04-12
+        - 2027-10-11
+        - 2027-11-08
+        - 2027-11-29

@@ -9,6 +9,11 @@ csv/**/*.csv
 csv/**/*.ics
 .claude/worktrees/*
 !csv/aarau/aarau_stationen.csv
+!csv/baeriswil/baeriswil_stationen.csv
+!csv/hindelbank/hindelbank_stationen.csv
+!csv/krauchthal/krauchthal_stationen.csv
+!csv/aefligen/aefligen_stationen.csv
+!csv/ersigen/ersigen_stationen.csv
 !csv/neuenegg/neuenegg_stationen.csv
 !csv/adligenswil/adligenswil_stationen.csv
 !csv/adliswil/adliswil_stationen.csv
@@ -561,3 +566,12 @@ docs/**/*.quarto_ipynb
 !csv/kaiseraugst/kaiseraugst_stationen.csv
 !csv/wallbach/wallbach_stationen.csv
 !csv/zeiningen/zeiningen_stationen.csv
+!csv/grossaffoltern/grossaffoltern_stationen.csv
+!csv/rapperswil/rapperswil_stationen.csv
+!csv/wengi/wengi_stationen.csv
+!csv/iffwil/iffwil_stationen.csv
+!csv/kernenried/kernenried_stationen.csv
+!csv/zuzwil-be/zuzwil-be_stationen.csv
+!csv/kirchlindach/kirchlindach_stationen.csv
+!csv/mattstetten/mattstetten_stationen.csv
+!csv/meikirch/meikirch_stationen.csv

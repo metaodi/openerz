@@ -1,0 +1,45 @@
+region: kernenried
+name: Kernenried
+canton: BE
+bfs: 411
+zip: 3309
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen: Abfallkalender und Abfallmerkblatt 2027 der Schwendimann AG (Entsorgerin im Auftrag der Gemeinde)
+# https://schwendimann.ch/wp-content/uploads/Kernenried_Abfallkalender_Abfallmerkblatt-2027.pdf
+# und https://schwendimann.ch/entsorgung-kernenried/
+# Gemeinde: https://www.kernenried.ch/informationen/entsorgung
+# Kehricht inkl. Sperrgut: donnerstags, Auffahrt 6.5. -> Fr 7.5. Grüngut: montags alle 14 Tage,
+# Pfingstmontag 17.5. -> Mi 19.5. Papiersammlung durch die Schule (nur Papier).
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+      holiday_replacement: next day  # Auffahrt 6.5. -> Fr 7.5.
+      exclude: [holidays]
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      description: "Brennbares Sperrgut mit Sperrgutmarke (bis 18 kg, max. 1,5 m), zusammen mit dem Kehricht"
+      holiday_replacement: next day  # Auffahrt 6.5. -> Fr 7.5.
+      exclude: [holidays]
+
+  organic:
+    - schedule:
+        - 2027-01-18
+        - 2027-02-15
+        - every 2 weeks on Monday starting 2027-03-22 until 2027-12-13
+      description: "Bereitstellung bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+      holiday_replacement: 2027-05-19  # Pfingstmontag 17.5. -> Mi 19.5.
+      exclude: [holidays]
+
+  paper:
+    - schedule:
+        - 2027-02-25
+        - 2027-06-24
+        - 2027-11-04
+      description: "Sammlung durch die Schule, Papier ab 8.00 Uhr in kleinen Bündeln bereitstellen (kein Karton)"

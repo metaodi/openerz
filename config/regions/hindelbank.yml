@@ -1,0 +1,67 @@
+region: hindelbank
+name: Hindelbank
+canton: BE
+bfs: 409
+zip: 3324
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender und Abfuhr-Ratgeber 2027 der Schwendimann AG (Entsorgerin im Auftrag der Gemeinde)
+# https://schwendimann.ch/entsorgung-hindelbank/
+# Ein Abfuhrgebiet fuer die ganze Gemeinde. Kehricht donnerstags (Auffahrt 6.5. -> Fr 7.5.),
+# Gruengut montags (Ostermontag -> Mi 31.3.). Die betreuten Oeffnungszeiten der Sammelstelle stehen bei den Stationen.
+# Die Gemeindeseite www.hindelbank.ch war nicht erreichbar, die Termine sind nicht gegen die Gemeinde geprueft.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+      description: "Nur offizielle graue Kehrichtsäcke der Gemeinde, bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+      description: "Brennbares Sperrgut bis 50 kg mit orangen Sperrgutmarken, zusammen mit dem Kehricht, bis 6.00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-18
+        - 2027-02-15
+        - every 2 weeks on Monday starting 2027-03-15 until 2027-11-22
+        - 2027-11-29
+        - 2027-12-20
+      holiday_replacement:
+        Ostermontag: 2027-03-31
+      exclude: [holidays]
+      description: "Grüncontainer mit Jahresmarke, bis 6.00 Uhr an den offiziellen Kehrichtstandplätzen"
+    - schedule:
+        - 2027-01-09
+      station: "Werkhof Hindelbank"
+      description: "Annahme Weihnachtsbäume 9.00-11.00 Uhr, selbst anliefern, kostenlos"
+
+  paper:
+    - schedule:
+        - 2027-05-11
+        - 2027-11-02
+      description: "Papiersammlung der Schule, Details auf dem separaten Flugblatt"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-16
+        - 2027-03-18
+        - 2027-03-19
+        - 2027-08-13
+        - 2027-10-19
+        - 2027-10-21
+        - 2027-10-22
+      description: "Häckseldienst nur mit Anmeldung bei der Bauverwaltung, erste 15 Minuten gratis"
+
+  special:
+    - schedule:
+        - 2027-11-06
+      station: "Sammelstelle Feuerwehrmagazin, Hindelbank"
+      description: "Annahme Sonderabfälle aus Haushalten 9.00-11.00 Uhr"
