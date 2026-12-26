@@ -1,0 +1,100 @@
+region: adelboden
+name: Adelboden
+canton: BE
+bfs: 561
+area_label: Route
+places: [Boden, Gilbach, Geils, Stiegelschwand, Hirzboden, Ausserschwand, Bonderlen]
+zip: 3715
+# ab 31.12.2026: Ersatztermin für Neujahr
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Entsorgungs-Info 2027» der Einwohnergemeinde Adelboden (PDF, 4 Seiten)
+# https://www.3715.ch/public/upload/assets/2123/Kehricht-Info%202027.pdf?fp=1
+# https://www.3715.ch/verwaltung/dienstleistungen-a-bis-z.html/22/service/415
+# Kehricht nach drei Routen. An Feiertagen, Bergrechnung (1. Freitag im Juni, 4.6.) und Märit (1. Freitag im
+# Oktober, 1.10.) Abfuhr am Folgetag (Montag) bzw. am Vortag (Freitag). Neujahr (Fr 1.1.) ergibt Do 31.12.2026.
+# Fr 24.12. und Fr 31.12.2027: nur das Areal der Alten Kehrichtmühle ist geschlossen, für die Abfuhr nennt das
+# Merkblatt keine Ausnahme.
+# Papier/Karton und Grüngut: Dienstag, ganze Gemeinde (je Route geführt).
+# Grobsperrgut (Mai und November an den Containerstandplätzen) ohne Daten: nicht übernommen.
+collections:
+  waste:
+    # Montag: Ersatz am Folgetag
+    - area: Dorf
+      schedule: &montags
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude: [holidays]
+      description: &dorf "Dorf, Mühleport, Schlegeli, Ausserschwand, Boden (Bodenstrasse, Kreuzgasse, Flecklistrasse)"
+    - area: Bonderlen
+      schedule: *montags
+      holiday_replacement: next day
+      exclude: [holidays]
+      description: &bonderlen "Landstrasse (Oey-Cher bis Neuweg), Bonderlen, Boden (Engstligenstrasse, Obere Bodenstrasse)"
+    # Freitag: Ersatz am Vortag
+    - area: Dorf
+      schedule: &freitags
+        - weekly every Friday
+        - 2027-06-03 # Do statt Bergrechnung
+        - 2027-09-30 # Do statt Märit
+      holiday_replacement: &ersatz
+        Neujahr: 2026-12-31
+        default: previous day
+      exclude: &ohne_freitag [holidays, 2027-06-04, 2027-10-01]
+      description: *dorf
+    - area: Gilbach
+      schedule: *freitags
+      holiday_replacement: *ersatz
+      exclude: *ohne_freitag
+      description: "Gilbach, Geils, Stiegelschwand, Schmittengraben, Hirzboden, Landstrasse (Neuweg bis Bushaltestelle Hirzboden)"
+
+  paper:
+    - area: Dorf
+      schedule: &papier
+        - 2027-01-12
+        - 2027-03-02
+        - 2027-04-20
+        - 2027-06-08
+        - 2027-07-27
+        - 2027-09-14
+        - 2027-10-26
+        - 2027-12-07
+    - area: Bonderlen
+      schedule: *papier
+    - area: Gilbach
+      schedule: *papier
+
+  cardboard:
+    - area: Dorf
+      schedule: *papier
+    - area: Bonderlen
+      schedule: *papier
+    - area: Gilbach
+      schedule: *papier
+
+  organic:
+    - area: Dorf
+      schedule: &baeume
+        - 2027-01-05
+      description: &baeumetext "Nur Weihnachtsbäume"
+    - area: Bonderlen
+      schedule: *baeume
+      description: *baeumetext
+    - area: Gilbach
+      schedule: *baeume
+      description: *baeumetext
+    - area: Dorf
+      schedule: &gruen
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-03
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-02
+    - area: Bonderlen
+      schedule: *gruen
+    - area: Gilbach
+      schedule: *gruen

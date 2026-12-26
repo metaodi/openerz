@@ -540,3 +540,4 @@ docs/**/*.quarto_ipynb
 !csv/studen/studen_stationen.csv
 !csv/thunstetten/thunstetten_stationen.csv
 !csv/langnau-im-emmental/langnau-im-emmental_stationen.csv
+!csv/adelboden/adelboden_stationen.csv
