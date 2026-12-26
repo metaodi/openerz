@@ -562,3 +562,4 @@ docs/**/*.quarto_ipynb
 !csv/wallbach/wallbach_stationen.csv
 !csv/zeiningen/zeiningen_stationen.csv
 !csv/buchegg/buchegg_stationen.csv
+!csv/trimbach/trimbach_stationen.csv
