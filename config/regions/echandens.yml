@@ -1,0 +1,44 @@
+region: echandens
+name: Echandens
+canton: VD
+bfs: 5633
+zip: 1026
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Echandens (Kanton Waadt): Seite «Déchets : collectes et centre de tri» der Gemeinde, Stand 26.12.2026
+# https://echandens.ch/vivre-a-echandens/dechets-environnement-energie
+# Die Termine 2027 stehen einzeln im HTML der Seite; die Regeln unten wurden 1:1 gegen diese Liste abgeglichen.
+# Kehricht: Mittwoch; am Mi 31.3. (nach Ostern) führt die Liste keinen Termin. Papier und Karton: 2. Dienstag im Monat.
+# Déchets organiques (Küche und Garten): Montag, im Januar am 11. und 25., im Dezember am 13. und 27.;
+# nach den Feiertags-Montagen 29.3., 17.5. und 20.9. am Dienstag.
+# Nicht übernommen: Glas (1. Dienstag im Monat, kein Abfalltyp) und «Sacs LEO» (Säcke für rezyklierbare Kunststoffe
+# und Getränkekartons; Abholung am letzten Freitag des Monats nur auf Anmeldung, sonst Abgabe im Centre de tri).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - 2027-03-31
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - weekly every Monday from February until end of November
+        - 2027-12-13
+        - 2027-12-27
+      holiday_replacement: next day
+
+  paper:
+    - schedule:
+        - every 2nd Tuesday of the month
+
+  cardboard:
+    - schedule:
+        - every 2nd Tuesday of the month
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)
