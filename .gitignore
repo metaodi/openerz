@@ -592,3 +592,4 @@ docs/**/*.quarto_ipynb
 !csv/lommiswil/lommiswil_stationen.csv
 !csv/recherswil/recherswil_stationen.csv
 !csv/bichelsee-balterswil/bichelsee-balterswil_stationen.csv
+!csv/echandens/echandens_stationen.csv
