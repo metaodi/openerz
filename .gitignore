@@ -601,3 +601,4 @@ docs/**/*.quarto_ipynb
 !csv/bad-ragaz/bad-ragaz_stationen.csv
 !csv/pfaefers/pfaefers_stationen.csv
 !csv/vilters-wangs/vilters-wangs_stationen.csv
+!csv/wildhaus-alt-st-johann/wildhaus-alt-st-johann_stationen.csv

@@ -1,0 +1,35 @@
+region: wildhaus-alt-st-johann
+name: Wildhaus-Alt St. Johann
+canton: SG
+bfs: 3359
+places: [Wildhaus, Unterwasser, Alt St. Johann]
+zip: 9656
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wildhaus-Alt St. Johann, Bezirk Toggenburg.
+# Quelle: Abfallmerkblatt 2027 (Text-PDF, 1 Seite)
+# https://www.wildhaus-altstjohann.ch/public/upload/assets/3236/Abfallmerkblatt%202027.pdf?fp=2
+# Kehricht kommt durchgehend in Moloks oder in eigene Chip-Container. Das Merkblatt nennt keinen Wochentag, aber
+# Verschiebedaten für genau die drei Montagsfeiertage: daraus abgeleitet ist die Leerung am Montag.
+# Sperrgut: «Jeden Montag (Ausnahme Feiertage)», ohne Ersatztermin.
+# Nicht erfasst: Christbäume (nur «Kalenderwoche 1 und 2», ohne Datum).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-27
+        Pfingstmontag: 2027-05-15
+        Allerheiligen: 2027-10-30
+      exclude:
+        - holidays
+      description: "Leerung der Chip-Container; Moloks durchgehend benutzbar"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      exclude:
+        - holidays
+      description: "Brennbares Sperrgut mit Sperrgutmarken, bis Sonntagabend bei den Molok-Standorten bereitstellen"

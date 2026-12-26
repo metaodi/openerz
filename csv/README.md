@@ -708,6 +708,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wigoltingen`
     - `wil-sg`
     - `wil-zh`
+    - `wildhaus-alt-st-johann`
     - `wilen-tg`
     - `winkel`
     - `winterthur`
@@ -1322,6 +1323,7 @@ The collection stations must be available as CSV with the following structure:
     - `wiesendangen`
     - `wil-sg`
     - `wil-zh`
+    - `wildhaus-alt-st-johann`
     - `wilen-tg`
     - `winkel`
     - `winterthur`
@@ -2079,6 +2081,7 @@ Rules from the 2027 PDFs of [Spreitenbach](https://www.spreitenbach.ch/fileadmin
 - `sevelen`: rules from the [Entsorgungs-Kalender 2027](https://www.sevelen.ch/_doc/7268908) (PDF), stations also from [/abfallorte](https://www.sevelen.ch/abfallorte).
 - `steinach`: rules and stations from the [Abfall-Info 2027](https://steinach.ch/download/abfallinfo-2027/) (PDF), area Aussengebiete with waste only on the 1st and 3rd Thursday. Listed in the A-Region app, but without data there.
 - `vilters-wangs`: rules from the [Entsorgungskalender 2027](https://www.vilters-wangs.ch/_doc/7418827) (PDF), Wednesday for Wangser- and Vilterserberg from the website, stations also from [/abfallorte](https://www.vilters-wangs.ch/abfallorte).
+- `wildhaus-alt-st-johann`: rules and stations from the [Abfallmerkblatt 2027](https://www.wildhaus-altstjohann.ch/public/upload/assets/3236/Abfallmerkblatt%202027.pdf?fp=2) (PDF, the website blocks requests from the cloud environment). Waste goes to Moloks at any time or to private chip containers, Monday is derived from the replacement dates.
 
 ### ZAB Bazenheid: Abfall-Agenden (Wil and Toggenburg, SG)
 
