@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"chardonne",1803,"Point de collecte Grande Salle",,True,,,,,,,,True,,,"Point de collecte, route du Vignoble, près de la Grande Salle, 1803 Chardonne (verre, PET); 2027 provisoirement déplacé à la rue du Village (travaux). Dépôt du verre interdit de 20h à 7h, les dimanches et jours fériés"
+"chardonne",1801,"Point de collecte Mont-Pèlerin",,True,,,,,,,,True,,,"Point de collecte, route de Baumaroche, près de l'immeuble du Service du feu, 1801 Le Mont-Pèlerin (verre, PET). Dépôt du verre interdit de 20h à 7h, les dimanches et jours fériés"
+"chardonne",1803,"Point de collecte La Baume",,True,,,,,,,,True,,,"Point de collecte, chemin de la Baume, place du Général Guisan, près de l'arrêt du funiculaire, 1803 Chardonne (verre, PET). Dépôt du verre interdit de 20h à 7h, les dimanches et jours fériés"

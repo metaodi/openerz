@@ -1,0 +1,46 @@
+region: corsier-sur-vevey
+name: Corsier-sur-Vevey
+canton: VD
+bfs: 5884
+zip: 1804
+places: [Les Monts-de-Corsier, Fenil-sur-Corsier]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Corsier-sur-Vevey (Kanton Waadt): Petit guide et calendrier de ramassage 2027 (PDF, S. 2)
+# https://corsier-sur-vevey.ch/wp-content/uploads/bsk-pdf-manager/2026/12/Calendrier-ramassage_2027.pdf
+# Seite: https://corsier-sur-vevey.ch/vie-locale/gestion-des-dechets/
+# Die Symbole des Jahresrasters (schwarzer Punkt = Ordures ménagères, grünes Quadrat = Déchets de jardins, rotes
+# Dreieck = Papier/Carton) wurden nach Farbe und Position aus dem PDF gelesen und stimmen Tag für Tag mit den Regeln
+# unten überein. Ostermontag, Pfingstmontag und Lundi du Jeûne: Kehricht am Dienstag; an diesen Dienstagen ist im
+# Raster keine Gartenabfuhr eingezeichnet (Di 30.3., 18.5., 21.9.).
+# Laut Directive communale (2025) holt die Gemeinde Gartenabfälle nur im Dorf ab (nicht in Fenil und den
+# Monts-de-Corsier).
+# Nicht übernommen: Verre (kein Abfalltyp), Déchets alimentaires (Bringsystem GastroVert), Encombrants (nur Déchetterie).
+# Die Déchetterie intercommunale de Praz-Libon wird auch von Chardonne genutzt (siehe config/regions/chardonne.yml).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+
+  organic:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-09-21
+
+  paper:
+    - schedule:
+        - weekly every Wednesday
+
+  cardboard:
+    - schedule:
+        - weekly every Wednesday
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)
