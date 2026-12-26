@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(697);
-            response.result.result.length.should.equal(697);
+            response.result._metadata.total_count.should.equal(706);
+            response.result.result.length.should.equal(706);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -282,6 +282,7 @@ describe('make sure the server is running (test.api)', function() {
                 'avry',
                 'baar',
                 'bachs',
+                'bad-ragaz',
                 'baden',
                 'baeriswil',
                 'baetterkinden',
@@ -293,6 +294,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bedretto',
                 'belp',
                 'belprahon',
+                'benken-sg',
                 'benken-zh',
                 'berg-am-irchel',
                 'berg-sg',
@@ -452,6 +454,7 @@ describe('make sure the server is running (test.api)', function() {
                 'glattfelden',
                 'goeschenen',
                 'goldach',
+                'gommiswald',
                 'gossau-sg',
                 'gossau-zh',
                 'gottlieben',
@@ -511,6 +514,7 @@ describe('make sure the server is running (test.api)', function() {
                 'jonschwil',
                 'kaiseraugst',
                 'kallnach',
+                'kaltbrunn',
                 'kappel-so',
                 'kehrsatz',
                 'kemmental',
@@ -668,6 +672,7 @@ describe('make sure the server is running (test.api)', function() {
                 'personico',
                 'pery-la-heutte',
                 'petit-val',
+                'pfaefers',
                 'pfaeffikon',
                 'pfeffingen',
                 'pfungen',
@@ -757,6 +762,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schlatt-zh',
                 'schleinikon',
                 'schlieren',
+                'schmerikon',
                 'schmitten-fr',
                 'schmitten-gr',
                 'schoefflisdorf',
@@ -775,6 +781,7 @@ describe('make sure the server is running (test.api)', function() {
                 'seon',
                 'serravalle',
                 'seuzach',
+                'sevelen',
                 'sierre',
                 'sigriswil',
                 'silenen',
@@ -810,6 +817,7 @@ describe('make sure the server is running (test.api)', function() {
                 'steffisburg',
                 'stein-am-rhein',
                 'stein-ar',
+                'steinach',
                 'steinen',
                 'steinerberg',
                 'steinhausen',
@@ -881,6 +889,7 @@ describe('make sure the server is running (test.api)', function() {
                 'villeret',
                 'villmergen',
                 'villorsonnens',
+                'vilters-wangs',
                 'visperterminen',
                 'vitznau',
                 'volken',

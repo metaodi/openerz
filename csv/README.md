@@ -51,6 +51,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `avry`
     - `baar`
     - `bachs`
+    - `bad-ragaz`
     - `baden`
     - `baeriswil`
     - `baetterkinden`
@@ -62,6 +63,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bedretto`
     - `belp`
     - `belprahon`
+    - `benken-sg`
     - `benken-zh`
     - `berg-am-irchel`
     - `berg-sg`
@@ -221,6 +223,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `glattfelden`
     - `goeschenen`
     - `goldach`
+    - `gommiswald`
     - `gossau-sg`
     - `gossau-zh`
     - `gottlieben`
@@ -280,6 +283,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `jonschwil`
     - `kaiseraugst`
     - `kallnach`
+    - `kaltbrunn`
     - `kappel-so`
     - `kehrsatz`
     - `kemmental`
@@ -437,6 +441,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `personico`
     - `pery-la-heutte`
     - `petit-val`
+    - `pfaefers`
     - `pfaeffikon`
     - `pfeffingen`
     - `pfungen`
@@ -526,6 +531,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schlatt-zh`
     - `schleinikon`
     - `schlieren`
+    - `schmerikon`
     - `schmitten-fr`
     - `schmitten-gr`
     - `schoefflisdorf`
@@ -544,6 +550,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `seon`
     - `serravalle`
     - `seuzach`
+    - `sevelen`
     - `sierre`
     - `sigriswil`
     - `silenen`
@@ -579,6 +586,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `steffisburg`
     - `stein-am-rhein`
     - `stein-ar`
+    - `steinach`
     - `steinen`
     - `steinerberg`
     - `steinhausen`
@@ -650,6 +658,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `villeret`
     - `villmergen`
     - `villorsonnens`
+    - `vilters-wangs`
     - `visperterminen`
     - `vitznau`
     - `volken`
@@ -765,6 +774,7 @@ The collection stations must be available as CSV with the following structure:
     - `avry`
     - `baar`
     - `bachs`
+    - `bad-ragaz`
     - `baden`
     - `baeriswil`
     - `baetterkinden`
@@ -774,6 +784,7 @@ The collection stations must be available as CSV with the following structure:
     - `beckenried`
     - `belp`
     - `belprahon`
+    - `benken-sg`
     - `berg-sg`
     - `bern`
     - `berneck`
@@ -896,6 +907,7 @@ The collection stations must be available as CSV with the following structure:
     - `glattfelden`
     - `goeschenen`
     - `goldach`
+    - `gommiswald`
     - `gossau-sg`
     - `gossau-zh`
     - `grandval`
@@ -944,6 +956,7 @@ The collection stations must be available as CSV with the following structure:
     - `jonschwil`
     - `kaiseraugst`
     - `kallnach`
+    - `kaltbrunn`
     - `kappel-so`
     - `kehrsatz`
     - `kernenried`
@@ -1077,6 +1090,7 @@ The collection stations must be available as CSV with the following structure:
     - `perrefitte`
     - `pery-la-heutte`
     - `petit-val`
+    - `pfaefers`
     - `pfaeffikon`
     - `pfeffingen`
     - `pfungen`
@@ -1144,6 +1158,7 @@ The collection stations must be available as CSV with the following structure:
     - `schlatt-zh`
     - `schleinikon`
     - `schlieren`
+    - `schmerikon`
     - `schmitten-fr`
     - `schoefflisdorf`
     - `schoenengrund`
@@ -1159,6 +1174,7 @@ The collection stations must be available as CSV with the following structure:
     - `sennwald`
     - `seon`
     - `seuzach`
+    - `sevelen`
     - `sierre`
     - `sigriswil`
     - `silenen`
@@ -1191,6 +1207,7 @@ The collection stations must be available as CSV with the following structure:
     - `starrkirch-wil`
     - `steffisburg`
     - `stein-ar`
+    - `steinach`
     - `steinhausen`
     - `stettlen`
     - `stgallen`
@@ -1244,6 +1261,7 @@ The collection stations must be available as CSV with the following structure:
     - `villeret`
     - `villmergen`
     - `villorsonnens`
+    - `vilters-wangs`
     - `visperterminen`
     - `vitznau`
     - `volken`
@@ -1994,6 +2012,15 @@ Rules from the 2027 PDFs of [Spreitenbach](https://www.spreitenbach.ch/fileadmin
 - `buchs-sg`: rules from the [Abfallkalender 2027](https://buchs-sg.ch/wp-content/uploads/2026/12/Stadt-Buchs-Abfallkalender-2027.pdf), checked against the [dates on the website](https://buchs-sg.ch/abfallkalender/).
 - `sennwald`: rules from the [Entsorgungsplan 2027](https://www.sennwald.ch/_doc/7386733), special tours as separate areas.
 - `eschenbach-sg`: rules from the [Abfallkalender 2027](https://www.eschenbach.ch/_doc/7439632), checked against the [i-web table](https://www.eschenbach.ch/abfallsammlungen).
+- `bad-ragaz`: rules from the [Abfallkalender 2027 with leaflet](https://www.badragaz.ch/_doc/7392214) (image PDF, read from the rendered pages), including the stations.
+- `benken-sg`: rules from the i-web table [/abfallsammlung](https://www.benken.ch/abfallsammlung), areas Benken and Doggen (Doggen only has some of the green waste dates). Stations from [/abfallorte](https://www.benken.ch/abfallorte) and the calendar 2026.
+- `gommiswald`: rules and stations from the [website](https://gommiswald.ch/infos/entsorgung/), two areas for green waste.
+- `kaltbrunn`: rules and stations from the calendar 2027 (PDF), linked on the [website](https://www.kaltbrunn.ch/verwaltung/abfall).
+- `pfaefers`: rules and stations from the [Kehricht-Abfuhrplan 2027](https://www.pfaefers.ch/_doc/7368415) (PDF).
+- `schmerikon`: rules and stations from the [Abfallkalender 2027](https://www.schmerikon.ch/_doc/7405087) (PDF), waste collections on public holidays are cancelled.
+- `sevelen`: rules from the [Entsorgungs-Kalender 2027](https://www.sevelen.ch/_doc/7268908) (PDF), stations also from [/abfallorte](https://www.sevelen.ch/abfallorte).
+- `steinach`: rules and stations from the [Abfall-Info 2027](https://steinach.ch/download/abfallinfo-2027/) (PDF), area Aussengebiete with waste only on the 1st and 3rd Thursday. Listed in the A-Region app, but without data there.
+- `vilters-wangs`: rules from the [Entsorgungskalender 2027](https://www.vilters-wangs.ch/_doc/7418827) (PDF), Wednesday for Wangser- and Vilterserberg from the website, stations also from [/abfallorte](https://www.vilters-wangs.ch/abfallorte).
 
 ### ZAB Bazenheid: Abfall-Agenden (Wil and Toggenburg, SG)
 

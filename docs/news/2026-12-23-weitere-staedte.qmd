@@ -1,12 +1,12 @@
 ---
-title: "167 weitere Städte und Gemeinden"
+title: "176 weitere Städte und Gemeinden"
 description: "Neu dabei sind unter anderem Rheinfelden, Interlaken, Langenthal, Altstätten, Prilly und Le Grand-Saconnex."
 date: 2026-12-23
 categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 167 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 176 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Bremgarten, Brugg, Fislisbach, Kaiseraugst, Möhlin, Neuenhof, Obersiggenthal, Oftringen, Rheinfelden,
   Rothrist, Spreitenbach, Suhr, Villmergen, Wallbach, Würenlingen, Würenlos, Zeiningen, Zofingen, Zurzach
@@ -26,10 +26,11 @@ OpenERZ hat für 2027 die Abfuhrtermine von 167 weiteren Städten und Gemeinden:
 - **Luzern:** Hochdorf
 - **Neuenburg:** Rochefort
 - **Schwyz:** Lachen
-- **St. Gallen:** Altstätten, Au, Balgach, Berneck, Buchs, Bütschwil-Ganterschwil, Degersheim, Diepoldsau, Ebnat-Kappel,
-  Eichberg, Eschenbach, Flawil, Flums, Jonschwil, Kirchberg, Lichtensteig, Lütisburg, Marbach, Mels, Mosnang, Neckertal,
-  Nesslau, Niederbüren, Niederhelfenschwil, Oberbüren, Oberriet, Oberuzwil, Rebstein, Rheineck, Rüthi, Sargans,
-  Sennwald, St. Margrethen, Uzwil, Walenstadt, Wartau, Wattwil, Widnau, Zuzwil
+- **St. Gallen:** Altstätten, Au, Bad Ragaz, Balgach, Benken, Berneck, Buchs, Bütschwil-Ganterschwil, Degersheim,
+  Diepoldsau, Ebnat-Kappel, Eichberg, Eschenbach, Flawil, Flums, Gommiswald, Jonschwil, Kaltbrunn, Kirchberg,
+  Lichtensteig, Lütisburg, Marbach, Mels, Mosnang, Neckertal, Nesslau, Niederbüren, Niederhelfenschwil, Oberbüren,
+  Oberriet, Oberuzwil, Pfäfers, Rebstein, Rheineck, Rüthi, Sargans, Schmerikon, Sennwald, Sevelen, St. Margrethen,
+  Steinach, Uzwil, Vilters-Wangs, Walenstadt, Wartau, Wattwil, Widnau, Zuzwil
 - **Thurgau:** Aadorf, Bichelsee-Balterswil, Eschlikon, Fischingen, Münchwilen
 - **Waadt:** Aigle, Ecublens, Le Mont-sur-Lausanne, Prilly
 - **Zürich:** Affoltern am Albis
