@@ -1,0 +1,58 @@
+region: thunstetten
+name: Thunstetten
+canton: BE
+bfs: 342
+places: [Bützberg]
+zip: 4922
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen:
+# - Terminliste 2027: https://www.thunstetten.ch/abfalldaten
+# - Entsorgungsmerkblatt (Kehricht und Sperrgut jeden Mittwoch, Häckseldienst, Sammelstellen):
+#   https://www.thunstetten.ch/_docn/3430097/Entsorgungsmerkblatt_gltig_ab_2025_V3_abgestufte_Seitenhhen.pdf
+# Alle Sammlungen gelten für das ganze Gemeindegebiet (Bützberg und Thunstetten).
+# 2027 fällt kein Feiertag auf einen Mittwoch. Karton gibt es nur an der Annahmestelle Werkhof.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - 2027-01-06
+    - schedule:
+        - 2027-01-06
+      description: "Kehrichtabfuhr inkl. Weihnachtsbäume (gratis)"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+
+  # Ostermontag (29.3.) und Pfingstmontag (17.5.) werden am Dienstag nachgeholt
+  organic:
+    - schedule:
+        - every 1st Monday in Jan
+        - every 1st Monday in Feb
+        - every 1st, 3rd and 5th Monday in Mar
+        - every 2nd and 4th Monday in Apr
+        - weekly every Monday from May until end of June
+        - every 2nd and 4th Monday in Jul
+        - weekly every Monday from August until end of November
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  paper:
+    - schedule:
+        - 2027-01-14
+        - 2027-08-19
+
+  chipping_service:
+    - schedule:
+        - every first Thursday in Feb
+        - every first Thursday in Mar
+        - every first Thursday in Apr
+        - every first Thursday in Oct
+        - every first Thursday in Nov
+        - every first Thursday in Dec
+      description: "Online-Anmeldung bis Montag 12 Uhr auf www.thunstetten.ch"

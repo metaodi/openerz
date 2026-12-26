@@ -538,3 +538,4 @@ docs/**/*.quarto_ipynb
 !csv/baetterkinden/baetterkinden_stationen.csv
 !csv/grosshoechstetten/grosshoechstetten_stationen.csv
 !csv/studen/studen_stationen.csv
+!csv/thunstetten/thunstetten_stationen.csv
