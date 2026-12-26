@@ -582,3 +582,6 @@ docs/**/*.quarto_ipynb
 !csv/schmerikon/schmerikon_stationen.csv
 !csv/benken-sg/benken-sg_stationen.csv
 !csv/gommiswald/gommiswald_stationen.csv
+!csv/bad-ragaz/bad-ragaz_stationen.csv
+!csv/pfaefers/pfaefers_stationen.csv
+!csv/vilters-wangs/vilters-wangs_stationen.csv

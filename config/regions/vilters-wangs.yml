@@ -1,0 +1,144 @@
+region: vilters-wangs
+name: Vilters-Wangs
+canton: SG
+bfs: 3297
+area_label: Gebiet
+places: [Vilters, Wangs, Wangserberg, Vilterserberg]
+zip: 7323
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 (PDF, Jahresraster mit Symbolen und Merkblatt)
+# https://www.vilters-wangs.ch/_doc/7418827
+# Kehricht und Sperrgut: Donnerstag, Auffahrt 6.5. -> Mi 5.5. (Raster). Wangser- und Vilterserberg: Mittwoch laut
+# https://www.vilters-wangs.ch/_rte/abfallart/25075 (2027 fällt kein Feiertag auf einen Mittwoch).
+# Altpapier je Dorf (Sammlung durch Vereine). Für die Berggebiete nennt die Quelle kein eigenes Datum,
+# dort sind beide Dörfer mit Beschreibung aufgeführt.
+# Äste und Stauden: Abgabe 3.-17.4. und 2.-16.10., Montag bis Samstag (im Raster jeder Tag markiert). Am 12.4. und
+# 11.10. läuft gleichzeitig die Grünabfuhr: ein gemeinsamer Eintrag, weil der Export je Art und Tag nur einen behält.
+
+collections:
+
+  waste:
+    - area: Vilters
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: &ersatz
+        Auffahrt: 2027-05-05
+      exclude: &ohne
+        - holidays
+    - area: Wangs
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: *ersatz
+      exclude: *ohne
+    - area: Wangserberg und Vilterserberg
+      schedule:
+        - weekly every Wednesday
+      exclude: *ohne
+
+  bulky_goods:
+    - area: Vilters
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: *ersatz
+      exclude: *ohne
+      description: "Brennbares Sperrgut mit der Kehrichtabfuhr"
+    - area: Wangs
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: *ersatz
+      exclude: *ohne
+      description: "Brennbares Sperrgut mit der Kehrichtabfuhr"
+    - area: Wangserberg und Vilterserberg
+      schedule:
+        - weekly every Wednesday
+      exclude: *ohne
+      description: "Brennbares Sperrgut mit der Kehrichtabfuhr"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      description: "Grünabfuhr"
+    - schedule:
+        - 2027-04-12
+        - 2027-10-11
+      description: "Grünabfuhr; gleichentags Annahme Äste und Stauden in der Altstoffsammelstelle Gaschiels"
+    - schedule:
+        - 2027-04-03
+        - 2027-04-05
+        - 2027-04-06
+        - 2027-04-07
+        - 2027-04-08
+        - 2027-04-09
+        - 2027-04-10
+        - 2027-04-13
+        - 2027-04-14
+        - 2027-04-15
+        - 2027-04-16
+        - 2027-04-17
+        - 2027-10-02
+        - 2027-10-04
+        - 2027-10-05
+        - 2027-10-06
+        - 2027-10-07
+        - 2027-10-08
+        - 2027-10-09
+        - 2027-10-12
+        - 2027-10-13
+        - 2027-10-14
+        - 2027-10-15
+        - 2027-10-16
+      station: "Altstoffsammelstelle Gaschiels"
+      description: "Annahme Äste und Stauden (nur Privathaushalte), 8.00-18.00 Uhr"
+
+  paper:
+    - area: Vilters
+      schedule:
+        - 2027-03-06
+        - 2027-06-12
+        - 2027-09-21
+        - 2027-11-27
+    - area: Wangs
+      schedule:
+        - 2027-03-13
+        - 2027-06-15
+        - 2027-09-18
+        - 2027-11-20
+    - area: Wangserberg und Vilterserberg
+      schedule:
+        - 2027-03-06
+        - 2027-06-12
+        - 2027-09-21
+        - 2027-11-27
+      description: "Sammlung in Vilters"
+    - area: Wangserberg und Vilterserberg
+      schedule:
+        - 2027-03-13
+        - 2027-06-15
+        - 2027-09-18
+        - 2027-11-20
+      description: "Sammlung in Wangs"
