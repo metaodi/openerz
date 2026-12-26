@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(722);
-            response.result.result.length.should.equal(722);
+            response.result._metadata.total_count.should.equal(724);
+            response.result.result.length.should.equal(724);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -442,6 +442,7 @@ describe('make sure the server is running (test.api)', function() {
                 'gais',
                 'gaiserwald',
                 'galgenen',
+                'gams',
                 'geneve',
                 'gerlafingen',
                 'geroldswil',
@@ -939,6 +940,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wigoltingen',
                 'wil-sg',
                 'wil-zh',
+                'wildhaus-alt-st-johann',
                 'wilen-tg',
                 'winkel',
                 'winterthur',
