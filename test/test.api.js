@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(766);
-            response.result.result.length.should.equal(766);
+            response.result._metadata.total_count.should.equal(767);
+            response.result.result.length.should.equal(767);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -839,6 +839,7 @@ describe('make sure the server is running (test.api)', function() {
                 'sils-im-domleschg',
                 'sils-im-engadin',
                 'silvaplana',
+                'sins',
                 'sirnach',
                 'sisikon',
                 'solothurn',

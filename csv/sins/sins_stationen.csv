@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"sins",5643,"Recyclingpark Giessenmatt",True,True,True,True,True,True,True,True,False,True,True,True,"Bremgartenstrasse, Einfahrt Industrie Nord. Mo und Mi 13.30-16.30, Sa 8.30-11.30 Uhr, nur für Einwohnerinnen und Einwohner. Auch Kaffeekapseln, Elektroschrott, Styropor und Bauschutt bis 60 Liter; Sperrgut und Kunststoffrecyclingsäcke kostenpflichtig"
+"sins",5643,"Sammelstelle Bahnhofplatz",False,True,True,False,True,False,False,False,False,False,False,False,"Bahnhofplatz. Glas, Blechdosen und Aluminium"
