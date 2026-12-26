@@ -550,3 +550,4 @@ docs/**/*.quarto_ipynb
 !csv/schuepfen/schuepfen_stationen.csv
 !csv/grossaffoltern/grossaffoltern_stationen.csv
 !csv/rapperswil/rapperswil_stationen.csv
+!csv/wengi/wengi_stationen.csv
