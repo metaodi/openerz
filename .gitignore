@@ -548,3 +548,4 @@ docs/**/*.quarto_ipynb
 !csv/moosseedorf/moosseedorf_stationen.csv
 !csv/oberdiessbach/oberdiessbach_stationen.csv
 !csv/schuepfen/schuepfen_stationen.csv
+!csv/grossaffoltern/grossaffoltern_stationen.csv
