@@ -1,0 +1,51 @@
+region: niederlenz
+name: Niederlenz
+canton: AG
+bfs: 4204
+zip: 5702
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Niederlenz, Bezirk Lenzburg.
+# Quellen:
+# https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf
+# https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Informationsblatt%20Gruengut%202027.pdf
+# https://www.niederlenz.ch/de/Themen/Abfallentsorgung
+# Kehricht: «jeden Montagmorgen», Verschiebungen (Ostermontag, Pfingstmontag) nennt keine Quelle.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      description: "Ab 7.00 Uhr, nur mit den offiziellen Entsorgungsmarken der Gemeinde"
+
+  organic:
+    - schedule:
+        - 2027-01-06
+        - 2027-01-20
+      description: "Grüngut mit Weihnachtsbaumentsorgung (gratis), ab 7.00 Uhr"
+    - schedule:
+        - 2027-02-03
+        - 2027-02-17
+        - weekly every Wednesday from March until end of November
+        - 2027-12-08
+        - 2027-12-22
+      description: "Ab 7.00 Uhr"
+
+  chipping_service:
+    - schedule:
+        - 2027-02-11
+        - 2027-04-15
+        - 2027-10-14
+        - 2027-11-18
+      description: "Häckseldienst, mit Anmeldung; Häckselgut wird zurückgelassen"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-17
+        - 2027-06-23
+        - 2027-09-22
+        - 2027-12-22
+      description: "Papier und Karton, ab 7.00 Uhr am Kehrichtsammelplatz bereitstellen"
+
+  cardboard: *papier
