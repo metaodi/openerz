@@ -620,3 +620,4 @@ docs/**/*.quarto_ipynb
 !csv/chavannes-pres-renens/chavannes-pres-renens_stationen.csv
 !csv/orbe/orbe_stationen.csv
 !csv/echallens/echallens_stationen.csv
+!csv/rupperswil/rupperswil_stationen.csv
