@@ -648,3 +648,4 @@ docs/**/*.quarto_ipynb
 !csv/sins/sins_stationen.csv
 !csv/oberrohrdorf/oberrohrdorf_stationen.csv
 !csv/ennetbaden/ennetbaden_stationen.csv
+!csv/meisterschwanden/meisterschwanden_stationen.csv

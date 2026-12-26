@@ -6,14 +6,14 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 239 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 240 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Berikon, Bremgarten, Brugg, Buchs, Dintikon, Endingen, Ennetbaden, Erlinsbach, Fahrwangen,
-  Fislisbach, Gebenstorf, Gipf-Oberfrick, Hägglingen, Kaiseraugst, Klingnau, Kölliken, Leuggern, Mägenwil, Mellingen,
-  Menziken, Möhlin, Möriken-Wildegg, Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberrohrdorf,
-  Obersiggenthal, Oftringen, Othmarsingen, Reinach, Rheinfelden, Rothrist, Rupperswil, Safenwil, Sarmenstorf,
-  Schafisheim, Sins, Spreitenbach, Strengelbach, Suhr, Unterentfelden, Villigen, Villmergen, Wallbach, Windisch,
-  Würenlingen, Würenlos, Zeiningen, Zofingen, Zurzach
+  Fislisbach, Gebenstorf, Gipf-Oberfrick, Hägglingen, Kaiseraugst, Klingnau, Kölliken, Leuggern, Mägenwil,
+  Meisterschwanden, Mellingen, Menziken, Möhlin, Möriken-Wildegg, Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden,
+  Oberrohrdorf, Obersiggenthal, Oftringen, Othmarsingen, Reinach, Rheinfelden, Rothrist, Rupperswil, Safenwil,
+  Sarmenstorf, Schafisheim, Sins, Spreitenbach, Strengelbach, Suhr, Unterentfelden, Villigen, Villmergen, Wallbach,
+  Windisch, Würenlingen, Würenlos, Zeiningen, Zofingen, Zurzach
 - **Basel-Landschaft:** Münchenstein, Pratteln
 - **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Ersigen,
   Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Heimberg, Hindelbank, Huttwil, Iffwil, Ins, Interlaken,
