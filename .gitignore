@@ -536,3 +536,5 @@ docs/**/*.quarto_ipynb
 !csv/neuenhof/neuenhof_stationen.csv
 !csv/obersiggenthal/obersiggenthal_stationen.csv
 !csv/wuerenlingen/wuerenlingen_stationen.csv
+!csv/villmergen/villmergen_stationen.csv
+!csv/bremgarten-ag/bremgarten-ag_stationen.csv
