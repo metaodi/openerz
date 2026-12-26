@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"eschert",2743,"Eco-point Point de collecte ""Du Creux""",True,True,True,False,"Eco-point, bei Le Creux 5, Eschert (Ferraille (objets métalliques), Huiles minérales et végétales, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"eschert",2743,"Eco-point Point de collecte ""Du Creux""",True,True,True,False,True,True,False,False,False,True,True,False,"Eco-point, bei Le Creux 5, Eschert (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), Ferraille (objets métalliques), Huiles minérales et végétales, PET, Piles, batteries et accumulateurs, Verre)"

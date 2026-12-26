@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"schelten",2827,"Eco-point Sammelstelle Schelten",False,True,False,False,"Eco-point, bei Schulhaus 33a, Schelten (Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schelten",2827,"Eco-point Sammelstelle Schelten",False,True,False,False,False,False,False,False,False,False,False,False,"Eco-point, bei Schulhaus 33a, Schelten (Verre)"

@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"villeret",2613,"Eco-point Place du village",True,True,False,False,"Eco-point, bei Rue des Pontins 7, Villeret (Huiles minérales et végétales, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"villeret",2613,"Eco-point Place du village",True,True,True,False,True,False,False,True,False,True,False,False,"Eco-point, bei Rue Principale 27, Villeret (Aluminium, Boîtes de conserve (fer-blanc / tôle d’acier), Carton propre, Huiles minérales et végétales, PET, Verre)"

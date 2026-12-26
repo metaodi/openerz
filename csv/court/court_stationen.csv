@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"court",2738,"Déchèterie Déchèterie communale",True,True,True,True,"Déchèterie (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"court",2738,"Déchèterie Déchèterie communale",True,True,True,True,True,False,False,False,False,False,False,False,"Déchèterie (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"

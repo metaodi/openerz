@@ -5,6 +5,7 @@ import csv
 from io import StringIO
 import logging
 from openerzpy.download import download as dl
+from openerzpy.stations import STATION_TYPES
 
 log = logging.getLogger(__name__)
 
@@ -23,14 +24,12 @@ def write_calendar_to_csv(csv_path, rows):
 
 
 def write_station_to_csv(csv_path, rows):
+    # types missing in a row are written as empty values (unknown)
     header = [
         'region',
         'zip',
         'name',
-        'oil',
-        'glass',
-        'metal',
-        'textile',
+        *STATION_TYPES,
         'description',
     ]
     write_to_csv(csv_path, header, rows)

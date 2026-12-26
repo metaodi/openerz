@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"hundwil",9064,"Schulanlage Mitledi",False,True,True,False,"Mitledi, 9064 Hundwil"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hundwil",9064,"Schulanlage Mitledi",False,True,True,False,True,False,False,False,False,False,False,False,"Mitledi, 9064 Hundwil"

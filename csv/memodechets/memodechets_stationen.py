@@ -9,7 +9,8 @@ type, name, accepted materials (alt text of the icons) and coordinates (Leaflet 
 The page has no address and no zip code. Both come from swisstopo (identify at the coordinates): the zip code from the
 Amtliches Ortschaftenverzeichnis, the address of the nearest building (GWR, about 20 m) as "bei ...".
 
-Only points with oil, glass, metal (Aluminium et boîtes de conserve, Ferraille) or textiles are included.
+Only points with at least one of the materials in MATERIALS are included. Points for organic waste only are skipped:
+they are mostly containers along the streets (e.g. 183 in Plaffeien, 37 in Lajoux) and not collection stations.
 Some pages list the points of a whole perimeter (several municipalities). With `bfs` only the points inside these
 municipalities (swisstopo boundaries) are kept. La Chaux-de-Fonds has no `bfs`: the déchèterie Intercommunale
 du Crêt-du-Locle is in Le Locle (zip code 2400), but serves La Chaux-de-Fonds.
@@ -28,6 +29,7 @@ import time
 
 from openerzpy import download as dl
 from openerzpy import csv_file
+from openerzpy.stations import STATION_TYPES
 
 
 __location__ = os.path.realpath(
@@ -158,10 +160,34 @@ REGIONS = {
     'val-terbi': {'slug': 'Val-Terbi-Vicques', 'bfs': [6730]},
 }
 
-OIL = {'Huiles minérales et végétales'}
-GLASS = {'Verre'}
-METAL = {'Aluminium et boîtes de conserve', 'Ferraille (objets métalliques)'}
-TEXTILE = {'Textiles et chaussures'}
+CANS = {'Aluminium et boîtes de conserve', 'Aluminium', 'Boîtes de conserve (fer-blanc / tôle d’acier)'}
+SCRAP_METAL = {'Ferraille (objets métalliques)', 'Vieux métaux et vélos'}
+# materials (alt text of the icons) of the station types
+MATERIALS = {
+    'oil': {'Huiles minérales et végétales', 'Huiles minérales', 'Huiles végétales'},
+    'glass': {'Verre'},
+    'metal': CANS | SCRAP_METAL,
+    'textile': {'Textiles et chaussures'},
+    'cans': CANS,
+    'scrap_metal': SCRAP_METAL,
+    'paper': {'Papier', 'Papier et carton', 'Papier en vrac'},
+    'cardboard': {'Carton propre', 'Papier et carton'},
+    'organic': {
+        'Déchets compostables ménagers',
+        'Déchets de jardin',
+        'Gazon',
+        'Bidon déchets verts',
+        'Restes de repas / déchets de cuisine / lavures',
+    },
+    'pet': {'PET'},
+    'batteries': {'Piles, batteries et accumulateurs'},
+    'plastic': {
+        'Flacons en plastique avec bouchon',
+        'Autres déchets plastiques (objet)',
+        'Plastique dur (objet)',
+    },
+}
+ALL_MATERIALS = set().union(*MATERIALS.values())
 
 
 def clean(text):
@@ -210,14 +236,7 @@ def in_municipality(point, bfs):
 
 def station(region, point):
     kinds = point['kinds']
-    types = {
-        'oil': bool(kinds & OIL),
-        'glass': bool(kinds & GLASS),
-        'metal': bool(kinds & METAL),
-        'textile': bool(kinds & TEXTILE),
-    }
-    if not any(types.values()):
-        return None
+    types = {t: bool(kinds & MATERIALS[t]) for t in STATION_TYPES}
     lat, lng = point['coords']
     plz = identify(PLZ_LAYER, lat, lng)
     zip_code = int(plz[0]['attributes']['plz']) if plz else ''
@@ -226,7 +245,7 @@ def station(region, point):
     if buildings:
         a = buildings[0]['attributes']
         address = f"{a['strname_deinr']}, {a['ggdename']}"
-    materials = sorted(k for k in kinds if k in OIL | GLASS | METAL | TEXTILE)
+    materials = sorted(kinds & ALL_MATERIALS)
     description = f"{point['kind']}"
     if address:
         description += f", bei {address}"
@@ -240,6 +259,11 @@ def station(region, point):
     }
 
 
+def is_station(point):
+    types = {t for t in STATION_TYPES if point['kinds'] & MATERIALS[t]}
+    return bool(types - {'organic'})
+
+
 def generate_stations(region):
     options = REGIONS[region]
     page = dl.download(POINTS_URL.format(slug=options['slug']))
@@ -249,14 +273,12 @@ def generate_stations(region):
     rows = []
     for point in points:
         # first the cheap check on the materials, then the municipality
-        if not point['kinds'] & (OIL | GLASS | METAL | TEXTILE):
+        if not is_station(point):
             continue
         if options.get('bfs') and not in_municipality(point, options['bfs']):
             log.info(f"{region}: skip {point['kind']} {point['name']} (outside of {options['bfs']})")
             continue
-        row = station(region, point)
-        if row:
-            rows.append(row)
+        rows.append(station(region, point))
     rows.sort(key=lambda s: (s['name'].lower(), s['description']))
     path = os.path.join(__location__, '..', region, f'{region}_stationen.csv')
     os.makedirs(os.path.dirname(path), exist_ok=True)

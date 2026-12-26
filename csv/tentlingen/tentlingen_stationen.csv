@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"tentlingen",1735,"Déchèterie Sammelstelle Giffers-Tentlingen",True,True,True,True,"Déchèterie, bei Baletschied 10, Giffers (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"tentlingen",1735,"Déchèterie Sammelstelle Giffers-Tentlingen",True,True,True,True,True,False,True,True,False,True,True,True,"Déchèterie, bei Baletschied 10a, Giffers (Aluminium, Aluminium et boîtes de conserve, Autres déchets plastiques (objet), Boîtes de conserve (fer-blanc / tôle d’acier), Carton propre, Huiles minérales et végétales, PET, Papier, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

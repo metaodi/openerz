@@ -1,3 +1,4 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"ueberstorf",3182,"Déchèterie Landi UWA - Flamattstrasse 10",False,False,False,True,"Déchèterie, bei Flamattstrasse 10, Ueberstorf (Textiles et chaussures)"
-"ueberstorf",3182,"Déchèterie Werkhof - Schlossstrasse 15",True,True,True,True,"Déchèterie, bei Schlossstrasse 11, Ueberstorf (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"ueberstorf",3182,"Déchèterie Bäckerei Brotbrösmeli - Dorfstrasse 36",False,False,False,False,False,False,False,False,False,True,False,True,"Déchèterie, bei Dorfstrasse 36, Ueberstorf (Flacons en plastique avec bouchon, PET)"
+"ueberstorf",3182,"Déchèterie Landi UWA - Flamattstrasse 10",False,False,False,True,False,False,False,False,False,True,False,False,"Déchèterie, bei Flamattstrasse 10, Ueberstorf (PET, Textiles et chaussures)"
+"ueberstorf",3182,"Déchèterie Werkhof - Schlossstrasse 15",True,True,True,True,True,False,False,False,False,False,False,False,"Déchèterie, bei Schlossstrasse 15b, Ueberstorf (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"

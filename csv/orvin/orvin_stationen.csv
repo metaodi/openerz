@@ -1,3 +1,3 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"orvin",2534,"Eco-point Cabane à déchets aux Prés-d'Orvin",False,True,True,False,"Eco-point, bei Les Plans-Dessous 8, Orvin (Aluminium et boîtes de conserve, Verre)"
-"orvin",2534,"Eco-point Hangar SP & TP à L'Echelette à Orvin",False,True,True,True,"Eco-point, bei L'Echelette 15b, Orvin (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"orvin",2534,"Eco-point Cabane à déchets aux Prés-d'Orvin",False,True,True,False,True,False,False,False,True,True,True,True,"Eco-point, bei Les Plans-Dessous 8, Orvin (Aluminium et boîtes de conserve, Autres déchets plastiques (objet), Déchets de jardin, PET, Piles, batteries et accumulateurs, Verre)"
+"orvin",2534,"Eco-point Hangar SP & TP à L'Echelette à Orvin",False,True,True,True,True,False,False,False,False,True,True,True,"Eco-point, bei L'Echelette 15a, Orvin (Aluminium et boîtes de conserve, Autres déchets plastiques (objet), PET, Piles, batteries et accumulateurs, Textiles et chaussures, Verre)"

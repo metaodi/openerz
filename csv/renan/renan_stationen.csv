@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"renan",2616,"Eco-point EcoPoint place de la Gare",True,True,True,True,"Eco-point, bei Place de la Gare 4, Renan (BE) (Aluminium et boîtes de conserve, Huiles minérales et végétales, Textiles et chaussures, Verre)"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"renan",2616,"Eco-point EcoPoint place de la Gare",True,True,True,True,True,False,True,True,False,True,False,False,"Eco-point, bei Place de la Gare 4, Renan (BE) (Aluminium et boîtes de conserve, Boîtes de conserve (fer-blanc / tôle d’acier), Huiles minérales et végétales, PET, Papier et carton, Textiles et chaussures, Verre)"

@@ -1,3 +1,5 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"romont-be",2538,"Eco-point Ecopoint Romont",False,True,True,True,"Eco-point (Aluminium et boîtes de conserve, Textiles et chaussures, Verre)"
-"romont-be",2538,"Eco-point Ecopoint Romont : Ferraille (objets métalliques)",False,False,True,False,"Eco-point (Ferraille (objets métalliques))"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"romont-be",2538,"Eco-point Ecopoint Romont",False,True,True,True,True,False,False,False,False,False,False,False,"Eco-point (Aluminium, Aluminium et boîtes de conserve, Boîtes de conserve (fer-blanc / tôle d’acier), Textiles et chaussures, Verre)"
+"romont-be",2538,"Eco-point Ecopoint Romont : Ferraille (objets métalliques)",False,False,True,False,False,True,False,False,False,False,False,False,"Eco-point (Ferraille (objets métalliques))"
+"romont-be",2538,"Eco-point Romont Ecopoint",True,False,False,False,False,False,False,False,False,False,False,False,"Eco-point, bei Route de Vauffelin 6, Romont (BE) (Huiles végétales)"
+"romont-be",2538,"Eco-point Tournées spéciales à déposer sur les points blancs",False,False,False,False,False,False,True,True,False,False,False,False,"Eco-point, bei Route de Vauffelin 6, Romont (BE) (Carton propre, Papier)"

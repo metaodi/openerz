@@ -1,2 +1,2 @@
-"region","zip","name","oil","glass","metal","textile","description"
-"seelisberg",6377,"Werkhof Wissigstrasse",True,True,True,True,"Wissigstrasse, 6377 Seelisberg"
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"seelisberg",6377,"Werkhof Wissigstrasse",True,True,True,True,True,False,True,True,False,False,True,False,"Wissigstrasse, 6377 Seelisberg"
