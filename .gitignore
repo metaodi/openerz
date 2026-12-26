@@ -591,3 +591,4 @@ docs/**/*.quarto_ipynb
 !csv/langendorf/langendorf_stationen.csv
 !csv/lommiswil/lommiswil_stationen.csv
 !csv/recherswil/recherswil_stationen.csv
+!csv/bichelsee-balterswil/bichelsee-balterswil_stationen.csv
