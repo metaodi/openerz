@@ -1,0 +1,48 @@
+region: widen
+name: Widen
+canton: AG
+bfs: 4081
+zip: 8967
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Widen, Bezirk Bremgarten.
+# Quelle: Entsorgungsplan 2027 (PDF mit farbigem Jahresraster, von Hand geladen: robots.txt sperrt KI-Crawler)
+#   https://www.widen.ch/public/upload/assets/3972/Entsorgungsplan%202027.pdf
+# Kehricht und Sperrgut: Freitag, Karfreitag -> Sa 27.3.2027, am 1.1.2027 keine Abfuhr (im Raster nicht markiert).
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+        - 2027-03-27  # statt Karfreitag
+      exclude: &feiertage
+        - 2027-01-01
+        - 2027-03-26
+      description: "Am Sammeltag ab 7.00 Uhr, nicht am Vortag bereitstellen"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      description: "Brennbares Sperrgut ohne Metall mit Gebührenmarken, zusammen mit dem Kehricht ab 7.00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Ab 7.00 Uhr in Containern oder gebündelt bis 150 cm und 20 kg, auch Weihnachtsbäume"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-27
+        - 2027-05-22
+        - 2027-08-21
+        - 2027-11-13
+      description: "Papier und Karton separat gebündelt, ab 7.30 Uhr am Strassenrand"
+
+  cardboard: *papier

@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(774);
-            response.result.result.length.should.equal(774);
+            response.result._metadata.total_count.should.equal(776);
+            response.result.result.length.should.equal(776);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -299,6 +299,7 @@ describe('make sure the server is running (test.api)', function() {
                 'berg-am-irchel',
                 'berg-sg',
                 'berg-tg',
+                'bergdietikon',
                 'berguen-filisur',
                 'berikon',
                 'berlingen',
@@ -984,6 +985,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wettingen',
                 'wettswil',
                 'wetzikon',
+                'widen',
                 'widnau',
                 'wiesendangen',
                 'wigoltingen',
