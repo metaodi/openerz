@@ -588,3 +588,6 @@ docs/**/*.quarto_ipynb
 !csv/luterbach/luterbach_stationen.csv
 !csv/subingen/subingen_stationen.csv
 !csv/neuendorf/neuendorf_stationen.csv
+!csv/langendorf/langendorf_stationen.csv
+!csv/lommiswil/lommiswil_stationen.csv
+!csv/recherswil/recherswil_stationen.csv

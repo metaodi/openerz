@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"langendorf",4513,"Sammelstelle Werkhof",True,True,True,True,True,True,False,True,False,True,False,False,"Steinackerweg 4, Mo-Fr 07.00-11.45 und 13.15-18.00 Uhr, Sa 08.00-11.45 Uhr (Karton, Steine/Keramik, Altmetall, Kleider/Schuhe, Glas, Nespresso-Kapseln, Alu, Blech, Altöl, PET, Korken, Spraydosen, Bücher)"
+"langendorf",4513,"Sammelstelle Industriestrasse",False,True,True,True,True,False,False,False,False,False,False,False,"Industriestrasse, Mo-Fr 07.00-11.45 und 13.15-18.00 Uhr, Sa 08.00-11.45 Uhr (Kleider/Schuhe, Glas, Nespresso-Kapseln, Alu, Blech und Stahlblech)"
