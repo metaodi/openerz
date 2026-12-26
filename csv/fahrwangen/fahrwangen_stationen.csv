@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"fahrwangen",5615,"Entsorgungsplatz Fahrwangen",True,True,True,True,True,True,True,True,False,True,True,False,"Aescherstrasse 36. Montag 8-11 Uhr, Mittwoch 15-18 Uhr, Samstag 9-12 Uhr. Nur Haushalte von Fahrwangen; auch Kaffeekapseln, Keramik und Bauschutt."
+"fahrwangen",5615,"Textilcontainer neben Metzgerei Thalmann",False,False,False,True,False,False,False,False,False,False,False,False,"Textilien und Schuhe"
+"fahrwangen",5615,"Grüngutannahme Wangenhölzli",False,False,False,False,False,False,False,False,True,False,False,False,"Ebnetweg. Samstag 16-17 Uhr, 2027 alle zwei Wochen vom 20.3. bis 11.12. sowie am 6.2., gegen Gebühr"

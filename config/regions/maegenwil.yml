@@ -1,0 +1,60 @@
+region: maegenwil
+name: Mägenwil
+canton: AG
+bfs: 4032
+zip: 5506
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Mägenwil, Bezirk Baden.
+# Quellen (Entsorgungskalender 2027 mit Datenraster, Abfallkalender mit Regeln):
+# https://www.maegenwil.ch/fileadmin/00_website/Bilder_Dateien/08_Umwelt_Verkehr/00_Abfallentsorgung/Entsorgungskalender.pdf
+# https://www.maegenwil.ch/fileadmin/00_website/Bilder_Dateien/08_Umwelt_Verkehr/00_Abfallentsorgung/Abfallkalender.pdf
+# Kehricht: Freitag; Karfreitag 26.3. -> Sa 27.3. (im Raster als Verschiebedatum markiert), 1.1. ohne Abfuhr.
+# Die «W» (Waschbär) im Raster sind Containerreinigungen und keine Sammlungen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-27  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Ab 6.30 Uhr, in offiziellen Kehrichtsäcken der Gemeinde"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-27  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Brennbares Kleinsperrgut bis 100 x 50 x 50 cm und 25 kg, mit Gebührenmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - weekly every Tuesday from March until end of November
+        - 2027-12-07
+        - 2027-12-21
+      description: "Ab 13.00 Uhr, nur in grünen Rollcontainern mit Transponder"
+    - schedule:
+        - 2027-03-01
+        - 2027-05-10
+        - 2027-09-13
+        - 2027-11-01
+      description: "Astabfuhr, nur mit Voranmeldung bis 1 Woche vorher, gebührenpflichtig"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-09
+        - 2027-04-24
+        - 2027-08-10
+        - 2027-11-06
+      description: "Papier und Karton, ab 8.00 Uhr"
+
+  cardboard: *papier

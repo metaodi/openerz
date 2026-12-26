@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"oberentfelden","5036","Multisammelstelle","True","False","True","False","True","True","True","True","True","True","True","True","Industriestrasse 33; Mittwoch 14.00-16.00, Samstag 9.30-11.30 Uhr; nur für Einwohner; auch Sperrgut, Bauschutt, Elektrogeräte, Leuchtmittel, EPS"
+"oberentfelden","5036","Nebensammelstelle","False","True","True","True","True","False","False","False","False","False","True","False","Industriestrasse 33 (bei der Multisammelstelle); werktags 7.00-20.00 Uhr"

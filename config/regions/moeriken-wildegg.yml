@@ -1,0 +1,61 @@
+region: moeriken-wildegg
+name: Möriken-Wildegg
+canton: AG
+bfs: 4203
+zip: 5103
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Möriken-Wildegg, Bezirk Lenzburg.
+# Quelle: Entsorgungsplan 2027 (Text-PDF, von Hand geladen: robots.txt sperrt Claude)
+#   https://www.moeriken-wildegg.ch/public/upload/assets/6543/Moeriken-Wildegg-Entsorgungsplan-2027.pdf?fp=1794557128969
+# Grüngut: Ostermontag 29.3. -> Mi 31.3., Pfingstmontag 17.5. -> Mi 19.5., im Winter alle zwei Wochen.
+# Papier und Karton: erster Freitag im Monat, im Januar der 8.1. statt Neujahr.
+# Sperrgut ist im Plan nicht erwähnt. Die Waschtermine «Waschbär» sind keine Abfuhrtermine.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bis 7.00 Uhr am Strassenrand"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - every Monday from 2027-03-01 until 2027-12-06
+        - 2027-03-31  # statt Ostermontag
+        - 2027-05-19  # statt Pfingstmontag
+        - 2027-12-20
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Bis 7.00 Uhr am Strassenrand, nur in Rollcontainern mit WIGA-Transponder"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-08
+        - 2027-02-05
+        - 2027-03-05
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-06-04
+        - 2027-07-02
+        - 2027-08-06
+        - 2027-09-03
+        - 2027-10-01
+        - 2027-11-05
+        - 2027-12-03
+      description: "Bis 7.00 Uhr am Strassenrand, Papier und Karton separat gebündelt oder lose in Papiercontainern"
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-03-25
+        - 2027-04-22
+        - 2027-10-28
+        - 2027-11-25
+      description: "Nur Astmaterial, Anmeldung bis 7 Tage vorher beim Gemeindebüro"

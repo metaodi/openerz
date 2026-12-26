@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"strengelbach",4802,"Sammelstelle Grubenweg",True,True,True,True,True,True,True,True,False,True,True,True,"Mehrzweckgebäude Grubenweg. Mi 15.00-17.00, Sa 9.00-11.30 Uhr (2027 geschlossen am 2.1., 27.3., 1.5., 8.5. und 25.12.). Auch Bauschutt in Kleinmengen und kleine Elektrogeräte; Kunststoff im gebührenpflichtigen Sammelsack"
+"strengelbach",4802,"Sammelstelle Streumattweg",False,True,True,False,True,False,False,False,False,False,False,False,"Streumattweg. Altglas, Aluminium und Büchsen, 7.00-20.00 Uhr, nicht an Sonn- und Feiertagen"
+"strengelbach",4802,"Sammelstelle Hardmattenweg",False,True,True,False,True,False,False,False,False,False,False,False,"Hardmattenweg. Altglas, Aluminium und Büchsen, 7.00-20.00 Uhr, nicht an Sonn- und Feiertagen"
+"strengelbach",4802,"Sammelstelle Hirschenmattweg",False,True,True,False,True,False,False,False,False,False,False,False,"Hirschenmattweg. Altglas, Aluminium und Büchsen, 7.00-20.00 Uhr, nicht an Sonn- und Feiertagen"
+"strengelbach",4802,"Sammelstelle Aegertenweg",False,True,True,False,True,False,False,False,False,False,False,False,"Aegertenweg. Altglas, Aluminium und Büchsen, 7.00-20.00 Uhr, nicht an Sonn- und Feiertagen"

@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"rupperswil",5102,"Stapfenackerhaus, Poststrasse",True,True,True,True,True,True,False,False,False,True,True,False,"Poststrasse 9. Glas Mo-Sa 7.00-12.00 und 13.00-20.00 Uhr. Auch Altmetall und Leuchtstoffröhren"
+"rupperswil",5102,"Holzschopf Bruggerstrasse",True,True,True,True,True,False,False,False,False,True,True,False,"Bruggerstrasse 36. Glas Mo-Sa 7.00-12.00 und 13.00-20.00 Uhr"
+"rupperswil",5102,"Im Hard",False,True,True,False,True,False,False,False,False,False,False,False,"Glas Mo-Sa 7.00-12.00 und 13.00-20.00 Uhr"

@@ -1,0 +1,49 @@
+region: killwangen
+name: Killwangen
+canton: AG
+bfs: 4030
+zip: 8956
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Killwangen, Bezirk Baden.
+# Quelle: Entsorgungskalender 2027 (PDF mit Regeln und Daten, von Hand geladen: Website sperrt Zugriffe aus der Cloud)
+#   https://www.killwangen.ch/fileadmin/00_website/02_Leben___Wohnen/Entsorgung/Entsorgungskalender_2027.pdf
+# Kehricht und Sperrgut: Freitag, Karfreitag -> Do 25.3.2027. Zum 1.1.2027 steht nichts im Kalender, keine Abfuhr angenommen.
+# Grüngut: März bis November jeden Dienstag, Dezember bis Februar alle 14 Tage. Die Daten für Dezember 2027 sind noch nicht publiziert.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude: &feiertage
+        - 2027-01-01
+        - 2027-03-26
+      description: "Am Abfuhrtag um 7.00 Uhr bereitstellen, mit Gebührenmarken"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      description: "Sperrgut mit Gebührenmarken, bis 200 cm Länge und 50 kg, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+      description: "Grüngut und Weihnachtsbäume (gratis), um 7.00 Uhr bereitstellen"
+    - schedule:
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-02 until 2027-11-30
+      description: "Am Abfuhrtag um 7.00 Uhr bereitstellen, Äste bis 15 cm Durchmesser"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-30
+        - 2027-05-01
+        - 2027-08-07
+        - 2027-10-30
+      description: "Papier und Karton separat gebündelt, um 7.00 Uhr bereitstellen"
+
+  cardboard: *papier

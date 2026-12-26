@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"waltenschwil",5622,"Sammelstelle FeuerWerk (Bauamt/Werkhof)",True,True,True,True,True,True,True,,,True,,,"Grottenweg 10. Mo-Fr 8.00-12.00 und 13.30-16.30, Sa 8.00-12.00 Uhr, nur für Einwohnerinnen und Einwohner. Auch Kaffeekapseln und Grubengut"
+"waltenschwil",5622,"Sammelstelle Dorf",False,True,True,False,True,False,False,False,False,False,False,False,"Mühlestrasse, ohne Parkplatz, nur für Einwohnerinnen und Einwohner"

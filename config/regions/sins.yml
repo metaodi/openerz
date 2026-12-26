@@ -1,0 +1,44 @@
+region: sins
+name: Sins
+canton: AG
+bfs: 4239
+zip: 5643
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Sins (mit allen Aussenorten), Bezirk Muri.
+# Quelle: Recyclingkalender 2027 (PDF, nur Regeln ohne Datumslisten, von Hand geladen: Website aus der Cloud nicht erreichbar)
+#   https://www.sins.ch/public/upload/assets/8480/Recyclingkalender%202027.pdf?fp=1
+# Kehricht/Sperrgut: jeden Freitag, Feiertage auf Donnerstag vorverschoben (Do 31.12.2026 und Do 25.3.2027).
+# Grüngut: März bis November jeden Montag, Dezember bis Februar am ersten und dritten Montag im Monat,
+# Feiertage auf Mittwoch verschoben (31.3., 19.5. und 3.11.2027). Allerheiligen ist im Kalender als Feiertag aufgeführt.
+# Papier und Karton werden nicht abgeholt, sondern im Recyclingpark angenommen.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+      exclude: &feiertage
+        - holidays
+      holiday_replacement: previous thursday
+      description: "Ab 7.00 Uhr"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *feiertage
+      holiday_replacement: previous thursday
+      description: "Sperrgut mit einer Sperrgutmarke pro angefangene 15 kg, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - every Monday from 2027-03-01 until 2027-11-29
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - holidays
+      holiday_replacement: next wednesday
+      description: "Nur in Containern von 110, 240 oder 800 Litern, Äste bis 150 cm gebündelt"

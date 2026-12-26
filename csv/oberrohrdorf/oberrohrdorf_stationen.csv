@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"oberrohrdorf",5452,"Sammelstelle Cholacher",True,True,True,True,True,False,False,False,False,False,False,False,"Mo-Sa 7.00-20.00 Uhr, nicht an Feiertagen. Öl max. 5 Liter"
+"oberrohrdorf",5452,"Sammelstelle Staretschwil",True,True,True,False,True,False,False,False,False,False,False,False,"Mo-Sa 9.00-12.00 und 14.00-16.00, Do bis 19.00 Uhr, nicht an Feiertagen. Öl max. 5 Liter"

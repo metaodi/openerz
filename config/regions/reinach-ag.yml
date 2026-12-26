@@ -1,0 +1,53 @@
+region: reinach-ag
+name: Reinach (AG)
+canton: AG
+bfs: 4141
+zip: 5734
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Reinach AG, Bezirk Kulm.
+# Quelle: Abfallkalender 2027 (Grafik-PDF, von Hand geladen: robots.txt sperrt Claude)
+#   https://www.reinach.ch/public/upload/assets/6574/Abfallkalender%202027.pdf?fp=1797427435233
+# Jahresraster mit Farben, keine Verschiebungen: Kehricht (Di) und Grüngut (Mi) fallen auf keinen Feiertag.
+# Sperrgut geht mit Gebührenmarke in die normale Kehrichtabfuhr.
+# Karton wird nicht abgeholt, sondern im Recycling-Paradies angenommen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 5.00 bis 7.00 Uhr am Strassenrand, wo vorhanden im nächsten öffentlichen Unterflurcontainer"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Einzelstücke bis 100 x 50 x 50 cm und 25 kg, mit Gebührenmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - every Wednesday from 2027-03-03 until 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+      description: "Ab 5.00 bis 7.00 Uhr, im Container; Astmaterial gebündelt bis 1 m und 25 kg"
+
+  paper:
+    - schedule:
+        - 2027-02-20
+        - 2027-05-22
+        - 2027-08-14
+        - 2027-11-13
+      description: "Nur sauberes Papier in verschnürten Bündeln, kein Karton, an den üblichen Sammelplätzen"
+
+  chipping_service:
+    - schedule:
+        - 2027-02-22
+        - 2027-04-05
+        - 2027-06-21
+        - 2027-10-11
+        - 2027-11-29
+      description: "Nur mit Anmeldung, Anmeldeschluss am Donnerstag davor"

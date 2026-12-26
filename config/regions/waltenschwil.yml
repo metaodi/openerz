@@ -1,0 +1,64 @@
+region: waltenschwil
+name: Waltenschwil
+canton: AG
+bfs: 4240
+zip: 5622
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Waltenschwil, Bezirk Muri.
+# Quelle: Abfuhrdaten 2027 (PDF mit Datumslisten, von Hand geladen: Website aus der Cloud nicht erreichbar)
+#   https://www.waltenschwil.ch/public/upload/assets/630/Abfuhrdaten%202027.pdf?fp=1
+# Kehricht: Donnerstag, Auffahrt -> Mi 5.5., Fronleichnam -> Mi 26.5.2027. Grüngut: alle 14 Tage am Montag, Ostermontag -> Di 30.3.2027.
+# Sammelstellen: recycling-map.ch, der Kalender nennt nur Öffnungszeiten und Altpapier.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-05  # statt Auffahrt
+        - 2027-05-26  # statt Fronleichnam
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+      description: "Ab 7.00 Uhr, überfüllte Container werden nicht geleert"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-30
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+      description: "Ab 7.00 Uhr"
+    - schedule:
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+      description: "Von Juni bis August ab 6.00 Uhr"
+    - schedule:
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+        - 2027-12-20
+      description: "Ab 7.00 Uhr"
+
+  paper:
+    - schedule:
+        - 2027-04-27
+        - 2027-09-21
+      description: "Papier sauber und klein gebündelt bereitstellen"

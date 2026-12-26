@@ -1,0 +1,70 @@
+region: sarmenstorf
+name: Sarmenstorf
+canton: AG
+bfs: 4076
+zip: 5614
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Sarmenstorf, Bezirk Bremgarten.
+# Quellen:
+# - Entsorgungskalender 2027 (PDF, 2 Seiten), https://www.sarmenstorf.ch/online-schalter/163000/download
+# - Tabelle https://www.sarmenstorf.ch/abfalldaten (Papier/Karton, Sperrguttage, Christbaum, erstes und letztes Grüngut)
+# Kehricht: jeden Freitag, Karfreitag -> Do 25.3. Der 1.1.2027 fällt aus, die Abfuhr ist laut Tabelle am
+# Do 31.12.2026 (ausserhalb des Zeitraums). Am 25.3., 24.12. und 31.12. ab 7 Uhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+        - 2027-12-24
+        - 2027-12-31
+      description: "Ab 10.00 Uhr bereitstellen"
+    - schedule:
+        - 2027-03-25  # statt Karfreitag
+        - 2027-12-24
+        - 2027-12-31
+      description: "Ab 7.00 Uhr"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+        - 2027-12-24
+        - 2027-12-31
+      description: "Kleinsperrgut mit Gebührenmarke, zusammen mit dem Kehricht, ab 10.00 Uhr bereitstellen"
+    - schedule:
+        - 2027-03-25  # statt Karfreitag
+        - 2027-12-24
+        - 2027-12-31
+      description: "Kleinsperrgut mit Gebührenmarke, zusammen mit dem Kehricht, ab 7.00 Uhr"
+    - schedule:
+        - 2027-04-24
+        - 2027-10-23
+      description: "Sperrgutsammeltag, Anlieferung 8.00 bis 11.00 Uhr gegen Abgabe der Sperrgutmarke"
+      station: "Werkhof, Zelgli 24, 5614 Sarmenstorf"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: "Weihnachtsbaumabfuhr, ab 7.30 Uhr"
+    - schedule:
+        - 2027-01-05
+        - every 2 weeks on Tuesday starting 2027-02-02 until 2027-12-07
+      description: "Ab 8.00 Uhr"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-09
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-08-21
+        - 2027-11-20
+      description: "Ab 9.00 Uhr, Papier und Karton getrennt gebündelt"
+
+  cardboard: *papier
