@@ -562,3 +562,4 @@ docs/**/*.quarto_ipynb
 !csv/wallbach/wallbach_stationen.csv
 !csv/zeiningen/zeiningen_stationen.csv
 !csv/oensingen/oensingen_stationen.csv
+!csv/egerkingen/egerkingen_stationen.csv

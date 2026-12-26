@@ -1,0 +1,57 @@
+region: egerkingen
+name: Egerkingen
+canton: SO
+bfs: 2401
+zip: 4622
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027, https://www.egerkingen.ch/_doc/7417903 (https://www.egerkingen.ch/_rtr/publikation_358963).
+# Kehricht und Sperrgut jeden Dienstag (2027 fällt kein Feiertag auf einen Dienstag).
+# Grüngut montags: Dezember bis März zweimal pro Monat, April bis November wöchentlich.
+# Verschiebungen laut Kalender: Mi 31.3. statt 29.3., Mi 19.5. statt 17.5., Mi 3.11. statt 1.11.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-31
+        - weekly every Monday from April until end of November
+        - 2027-05-19
+        - 2027-11-03
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - holidays
+
+  paper:
+    - schedule:
+        - 2027-01-23
+        - 2027-04-24
+        - 2027-08-21
+        - 2027-11-06
+
+  special:
+    - schedule:
+        - 2027-10-20
+      description: "Sonderabfälle aus Privathaushalten, Werkhofareal, 14.00-16.00 Uhr"
