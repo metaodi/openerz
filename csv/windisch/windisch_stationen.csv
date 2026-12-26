@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"windisch",5210,"Werkhof Dägerli",True,True,True,False,True,True,False,False,False,False,False,False,"Brackrütistrasse 3. Altmetall, Bauschutt, Fette und Öle am 1. Freitag im Monat 13.00-16.00 und an den Papiersammeltagen 10.00-12.00"
+"windisch",5210,"Entsorgungsstelle Dorf",True,True,True,True,True,False,False,False,False,False,False,False,"Dorfstrasse 23b"
+"windisch",5210,"Entsorgungsstelle Unterdorf",True,True,True,True,True,False,False,False,False,False,False,False,"Dorfstrasse 58"
+"windisch",5210,"Chapf",False,True,True,True,True,False,False,False,False,False,False,False,"Chapfstrasse"
+"windisch",5210,"Fehlmannscheune",False,True,True,False,True,False,False,False,False,False,False,False,"Klosterzelgstrasse 1a"

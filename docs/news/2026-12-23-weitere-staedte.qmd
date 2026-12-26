@@ -6,10 +6,11 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 204 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 211 weiteren Städten und Gemeinden:
 
-- **Aargau:** Aarburg, Bremgarten, Brugg, Fislisbach, Kaiseraugst, Möhlin, Neuenhof, Obersiggenthal, Oftringen, Rheinfelden,
-  Rothrist, Spreitenbach, Suhr, Villmergen, Wallbach, Würenlingen, Würenlos, Zeiningen, Zofingen, Zurzach
+- **Aargau:** Aarburg, Bremgarten, Brugg, Buchs, Erlinsbach, Fislisbach, Kaiseraugst, Mellingen, Möhlin, Neuenhof, Obersiggenthal,
+  Oftringen, Rheinfelden, Rothrist, Spreitenbach, Suhr, Villmergen, Wallbach, Windisch, Würenlingen, Würenlos, Zeiningen,
+  Zofingen, Zurzach
 - **Basel-Landschaft:** Münchenstein, Pratteln
 - **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Ersigen,
   Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Heimberg, Hindelbank, Huttwil, Iffwil, Ins, Interlaken,
@@ -26,8 +27,8 @@ OpenERZ hat für 2027 die Abfuhrtermine von 204 weiteren Städten und Gemeinden:
 - **Luzern:** Hochdorf
 - **Neuenburg:** Rochefort
 - **Schwyz:** Lachen
-- **Solothurn:** Buchegg, Dornach, Egerkingen, Hofstetten-Flüh, Langendorf, Lommiswil, Luterbach, Neuendorf,
-  Niedergösgen, Obergösgen, Oensingen, Recherswil, Subingen, Trimbach, Wangen bei Olten, Wolfwil
+- **Solothurn:** Buchegg, Deitingen, Dornach, Egerkingen, Erlinsbach, Hofstetten-Flüh, Langendorf, Lommiswil, Luterbach,
+  Neuendorf, Niedergösgen, Obergösgen, Oensingen, Recherswil, Subingen, Trimbach, Wangen bei Olten, Wolfwil
 - **St. Gallen:** Altstätten, Au, Bad Ragaz, Balgach, Benken, Berneck, Buchs, Bütschwil-Ganterschwil, Degersheim,
   Diepoldsau, Ebnat-Kappel, Eichberg, Eschenbach, Flawil, Flums, Gams, Gommiswald, Jonschwil, Kaltbrunn, Kirchberg,
   Lichtensteig, Lütisburg, Marbach, Mels, Mosnang, Neckertal, Nesslau, Niederbüren, Niederhelfenschwil, Oberbüren,
@@ -36,7 +37,7 @@ OpenERZ hat für 2027 die Abfuhrtermine von 204 weiteren Städten und Gemeinden:
 - **Thurgau:** Aadorf, Bichelsee-Balterswil, Eschlikon, Fischingen, Münchwilen
 - **Waadt:** Aigle, Chardonne, Chavannes-près-Renens, Corsier-sur-Vevey, Echallens, Echandens, Echichens, Ecublens,
   Le Mont-sur-Lausanne, Lutry, Morges, Orbe, Prilly, Saint-Sulpice
-- **Zürich:** Affoltern am Albis
+- **Zürich:** Affoltern am Albis, Obfelden
 
 Bei den meisten Gemeinden sind auch die Sammelstellen für Öl, Glas, Metall und Textilien erfasst.
 Einige Kalender gibt es nur als Grafik: Bei Prilly, Ecublens, Le Grand-Saconnex, Le Mont-sur-Lausanne,

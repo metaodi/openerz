@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `deitingen` in Solothurn for 2027 based on rules from the PDF calendar, with 1 collection station
+- New regions `erlinsbach-ag` and `erlinsbach-so` for 2027 based on rules from the common PDF calendar, with 3 and 2 collection stations
+- New region `obfelden` (ZH) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New regions `buchs-ag` (paper and cardboard for Dorfteil West/Ost), `mellingen` and `windisch` in Aargau for 2027 based on rules from the PDF calendars, with 4, 6 and 5 collection stations
 - New regions `chavannes-pres-renens`, `echallens`, `morges` (Zones A to D) and `orbe` in Vaud for 2027 based on rules from the PDF calendars, with 1, 2, 7 and 6 collection stations
 - New regions `chardonne`, `corsier-sur-vevey`, `echandens`, `echichens` (4 villages as areas), `lutry` (sectors Nord, Sud and Bourg) and `saint-sulpice-vd` in Vaud for 2027 based on rules from the PDF calendars and the website of Echandens, with 3, 11, 1, 2, 12 and 5 collection stations
 - New regions `buchegg` (12 villages as areas), `dornach` (Ost/West), `hofstetten-flueh` and `luterbach` in Solothurn for 2027 from the i-web tables, partly with rules, with 6, 6, 3 and 4 collection stations

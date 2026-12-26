@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"erlinsbach-so",5015,"Feuerwehrmagazin",False,True,True,True,True,False,False,False,False,False,False,False,"Hauptstrasse 86. Mo-Sa 07.00-20.00 (Mittagsruhe beachten)"
+"erlinsbach-so",5015,"Dorfplatz",False,True,True,False,True,False,False,False,False,False,False,False,"Dorfplatz. Mo-Sa 07.00-20.00 (Mittagsruhe beachten)"

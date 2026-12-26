@@ -1,0 +1,51 @@
+region: mellingen
+name: Mellingen
+canton: AG
+bfs: 4033
+# Feiertage im Bezirk Baden, wie fislisbach und wettingen (am 27.5.2027, Fronleichnam, wird laut Abfuhrplan gesammelt)
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5507
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Mellingen: Abfallkalender 2027 (Text-PDF, 4 Seiten) und Abfuhrplan 2027 (Jahresraster) aus dem Online-Schalter
+# https://www.mellingen.ch/werke/abfall.html/300
+# Die robots.txt sperrt Claude: PDFs von Hand herunterladen.
+# - Kehricht und Sperrgut (mit Marke): donnerstags, Auffahrt -> Fr 7.5., letzte Abfuhr Do 30.12.
+# - Grünabfuhr: mittwochs, Dezember bis März alle zwei Wochen.
+# - Papier und Karton: fünf Dienstage.
+# Nicht übernommen: Strassensammlung Altkleider (Atelier 93, 9.-12.3. und 15./16.3.), Komposttag (Sa 20.3.).
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatz für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07 # Ersatz für Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  organic:
+    - schedule:
+        - every other Wednesday from 2027-01-06 until 2027-03-31
+        - every Wednesday from 2027-04-07 until 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+
+  paper:
+    - schedule: &papier
+        - 2027-01-26
+        - 2027-03-23
+        - 2027-06-22
+        - 2027-09-21
+        - 2027-11-23
+
+  cardboard:
+    - schedule: *papier

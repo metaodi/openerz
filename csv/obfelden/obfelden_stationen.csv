@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"obfelden",8912,"Sammelstelle Brunnmatt",True,True,True,True,True,True,False,True,False,True,True,True,"Bächlerstrasse 3. Mi 13.30-17.00, Sa 09.00-11.30; Glas, Büchsen, Aluminium, Öl, PET, Batterien, Altkleider werktags 07.00-20.00"
+"obfelden",8912,"Reusscenter",False,True,False,True,False,False,False,False,False,,,,"Ottenbacherstrasse 23. Werktags 07.00-20.00"
+"obfelden",8912,"Landi",False,False,False,True,False,False,False,False,False,,,,"Muristrasse 2. Werktags 07.00-20.00"

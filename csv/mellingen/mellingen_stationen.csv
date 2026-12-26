@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"mellingen",5507,"Birrfeldstrasse",False,True,True,True,True,False,False,False,False,False,False,False,"Birrfeldstrasse. Mo-Fr 08.00-12.00 und 13.30-19.00, Sa 08.00-12.00 und 13.30-18.00"
+"mellingen",5507,"Gheidstrasse",False,True,True,True,True,False,False,False,False,False,False,False,"Gheidstrasse. Mo-Fr 08.00-12.00 und 13.30-19.00, Sa 08.00-12.00 und 13.30-18.00"
+"mellingen",5507,"Trottenstrasse",False,True,True,True,True,False,False,False,False,False,False,False,"Trottenstrasse. Mo-Fr 08.00-12.00 und 13.30-19.00, Sa 08.00-12.00 und 13.30-18.00"
+"mellingen",5507,"Migros Mellingen",False,True,True,False,True,False,False,False,False,,,,"Migros Mellingen. Mo-Fr 08.00-12.00 und 13.30-19.00, Sa 08.00-12.00 und 13.30-18.00"
+"mellingen",5507,"Coop Mellingen",False,False,False,True,False,False,False,False,False,,,,"Coop Mellingen"
+"mellingen",5507,"Coop Pronto",False,False,False,True,False,False,False,False,False,,,,"Bahnhofstrasse 80"

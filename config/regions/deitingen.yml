@@ -1,0 +1,87 @@
+region: deitingen
+name: Deitingen
+canton: SO
+bfs: 2516
+zip: 4543
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Deitingen: «Entsorgungsinformationen 2027» (PDF, 6 Seiten, Terminliste und Jahresraster mit Symbolen)
+# https://www.deitingen.ch/verwaltung/abfall-entsorgung
+# Das PDF liegt auf cdn.prod.website-files.com (robots.txt nicht lesbar): von Hand herunterladen.
+# - Kehricht und Sperrgut: jeden Mittwoch, 2027 fällt kein Feiertag auf einen Mittwoch.
+# - Grüngut: dienstags alle zwei Wochen.
+# - Papier: Jubla Fr ab 17 Uhr und Sa (19./20.2., 20./21.8.), Schule Fr ab 8 Uhr (21.5., 5.11.). Karton: sechs Montage.
+# - Häckselaktion: auf Anmeldung (Inserat im Anzeiger).
+# - Altmetall und Bauschutt: Annahme bei der Entsorgungsstelle Rüttiacker am ersten Montag (Juni: 31.5., November: 8.11.)
+#   und am dritten Samstag im Monat.
+# Sonderabfallsammlung nicht übernommen: Die Terminliste nennt den 8. April, das Jahresraster Sa 8. Mai.
+# Ebenfalls nicht übernommen: Weihnachtsbäume (Sa 9.1. beim Werkhof), Bring- und Holtag (Sa 5.6.), Reparaturtage.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+
+  organic:
+    - schedule:
+        - every other Tuesday from 2027-01-12 until 2027-12-28
+
+  paper:
+    - schedule:
+        - 2027-02-19
+        - 2027-02-20
+        - 2027-05-21
+        - 2027-08-20
+        - 2027-08-21
+        - 2027-11-05
+
+  cardboard:
+    - schedule:
+        - 2027-01-18
+        - 2027-03-08
+        - 2027-04-26
+        - 2027-06-28
+        - 2027-09-13
+        - 2027-11-15
+
+  chipping_service:
+    - schedule:
+        - 2027-03-18
+        - 2027-11-25
+
+  metal:
+    - station: Entsorgungsstelle Rüttiacker, Grabmattstrasse 26, 4543 Deitingen
+      description: Annahme von Altmetall und Bauschutt von 16 bis 18 Uhr
+      schedule:
+        - 2027-01-04
+        - 2027-02-01
+        - 2027-03-01
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-05-31
+        - 2027-07-05
+        - 2027-08-02
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-08
+        - 2027-12-06
+    - station: Entsorgungsstelle Rüttiacker, Grabmattstrasse 26, 4543 Deitingen
+      description: Annahme von Altmetall und Bauschutt von 10 bis 11.30 Uhr
+      schedule:
+        - 2027-01-16
+        - 2027-02-20
+        - 2027-03-20
+        - 2027-04-17
+        - 2027-05-15
+        - 2027-06-19
+        - 2027-07-17
+        - 2027-08-21
+        - 2027-09-18
+        - 2027-10-16
+        - 2027-11-20
+        - 2027-12-18

@@ -1,0 +1,56 @@
+region: buchs-ag
+name: Buchs (AG)
+canton: AG
+bfs: 4003
+area_label: Dorfteil West (links der Suhre) oder Ost (rechts der Suhre), nur für Papier und Karton
+# Feiertage im reformierten Bezirk Aarau: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5033
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Buchs AG: Merkblatt «Abfall-Entsorgung 2027» (PDF, 2 Seiten A3, Kalender als Grafik)
+# https://www.buchs-aargau.ch/verwaltung/abteilungen-bereiche/bauamt-werkhof-friedhof.html/104
+# Die robots.txt sperrt Claude: PDF (Abfallkalender_2027_4.pdf) von Hand herunterladen.
+# - Kehricht und Sperrgut (mit Gebührenmarke): donnerstags, Auffahrt -> Fr 7.5.
+# - Grünabfuhr: montags vom 4. Januar bis 20. Dezember, Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5.
+#   Im Januar und bis 8.2. auch Weihnachtsbäume, im Oktober und November auch Laub (gratis, offene Gebinde).
+# - Altpapier und Karton: mittwochs alle vier Wochen, Dorfteil West und Ost getrennt.
+# - Häckseldienst: 24.3. und 20.10., auf Voranmeldung beim Bauamt bis spätestens 1 Woche im Voraus.
+# Nicht übernommen: Bring- und Holtag (Sa 18.9.).
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+
+  organic:
+    - schedule:
+        - every Monday from 2027-01-04 until 2027-12-20
+      holiday_replacement: next day
+
+  paper: &papier
+    - area: West
+      schedule:
+        - every 4 weeks on Wednesday from 2027-01-20 until 2027-12-22
+    - area: Ost
+      schedule:
+        - every 4 weeks on Wednesday from 2027-01-06 until 2027-12-08
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-03-24
+        - 2027-10-20
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage der Region (oben)

@@ -1,0 +1,60 @@
+region: windisch
+name: Windisch
+canton: AG
+bfs: 4123
+# Feiertage im Bezirk Brugg: ohne Fronleichnam (Grüngut am 27.5.2027 laut Kalender), Mariä Himmelfahrt und Allerheiligen
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5210
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Windisch: Abfallkalender 2027 (PDF, 4 Seiten, Kalender als Grafik) und iCalendar-Dateien pro Abfallart
+# https://www.windisch.ch/bauen-umwelt/umwelt/entsorgung.html/119
+# windisch.ch bricht Verbindungen aus der Cloud-Umgebung ab, die Dateien von Hand herunterladen.
+# Die Termine stimmen mit den ICS-Dateien überein, diese mit dem Raster des PDF.
+# - Kehricht und Sperrgut (mit Marke): dienstags. Grüngut: donnerstags, Auffahrt -> Mi 5.5.
+# - Papier und Karton: sechs Samstage, getrennt bündeln.
+# - Altmetall, Bauschutt, Fette und Öle: Annahme beim Werkhof Dägerli, 1. Freitag im Monat (Januar: 8.1.) und an den
+#   Tagen der Papiersammlung.
+# Nicht übernommen: Weihnachtsbäume (Do 7.1. und 14.1.), Waschbär (Containerreinigung im Abo), Velobörse (Sa 3.4.).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: previous day
+
+  paper:
+    - schedule: &papier
+        - 2027-01-30
+        - 2027-03-13
+        - 2027-05-29
+        - 2027-06-26
+        - 2027-09-18
+        - 2027-11-20
+
+  cardboard:
+    - schedule: *papier
+
+  metal:
+    - station: Werkhof Dägerli, Brackrütistrasse 3, 5210 Windisch
+      description: Annahme von Altmetall, Bauschutt, Fetten und Ölen von 13 bis 16 Uhr
+      schedule:
+        - 2027-01-08 # statt Neujahr
+        - every first Friday of the month
+    - station: Werkhof Dägerli, Brackrütistrasse 3, 5210 Windisch
+      description: Annahme von Altmetall, Bauschutt, Fetten und Ölen von 10 bis 12 Uhr
+      schedule: *papier
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage der Region (oben)

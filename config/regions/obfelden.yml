@@ -1,0 +1,59 @@
+region: obfelden
+name: Obfelden
+canton: ZH
+bfs: 10
+zip: 8912
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Obfelden (Bezirk Affoltern): Abfallkalender 2027 (Text-PDF, 2 Seiten)
+# https://www.obfelden.ch/ (die Website weist die Cloud-Umgebung mit 403 ab, PDF von Hand herunterladen)
+# - Kehricht und Sperrgut (mit Sperrgutmarke): jeden Mittwoch, 2027 fällt kein Feiertag auf einen Mittwoch.
+# - Grüngut (mit Vignette): freitags, März bis November wöchentlich, im Winter alle zwei Wochen;
+#   Karfreitag -> Mi 24.3.
+# - Papier: vier Samstage, nächste Sammlung Sa 15.1.2028. Karton nur bei der Sammelstelle Brunnmatt.
+# - Häckseldienst: auf Anmeldung spätestens eine Woche vorher.
+# Bereitstellung bis 07.00 Uhr, im Juni, Juli und August startet die Sammlung schon um 06.00 Uhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - every Friday from 2027-03-05 until 2027-11-26
+        - 2027-03-24 # Ersatz für Karfreitag
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
+      exclude:
+        - 2027-03-26 # Karfreitag
+
+  paper:
+    - schedule:
+        - 2027-01-16
+        - 2027-04-17
+        - 2027-06-26
+        - 2027-10-23
+
+  chipping_service:
+    - schedule:
+        - 2027-03-22
+        - 2027-03-23
+        - 2027-11-22
+        - 2027-11-23
+
+  special:
+    - station: Sammelstelle Brunnmatt, Bächlerstrasse 3, 8912 Obfelden
+      description: Sonderabfallmobil, 08.00-11.30 Uhr
+      schedule:
+        - 2027-04-01
