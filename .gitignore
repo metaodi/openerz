@@ -670,6 +670,7 @@ docs/**/*.quarto_ipynb
 !csv/muhen/muhen_stationen.csv
 !csv/merenschwand/merenschwand_stationen.csv
 !csv/unterkulm/unterkulm_stationen.csv
+!csv/oberkulm/oberkulm_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv

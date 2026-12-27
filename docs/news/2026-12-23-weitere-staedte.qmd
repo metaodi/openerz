@@ -6,12 +6,12 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 275 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 276 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Bergdietikon, Berikon, Birr, Bremgarten, Brugg, Buchs, Dintikon, Endingen, Ennetbaden,
   Erlinsbach, Fahrwangen, Fislisbach, Gebenstorf, Gipf-Oberfrick, Hägglingen, Hunzenschwil, Kaiseraugst, Killwangen,
   Klingnau, Kölliken, Leuggern, Mägenwil, Meisterschwanden, Mellingen, Menziken, Merenschwand, Möhlin,
-  Möriken-Wildegg, Muhen, Murgenthal, Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberrohrdorf,
+  Möriken-Wildegg, Muhen, Murgenthal, Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberkulm, Oberrohrdorf,
   Obersiggenthal, Oftringen, Othmarsingen, Reinach, Rheinfelden, Rothrist, Rupperswil, Safenwil, Sarmenstorf,
   Schafisheim, Seengen, Sins, Spreitenbach, Staufen, Strengelbach, Suhr, Unterentfelden, Unterkulm, Villigen,
   Villmergen, Wallbach, Waltenschwil, Widen, Windisch, Würenlingen, Würenlos, Zeiningen, Zofingen, Zurzach

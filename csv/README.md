@@ -490,6 +490,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberentfelden`
     - `obergoesgen`
     - `oberkirch`
+    - `oberkulm`
     - `oberrieden`
     - `oberriet`
     - `oberrohrdorf`
@@ -1239,6 +1240,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberentfelden`
     - `obergoesgen`
     - `oberkirch`
+    - `oberkulm`
     - `oberrieden`
     - `oberriet`
     - `oberrohrdorf`
@@ -2521,6 +2523,7 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Muhen: rules from the 2027 waste calendar PDF, downloaded by hand, [`muhen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/muhen.yml), stations from the same PDF
 - Merenschwand: rules from the 2027 waste calendar PDF, downloaded by hand, [`merenschwand.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/merenschwand.yml), stations from the same PDF
 - Unterkulm: rules from the 2027 collection dates PDF, downloaded by hand, [`unterkulm.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/unterkulm.yml), stations from the 2025 disposal leaflet
+- Oberkulm: rules from the 2027 waste calendar PDF, downloaded by hand, [`oberkulm.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberkulm.yml), stations from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)
