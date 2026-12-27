@@ -691,6 +691,7 @@ docs/**/*.quarto_ipynb
 !csv/auenstein/auenstein_stationen.csv
 !csv/unterlunkhofen/unterlunkhofen_stationen.csv
 !csv/egliswil/egliswil_stationen.csv
+!csv/bellikon/bellikon_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
