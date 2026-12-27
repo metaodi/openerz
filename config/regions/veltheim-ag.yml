@@ -1,0 +1,27 @@
+region: veltheim-ag
+name: Veltheim (AG)
+canton: AG
+bfs: 4120
+zip: 5106
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Veltheim (AG), Bezirk Brugg.
+# Quellen (https://www.veltheim.ch/verwaltung/umwelt):
+# - Kehrichtdaten 2027 (Scan, Datumsliste, 52 Touren):
+#   https://www.veltheim.ch/sites/default/files/service-2026/Abfuhrdaten%202027%20.pdf
+# - Merkblatt «Eine saubere Sache» (Scan, Sammelstellen):
+#   https://www.veltheim.ch/sites/default/files/service-2026/Entsorgungskalender%20Gemeinde%20Veltheim_0.pdf
+# Kehricht: jeden Donnerstag, einzige Verschiebung Auffahrt 6.5. -> Fr 7.5. Fronleichnam (27.5.) findet statt.
+# Kein Sperrgut mit dem Kehricht (Kleinmengen an die Sammelstelle Bogenrain). Grüngut nur an der Sammelstelle.
+# Papier und Karton: Strassensammlung, die Daten 2027 waren am 27.12.2026 noch nicht publiziert
+# (auf der Website stehen erst die Daten 2026). Im Januar 2027 nachtragen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Jeweils Donnerstagmorgen, mit Gebührenmarke"

@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"veltheim-ag",5106,"Sammelstelle Bogenrain","False","False","True","False","False","True","False","False","True","False","False","True","Samstag 9.30-11 Uhr, März bis November auch Mittwoch 16-17 Uhr. Grüngut, Bauschutt in Kleinmengen, Styropor, Kunststoff-Sammelsäcke, Altmetall, Sperrgut in Kleinmengen"
+"veltheim-ag",5106,"Sammelstelle Schulhausplatz","True","True","True","True","True","False","False","False","False","False","True","False","Werktags 8-20 Uhr. Aluminium, Aluminium- und Kaffeekapseln, Glas, Altöl, Weissblechdosen, Altkleider, Batterien"
+"veltheim-ag",5106,"Sammelstelle Au","False","True","True","True","True","False","False","False","False","False","False","False","Werktags 8-20 Uhr. Aluminium, Kaffeekapseln, Glas, Weissblechdosen, Altkleider"
