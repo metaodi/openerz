@@ -2,16 +2,16 @@ region: thayngen
 name: Thayngen
 canton: SH
 bfs: 2920
-area_label: Thayngen West, Thayngen Ost, Barzheim und Unterer Reiat
+area_label: Thayngen West, Thayngen Ost, Barzheim, Altdorf, Bibern, Hofen und Opfertshofen
 places: [Barzheim, Altdorf, Bibern, Hofen, Opfertshofen]
-zip: 8240
 start_date: 2027-01-01
 end_date: 2027-12-31
 status: done
 
 # Thayngen (Kanton Schaffhausen), Gebiete:
 #   thayngen west, thayngen ost, barzheim (Kehricht, Karton und Grün wie Thayngen Ost bzw. Thayngen,
-#   eigene Papiersammlung), unterer reiat (Altdorf, Bibern, Hofen, Opfertshofen)
+#   eigene Papiersammlung), altdorf, bibern, hofen, opfertshofen (zusammen der Untere Reiat, gleiche Termine)
+# PLZ pro Gebiet gemäss amtlichem Ortschaftenverzeichnis (swisstopo, data.geo.admin.ch).
 # Quelle: Abfallkalender 2027 als PDF
 #   Thayngen/Barzheim: https://thayngen.ch/CMS/get/file/3bfa994e-9932-441c-b35a-27e8fd97042e
 #   Unterer Reiat:     https://thayngen.ch/CMS/get/file/9af14616-3f3d-428c-b7bf-d58ac71f1445
@@ -24,36 +24,68 @@ collections:
   # Ost und Barzheim: Donnerstag, Auffahrtswoche am Freitag.
   waste:
     - area: thayngen west
+      zip: 8240
       schedule: &montag
         - weekly every Monday
       holiday_replacement: &montag_ersatz
         default: none
         Ostermontag: 2027-03-30
         Pfingstmontag: 2027-05-18
-    - area: unterer reiat
+    - area: altdorf
+      zip: 8243
+      schedule: *montag
+      holiday_replacement: *montag_ersatz
+    - area: bibern
+      zip: 8242
+      schedule: *montag
+      holiday_replacement: *montag_ersatz
+    - area: hofen
+      zip: 8242
+      schedule: *montag
+      holiday_replacement: *montag_ersatz
+    - area: opfertshofen
+      zip: 8236
       schedule: *montag
       holiday_replacement: *montag_ersatz
     - area: thayngen ost
+      zip: 8240
       schedule: &donnerstag
         - weekly every Thursday
       holiday_replacement: &donnerstag_ersatz
         default: none
         Auffahrt: 2027-05-07
     - area: barzheim
+      zip: 8241
       schedule: *donnerstag
       holiday_replacement: *donnerstag_ersatz
 
   bulky_goods:
     - area: thayngen west
+      zip: 8240
       schedule: *montag
       holiday_replacement: *montag_ersatz
-    - area: unterer reiat
+    - area: altdorf
+      zip: 8243
+      schedule: *montag
+      holiday_replacement: *montag_ersatz
+    - area: bibern
+      zip: 8242
+      schedule: *montag
+      holiday_replacement: *montag_ersatz
+    - area: hofen
+      zip: 8242
+      schedule: *montag
+      holiday_replacement: *montag_ersatz
+    - area: opfertshofen
+      zip: 8236
       schedule: *montag
       holiday_replacement: *montag_ersatz
     - area: thayngen ost
+      zip: 8240
       schedule: *donnerstag
       holiday_replacement: *donnerstag_ersatz
     - area: barzheim
+      zip: 8241
       schedule: *donnerstag
       holiday_replacement: *donnerstag_ersatz
 
@@ -62,6 +94,7 @@ collections:
   # (Karfreitagswoche am 19.3.).
   cardboard:
     - area: thayngen ost
+      zip: 8240
       schedule: &erster_freitag
         - every first Friday of the month
         - 2027-05-14
@@ -71,14 +104,32 @@ collections:
       exclude: &erster_freitag_ausnahmen
         - 2027-05-07
     - area: barzheim
+      zip: 8241
       schedule: *erster_freitag
       holiday_replacement: *erster_freitag_ersatz
       exclude: *erster_freitag_ausnahmen
-    - area: unterer reiat
+    - area: altdorf
+      zip: 8243
+      schedule: *erster_freitag
+      holiday_replacement: *erster_freitag_ersatz
+      exclude: *erster_freitag_ausnahmen
+    - area: bibern
+      zip: 8242
+      schedule: *erster_freitag
+      holiday_replacement: *erster_freitag_ersatz
+      exclude: *erster_freitag_ausnahmen
+    - area: hofen
+      zip: 8242
+      schedule: *erster_freitag
+      holiday_replacement: *erster_freitag_ersatz
+      exclude: *erster_freitag_ausnahmen
+    - area: opfertshofen
+      zip: 8236
       schedule: *erster_freitag
       holiday_replacement: *erster_freitag_ersatz
       exclude: *erster_freitag_ausnahmen
     - area: thayngen west
+      zip: 8240
       schedule:
         - every last Friday of the month
       holiday_replacement:
@@ -90,6 +141,7 @@ collections:
   # Unterer Reiat: Donnerstag, Auffahrtswoche am Freitag (7.5.).
   organic:
     - area: thayngen west
+      zip: 8240
       schedule: &dienstag
         - every 2nd and 4th Tuesday in Jan
         - every 2nd and 4th Tuesday in Feb
@@ -102,54 +154,140 @@ collections:
         - 2027-03-30
         - 2027-05-18
     - area: thayngen ost
+      zip: 8240
       schedule: *dienstag
       exclude: *dienstag_ausnahmen
     - area: barzheim
+      zip: 8241
       schedule: *dienstag
       exclude: *dienstag_ausnahmen
-    - area: unterer reiat
-      schedule:
+    - area: altdorf
+      zip: 8243
+      schedule: &organic_reiat_schedule
         - every 2nd and 4th Thursday in Jan
         - every 2nd and 4th Thursday in Feb
         - weekly every Thursday from 2027-03-04 until 2027-11-25
         - 2027-12-02
         - 2027-12-16
         - 2027-12-30
-      holiday_replacement:
+      holiday_replacement: &organic_reiat_holiday_replacement
         default: none
         Auffahrt: 2027-05-07
+    - area: bibern
+      zip: 8242
+      schedule: *organic_reiat_schedule
+      holiday_replacement: *organic_reiat_holiday_replacement
+    - area: hofen
+      zip: 8242
+      schedule: *organic_reiat_schedule
+      holiday_replacement: *organic_reiat_holiday_replacement
+    - area: opfertshofen
+      zip: 8236
+      schedule: *organic_reiat_schedule
+      holiday_replacement: *organic_reiat_holiday_replacement
 
   # Altpapier (Strassensammlung der Vereine)
   paper:
     - area: thayngen west
+      zip: 8240
       schedule: &papier_thayngen
         - 2027-01-09
         - 2027-04-10
         - 2027-06-19
         - 2027-09-03
     - area: thayngen ost
+      zip: 8240
       schedule: *papier_thayngen
     - area: barzheim
+      zip: 8241
       schedule:
         - 2027-06-09
         - 2027-12-18
-    - area: unterer reiat
-      schedule:
+    - area: altdorf
+      zip: 8243
+      schedule: &paper_reiat_schedule
         - 2027-04-10
         - 2027-10-30
+    - area: bibern
+      zip: 8242
+      schedule: *paper_reiat_schedule
+    - area: hofen
+      zip: 8242
+      schedule: *paper_reiat_schedule
+    - area: opfertshofen
+      zip: 8236
+      schedule: *paper_reiat_schedule
 
   chipping_service:
-    - schedule:
+    - area: thayngen west
+      zip: 8240
+      schedule: &chipping_service_alle
         - 2027-03-05
         - 2027-04-02
         - 2027-11-05
-      description: "Nur auf Anmeldung bei der Bauverwaltung (052 645 04 21) bis Donnerstag 12 Uhr"
+      description: &chipping_service_description "Nur auf Anmeldung bei der Bauverwaltung (052 645 04 21) bis Donnerstag 12 Uhr"
+    - area: thayngen ost
+      zip: 8240
+      schedule: *chipping_service_alle
+      description: *chipping_service_description
+    - area: barzheim
+      zip: 8241
+      schedule: *chipping_service_alle
+      description: *chipping_service_description
+    - area: altdorf
+      zip: 8243
+      schedule: *chipping_service_alle
+      description: *chipping_service_description
+    - area: bibern
+      zip: 8242
+      schedule: *chipping_service_alle
+      description: *chipping_service_description
+    - area: hofen
+      zip: 8242
+      schedule: *chipping_service_alle
+      description: *chipping_service_description
+    - area: opfertshofen
+      zip: 8236
+      schedule: *chipping_service_alle
+      description: *chipping_service_description
 
   special:
-    - schedule:
+    - area: thayngen west
+      zip: 8240
+      schedule: &special_alle
         - 2027-06-22
-      station: "Werkhof, Brühlstrasse 19, 8240 Thayngen"
-      description: "Giftsammlung 16:00 bis 18:00 Uhr"
+      station: &special_station "Werkhof, Brühlstrasse 19, 8240 Thayngen"
+      description: &special_description "Giftsammlung 16:00 bis 18:00 Uhr"
+    - area: thayngen ost
+      zip: 8240
+      schedule: *special_alle
+      station: *special_station
+      description: *special_description
+    - area: barzheim
+      zip: 8241
+      schedule: *special_alle
+      station: *special_station
+      description: *special_description
+    - area: altdorf
+      zip: 8243
+      schedule: *special_alle
+      station: *special_station
+      description: *special_description
+    - area: bibern
+      zip: 8242
+      schedule: *special_alle
+      station: *special_station
+      description: *special_description
+    - area: hofen
+      zip: 8242
+      schedule: *special_alle
+      station: *special_station
+      description: *special_description
+    - area: opfertshofen
+      zip: 8236
+      schedule: *special_alle
+      station: *special_station
+      description: *special_description
 
 exclude:
   - holidays
