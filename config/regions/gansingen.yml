@@ -1,0 +1,30 @@
+region: gansingen
+name: Gansingen
+canton: AG
+bfs: 4164
+zip: 5272
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gansingen, Bezirk Laufenburg.
+# Quelle: Entsorgungsplan 2027 (Stand Januar 2027), abgerufen 27.12.2026
+#   https://www.gansingen.ch/_docn/7345975/Entsorgungsplan_2027.pdf (über https://www.gansingen.ch/online-schalter/160789/detail)
+# Der Plan nennt für die Kehrichtabfuhr keine Ausnahmen. Mi 8.12. (Mariä Empfängnis) ist deshalb enthalten.
+# Keine Abfuhr von Papier, Karton und Grüngut (Abgabe auf dem Entsorgungsplatz, siehe Stationen).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Ab 7.00 Uhr an der Strasse, nicht am Vorabend, mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Sperrgut mit Sperrgutmarke zur Kehrichtabfuhr, ab 7.00 Uhr an der Strasse, unter 50 kg"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-03
+        - 2027-10-30
+      description: "Häckseldienst auf Anmeldung (Talon per Flugblatt), 10 Minuten pro Haushalt übernimmt die Gemeinde"
