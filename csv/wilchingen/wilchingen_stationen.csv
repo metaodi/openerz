@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"wilchingen",8217,"Entsorgungsplatz Betten",True,True,True,True,True,True,False,True,True,False,True,False,"Wilchingen, Samstag 13.00-14.00 Uhr (März bis November jeden Samstag, Dezember bis Februar jeden 1. Samstag im Monat). Kleine Mengen Grüngut, Öl und Altmetall, auch Asche, Bauabfälle und Nespressokapseln"
+"wilchingen",8218,"Sportplatz Osterfingen",False,True,True,True,True,False,False,False,False,False,False,False,"Sportplatz, Osterfingen"
+"wilchingen",8217,"Volg Wilchingen",False,False,False,True,False,False,False,False,False,False,False,False,"Volg, Wilchingen (Textilien)"
+"wilchingen",8217,"Chiptrac Holzenergie",False,False,False,False,False,False,False,False,True,False,False,False,"Bahnhofstrasse 7, Wilchingen (grössere Mengen Grüngut und Astmaterial, für Einwohner von Wilchingen und Osterfingen gratis)"
