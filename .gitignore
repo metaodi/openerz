@@ -679,6 +679,7 @@ docs/**/*.quarto_ipynb
 !csv/ehrendingen/ehrendingen_stationen.csv
 !csv/birmenstorf/birmenstorf_stationen.csv
 !csv/beinwil-am-see/beinwil-am-see_stationen.csv
+!csv/beinwil-ag/beinwil-ag_stationen.csv
 !csv/stetten-ag/stetten-ag_stationen.csv
 !csv/zufikon/zufikon_stationen.csv
 !csv/laufenburg/laufenburg_stationen.csv
