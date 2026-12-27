@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(832);
-            response.result.result.length.should.equal(832);
+            response.result._metadata.total_count.should.equal(833);
+            response.result.result.length.should.equal(833);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -321,6 +321,7 @@ describe('make sure the server is running (test.api)', function() {
                 'birmensdorf',
                 'birmenstorf',
                 'birr',
+                'birrwil',
                 'birwinken',
                 'bischofszell',
                 'blenio',

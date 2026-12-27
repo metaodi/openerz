@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `birrwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `wohlenschwil` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
 - New region `fischbach-goeslikon` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `holderbank-ag` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
