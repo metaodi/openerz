@@ -15,16 +15,19 @@ status: done
 # Bauschutt und Steine: Text der Seite «Bauschutt und Steine» auf der Website der Gemeinde (kein iCalendar), Stand 27.12.2026
 # Vorverschiebungen: Kehricht vor Karfreitag am Do 25.3., Grüngut vor Auffahrt und Fronleichnam am Mi 5.5. und 26.5.
 collections:
-  waste: &kehricht
-    - schedule:
+  waste:
+    - schedule: &freitag
         - weekly every Friday
         - 2027-03-25  # statt Karfreitag
-      exclude:
+      exclude: &feiertage
         - 2027-01-01
         - 2027-03-26
-      description: "Kehricht- und Sperrgutsammlung"
+      description: "Ab 7.00 Uhr am Strassenrand, in offiziellen Säcken, auch in Norm-Containern"
 
-  bulky_goods: *kehricht
+  bulky_goods:
+    - schedule: *freitag
+      exclude: *feiertage
+      description: "Sperrgut mit dem Kehricht, ab 7.00 Uhr am Strassenrand"
 
   organic:
     - schedule:
@@ -64,7 +67,7 @@ collections:
         - 2027-10-12
         - 2027-10-13
       station: Gemeindehaus
-      description: "Metall-Mulde beim Gemeindehaus"
+      description: "Mulde für Alteisen und Metall beim Gemeindehaus, kleinere Mengen, keine Kühlschränke, Radios, Autobatterien und Pneus"
 
   incombustibles:
     - schedule:
@@ -81,7 +84,7 @@ collections:
     - schedule:
         - 2027-03-15
         - 2027-10-18
-      description: "Häckseldienst"
+      description: "Häckseldienst auf Anmeldung bei der Gemeindekanzlei, Schnittmaterial bis 10 cm Durchmesser, Häckselgut wird nicht mitgenommen"
 
   special:
     - schedule:
