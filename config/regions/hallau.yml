@@ -29,7 +29,10 @@ collections:
         - 2027-09-11
         - 2027-12-04
 
+  # Giftsammlung: Merkblatt des Interkantonalen Labors «Giftsammlungen im Kanton Schaffhausen, 2027 – 2029»
+  # (Stand Okt. 2026, Seite 2): https://wilchingen.ch/CMS/get/file/96c06f95-56b6-4418-b966-4f47f813f915
+  # Der Gemeindekalender nennt abweichend Di 14.9.
   special:
     - schedule:
-        - 2027-09-14
-      station: "Giftsammlung Hallau, 17 bis 18 Uhr"
+        - 2027-09-13
+      station: "Sammelplatz Wasserfallen, 17 bis 18 Uhr"
