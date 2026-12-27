@@ -693,6 +693,7 @@ docs/**/*.quarto_ipynb
 !csv/egliswil/egliswil_stationen.csv
 !csv/bellikon/bellikon_stationen.csv
 !csv/veltheim/veltheim_stationen.csv
+!csv/mumpf/mumpf_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv

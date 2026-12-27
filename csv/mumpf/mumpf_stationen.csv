@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"mumpf",4322,"Entsorgungsplatz MZA Burgmatt",True,True,True,True,True,True,True,True,False,False,False,False,"MZA Burgmatt. Werktags 7.00-20.00 Uhr: Glas, Aluminium, Weissblech, Altöl, Kleider und Schuhe, Kaffeekapseln, Leuchtstoffröhren. Alteisen und Elektrogeräte sowie Papier und Karton nur an den Sammeltagen (siehe Kalender)"
+"mumpf",4322,"Kleidercontainer Bahnhof",False,False,False,True,,,,,,,,,"Beim Bahnhof. Kleider und Schuhe (nur brauchbare), werktags 7.00-20.00 Uhr"
+"mumpf",4322,"Grünmaterialsammelstelle",False,False,False,False,,,,,True,,,,"Alte Obermumpferstrasse, hinter der Heilpädagogischen Schule. Sa 15.00-16.00 Uhr (6.3. bis 27.11.2027), Mi 18.00-19.00 Uhr (7.4. bis 29.9.2027). Rasen- und Baumschnitt, Küchenabfälle, Weihnachtsbäume"
