@@ -1,0 +1,45 @@
+region: laufenburg
+name: Laufenburg
+canton: AG
+bfs: 4170
+places: [Sulz, Rheinsulz]
+area_label: Gebiet
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Laufenburg, Bezirk Laufenburg, mit Sulz und Rheinsulz.
+# Quellen:
+#   Entsorgungskalender 2027 (Text-PDF, 2 Seiten, von Hand geladen), verlinkt auf https://www.laufenburg.ch/entsorgungsplan
+#   https://acrobat.adobe.com/id/urn:aaid:sc:EU:b8697f9a-a395-43f5-99da-dfd378d0b4ce
+#   Abfallinfo von Laufenburg-Sulz (Sperrgut, Sammelstellen): https://www.laufenburg.ch/_doc/424057
+# Kehricht: K-L dienstags in Laufenburg, K-S mittwochs in Sulz und Rheinsulz.
+# Mi 8.12. (Mariä Empfängnis) ist im Kalender als Feiertag ohne Abfuhr und ohne Ersatz eingetragen.
+# Der Rest des Kalenders sind Öffnungszeiten der Sammelstellen (siehe Stationen).
+collections:
+  waste:
+    - area: Laufenburg
+      zip: 5080
+      schedule:
+        - weekly every Tuesday
+      description: &kehricht "Vormittags, ab 7.00 Uhr bereitstellen, im Gebührensack bzw. mit Gebührenmarke"
+    - area: Sulz und Rheinsulz
+      zip: 5085
+      schedule:
+        - weekly every Wednesday
+      exclude: &feiertag
+        - 2027-12-08  # Mariä Empfängnis, ohne Ersatz
+      description: *kehricht
+
+  bulky_goods:
+    - area: Laufenburg
+      zip: 5080
+      schedule:
+        - weekly every Tuesday
+      description: &sperrgut "Kleinsperrgut (max. 100 x 50 cm, 20 kg) mit Gebührenmarke zum Kehricht. Grösseres Sperrgut holt das Bauamt auf Anfrage ab"
+    - area: Sulz und Rheinsulz
+      zip: 5085
+      schedule:
+        - weekly every Wednesday
+      exclude: *feiertag
+      description: *sperrgut

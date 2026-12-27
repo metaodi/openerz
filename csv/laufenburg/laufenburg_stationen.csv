@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"laufenburg",5080,"Sammelstelle Werkhof Laufenburg",True,True,True,True,True,True,True,True,False,True,True,True,"Spitalstrasse 12. Mo und Mi 10.00-12.00, Do 17.00-19.00, jeden 2., 4. und 5. Samstag 10.00-12.00 Uhr. Auch Kaffeekapseln, Styropor, Elektrogeräte und Leuchtstofflampen"
+"laufenburg",5085,"Sammelstelle Lagerhaus Mittelsulz",True,True,True,True,True,True,True,True,True,True,True,True,"Di 10.00-12.00, Fr 17.00-19.00, jeden 1. und 3. Samstag 10.00-12.00 Uhr. Auch Kaffeekapseln, Styropor, Elektrogeräte und Leuchtstofflampen"
+"laufenburg",5080,"Grüngutsammelstelle Werkstrasse",False,False,False,False,False,False,False,False,True,False,False,False,"Werkstrasse. Zugang mit Schlüssel (Depot, erhältlich bei der Abteilung Finanzen). Gartenabfälle und Rüstabfälle, keine Speisereste"

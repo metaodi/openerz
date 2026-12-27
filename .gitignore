@@ -681,6 +681,7 @@ docs/**/*.quarto_ipynb
 !csv/beinwil-am-see/beinwil-am-see_stationen.csv
 !csv/stetten-ag/stetten-ag_stationen.csv
 !csv/zufikon/zufikon_stationen.csv
+!csv/laufenburg/laufenburg_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
