@@ -732,3 +732,4 @@ docs/**/*.quarto_ipynb
 !csv/wilchingen/wilchingen_stationen.csv
 !csv/buchberg/buchberg_stationen.csv
 !csv/hallau/hallau_stationen.csv
+!csv/oberhallau/oberhallau_stationen.csv
