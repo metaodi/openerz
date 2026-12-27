@@ -676,6 +676,7 @@ docs/**/*.quarto_ipynb
 !csv/remetschwil/remetschwil_stationen.csv
 !csv/jonen/jonen_stationen.csv
 !csv/vordemwald/vordemwald_stationen.csv
+!csv/ehrendingen/ehrendingen_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv

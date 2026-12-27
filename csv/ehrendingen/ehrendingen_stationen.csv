@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"ehrendingen","5420","Sammelstelle Breitenstrasse","True","True","True","True","True","False","False","False","False","False","False","False","Breitenstrasse 4. Werktags 7.00-12.00 und 13.00-20.00 Uhr, an Sonn- und Feiertagen verboten. Auch Korken und Nespresso-Kapseln"
+"ehrendingen","5420","Sammelstelle Am Bach","True","True","True","True","True","False","False","False","False","False","False","False","Am Bach. Werktags 7.00-12.00 und 13.00-20.00 Uhr, an Sonn- und Feiertagen verboten. Auch Nespresso-Kapseln"
+"ehrendingen","5420","Werkhof Freienwilerstrasse","False","False","True","True","","True","","","","","","","Freienwilerstrasse. Letzter Samstag im Monat (Januar bis November) 8.30-10.30 Uhr, Mittwoch Mitte Monat 16.30-18.30 Uhr. Auch Elektrogeräte, Bauschutt und Keramik (max. 50 kg), Styropor, Leuchtstoffröhren"
