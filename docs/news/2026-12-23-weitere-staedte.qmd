@@ -6,19 +6,20 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 309 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 319 weiteren Städten und Gemeinden:
 
-- **Aargau:** Aarburg, Arni (AG), Auenstein, Beinwil am See, Bellikon, Bergdietikon, Berikon, Biberstein, Birmenstorf,
-  Birr, Birrwil, Boniswil, Bremgarten, Brugg, Buchs, Dintikon, Dürrenäsch, Egliswil, Ehrendingen, Endingen,
-  Ennetbaden, Erlinsbach, Fahrwangen, Fischbach-Göslikon, Fislisbach, Gebenstorf, Gipf-Oberfrick, Gontenschwil,
-  Hägglingen, Hirschthal, Holderbank (AG), Hunzenschwil, Jonen, Kaiseraugst, Killwangen, Klingnau, Koblenz, Kölliken,
-  Künten, Laufenburg, Leuggern, Mägenwil, Meisterschwanden, Mellingen, Menziken, Merenschwand, Möhlin,
-  Möriken-Wildegg, Muhen, Mülligen, Mumpf, Murgenthal, Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberkulm,
-  Oberlunkhofen, Oberrohrdorf, Obersiggenthal, Oeschgen, Oftringen, Othmarsingen, Reinach, Remetschwil, Rheinfelden,
-  Rothrist, Rupperswil, Safenwil, Sarmenstorf, Schafisheim, Schmiedrued, Seengen, Sins, Spreitenbach, Staufen,
-  Stetten, Strengelbach, Suhr, Unterentfelden, Unterkulm, Unterlunkhofen, Veltheim (AG), Villigen, Villmergen,
-  Vordemwald, Wallbach, Waltenschwil, Widen, Windisch, Wittnau, Wohlenschwil, Würenlingen, Würenlos, Zeiningen,
-  Zetzwil, Zofingen, Zufikon, Zurzach
+- **Aargau:** Aarburg, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon, Berikon,
+  Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bremgarten, Brugg, Buchs, Bünzen, Büttikon, Buttwil, Dintikon,
+  Dürrenäsch, Egliswil, Ehrendingen, Endingen, Ennetbaden, Erlinsbach, Fahrwangen, Fischbach-Göslikon, Fislisbach,
+  Gansingen, Gebenstorf, Gipf-Oberfrick, Gontenschwil, Hägglingen, Hirschthal, Holderbank (AG), Hunzenschwil, Jonen,
+  Kaiseraugst, Killwangen, Klingnau, Koblenz, Kölliken, Künten, Laufenburg, Leuggern, Mägenwil, Meisterschwanden,
+  Mellingen, Menziken, Merenschwand, Möhlin, Möriken-Wildegg, Muhen, Mülligen, Mumpf, Murgenthal, Neuenhof,
+  Niederlenz, Niederrohrdorf, Oberentfelden, Oberkulm, Oberlunkhofen, Oberrohrdorf, Obersiggenthal, Oeschgen,
+  Oftringen, Othmarsingen, Reinach, Remetschwil, Rheinfelden, Rothrist, Rupperswil, Safenwil, Sarmenstorf,
+  Schafisheim, Schmiedrued, Schneisingen, Seengen, Sins, Spreitenbach, Staffelbach, Staufen, Stetten, Strengelbach,
+  Suhr, Tägerig, Tegerfelden, Uerkheim, Unterentfelden, Unterkulm, Unterlunkhofen, Veltheim (AG), Villigen,
+  Villmergen, Vordemwald, Wallbach, Waltenschwil, Widen, Windisch, Wittnau, Wohlenschwil, Würenlingen, Würenlos,
+  Zeiningen, Zetzwil, Zofingen, Zufikon, Zurzach
 - **Basel-Landschaft:** Münchenstein, Pratteln
 - **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Ersigen,
   Ferenbalm, Finsterhennen, Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Gurbrü, Heimberg, Hindelbank,

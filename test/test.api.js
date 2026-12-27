@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(839);
-            response.result.result.length.should.equal(839);
+            response.result._metadata.total_count.should.equal(849);
+            response.result.result.length.should.equal(849);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -294,6 +294,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bassersdorf',
                 'beckenried',
                 'bedretto',
+                'beinwil-ag',
                 'beinwil-am-see',
                 'bellikon',
                 'belp',
@@ -350,14 +351,17 @@ describe('make sure the server is running (test.api)', function() {
                 'buchs-zh',
                 'buehler',
                 'buelach',
+                'buenzen',
                 'bueren-an-der-aare',
                 'buerglen-tg',
                 'buerglen-ur',
                 'buetschwil-ganterschwil',
+                'buettikon',
                 'bulle',
                 'buochs',
                 'burgdorf',
                 'bussnang',
+                'buttwil',
                 'carouge',
                 'castel-san-pietro',
                 'cazis',
@@ -479,6 +483,7 @@ describe('make sure the server is running (test.api)', function() {
                 'gaiserwald',
                 'galgenen',
                 'gams',
+                'gansingen',
                 'gebenstorf',
                 'geneve',
                 'gerlafingen',
@@ -871,6 +876,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schmiedrued',
                 'schmitten-fr',
                 'schmitten-gr',
+                'schneisingen',
                 'schoefflisdorf',
                 'schoenengrund',
                 'schoenenwerd',
@@ -917,6 +923,7 @@ describe('make sure the server is running (test.api)', function() {
                 'stabio',
                 'stadel',
                 'staefa',
+                'staffelbach',
                 'stallikon',
                 'stammheim',
                 'stans',
@@ -944,10 +951,12 @@ describe('make sure the server is running (test.api)', function() {
                 'sumiswald',
                 'sursee',
                 'surses',
+                'taegerig',
                 'taegerwilen',
                 'tafers',
                 'tamins',
                 'tavannes',
+                'tegerfelden',
                 'tentlingen',
                 'teufen',
                 'thal',
@@ -972,6 +981,7 @@ describe('make sure the server is running (test.api)', function() {
                 'turbenthal',
                 'udligenswil',
                 'ueberstorf',
+                'uerkheim',
                 'uesslingen-buch',
                 'uetendorf',
                 'uetikon',
