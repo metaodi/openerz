@@ -699,6 +699,7 @@ docs/**/*.quarto_ipynb
 !csv/wohlenschwil/wohlenschwil_stationen.csv
 !csv/birrwil/birrwil_stationen.csv
 !csv/schmiedrued/schmiedrued_stationen.csv
+!csv/duerrenaesch/duerrenaesch_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
