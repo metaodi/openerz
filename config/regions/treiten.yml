@@ -1,0 +1,16 @@
+region: treiten
+name: Treiten
+canton: BE
+bfs: 500
+zip: 3226
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/treiten.csv
+
+# Treiten: Abfuhrplan 2027 der Haldimann AG, https://www.haldimannag.ch/removal-plans
+# Diese Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Nur Grüngut (freitags). Kehricht fehlt: Haldimann führt hier nur die Grünabfuhr, die Website www.treiten.ch war am 26.12.2026 nicht erreichbar.
+collections:
+  organic: ~

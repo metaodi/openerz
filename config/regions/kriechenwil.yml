@@ -1,0 +1,20 @@
+region: kriechenwil
+name: Kriechenwil
+canton: BE
+bfs: 666
+zip: 3179
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/kriechenwil.csv
+
+# Kriechenwil: Abfuhrplan 2027 der Haldimann AG, https://www.haldimannag.ch/removal-plans
+# Diese Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Derselbe Plan steht auf der Website der Gemeinde (geprüft, identisch). Kehricht alle zwei Wochen mittwochs, Grüngut monatlich samstags
+# («Grüngut - Extern»), Alteisen am 1.5., 9-11 Uhr, Vorplatz Gemeindehaus.
+# Altpapier und Karton (Schützengesellschaft, Juni und November) nur im Anzeiger Laupen publiziert.
+collections:
+  waste: ~
+  organic: ~
+  metal: ~

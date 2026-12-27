@@ -4,9 +4,6 @@ canton: FR
 bfs: 2196
 places: [Fribourg/Freiburg, Bourguillon]
 zip: 1700
-# Feiertage laut Abfallkalender 2026 der Stadt (mit Mariä Empfängnis, die in der Kantonsliste für FR fehlt)
-holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
-           Fronleichnam, Nationalfeiertag, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag]
 start_date: 2026-01-01
 end_date: 2027-12-31
 status: done

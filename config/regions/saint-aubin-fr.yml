@@ -1,0 +1,18 @@
+region: saint-aubin-fr
+name: Saint-Aubin (FR)
+canton: FR
+bfs: 2041
+zip: 1566
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/saint-aubin-fr.csv
+
+# Saint-Aubin (FR): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Saint-Aubin
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Kehricht: wöchentliche Tour am Mittwoch für eigene Container (bei Haldimann AG zu bestellen, Guide 2026); Säcke kommen sonst in die
+# Presse (benne compactrice) bei der Déchèterie. Die «Déchets encombrants» in MEMODéchets sind Öffnungszeiten der Déchèterie.
+# Saint-Aubin im Kanton Neuenburg (La Grande Béroche) ist ein anderer Ort.
+collections:
+  waste: ~

@@ -1,0 +1,22 @@
+region: greng
+name: Greng
+canton: FR
+bfs: 2261
+zip: 3280
+# Reformierte Gemeinde: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Mariä Empfängnis
+# (Liste auf https://www.fr.ch/de/arbeit-und-unternehmen/arbeitnehmer/feiertage)
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/greng.csv
+
+# Greng: Abfuhrplan 2027 der Haldimann AG (Greng), https://www.haldimannag.ch/removal-plans
+# Die Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Kehricht donnerstags, im Winter alle zwei Wochen, Grüngut dienstags.
+# Sperrgut: Mulde am De Castella-Platz, Mi 19.5.2027, 8.30-16 Uhr (https://www.greng.ch/de/informationen/abfallentsorgung).
+collections:
+  waste: ~
+  organic: ~
+  bulky_goods: ~

@@ -1,0 +1,22 @@
+region: gurmels
+name: Gurmels
+canton: FR
+bfs: 2262
+area_label: Ortsteil
+places: [Kleingurmels]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/gurmels.csv
+
+# Gurmels: Abfuhrplan 2027 der Haldimann AG (Gurmels, Cordast, Guschelmuth, Liebistorf, Ulmiz und Wallenbuch), https://www.haldimannag.ch/removal-plans
+# Die Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Gleiche Termine wie im Abfuhrplan der Gemeinde (https://www.gurmels.ch/_docn/7419613/Abfuhrplan_Gemeinde_Gurmels_2027.pdf, geprüft).
+# Die Ortsteile unterscheiden sich nur bei den Ersatzdaten für Kehricht: Auffahrt in Liebistorf, Ulmiz und Wallenbuch am 5.5.,
+# sonst am 7.5. Ulmiz (seit 2026 Teil von Gurmels) ist reformiert und hat normale Abfuhr am 25.3. und 27.5.,
+# die übrigen Ortsteile am 24.3. und 26.5.
+# Kleingurmels hat die Termine von Gurmels.
+collections:
+  waste: ~
+  organic: ~

@@ -1,0 +1,35 @@
+region: finsterhennen
+name: Finsterhennen
+canton: BE
+bfs: 493
+zip: 2577
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/finsterhennen.csv
+
+# Finsterhennen: Abfuhrplan 2027 der Haldimann AG, https://www.haldimannag.ch/removal-plans
+# Diese Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Kehricht: donnerstags durch Marti Logistik AG (https://finsterhennen.ch/entsorgung/hauskehricht). Der Ersatz für Auffahrt (Mi 5.5.)
+# ist von Siselen übernommen, die Seite von Finsterhennen nennt keinen. Prüfen, sobald publiziert.
+# Grüngut, Alteisen und Altpapier stehen auch im gemeinsamen Flugblatt von Finsterhennen und Siselen
+# (https://www.siselen.ch/fileadmin/PDF-Website/Dienstleistungen/Flugblatt_Entsorgung_2027.pdf, Grüngut geprüft, identisch).
+collections:
+  organic: ~
+  waste:
+    - schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+      holiday_replacement: previous day
+  metal:
+    - schedule:
+        - 2027-03-06
+        - 2027-10-30
+      description: "Alteisen, Haushaltgrossgeräte und Velos: Abfallsammelstelle Finsterhennen, 10-12 Uhr"
+  # Altpapier: viermal pro Jahr während einer Woche zu den Öffnungszeiten der Sammelstelle (Di und Sa)
+  paper:
+    - schedule: [2027-02-16, 2027-05-11, 2027-08-10, 2027-11-09]
+      description: "Abfallsammelstelle Finsterhennen, 17.30-18.30 Uhr"
+    - schedule: [2027-02-20, 2027-05-15, 2027-08-14, 2027-11-13]
+      description: "Abfallsammelstelle Finsterhennen, 10-12 Uhr"

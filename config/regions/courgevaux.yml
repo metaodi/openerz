@@ -1,0 +1,23 @@
+region: courgevaux
+name: Courgevaux
+canton: FR
+bfs: 2250
+places: [Gurwolf]
+zip: 1796
+# Reformierte Gemeinde: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Mariä Empfängnis
+# (Liste auf https://www.fr.ch/de/arbeit-und-unternehmen/arbeitnehmer/feiertage)
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/courgevaux.csv
+
+# Courgevaux: Abfuhrplan 2027 der Haldimann AG (Gurwolf), https://www.haldimannag.ch/removal-plans
+# Die Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Kehricht donnerstags wöchentlich (keine Abfuhr am 25.3. und in der Auffahrtswoche), Grüngut dienstags.
+# «Grüngut (Container)» und «Grüngut» (4.5., 26.10., 16.11.) sind beide Grüngut, die Container-Spülung ist nicht erfasst.
+collections:
+  waste: ~
+  organic: ~
+  chipping_service: ~

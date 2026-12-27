@@ -1,0 +1,33 @@
+region: gurbrue
+name: Gurbrü
+canton: BE
+bfs: 665
+zip: 3208
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/gurbrue.csv
+
+# Gurbrü: Abfuhrplan 2027 der Haldimann AG, https://www.haldimannag.ch/removal-plans
+# Diese Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Grüngut mittwochs, im Abfuhrkalender der Gemeinde identisch (geprüft).
+# Kehricht (alle zwei Wochen freitags, Weber Transporte AG), Papier/Karton und Alteisen aus dem Abfuhrkalender 2027:
+# https://www.gurbrue.ch/Leben-Wohnen/Abfallentsorgung/
+# Die Website nennt drei Papiersammlungen (auch Feb./März), der Kalender nur zwei.
+collections:
+  organic: ~
+  waste:
+    - schedule:
+        - every other Friday from 2027-01-15 until 2027-12-31
+      exclude: [holidays]
+      holiday_replacement: previous day
+  paper:
+    - schedule: &papier
+        - 2027-06-11
+        - 2027-11-12
+  cardboard:
+    - schedule: *papier
+  metal:
+    - schedule:
+        - 2027-12-04

@@ -1,0 +1,17 @@
+region: muenchenwiler
+name: Münchenwiler
+canton: BE
+bfs: 669
+zip: 1797
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/muenchenwiler.csv
+
+# Münchenwiler: Abfuhrplan 2027 der Haldimann AG, https://www.haldimannag.ch/removal-plans
+# Diese Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Nur Kehricht (donnerstags). Keine Grünabfuhr, Sammelstelle ist die Bühlmann Recycling AG
+# (https://www.muenchenwiler.ch/verwaltung/abfallentsorgung).
+collections:
+  waste: ~

@@ -8,6 +8,7 @@ dependencies = [
     "docopts>=0.6.1",
     "icalendar>=6.3.2",
     "pandas>=2.0.3",
+    "pypdf>=7.4.2",
     "python-dateutil>=2.9.0.post0",
     "pyyaml>=6.0.3",
     "recurrent>=0.4.1",

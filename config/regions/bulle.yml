@@ -1,0 +1,23 @@
+region: bulle
+name: Bulle
+canton: FR
+bfs: 2125
+places: [La Tour-de-Trême]
+zip: 1630
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/bulle.csv
+
+# Bulle: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets), https://www.memodechets.ch/MemoDechets/Bulle-Bulle-Nord
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# Secteur A (Bulle Nord) und B (Bulle Sud / La Tour-de-Trême) haben 2027 die gleichen Termine (App und beide PDFs),
+# deshalb kein Gebiet. Im nächsten Jahr erneut vergleichen.
+# Kehricht Di und Fr (Karfreitag -> Do 25.3.), Papier und Karton einmal pro Monat am Mi, Déchets de jardin Mo von Ende März
+# bis November (Feiertag -> Di). Nicht übernommen: Encombrants (mittwochs nur auf Anmeldung) und «Plantes à incinérer» (Januar).
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
+  organic: ~

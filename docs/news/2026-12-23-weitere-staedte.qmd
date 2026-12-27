@@ -6,7 +6,7 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 246 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 269 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Bergdietikon, Berikon, Birr, Bremgarten, Brugg, Buchs, Dintikon, Endingen, Ennetbaden,
   Erlinsbach, Fahrwangen, Fislisbach, Gebenstorf, Gipf-Oberfrick, Hägglingen, Kaiseraugst, Killwangen, Klingnau,
@@ -17,15 +17,16 @@ OpenERZ hat für 2027 die Abfuhrtermine von 246 weiteren Städten und Gemeinden:
   Zofingen, Zurzach
 - **Basel-Landschaft:** Münchenstein, Pratteln
 - **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Ersigen,
-  Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Heimberg, Hindelbank, Huttwil, Iffwil, Ins, Interlaken,
-  Ittigen, Jegenstorf, Kallnach, Kehrsatz, Kernenried, Kirchberg, Kirchlindach, Konolfingen, Krauchthal, Langenthal,
-  Langnau im Emmental, Lengnau, Lützelflüh, Mattstetten, Meikirch, Moosseedorf, Münchenbuchsee, Münsingen, Muri bei
-  Bern, Neuenegg, Nidau, Oberdiessbach, Pieterlen, Port, Rapperswil, Roggwil, Rumendingen, Schüpfen, Schwarzenburg,
-  Sigriswil, Spiez, Stettlen, Studen, Sumiswald, Thierachern, Thunstetten, Uetendorf, Unterseen, Urtenen-Schönbühl,
-  Vechigen, Wengi, Wohlen bei Bern, Worb, Zollikofen, Zuzwil und im Berner Jura Belprahon, Corcelles, Cormoret, Court,
+  Ferenbalm, Finsterhennen, Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Gurbrü, Heimberg, Hindelbank,
+  Huttwil, Iffwil, Ins, Interlaken, Ittigen, Jegenstorf, Kallnach, Kehrsatz, Kernenried, Kirchberg, Kirchlindach,
+  Konolfingen, Krauchthal, Kriechenwil, Langenthal, Langnau im Emmental, Lengnau, Lützelflüh, Mattstetten, Meikirch,
+  Moosseedorf, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Nidau, Oberdiessbach, Pieterlen,
+  Port, Rapperswil, Roggwil, Rumendingen, Schüpfen, Schwarzenburg, Sigriswil, Siselen, Spiez, Stettlen, Studen,
+  Sumiswald, Thierachern, Thunstetten, Treiten, Uetendorf, Unterseen, Urtenen-Schönbühl, Vechigen, Wengi,
+  Wileroltigen, Wohlen bei Bern, Worb, Zollikofen, Zuzwil und im Berner Jura Belprahon, Corcelles, Cormoret, Court,
   Loveresse, Mont-Tramelan, Nods, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Rebévelier, Sonceboz-Sombeval,
-  Sorvilier
-- **Freiburg:** Avry, Giffers, Matran, Prez, Rechthalten, St. Silvester, Tentlingen
+  Sorvilier (Ferenbalm, Treiten und Wileroltigen vorerst nur mit Grüngut)
+- **Freiburg:** Avry, Bulle, Courgevaux, Courtepin, Cressier, Fräschels, Giffers, Greng, Gurmels, Kerzers, Kleinbösingen, Matran, Meyriez, Misery-Courtion, Muntelier, Prez, Rechthalten, Ried bei Kerzers, Saint-Aubin, St. Silvester, Tafers, Tentlingen
 - **Genf:** Chêne-Bougeries, Le Grand-Saconnex, Plan-les-Ouates, Versoix
 - **Jura:** Les Genevez, Soubey, Val Terbi
 - **Luzern:** Hochdorf

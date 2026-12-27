@@ -1,0 +1,21 @@
+region: meyriez
+name: Meyriez
+canton: FR
+bfs: 2271
+places: [Merlach]
+zip: 3280
+# Reformierte Gemeinde: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Mariä Empfängnis
+# (Liste auf https://www.fr.ch/de/arbeit-und-unternehmen/arbeitnehmer/feiertage)
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/meyriez.csv
+
+# Meyriez: Abfuhrplan 2027 der Haldimann AG (Merlach), https://www.haldimannag.ch/removal-plans
+# Die Termine liest das Skript aus dem PDF, siehe csv/haldimann/haldimann.py.
+# Kehricht montags, Grüngut donnerstags (wöchentlich, in der Auffahrtswoche keine Grünabfuhr).
+collections:
+  waste: ~
+  organic: ~
