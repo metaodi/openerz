@@ -1,0 +1,74 @@
+region: stetten-ag
+name: Stetten (AG)
+canton: AG
+bfs: 4041
+# Feiertage im Bezirk Baden: ohne Berchtoldstag, Mariä Himmelfahrt, Allerheiligen und Mariä Empfängnis
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5608
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Stetten (AG), Bezirk Baden.
+# Quelle: Abfallkalender 2027 (PDF, Jahresraster mit Kürzeln, Seite 2 Hinweise)
+#   https://stetten-ag.ch/data/pdf/1796742077_Abfallkalender%202027.pdf
+#   (verlinkt auf https://stetten-ag.ch/Online-Schalter/105)
+# Grünabfuhr Januar/Februar und Christbäume: https://stetten-ag.ch/aktuell,1249.html
+# Komposttag (Kompostabgabe, 20.3.) ist keine Abfuhr, der Häckseldienst läuft auf Anmeldung ohne feste Termine.
+collections:
+  # Kehricht: Donnerstag, Verschiebungen laut Raster (KV)
+  waste:
+    - schedule: &kehricht
+        - every Thursday from 2027-01-01 until 2027-12-31
+        - 2027-05-05  # statt Auffahrt
+        - 2027-05-26  # statt Fronleichnam
+      exclude: &kehricht_feiertage
+        - 2027-05-06
+        - 2027-05-27
+      description: "Bis 7.00 Uhr am Strassenrand, nicht am Vorabend, nur Kehrichtsäcke der Gemeinde Stetten"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *kehricht_feiertage
+      description: "Sperrgut mit Gebührenmarke, zusammen mit dem Kehricht"
+
+  # Grüngut: Montag, Januar, Februar und Dezember alle 14 Tage, Verschiebungen laut Raster (GV)
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+      description: "Grüngut und Christbäume (gratis), Montagmorgen"
+    - schedule:
+        - every Monday from 2027-03-01 until 2027-11-30
+        - 2027-03-31  # statt Ostermontag
+        - 2027-05-19  # statt Pfingstmontag
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Montagmorgen"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-20
+        - 2027-03-31
+        - 2027-06-09
+        - 2027-08-18
+        - 2027-11-24
+      description: "Papier und Karton getrennt und gebündelt am Strassenrand"
+
+  cardboard: *papier
+
+  metal:
+    - schedule:
+        - 2027-06-23
+      station: "Werkhof"
+      description: "Alteisensammlung, Annahme 07.00 - 19.00 Uhr, Mulde bei der Entsorgungsstelle beim Werkhof"
+    - schedule:
+        - 2027-06-24
+      station: "Werkhof"
+      description: "Alteisensammlung, Annahme 07.00 - 17.00 Uhr, Mulde bei der Entsorgungsstelle beim Werkhof"

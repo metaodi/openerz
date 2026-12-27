@@ -1,0 +1,68 @@
+region: murgenthal
+name: Murgenthal
+canton: AG
+bfs: 4279
+zip: 4853
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Murgenthal, Bezirk Zofingen.
+# Quelle: Abfallkalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: Website aus der Cloud nicht erreichbar)
+#   https://www.murgenthal.ch/public/upload/assets/3382/Abfallkalender%202027.pdf
+# Grüngut, Papier und Karton stehen als Daten im PDF. Grüngut am Mi 31.3. statt am Freitag nach Ostern.
+# Am Dienstag liegt 2027 kein Feiertag, das PDF nennt keine Verschiebungen beim Kehricht.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 7.00 Uhr, mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Brennbares Sperrgut bis 150 x 50 cm und 25 kg, mit Gebührenmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - 2027-03-05
+        - 2027-03-19
+        - 2027-03-31  # Mittwoch
+        - 2027-04-16
+        - 2027-04-23
+        - 2027-04-30
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-18
+        - 2027-06-25
+        - 2027-07-09
+        - 2027-07-16
+        - 2027-07-23
+        - every Friday from 2027-08-06 until 2027-11-12
+        - 2027-11-26
+        - 2027-12-03
+        - 2027-12-10
+      description: "Ab 7.00 Uhr, in Containern mit Grüngutvignette oder als Bündel mit Gebührenmarke"
+
+  paper:
+    - schedule:
+        - 2027-02-17
+        - 2027-04-21
+        - 2027-06-16
+        - 2027-08-18
+        - 2027-10-20
+        - 2027-12-22
+      description: "Ab 7.00 Uhr, gebündelt"
+
+  cardboard:
+    - schedule:
+        - 2027-02-24
+        - 2027-05-26
+        - 2027-08-25
+        - 2027-11-24
+      description: "Ab 7.00 Uhr"

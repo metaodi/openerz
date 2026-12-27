@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"remetschwil",5453,"Sammelstelle Husmatte (Schulhaus)",True,True,True,True,True,,False,False,False,False,True,False,"Schulhaus Remetschwil. Montag bis Samstag 8.00-20.00 Uhr. Auch Schuhe. Altmetall nur an den Sammeltagen in die Mulde beim Schulhaus"
+"remetschwil",5453,"Sammelstelle Löschweg (Feuerwehrlokal)",True,True,True,True,True,False,False,False,False,False,True,False,"Feuerwehrlokal Busslingen. Montag bis Samstag 8.00-20.00 Uhr. Auch Schuhe"

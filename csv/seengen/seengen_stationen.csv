@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"seengen",5707,"Entsorgungsstation Gerbi",True,True,True,False,True,True,True,True,False,True,True,True,"Mo 9.30-11.30, Mi 15.00-18.00, Sa 8.00-12.00 Uhr. Nur für die Bevölkerung von Seengen. Auch Sperrgut, Bauschutt bis 25 kg, Styropor, Elektrogeräte und Leuchtmittel; Kunststoff im gebührenpflichtigen Sammelsack"
+"seengen",5707,"Altkleidercontainer beim Volg",False,False,False,True,False,False,False,False,False,False,False,False,"Kleider, Heimtextilien und Schuhe"

@@ -1,0 +1,55 @@
+region: seengen
+name: Seengen
+canton: AG
+bfs: 4208
+zip: 5707
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Seengen, Bezirk Lenzburg.
+# Quelle: Abfallkalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.seengen.ch/public/upload/assets/2026/Abfallkalender%202027.pdf
+# Am Mittwoch liegt 2027 kein Feiertag. Ausfallende Kehrichttouren werden laut Kalender in der Regel am Dienstag vorgeholt.
+# Grüngut am Karfreitag (26.3.) fällt ohne Ersatz aus, Ende Jahr am Do 30.12.
+# Grüngutanlieferung beim Aufbereitungsplatz Wangenhölzli (Fahrwangen): siehe Stationen von fahrwangen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bis 7.00 Uhr am Strassenrand"
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: "Grünabfuhr mit Vignette, bis 7.00 Uhr. Auch Weihnachtsbäume (bei den Kehrichtsammelplätzen)"
+    - schedule:
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - 2027-03-05
+        - 2027-03-12
+        - 2027-03-19
+        - every Friday from 2027-04-02 until 2027-12-03
+        - 2027-12-17
+        - 2027-12-30  # Donnerstag
+      description: "Bis 7.00 Uhr, im grünen Normcontainer oder in Bündeln bis 200 cm und 30 kg, mit Vignette"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-11
+        - 2027-04-08
+        - 2027-09-09
+        - 2027-10-07
+        - 2027-11-04
+      description: "Häckseldienst und Astabfuhr, Material am Vorabend bereitlegen. Astabfuhr, grössere Mengen und Sackgassen nur mit Anmeldung beim Gemeindewerk"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-18
+        - 2027-06-10
+        - 2027-09-16
+        - 2027-11-18
+      description: "Gebündelt bei den Kehrichtsammelplätzen"
+
+  cardboard: *papier

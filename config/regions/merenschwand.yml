@@ -1,0 +1,84 @@
+region: merenschwand
+name: Merenschwand
+canton: AG
+bfs: 4234
+zip: 5634
+area_label: Gebiet
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Merenschwand (mit Benzenschwil, Unterrüti und Hagnau), Bezirk Muri.
+# Quelle: Abfallkalender 2027 (Text-PDF, 3 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.merenschwand.ch/public/upload/assets/1893/Abfallkalender%202027.pdf
+# Kehricht: Freitag nach Auffahrt (7.5.) und Fronleichnam (28.5.).
+# Grüngut: alle zwei Wochen am Montag, Di 18.5. nach Pfingstmontag, Di 2.11. nach Allerheiligen.
+# Am 8. Februar und 27. Dezember steht im Kalender kein Grüngut.
+collections:
+  waste:
+    - area: Merenschwand und Benzenschwil
+      schedule: &dorf
+        - weekly every Thursday
+        - 2027-05-07  # statt Auffahrt
+        - 2027-05-28  # statt Fronleichnam
+      exclude: &dorf_aus
+        - 2027-05-06
+        - 2027-05-27
+      description: &kehricht "Im Container, ab 6.30 Uhr bereitstellen"
+    - area: Unterrüti und Hagnau
+      schedule: &unterrueti
+        - every 2 weeks on Thursday starting 2027-01-14 until 2027-12-30
+        - 2027-05-07  # statt Auffahrt
+      exclude: &unterrueti_aus
+        - 2027-05-06
+      description: *kehricht
+    - area: Aussenhöfe
+      schedule: &aussenhoefe
+        - 2027-01-28
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-04-29
+        - 2027-05-28  # Freitag nach Fronleichnam
+        - 2027-06-24
+        - 2027-07-29
+        - 2027-08-26
+        - 2027-09-30
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-30
+      description: *kehricht
+
+  bulky_goods:
+    - area: Merenschwand und Benzenschwil
+      schedule: *dorf
+      exclude: *dorf_aus
+      description: &sperrgut "Bis 1.5 m und 25 kg, mit Sperrgutmarke, zusammen mit dem Kehricht"
+    - area: Unterrüti und Hagnau
+      schedule: *unterrueti
+      exclude: *unterrueti_aus
+      description: *sperrgut
+    - area: Aussenhöfe
+      schedule: *aussenhoefe
+      description: *sperrgut
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - every 2 weeks on Monday starting 2027-02-22 until 2027-12-13
+        - 2027-05-18  # statt Pfingstmontag
+        - 2027-11-02  # statt Allerheiligen
+      exclude:
+        - 2027-05-17
+        - 2027-11-01
+      description: "Auch Christbäume. In grünen Containern oder als Bündel mit Marke, ab 6.30 Uhr bereitstellen"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-20
+        - 2027-06-12
+        - 2027-09-18
+        - 2027-12-11
+      description: "Gebündelt und verschnürt am Strassenrand"
+
+  cardboard: *papier

@@ -1,0 +1,46 @@
+region: muhen
+name: Muhen
+canton: AG
+bfs: 4009
+zip: 5037
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Muhen, Bezirk Aarau.
+# Quelle: Entsorgungskalender 2027 (PDF mit Farbraster, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.muhen.ch/public/upload/assets/4357/Entsorgungskalender%202027.pdf
+# Grüngut: April bis November jeden Donnerstag ohne Auffahrt (kein Ersatz), an Fronleichnam (27.5.) findet die Abfuhr statt.
+# Der 11. und 25. März sind im Raster grau statt grün (dunkler als die Nachbartage), also keine Abfuhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bis 7.00 Uhr am Strassenrand, im Gebührensack"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Sperrgut mit 110-Liter-Marke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - every Thursday from 2027-04-01 until 2027-11-25
+        - 2027-12-16
+        - 2027-12-30
+      exclude:
+        - 2027-05-06  # Auffahrt, kein Ersatz
+      description: "Bis 7.00 Uhr am Strassenrand, mit Jahresvignette oder Einzelmarke. Ausfall bei Schnee und Eis"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-16
+        - 2027-09-21
+      description: "Gebündelt, bis 7.00 Uhr an den Standorten der Kehrichtabfuhr"
+
+  cardboard: *papier

@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"beinwil-am-see",5712,"Sammelstelle Bahnhofareal",True,True,True,True,True,False,False,False,False,False,True,False,"07.00-20.00 Uhr, ausser an Sonn- und Feiertagen. Glas, Aluminium, Büchsen, Speise- und Altöl, Haushaltsbatterien und Kleider"
+"beinwil-am-see",5712,"Sammelstelle Widenmatt",False,False,True,False,False,True,False,True,False,False,False,False,"Sa 09.00-11.00 Uhr. Sperrgut (CHF 0.50 pro kg), Bauschutt (ab 100 Liter CHF 0.50), Alteisen und Karton"

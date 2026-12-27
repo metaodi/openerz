@@ -1,0 +1,52 @@
+region: oberkulm
+name: Oberkulm
+canton: AG
+bfs: 4140
+zip: 5727
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Oberkulm, Bezirk Kulm.
+# Quelle: Abfallkalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.oberkulm.ch/public/upload/assets/2064/Abfallkalender%202027.pdf
+# Kehricht: «jeden Montag, nach Feiertagen jeweils am Dienstag», also Di 30.3. (Ostern) und Di 18.5. (Pfingsten).
+# Allerheiligen (Mo 1.11.) ist im Bezirk Kulm kein Feiertag, an diesem Tag ist auch Grünabfuhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Bis 7.00 Uhr bereitstellen"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-25
+        - every 2 weeks on Monday starting 2027-02-08 until 2027-12-13
+        - 2027-05-18  # statt Pfingstmontag
+      exclude:
+        - 2027-05-17
+      description: "Grünabfuhr, Äste und Sträucher, ab 7.00 Uhr. Äste gebündelt bis 150 cm und 20 kg, mit Vignette"
+
+  paper:
+    - schedule:
+        - 2027-03-11
+        - 2027-06-10
+        - 2027-09-16
+        - 2027-12-09
+      description: "Ab 7.30 Uhr, gebündelt, ohne Karton"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-03-30
+        - 2027-04-12
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+      description: "Häckseldienst, Anmeldung bis Freitag 11.30 Uhr bei der Gemeinde. Das Häckselgut bleibt im Garten"

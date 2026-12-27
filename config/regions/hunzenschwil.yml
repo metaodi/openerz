@@ -1,0 +1,48 @@
+region: hunzenschwil
+name: Hunzenschwil
+canton: AG
+bfs: 4200
+zip: 5502
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Hunzenschwil, Bezirk Lenzburg.
+# Quelle: Entsorgungskalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.hunzenschwil.ch/public/upload/assets/737/Entsorgungskalender%202027.pdf
+# Kehricht: einzige Ausnahme 2027 ist Auffahrt (Mi 5.5. statt Do 6.5.), an Fronleichnam (27.5.) findet die Abfuhr statt.
+collections:
+  waste:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-14
+      description: "Kehricht und Christbäume (gratis), bis 7.00 Uhr bereitstellen"
+    - schedule:
+        - every Thursday from 2027-01-21 until 2027-12-30
+        - 2027-05-05  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Bis 7.00 Uhr bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-05  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Brennbares Sperrgut bis 100 x 50 x 50 cm und 25 kg, mit 110-Liter-Marke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05 until 2027-12-21
+      description: "Mit Marke oder Jahresvignette, Bündel bis 150 cm und 25 kg"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-17
+        - 2027-05-19
+        - 2027-08-18
+        - 2027-11-24
+      description: "Bis 7.00 Uhr, gebündelt und geschnürt (keine Tragtaschen)"
+
+  cardboard: *papier

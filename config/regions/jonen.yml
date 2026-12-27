@@ -1,0 +1,58 @@
+region: jonen
+name: Jonen
+canton: AG
+bfs: 4071
+zip: 8916
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Jonen, Bezirk Bremgarten.
+# Quelle: «Abfallkalender Gemeinde Jonen 2027» (Text-PDF, 2 Seiten), verlinkt auf
+# https://www.jonen.ch/verwaltung/online-schalter :
+# https://www.jonen.ch/sites/default/files/2026-12/Abfallkalender%20Jonen%202027%20web.pdf
+# Kehricht: jeden Donnerstag, Auffahrt 6.5. -> Sa 8.5., Fronleichnam 27.5. -> Sa 29.5.
+# Sperrgut kommt mit Sperrgutmarken in die Kehrichtabfuhr. Neophytensäcke gehen ebenfalls mit.
+# Kunststoff (DILECA-Sammelsack) wird nicht abgeholt, sondern beim Entsorgungsplatz abgegeben (Stationen).
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-08  # statt Auffahrt
+        - 2027-05-29  # statt Fronleichnam
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+      description: "Bis 6.30 Uhr an der Sammelroute, Neophytensäcke werden mitgenommen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-08  # statt Auffahrt
+        - 2027-05-29  # statt Fronleichnam
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+      description: "Mit Sperrgutmarken, max. 150 cm lang und 30 kg, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+      description: "Grüngut und Christbäume (gratis), bis 6.30 Uhr an der Sammelroute"
+    - schedule:
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - weekly every Tuesday starting 2027-03-02 until 2027-12-07
+        - 2027-12-21
+      description: "Grüngut in Normcontainern, bis 6.30 Uhr an der Sammelroute"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-20
+        - 2027-05-22
+        - 2027-08-14
+        - 2027-11-13
+      description: "Papier und Karton separat gebündelt"
+
+  cardboard: *papier

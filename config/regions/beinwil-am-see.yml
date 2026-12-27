@@ -1,0 +1,85 @@
+region: beinwil-am-see
+name: Beinwil am See
+canton: AG
+bfs: 4131
+zip: 5712
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Beinwil am See, Bezirk Kulm.
+# Quelle: «Abfallkalender 2027» (PDF, 1 Seite, Jahresraster mit Farben)
+# https://www.beinwilamsee.ch/public/upload/assets/1542/Abfallkalender%202027.pdf
+# Die Farben jeder Tageszelle wurden aus dem gerenderten Bild gelesen (rot Kehricht, grün Grünabfuhr,
+# orange Häckseldienst, blau Papiersammlung) und am Bild gegengeprüft.
+# - Kehricht freitags, Do 25.3. statt Karfreitag, keine Abfuhr am 1.1.; am 24.12. und 31.12. wird gesammelt.
+# - Grünabfuhr donnerstags, unregelmässig (daher Einzeltermine).
+# - Sperrgut in Kleinmengen geht laut «Entsorgungshinweise» (Blatt 2026) mit der Kehrichtabfuhr mit.
+# - Karton wird bei der Papiersammlung nicht genannt (Annahme an der Sammelstelle Widenmatt).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01  # Neujahr, ohne Ersatz
+        - 2027-03-26  # Karfreitag
+      description: "Kehrichtsäcke in Containern bereitstellen (Containerpflicht)"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01  # Neujahr, ohne Ersatz
+        - 2027-03-26  # Karfreitag
+      description: "Kleinmengen mit der Kehrichtabfuhr: gebunden bis 1 m und 25 kg mit 2 Sperrgutmarken, weitere 15 kg mit 1 Marke (Stand 2026)"
+
+  organic:
+    - schedule:
+        - 2027-01-14
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-17
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-18
+        - 2027-11-25
+        - 2027-12-09
+      description: "Grünabfuhr mit Jahresvignette oder Plombe"
+
+  paper:
+    - schedule:
+        - 2027-05-01
+        - 2027-08-28
+        - 2027-12-11
+
+  chipping_service:
+    - schedule:
+        - 2027-02-13
+        - 2027-03-20
+        - 2027-04-24
+        - 2027-06-19
+        - 2027-09-04
+        - 2027-10-02
+        - 2027-11-06
+      description: "Häckseldienst für Äste und gebündeltes Material"

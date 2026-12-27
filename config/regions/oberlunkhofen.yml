@@ -1,0 +1,84 @@
+region: oberlunkhofen
+name: Oberlunkhofen
+canton: AG
+bfs: 4073
+zip: 8917
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Oberlunkhofen, Bezirk Bremgarten.
+# Quelle: Abfallkalender 2027 (Text-PDF, 16 Seiten mit Recyclingmerkblatt, von Hand geladen: robots.txt der Website
+# sperrt KI-Crawler)
+#   https://www.oberlunkhofen.ch/public/upload/assets/4654/Abfallkalender%202027.pdf
+# Kehricht dienstags, 2027 fällt kein Feiertag auf einen Dienstag. Sperrgut geht mit dem Kehricht mit.
+# Grüngut alle zwei Wochen montags: Pfingstmontag -> Di 18.5., Allerheiligen -> Di 2.11.
+# «Alteisen-, Elektro-, Mischabbruch-Sammlung»: als metal, special und incombustibles erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 7.00 Uhr am Strassenrand, Säcke mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Brennbares Sperrgut mit dem Kehricht, bis ca. 150 cm lang, 50 cm Durchmesser und 20 kg, mit Gebührenmarken"
+
+  organic:
+    - schedule:
+        - 2027-01-11
+      description: "Grüngut inkl. Weihnachtsbäume"
+    - schedule:
+        - every 2 weeks on Monday starting 2027-01-25 until 2027-12-27
+        - 2027-05-18  # statt Pfingstmontag
+        - 2027-11-02  # statt Allerheiligen
+      exclude:
+        - 2027-05-17
+        - 2027-11-01
+      description: "In Grüncontainern, Körben oder mit Hanfschnur gebündelt (max. 150 cm und 20 kg), am Strassenrand"
+
+  plastic:
+    - schedule:
+        - every last Wednesday of the month
+        - 2027-03-24  # im März am vorletzten Mittwoch
+      exclude:
+        - 2027-03-31
+      description: "Kunststoffsammlung ab 7.00 Uhr, im Sammelsack am Strassenrand"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-12
+        - 2027-06-26
+        - 2027-09-17
+        - 2027-12-04
+      description: "Papier und Karton separat gebündelt am Strassenrand"
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-03-10
+        - 2027-11-24
+      description: "Häckseldienst, Äste bis 12 cm, lose und geordnet am Strassenrand"
+
+  textile:
+    - schedule:
+        - 2027-10-21
+      description: "Schuh- und Kleidersammlung, in den verteilten Säcken am Strassenrand"
+
+  metal:
+    - schedule: &annahme
+        - 2027-05-14
+        - 2027-05-15
+        - 2027-10-22
+        - 2027-10-23
+      description: "Alteisen-Sammlung, Annahmestelle gemäss Publikation im Amtlichen Anzeiger"
+
+  special:
+    - schedule: *annahme
+      description: "Elektrosammlung, Annahmestelle gemäss Publikation im Amtlichen Anzeiger"
+
+  incombustibles:
+    - schedule: *annahme
+      description: "Mischabbruch (Steine, Ziegel, Keramik in geringen Mengen), Annahmestelle gemäss Publikation im Amtlichen Anzeiger"
