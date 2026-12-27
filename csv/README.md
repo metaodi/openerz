@@ -451,6 +451,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muntogna-da-schons`
     - `muolen`
     - `muotathal`
+    - `murgenthal`
     - `muri-bei-bern`
     - `muriaux`
     - `murten`
@@ -1195,6 +1196,7 @@ The collection stations must be available as CSV with the following structure:
     - `muntelier`
     - `muntogna-da-schons`
     - `muolen`
+    - `murgenthal`
     - `muri-bei-bern`
     - `muriaux`
     - `murten`
@@ -2503,6 +2505,7 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Staufen: [Entsorgungsplan 2027](https://www.staufen.ch/public/upload/assets/4880/Entsorgungskalender_2027.pdf?fp=1) (rules and dates, green waste only in containers at five places); robots.txt blocks AI crawlers, download the PDF manually, [`staufen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/staufen.yml), stations from the same PDF
 - Widen: [Entsorgungsplan 2027](https://www.widen.ch/public/upload/assets/3972/Entsorgungsplan%202027.pdf) (dates only as colours in a year grid); robots.txt blocks AI crawlers, download the PDF manually, [`widen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/widen.yml), stations from the same PDF
 - Bergdietikon: [Abfallkalender 2027](https://www.bergdietikon.ch/public/upload/assets/816/Abfallkalender%202027.pdf?fp=3) (year grid, paper with own dates for Langenmoos and Schönenberg); robots.txt blocks AI crawlers, download the PDF manually, [`bergdietikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bergdietikon.yml), stations from the same PDF
+- Murgenthal: rules from the 2027 waste calendar PDF, downloaded by hand, [`murgenthal.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/murgenthal.yml), stations from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)

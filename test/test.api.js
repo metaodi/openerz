@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(799);
-            response.result.result.length.should.equal(799);
+            response.result._metadata.total_count.should.equal(800);
+            response.result.result.length.should.equal(800);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -682,6 +682,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muntogna-da-schons',
                 'muolen',
                 'muotathal',
+                'murgenthal',
                 'muri-bei-bern',
                 'muriaux',
                 'murten',

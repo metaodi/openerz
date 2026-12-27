@@ -664,6 +664,7 @@ docs/**/*.quarto_ipynb
 !csv/menziken/menziken_stationen.csv
 !csv/gebenstorf/gebenstorf_stationen.csv
 !csv/koelliken/koelliken_stationen.csv
+!csv/murgenthal/murgenthal_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
