@@ -695,6 +695,7 @@ docs/**/*.quarto_ipynb
 !csv/veltheim/veltheim_stationen.csv
 !csv/mumpf/mumpf_stationen.csv
 !csv/holderbank-ag/holderbank-ag_stationen.csv
+!csv/fischbach-goeslikon/fischbach-goeslikon_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
