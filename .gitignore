@@ -667,6 +667,8 @@ docs/**/*.quarto_ipynb
 !csv/murgenthal/murgenthal_stationen.csv
 !csv/seengen/seengen_stationen.csv
 !csv/hunzenschwil/hunzenschwil_stationen.csv
+!csv/muhen/muhen_stationen.csv
+!csv/merenschwand/merenschwand_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
