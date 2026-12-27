@@ -1,0 +1,69 @@
+region: wittnau
+name: Wittnau
+canton: AG
+bfs: 4181
+zip: 5064
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wittnau, Bezirk Laufenburg.
+# Quelle: Entsorgungs-Kalender 2027 (Text-PDF, 4 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.wittnau.ch/public/upload/assets/233/Entsorgungskalender%202027.pdf
+# Kehricht jeden Montag. «An Feiertagen fällt die Abfuhr in der Regel auf einen nächsten Arbeitstag, dies wird
+# vorzeitig publiziert»: Die Ersatztermine für 29.3., 17.5. und 1.11. (Allerheiligen) sind noch nicht bekannt
+# und fehlen hier. Nachtragen, sobald sie publiziert sind.
+# Sperrgut, Kunststoff und Alteisen: keine Abfuhr und keine Sammelstelle in der Gemeinde genannt (Re-Center Frick).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      exclude: [2027-03-29, 2027-05-17, 2027-11-01]
+      description: "Erst am Abfuhrtag bereitstellen. An Feiertagen verschoben, die Gemeinde publiziert den Ersatztermin"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-02-09
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-29
+        - 2027-07-13
+        - 2027-07-27
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-14
+      description: "Garten- und Küchenabfälle im Normcontainer, kostenpflichtig, auf Anmeldung"
+
+  paper:
+    - schedule: &papier
+        - 2027-04-23
+        - 2027-04-24
+        - 2027-09-24
+        - 2027-09-25
+      station: "Container beim Landi-Gebäude"
+      description: "Abgabe 7.00-18.00 Uhr, Kirchbachstrasse 6"
+
+  cardboard:
+    - schedule: *papier
+      station: "Container beim Landi-Gebäude"
+      description: "Abgabe 7.00-18.00 Uhr, Kirchbachstrasse 6"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-10
+        - 2027-10-23
+      description: "Anmeldung bei der Gemeinde bis Sonntag vor dem Häckseldienst, kostenpflichtig, Häckselgut selbst verwerten"
