@@ -28,6 +28,10 @@ collections:
     - schedule: *freitag
       exclude: *feiertage
       description: "Sperrgut mit dem Kehricht, ab 7.00 Uhr am Strassenrand"
+    - schedule:
+        - 2027-05-01
+      station: Parkplatz Schulhaus
+      description: "Sonderentsorgungstag, Parkplatz Schulhaus, 9.00-12.00 Uhr. Sperrgut Fr. 0.50 pro kg"
 
   organic:
     - schedule:
@@ -68,6 +72,10 @@ collections:
         - 2027-10-13
       station: Gemeindehaus
       description: "Mulde für Alteisen und Metall beim Gemeindehaus, kleinere Mengen, keine Kühlschränke, Radios, Autobatterien und Pneus"
+    - schedule:
+        - 2027-05-01
+      station: Parkplatz Schulhaus
+      description: "Sonderentsorgungstag, Parkplatz Schulhaus, 9.00-12.00 Uhr. Altmetall gratis"
 
   incombustibles:
     - schedule:
@@ -79,6 +87,10 @@ collections:
         - 2027-10-20
       station: Gemeindehaus
       description: "Mulde für Bauschutt und Steine beim Gemeindehaus, kleine Mengen bis max. 0.10 m3, auch Keramik, Porzellan, Ziegel, Fensterglas, Blumentöpfe"
+    - schedule:
+        - 2027-05-01
+      station: Parkplatz Schulhaus
+      description: "Sonderentsorgungstag, Parkplatz Schulhaus, 9.00-12.00 Uhr. Bauschutt gratis"
 
   chipping_service:
     - schedule:
@@ -90,4 +102,4 @@ collections:
     - schedule:
         - 2027-05-01
       station: Parkplatz Schulhaus
-      description: "Sonderentsorgungstag, Parkplatz Schulhaus, 9.00-12.00 Uhr"
+      description: "Sonderentsorgungstag, Parkplatz Schulhaus, 9.00-12.00 Uhr. Gratis: Elektro-, Haushalts- und Kühlgeräte, Lampen, Leuchtstoffröhren, weisses Styropor. Gegen Gebühr: Kehricht, Altreifen, Autobatterien"
