@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(808);
-            response.result.result.length.should.equal(808);
+            response.result._metadata.total_count.should.equal(816);
+            response.result.result.length.should.equal(816);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -292,6 +292,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bassersdorf',
                 'beckenried',
                 'bedretto',
+                'beinwil-am-see',
                 'belp',
                 'belprahon',
                 'benken-sg',
@@ -314,6 +315,7 @@ describe('make sure the server is running (test.api)', function() {
                 'biel',
                 'bioggio',
                 'birmensdorf',
+                'birmenstorf',
                 'birr',
                 'birwinken',
                 'bischofszell',
@@ -414,6 +416,7 @@ describe('make sure the server is running (test.api)', function() {
                 'egg',
                 'eggersriet',
                 'egnach',
+                'ehrendingen',
                 'eichberg',
                 'ellikon-an-der-thur',
                 'elsau',
@@ -548,6 +551,7 @@ describe('make sure the server is running (test.api)', function() {
                 'isenthal',
                 'ittigen',
                 'jegenstorf',
+                'jonen',
                 'jonschwil',
                 'kaiseraugst',
                 'kallnach',
@@ -779,6 +783,7 @@ describe('make sure the server is running (test.api)', function() {
                 'regensdorf',
                 'rehetobel',
                 'reinach-ag',
+                'remetschwil',
                 'renan',
                 'rhaezuens',
                 'rheinau',
@@ -908,6 +913,7 @@ describe('make sure the server is running (test.api)', function() {
                 'steinen',
                 'steinerberg',
                 'steinhausen',
+                'stetten-ag',
                 'stettfurt',
                 'stettlen',
                 'stgallen',
@@ -989,6 +995,7 @@ describe('make sure the server is running (test.api)', function() {
                 'vitznau',
                 'volken',
                 'volketswil',
+                'vordemwald',
                 'waedenswil',
                 'waeldi',
                 'waengi',
@@ -1047,6 +1054,7 @@ describe('make sure the server is running (test.api)', function() {
                 'zollikofen',
                 'zollikon',
                 'zuchwil',
+                'zufikon',
                 'zug',
                 'zuoz',
                 'zurich',
