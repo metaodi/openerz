@@ -1,0 +1,79 @@
+region: remetschwil
+name: Remetschwil
+canton: AG
+bfs: 4039
+places: [Busslingen]
+zip: 5453
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Remetschwil, Bezirk Baden, mit Busslingen (gleiche Termine).
+# Quelle: Abfuhrkalender 2027 (PDF, 2 Seiten),
+# https://www.remetschwil.ch/fileadmin/00_website/05_UmweltVerkehr/Abfuhrkalender_2027.pdf
+# Kehricht und Sperrgut: jeden Donnerstag; Auffahrt -> Mi 5.5., Fronleichnam -> Mi 26.5.
+# Grünabfuhr: März bis November montags (Ostermontag -> Mi 31.3., Pfingstmontag -> Mi 19.5.), sonst einzelne Daten.
+# Altkleider: Termine nur auf den Sammelsäcken, nicht erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-05  # statt Auffahrt
+        - 2027-05-26  # statt Fronleichnam
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+      description: "Am Sammeltag ab 8.00 Uhr, Säcke mit Gebührenmarken"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-05  # statt Auffahrt
+        - 2027-05-26  # statt Fronleichnam
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+      description: "Mit der Kehrichtabfuhr, ab 8.00 Uhr, mit Gebührenmarken, max. ca. 100 x 50 x 50 cm und 25 kg"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - weekly every Monday from March until end of November
+        - 2027-03-31  # statt Ostermontag
+        - 2027-05-19  # statt Pfingstmontag
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Am Sammeltag ab 8.00 Uhr, im Grüngutcontainer oder gebündelt, mit Gebührenmarken"
+
+  metal:
+    - schedule:
+        - 2027-01-16
+        - 2027-06-12
+        - 2027-10-16
+      station: "Schulhaus Remetschwil"
+      description: "Annahme Altmetall beim Schulhaus, direkt in die Mulde; der Kalender nennt dazu «Vorabend»"
+
+  incombustibles:
+    - schedule:
+        - 2027-05-08
+        - 2027-10-16
+      station: "Mulde beim Bauamt Remetschwil"
+      description: "Annahme Steine, Keramik und Tontöpfe (kein Eternit), 9.00-11.30 Uhr"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-16
+        - 2027-03-06
+        - 2027-06-12
+        - 2027-08-14
+        - 2027-10-16
+        - 2027-12-11
+      description: "Vor 8.30 Uhr bereitstellen, Papier und Karton separat gebündelt"
+
+  cardboard: *papier
