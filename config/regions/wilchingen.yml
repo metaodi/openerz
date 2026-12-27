@@ -1,0 +1,47 @@
+region: wilchingen
+name: Wilchingen
+canton: SH
+bfs: 2974
+places: [Osterfingen]
+zip: 8217
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wilchingen (mit Osterfingen), Kanton Schaffhausen.
+# Quelle: Kalender 2027 (grafisch, Termine aus den Symbolen abgelesen)
+# https://wilchingen.ch/CMS/get/file/68643e29-67ea-4934-8062-4219d843061f
+# Seite: https://wilchingen.ch/CMS/Webseite/x-2085007-DE.html
+# Abfallmerkblatt (Stand März 2024)
+# https://wilchingen.ch/CMS/get/file/c3825d5a-f8d6-4548-af21-7ca081d4e70e
+# Giftsammlungen im Kanton Schaffhausen 2027 (Interkantonales Labor)
+# https://wilchingen.ch/CMS/get/file/96c06f95-56b6-4418-b966-4f47f813f915
+# Alle 52 Mittwoche haben im Kalender ein Kehrichtsymbol, kein Feiertag fällt auf einen Mittwoch.
+# Die Öffnungssamstage des Entsorgungsplatzes Betten sind keine Sammeltermine (siehe Stationen).
+collections:
+  # Hauskehricht jeden Mittwochvormittag, bis 7.00 Uhr bereitstellen (6.1. bis 29.12.)
+  waste:
+    - schedule:
+        - every Wednesday from 2027-01-06 until 2027-12-29
+      exclude: [holidays]
+
+  bulky_goods:
+    - schedule:
+        - 2027-05-12
+        - 2027-10-13
+
+  # Altpapier und Karton: März TeeVau, September Pfadi
+  paper:
+    - schedule:
+        - 2027-03-20
+        - 2027-09-11
+
+  cardboard:
+    - schedule:
+        - 2027-03-20
+        - 2027-09-11
+
+  special:
+    - schedule:
+        - 2027-07-06
+      description: "Giftsammlung 17.00 bis 18.00 Uhr, Entsorgungsplatz Betten"
