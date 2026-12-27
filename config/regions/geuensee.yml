@@ -79,6 +79,10 @@ collections:
         - 2027-11-25
         - 2027-12-16
       description: "Ab 07.00 Uhr, Grüngutcontainer mit Chip"
+    - schedule:
+        - 2027-12-27
+      station: "Aussenfläche altes Schulhaus"
+      description: "Christbaum-Sammelplatz, offen vom 27.12.2027 bis 6.1.2028"
 
   chipping_service:
     - schedule:
@@ -101,7 +105,3 @@ collections:
         - 2027-09-18
       station: "Sursee"
       description: "Giftsammlung des Kantons Luzern in Sursee"
-    - schedule:
-        - 2027-12-27
-      station: "Aussenfläche altes Schulhaus"
-      description: "Christbaum-Sammelplatz, offen vom 27.12.2027 bis 6.1.2028"
