@@ -1,0 +1,44 @@
+region: uerkheim
+name: Uerkheim
+canton: AG
+bfs: 4286
+zip: 4813
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Uerkheim, Bezirk Zofingen.
+# Quelle: Kehrichtabfuhrplan 2027 (2 Seiten)
+#   https://www.uerkheim.ch/db/daten/dokumente/Kehrichtabfuhrplan%202027_definitiv.pdf
+# Kehricht jeden Freitag, am 1.1., 26.3., 7.5. (Auffahrtsbrücke) und 24.12. ersatzlos ausfallend, am 31.12. normal.
+# Kleinsperrgut geht mit Sperrgutmarke in die Kehrichtabfuhr (Abfallreglement § 9).
+# Christbäume: Meldung auf der Website (29.12.2026, "Ausserordentliche Kehrichtabfuhr"): sie können der
+# Kehrichtabfuhr mitgegeben werden, "29.12.2026, 08.01.2027, 15.01.2027, usw."; erfasst sind nur die genannten Daten 2027.
+# Papier und Karton: keine Sammlung, nur Multisammelstelle. Grünabfuhr laut Plan erst in Erarbeitung.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude: &ausfall
+        - 2027-01-01
+        - 2027-03-26
+        - 2027-05-07
+        - 2027-12-24
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude: *ausfall
+      description: "Kleinsperrgut bis 1 m Länge, 50 cm Durchmesser und 25 kg, mit Sperrgutmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-01-15
+      description: "Abgeschmückte Christ- und Weihnachtsbäume, kostenlos mit der Kehrichtabfuhr"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-13
+        - 2027-11-09
+      description: "Häckseldienst mit Anmeldung, Details im separaten Flugblatt"
