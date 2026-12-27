@@ -683,6 +683,7 @@ docs/**/*.quarto_ipynb
 !csv/zufikon/zufikon_stationen.csv
 !csv/laufenburg/laufenburg_stationen.csv
 !csv/koblenz/koblenz_stationen.csv
+!csv/biberstein/biberstein_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv

@@ -1,0 +1,2 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"biberstein",5023,"Entsorgungsstelle bei der Turnhalle",False,True,True,True,True,False,False,False,False,False,True,False,"Bei der Turnhalle. Glas nach Farben getrennt, nur Trockenbatterien. Auch Mulde für Hauskehricht in gebührenpflichtigen Säcken"

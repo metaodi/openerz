@@ -6,16 +6,17 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 288 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 289 weiteren Städten und Gemeinden:
 
-- **Aargau:** Aarburg, Beinwil am See, Bergdietikon, Berikon, Birmenstorf, Birr, Bremgarten, Brugg, Buchs, Dintikon,
-  Ehrendingen, Endingen, Ennetbaden, Erlinsbach, Fahrwangen, Fislisbach, Gebenstorf, Gipf-Oberfrick, Gontenschwil,
-  Hägglingen, Hunzenschwil, Jonen, Kaiseraugst, Killwangen, Klingnau, Koblenz, Kölliken, Laufenburg, Leuggern,
-  Mägenwil, Meisterschwanden, Mellingen, Menziken, Merenschwand, Möhlin, Möriken-Wildegg, Muhen, Murgenthal, Neuenhof,
-  Niederlenz, Niederrohrdorf, Oberentfelden, Oberkulm, Oberlunkhofen, Oberrohrdorf, Obersiggenthal, Oftringen,
-  Othmarsingen, Reinach, Remetschwil, Rheinfelden, Rothrist, Rupperswil, Safenwil, Sarmenstorf, Schafisheim, Seengen,
-  Sins, Spreitenbach, Staufen, Stetten, Strengelbach, Suhr, Unterentfelden, Unterkulm, Villigen, Villmergen,
-  Vordemwald, Wallbach, Waltenschwil, Widen, Windisch, Würenlingen, Würenlos, Zeiningen, Zofingen, Zufikon, Zurzach
+- **Aargau:** Aarburg, Beinwil am See, Bergdietikon, Berikon, Biberstein, Birmenstorf, Birr, Bremgarten, Brugg, Buchs,
+  Dintikon, Ehrendingen, Endingen, Ennetbaden, Erlinsbach, Fahrwangen, Fislisbach, Gebenstorf, Gipf-Oberfrick,
+  Gontenschwil, Hägglingen, Hunzenschwil, Jonen, Kaiseraugst, Killwangen, Klingnau, Koblenz, Kölliken, Laufenburg,
+  Leuggern, Mägenwil, Meisterschwanden, Mellingen, Menziken, Merenschwand, Möhlin, Möriken-Wildegg, Muhen, Murgenthal,
+  Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberkulm, Oberlunkhofen, Oberrohrdorf, Obersiggenthal,
+  Oftringen, Othmarsingen, Reinach, Remetschwil, Rheinfelden, Rothrist, Rupperswil, Safenwil, Sarmenstorf,
+  Schafisheim, Seengen, Sins, Spreitenbach, Staufen, Stetten, Strengelbach, Suhr, Unterentfelden, Unterkulm, Villigen,
+  Villmergen, Vordemwald, Wallbach, Waltenschwil, Widen, Windisch, Würenlingen, Würenlos, Zeiningen, Zofingen,
+  Zufikon, Zurzach
 - **Basel-Landschaft:** Münchenstein, Pratteln
 - **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Ersigen,
   Ferenbalm, Finsterhennen, Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Gurbrü, Heimberg, Hindelbank,
