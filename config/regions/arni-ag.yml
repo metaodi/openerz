@@ -1,0 +1,89 @@
+region: arni-ag
+name: Arni (AG)
+canton: AG
+bfs: 4061
+zip: 8905
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Arni, Bezirk Bremgarten.
+# Quelle: Entsorgungsdaten 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.arni-ag.ch/public/upload/assets/2606/Abfallkalender%202027.pdf
+# Verschiebungen laut Kalender: Kehricht nach Auffahrt und Fronleichnam am Freitag,
+# Grüngut nach Ostern, Pfingsten und Allerheiligen am Dienstag.
+collections:
+  waste:
+    - schedule: &donnerstag
+        - weekly every Thursday
+        - 2027-05-07  # statt Auffahrt
+        - 2027-05-28  # statt Fronleichnam
+      exclude: &feiertage
+        - 2027-05-06
+        - 2027-05-27
+      description: "Bis 7.00 Uhr bereitstellen, mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule: *donnerstag
+      exclude: *feiertage
+      description: "Mit dem Kehricht: Holz und brennbares Material ohne Eisenteile, max. 1.20 m lang, mit Gebührenmarken"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-30  # statt Ostermontag
+        - weekly every Monday from April until end of November
+        - 2027-05-18  # statt Pfingstmontag
+        - 2027-11-02  # statt Allerheiligen
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - 2027-05-17
+        - 2027-11-01
+      description: "Im Rollcontainer, gebündelt oder in Kübeln bis 15 kg. Bei Eis und viel Schnee kann die Abfuhr ausfallen"
+    - schedule:
+        - 2027-01-05
+      description: "Christbaumabfuhr"
+
+  paper:
+    - schedule:
+        - 2027-03-20
+        - 2027-06-12
+        - 2027-09-11
+        - 2027-12-11
+      description: "Bis 7.30 Uhr, gebündelt, ohne Papiersäcke und Karton (Karton beim Werkhof)"
+
+  plastic:
+    - schedule:
+        - 2027-01-27
+        - 2027-02-24
+        - 2027-03-24
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-30
+        - 2027-07-28
+        - 2027-08-25
+        - 2027-09-29
+        - 2027-10-27
+        - 2027-11-24
+        - 2027-12-29
+      description: "Am Strassenrand, nur in den Sammelsäcken der Gemeindeverwaltung"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-22
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-03
+      description: "Häckseltour, Astmaterial von 1 bis 15 cm Dicke, 15 Minuten pro Jahr gratis. Grössere Mengen eine Woche vorher dem Bauamt melden"
+
+  special:
+    - schedule:
+        - 2027-09-04
+      station: Werkhof
+      description: "Annahme Elektroschrott und Sonderabfall beim Werkhof, Einzelheiten im Amtlichen Anzeiger"
