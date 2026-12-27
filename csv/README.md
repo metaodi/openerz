@@ -47,6 +47,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `arth`
     - `attinghausen`
     - `au-sg`
+    - `auenstein`
     - `avenches`
     - `avers`
     - `avry`
@@ -888,6 +889,7 @@ The collection stations must be available as CSV with the following structure:
     - `arni-ag`
     - `attinghausen`
     - `au-sg`
+    - `auenstein`
     - `avenches`
     - `avry`
     - `baar`
@@ -2575,6 +2577,7 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Arni (AG): rules from the 2027 waste calendar PDF, downloaded by hand, [`arni-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/arni-ag.yml), stations from the same PDF
 - Boniswil: rules from the 2027 waste calendar PDF, downloaded by hand, [`boniswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/boniswil.yml), stations from the same PDF
 - Hirschthal: rules from the 2027 waste calendar PDF, downloaded by hand, [`hirschthal.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hirschthal.yml), stations from the same PDF
+- Auenstein: rules from the 2027 waste calendar PDF, downloaded by hand, [`auenstein.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/auenstein.yml), stations from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)

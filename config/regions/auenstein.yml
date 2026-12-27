@@ -1,0 +1,48 @@
+region: auenstein
+name: Auenstein
+canton: AG
+bfs: 4091
+zip: 5105
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Auenstein, Bezirk Brugg.
+# Quelle: Entsorgungs- und Recyclingkalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.auenstein.ch/public/upload/assets/2724/Entsorgungskalender%202027.pdf
+# Die Papiersammlung ist bis auf Weiteres ausgesetzt (Papier und Karton nur im Entsorgungshof).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Bis 13.00 Uhr, nicht am Vortag, mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Brennbares Sperrgut bis 13.00 Uhr mit dem Kehricht. Bis 50 x 50 x 100 cm und 15 kg eine Sperrgutmarke, bis 50 x 100 x 200 cm und 50 kg zwei"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - every 2 weeks on Thursday starting 2027-04-01 until 2027-10-14
+        - 2027-11-04
+        - 2027-12-02
+      description: "Bis 13.00 Uhr, im Grüncontainer (140 bis 800 l) oder gebündelt (max. 100 x 50 cm, 25 kg). Im Winter nur, wenn es die Witterung erlaubt"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-01
+        - 2027-11-01
+      description: "Häckseldienst, Anmeldung bis am Freitag davor bei den Technischen Diensten, Durchmesser max. 20 cm"
+
+  special:
+    - schedule:
+        - 2027-01-04
+        - 2027-04-05
+        - 2027-07-05
+        - 2027-10-04
+      station: Entsorgungshof
+      description: "Annahme Elektrogeräte im Entsorgungshof, 13.00-13.15 und 19.00-19.15 Uhr"
