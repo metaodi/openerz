@@ -103,6 +103,7 @@ csv/**/*.ics
 !csv/staefa/staefa_stationen.csv
 !csv/stallikon/stallikon_stationen.csv
 !csv/thalwil/thalwil_stationen.csv
+!csv/thayngen/thayngen_stationen.csv
 !csv/udligenswil/udligenswil_stationen.csv
 !csv/uetikon/uetikon_stationen.csv
 !csv/illnau-effretikon/illnau-effretikon_stationen.csv
