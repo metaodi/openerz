@@ -1,0 +1,46 @@
+region: hirschthal
+name: Hirschthal
+canton: AG
+bfs: 4007
+zip: 5042
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Hirschthal, Bezirk Aarau.
+# Quelle: Abfallkalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.hirschthal.ch/public/upload/assets/2025/Abfallkalender%202027_Hirschthal.pdf
+# «Keine Verschiebungsdaten bei den Festtagen»: 2027 fällt kein Feiertag auf einen Dienstag.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 8.00 Uhr, erst am Abfuhrtag, in verschnürten Säcken mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Mit dem Kehricht, nur brennbares Material bis 120 cm Länge, 50 cm Durchmesser und 25 kg, mit Gebührenmarke"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - 2027-01-26
+      description: "Ab 8.00 Uhr, im Container oder gebündelt (max. 2 m, 25 kg), ohne Biosäckli. Auch abgeschmückte Weihnachtsbäume"
+    - schedule:
+        - 2027-02-09
+        - 2027-02-23
+        - weekly every Tuesday from March until end of November
+        - 2027-12-07
+        - 2027-12-21
+        - 2027-12-28
+      description: "Ab 8.00 Uhr, im Container oder gebündelt (max. 2 m, 25 kg), ohne Biosäckli"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-24
+        - 2027-06-09
+        - 2027-10-13
+      description: "Papier und Karton, Sammlung der Schule ab 8.00 Uhr, gebündelt und kreuzweise verschnürt"
+
+  cardboard: *papier

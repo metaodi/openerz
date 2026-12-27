@@ -687,6 +687,7 @@ docs/**/*.quarto_ipynb
 !csv/kuenten/kuenten_stationen.csv
 !csv/arni-ag/arni-ag_stationen.csv
 !csv/boniswil/boniswil_stationen.csv
+!csv/hirschthal/hirschthal_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
