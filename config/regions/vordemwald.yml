@@ -1,0 +1,60 @@
+region: vordemwald
+name: Vordemwald
+canton: AG
+bfs: 4287
+# Feiertage im reformierten Bezirk Zofingen: ohne Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 4803
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Vordemwald, Bezirk Zofingen.
+# Quelle: Entsorgungsplan 2027 (Text-PDF, 1 Seite)
+# https://www.vordemwald.ch/_docn/7425346/Entsorgungsplan_2027.pdf
+# - Kehricht: freitags, Do 25.3. statt Karfreitag; der Plan beginnt am 8.1. (1.1. ohne Abfuhr). 24. und 31.12. ja.
+# - Sperrgut geht mit dem Kehricht mit: https://www.vordemwald.ch/abfalldaten/regelmaessigeranlass/796
+# - Grünabfuhr: 15.1., 12.2., 26.2., März bis November freitags (Do 25.3.), 10. und 24.12.
+# - Häckseldienst: «ab 5. April / ab 1. November» (nur der erste Tag erfasst, Anmeldung nötig).
+# - Papier und Karton werden nicht abgeholt (nur Sammelstelle Gländstrasse).
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Ab 13.00 Uhr, ab den vom Gemeinderat bestimmten Standorten"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Brennbare Gegenstände bis 100 cm Länge, 50 cm Durchmesser und 20 kg, mit Sperrgutmarke, zusammen mit dem Kehricht ab 13.00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-15
+      description: "Ab 7.00 Uhr, Weihnachtsbäume werden gratis mitgenommen"
+    - schedule:
+        - 2027-02-12
+        - 2027-02-26
+        - weekly every Friday from 2027-03-01 until 2027-11-30
+        - 2027-03-25  # statt Karfreitag
+        - 2027-12-10
+        - 2027-12-24
+      exclude:
+        - 2027-03-26
+      description: "Ab 7.00 Uhr"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-05
+        - 2027-11-01
+      description: "Häckseldienst ab diesem Tag, nur mit Anmeldung (Informationen auf www.vordemwald.ch)"
