@@ -1,0 +1,62 @@
+region: ehrendingen
+name: Ehrendingen
+canton: AG
+bfs: 4049
+zip: 5420
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ehrendingen, Bezirk Baden.
+# Quelle: «Abfallkalender 2027» (Text-PDF, 3 Seiten)
+#   https://www.ehrendingen.ch/fileadmin/user_upload/Abfallkalender_2027.pdf
+#   (Seite https://www.ehrendingen.ch/online-schalter/abfallentsorgung/)
+# Kehricht und Sperrgut: jeden Dienstag; 2027 fällt kein Feiertag auf einen Dienstag.
+# Grüngut: März bis November jeden Freitag, Karfreitag 26.3. -> Do 25.3.; dazu die Einzeltermine im Winter.
+# Das Öffnen des Werkhofs (Mittwoch und Samstag) ist keine Abfuhr, die Zeiten stehen bei der Sammelstelle.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 7.00 Uhr, in Säcken mit Gebührenmarke an den Kehrichtsammelplätzen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 7.00 Uhr, brennbares Sperrgut bis 150 x 50 x 50 cm und 25 kg, mit Gebührenmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-15
+        - 2027-01-29
+        - 2027-02-12
+        - 2027-02-26
+        - every Friday from 2027-03-01 until 2027-11-30
+        - 2027-03-25  # statt Karfreitag
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
+      exclude:
+        - 2027-03-26
+      description: "Ab 7.00 Uhr, in zugelassenen Grüngutbehältern oder -containern, gebührenpflichtig"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-03-16
+        - 2027-09-06
+        - 2027-09-07
+        - 2027-11-01
+        - 2027-11-02
+      description: "Häckseldienst (Montag und Dienstag), Material ab 7.00 Uhr geordnet auf dem Hausplatz bereitlegen, ohne Anmeldung"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-27
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-09-11
+        - 2027-11-27
+      description: "Papier und Karton ab 7.00 Uhr, separat gebündelt, ohne Tragtaschen und Schachteln"
+
+  cardboard: *papier
