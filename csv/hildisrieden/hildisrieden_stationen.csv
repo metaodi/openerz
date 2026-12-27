@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hildisrieden",6024,"Entsorgungsstation beim Dorfschulhaus",True,True,True,True,True,False,True,True,False,True,True,,"Luzernerstrasse 14, 6024 Hildisrieden. Mo-Fr 8.00-19.00, Sa 8.00-12.00 Uhr. Auch Milchflaschen und Kaffeekapseln, kein Plastik"
+"hildisrieden",6280,"Sammelhof Hochdorf",True,True,True,True,,,,,,,,,"Nunwilstrasse 40, 6280 Hochdorf. Mo-Fr 8.00-12.00 und 13.30-17.00, Sa 8.00-12.00 Uhr (Angaben der Gemeinde Hildisrieden)"

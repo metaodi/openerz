@@ -247,6 +247,7 @@ docs/**/*.quarto_ipynb
 !csv/hospental/hospental_stationen.csv
 !csv/isenthal/isenthal_stationen.csv
 !csv/realp/realp_stationen.csv
+!csv/hildisrieden/hildisrieden_stationen.csv
 !csv/schattdorf/schattdorf_stationen.csv
 !csv/seedorf-ur/seedorf-ur_stationen.csv
 !csv/seelisberg/seelisberg_stationen.csv

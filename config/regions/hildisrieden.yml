@@ -1,0 +1,74 @@
+region: hildisrieden
+name: Hildisrieden
+canton: LU
+bfs: 1088
+area_label: "Siedlungsgebiet oder Aussenhöfe (Kehricht)"
+zip: 6024
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Hildisrieden (Kanton Luzern, Wahlkreis Sursee), Verband GALL.
+# Quellen:
+# - Entsorgungsdaten 2027 (PDF): https://www.hildisrieden.ch/_doc/7441741
+# - Abfallsammlungen (Tabelle): https://www.hildisrieden.ch/abfalldaten
+#
+# Kehricht: Siedlungsgebiet jeden Mittwoch, Aussenhöfe alle 2 Wochen ab 6.1.2027.
+# Einzige Verschiebung laut PDF: Mittwoch 8.12. (Mariä Empfängnis) auf Dienstag 7.12.
+# Grüngut: Einzeldaten aus PDF und Tabelle; am Dienstag 5.1. nur bei geeignetem Wetter, sonst wöchentlich
+# verschoben bis spätestens 26.1.
+# Papier- und Kartonsammlungen gibt es seit 2024 nicht mehr (Sammelstelle).
+collections:
+  waste:
+    - area: siedlungsgebiet
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement: previous day
+    - area: aussenhoefe
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-31
+      holiday_replacement: previous day
+
+  organic:
+    - schedule:
+        - 2027-01-05
+      description: nur bei geeignetem Wetter, sonst wöchentlich verschoben bis spätestens 26. Januar
+    - schedule:
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-18
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-29
+        - 2027-07-13
+        - 2027-07-27
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-16
+
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-04-12
+        - 2027-05-10
+        - 2027-08-16
+        - 2027-10-11
+        - 2027-11-15
+      description: Anmeldung bis am Freitag davor
+
+  metal:
+    - schedule:
+        - 2027-05-14
+      description: Alteisen auf den Schulhausplatz beim Dorfschulhaus bringen (Seite Gemeindehaus)
+
+# Feiertage im Kanton Luzern
+exclude:
+  - holidays
