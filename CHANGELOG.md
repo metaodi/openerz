@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `oberlunkhofen` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `gontenschwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `oberkulm` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `unterkulm` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
