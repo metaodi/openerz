@@ -12,6 +12,7 @@ status: done
 # KI-Crawler und den Pfad /route/ für alle Bots, deshalb kein Download-Skript.
 #   https://www.bellikon.ch/route/core-iCalendar-generate/entityid/<id>/entitytypeid/298/tags/false
 #   4 Grüngut, 5 Kehricht und Sperrgut, 6 Papier und Karton, 7 Häckseldienst, 8 Metall-Mulde, 10 Sonderentsorgungstag
+# Bauschutt und Steine: Text der Seite «Bauschutt und Steine» auf der Website der Gemeinde (kein iCalendar), Stand 27.12.2026
 # Vorverschiebungen: Kehricht vor Karfreitag am Do 25.3., Grüngut vor Auffahrt und Fronleichnam am Mi 5.5. und 26.5.
 collections:
   waste: &kehricht
@@ -64,6 +65,17 @@ collections:
         - 2027-10-13
       station: Gemeindehaus
       description: "Metall-Mulde beim Gemeindehaus"
+
+  incombustibles:
+    - schedule:
+        - 2027-03-09
+        - 2027-03-10
+        - 2027-06-22
+        - 2027-06-23
+        - 2027-10-19
+        - 2027-10-20
+      station: Gemeindehaus
+      description: "Mulde für Bauschutt und Steine beim Gemeindehaus, kleine Mengen bis max. 0.10 m3, auch Keramik, Porzellan, Ziegel, Fensterglas, Blumentöpfe"
 
   chipping_service:
     - schedule:
