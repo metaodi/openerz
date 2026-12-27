@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `bellikon` in Aargau for 2027 based on rules from the municipal iCalendar files, without collection stations
 - New region `egliswil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `unterlunkhofen` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `auenstein` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station

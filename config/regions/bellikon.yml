@@ -1,0 +1,78 @@
+region: bellikon
+name: Bellikon
+canton: AG
+bfs: 4022
+zip: 5454
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bellikon, Bezirk Baden.
+# Quelle: iCalendar der Gemeinde pro Abfallart, Stand 27.12.2026. Von Hand geladen: robots.txt der Website sperrt
+# KI-Crawler und den Pfad /route/ für alle Bots, deshalb kein Download-Skript.
+#   https://www.bellikon.ch/route/core-iCalendar-generate/entityid/<id>/entitytypeid/298/tags/false
+#   4 Grüngut, 5 Kehricht und Sperrgut, 6 Papier und Karton, 7 Häckseldienst, 8 Metall-Mulde, 10 Sonderentsorgungstag
+# Vorverschiebungen: Kehricht vor Karfreitag am Do 25.3., Grüngut vor Auffahrt und Fronleichnam am Mi 5.5. und 26.5.
+collections:
+  waste: &kehricht
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Kehricht- und Sperrgutsammlung"
+
+  bulky_goods: *kehricht
+
+  organic:
+    - schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - weekly every Thursday from March until end of November
+        - 2027-05-05  # statt Auffahrt
+        - 2027-05-26  # statt Fronleichnam
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+      description: "Grüngutabfuhr"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-30
+        - 2027-03-20
+        - 2027-05-29
+        - 2027-08-14
+        - 2027-09-25
+        - 2027-11-27
+      description: "Papier- und Kartonsammlung"
+
+  cardboard: *papier
+
+  metal:
+    - schedule:
+        - 2027-03-02
+        - 2027-03-03
+        - 2027-06-15
+        - 2027-06-16
+        - 2027-10-12
+        - 2027-10-13
+      station: Gemeindehaus
+      description: "Metall-Mulde beim Gemeindehaus"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-10-18
+      description: "Häckseldienst"
+
+  special:
+    - schedule:
+        - 2027-05-01
+      station: Parkplatz Schulhaus
+      description: "Sonderentsorgungstag, Parkplatz Schulhaus, 9.00-12.00 Uhr"
