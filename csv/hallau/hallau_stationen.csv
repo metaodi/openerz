@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hallau",8215,"Sammelplatz Wasserfallen",False,True,True,False,True,True,True,True,True,,True,False,"Sammelplatz Wasserfallen, 8215 Hallau (Montag 16.30–18.30 Uhr, Freitag 13.30–16.00 Uhr)"
+"hallau",8215,"Sammelplatz Weiherschopf",True,True,True,True,True,False,False,False,False,,False,False,"Sammelplatz Weiherschopf, 8215 Hallau (werktags 08.00–20.00 Uhr)"

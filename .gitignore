@@ -731,3 +731,4 @@ docs/**/*.quarto_ipynb
 !csv/gaechlingen/gaechlingen_stationen.csv
 !csv/wilchingen/wilchingen_stationen.csv
 !csv/buchberg/buchberg_stationen.csv
+!csv/hallau/hallau_stationen.csv
