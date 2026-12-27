@@ -1,0 +1,73 @@
+region: rain
+name: Rain
+canton: LU
+bfs: 1037
+area_label: "Siedlungsgebiet (ordentliche Route) oder Aussentour (südlich und nördlich der Kantonsstrasse Rain-Eschenbach)"
+zip: 6026
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rain (Kanton Luzern, Wahlkreis Hochdorf). Rain ist nicht bei REAL, die Abfuhr läuft über den Verband GALL.
+# Quelle: «Abfalldaten 2027» https://www.rain.ch/_doc/7293412, dazu https://www.rain.ch/abfalldaten
+# (Stand 2026 beim Abgleich am 27.12.2026) und https://www.gall-lu.ch/gemeinden/rain/
+#
+# Kehricht: Dienstag, im Siedlungsgebiet wöchentlich, Aussentouren alle zwei Wochen ab 12.1.2027 (gerade Wochen).
+# 2027 fällt kein Dienstag auf einen Feiertag. Das Merkblatt nennt noch Mittwoch (veraltet).
+# Grüngut: Mittwoch, Einzeldaten; dazu der 6.1. (bei Schnee oder Frost wochenweise verschoben, bis spätestens 27.1.).
+# Papier und Karton: keine Abfuhr, nur Sammelstellen.
+collections:
+  waste:
+    - area: Siedlungsgebiet
+      schedule:
+        - weekly every Tuesday
+      description: "Kehricht ab 07.00 Uhr, Sperrgutbündel mit Gebührenmarke"
+    - area: Aussentour
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-12 until 2027-12-28
+      description: "Kehricht ab 07.00 Uhr, Sperrgutbündel mit Gebührenmarke"
+
+  organic:
+    - schedule:
+        - 2027-01-06
+      description: "Zusätzlicher Sammeltag; bei Schnee oder Frost wochenweise verschoben bis spätestens 27.1. (Auskunft Gemeindekanzlei)"
+    - schedule:
+        - 2027-01-13
+      description: "nur Weihnachtsbäume (gleiche Route wie Grünabfuhr), gratis"
+    - schedule:
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+
+  chipping_service:
+    - schedule:
+        - 2027-03-10
+        - 2027-03-31
+        - 2027-05-05
+        - 2027-06-16
+        - 2027-09-01
+        - 2027-09-29
+        - 2027-10-20
+        - 2027-11-10
+      description: "Anmeldung bei der Gemeindekanzlei bis Dienstagmittag (041 459 80 00), kostenpflichtig"
+
+# Feiertage im Kanton Luzern
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
