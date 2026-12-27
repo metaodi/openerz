@@ -1,0 +1,68 @@
+region: biberstein
+name: Biberstein
+canton: AG
+bfs: 4002
+zip: 5023
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Biberstein, Bezirk Aarau. Kehricht und Grüngut durch den Werkhof Aarau.
+# Quelle: Entsorgungsfahrplan 2027 (Text-PDF, 4 Seiten, von Hand geladen)
+#   https://www.biberstein.ch/public/upload/assets/3339/Entsorgungsfahrplan%202027.pdf
+# Verschiebungen laut Kalender: Ostern Di 30.3., Pfingsten Di 18.5., Mi 29.12. statt Mo 27.12.
+# In den Wochen mit Verschiebung auf Dienstag gibt es keine Grünabfuhr.
+collections:
+  waste:
+    - schedule: &montag
+        - weekly every Monday
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+        - 2027-12-29  # statt Montag 27.12.
+      exclude: &feiertage
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-12-27
+      description: "Im blauen Kehrichtsack der Stadt Aarau, erst am Abfuhrtag bereitstellen"
+
+  bulky_goods:
+    - schedule: *montag
+      exclude: *feiertage
+      description: "Mit dem Kehricht, max. 200 x 50 x 50 cm und 25 kg, mit Sperrgutmarke"
+
+  organic:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-10-19
+        - 2027-12-21
+      description: "Mit Grüngut-Abo. Bündel ohne Abo mit Sperrgutmarke"
+
+  paper:
+    - schedule: &papier
+        - 2027-04-10
+        - 2027-08-14
+        - 2027-12-04
+      description: "Von Haus zu Haus, separat vom Karton gebündelt"
+
+  cardboard:
+    - schedule: *papier
+      description: "Von Haus zu Haus, separat vom Papier gebündelt"
+
+  plastic:
+    - schedule: *papier
+      station: Schulhausparkplatz
+      description: "Annahme beim Schulhausparkplatz, 9.00-11.00 Uhr, in gebührenpflichtigen Säcken, keine PET-Flaschen"
+
+  chipping_service:
+    - schedule:
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-10-28
+        - 2027-11-25
+      description: "Häckseldienst ab 10.00 Uhr, auf Anmeldung bei der Gemeindekanzlei oder online. Häckselgut wird nicht abgeführt"

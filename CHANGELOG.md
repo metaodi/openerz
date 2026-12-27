@@ -5,6 +5,22 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `wohlenschwil` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `fischbach-goeslikon` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `holderbank-ag` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `mumpf` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `veltheim` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `bellikon` in Aargau for 2027 based on rules from the municipal iCalendar files, with 1 collection station
+- New region `egliswil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `unterlunkhofen` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `auenstein` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `hirschthal` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `boniswil` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `arni-ag` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `kuenten` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `biberstein` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `koblenz` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `laufenburg` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
 - New region `zufikon` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `vordemwald` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `stetten-ag` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station

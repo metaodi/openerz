@@ -1,0 +1,69 @@
+region: koblenz
+name: Koblenz
+canton: AG
+bfs: 4310
+zip: 5322
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Koblenz, Bezirk Zurzach.
+# Quellen:
+#   Entsorgungskalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt PDF-Dateien)
+#   https://www.koblenz.ch/fileadmin/user_upload/Dokumente/20_Downloads/temporaere_Dokumente/281306903_gem_koblenz_entsorgungskalender-2027_gzd2.pdf
+#   https://www.koblenz.ch/politik-verwaltung/verwaltung/werke/entsorgung
+# Verschiebungen laut Kalender: Auffahrt auf Fr 7.5. (mit Grünabfuhr), Fronleichnam auf Fr 28.5.
+collections:
+  waste:
+    - schedule: &donnerstag
+        - weekly every Thursday
+        - 2027-05-07  # statt Auffahrt
+        - 2027-05-28  # statt Fronleichnam
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+      description: "Bis 7.00 Uhr bereitstellen, im Kehrichtsack mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule: *donnerstag
+      exclude:
+        - 2027-05-06
+        - 2027-05-27
+        - 2027-04-08  # grosse Sperrgutabfuhr, siehe unten
+        - 2027-09-09
+      description: "Kleinsperrgut (kleiner als 100 x 50 x 50 cm, max. 25 kg) mit Gebührenmarke zum Kehricht, bis 7.00 Uhr"
+    - schedule:
+        - 2027-04-08
+        - 2027-09-09
+      description: "Sperrgutabfuhr: brennbare Gegenstände ohne Metall über 100 x 50 x 50 cm, max. 50 kg, mit zwei Kleinsperrgutmarken pro Stück. Kleinsperrgut wie üblich zum Kehricht"
+
+  organic:
+    - schedule:
+        - every 1st and 3rd Thursday of the month
+        - 2027-05-07  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Grünabfuhr, ab 7.00 Uhr, in Normcontainern oder verschnürten Bündeln, gebührenpflichtig"
+
+  paper:
+    - schedule: &papier
+        - 2027-02-20
+        - 2027-06-12
+        - 2027-10-16
+      description: "Bis 7.30 Uhr, gebündelt"
+
+  cardboard:
+    - schedule: *papier
+      description: "Bis 7.30 Uhr, in kleinen Bündeln, gut verschnürt und ohne Plastikteile"
+
+  metal:
+    - schedule:
+        - 2027-03-22
+        - 2027-09-27
+      description: "Altmetall und Alteisen, nur aus Privathaushalten, bis 7.00 Uhr"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-10
+        - 2027-11-10
+      description: "Häckseldienst, Einzelheiten gemäss Publikation der Gemeinde"

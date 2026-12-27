@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"koblenz",5322,"Sammelstelle Pumpwerk ARA",True,True,True,True,True,False,False,False,False,,False,True,"Im Ziehl, beim Pumpwerk ARA. Glas nur werktags 8.00-12.00 und 13.00-20.00 Uhr. Kunststoff im gebührenpflichtigen Sammelsack"
+"koblenz",5322,"Textilcontainer Bahnhof SBB",False,False,False,True,False,False,False,False,False,,False,False,"Textilien und Schuhe"
+"koblenz",5322,"Textilcontainer Sunnehofstrasse",False,False,False,True,False,False,False,False,False,,False,False,"Ecke Sunnehofstrasse/Achenbergstrasse. Textilien und Schuhe"

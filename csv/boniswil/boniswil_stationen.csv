@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"boniswil",5706,"Entsorgungsplatz Werkhof Bauamt",True,True,True,True,True,False,True,True,False,False,True,,"Schulstrasse 8, frei zugänglich. Mo-Fr 7.00-12.00 und 13.00-20.00, Sa 7.00-12.00 und 13.00-18.00 Uhr. Auch Nespresso-Kapseln"
+"boniswil",5706,"Textilcontainer Dinkelhof",False,False,False,True,False,False,False,False,False,False,False,,"Saubere Altkleider in Säcken"

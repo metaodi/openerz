@@ -1,0 +1,63 @@
+region: mumpf
+name: Mumpf
+canton: AG
+bfs: 4255
+zip: 4322
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Mumpf, Bezirk Rheinfelden. Quelle: Entsorgungskalender 2027 "Entsorgung 2027" (Text-PDF, 2 Seiten):
+# https://mumpf.ch/cms/images/gemeinde/publikationen/2027/Abfallkalender_2027.pdf
+# Kehricht (mit Sperrgut) donnerstags; an Auffahrt (6.5.) und Fronleichnam (27.5.) erst am Folgetag.
+# Papier/Karton, Alteisen und Elektrogeräte als Daten. Keine Grüngutabfuhr (nur Sammelstelle).
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      exclude: &feiertage
+        - 2027-05-06  # Auffahrt
+        - 2027-05-27  # Fronleichnam
+      holiday_replacement: next day
+      description: "Hauskehricht in Säcken mit Abfallmarken, ab 7.00 Uhr am Strassenrand"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      exclude: *feiertage
+      holiday_replacement: next day
+      description: "Klein- und Grobsperrgut mit Kehrichtmarken, zusammen mit dem Kehricht, ab 7.00 Uhr"
+
+  paper:
+    - schedule: &papiertage
+        - 2027-03-06
+        - 2027-09-04
+      description: "Vor dem Haus bis 7.00 Uhr bereitstellen oder bis 12.00 Uhr zum Sammelplatz bei der MZA Burgmatt bringen"
+
+  cardboard:
+    - schedule: *papiertage
+      description: "Vor dem Haus bis 7.00 Uhr bereitstellen oder bis 12.00 Uhr zum Sammelplatz bei der MZA Burgmatt bringen"
+
+  metal:
+    - schedule:
+        - 2027-03-05
+        - 2027-09-03
+      description: "Annahme Alteisen 13.00 bis 17.00 Uhr (keine Pneus und Plastikteile)"
+      station: &mza "Entsorgungsplatz MZA Burgmatt, 4322 Mumpf"
+    - schedule:
+        - 2027-03-06
+        - 2027-09-04
+      description: "Annahme Alteisen 8.00 bis 12.00 Uhr (keine Pneus und Plastikteile)"
+      station: *mza
+
+  special:
+    - schedule:
+        - 2027-03-05
+        - 2027-09-03
+      description: "Annahme Elektrogeräte (Computer, Bildschirme, TV, Kabel usw.) 13.00 bis 17.00 Uhr"
+      station: *mza
+    - schedule:
+        - 2027-03-06
+        - 2027-09-04
+      description: "Annahme Elektrogeräte (Computer, Bildschirme, TV, Kabel usw.) 8.00 bis 12.00 Uhr"
+      station: *mza

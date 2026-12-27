@@ -1,0 +1,56 @@
+region: kuenten
+name: Künten
+canton: AG
+bfs: 4031
+zip: 5444
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Künten, Bezirk Baden.
+# Quelle: Abfuhrkalender 2027 (Scan-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.kuenten.ch/public/upload/assets/2043/Abfuhrkalender%202027.pdf
+# Ausnahmen beim Kehricht laut Kalender: Mi 5.5. (vor Auffahrt) und Mi 26.5. (vor Fronleichnam).
+collections:
+  waste:
+    - schedule: &donnerstag
+        - weekly every Thursday
+        - 2027-05-05  # statt Auffahrt
+        - 2027-05-26  # statt Fronleichnam
+      exclude: &feiertage
+        - 2027-05-06
+        - 2027-05-27
+      description: "Bis 7.00 Uhr, in den offiziellen Säcken der Gemeinde. Neophytensäcke werden mitgenommen"
+
+  bulky_goods:
+    - schedule: *donnerstag
+      exclude: *feiertage
+      description: "Mit dem Kehricht, max. 100 x 50 x 50 cm oder 25 kg, mit Gebührenmarke"
+
+  organic:
+    - schedule:
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-15
+        - weekly every Monday from March until end of November
+        - 2027-03-31  # statt Ostermontag
+        - 2027-05-19  # statt Pfingstmontag
+        - 2027-12-06
+        - 2027-12-20
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Grünabfuhr, bis 7.00 Uhr, im Behälter oder als Bündel (max. 150 cm, 25 kg), gebührenpflichtig"
+
+  paper:
+    - schedule: &papier
+        - 2027-02-20
+        - 2027-05-01
+        - 2027-08-28
+        - 2027-11-27
+      description: "Bis 7.30 Uhr, in handlichen Bündeln"
+
+  cardboard:
+    - schedule: *papier
+      description: "Bis 7.30 Uhr, separat vom Papier gebündelt"

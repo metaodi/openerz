@@ -1,0 +1,71 @@
+region: wohlenschwil
+name: Wohlenschwil
+canton: AG
+bfs: 4046
+places: [Büblikon]
+zip: 5512
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wohlenschwil, Bezirk Baden.
+# Quelle: Veranstaltungs- und Entsorgungskalender 2027 (Regeln S. 20-25, Raster auf den letzten zwei Seiten),
+# Seite https://www.wohlenschwil.ch/verwaltung/abfallentsorgung/
+# https://www.wohlenschwil.ch/fileadmin/03_Freizeit/Veranstaltungskalender/Veranstaltungs-_und_Abfallkalender-2027-V2_p1-32.pdf
+# Kehricht: jeden Mittwoch, an gesetzlichen Feiertagen am Vortag (2027 fällt kein Feiertag auf einen Mittwoch).
+# Kleinsperrgut geht mit dem Kehricht mit. Papier und Karton werden am gleichen Tag getrennt gesammelt.
+# «Waschbär» im Raster ist die Containerreinigung und keine Abfuhr.
+# Nicht übernommen: Komposttag (Sa 20.3., Kompostieranlage Nesselnbach), keine Abfuhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bis 12.00 Uhr am Abfuhrtag bereitstellen, mit offiziellem Kehrichtsack oder Kehrichtmarke der Gemeinde"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Brennbares Kleinsperrgut bis 150 x 50 x 50 cm und 25 kg, mit Gebührenmarke 110 l, zusammen mit dem Kehricht"
+    - schedule:
+        - 2027-05-01
+      description: "Annahme Entrümpelung/Tauschmarkt, 9.00-11.00 Uhr: Kleinsperrgut, max. 1 m3 pro Haushalt"
+      station: "Schulhausplatz Wohlenschwil"
+
+  metal:
+    - schedule:
+        - 2027-05-01
+      description: "Annahme Entrümpelung/Tauschmarkt, 9.00-11.00 Uhr: Alteisen"
+      station: "Schulhausplatz Wohlenschwil"
+
+  incombustibles:
+    - schedule:
+        - 2027-05-01
+      description: "Annahme Entrümpelung/Tauschmarkt, 9.00-11.00 Uhr: Steine, kleine Mengen Bauschutt"
+      station: "Schulhausplatz Wohlenschwil"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - weekly every Tuesday from March until end of November
+        - 2027-12-07
+        - 2027-12-21
+      description: "Grüngut ab 7.30 Uhr, nur in grünen Rollcontainern mit Transponder"
+    - schedule:
+        - 2027-03-01
+        - 2027-05-10
+        - 2027-09-13
+        - 2027-11-01
+      description: "Astabfuhr ab 7.30 Uhr: Äste bis 15 cm Durchmesser, 1 bis 4 m lang, am Vorabend bereitstellen"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-27
+        - 2027-05-29
+        - 2027-08-14
+        - 2027-11-20
+      description: "Papier und Karton, separat gebündelt, ab 8.30 Uhr"
+
+  cardboard: *papier
