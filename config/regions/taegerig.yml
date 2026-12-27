@@ -1,0 +1,49 @@
+region: taegerig
+name: Tägerig
+canton: AG
+bfs: 4077
+zip: 5522
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Tägerig, Bezirk Bremgarten.
+# Quelle: Abfallkalender 2027 (Jahresraster), https://www.taegerig.ch/_doc/7415608, verlinkt auf
+# https://www.taegerig.ch/abfalldaten
+# Kehricht (Mittwoch) und Grüngut (Dienstag) fallen 2027 auf keinen Feiertag.
+# Die im Kalender gedruckten Daten von Auffahrt (13.5.) und Pfingsten (23./24.5.) sind falsch, ohne Folgen für die Termine.
+# Weihnachtsbäume: nicht im Kalender, nur als Regel auf https://www.taegerig.ch/_rte/regelmaessigeranlass/526
+# (2. Dienstag im Januar).
+# Sperrgut kommt mit Gebührenmarke in die Kehrichtabfuhr (https://www.taegerig.ch/_rte/abfallart/2243).
+# Nicht übernommen: Komposttag (Sa 20.3.), keine Abfuhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Abfuhr am Nachmittag"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Brennbarer Hausrat bis 100 x 50 x 50 cm und 25 kg, mit Gebührenmarke (Gemeindekanzlei), zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - weekly every Tuesday starting 2027-03-02 until 2027-11-30
+        - 2027-12-14
+      description: "Abfuhr am Nachmittag"
+    - schedule:
+        - 2027-01-12
+      description: "Weihnachtsbäume (laut Website am 2. Dienstag im Januar)"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-23
+        - 2027-05-08
+        - 2027-08-17
+        - 2027-11-06
+      description: "Papier und Karton getrennt gebündelt, bis 8.00 bzw. 16.00 Uhr gemäss Flugblatt"
+
+  cardboard: *papier

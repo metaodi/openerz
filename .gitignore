@@ -707,6 +707,7 @@ docs/**/*.quarto_ipynb
 !csv/staffelbach/staffelbach_stationen.csv
 !csv/tegerfelden/tegerfelden_stationen.csv
 !csv/uerkheim/uerkheim_stationen.csv
+!csv/taegerig/taegerig_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
