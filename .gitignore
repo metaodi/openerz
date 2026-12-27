@@ -730,3 +730,4 @@ docs/**/*.quarto_ipynb
 !csv/bergdietikon/bergdietikon_stationen.csv
 !csv/gaechlingen/gaechlingen_stationen.csv
 !csv/wilchingen/wilchingen_stationen.csv
+!csv/buchberg/buchberg_stationen.csv
