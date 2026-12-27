@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(836);
-            response.result.result.length.should.equal(836);
+            response.result._metadata.total_count.should.equal(837);
+            response.result.result.length.should.equal(837);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -1068,6 +1068,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wuppenau',
                 'zeiningen',
                 'zell',
+                'zetzwil',
                 'zihlschlacht-sitterdorf',
                 'zillis-reischen',
                 'zofingen',

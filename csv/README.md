@@ -837,6 +837,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wuppenau`
     - `zeiningen`
     - `zell`
+    - `zetzwil`
     - `zihlschlacht-sitterdorf`
     - `zillis-reischen`
     - `zofingen`
@@ -1564,6 +1565,7 @@ The collection stations must be available as CSV with the following structure:
     - `wuppenau`
     - `zeiningen`
     - `zell`
+    - `zetzwil`
     - `zofingen`
     - `zollikofen`
     - `zollikon`
@@ -2614,6 +2616,7 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Schmiedrued: dates from the 2027 waste calendar PDF, downloaded by hand, [`schmiedrued.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/schmiedrued.yml), stations from the same PDF
 - Dürrenäsch: rules from the 2027 waste calendar PDF, downloaded by hand, [`duerrenaesch.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/duerrenaesch.yml), stations from the same PDF
 - Wittnau: rules from the 2027 waste calendar PDF, downloaded by hand; replacement dates on public holidays are not published yet, [`wittnau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wittnau.yml), stations from the same PDF
+- Zetzwil: rules from the 2027 waste calendar PDF, downloaded by hand, [`zetzwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zetzwil.yml), stations from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)
