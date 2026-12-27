@@ -1,0 +1,54 @@
+region: holderbank-ag
+name: Holderbank (AG)
+canton: AG
+bfs: 4199
+zip: 5113
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Holderbank (AG), Bezirk Lenzburg (nicht Holderbank SO).
+# Quelle: Entsorgungskalender 2027 (PDF, 2 Seiten),
+# https://www.holderbank.ch/component/edocman/abfall-und-entsorgungskalender-2027/viewdocument/333?Itemid=
+# Achtung: die Textebene des PDF enthält unsichtbar den alten Kalender von 2024, Daten am gerenderten Bild ablesen.
+# Kehricht: jeden Montag; Ostermontag und Pfingstmontag auf den Mittwochnachmittag derselben Woche.
+# Allerheiligen (Mo 1.11.) nennt der Kalender nicht als Ausnahme.
+# Sperrgut geht mit Gebührenmarke mit dem Kehricht mit.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-31  # statt Ostermontag
+        - 2027-05-19  # statt Pfingstmontag
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Ab 13.00 Uhr, Bereitstellung am Abfuhrtag ab 6.00 Uhr"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-31  # statt Ostermontag
+        - 2027-05-19  # statt Pfingstmontag
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+      description: "Einzelstücke bis 100 x 50 x 50 cm und 25 kg, mit Gebührenmarke für 110-Liter-Säcke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-06
+      description: "Ab 7.00 Uhr, mit Entsorgung der Weihnachtsbäume"
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-20 until 2027-12-22
+      description: "Ab 7.00 Uhr"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-06
+        - 2027-06-05
+        - 2027-09-04
+        - 2027-12-04
+      description: "Papier und Karton getrennt gebündelt, ab 8.00 Uhr bereitstellen"
+
+  cardboard: *papier
