@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hunzenschwil",5502,"Unterflurentsorgungsstelle beim Friedhof",False,True,True,False,True,False,False,False,False,False,False,False,"Glas und Büchsen. Mo-Sa 7.00-20.00 Uhr"
+"hunzenschwil",5502,"Entsorgungsstelle Unterdorf",False,True,True,False,True,False,False,False,False,False,False,False,"Römerstrasse. Glas und Büchsen. Mo-Sa 7.00-20.00 Uhr"
+"hunzenschwil",5502,"Recycling-Paradies Hunzenschwil",False,True,True,True,True,True,True,True,True,True,True,True,"Märkiweg 3. Mo-Sa 8.00-12.00 und 13.00-18.00 Uhr. Auch Elektrogeräte, Leuchtmittel, Getränkekartons und Kaffeekapseln; Grüngut, Sperrgut, Holz und Schutt kostenpflichtig"

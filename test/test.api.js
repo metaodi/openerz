@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(800);
-            response.result.result.length.should.equal(800);
+            response.result._metadata.total_count.should.equal(802);
+            response.result.result.length.should.equal(802);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -536,6 +536,7 @@ describe('make sure the server is running (test.api)', function() {
                 'huettlingen',
                 'huettwilen',
                 'hundwil',
+                'hunzenschwil',
                 'huttwil',
                 'iffwil',
                 'illnau-effretikon',
@@ -854,6 +855,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schwyz',
                 'seedorf-ur',
                 'seelisberg',
+                'seengen',
                 'sennwald',
                 'seon',
                 'serravalle',
