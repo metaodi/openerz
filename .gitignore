@@ -727,3 +727,6 @@ docs/**/*.quarto_ipynb
 !csv/staufen/staufen_stationen.csv
 !csv/widen/widen_stationen.csv
 !csv/bergdietikon/bergdietikon_stationen.csv
+!csv/triengen/triengen_stationen.csv
+!csv/dagmersellen/dagmersellen_stationen.csv
+!csv/schlierbach/schlierbach_stationen.csv
