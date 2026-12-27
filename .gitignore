@@ -103,6 +103,7 @@ csv/**/*.ics
 !csv/staefa/staefa_stationen.csv
 !csv/stallikon/stallikon_stationen.csv
 !csv/thalwil/thalwil_stationen.csv
+!csv/thayngen/thayngen_stationen.csv
 !csv/udligenswil/udligenswil_stationen.csv
 !csv/uetikon/uetikon_stationen.csv
 !csv/illnau-effretikon/illnau-effretikon_stationen.csv
@@ -727,3 +728,8 @@ docs/**/*.quarto_ipynb
 !csv/staufen/staufen_stationen.csv
 !csv/widen/widen_stationen.csv
 !csv/bergdietikon/bergdietikon_stationen.csv
+!csv/gaechlingen/gaechlingen_stationen.csv
+!csv/wilchingen/wilchingen_stationen.csv
+!csv/buchberg/buchberg_stationen.csv
+!csv/hallau/hallau_stationen.csv
+!csv/oberhallau/oberhallau_stationen.csv

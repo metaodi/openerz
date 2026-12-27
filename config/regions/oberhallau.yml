@@ -1,0 +1,105 @@
+region: oberhallau
+name: Oberhallau
+canton: SH
+bfs: 2972
+zip: 8216
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Abfallkalender und Merkblatt 2027» der Gemeinde Oberhallau (PDF),
+# https://oberhallau.ch/CMS/get/file/25ad3c80-b9ba-4b9d-8064-8f0867a1a6b1
+# (Themenseite https://oberhallau.ch/CMS/Webseite/x-2260641-DE.html)
+# Die Termine sind im Jahresraster farbig markiert.
+# Hauskehricht und Sperrgut jeden zweiten Montag, Ostermontag -> Di 30.3.
+# Grüngut (Deponie Soor) und Karton (Sammelplatz bei der Heizzentrale) sind keine Abfuhr, sondern Bringtermine
+# an den markierten Samstagen (nicht durchgehend im Zweiwochentakt).
+# Altpapier wird an der Strasse eingesammelt.
+collections:
+  waste:
+    - description: Hauskehricht, ab 07.00 Uhr bereitstellen
+      schedule:
+        - every 2 weeks on Monday starting 2027-01-04 until 2027-12-20
+      # Ostermontag (29.3.) -> Dienstag 30.3.
+      holiday_replacement: next day
+
+  bulky_goods:
+    - description: Sperrgut mit Gebührenmarken, zusammen mit dem Hauskehricht
+      schedule:
+        - every 2 weeks on Monday starting 2027-01-04 until 2027-12-20
+      # Ostermontag (29.3.) -> Dienstag 30.3.
+      holiday_replacement: next day
+
+  organic:
+    - description: Grüngut selbst bringen; gleichentags auch kleine Mengen Inertstoffe und Altholz
+      station: Deponie Soor
+      schedule:
+        - 2027-01-16
+        - 2027-02-13
+        - 2027-02-27
+        - 2027-03-13
+        - 2027-03-27
+        - 2027-04-10
+        - 2027-04-24
+        - 2027-05-08
+        - 2027-05-22
+        - 2027-06-05
+        - 2027-06-19
+        - 2027-07-03
+        - 2027-07-17
+        - 2027-07-31
+        - 2027-08-14
+        - 2027-08-21
+        - 2027-09-11
+        - 2027-09-25
+        - 2027-10-09
+        - 2027-10-23
+        - 2027-11-06
+        - 2027-11-20
+        - 2027-12-04
+        - 2027-12-18
+
+  cardboard:
+    - description: Karton flach gepresst selbst in den Container bringen
+      station: Sammelplatz bei der Heizzentrale
+      schedule:
+        - 2027-01-16
+        - 2027-02-13
+        - 2027-02-27
+        - 2027-03-13
+        - 2027-03-27
+        - 2027-04-10
+        - 2027-04-24
+        - 2027-05-08
+        - 2027-05-22
+        - 2027-06-05
+        - 2027-06-19
+        - 2027-07-03
+        - 2027-07-17
+        - 2027-07-31
+        - 2027-08-14
+        - 2027-08-21
+        - 2027-09-11
+        - 2027-09-25
+        - 2027-10-09
+        - 2027-10-23
+        - 2027-11-06
+        - 2027-11-20
+        - 2027-12-04
+        - 2027-12-18
+
+  paper:
+    - description: Altpapier ab 08.30 Uhr, gebündelt an der Strasse bereitstellen
+      schedule:
+        - 2027-05-08
+        - 2027-11-06
+
+  special:
+    - description: Giftsammlung, 17.00 bis 18.00 Uhr
+      station: Sammelplatz bei der Heizzentrale
+      schedule:
+        - 2027-04-13
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons, siehe config/holidays.yml

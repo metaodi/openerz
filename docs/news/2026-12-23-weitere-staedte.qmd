@@ -6,7 +6,7 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 319 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 325 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon, Berikon,
   Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bremgarten, Brugg, Buchs, Bünzen, Büttikon, Buttwil, Dintikon,
@@ -36,6 +36,7 @@ OpenERZ hat für 2027 die Abfuhrtermine von 319 weiteren Städten und Gemeinden:
 - **Jura:** Les Genevez, Soubey, Val Terbi
 - **Luzern:** Hochdorf
 - **Neuenburg:** Rochefort
+- **Schaffhausen:** Buchberg, Gächlingen, Hallau, Oberhallau, Thayngen, Wilchingen
 - **Schwyz:** Lachen
 - **Solothurn:** Buchegg, Deitingen, Dornach, Egerkingen, Erlinsbach, Hofstetten-Flüh, Langendorf, Lommiswil, Luterbach,
   Neuendorf, Niedergösgen, Obergösgen, Oensingen, Recherswil, Subingen, Trimbach, Wangen bei Olten, Wolfwil

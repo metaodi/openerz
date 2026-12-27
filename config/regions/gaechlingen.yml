@@ -1,0 +1,41 @@
+region: gaechlingen
+name: Gächlingen
+canton: SH
+bfs: 2901
+zip: 8214
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen (abgerufen am 27.12.2026):
+# - Dorfkalender 2027 (Kehrichtsack-Symbole): https://gaechlingen.ch/CMS/get/file/2f165f9a-d426-4879-afb0-cf46ddf084bc
+# - Korrekturen zum Dorfkalender (neue Abfuhrfirma Keller): https://gaechlingen.ch/CMS/Webseite/x-18130769-DE.html
+# - Abfallmerkblatt 2027: https://gaechlingen.ch/CMS/get/file/fa77c374-9679-4112-9053-5a0bbd7ef889
+# Korrekturen der Gemeinde: Sa 2.1. entfällt (erste Abfuhr Fr 8.1.), Fr 2.4. statt Do 1.4.,
+# Fr 24.12. statt Do 23.12., Fr 31.12. statt Do 30.12.
+# Karfreitag 26.3.: gemäss Dorfkalender am Donnerstag 25.3. (von der Korrektur nicht betroffen).
+# Die Höfe werden laut Dorfkalender nur jede zweite Woche bedient ("inkl. Höfe"), nicht abgebildet.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+      exclude:
+        - holidays
+
+  paper:
+    - schedule:
+        - 2027-03-17
+        - 2027-09-15
+      description: "Altpapiersammlung durch die Schule, morgens. Gebündelt an der Strasse oder beim Kehrichtsammelplatz"
+
+  special:
+    - schedule:
+        - 2027-04-27
+      description: "Giftsammlung in Neunkirch, 17.00 bis 18.00 Uhr"
+    - schedule:
+        - 2027-09-01
+      description: "Giftsammlung in Gächlingen, 17.00 bis 18.00 Uhr"
