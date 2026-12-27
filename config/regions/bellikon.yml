@@ -41,7 +41,7 @@ collections:
       exclude:
         - 2027-05-06
         - 2027-05-27
-      description: "Grüngutabfuhr"
+      description: "Ab 7.00 Uhr am Strassenrand, in Normbehältern oder mit Schnur gebündelt. Weihnachtsbäume gratis"
 
   paper: &papier
     - schedule:
