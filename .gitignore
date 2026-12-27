@@ -689,6 +689,7 @@ docs/**/*.quarto_ipynb
 !csv/boniswil/boniswil_stationen.csv
 !csv/hirschthal/hirschthal_stationen.csv
 !csv/auenstein/auenstein_stationen.csv
+!csv/unterlunkhofen/unterlunkhofen_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv

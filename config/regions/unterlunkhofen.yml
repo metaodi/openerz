@@ -1,0 +1,76 @@
+region: unterlunkhofen
+name: Unterlunkhofen
+canton: AG
+bfs: 4079
+zip: 8918
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Unterlunkhofen, Bezirk Bremgarten.
+# Quelle: Abfall-Kalender 2027 (Text-PDF, 4 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.unterlunkhofen.ch/public/upload/assets/4256/Abfallkalender%202027.pdf
+# Kehricht jeden Mittwoch, der Kalender nennt keine Ausnahmen (auch nicht für Mi 8.12., Mariä Empfängnis).
+# «Spezialentsorgung» (Mulde beim Mehrzweckgebäude): als metal, incombustibles und special erfasst.
+# Kleidersammlung: im Kalender «Dienstag, 21. Oktober 2027», der 21.10. ist aber ein Donnerstag.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Mittwochnachmittag, Säcke mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Brennbares Sperrgut mit dem Kehricht, Kleinsperrgut 1 Gebührenmarke, Sperrgut 2 Marken, ohne Metallteile"
+
+  organic:
+    - schedule:
+        - every 2 weeks on Monday starting 2027-01-04 until 2027-12-20
+        - 2027-03-30  # statt Ostermontag
+      exclude:
+        - 2027-03-29
+      description: "Ab 13.00 Uhr, in gut zu leerenden Gefässen oder mit Hanfschnur gebündelt (max. 1.50 m)"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-06
+        - 2027-06-12
+        - 2027-09-04
+        - 2027-11-27
+      description: "Ab 8.00 Uhr, Papier und Karton getrennt voneinander in kleinen Bündeln"
+
+  cardboard: *papier
+
+  metal:
+    - schedule: &freitag
+        - 2027-03-12
+        - 2027-09-10
+      station: Mehrzweckgebäude
+      description: "Annahme Metall beim Mehrzweckgebäude, 16.00-18.00 Uhr"
+    - schedule: &samstag
+        - 2027-03-13
+        - 2027-09-11
+      station: Mehrzweckgebäude
+      description: "Annahme Metall beim Mehrzweckgebäude, 9.00-11.30 Uhr"
+
+  incombustibles:
+    - schedule: *freitag
+      station: Mehrzweckgebäude
+      description: "Annahme Keramik, Fensterglas, kleinere Mengen Steine und Bauschutt beim Mehrzweckgebäude, 16.00-18.00 Uhr"
+    - schedule: *samstag
+      station: Mehrzweckgebäude
+      description: "Annahme Keramik, Fensterglas, kleinere Mengen Steine und Bauschutt beim Mehrzweckgebäude, 9.00-11.30 Uhr"
+
+  special:
+    - schedule: *freitag
+      station: Mehrzweckgebäude
+      description: "Annahme Elektroschrott beim Mehrzweckgebäude, 16.00-18.00 Uhr"
+    - schedule: *samstag
+      station: Mehrzweckgebäude
+      description: "Annahme Elektroschrott beim Mehrzweckgebäude, 9.00-11.30 Uhr"
+
+  textile:
+    - schedule:
+        - 2027-10-21
+      description: "Kleider- und Schuhsammlung"
