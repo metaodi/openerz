@@ -674,6 +674,7 @@ docs/**/*.quarto_ipynb
 !csv/gontenschwil/gontenschwil_stationen.csv
 !csv/oberlunkhofen/oberlunkhofen_stationen.csv
 !csv/remetschwil/remetschwil_stationen.csv
+!csv/jonen/jonen_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
