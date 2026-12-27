@@ -1,0 +1,80 @@
+region: schneisingen
+name: Schneisingen
+canton: AG
+bfs: 4318
+zip: 5425
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Schneisingen, Bezirk Zurzach.
+# Quellen (ein Entsorgungskalender 2027 als PDF ist noch nicht publiziert):
+# - https://www.schneisingen.ch/abfalldaten (Papier, grosses Sperrgut, Metall, Christbaum, Häckselservice)
+# - https://www.schneisingen.ch/_rte/regelmaessigeranlass/1280 (Kehricht: jeden Mittwoch, 2027 keine Verschiebedaten)
+# - https://www.schneisingen.ch/_rte/regelmaessigeranlass/1424 (Grünabfälle: Dienstag, 14-täglich bis 16.2.,
+#   wöchentlich 2.3. bis 30.11., dann 7.12. und 21.12.)
+# - https://www.schneisingen.ch/abfallarten (Kleinsperrgut mit dem Kehricht, Karton auf dem Recyplatz)
+# Keine Sammlung fällt auf einen Feiertag.
+# Am 10.3. und 8.9. steht das Kleinsperrgut im Eintrag der Annahme des grossen Sperrguts (kein doppeltes Datum).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bis 7.00 Uhr (nicht am Vorabend), in Säcken mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - 2027-03-10
+        - 2027-09-08
+      description: "Brennbares Kleinsperrgut bis 0.7 x 0.7 x 1.2 m und 25 kg, mit Gebührenmarke, mit dem Kehricht, bis 7.00 Uhr"
+    - schedule:
+        - 2027-03-10
+        - 2027-09-08
+      station: "Recyplatz Schladstrasse (vis à vis Schulhaus)"
+      description: "Annahme grosses brennbares Sperrgut (über 1.2 m) 16.30-18.00 Uhr, CHF 0.40/kg. Kleinsperrgut wie gewohnt mit dem Kehricht (bis 7.00 Uhr)"
+    - schedule:
+        - 2027-03-13
+        - 2027-09-11
+      station: "Recyplatz Schladstrasse (vis à vis Schulhaus)"
+      description: "Annahme grosses brennbares Sperrgut (über 1.2 m) 9.00-11.00 Uhr, CHF 0.40/kg"
+
+  metal:
+    - schedule:
+        - 2027-03-10
+        - 2027-09-08
+      station: "Recyplatz Schladstrasse (vis à vis Schulhaus)"
+      description: "Annahme Metall/Eisen aus Haushaltungen 16.30-18.00 Uhr, gratis"
+    - schedule:
+        - 2027-03-13
+        - 2027-09-11
+      station: "Recyplatz Schladstrasse (vis à vis Schulhaus)"
+      description: "Annahme Metall/Eisen aus Haushaltungen 9.00-11.00 Uhr, gratis"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+      description: "Grünabfuhr und gratis Christbaumabfuhr, bis 7.00 Uhr"
+    - schedule:
+        - 2027-02-02
+        - 2027-02-16
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-07
+        - 2027-12-21
+      description: "Grünabfuhr, bis 7.00 Uhr, mit Gebührenmarke oder Jahresvignette"
+
+  paper:
+    - schedule:
+        - 2027-03-10
+        - 2027-06-16
+        - 2027-09-15
+        - 2027-12-15
+      description: "Bis 7.00 Uhr, gebündelt und unverpackt (ohne Karton)"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-12
+        - 2027-11-12
+      description: "Häckselservice mit Anmeldung, gebührenpflichtig, bis 7.00 Uhr bereitstellen"
