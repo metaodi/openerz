@@ -1,0 +1,38 @@
+region: egliswil
+name: Egliswil
+canton: AG
+bfs: 4195
+zip: 5704
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Egliswil, Bezirk Lenzburg.
+# Quelle: Abfallkalender 2027 (Text-PDF, 1 Seite, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.egliswil.ch/public/upload/assets/1636/Abfallkalender%202027.pdf
+# «Ausfallende Touren werden in der Regel am Dienstag vorgeholt»: 2027 fällt im Bezirk kein Feiertag auf einen Mittwoch.
+# Weihnachtsbäume «jeden Mittwoch im Januar», also mit dem Kehricht.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday in January
+      description: "In den offiziellen Säcken an den Kehrichtsammelplätzen. Weihnachtsbäume ohne Dekoration gratis"
+    - schedule:
+        - weekly every Wednesday from February until end of December
+      description: "In den offiziellen Säcken an den Kehrichtsammelplätzen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - 2027-10-13  # Grobsperrgut, siehe unten
+      description: "Kleinsperrgut, brennbar und ohne Metall, max. 1 x 0.5 x 0.8 m und 20 kg, mit 1 Sperrgutmarke"
+    - schedule:
+        - 2027-10-13
+      description: "Grobsperrgut, brennbar und ohne Metall, max. 1 x 0.5 x 2 m und 30 kg, mit 2 Sperrgutmarken. Auch Kleinsperrgut"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-06
+        - 2027-11-06
+      description: "Häckseldienst ab 8.00 Uhr, Strauch- und Astmaterial, Mithilfe wird vorausgesetzt"
