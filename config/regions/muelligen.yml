@@ -1,0 +1,56 @@
+region: muelligen
+name: Mülligen
+canton: AG
+bfs: 4107
+zip: 5243
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Mülligen, Bezirk Brugg.
+# Quelle: Entsorgungskalender 2027 (PDF, 4 Seiten, von Hand geladen: Website aus der Cloud nicht erreichbar)
+#   https://www.muelligen.ch/public/upload/assets/2306/Entsorgungskalender%20M%C3%BClligen%202027.pdf
+# Kehricht und Kleinsperrgut jeden Dienstag, keine Ausnahmen (auch die Farbfelder im Raster zeigen alle 52 Dienstage).
+# Am 23.3. und 21.9. zusätzlich Annahme von Sperrgut und Alteisen bei der Sammelstelle. Damit bulky_goods an diesen
+# Tagen kein doppeltes Datum hat, steht beides in einem Eintrag.
+# Grüngut wird nicht abgeholt (Mulde bei der Sammelstelle), Kunststoffsäcke nur bei einer Firma in Birr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 13.00 Uhr, erst am Abfuhrtag bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      exclude: &annahme
+        - 2027-03-23
+        - 2027-09-21
+      description: "Kleinsperrgut mit dem Kehricht, mit Marke (70 x 70 x 100 cm, max. 25 kg)"
+    - schedule: *annahme
+      station: "Sammelstelle an der Stockstrasse"
+      description: "Sperrgutannahme 17.00-18.30 Uhr (alte Turnhalle). Kleinsperrgut wie üblich mit dem Kehricht"
+
+  metal:
+    - schedule: *annahme
+      station: "Sammelstelle an der Stockstrasse"
+      description: "Annahme von Alteisen 17.00-18.30 Uhr (alte Turnhalle)"
+
+  paper:
+    - schedule: &papier
+        - 2027-01-15
+        - 2027-05-14
+        - 2027-08-27
+        - 2027-11-12
+      description: "Sammlung durch die Schule, ab 13.30 Uhr bereitstellen, Karton separat"
+
+  cardboard:
+    - schedule: *papier
+      description: "Sammlung durch die Schule, ab 13.30 Uhr bereitstellen, vom Papier getrennt"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-13
+        - 2027-06-12
+        - 2027-11-20
+      description: "Anmeldung erforderlich (Talon im Mülliger Blatt)"

@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schmiedrued",5046,"Abfallsammelstelle beim Schulhaus Schmiedrued",True,True,True,True,True,True,,,,,False,,"Kleine Mengen aus Haushalten. Auch Bauschutt und Inertstoffe bis 50 kg. Mulden für Papier und Karton nur an den Daten im Entsorgungskalender"
+"schmiedrued",5046,"Kompostplatz im Winkel",False,False,False,False,False,False,False,False,True,False,False,False,"Nur kompostierbare Grünabfälle, keine gefällten Bäume, Äste davon oder Baumstrünke"

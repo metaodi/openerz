@@ -1,0 +1,86 @@
+region: beinwil-ag
+name: Beinwil (Freiamt)
+canton: AG
+bfs: 4224
+area_label: Hauptdorf oder Routenplan 1 bis 3 (Kehricht)
+places: [Wallenschwil, Winterschwil, Brunnwil, Horben, Wiggwil]
+zip: 5637
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Beinwil (Freiamt), Bezirk Muri.
+# Quelle: «Abfallkalender 2027» (PDF, 4 Seiten, Scan), verlinkt auf https://www.beinwil.ch/verwaltung/entsorgung
+# https://www.beinwil.ch/sites/default/files/2026-12/Abfallkalender_2027.pdf
+# Die Daten wurden am gerenderten Bild abgelesen.
+# - Kehricht freitags, Mi 24.3. statt Karfreitag (26.3.).
+# - Hauptdorf wöchentlich. Die Routenpläne 1 und 2 heissen «Beinwil/Dorf-...» und fahren abwechselnd alle
+#   14 Tage, zusammen ergeben sie die wöchentliche Abfuhr im Dorf. Am 1.1. führt keine Route ein Datum: keine Abfuhr.
+# - Routenplan 3 (Aussenhöfe) am letzten Freitag im Monat.
+# - Kleinsperrgut mit Gebührenmarke geht mit dem Kehricht mit.
+# - Grüngut wird nicht abgeholt, sondern in der Annahmestelle Holzweid abgegeben (siehe Stationen).
+collections:
+  waste:
+    - area: "Hauptdorf"
+      schedule:
+        - weekly every Friday
+        - 2027-03-24  # statt Karfreitag
+      exclude:
+        - 2027-01-01  # Neujahr, ohne Ersatz
+        - 2027-03-26  # Karfreitag
+      description: "Hauptdorf Beinwil, wöchentlich. Bis 8.00 Uhr bereitstellen, nur Gebührensäcke bzw. Container mit Plombe"
+    - area: "Route 1 (Wallenschwil-Winterschwil)"
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-08
+      description: "Routenplan 1: Beinwil/Dorf-Wallenschwil-Winterschwil, alle 14 Tage. Bis 8.00 Uhr bereitstellen, nur Gebührensäcke bzw. Container mit Plombe"
+    - area: "Route 2 (Brunnwil-Horben-Wiggwil)"
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-15
+        - 2027-03-24  # statt Karfreitag
+      exclude:
+        - 2027-03-26  # Karfreitag
+      description: "Routenplan 2: Beinwil/Dorf-Brunnwil-Horben-Wiggwil, alle 14 Tage. Bis 8.00 Uhr bereitstellen, nur Gebührensäcke bzw. Container mit Plombe"
+    - area: "Route 3 (Aussenhöfe)"
+      schedule:
+        - every last Friday of the month
+        - 2027-03-24  # statt Karfreitag
+      exclude:
+        - 2027-03-26  # Karfreitag
+      description: "Routenplan 3, alle Aussenhöfe (Schürmatt, Tannhof, Feld, Eichrütihof, Tschöplihof, Brandhöfe, Galizzi, Lindenhof, Vorder-Grüth, Hinter-Grüth, Grod, Sonneri, Unterhorben, Allmendhof, Mariahalden, Obere Steiggi, Untere Steiggi, Eichmühle), letzter Freitag im Monat. Bis 8.00 Uhr bereitstellen, nur Gebührensäcke bzw. Container mit Plombe"
+
+  bulky_goods:
+    - area: "Hauptdorf"
+      schedule:
+        - weekly every Friday
+        - 2027-03-24  # statt Karfreitag
+      exclude:
+        - 2027-01-01  # Neujahr, ohne Ersatz
+        - 2027-03-26  # Karfreitag
+      description: "Kleinsperrgut bis 100 x 50 x 50 cm und 25 kg mit Gebührenmarke, mit dem Kehricht"
+    - area: "Route 1 (Wallenschwil-Winterschwil)"
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-08
+      description: "Kleinsperrgut bis 100 x 50 x 50 cm und 25 kg mit Gebührenmarke, mit dem Kehricht"
+    - area: "Route 2 (Brunnwil-Horben-Wiggwil)"
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-15
+        - 2027-03-24  # statt Karfreitag
+      exclude:
+        - 2027-03-26  # Karfreitag
+      description: "Kleinsperrgut bis 100 x 50 x 50 cm und 25 kg mit Gebührenmarke, mit dem Kehricht"
+    - area: "Route 3 (Aussenhöfe)"
+      schedule:
+        - every last Friday of the month
+        - 2027-03-24  # statt Karfreitag
+      exclude:
+        - 2027-03-26  # Karfreitag
+      description: "Kleinsperrgut bis 100 x 50 x 50 cm und 25 kg mit Gebührenmarke, mit dem Kehricht"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-13
+        - 2027-07-03
+        - 2027-11-20
+      description: "Papier und Karton gebündelt und getrennt bereitstellen"
+
+  cardboard: *papier

@@ -1,0 +1,52 @@
+region: buttwil
+name: Buttwil
+canton: AG
+bfs: 4230
+# Katholischer Bezirk Muri: die Feiertage weichen vom Kanton Aargau ab
+holidays: [Neujahr, Karfreitag, Ostersonntag, Auffahrt, Pfingstsonntag, Fronleichnam, Nationalfeiertag,
+           Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten]
+zip: 5632
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Buttwil, Bezirk Muri.
+# Quelle: Kehrichtabfuhrplan 2027 (Scan, 2 Seiten)
+# https://www.buttwil.ch/_docn/7325509/Kehrichtabfuhrplan_2027.pdf (über https://www.buttwil.ch/online-schalter/160465/detail)
+# Ergänzend Abfallmerkblatt https://www.buttwil.ch/_doc/6504149 (Dezember 2025) und
+# Seite https://www.buttwil.ch/_rte/dienst/82340
+# Kehricht und Grüngut: alle zwei Wochen am Mittwoch, Ausnahme Do 9.12. statt Mi 8.12.
+# Sperrgut geht mit Gebührenmarke in die Kehrichtabfuhr.
+# Der Plan nennt nur Papier, Karton ist deshalb nicht erfasst.
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-22
+        - 2027-12-09  # statt Mariä Empfängnis
+      exclude:
+        - 2027-12-08
+      description: "Bis 7.30 Uhr bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-22
+        - 2027-12-09  # statt Mariä Empfängnis
+      exclude:
+        - 2027-12-08
+      description: "Brennbare Einzelstücke zerkleinert und mit Gebührenmarke, zusammen mit dem Kehricht, bis 7.30 Uhr"
+
+  organic:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-22
+        - 2027-12-09  # statt Mariä Empfängnis
+      exclude:
+        - 2027-12-08
+      description: "Bis 7.30 Uhr bereitstellen, in den Wintermonaten nur kompostierbare Küchenabfälle"
+
+  paper:
+    - schedule:
+        - 2027-02-19
+        - 2027-05-14
+        - 2027-08-20
+        - 2027-11-05
+      description: "Gebündelt und verschnürt, bis 7.30 Uhr bereitstellen"

@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"gansingen",5272,"Entsorgungsplatz Werkhof",True,False,True,True,True,True,True,True,True,False,False,True,"Entsorgungsplatz beim Werkhof. Sa 10.30-12.00 Uhr, April bis Oktober zusätzlich Mo 17.30-18.30 Uhr (2027: 5.4. bis 25.10.). Sa 2.1.2027 geschlossen. Kunststoff nur im kostenpflichtigen Sammelsack. Auch Bauschutt (max. 100 l), Styropor und Nespresso-Kapseln"
+"gansingen",5272,"Glascontainer Werkhof",False,True,False,False,False,False,False,False,False,False,False,False,"Glascontainer beim Werkhof"

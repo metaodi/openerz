@@ -1,0 +1,77 @@
+region: tegerfelden
+name: Tegerfelden
+canton: AG
+bfs: 4320
+zip: 5306
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Tegerfelden, Bezirk Zurzach.
+# Quellen (verlinkt auf https://www.tegerfelden.ch/entsorgung, Stand 27.12.2026):
+# - Entsorgungsdaten 2027: https://www.tegerfelden.ch/_docn/7444231/Entsorgungsdaten-3.pdf
+# - Grüngut 2027: https://www.tegerfelden.ch/_docn/7444306/Abfuhrdaten_Gr%C3%BCngut_2027.pdf
+# - Sperrgut mit dem Kehricht: Entsorgungsreglement und Abfallkalender 2024 (gleiche Seite)
+# Kehricht: samstags, Sa 2.1. -> Mo 4.1. und Sa 25.12. -> Mo 27.12. (Sa 1.5. ist laut Quelle nicht verschoben).
+# Die Quelle nennt auch Sa 1.1.2028 -> Mo 3.1.2028 (ausserhalb des Zeitraums).
+# Die Tabelle «Gold/Silber/Bronze» mit Daten 2026 im Grüngut-PDF ist nicht übernommen.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Saturday
+        - 2027-01-04  # statt Sa 2.1. (Berchtoldstag)
+        - 2027-12-27  # statt Sa 25.12. (Weihnachten)
+      exclude: &ausfall
+        - 2027-01-02
+        - 2027-12-25
+      description: "Sammeltour ab 9.00 Uhr, erst am Sammeltag bereitstellen, Säcke mit Gebührenmarke (Neophytensäcke der Gemeindekanzlei kostenlos)"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *ausfall
+      description: "Sperrgut mit Gebührenmarke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05 until 2027-03-30
+        - weekly every Tuesday starting 2027-04-06 until 2027-12-07
+        - 2027-12-21
+      description: "Grünabfuhr (Voegtlin-Meyer), ab 7.00 Uhr"
+
+  paper:
+    - schedule:
+        - 2027-02-19
+        - 2027-06-04
+        - 2027-08-20
+        - 2027-11-19
+      description: "Bis 7.00 Uhr gut sichtbar am Strassenrand, fest geschnürte Bündel"
+
+  cardboard:
+    - schedule:
+        - 2027-02-19
+        - 2027-06-04
+        - 2027-08-20
+        - 2027-11-19
+      description: "Bis 7.00 Uhr gut sichtbar am Strassenrand, gebündelt oder in sauber gefüllten Kartonkisten (keine Pizza- und Waschmittelkartons)"
+
+  metal:
+    - schedule:
+        - 2027-02-19
+        - 2027-06-04
+        - 2027-08-20
+        - 2027-11-19
+      station: "Forstwerkhof Weijedal"
+      description: "Annahme Alteisen in der Mulde, 14.00-19.00 Uhr, gratis"
+    - schedule:
+        - 2027-02-20
+        - 2027-06-05
+        - 2027-08-21
+        - 2027-11-20
+      station: "Forstwerkhof Weijedal"
+      description: "Annahme Alteisen in der Mulde, 9.00-14.00 Uhr, gratis"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-22
+        - 2027-11-04
+      description: "Häckseldienst ab 8.00 Uhr, Anmeldung bis 7 Tage vorher bei der Gemeindekanzlei, 15 Minuten gratis, keine invasiven Neophyten"

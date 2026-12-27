@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"tegerfelden",5306,"Sammelstelle Schulhausplatz/Lindenplatz",True,True,True,True,True,,,,,True,,,"Schulhausplatz/Lindenplatz (Altglas, Altöl, Stahlblech, Aluminium, Nespresso-Kapseln, PET, Textilien in Sammelsäcken)"
+"tegerfelden",5306,"PET-Sammelsäcke Liegenschaft Schlössli",False,False,False,False,,,,,,True,,,"Liegenschaft Schlössli (Sammelort für PET-Säcke, ersetzt den Ort bei der Garage Schulhaus)"
