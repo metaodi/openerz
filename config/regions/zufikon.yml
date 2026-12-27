@@ -1,0 +1,87 @@
+region: zufikon
+name: Zufikon
+canton: AG
+bfs: 4083
+area_label: Gebiet
+zip: 5621
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Zufikon, Bezirk Bremgarten.
+# Quellen: Zufiker Kalender 2027 (PDF, 16 Seiten)
+#   https://zufikon.ch/src/pdf_ka_terminkalender2027_261118.pdf
+# Entsorgungsplan und Terminliste der Gemeinde
+#   https://zufikon.ch/entsorgungsplan
+#   https://zufikon.ch/termine
+# Kehricht montags: Ostermontag -> Mi 31.3., Pfingstmontag -> Mi 19.5., Allerheiligen -> Mi 3.11.
+# Im PDF steht der Ersatz nach Pfingsten in einem Kasten über Mi 19. und Do 20.5., die Terminliste nennt Mi 19.5.
+# Grüngut dienstags, "Alter Züriweg" mittwochs: für die Strasse sind keine einzelnen Daten publiziert,
+# sie sind als Mittwoch nach jeder Abfuhr erfasst.
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Monday
+        - 2027-03-31  # statt Ostermontag
+        - 2027-05-19  # statt Pfingstmontag
+        - 2027-11-03  # statt Allerheiligen
+      exclude: &ausfall
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-11-01
+      description: "Bis 7.00 Uhr in offiziellen Kehrichtsäcken, nicht am Vortag bereitstellen"
+
+  bulky_goods:
+    - schedule: *kehricht
+      exclude: *ausfall
+      description: "Brennbares Sperrgut bis 100 x 50 x 50 cm und 50 kg, mit Gebührenmarken (pro 25 kg eine Marke), zusammen mit dem Kehricht bis 7.00 Uhr"
+
+  organic:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Bis 7.00 Uhr bereitstellen (Garten- und Küchenabfälle)"
+    - area: Alter Züriweg
+      schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - every Wednesday from 2027-03-03 until 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+      description: "Mittwochs, bis 7.00 Uhr bereitstellen (Garten- und Küchenabfälle)"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-12
+        - 2027-03-09
+        - 2027-06-08
+        - 2027-09-21
+        - 2027-11-09
+      description: "Papier und Karton mit Schnur gebündelt, bis 7.00 Uhr an der Strasse bereitstellen"
+
+  cardboard: *papier
+
+  mobile:
+    - schedule:
+        - 2027-01-04
+        - 2027-02-01
+        - 2027-03-01
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-06-07
+        - 2027-07-05
+        - 2027-08-02
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-08
+        - 2027-12-06
+      station: "Werkhof, Unterdorfstrasse 12"
+      description: "Öki-Mobil: Annahme von Alteisen, Elektrogeräten, Plastiksammelsäcken und weiteren Wertstoffen, 16.00-18.30 Uhr"
