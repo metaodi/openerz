@@ -1,0 +1,29 @@
+region: oeschgen
+name: Oeschgen
+canton: AG
+bfs: 4175
+zip: 5072
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Oeschgen, Bezirk Laufenburg.
+# Quelle: Entsorgungsplan ohne Jahreszahl (PDF, 1 Seite, Stand April 2026)
+#   https://www.oeschgen.ch/sites/default/files/2026-04/Entsorgungskalender.pdf
+# Der Plan nennt nur die Regel (Kehricht donnerstags) und nichts zu Feiertagen. Auffahrt (6.5.) und Fronleichnam (27.5.)
+# sind deshalb ohne Ersatztermin ausgenommen.
+# Grüngut wird nicht abgeholt, nur Annahme bei der Grüngutstelle (siehe Stationen).
+# Altpapier/Karton und Alteisen zweimal pro Jahr, Daten nur bei der Gemeindekanzlei: nicht erfasst.
+exclude:
+  - 2027-05-06
+  - 2027-05-27
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      description: "Ab 7.00 Uhr am Abfuhrtag bereitstellen. Verschiebungen an Feiertagen bei der Gemeinde erfragen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      description: "Kleinsperrgut mit dem Kehricht, mit roter Marke (140 x 60 cm, max. 30 kg)"

@@ -703,6 +703,7 @@ docs/**/*.quarto_ipynb
 !csv/wittnau/wittnau_stationen.csv
 !csv/zetzwil/zetzwil_stationen.csv
 !csv/muelligen/muelligen_stationen.csv
+!csv/oeschgen/oeschgen_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
