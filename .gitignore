@@ -708,5 +708,6 @@ docs/**/*.quarto_ipynb
 !csv/killwangen/killwangen_stationen.csv
 !csv/birr/birr_stationen.csv
 !csv/staufen/staufen_stationen.csv
+!csv/taegerig/taegerig_stationen.csv
 !csv/widen/widen_stationen.csv
 !csv/bergdietikon/bergdietikon_stationen.csv
