@@ -712,6 +712,7 @@ docs/**/*.quarto_ipynb
 !csv/beinwil-ag/beinwil-ag_stationen.csv
 !csv/buenzen/buenzen_stationen.csv
 !csv/buttwil/buttwil_stationen.csv
+!csv/buettikon/buettikon_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv

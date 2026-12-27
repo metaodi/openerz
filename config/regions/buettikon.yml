@@ -1,0 +1,47 @@
+region: buettikon
+name: Büttikon
+canton: AG
+bfs: 4064
+zip: 5619
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Büttikon, Bezirk Bremgarten.
+# Quellen:
+# - Abfallkalender 2027 (Text-PDF, 1 Seite), https://www.buettikon.ch/abfallkalender-2027-1
+#   https://www.buettikon.ch/sites/default/files/2026-12/Abfallkalender%20Gemeinde%20B%C3%BCttikon%202027_1.pdf
+# - Kontrolle: Veranstaltungskalender 2027, https://www.buettikon.ch/veranstaltungskalender-2027
+# Kehricht und Sperrgut: jeden Dienstag; 2027 fällt kein Feiertag auf einen Dienstag.
+# Grüngut: mittwochs, Dezember bis Februar nur monatlich (6.1., 10.2., 15.12.), wöchentlich 3.3. bis 24.11.
+# Altpapier (Karton separat gebündelt) sammelt die Primarschule nur bis Ende Schuljahr 2026/27, die
+# Nachfolgelösung ist offen: für das zweite Halbjahr sind noch keine Daten publiziert.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 7.00 Uhr, nur gebührenpflichtige Kehrichtsäcke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Grobgut und brennbare Waren mit Gebührenmarke, ab 7.00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-06
+      description: "Grüngutabfuhr mit Christbäumen"
+    - schedule:
+        - 2027-02-10
+        - weekly every Wednesday from 2027-03-03 until 2027-11-24
+        - 2027-12-15
+      description: "Ab 7.00 Uhr, in geschlossenen Behältern mit Deckel; Stauden und Äste gebündelt"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-19
+        - 2027-03-18
+        - 2027-06-14
+      description: "Sammlung der Primarschule: Papier und Karton separat gebündelt (höchstens 5 kg), bis 7.00 Uhr bereitstellen"
+
+  cardboard: *papier

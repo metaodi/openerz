@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"buettikon",5619,"Sammelstelle hinter dem Gemeindehaus",True,True,True,True,True,,,,,False,False,,"Glas, Textilien, Speiseöl und Altöl, Aluminium, Stahlblech und Weissblech"
+"buettikon",5619,"Alte Brückenwaage",False,False,False,True,,,,,,,,,"Textilien"
