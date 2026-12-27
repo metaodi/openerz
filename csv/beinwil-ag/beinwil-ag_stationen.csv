@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"beinwil-ag",5637,"Sammelstelle altes Feuerwehrlokal",False,True,True,True,True,False,False,False,False,False,False,False,"Parkplatz Schulhaus. Mo-Sa 07.00-20.00 Uhr, Sonn- und Feiertage geschlossen. Altglas, Weissblech, Konservendosen, Aluminium, Kaffeekapseln, Kleider und Textilien"
+"beinwil-ag",5637,"Annahmestelle Holzweid",False,False,False,False,False,False,False,False,True,False,False,False,"Grüngutdeponie Holzweid, ausserhalb des Dorfes Richtung Wallenschwil. Mi 13.00-18.00, Fr 13.00-18.00, Sa 10.00-18.00 Uhr. Gartenabfälle sowie rohe Küchenabfälle"

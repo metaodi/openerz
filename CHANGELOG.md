@@ -5,6 +5,23 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `gansingen` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `buettikon` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `buttwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `buenzen` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `beinwil-ag` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `schneisingen` in Aargau for 2027 based on rules from the website, with 2 collection stations
+- New region `taegerig` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `uerkheim` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `tegerfelden` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `staffelbach` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `oeschgen` in Aargau for 2027 based on rules from the undated waste plan PDF, with 3 collection stations
+- New region `muelligen` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `zetzwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `wittnau` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `duerrenaesch` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `schmiedrued` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `birrwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `wohlenschwil` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
 - New region `fischbach-goeslikon` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `holderbank-ag` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
