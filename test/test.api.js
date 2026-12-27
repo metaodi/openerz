@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(827);
-            response.result.result.length.should.equal(827);
+            response.result._metadata.total_count.should.equal(832);
+            response.result.result.length.should.equal(832);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -456,6 +456,7 @@ describe('make sure the server is running (test.api)', function() {
                 'ferrera',
                 'feuerthalen',
                 'finsterhennen',
+                'fischbach-goeslikon',
                 'fischingen',
                 'fislisbach',
                 'flaach',
@@ -536,6 +537,7 @@ describe('make sure the server is running (test.api)', function() {
                 'hoeri',
                 'hofstetten-flueh',
                 'hohentannen',
+                'holderbank-ag',
                 'hombrechtikon',
                 'homburg',
                 'horgen',
@@ -696,6 +698,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muensingen',
                 'muensterlingen',
                 'muhen',
+                'mumpf',
                 'muntelier',
                 'muntogna-da-schons',
                 'muolen',
@@ -990,6 +993,7 @@ describe('make sure the server is running (test.api)', function() {
                 'vallon',
                 'vaulruz',
                 'vechigen',
+                'veltheim',
                 'vernayaz',
                 'vernier',
                 'verossaz',
@@ -1049,6 +1053,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wittenbach',
                 'wohlen-ag',
                 'wohlen-be',
+                'wohlenschwil',
                 'wolfenschiessen',
                 'wolfhalden',
                 'wolfwil',

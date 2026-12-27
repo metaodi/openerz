@@ -225,6 +225,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ferrera`
     - `feuerthalen`
     - `finsterhennen`
+    - `fischbach-goeslikon`
     - `fischingen`
     - `fislisbach`
     - `flaach`
@@ -305,6 +306,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `hoeri`
     - `hofstetten-flueh`
     - `hohentannen`
+    - `holderbank-ag`
     - `hombrechtikon`
     - `homburg`
     - `horgen`
@@ -465,6 +467,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muensingen`
     - `muensterlingen`
     - `muhen`
+    - `mumpf`
     - `muntelier`
     - `muntogna-da-schons`
     - `muolen`
@@ -759,6 +762,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `vallon`
     - `vaulruz`
     - `vechigen`
+    - `veltheim`
     - `vernayaz`
     - `vernier`
     - `verossaz`
@@ -818,6 +822,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wittenbach`
     - `wohlen-ag`
     - `wohlen-be`
+    - `wohlenschwil`
     - `wolfenschiessen`
     - `wolfhalden`
     - `wolfwil`
@@ -1036,6 +1041,7 @@ The collection stations must be available as CSV with the following structure:
     - `ferenbalm`
     - `feuerthalen`
     - `finsterhennen`
+    - `fischbach-goeslikon`
     - `fischingen`
     - `fislisbach`
     - `flawil`
@@ -1103,6 +1109,7 @@ The collection stations must be available as CSV with the following structure:
     - `hochfelden`
     - `hoeri`
     - `hofstetten-flueh`
+    - `holderbank-ag`
     - `hombrechtikon`
     - `horgen`
     - `horn`
@@ -1238,6 +1245,7 @@ The collection stations must be available as CSV with the following structure:
     - `muenchwilen-tg`
     - `muensingen`
     - `muhen`
+    - `mumpf`
     - `muntelier`
     - `muntogna-da-schons`
     - `muolen`
@@ -1484,6 +1492,7 @@ The collection stations must be available as CSV with the following structure:
     - `vallon`
     - `vaulruz`
     - `vechigen`
+    - `veltheim`
     - `vernier`
     - `verossaz`
     - `versoix`
@@ -1536,6 +1545,7 @@ The collection stations must be available as CSV with the following structure:
     - `wittenbach`
     - `wohlen-ag`
     - `wohlen-be`
+    - `wohlenschwil`
     - `wolfenschiessen`
     - `wolfhalden`
     - `wolfwil`
@@ -2587,6 +2597,11 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Unterlunkhofen: rules from the 2027 waste calendar PDF, downloaded by hand, [`unterlunkhofen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/unterlunkhofen.yml), stations from the same PDF
 - Egliswil: rules from the 2027 waste calendar PDF, downloaded by hand, [`egliswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/egliswil.yml), stations from the same PDF
 - Bellikon: rules from the 2027 iCalendar files, downloaded by hand, [`bellikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bellikon.yml), stations from the municipal website
+- Veltheim (AG): rules from the 2027 waste calendar PDF, [`veltheim.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/veltheim.yml), stations from the leaflet of the municipality
+- Mumpf: rules from the 2027 waste calendar PDF, [`mumpf.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/mumpf.yml), stations from the same PDF
+- Holderbank (AG): rules from the 2027 waste calendar PDF, [`holderbank-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/holderbank-ag.yml), stations from the same PDF
+- Fischbach-Göslikon: rules from the 2027 waste calendar PDF, [`fischbach-goeslikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/fischbach-goeslikon.yml), stations from the same PDF
+- Wohlenschwil: rules from the 2027 waste calendar PDF, [`wohlenschwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wohlenschwil.yml), stations from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)

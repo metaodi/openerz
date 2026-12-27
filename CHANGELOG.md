@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `wohlenschwil` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `fischbach-goeslikon` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `holderbank-ag` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `mumpf` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `veltheim` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
 - New region `bellikon` in Aargau for 2027 based on rules from the municipal iCalendar files, with 1 collection station
 - New region `egliswil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `unterlunkhofen` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
