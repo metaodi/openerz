@@ -254,6 +254,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `goeschenen`
     - `goldach`
     - `gommiswald`
+    - `gontenschwil`
     - `gossau-sg`
     - `gossau-zh`
     - `gottlieben`
@@ -1038,6 +1039,7 @@ The collection stations must be available as CSV with the following structure:
     - `goeschenen`
     - `goldach`
     - `gommiswald`
+    - `gontenschwil`
     - `gossau-sg`
     - `gossau-zh`
     - `grandval`
@@ -2524,6 +2526,7 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Merenschwand: rules from the 2027 waste calendar PDF, downloaded by hand, [`merenschwand.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/merenschwand.yml), stations from the same PDF
 - Unterkulm: rules from the 2027 collection dates PDF, downloaded by hand, [`unterkulm.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/unterkulm.yml), stations from the 2025 disposal leaflet
 - Oberkulm: rules from the 2027 waste calendar PDF, downloaded by hand, [`oberkulm.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberkulm.yml), stations from the same PDF
+- Gontenschwil: rules from the 2027 waste calendar PDF, downloaded by hand, [`gontenschwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/gontenschwil.yml), stations from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)

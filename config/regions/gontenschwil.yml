@@ -1,0 +1,45 @@
+region: gontenschwil
+name: Gontenschwil
+canton: AG
+bfs: 4135
+zip: 5728
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gontenschwil, Bezirk Kulm.
+# Quellen (von Hand geladen: robots.txt der Website sperrt KI-Crawler), alle drei mit denselben Terminen:
+#   Entsorgungskalender 2027 (PDF, Seite 2 mit Hinweisen und Sammelstelle)
+#   https://www.gontenschwil.ch/public/upload/assets/2774/Entsorgungskalender_2027_Dorfheftli.pdf
+#   Terminkalender 2027 (PDF)
+#   https://www.gontenschwil.ch/public/upload/assets/2762/Abfall_Terminkalender%202027.pdf
+#   Entsorgungskalender Outlook 2027 (ICS)
+#   https://www.gontenschwil.ch/public/upload/assets/2761/Entsorgungskalender%20Outlook%202027.ics
+# Grünabfuhr: April bis November jeden Donnerstag, sonst alle zwei Wochen; Fr 7.5. statt Auffahrt.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bis 7.00 Uhr, erst am Abfuhrtag, an den Kehrichtsammelplätzen, mit Gebührenmarke"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: "Grünabfuhr, Weihnachtsbäume gratis"
+    - schedule:
+        - every 2 weeks on Thursday starting 2027-01-21 until 2027-03-18
+        - every Thursday from 2027-04-01 until 2027-11-30
+        - 2027-05-07  # statt Auffahrt
+        - 2027-12-09
+        - 2027-12-23
+      exclude:
+        - 2027-05-06
+      description: "Bis 7.00 Uhr an den Kehrichtsammelplätzen, in Behältern oder gebündelt (max. 100 x 50 x 50 cm, 25 kg), mit Gebührenmarke oder Jahresvignette"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-01
+        - 2027-04-12
+        - 2027-10-04
+        - 2027-11-15
+      description: "Häckseldienst, nur mit Anmeldung bei der Gemeindekanzlei, Äste bis 15 cm. Das Häckselgut wird nicht mitgenommen"
