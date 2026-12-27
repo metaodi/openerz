@@ -1,0 +1,37 @@
+region: boniswil
+name: Boniswil
+canton: AG
+bfs: 4192
+zip: 5706
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Boniswil, Bezirk Lenzburg.
+# Quelle: Abfallkalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.boniswil.ch/public/upload/assets/1999/Abfallkalender%202027%20neu%20def..pdf
+# «Ausfallende Touren werden in der Regel am Mittwoch nachgeholt»: 2027 fällt kein Feiertag auf einen Dienstag.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 7.00 Uhr, nicht am Vortag, in den offiziellen Säcken der Gemeinde"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Mit dem Kehricht, mit 2 Gebührenmarken (max. 100 cm lang, 50 cm Durchmesser, 25 kg), kein Gewerbe"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+      description: "Grünabfuhr und Weihnachtsbäume. Grüngut bis 7.00 Uhr mit Vignette bzw. Marke, Weihnachtsbäume ohne Dekoration gratis an den Kehrichtsammelplätzen"
+    - schedule:
+        - 2027-02-09
+        - every 2 weeks on Tuesday starting 2027-03-09 until 2027-12-14
+      description: "Bis 7.00 Uhr, in Normcontainern oder Bündeln (max. 150 cm, 25 kg), mit Vignette bzw. Marke"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-13
+      description: "Häckseldienst des Vereins Natur und Umwelt ab 8.00 Uhr, kostenpflichtig, Anmeldetalon im Februar. Häckselgut wird nicht mitgenommen"
