@@ -89,3 +89,18 @@ collections:
       schedule: *paper_marbach
       station: Dorfparkplatz Marbach
       description: Bringsammlung, 13.00-18.00 Uhr
+
+  # Giftsammlungen des Kantons gemäss Merkblatt, 9.00-12.00 Uhr
+  special:
+    - schedule:
+        - 2027-04-17
+      station: "Werkhof Zimmeregg, Littau"
+      description: "Giftsammlung des Kantons Luzern, 9.00-12.00 Uhr"
+    - schedule:
+        - 2027-04-24
+      station: "Seevogtey, Sempach"
+      description: "Giftsammlung des Kantons Luzern, 9.00-12.00 Uhr"
+    - schedule:
+        - 2027-09-18
+      station: "Martignyplatz, Sursee"
+      description: "Giftsammlung des Kantons Luzern, 9.00-12.00 Uhr"
