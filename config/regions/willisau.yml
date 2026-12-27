@@ -1,0 +1,291 @@
+region: willisau
+name: Willisau
+canton: LU
+bfs: 1151
+area_label: Ortsteil / Gebiet
+places: [Gettnau, Rohrmatt, Olisrüti, Schülen, Riedtal, Schwand, Mühletal, Wellberg]
+zip: 6130
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallentsorgung 2027 der Stadt Willisau (Text-PDF, Seite 1 Willisau, Seite 2 Ortsteil Gettnau)
+# https://willisau.ch/files/Files/Bilder/Inhalt/Leben_Wohnen/Entsorgung/Abfallentsorgung_2027.pdf
+# (verlinkt auf https://willisau.ch/leben-wohnen/leben/entsorgung/)
+# - Kehricht Baugebiet: freitags, Neujahr -> Mo 4.1., Karfreitag -> Sa 27.3.
+# - Kehricht Gettnau: mittwochs, Mariä Empfängnis -> Sa 11.12.
+# - Aussentouren (14-täglich) sowie Papier/Karton, Grünabfuhr und Häckseldienst: Einzeltermine aus dem PDF.
+#   Schülen hat den Kehricht mit Riedtal usw., Papier/Karton aber mit Rohrmatt; deshalb eigene Gebiete.
+# - Das PDF nennt für Olisrüti keine eigene Papiersammlung, deshalb dort kein Papier/Karton.
+# - Grünabfuhr Willisau: im PDF ohne Einschränkung, deshalb für alle Gebiete ausser Gettnau.
+
+collections:
+  waste:
+    - area: Baugebiet Willisau
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Neujahr: 2027-01-04
+        Karfreitag: 2027-03-27
+      exclude:
+        - holidays
+    - area: Rohrmatt
+      schedule: &aussentour_a
+        - 2027-01-04
+        - 2027-01-22
+        - 2027-02-05
+        - 2027-02-19
+        - 2027-03-05
+        - 2027-03-19
+        - 2027-04-02
+        - 2027-04-16
+        - 2027-04-30
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-25
+        - 2027-07-09
+        - 2027-07-23
+        - 2027-08-06
+        - 2027-08-20
+        - 2027-09-03
+        - 2027-09-17
+        - 2027-10-01
+        - 2027-10-15
+        - 2027-10-29
+        - 2027-11-12
+        - 2027-11-26
+        - 2027-12-10
+        - 2027-12-24
+    - area: Olisrüti
+      schedule: *aussentour_a
+    - area: Schülen
+      schedule: &aussentour_b
+        - 2027-01-15
+        - 2027-01-29
+        - 2027-02-12
+        - 2027-02-26
+        - 2027-03-12
+        - 2027-03-27
+        - 2027-04-09
+        - 2027-04-23
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-06-04
+        - 2027-06-18
+        - 2027-07-02
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-10-22
+        - 2027-11-05
+        - 2027-11-19
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
+    - area: "Riedtal, Schwand, Mühletal, Wellberg"
+      schedule: *aussentour_b
+    - area: Gettnau
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement:
+        Mariä Empfängnis: 2027-12-11
+      exclude:
+        - holidays
+
+  paper:
+    - area: Baugebiet Willisau
+      schedule: &papier_baugebiet
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+    - area: Rohrmatt
+      schedule: &papier_a
+        - 2027-01-13
+        - 2027-03-10
+        - 2027-05-05
+        - 2027-07-14
+        - 2027-09-08
+        - 2027-11-03
+    - area: Schülen
+      schedule: *papier_a
+    - area: "Riedtal, Schwand, Mühletal, Wellberg"
+      schedule: &papier_b
+        - 2027-02-10
+        - 2027-04-07
+        - 2027-06-02
+        - 2027-08-11
+        - 2027-10-06
+        - 2027-12-01
+    - area: Gettnau
+      schedule: &papier_gettnau
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-04
+        - 2027-05-20
+        - 2027-06-03
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+
+  cardboard:
+    - area: Baugebiet Willisau
+      schedule: *papier_baugebiet
+    - area: Rohrmatt
+      schedule: *papier_a
+    - area: Schülen
+      schedule: *papier_a
+    - area: "Riedtal, Schwand, Mühletal, Wellberg"
+      schedule: *papier_b
+    - area: Gettnau
+      schedule: *papier_gettnau
+
+  organic:
+    - area: Baugebiet Willisau
+      schedule: &gruen_christbaum
+        - 2027-01-04
+        - 2027-01-18
+      description: Grüngut und Christbäume
+    - area: Baugebiet Willisau
+      schedule: &gruen
+        - 2027-02-08
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-03-30
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-11-08
+        - 2027-12-13
+    - area: Baugebiet Willisau
+      schedule: &laubtour
+        - 2027-10-25
+        - 2027-11-22
+      description: Laubtour mit der Grünabfuhr, Laub und Grüngut gratis
+    - area: Rohrmatt
+      schedule: *gruen_christbaum
+      description: Grüngut und Christbäume
+    - area: Rohrmatt
+      schedule: *gruen
+    - area: Rohrmatt
+      schedule: *laubtour
+      description: Laubtour mit der Grünabfuhr, Laub und Grüngut gratis
+    - area: Olisrüti
+      schedule: *gruen_christbaum
+      description: Grüngut und Christbäume
+    - area: Olisrüti
+      schedule: *gruen
+    - area: Olisrüti
+      schedule: *laubtour
+      description: Laubtour mit der Grünabfuhr, Laub und Grüngut gratis
+    - area: Schülen
+      schedule: *gruen_christbaum
+      description: Grüngut und Christbäume
+    - area: Schülen
+      schedule: *gruen
+    - area: Schülen
+      schedule: *laubtour
+      description: Laubtour mit der Grünabfuhr, Laub und Grüngut gratis
+    - area: "Riedtal, Schwand, Mühletal, Wellberg"
+      schedule: *gruen_christbaum
+      description: Grüngut und Christbäume
+    - area: "Riedtal, Schwand, Mühletal, Wellberg"
+      schedule: *gruen
+    - area: "Riedtal, Schwand, Mühletal, Wellberg"
+      schedule: *laubtour
+      description: Laubtour mit der Grünabfuhr, Laub und Grüngut gratis
+    - area: Gettnau
+      schedule:
+        - 2027-01-08
+        - 2027-01-29
+      description: Grüngut und Christbäume
+    - area: Gettnau
+      schedule:
+        - 2027-02-19
+        - 2027-03-12
+        - 2027-04-02
+        - 2027-04-23
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-06-04
+        - 2027-06-18
+        - 2027-07-02
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-11-05
+        - 2027-12-17
+    - area: Gettnau
+      schedule:
+        - 2027-10-22
+        - 2027-11-26
+      description: Laubtour mit der Grünabfuhr, Laub und Grüngut gratis
+
+  chipping_service:
+    - schedule:
+        - 2027-03-24
+        - 2027-04-21
+        - 2027-08-11
+        - 2027-10-06
+        - 2027-11-03
+      description: Häckselservice, Anmeldung erforderlich (QR-Code im Abfallkalender)
