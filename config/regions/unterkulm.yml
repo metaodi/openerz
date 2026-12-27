@@ -1,0 +1,40 @@
+region: unterkulm
+name: Unterkulm
+canton: AG
+bfs: 4146
+zip: 5726
+area_label: Gebiet
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Unterkulm, Bezirk Kulm.
+# Quelle: Kehricht- und Grünabfuhrdaten 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.unterkulm.ch/public/upload/assets/7339/Entsorgungsdaten%202027.pdf
+# Kehricht laut Gemeinde: dicht besiedeltes Gebiet jeden Mittwoch, dünn besiedeltes alle 14 Tage.
+# Die Liste nennt «grosse Tour» und «kleine Tour» im Wechsel. Zuordnung: grosse Tour = ganze Gemeinde,
+# kleine Tour = nur dicht besiedeltes Gebiet. Gschneit steht bei jeder zweiten grossen Tour (alle 4 Wochen).
+# Stationen: Entsorgungsinformationen 2025
+#   https://www.unterkulm.ch/public/upload/assets/6455/Entsorgungsinformationen_25.pdf
+collections:
+  waste:
+    - area: Dicht besiedeltes Gebiet
+      schedule:
+        - weekly every Wednesday
+      description: &kehricht "In Containern der Gemeinde oder mit Daten-Chip, an der Abfuhrroute bereitstellen"
+    - area: Dünn besiedeltes Gebiet
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-22
+      description: *kehricht
+    - area: Gschneit
+      schedule:
+        - every 4 weeks on Wednesday starting 2027-01-06 until 2027-12-08
+      description: *kehricht
+
+  organic:
+    - schedule:
+        - 2027-01-05
+      description: "Grünabfuhr, Weihnachtsbäume gratis"
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-19 until 2027-12-21
+      description: "Im Grüncontainer mit Vignette, Staudenbündel bis 140 cm und 25 kg"

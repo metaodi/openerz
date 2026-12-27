@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"unterkulm",5726,"Sammelstelle Juch",True,True,True,False,True,True,True,True,False,True,True,True,"Beim Werkhof. Gratis-Abfälle Mo-Do 7.15-11.45 und 13.15-16.30, Fr 7.15-11.45 Uhr. Mit Bedienung (auch Gebührenpflichtiges) Mi 16.30-18.00 und Sa 9.00-12.00 Uhr. Auch Sperrgut, Bauschutt, Elektroschrott, Styropor, Getränkekartons und Neophyten"
+"unterkulm",5726,"Sammelstelle Binzhalde",False,True,True,False,True,False,False,False,False,False,False,False,"Altglas und Büchsen. Mo-Fr 8.00-12.00 und 13.30-18.00 Uhr"

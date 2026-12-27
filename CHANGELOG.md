@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `unterkulm` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `merenschwand` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `muhen` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `hunzenschwil` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
