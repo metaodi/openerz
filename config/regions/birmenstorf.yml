@@ -1,0 +1,85 @@
+region: birmenstorf
+name: Birmenstorf (AG)
+canton: AG
+bfs: 4024
+zip: 5413
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Birmenstorf, Bezirk Baden.
+# Quelle: Abfallkalender 2027 (PDF), verlinkt auf https://www.birmenstorf.ch/online-schalter/entsorgung/
+#   https://www.birmenstorf.ch/fileadmin/user_upload/Abfallkalender_2027_neu_Gruengut_3_Monate_in_einer.pdf
+# Kehricht: jeden Dienstag ab 5.1.; 2027 fällt kein Feiertag auf einen Dienstag.
+# Sperrgut kommt mit Gebührenbändeln in die Kehrichtabfuhr, dazu einmal jährlich die Sammlung am 20.3.
+# Den Ort dieser Sammlung («Sportplatz Hübel») nennt nicht das PDF («zentraler Sammelplatz»), sondern
+# https://www.birmenstorf.ch/verwaltung/entsorgung/
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Bis 7.00 Uhr, nicht am Vortag, in den offiziellen Kehrichtsäcken der Gemeinde"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Brennbares Sperrgut mit Gebührenbändel bis 100 x 50 x 50 cm und 25 kg, zusammen mit dem Kehricht"
+    - schedule:
+        - 2027-03-20
+      station: "Sportplatz Hübel"
+      description: "Jährliche Sperrgutsammlung ab zentralem Sammelplatz, Flugblatt beachten"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+      description: "Grünabfuhr mit Christbaum, bis 7.00 Uhr"
+    - schedule:
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Bis 7.00 Uhr in Grüngutbehältern oder gebündelt (max. 100 cm und 25 kg)"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-06
+        - 2027-05-08
+        - 2027-09-18
+        - 2027-12-04
+      description: "Papier und Karton getrennt und gut geschnürt, vor 7.00 Uhr am Strassenrand"
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-03-13
+        - 2027-04-10
+        - 2027-10-09
+        - 2027-10-30
+      description: "Häckseldienst, Anmeldung bis am Vorabend (Kontakt im Abfallkalender), Äste bis 20 cm"
+
+  metal:
+    - schedule:
+        - 2027-03-20
+      station: "Sportplatz Hübel"
+      description: "Altmetall ab zentralem Sammelplatz, max. 25 kg je Stück, keine Elektrogeräte"
+
+  special:
+    - schedule:
+        - 2027-03-20
+      station: "Sportplatz Hübel"
+      description: "Leuchtmittel (Leuchtstoffröhren, Energiesparlampen) ab zentralem Sammelplatz"
+
+  plastic:
+    - schedule:
+        - 2027-03-20
+      station: "Sportplatz Hübel"
+      description: "Nur Styropor/Sagex ab zentralem Sammelplatz, keine Gewerbe- und Industrieabfälle"
+
+  incombustibles:
+    - schedule:
+        - 2027-03-20
+      station: "Sportplatz Hübel"
+      description: "Steine, Erde, Keramik, Ziegel und Plättli in Kleinstmengen ab zentralem Sammelplatz, kein Bauschutt"
