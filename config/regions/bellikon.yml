@@ -54,7 +54,7 @@ collections:
         - 2027-08-14
         - 2027-09-25
         - 2027-11-27
-      description: "Papier- und Kartonsammlung"
+      description: "Ab 8.00 Uhr am Strassenrand, Papier und Karton separat gebündelt und verschnürt, keine Säcke, Tragtaschen oder Schachteln. Bei Absage wegen Winterwetter am folgenden Samstag"
 
   cardboard: *papier
 
