@@ -1,0 +1,50 @@
+region: staffelbach
+name: Staffelbach
+canton: AG
+bfs: 4284
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5053
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Staffelbach, Bezirk Zofingen.
+# Quelle: «Entsorgungskalender 2027» (PDF, 1 Seite, Jahresraster mit Farben, am gerenderten Bild abgelesen)
+# https://staffelbach.ch/scms/upload///Abfallkalender_2027_V1.pdf
+# verlinkt auf https://staffelbach.ch/index.php/27/Umwelt_Verkehr_/Entsorgung
+# Der Kalender 2027 hat keine Legende. Bereitstellzeit, Sperrgut und Sammelstellen stammen aus der Legende
+# des Kalenders 2026 (https://staffelbach.ch/scms/upload/Entsorgungskalender_Staffelbach_2026.pdf).
+# Kehricht: montags, Januar bis Mai und Oktober bis Dezember alle zwei Wochen, Juni bis September wöchentlich;
+# Ostermontag 29.3. -> Di 30.3.
+# Die Einträge «Sammelstelle» (Mi/Sa) sind Öffnungstage, keine Abfuhr.
+# Papier und Karton werden nicht abgeholt (Abgabe bei der Sammelstelle). Kein Häckseltermin publiziert.
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Monday starting 2027-01-04 until 2027-05-24
+        - weekly every Monday from June until end of September
+        - every 2 weeks on Monday starting 2027-10-11 until 2027-12-20
+        - 2027-03-30  # statt Ostermontag
+      exclude:
+        - 2027-03-29
+      description: "Bis 7.00 Uhr gut sichtbar an die Strasse stellen, mit Gebührenmarke"
+
+  # Sperrgut: laut Legende 2026 und Gebührentarif mit der Kehrichtabfuhr
+  bulky_goods:
+    - schedule:
+        - every 2 weeks on Monday starting 2027-01-04 until 2027-05-24
+        - weekly every Monday from June until end of September
+        - every 2 weeks on Monday starting 2027-10-11 until 2027-12-20
+        - 2027-03-30  # statt Ostermontag
+      exclude:
+        - 2027-03-29
+      description: "Brennbares Material bis 120 x 120 x 60 cm und 25 kg, mit 110-l-Marke, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+        - every 2 weeks on Tuesday starting 2027-02-09 until 2027-03-23
+        - weekly every Tuesday from April until end of November
+        - 2027-12-14
+      description: "Container bis 7.00 Uhr am Strassenrand bereitstellen"

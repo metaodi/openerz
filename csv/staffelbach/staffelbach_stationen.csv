@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"staffelbach",5053,"Sammelstelle Nord",False,True,True,True,True,False,False,False,False,False,False,,"Dorfstrasse. Montag bis Samstag 7.00-20.00 Uhr. Auch Nespressokapseln"
+"staffelbach",5053,"Sammelstelle Süd",True,False,True,False,False,True,True,True,False,True,,True,"Mittwoch 16.30-18.00 Uhr, Samstag 10.00-11.00 Uhr. Autobatterien, Bauschutt in Kleinmengen bis 25 kg"
