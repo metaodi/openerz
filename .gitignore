@@ -679,6 +679,7 @@ docs/**/*.quarto_ipynb
 !csv/ehrendingen/ehrendingen_stationen.csv
 !csv/birmenstorf/birmenstorf_stationen.csv
 !csv/beinwil-am-see/beinwil-am-see_stationen.csv
+!csv/stetten-ag/stetten-ag_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
