@@ -36,7 +36,7 @@ OpenERZ hat für 2027 die Abfuhrtermine von 376 weiteren Städten und Gemeinden:
 - **Freiburg:** Avry, Bulle, Courgevaux, Courtepin, Cressier, Fräschels, Giffers, Greng, Gurmels, Kerzers, Kleinbösingen, Matran, Meyriez, Misery-Courtion, Muntelier, Prez, Rechthalten, Ried bei Kerzers, Saint-Aubin, St. Silvester, Tafers, Tentlingen
 - **Genf:** Chêne-Bougeries, Le Grand-Saconnex, Plan-les-Ouates, Versoix
 - **Graubünden:** Buseno, Calanca, Cama, Castaneda, Davos, Grono, Lostallo, Mesocco, Rossa, Roveredo, San Vittore,
-  Santa Maria in Calanca, Soazza, Trimmis (Buseno, Castaneda, Rossa und Santa Maria in Calanca vorerst ohne Kehricht)
+  Santa Maria in Calanca, Soazza, Trimmis
 - **Jura:** Les Genevez, Soubey, Val Terbi
 - **Luzern:** Alberswil, Ballwil, Büron, Dagmersellen, Egolzwil, Ermensee, Escholzmatt-Marbach, Ettiswil, Fischbach,
   Geuensee, Grossdietwil, Hergiswil bei Willisau, Hildisrieden, Hochdorf, Rain, Ruswil, Schlierbach, Triengen, Willisau

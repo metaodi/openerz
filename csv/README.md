@@ -3024,7 +3024,7 @@ The stations are taken from [/abfallorte](https://www.gemeindedavos.ch/abfallort
 
 ### Graubünden: Moesano (CRER)
 Buseno, Calanca, Cama, Castaneda, Grono, Lostallo, Mesocco, Rossa, Roveredo, San Vittore, Santa Maria in Calanca and Soazza are maintained as rules, based on the [calendar](https://www.crer.ch/discarica-sorte/calendari) (PDF) of the Corporazione dei Comuni del Moesano.
-Household waste is missing for Buseno, Castaneda, Rossa and Santa Maria in Calanca, because the calendar only names "Calanca".
+The household waste row "Calanca" of the calendar is applied to the whole valley (Buseno, Calanca, Castaneda, Rossa and Santa Maria in Calanca).
 The stations are taken from the [inventory sheets](https://www.crer.ch/servizio-rifiuti/il-tuo-comune) of the collection points (2019).
 
 ### Graubünden: Trimmis
