@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"oeschgen",5072,"Zivilschutzanlage Schule",True,False,True,True,True,False,False,False,False,False,False,,"Dienstag 13.30-17.00 Uhr, Samstag 10.00-12.00 Uhr. Auch Alukapseln"
+"oeschgen",5072,"Container bei der Bachbrücke",False,True,False,False,False,False,False,False,False,False,False,,"Montag-Samstag 7.00-12.00 und 13.00-20.00 Uhr"
+"oeschgen",5072,"Grüngutstelle Böllistrasse",False,False,False,False,False,False,False,False,True,False,False,,"Böllistrasse 420 (P. Pfister AG). Mo, Mi, Fr 7.00-12.00 und 13.00-18.00 Uhr, Sa 7.00-12.00 und 13.00-16.00 Uhr. Garten- und Küchenabfälle, mit persönlicher Grüngutkarte"

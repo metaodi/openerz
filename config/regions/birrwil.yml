@@ -1,0 +1,63 @@
+region: birrwil
+name: Birrwil
+canton: AG
+bfs: 4132
+zip: 5708
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Birrwil, Bezirk Kulm.
+# Quelle: Abfall- und Recyclingkalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: Website aus der Cloud nicht erreichbar)
+#   https://www.birrwil.ch/public/upload/assets/2868/Abfall-%20und%20Recyclingkalender%202027.pdf
+# Kehricht jeden Montag, nach Ostern und Pfingsten am Dienstag. Weitere Ausnahmen nennt der Kalender nicht.
+# Karton wird nicht abgeholt, nur Sammelstelle beim Werkhof.
+collections:
+  waste:
+    - schedule: &montag
+        - weekly every Monday
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+      exclude: &feiertage
+        - 2027-03-29
+        - 2027-05-17
+      description: "Ab 13.00 Uhr am Strassenrand, erst am Abfuhrtag bereitstellen"
+
+  bulky_goods:
+    - schedule: *montag
+      exclude: *feiertage
+      description: "Sperrgut mit dem Kehricht, ab 13.00 Uhr am Strassenrand"
+
+  organic:
+    - schedule:
+        - 2027-01-14
+      description: "Ab 7.00 Uhr am Strassenrand, Grüngut und Küchenabfälle, Christbäume gratis"
+    - schedule:
+        - 2027-02-11
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-05-13
+        - 2027-06-03
+        - 2027-06-24
+        - 2027-07-15
+        - 2027-08-05
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-30
+        - 2027-10-21
+        - 2027-11-11
+        - 2027-12-16
+      description: "Ab 7.00 Uhr am Strassenrand, Grüngut und Küchenabfälle"
+
+  paper:
+    - schedule:
+        - 2027-04-24
+        - 2027-09-11
+      description: "Ab 8.00 Uhr am Strassenrand, gebündelt"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-23
+        - 2027-10-19
+      description: "Häckseltag"

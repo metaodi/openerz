@@ -1,0 +1,80 @@
+region: buenzen
+name: Bünzen
+canton: AG
+bfs: 4229
+zip: 5624
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bünzen, Bezirk Muri.
+# Quelle: Entsorgungskalender 2027 (PDF, 4 Seiten), verlinkt auf https://www.buenzen.ch/verwaltung/online-schalter
+#   https://www.buenzen.ch/sites/default/files/service-2026/Entsorgungskalender%202027_0.pdf
+# Kehricht: Donnerstag alle 2 Wochen, Auffahrt -> Fr 7.5.2027.
+# Kleinsperrgut geht laut Abfallreglement (Stand 1.1.2026, § 19 Abs. 2, gleiche Seite) mit dem Kehricht.
+# "Waschbär" im Kalender ist die Containerreinigung, keine eigene Sammlung.
+# Kunststoff: der Kalender nennt zusätzlich den 4.1.2028 (ausserhalb des Zeitraums).
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Thursday starting 2027-01-14 until 2027-12-30
+        - 2027-05-07  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Ab 7.00 Uhr, in Containern mit Gebührenplombe"
+
+  organic:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-13 until 2027-12-29
+      description: "Ab 7.00 Uhr, in Containern oder Bündeln"
+
+  plastic:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-04-06
+        - 2027-05-04
+        - 2027-06-01
+        - 2027-07-06
+        - 2027-08-10
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-02
+        - 2027-12-07
+      description: "Ab 7.00 Uhr, im offiziellen Sammelsack"
+
+  bulky_goods:
+    - schedule:
+        - 2027-03-16
+      description: "Sperrgutsammlung, ab 7.00 Uhr"
+    - schedule:
+        - every 2 weeks on Thursday starting 2027-01-14 until 2027-12-30
+        - 2027-05-07  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Brennbares Kleinsperrgut bis 1 m Länge, 50 cm Durchmesser und 25 kg, mit 140-Liter-Containerplombe, zusammen mit dem Kehricht"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-06
+        - 2027-06-05
+        - 2027-09-04
+        - 2027-12-04
+      description: "Papier und Karton, ab 7.00 Uhr"
+
+  cardboard: *papier
+
+  incombustibles:
+    - schedule:
+        - 2027-03-20
+        - 2027-10-16
+      station: "Abfallsammelstelle beim alten Feuerwehrmagazin"
+      description: "Annahme von Bauschutt, 8.00-12.00 Uhr, gratis"
+
+  metal:
+    - schedule:
+        - 2027-03-20
+        - 2027-10-16
+      station: "Abfallsammelstelle beim alten Feuerwehrmagazin"
+      description: "Annahme von Altmetall, 8.00-12.00 Uhr, gratis"

@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"muelligen",5243,"Sammelstelle an der Stockstrasse",True,True,True,True,True,,False,False,True,False,True,False,"Alte Turnhalle. Täglich 7.00-12.00 und 13.00-20.00 Uhr, nicht an Sonn- und Feiertagen. Auch Alukapseln. Alteisen nur an den Annahmetagen im Entsorgungskalender"
+"muelligen",5243,"Sammelstelle beim Volg",False,False,False,True,False,False,False,False,False,True,True,False,"Altkleider, PET-Flaschen und Batterien"

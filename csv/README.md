@@ -29,6 +29,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `affoltern-am-albis`
     - `aigle`
     - `airolo`
+    - `alberswil`
     - `albula-alvra`
     - `alpnach`
     - `altdorf-ur`
@@ -58,11 +59,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `baeriswil`
     - `baetterkinden`
     - `balgach`
+    - `ballwil`
     - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
     - `beckenried`
     - `bedretto`
+    - `beinwil-ag`
     - `beinwil-am-see`
     - `bellikon`
     - `belp`
@@ -90,6 +93,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `birmensdorf`
     - `birmenstorf`
     - `birr`
+    - `birrwil`
     - `birwinken`
     - `bischofszell`
     - `blenio`
@@ -111,6 +115,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bubikon`
     - `buch-am-irchel`
     - `buch-sh`
+    - `buchberg`
     - `buchegg`
     - `buchrain`
     - `buchs-ag`
@@ -118,14 +123,18 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buchs-zh`
     - `buehler`
     - `buelach`
+    - `buenzen`
     - `bueren-an-der-aare`
     - `buerglen-tg`
     - `buerglen-ur`
+    - `bueron`
     - `buetschwil-ganterschwil`
+    - `buettikon`
     - `bulle`
     - `buochs`
     - `burgdorf`
     - `bussnang`
+    - `buttwil`
     - `carouge`
     - `castel-san-pietro`
     - `cazis`
@@ -156,6 +165,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `daegerlen`
     - `daeniken`
     - `daenikon`
+    - `dagmersellen`
     - `dallenwil`
     - `dalpe`
     - `degersheim`
@@ -178,6 +188,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `duebendorf`
     - `duedingen`
     - `duernten`
+    - `duerrenaesch`
     - `dulliken`
     - `ebikon`
     - `ebnat-kappel`
@@ -191,6 +202,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `eggersriet`
     - `egliswil`
     - `egnach`
+    - `egolzwil`
     - `ehrendingen`
     - `eichberg`
     - `ellikon-an-der-thur`
@@ -208,12 +220,15 @@ The calendar must be available as CSV with the following structure to ensure the
     - `erlinsbach-ag`
     - `erlinsbach-so`
     - `ermatingen`
+    - `ermensee`
     - `ersigen`
     - `erstfeld`
     - `eschenbach-sg`
     - `eschenz`
     - `eschert`
     - `eschlikon`
+    - `escholzmatt-marbach`
+    - `ettiswil`
     - `evionnaz`
     - `faellanden`
     - `fahrwangen`
@@ -226,6 +241,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `feuerthalen`
     - `finsterhennen`
     - `fischbach-goeslikon`
+    - `fischbach-lu`
     - `fischingen`
     - `fislisbach`
     - `flaach`
@@ -242,15 +258,18 @@ The calendar must be available as CSV with the following structure to ensure the
     - `fuerstenau`
     - `fulenbach`
     - `gachnang`
+    - `gaechlingen`
     - `gais`
     - `gaiserwald`
     - `galgenen`
     - `gams`
+    - `gansingen`
     - `gebenstorf`
     - `geneve`
     - `gerlafingen`
     - `geroldswil`
     - `gersau`
+    - `geuensee`
     - `giffers`
     - `giornico`
     - `gipf-oberfrick`
@@ -275,6 +294,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `grindelwald`
     - `grolley-ponthaux`
     - `grossaffoltern`
+    - `grossdietwil`
     - `grosshoechstetten`
     - `grub-ar`
     - `grueningen`
@@ -287,6 +307,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `haeggenschwil`
     - `haegglingen`
     - `hagenbuch`
+    - `hallau`
     - `hauptwil-gottshaus`
     - `haut-intyamon`
     - `hefenhofen`
@@ -296,8 +317,10 @@ The calendar must be available as CSV with the following structure to ensure the
     - `henggart`
     - `herdern`
     - `hergiswil`
+    - `hergiswil-lu`
     - `herisau`
     - `herrliberg`
+    - `hildisrieden`
     - `hindelbank`
     - `hinwil`
     - `hirschthal`
@@ -460,6 +483,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `moudon`
     - `moutier`
     - `muellheim`
+    - `muelligen`
     - `muenchenbuchsee`
     - `muenchenstein`
     - `muenchenwiler`
@@ -507,6 +531,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberengstringen`
     - `oberentfelden`
     - `obergoesgen`
+    - `oberhallau`
     - `oberkirch`
     - `oberkulm`
     - `oberlunkhofen`
@@ -518,6 +543,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberwil-bl`
     - `obfelden`
     - `oensingen`
+    - `oeschgen`
     - `oetwil-an-der-limmat`
     - `oftringen`
     - `olten`
@@ -553,6 +579,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `prez`
     - `prilly`
     - `quinto`
+    - `rain`
     - `ramsen`
     - `raperswilen`
     - `rapperswil`
@@ -604,6 +631,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rueti-zh`
     - `rumendingen`
     - `rupperswil`
+    - `ruswil`
     - `s-chanf`
     - `sachseln`
     - `safenwil`
@@ -631,10 +659,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schlatt-tg`
     - `schlatt-zh`
     - `schleinikon`
+    - `schlierbach`
     - `schlieren`
     - `schmerikon`
+    - `schmiedrued`
     - `schmitten-fr`
     - `schmitten-gr`
+    - `schneisingen`
     - `schoefflisdorf`
     - `schoenengrund`
     - `schoenenwerd`
@@ -681,6 +712,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `stabio`
     - `stadel`
     - `staefa`
+    - `staffelbach`
     - `stallikon`
     - `stammheim`
     - `stans`
@@ -708,15 +740,18 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sumiswald`
     - `sursee`
     - `surses`
+    - `taegerig`
     - `taegerwilen`
     - `tafers`
     - `tamins`
     - `tavannes`
+    - `tegerfelden`
     - `tentlingen`
     - `teufen`
     - `thal`
     - `thalheim-an-der-thur`
     - `thalwil`
+    - `thayngen`
     - `thierachern`
     - `thun`
     - `thundorf`
@@ -726,6 +761,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `torricella-taverne`
     - `tramelan`
     - `treiten`
+    - `triengen`
     - `trimbach`
     - `trin`
     - `trogen`
@@ -736,6 +772,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `turbenthal`
     - `udligenswil`
     - `ueberstorf`
+    - `uerkheim`
     - `uesslingen-buch`
     - `uetendorf`
     - `uetikon`
@@ -813,13 +850,16 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wigoltingen`
     - `wil-sg`
     - `wil-zh`
+    - `wilchingen`
     - `wildhaus-alt-st-johann`
     - `wilen-tg`
     - `wileroltigen`
+    - `willisau`
     - `windisch`
     - `winkel`
     - `winterthur`
     - `wittenbach`
+    - `wittnau`
     - `wohlen-ag`
     - `wohlen-be`
     - `wohlenschwil`
@@ -833,6 +873,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wuppenau`
     - `zeiningen`
     - `zell`
+    - `zetzwil`
     - `zihlschlacht-sitterdorf`
     - `zillis-reischen`
     - `zofingen`
@@ -886,6 +927,7 @@ The collection stations must be available as CSV with the following structure:
     - `aesch-bl`
     - `aesch-zh`
     - `affoltern-am-albis`
+    - `alberswil`
     - `alpnach`
     - `altdorf-ur`
     - `altikon`
@@ -907,9 +949,11 @@ The collection stations must be available as CSV with the following structure:
     - `baeriswil`
     - `baetterkinden`
     - `balgach`
+    - `ballwil`
     - `basel`
     - `bassersdorf`
     - `beckenried`
+    - `beinwil-ag`
     - `beinwil-am-see`
     - `bellikon`
     - `belp`
@@ -931,6 +975,7 @@ The collection stations must be available as CSV with the following structure:
     - `birmensdorf`
     - `birmenstorf`
     - `birr`
+    - `birrwil`
     - `boesingen`
     - `bolligen`
     - `boniswil`
@@ -944,6 +989,7 @@ The collection stations must be available as CSV with the following structure:
     - `brugg`
     - `bubikon`
     - `buch-am-irchel`
+    - `buchberg`
     - `buchegg`
     - `buchrain`
     - `buchs-ag`
@@ -951,12 +997,16 @@ The collection stations must be available as CSV with the following structure:
     - `buchs-zh`
     - `buehler`
     - `buelach`
+    - `buenzen`
     - `bueren-an-der-aare`
     - `buerglen-ur`
+    - `bueron`
     - `buetschwil-ganterschwil`
+    - `buettikon`
     - `bulle`
     - `buochs`
     - `burgdorf`
+    - `buttwil`
     - `carouge`
     - `castel-san-pietro`
     - `cazis`
@@ -985,6 +1035,7 @@ The collection stations must be available as CSV with the following structure:
     - `daegerlen`
     - `daeniken`
     - `daenikon`
+    - `dagmersellen`
     - `dallenwil`
     - `degersheim`
     - `deitingen`
@@ -1001,6 +1052,7 @@ The collection stations must be available as CSV with the following structure:
     - `dornach`
     - `duebendorf`
     - `duedingen`
+    - `duerrenaesch`
     - `dulliken`
     - `ebikon`
     - `ebnat-kappel`
@@ -1013,6 +1065,7 @@ The collection stations must be available as CSV with the following structure:
     - `egg`
     - `eggersriet`
     - `egliswil`
+    - `egolzwil`
     - `ehrendingen`
     - `eichberg`
     - `ellikon-an-der-thur`
@@ -1028,11 +1081,14 @@ The collection stations must be available as CSV with the following structure:
     - `erlenbach`
     - `erlinsbach-ag`
     - `erlinsbach-so`
+    - `ermensee`
     - `ersigen`
     - `erstfeld`
     - `eschenbach-sg`
     - `eschert`
     - `eschlikon`
+    - `escholzmatt-marbach`
+    - `ettiswil`
     - `evionnaz`
     - `faellanden`
     - `fahrwangen`
@@ -1042,6 +1098,7 @@ The collection stations must be available as CSV with the following structure:
     - `feuerthalen`
     - `finsterhennen`
     - `fischbach-goeslikon`
+    - `fischbach-lu`
     - `fischingen`
     - `fislisbach`
     - `flawil`
@@ -1054,14 +1111,17 @@ The collection stations must be available as CSV with the following structure:
     - `freienstein-teufen`
     - `fribourg`
     - `fulenbach`
+    - `gaechlingen`
     - `gais`
     - `gaiserwald`
     - `galgenen`
     - `gams`
+    - `gansingen`
     - `gebenstorf`
     - `geneve`
     - `gerlafingen`
     - `geroldswil`
+    - `geuensee`
     - `giffers`
     - `gipf-oberfrick`
     - `gisikon`
@@ -1084,6 +1144,7 @@ The collection stations must be available as CSV with the following structure:
     - `grindelwald`
     - `grolley-ponthaux`
     - `grossaffoltern`
+    - `grossdietwil`
     - `grosshoechstetten`
     - `grub-ar`
     - `grueningen`
@@ -1095,13 +1156,16 @@ The collection stations must be available as CSV with the following structure:
     - `haeggenschwil`
     - `haegglingen`
     - `hagenbuch`
+    - `hallau`
     - `haut-intyamon`
     - `heiden`
     - `heimberg`
     - `henggart`
     - `hergiswil`
+    - `hergiswil-lu`
     - `herisau`
     - `herrliberg`
+    - `hildisrieden`
     - `hindelbank`
     - `hinwil`
     - `hirschthal`
@@ -1239,6 +1303,7 @@ The collection stations must be available as CSV with the following structure:
     - `mosnang`
     - `moudon`
     - `moutier`
+    - `muelligen`
     - `muenchenbuchsee`
     - `muenchenstein`
     - `muenchenwiler`
@@ -1283,6 +1348,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberengstringen`
     - `oberentfelden`
     - `obergoesgen`
+    - `oberhallau`
     - `oberkirch`
     - `oberkulm`
     - `oberlunkhofen`
@@ -1294,6 +1360,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberwil-bl`
     - `obfelden`
     - `oensingen`
+    - `oeschgen`
     - `oetwil-an-der-limmat`
     - `oftringen`
     - `olten`
@@ -1324,6 +1391,7 @@ The collection stations must be available as CSV with the following structure:
     - `preverenges`
     - `prez`
     - `prilly`
+    - `rain`
     - `rapperswil`
     - `rapperswil-jona`
     - `realp`
@@ -1363,6 +1431,7 @@ The collection stations must be available as CSV with the following structure:
     - `ruethi-sg`
     - `rueti-zh`
     - `rupperswil`
+    - `ruswil`
     - `s-chanf`
     - `sachseln`
     - `safenwil`
@@ -1384,9 +1453,12 @@ The collection stations must be available as CSV with the following structure:
     - `schelten`
     - `schlatt-zh`
     - `schleinikon`
+    - `schlierbach`
     - `schlieren`
     - `schmerikon`
+    - `schmiedrued`
     - `schmitten-fr`
+    - `schneisingen`
     - `schoefflisdorf`
     - `schoenengrund`
     - `schoenenwerd`
@@ -1430,6 +1502,7 @@ The collection stations must be available as CSV with the following structure:
     - `stabio`
     - `stadel`
     - `staefa`
+    - `staffelbach`
     - `stallikon`
     - `stammheim`
     - `stans`
@@ -1449,12 +1522,15 @@ The collection stations must be available as CSV with the following structure:
     - `suhr`
     - `sumiswald`
     - `sursee`
+    - `taegerig`
     - `tafers`
     - `tavannes`
+    - `tegerfelden`
     - `tentlingen`
     - `teufen`
     - `thal`
     - `thalwil`
+    - `thayngen`
     - `thierachern`
     - `thun`
     - `thunstetten`
@@ -1462,6 +1538,7 @@ The collection stations must be available as CSV with the following structure:
     - `tobel-taegerschen`
     - `tramelan`
     - `treiten`
+    - `triengen`
     - `trimbach`
     - `trogen`
     - `truellikon`
@@ -1469,6 +1546,7 @@ The collection stations must be available as CSV with the following structure:
     - `turbenthal`
     - `udligenswil`
     - `ueberstorf`
+    - `uerkheim`
     - `uetendorf`
     - `uetikon`
     - `unteraegeri`
@@ -1537,12 +1615,15 @@ The collection stations must be available as CSV with the following structure:
     - `wiesendangen`
     - `wil-sg`
     - `wil-zh`
+    - `wilchingen`
     - `wildhaus-alt-st-johann`
     - `wilen-tg`
+    - `willisau`
     - `windisch`
     - `winkel`
     - `winterthur`
     - `wittenbach`
+    - `wittnau`
     - `wohlen-ag`
     - `wohlen-be`
     - `wohlenschwil`
@@ -1556,6 +1637,7 @@ The collection stations must be available as CSV with the following structure:
     - `wuppenau`
     - `zeiningen`
     - `zell`
+    - `zetzwil`
     - `zofingen`
     - `zollikofen`
     - `zollikon`
@@ -1986,6 +2068,37 @@ The table only contains collections from today on, older entries are kept from t
 The weekly waste collection of the areas `Dorf und Münigen` (Friday) and `Haselwart, Haselmatte, Breiten, Campus Sursee` (Thursday) is missing in the table, it is generated from rules in [`oberkirch.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberkirch.yml) based on the [Abfallentsorgungskalender 2027](https://www.oberkirch.ch/_rtr/onlinedienst_86113) (PDF), as well as the Aussentour of 16.04.2027 which is missing in the table.
 Organic waste, Christmas trees, paper and cardboard are not collected in the `Berggebiet`.
 The collections of hazardous waste (in Luzern, Sempach and Sursee) and the Repair Café are ignored.
+
+### Municipalities in the canton of Lucerne
+
+Most of these municipalities belong to the waste association [GALL](https://www.gall-lu.ch/). GALL publishes weekday and tours per municipality, but no dates, and the even/odd weeks of the Aussentouren are not always updated for the new year (2026 has 53 weeks).
+The dates are therefore taken from the calendar of each municipality only. In most cases the households of an Aussentour are not published.
+
+Table on the website (i-web, parsed with `openerzpy.parse_iweb`, older entries are kept from the cache):
+
+- Ballwil: [table](https://www.ballwil.ch/abfalldaten), waste as rules from the [Entsorgungskalender 2027](https://www.ballwil.ch/publikationen/301432)
+- Ermensee: [table](https://www.ermensee.ch/abfallsammlungen), waste (`Siedlungsgebiet`) and Christmas trees as rules. **The replacement dates for waste on holidays and the Aussentour are missing**, they are not published for 2027 yet.
+- Ruswil: [table](https://www.ruswil.ch/abfalldaten) with all collections. `Werthenstein` is the part belonging to Ruswil, not the municipality of Werthenstein.
+
+Rules in the config files, transferred manually from the yearly calendar:
+
+- Alberswil: [Terminkalender 2027](https://www.alberswil.ch/wirtschaft/entsorgung/) (dates marked by colour only). The 30.06.2027 is not marked and therefore missing, probably an error in the calendar.
+- Büron: [lists of dates](https://www.bueron.ch/index.php?apid=4750889) (anthrazit)
+- Dagmersellen (with Uffikon and Buchs): [Entsorgungsplan and Jahreskalender 2027](https://dagmersellen.ch/wirtschaft/entsorgung/)
+- Egolzwil: [Entsorgungskalender 2027](https://www.egolzwil.ch/_doc/7421701)
+- Escholzmatt-Marbach (not in GALL): [Merkblatt Kehrichtabfuhr 2027](https://www.escholzmatt-marbach.ch/wp-content/uploads/2026/12/Merkblatt-Kehrichtabfuhr-2027.pdf). The dates for organic waste in January, February and December are not published.
+- Ettiswil: [Entsorgungskalender 2027](https://ettiswil.ch/entsorgungskalender-2027/)
+- Fischbach (`fischbach-lu`): [Abfallentsorgungskalender 2027](https://www.fischbach-lu.ch/images/content/Abfallentsorgungkalender-2027.pdf)
+- Geuensee: [Entsorgungsplan 2027](https://www.geuensee.ch/mm/Entsorgungsplan_2027.pdf)
+- Grossdietwil: [Abfallkalender 2027](https://www.grossdietwil.ch/verwaltung/entsorgung/), with the [corrected replacement dates](https://www.grossdietwil.ch/abfallkalender-falsche-verschiebedaten/)
+- Hergiswil bei Willisau (`hergiswil-lu`, `hergiswil` is the municipality in Nidwalden): [Entsorgungsplan 2027](https://hergiswil-lu.ch/wp-content/uploads/2026-2027-Entsorgungsplan.pdf)
+- Hildisrieden: [Entsorgungsdaten 2027](https://www.hildisrieden.ch/_doc/7441741)
+- Rain: [Abfalldaten 2027](https://www.rain.ch/_doc/7293412)
+- Schlierbach: [Jahreskalender 2027](https://www.schlierbach.ch/verwaltung/entsorgung)
+- Triengen (with Kulmerau, Wilihof and Winikon): [Entsorgungskalender and Jahreskalender 2027](https://www.triengen.ch/verwabfall), the paper date of Wilihof is corrected on the website (26.02. instead of 26.03.)
+- Willisau (with Gettnau): [Abfallentsorgung 2027](https://willisau.ch/leben-wohnen/leben/entsorgung/)
+
+The collection stations come from the calendars and websites of the municipalities.
 
 ### Hochfelden
 
@@ -2602,6 +2715,29 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Holderbank (AG): rules from the 2027 waste calendar PDF, [`holderbank-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/holderbank-ag.yml), stations from the same PDF
 - Fischbach-Göslikon: rules from the 2027 waste calendar PDF, [`fischbach-goeslikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/fischbach-goeslikon.yml), stations from the same PDF
 - Wohlenschwil: rules from the 2027 waste calendar PDF, [`wohlenschwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wohlenschwil.yml), stations from the same PDF
+- Birrwil: rules from the 2027 waste calendar PDF, downloaded by hand, [`birrwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/birrwil.yml), stations from the same PDF
+- Schmiedrued: dates from the 2027 waste calendar PDF, downloaded by hand, [`schmiedrued.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/schmiedrued.yml), stations from the same PDF
+- Dürrenäsch: rules from the 2027 waste calendar PDF, downloaded by hand, [`duerrenaesch.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/duerrenaesch.yml), stations from the same PDF
+- Wittnau: rules from the 2027 waste calendar PDF, downloaded by hand; replacement dates on public holidays are not published yet, [`wittnau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wittnau.yml), stations from the same PDF
+- Zetzwil: rules from the 2027 waste calendar PDF, downloaded by hand, [`zetzwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/zetzwil.yml), stations from the same PDF
+- Mülligen: rules from the 2027 waste calendar PDF, downloaded by hand, [`muelligen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/muelligen.yml), stations from the same PDF
+- Oeschgen: weekday rule from the undated waste plan PDF (as of April 2026), no replacement dates for public holidays, [`oeschgen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oeschgen.yml), stations from the same PDF
+- Staffelbach: rules from the 2027 waste calendar PDF, times and stations from the legend of the 2026 calendar, [`staffelbach.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/staffelbach.yml)
+- Tegerfelden: rules from the PDFs "Entsorgungsdaten 2027" and "Abfuhrdaten Grüngut 2027", [`tegerfelden.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/tegerfelden.yml), stations from the same PDF
+- Uerkheim: rules from the 2027 waste calendar PDF, Christmas trees from a notice on the website, [`uerkheim.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/uerkheim.yml), stations from the same PDF
+- Tägerig: rules from the 2027 waste calendar PDF, [`taegerig.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/taegerig.yml), stations from the website
+- Schneisingen: rules from the i-web table and rule texts on the website, [`schneisingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/schneisingen.yml), stations from the website
+- Beinwil (Freiamt): rules per route from the 2027 waste calendar PDF (scan), [`beinwil-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/beinwil-ag.yml), stations from the same PDF
+- Bünzen: rules from the 2027 waste calendar PDF, small bulky goods from the waste regulations, [`buenzen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buenzen.yml), stations from the same PDF
+- Buttwil: rules from the 2027 waste calendar PDF (scan), [`buttwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buttwil.yml), stations from the website
+- Büttikon: rules from the 2027 waste calendar PDF, paper only until summer 2027, [`buettikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buettikon.yml), stations from the same PDF
+- Buchberg: rules from the 2027 waste plan PDF (`buchberg.ch/public/upload/assets/1071/Entsorgungsplan_2027.pdf`; `robots.txt` blocks ClaudeBot, download it manually), [`buchberg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buchberg.yml), stations from the same PDF
+- Gächlingen: rules from the 2027 village calendar PDF and the corrections of the municipality (gaechlingen.ch), [`gaechlingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/gaechlingen.yml), stations from the 2027 waste leaflet
+- Hallau: rules from the 2027 waste calendar PDF, [`hallau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hallau.yml), stations from the same PDF; hazardous waste date from the leaflet of the Interkantonales Labor
+- Oberhallau: rules from the 2027 waste calendar and leaflet PDF, [`oberhallau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberhallau.yml), stations from the same PDF; green waste and cardboard are drop-off dates
+- Thayngen: rules from the 2027 waste calendar PDFs (Thayngen/Barzheim, Unterer Reiat), checked against the ICS files in `thayngen.ch/fileadmin/kalender/`, [`thayngen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/thayngen.yml), stations from the website
+- Wilchingen: rules from the graphical 2027 calendar PDF (areas Wilchingen and Osterfingen), [`wilchingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wilchingen.yml), stations from the waste leaflet; hazardous waste date from the leaflet of the Interkantonales Labor
+- Gansingen: rules from the 2027 waste plan PDF, [`gansingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/gansingen.yml), stations from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)

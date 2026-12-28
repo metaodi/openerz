@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"buenzen",5624,"Abfallsammelstelle beim alten Feuerwehrmagazin",True,True,True,False,True,,,,,,,,"Glas, Konservendosen, Aluminium und Altöl (max. 10 Liter). Bauschutt und Altmetall nur an den Annahmetagen (siehe Kalender)"
+"buenzen",5624,"Sammelstelle beim Volg",False,False,False,True,,,,,,True,,,"Textilcontainer, PET-Flaschen und Nespresso-Kapseln"

@@ -1,0 +1,59 @@
+region: duerrenaesch
+name: Dürrenäsch
+canton: AG
+bfs: 4134
+zip: 5724
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Dürrenäsch, Bezirk Kulm.
+# Quelle: Entsorgungskalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.duerrenaesch.ch/public/upload/assets/481/Entsorgungskalender%202027%20.pdf
+# Kehricht jeden Donnerstag, Fr 7.5. statt Auffahrt.
+# Grüngut von Februar bis Dezember jeden zweiten Donnerstag, im November eine zusätzliche Abfuhr (11.11.).
+# Sperrgut und Karton werden nicht abgeholt, nur Annahme bei der Sammelstelle Lindhübelstrasse.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07  # Fr, statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Bis 8.00 Uhr bereitstellen"
+
+  organic:
+    - schedule:
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-04
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+      description: "Ab 7.00 Uhr, in Rollcontainern (140 oder 240 l) mit Jahresvignette, keine Küchenabfälle"
+
+  paper:
+    - schedule:
+        - 2027-02-12
+        - 2027-05-21
+        - 2027-08-20
+        - 2027-11-19
+      description: "Bis 12.00 Uhr bereitstellen, ohne Karton, gebündelt oder in angeschriebenen Containern"

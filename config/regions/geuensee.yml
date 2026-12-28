@@ -1,0 +1,107 @@
+region: geuensee
+name: Geuensee
+canton: LU
+bfs: 1085
+area_label: "Siedlungsgebiet (inkl. Krumbach Dorf) oder Aussentour"
+places: [Krumbach]
+zip: 6232
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungsplan 2027, https://www.geuensee.ch/mm/Entsorgungsplan_2027.pdf
+# und https://www.geuensee.ch/abfallentsorgung (dort: Aussentour in den geraden Kalenderwochen).
+# Verschiebungen im Siedlungsgebiet laut Plan: 29.3. -> 30.3., 17.5. -> 18.5., 1.11. -> 2.11.
+# Grüngut nur im Siedlungsgebiet (keine Aussentour), Mi 26.5. statt Fronleichnam.
+# Nicht übernommen: Christbaum-Sammelplatz ab Januar 2027 (steht nicht im Plan 2027).
+collections:
+  waste:
+    - area: Siedlungsgebiet
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude: [holidays]
+      description: "Kehricht und Sperrgut, ab 07.00 Uhr"
+    - area: Aussentour
+      schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-18 # Pfingstmontag
+        - 2027-05-31
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-02 # Allerheiligen
+        - 2027-11-15
+        - 2027-11-29
+        - 2027-12-13
+        - 2027-12-27
+      description: "Kehricht und Sperrgut, ab 07.00 Uhr"
+
+  organic:
+    - area: Siedlungsgebiet
+      schedule:
+        - 2027-01-21
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-26 # Mittwoch vor Fronleichnam
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-16
+      description: "Ab 07.00 Uhr, Grüngutcontainer mit Chip"
+    - schedule:
+        - 2027-12-27
+      station: "Aussenfläche altes Schulhaus"
+      description: "Christbaum-Sammelplatz, offen vom 27.12.2027 bis 6.1.2028"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-22
+        - 2027-04-19
+        - 2027-10-18
+        - 2027-11-15
+      description: "Anmeldung bis am Donnerstag davor, www.geuensee.ch/haeckseldienst"
+
+  special:
+    - schedule:
+        - 2027-04-17
+      station: "Littau"
+      description: "Giftsammlung des Kantons Luzern in Littau"
+    - schedule:
+        - 2027-04-24
+      station: "Sempach"
+      description: "Giftsammlung des Kantons Luzern in Sempach"
+    - schedule:
+        - 2027-09-18
+      station: "Sursee"
+      description: "Giftsammlung des Kantons Luzern in Sursee"

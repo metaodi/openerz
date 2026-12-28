@@ -5,6 +5,47 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `alberswil` in Lucerne for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `ballwil` in Lucerne for 2027 based on the table on the website and rules from the PDF calendar, with 2 collection stations
+- New region `bueron` in Lucerne for 2027 based on the lists of dates on the website, with 1 collection station
+- New region `dagmersellen` in Lucerne for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `egolzwil` in Lucerne for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `ermensee` in Lucerne for 2027 based on the table on the website and rules, with 3 collection stations
+- New region `escholzmatt-marbach` in Lucerne for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `ettiswil` in Lucerne for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `fischbach-lu` in Lucerne for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `geuensee` in Lucerne for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `grossdietwil` in Lucerne for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `hergiswil-lu` in Lucerne for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `hildisrieden` in Lucerne for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `rain` in Lucerne for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `ruswil` in Lucerne for 2027 based on the table on the website, with 4 collection stations
+- New region `schlierbach` in Lucerne for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `triengen` in Lucerne for 2027 based on rules from the PDF calendar, with 8 collection stations
+- New region `willisau` in Lucerne for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `buchberg` in Schaffhausen for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `gaechlingen` in Schaffhausen for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `hallau` in Schaffhausen for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `oberhallau` in Schaffhausen for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `thayngen` in Schaffhausen for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `wilchingen` in Schaffhausen for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `gansingen` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `buettikon` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `buttwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `buenzen` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `beinwil-ag` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `schneisingen` in Aargau for 2027 based on rules from the website, with 2 collection stations
+- New region `taegerig` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `uerkheim` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `tegerfelden` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `staffelbach` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `oeschgen` in Aargau for 2027 based on rules from the undated waste plan PDF, with 3 collection stations
+- New region `muelligen` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `zetzwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `wittnau` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `duerrenaesch` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `schmiedrued` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `birrwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `wohlenschwil` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
 - New region `fischbach-goeslikon` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `holderbank-ag` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station

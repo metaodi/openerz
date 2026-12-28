@@ -1,0 +1,66 @@
+region: zetzwil
+name: Zetzwil
+canton: AG
+bfs: 4147
+zip: 5732
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Zetzwil, Bezirk Kulm.
+# Quelle: Abfallkalender 2027 (Text-PDF, 2 Seiten, von Hand geladen: robots.txt der Website sperrt KI-Crawler)
+#   https://www.zetzwil.ch/public/upload/assets/1099/Abfallkalender%202027.pdf
+# Kehricht jeden Montag, nach Ostern und Pfingsten am Mittwoch. Weitere Ausnahmen nennt der Kalender nicht.
+# Sperrgut geht mit der 110-Liter-/Sperrgutmarke mit dem Kehricht.
+# Papier und Karton werden nicht abgeholt, nur Entsorgungsplatz Birrwilerstrasse.
+collections:
+  waste:
+    - schedule: &montag
+        - weekly every Monday
+        - 2027-03-31  # Mi, statt Ostermontag
+        - 2027-05-19  # Mi, statt Pfingstmontag
+      exclude: &feiertage
+        - 2027-03-29
+        - 2027-05-17
+      description: "Um 7.00 Uhr bereitstellen"
+
+  bulky_goods:
+    - schedule: *montag
+      exclude: *feiertage
+      description: "Sperrgut mit roter Gebührenmarke (110 Liter/Sperrgut) mit dem Kehricht, um 7.00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-20
+        - 2027-08-03
+        - 2027-08-17
+        - 2027-09-07
+        - 2027-09-14
+        - 2027-09-28
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-02
+        - 2027-11-23
+        - 2027-12-07
+      description: "Ab 7.00 Uhr, in zugelassenen Containern (140 oder 240 l) mit Jahresvignette"
+
+  chipping_service:
+    - schedule:
+        - 2027-02-26
+        - 2027-04-09
+        - 2027-10-08
+        - 2027-11-19
+      description: "Ab 8.00 Uhr, Anmeldung bei der Gemeinde bis Mittwoch 16.00 Uhr, Häckselgut wird nicht mitgenommen"
