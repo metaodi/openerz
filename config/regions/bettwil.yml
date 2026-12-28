@@ -1,0 +1,85 @@
+region: bettwil
+name: Bettwil
+canton: AG
+bfs: 4227
+zip: 5618
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bettwil, Bezirk Muri.
+# Quelle: Entsorgungsplan 2027 (PDF, 2 Seiten, Scan ohne Text)
+#   https://www.bettwil.ch/public/upload/assets/4436/Entsorgungsplan%202027.pdf?fp=1
+# Kehricht alle zwei Wochen am Mittwoch, statt Mariä Empfängnis (8.12.) am Donnerstag 9.12.
+# Eisen- und Elektroschrott, Steingut und Altöl: Annahme beim Bauamtsmagazin am Termin (9.00-10.30 Uhr) und am Vorabend
+# (17.00-18.00 Uhr), im Oktober ohne Eisen- und Elektroschrott.
+# "Wangenhölzli" (samstags) sind die Öffnungstage der Kompostieranlage in Fahrwangen, nicht erfasst.
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-11-24
+        - 2027-12-09  # statt Mi 8.12.
+        - 2027-12-22
+      description: "Ab 13.00 Uhr. Erst am Abfuhrtag gut sichtbar bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-11-24
+        - 2027-12-09  # statt Mi 8.12.
+        - 2027-12-22
+      description: "Mit dem Kehricht ab 13.00 Uhr, mit Marke, max. 25 kg"
+
+  organic:
+    - schedule:
+        - 2027-01-09
+      description: "Weihnachtsbäume"
+    - schedule:
+        - 2027-01-12
+        - 2027-02-09
+        - every 2 weeks on Tuesday starting 2027-03-09 until 2027-12-14
+      description: "Ab 7.00 Uhr, mit Grüngutvignette"
+
+  paper: &papier
+    - schedule:
+        - 2027-01-11
+        - 2027-03-01
+        - 2027-04-26
+        - 2027-06-21
+        - 2027-08-16
+        - 2027-10-11
+        - 2027-12-06
+      description: "Papier- und Kartonabfuhr ab 13.00 Uhr"
+
+  cardboard: *papier
+
+  metal:
+    - schedule:
+        - 2027-04-14
+      station: "Bauamtsmagazin"
+      description: "Annahme von Eisenschrott, 17.00-18.00 Uhr"
+    - schedule:
+        - 2027-04-15
+      station: "Bauamtsmagazin"
+      description: "Annahme von Eisenschrott, 9.00-10.30 Uhr"
+
+  special:
+    - schedule:
+        - 2027-04-14
+      station: "Bauamtsmagazin"
+      description: "Annahme von Elektroschrott, 17.00-18.00 Uhr"
+    - schedule:
+        - 2027-04-15
+      station: "Bauamtsmagazin"
+      description: "Annahme von Elektroschrott, 9.00-10.30 Uhr"
+
+  incombustibles:
+    - schedule:
+        - 2027-04-14
+        - 2027-10-13
+      station: "Bauamtsmagazin"
+      description: "Annahme von Steingut (Ziegelreste, Tontöpfe, Gartenplatten) und Altöl, 17.00-18.00 Uhr"
+    - schedule:
+        - 2027-04-15
+        - 2027-10-14
+      station: "Bauamtsmagazin"
+      description: "Annahme von Steingut (Ziegelreste, Tontöpfe, Gartenplatten) und Altöl, 9.00-10.30 Uhr"

@@ -6,11 +6,11 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 349 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 350 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon, Berikon,
-  Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bottenwil, Bremgarten, Brugg, Buchs, Bünzen, Büttikon, Buttwil,
-  Dintikon, Dürrenäsch, Eggenwil, Egliswil, Ehrendingen, Endingen, Ennetbaden, Erlinsbach, Fahrwangen,
+  Bettwil, Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bottenwil, Bremgarten, Brugg, Buchs, Bünzen, Büttikon,
+  Buttwil, Dintikon, Dürrenäsch, Eggenwil, Egliswil, Ehrendingen, Endingen, Ennetbaden, Erlinsbach, Fahrwangen,
   Fischbach-Göslikon, Fislisbach, Gansingen, Gebenstorf, Geltwil, Gipf-Oberfrick, Gontenschwil, Hägglingen,
   Hirschthal, Holderbank (AG), Hunzenschwil, Jonen, Kaiseraugst, Killwangen, Klingnau, Koblenz, Kölliken, Künten,
   Laufenburg, Leuggern, Leutwil, Mägenwil, Meisterschwanden, Mellingen, Menziken, Merenschwand, Möhlin,

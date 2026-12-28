@@ -723,6 +723,7 @@ docs/**/*.quarto_ipynb
 !csv/obermumpf/obermumpf_stationen.csv
 !csv/eggenwil/eggenwil_stationen.csv
 !csv/leutwil/leutwil_stationen.csv
+!csv/bettwil/bettwil_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv

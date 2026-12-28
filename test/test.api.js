@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(879);
-            response.result.result.length.should.equal(879);
+            response.result._metadata.total_count.should.equal(880);
+            response.result.result.length.should.equal(880);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -315,6 +315,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bettingen',
                 'bettlach',
                 'bettwiesen',
+                'bettwil',
                 'bever',
                 'biasca',
                 'biberstein',
