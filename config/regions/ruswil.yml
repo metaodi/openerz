@@ -1,0 +1,23 @@
+region: ruswil
+name: Ruswil
+canton: LU
+bfs: 1098
+area_label: "Ruswil, Sigigen, Buholz, Werthenstein (Teil der Gemeinde Ruswil), Ziswil (nur Papier), Aussentouren (nur Kehricht)"
+places: [Sigigen, Buholz, Ziswil]
+zip: 6017
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-28
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/ruswil.csv
+
+# Alle Termine kommen aus der Tabelle https://www.ruswil.ch/abfalldaten (ruswil.py).
+# Die Kartonabfuhr für das Gewerbe wird nicht übernommen. Eine Grüngutabfuhr gibt es nicht
+# (Grüngut wird bei der ARA Ruswil oder im Sammelhof Grindel abgegeben).
+collections:
+  waste: ~
+  cardboard: ~
+  paper: ~
+  organic: ~
+  chipping_service: ~

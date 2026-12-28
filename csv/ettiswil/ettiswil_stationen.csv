@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"ettiswil",6218,"Sammelstelle Parkplatz Arnet",True,True,True,True,True,False,False,False,False,True,True,,"Gemeindesammelstelle, Parkplatz Arnet, Ettiswil (auch Nespresso-Kapseln)"
+"ettiswil",6217,"Sammelstelle Gütschhalle",False,True,True,True,True,False,False,False,False,True,True,,"Parkplatz Gütschhalle, Kottwil"
+"ettiswil",6218,"Textilcontainer Bühlmatt",False,False,False,True,False,False,False,False,False,False,False,,"Bühlmatt, Ettiswil"
+"ettiswil",6218,"Heer Recycling & Schrott",False,False,True,False,,True,,,,,,,"Sagimatt 26, 6218 Ettiswil (Alteisen und Metalle, privater Betrieb)"

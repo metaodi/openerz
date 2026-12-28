@@ -1,0 +1,109 @@
+region: ettiswil
+name: Ettiswil
+canton: LU
+bfs: 1128
+area_label: "Kehricht: Dorf oder Aussentour"
+places: [Kottwil]
+zip: 6218
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ettiswil (mit Kottwil), Bezirk Willisau, Verband GALL. Quellen:
+#   Entsorgungskalender 2027 (Text-PDF, 1 Seite)
+#     https://ettiswil.ch/entsorgungskalender-2027/
+#     https://ettiswil.ch/wp-content/uploads/2026/12/Entsorgungskalender-2027.pdf
+#   Infoblatt zur Entsorgung https://ettiswil.ch/wp-content/uploads/2026/12/Infoblatt-zur-Entsorgung.pdf
+#   Stationen: https://ettiswil.ch/infrastruktur-sicherheit/abfall/
+# Kehricht: jeden Mittwoch, Aussentour alle zwei Wochen in den ungeraden Kalenderwochen ab 6.1.2027
+# (bis 2026 gerade Wochen; die Abfall-Seite der Gemeinde nennt noch die alte Parität).
+# Der Mittwoch 8.12. (Mariä Empfängnis) wird für beide Touren auf Montag 6.12. vorverschoben.
+# Welche Adressen zur Aussentour gehören, ist nicht publiziert.
+# Laubsammlung: zweimal im November, Termine erst im November-Mobile (nicht erfasst).
+collections:
+  waste:
+    - area: Dorf
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement: &ersatz
+        Mariä Empfängnis: 2027-12-06
+    - area: Aussentour
+      schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-31
+      holiday_replacement: *ersatz
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-01-29
+        - 2027-02-19
+        - 2027-03-12
+        - 2027-04-02
+        - 2027-04-23
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-06-04
+        - 2027-06-18
+        - 2027-07-02
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-10-22
+        - 2027-11-05
+        - 2027-11-26
+        - 2027-12-17
+
+  paper:
+    - schedule:
+        - 2027-01-28
+        - 2027-03-25
+        - 2027-05-20
+        - 2027-07-29
+        - 2027-09-23
+        - 2027-12-02
+
+  cardboard:
+    - schedule:
+        - 2027-01-25
+        - 2027-02-22
+        - 2027-03-22
+        - 2027-04-26
+        - 2027-05-31
+        - 2027-06-28
+        - 2027-07-26
+        - 2027-08-30
+        - 2027-09-27
+        - 2027-10-25
+        - 2027-11-29
+        - 2027-12-27
+      station: Werkhof Ettiswil
+      description: Karton selbst in den Container beim Werkhof bringen, 07.30 bis 12.00 Uhr
+
+  chipping_service:
+    - schedule:
+        - 2027-03-30
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-02
+      description: Häckselgut ab 07.30 Uhr sichtbar am Strassen- oder Gartenrand bereitstellen, ohne Anmeldung
+
+  special:
+    - schedule:
+        - 2027-04-17
+      station: Littau, Werkhof Zimmeregg
+      description: "Giftsammlung in Littau, Werkhof Zimmeregg, 09.00 bis 12.00 Uhr"
+    - schedule:
+        - 2027-04-24
+      station: Sempach, Seevogtey
+      description: "Giftsammlung in Sempach, Seevogtey, 09.00 bis 12.00 Uhr"
+    - schedule:
+        - 2027-09-18
+      station: Sursee, Martignyplatz
+      description: "Giftsammlung in Sursee, Martignyplatz, 09.00 bis 12.00 Uhr"
+
+exclude:
+  - holidays

@@ -1,0 +1,109 @@
+---
+# Quelle: https://www.grossdietwil.ch/verwaltung/entsorgung/
+# Kalender: https://www.grossdietwil.ch/wp-content/uploads/2026/11/Abfallkalender2027_Grossdietwil-1.pdf
+# Korrektur der Verschiebedaten (Auffahrt 8.5., Fronleichnam 29.5.):
+# https://www.grossdietwil.ch/abfallkalender-falsche-verschiebedaten/
+# Das PDF nennt irrtümlich 15.5. (für 13.5.) und 5.6. (für 3.6.): am 13.5. und 3.6. wird regulär gesammelt.
+region: grossdietwil
+name: Grossdietwil
+canton: LU
+bfs: 1131
+area_label: Dorf und Aussensammeltouren
+places: [Eppenwil, Erpolingen]
+zip: 6146
+start_date: '2027-01-01'
+end_date: '2027-12-31'
+status: done
+
+collections:
+  waste:
+    - area: Dorf
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-08
+        Fronleichnam: 2027-05-29
+      exclude:
+        - holidays
+    - area: Allmend, Erpolingen, Eppenwil, Tannen
+      schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-29
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+    - area: Turns, Stampfi
+      schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-08
+        - 2027-05-20
+        - 2027-06-03
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+
+  organic:
+    - area: Dorf
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24

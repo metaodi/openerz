@@ -1,0 +1,45 @@
+region: ballwil
+name: Ballwil
+canton: LU
+bfs: 1023
+area_label: "Siedlungsgebiet (Kehricht wöchentlich) und Aussentouren (Kehricht alle 2 Wochen)"
+zip: 6275
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/ballwil.csv
+
+# Grüngut, Christbäume, Papier und Karton sowie Häckseldienst kommen aus der Tabelle
+# https://www.ballwil.ch/abfalldaten (ballwil.py).
+# Der Kehricht fehlt in der Tabelle. Er stammt aus dem Entsorgungskalender 2027
+# (https://www.ballwil.ch/publikationen/301432, Download /_doc/7440379):
+# Siedlungsgebiet jeden Freitag, Aussentouren in den geraden Kalenderwochen ab dem 15.01.2027.
+# Verschiebungen gemäss Kalender, jeweils mit Aussentour: Fr 01.01. -> Mo 04.01., Fr 26.03. -> Sa 27.03.
+# Der Regeltext auf der Website (ungerade Wochen) und gall-lu.ch (Aussentour am Montag, ungerade Wochen)
+# geben noch den Stand 2026 oder früher wieder.
+collections:
+  organic: ~
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+
+  waste:
+    - area: Siedlungsgebiet
+      schedule:
+        - weekly every Friday
+        - 2027-01-04
+        - 2027-03-27
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag
+    - area: Aussentouren
+      schedule:
+        # ab 01.01.2027 (ausgeschlossen), also 15.01., 29.01., ... = gerade Kalenderwochen
+        - every other Friday
+        - 2027-01-04
+        - 2027-03-27
+      exclude:
+        - 2027-01-01 # Neujahr
+        - 2027-03-26 # Karfreitag

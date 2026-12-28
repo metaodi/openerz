@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"ballwil",6275,"Sammelstelle Kieswerk Morgenhalde",False,True,True,False,True,False,False,False,False,False,False,False,"Morgenhalde 1.4, 6275 Ballwil (Mo-Fr 7.30-18.00, Sa 9.00-12.00 Uhr)"
+"ballwil",6280,"Sammelstelle Leisibach Entsorgung AG",False,True,True,True,True,True,False,False,False,True,True,False,"Nunwilstrasse 40, 6280 Hochdorf (Mo-Fr 7.15-12.00 und 13.00-17.15, Sa 7.45-15.00 Uhr)"
