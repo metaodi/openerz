@@ -24,6 +24,7 @@ csv/**/*.ics
 !csv/belp/belp_stationen.csv
 !csv/birmensdorf/birmensdorf_stationen.csv
 !csv/dietikon/dietikon_stationen.csv
+!csv/reichenburg/reichenburg_stationen.csv
 !csv/wohlen-ag/wohlen-ag_stationen.csv
 !csv/buelach/buelach_stationen.csv
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv

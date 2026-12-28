@@ -1,0 +1,66 @@
+region: reichenburg
+name: Reichenburg
+canton: SZ
+bfs: 1345
+zip: 8864
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Reichenburg (Kanton Schwyz, Bezirk March), Abfuhr durch den Zweckverband Abfallentsorgung March (ZAM).
+# Quelle: Entsorgungsmerkblatt 2027 mit Entsorgungskalender (Seite 2)
+# https://www.reichenburg.ch/public/upload/assets/3568/Entsorgungsmerkblatt%202027.pdf?fp=2
+# (reichenburg.ch sperrt die Cloud-Umgebung, das PDF muss von Hand geladen werden)
+# Abgleich für Grüngut, Christbäume, Metall und Grubengut: https://z-a-m.ch/reichenburg/ (ohne Kehricht).
+#
+# Kehricht und Sperrgut am Donnerstag, nach Auffahrt und Fronleichnam am Freitag (7.5., 28.5.). Am Do 29.4. ist im
+# Kalender kein Kehricht eingetragen, obwohl kein Feiertag ist (vermutlich vergessen): der Quelle folgend ausgelassen.
+# Grüngut am Montag, nach Pfingstmontag am Dienstag 18.5.; an Ostermontag und Allerheiligen kein Ersatz.
+# Der 31.5. fehlt im Merkblatt, steht aber bei z-a-m.ch: aufgenommen.
+# Altpapier wird ab 2027 nicht mehr abgeholt, keine Kartonabfuhr. Häckseldienst ohne Termine.
+# Metall und Grubengut: Abgabetage (Samstag) bei der Sammelstelle Bahnhof.
+collections:
+  waste:
+    - &kehricht
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next friday
+      exclude: [holidays, 2027-04-29]
+
+  bulky_goods:
+    - *kehricht
+
+  organic:
+    - schedule:
+        - 2027-01-11
+      description: nur Christbäume
+    - schedule:
+        - 2027-01-18
+        - 2027-02-08
+        - 2027-03-08
+        - 2027-03-22
+        - every Monday from 2027-04-05 until 2027-11-15
+        - 2027-12-13
+      holiday_replacement:
+        default: none
+        Pfingstmontag: next day
+
+  metal:
+    - schedule:
+        - 2027-03-20
+        - 2027-06-19
+        - 2027-09-11
+        - 2027-12-11
+      description: "Annahme Alteisen und Metall bei der Sammelstelle Bahnhof, Samstag 9.00-12.00 Uhr"
+
+  incombustibles:
+    - schedule:
+        - 2027-03-13
+        - 2027-06-12
+        - 2027-09-04
+        - 2027-12-04
+      description: "Annahme Grubengut (Steine, Erde, Fensterglas, Blumentöpfe) bei der Sammelstelle Bahnhof, Samstag 9.00-12.00 Uhr"
+
+# Feiertage im Kanton Schwyz
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
