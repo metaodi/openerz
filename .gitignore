@@ -734,3 +734,4 @@ docs/**/*.quarto_ipynb
 !csv/ruswil/ruswil_stationen.csv
 !csv/rain/rain_stationen.csv
 !csv/ettiswil/ettiswil_stationen.csv
+!csv/willisau/willisau_stationen.csv
