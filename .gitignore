@@ -742,3 +742,4 @@ docs/**/*.quarto_ipynb
 !csv/dagmersellen/dagmersellen_stationen.csv
 !csv/schlierbach/schlierbach_stationen.csv
 !csv/alberswil/alberswil_stationen.csv
+!csv/egolzwil/egolzwil_stationen.csv
