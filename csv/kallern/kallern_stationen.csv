@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"kallern",5625,"Sammelstelle beim Schulhaus",True,True,True,True,True,False,False,False,False,False,False,False,"Altglas, Altöl, Blech und Altkleider. Mo-Sa 7.00-12.00 und 13.00-20.00 Uhr, Sonn- und Feiertage geschlossen"
+"kallern",5625,"Grüngutannahme Kallererstrasse",False,False,False,False,False,False,False,False,True,False,False,False,"Kallererstrasse 1. Kostenlose Grüngutabgabe Mo-Sa 7.00-12.00 und 13.00-20.00 Uhr, Sonn- und Feiertage geschlossen"

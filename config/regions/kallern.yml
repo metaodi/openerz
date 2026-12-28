@@ -1,0 +1,68 @@
+region: kallern
+name: Kallern
+canton: AG
+bfs: 4233
+# Feiertage wie im Kalender der Gemeinde beschriftet (Bezirk Muri)
+holidays: [Neujahr, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Fronleichnam,
+           Nationalfeiertag, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag]
+zip: 5625
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kallern, Bezirk Muri.
+# Quelle: «Wichtige Termine 2027» (Text-PDF, 2 Seiten)
+# https://www.kallern.ch/sites/default/files/2026-11/2027%20Wichtige%20Termine.pdf
+# (über https://www.kallern.ch/informationen/wichtige-termine-und-informationen-2027)
+# Kehricht: alle zwei Wochen am Mittwoch ab 6.1., Ausnahme Di 7.12. statt Mi 8.12. (Mariä Empfängnis).
+# Kleinsperrgut geht laut Abfallreglement (§ 17, § 18) mit dem Kehricht mit:
+# https://www.kallern.ch/sites/default/files/2024-01/2010_Abfallreglement%20Stand%2001_2024%20ohne%20PET.pdf
+# Das «Christbaumwerfen» am 2.1. ist ein Anlass, keine Abfuhr.
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-31
+        - 2027-12-07  # Di statt Mi 8.12. (Mariä Empfängnis)
+      exclude:
+        - 2027-12-08
+      description: "Vor 7.00 Uhr bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-31
+        - 2027-12-07
+      exclude:
+        - 2027-12-08
+      description: "Kleinsperrgut mit Gebührenmarke (max. 100x50x50 cm, 25 kg), zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-06-07
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-08
+      description: "Ab 8.00 Uhr, gebündelt oder in Säcken/Kübeln (keine Container, keine losen Haufen)"
+
+  paper:
+    - schedule:
+        - 2027-04-29
+        - 2027-04-30
+        - 2027-09-16
+        - 2027-09-17
+      description: "Altpapier, Bringsammlung"
+
+  metal:
+    - schedule:
+        - 2027-10-20
+        - 2027-10-21
+        - 2027-10-22
+      description: "Alteisen, Bringsammlung"
+
+  special:
+    - schedule:
+        - 2027-10-20
+        - 2027-10-21
+        - 2027-10-22
+      description: "Elektroschrott, Bringsammlung"
