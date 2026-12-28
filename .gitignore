@@ -317,6 +317,7 @@ docs/**/*.quarto_ipynb
 !csv/neerach/neerach_stationen.csv
 !csv/niederhasli/niederhasli_stationen.csv
 !csv/niederweningen/niederweningen_stationen.csv
+!csv/oberweningen/oberweningen_stationen.csv
 !csv/regensdorf/regensdorf_stationen.csv
 !csv/schleinikon/schleinikon_stationen.csv
 !csv/stadel/stadel_stationen.csv

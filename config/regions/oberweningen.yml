@@ -1,0 +1,78 @@
+region: oberweningen
+name: Oberweningen
+canton: ZH
+bfs: 93
+zip: 8165
+# Quelle: gemeinsamer Abfallkalender 2027 von Schöfflisdorf und Oberweningen (PDF)
+# https://www.oberweningen.ch/_doc/7377337, https://www.oberweningen.ch/publikationen/652726
+# Sammelstellen: https://www.oberweningen.ch/abfallorte
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  # Kehricht jeden Mittwoch, Sperrgut mit der Kehrichtabfuhr (2027 fällt kein Feiertag auf einen Mittwoch)
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+
+  # Grüngut: Dienstag, ab 23.2. wöchentlich bis 23.11., im Winter einzelne Daten
+  organic:
+    - schedule:
+        - 2027-01-26
+        - 2027-02-09
+        - every Tuesday from 2027-02-23 until 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+    - schedule:
+        - 2027-01-05
+        - 2027-01-12
+      description: Christbäume
+
+  paper:
+    - schedule:
+        - 2027-02-25
+        - 2027-06-10
+        - 2027-08-12
+        - 2027-10-21
+        - 2027-12-09
+
+  cardboard:
+    - schedule:
+        - 2027-02-04
+        - 2027-04-01
+        - 2027-06-03
+        - 2027-08-05
+        - 2027-10-07
+        - 2027-12-02
+
+  chipping_service:
+    - schedule:
+        - 2027-04-07
+        - 2027-04-08
+        - 2027-11-10
+        - 2027-11-11
+      description: Anmeldung im Mitteilungsblatt oder mit separatem Flugblatt
+
+  # Sonderabfall: darf in allen vier Gemeinden abgegeben werden
+  special:
+    - schedule:
+        - 2027-02-09
+      station: "Kiesplatz Gemeindehaus Niederweningen"
+      description: "08:00-11:30 Uhr"
+    - schedule:
+        - 2027-05-19
+      station: "Gemeindehausplatz Schleinikon"
+      description: "10:30-12:30 Uhr"
+    - schedule:
+        - 2027-09-22
+      station: "Werkhof Schöfflisdorf"
+      description: "10:30-12:30 Uhr"
+    - schedule:
+        - 2027-10-30
+      station: "Werkhof Schöfflisdorf"
+      description: "08:00-11:30 Uhr"
