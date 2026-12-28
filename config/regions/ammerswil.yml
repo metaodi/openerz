@@ -1,0 +1,53 @@
+region: ammerswil
+name: Ammerswil
+canton: AG
+bfs: 4191
+# Feiertage, die der Kalender der Gemeinde markiert (ohne Fronleichnam und Allerheiligen)
+holidays: [Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Nationalfeiertag, Weihnachten, Stephanstag]
+zip: 5600
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Ammerswil, Bezirk Lenzburg.
+# Quelle: Faltblatt «Abfallentsorgung 2027» (PDF, Raster mit Symbolen auf Seite 2), verlinkt auf
+# https://ammerswil.ch/informationen/entsorgung
+# Kontrolle: https://ammerswil.ch/share/AmmerswilKalender.ics. Dem ICS fehlen Kehricht 29.12., Grüngut 12.3. und
+# 31.12. sowie Häckseldienst 4.11.; massgebend ist das Faltblatt.
+# Kehricht: jeden Mittwoch. Grüngut: Freitag, Januar/Februar/Dezember 14-täglich, Do 25.3. statt Karfreitag.
+# Sperrgut geht mit dem Hausmüll. Papier und Karton nur beim Werkhof (keine Abfuhr).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bis 10.00 Uhr bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Zusammen mit dem Hausmüll, mit Sperrgutmarke, bis 10.00 Uhr bereitstellen"
+
+  organic:
+    - schedule:
+        - every 2 weeks on Friday starting 2027-01-08 until 2027-02-19
+        - weekly every Friday from 2027-03-05 until 2027-11-26
+        - 2027-03-25  # statt Karfreitag
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
+      exclude:
+        - 2027-03-26
+      description: "Biogene Abfälle nur in Normcontainern, Strauchschnitt zusätzlich in Bündeln, bis 10.00 Uhr bereitstellen"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-01
+        - 2027-11-04
+      description: "Häckseldienst: bis 15 Minuten kostenlos (2x jährlich), pro 30 Minuten Fr. 50"
+
+  metal:
+    - schedule:
+        - 2027-06-12
+        - 2027-12-04
+      station: "Werkhof, Teuftelstrasse 2"
+      description: "Alteisensammlung beim Werkhof"
