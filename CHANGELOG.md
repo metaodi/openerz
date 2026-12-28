@@ -5,6 +5,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `alpthal` in Schwyz for 2027 based on rules from the website, with 2 collection stations
+- New region `altendorf` in Schwyz for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `einsiedeln` in Schwyz for 2027 based on rules from the PDF leaflets and the website (11 areas), with 13 collection stations
+- New region `oberiberg` in Schwyz for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `reichenburg` in Schwyz for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `schuebelbach` (with Buttikon and Siebnen) in Schwyz for 2027 based on the i-web table and rules, with 5 collection stations
+- New region `tuggen` in Schwyz for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `wangen-sz` (with Nuolen and Siebnen-Wangen) in Schwyz for 2027 based on rules from the ICS files, with 5 collection stations
 - New region `quarten` in St. Gallen for 2027 based on rules from the PDF calendar, with 7 collection stations
 - New region `moenthal` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `hellikon` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
