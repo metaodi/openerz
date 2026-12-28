@@ -1,0 +1,55 @@
+region: moenthal
+name: Mönthal
+canton: AG
+bfs: 4106
+zip: 5237
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Mönthal, Bezirk Brugg.
+# Quellen:
+#   Abfallkalender (9 Seiten, Januar 2027)
+#     https://www.moenthal.ch/sites/default/files/2026-12/Abfallkalender.pdf
+#   Mitteilungsblatt Nr. 12 vom 17.12.2026 (Grüngut und Christbäume Januar 2027, Papier und Alteisen)
+#     https://www.moenthal.ch/sites/default/files/2026-12/Mitteilungsblatt%20Dezember.pdf
+# Kehricht und Kleinsperrgut jeden Mittwoch. 2027 fällt kein Aargauer Feiertag auf einen Mittwoch,
+# eine Verschiebungsregel nennt der Abfallkalender nicht.
+# Grüngut: laut Abfallkalender alle zwei Wochen am Freitag, die Daten stehen nur im Mitteilungsblatt.
+# Erfasst ist nur der publizierte 8.1., die weiteren Daten nachführen.
+# Christbäume: der Abfallkalender nennt den 8.1.2028 (ausserhalb des Zeitraums), der 9.1.2027 stammt aus
+# dem Mitteilungsblatt.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Kleinsperrgut bis 100x50x50 cm und 15 kg, mit gelber Gemeindesperrgutmarke, zusammen mit dem Kehricht"
+
+  paper:
+    - schedule:
+        - 2027-04-24
+        - 2027-10-23
+      description: "Sammlung durch die Dorfvereine, Papier und Karton separat bündeln"
+
+  cardboard:
+    - schedule:
+        - 2027-04-24
+        - 2027-10-23
+      description: "Sammlung durch die Dorfvereine, Karton separat vom Papier bündeln"
+
+  metal:
+    - schedule:
+        - 2027-04-24
+      description: "Alteisensammlung (rein metallische Gegenstände, kein Aluminium, keine Elektrogeräte)"
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: "Grüngutabfuhr ab 07.00 Uhr, gebührenpflichtig"
+    - schedule:
+        - 2027-01-09
+      description: "Christbäume ohne Schmuck in den Kipper beim Gemeindehaus (vor dem Feuerwehrlokal), 10.00-11.00 Uhr"

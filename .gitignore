@@ -735,6 +735,7 @@ docs/**/*.quarto_ipynb
 !csv/kallern/kallern_stationen.csv
 !csv/olsberg/olsberg_stationen.csv
 !csv/hellikon/hellikon_stationen.csv
+!csv/moenthal/moenthal_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
