@@ -732,3 +732,4 @@ docs/**/*.quarto_ipynb
 !csv/bergdietikon/bergdietikon_stationen.csv
 !csv/bueron/bueron_stationen.csv
 !csv/ruswil/ruswil_stationen.csv
+!csv/rain/rain_stationen.csv
