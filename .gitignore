@@ -648,6 +648,7 @@ docs/**/*.quarto_ipynb
 !csv/echallens/echallens_stationen.csv
 !csv/rupperswil/rupperswil_stationen.csv
 !csv/haegglingen/haegglingen_stationen.csv
+!csv/kallern/kallern_stationen.csv
 !csv/niederlenz/niederlenz_stationen.csv
 !csv/maegenwil/maegenwil_stationen.csv
 !csv/gipf-oberfrick/gipf-oberfrick_stationen.csv
