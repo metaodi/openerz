@@ -1,0 +1,23 @@
+region: alpthal
+name: Alpthal
+canton: SZ
+bfs: 1361
+zip: 8849
+start_date: 2026-12-31
+end_date: 2027-12-31
+status: done
+
+# Gemeinde Alpthal (Kanton Schwyz, Bezirk Schwyz).
+# Quelle: Regeltext auf https://www.alpthal.ch/abfallentsorgung (ohne Jahresangabe, kein Jahreskalender;
+# beim Jahresupdate die Website auf Änderungen prüfen).
+# Hauskehricht: wöchentlich am Freitag ab 07.00 Uhr, fällt der Freitag auf einen Feiertag, am Donnerstag.
+# start_date ist Do 31.12.2026, damit der Ersatztermin für Neujahr (Fr 1.1.2027) enthalten ist.
+# Sperrgut wird nicht gesammelt, Wertstoffe nur über die Sammelstellen (siehe Stationen).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement: previous day
+
+exclude:
+  - holidays
