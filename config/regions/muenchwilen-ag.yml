@@ -1,0 +1,45 @@
+region: muenchwilen-ag
+name: Münchwilen (AG)
+canton: AG
+bfs: 4172
+zip: 4333
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Münchwilen (AG), Bezirk Laufenburg.
+# Quelle: Entsorgungskalender 2027 (PDF, 4 Seiten)
+#   https://www.muenchwilen-ag.ch/public/upload/assets/2548/Entsorgungskalender%202027.pdf?fp=1
+# Kehricht donnerstags. An Feiertagen wird die Abfuhr verschoben, die Ersatztermine publiziert die Gemeinde erst später
+# (fricktal.info, Website). Auffahrt (6.5.) und Fronleichnam (27.5.) sind deshalb ohne Ersatztermin ausgenommen.
+# Grüngut wird nicht abgeholt, nur Annahme in der Mulde (siehe Stationen).
+exclude:
+  - 2027-05-06
+  - 2027-05-27
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      description: "Ab 7.00 Uhr am Abfuhrtag bereitstellen. Verschiebungen an Feiertagen publiziert die Gemeinde"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      description: "Mit dem Kehricht, mit Gebührenmarke. Kleinsperrgut max. 120 x 50 cm und 25 kg"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-08
+        - 2027-04-26
+        - 2027-06-21
+        - 2027-08-23
+        - 2027-10-18
+        - 2027-12-13
+      description: "Ab 7.00 Uhr gebündelt am Sammelpunkt des Hauskehrichts bereitstellen"
+
+  cardboard: *papier
+
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: "Weihnachtsbäume, ab 7.00 Uhr am Sammelpunkt des Hauskehrichts bereitstellen"

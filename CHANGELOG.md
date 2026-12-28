@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `muenchwilen-ag` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - Column `naechste_pruefung` in `research/gemeinden.csv` with the date of the next check, `research_sources.py --faellig` selects (or lists with `--list`) the municipalities that are due
 - New region `alberswil` in Lucerne for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `ballwil` in Lucerne for 2027 based on the table on the website and rules from the PDF calendar, with 2 collection stations

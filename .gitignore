@@ -718,6 +718,7 @@ docs/**/*.quarto_ipynb
 !csv/buttwil/buttwil_stationen.csv
 !csv/buettikon/buettikon_stationen.csv
 !csv/gansingen/gansingen_stationen.csv
+!csv/muenchwilen-ag/muenchwilen-ag_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
