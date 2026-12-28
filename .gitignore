@@ -17,6 +17,7 @@ csv/**/*.ics
 !csv/neuenegg/neuenegg_stationen.csv
 !csv/adligenswil/adligenswil_stationen.csv
 !csv/adliswil/adliswil_stationen.csv
+!csv/altendorf/altendorf_stationen.csv
 !csv/bassersdorf/bassersdorf_stationen.csv
 !csv/baden/baden_stationen.csv
 !csv/bettingen/bettingen_stationen.csv
@@ -24,6 +25,7 @@ csv/**/*.ics
 !csv/belp/belp_stationen.csv
 !csv/birmensdorf/birmensdorf_stationen.csv
 !csv/dietikon/dietikon_stationen.csv
+!csv/reichenburg/reichenburg_stationen.csv
 !csv/wohlen-ag/wohlen-ag_stationen.csv
 !csv/buelach/buelach_stationen.csv
 !csv/buch-am-irchel/buch-am-irchel_stationen.csv
@@ -454,6 +456,7 @@ docs/**/*.quarto_ipynb
 !csv/rheinfelden/rheinfelden_stationen.csv
 !csv/hochdorf/hochdorf_stationen.csv
 !csv/lachen/lachen_stationen.csv
+!csv/tuggen/tuggen_stationen.csv
 !csv/prilly/prilly_stationen.csv
 !csv/ecublens-vd/ecublens-vd_stationen.csv
 !csv/lutry/lutry_stationen.csv
@@ -503,6 +506,7 @@ docs/**/*.quarto_ipynb
 !csv/flums/flums_stationen.csv
 !csv/mels/mels_stationen.csv
 !csv/sargans/sargans_stationen.csv
+!csv/quarten/quarten_stationen.csv
 !csv/eschenbach-sg/eschenbach-sg_stationen.csv
 !csv/thierachern/thierachern_stationen.csv
 !csv/bolligen/bolligen_stationen.csv
@@ -768,5 +772,9 @@ docs/**/*.quarto_ipynb
 !csv/wilchingen/wilchingen_stationen.csv
 !csv/buchberg/buchberg_stationen.csv
 !csv/hallau/hallau_stationen.csv
+!csv/oberiberg/oberiberg_stationen.csv
 !csv/oberhallau/oberhallau_stationen.csv
+!csv/alpthal/alpthal_stationen.csv
+!csv/einsiedeln/einsiedeln_stationen.csv
+!csv/schuebelbach/schuebelbach_stationen.csv
 !csv/wangen-sz/wangen-sz_stationen.csv
