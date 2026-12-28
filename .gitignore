@@ -733,6 +733,7 @@ docs/**/*.quarto_ipynb
 !csv/hallwil/hallwil_stationen.csv
 !csv/islisberg/islisberg_stationen.csv
 !csv/kallern/kallern_stationen.csv
+!csv/olsberg/olsberg_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv

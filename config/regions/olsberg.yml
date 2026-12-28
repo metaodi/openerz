@@ -1,0 +1,69 @@
+region: olsberg
+name: Olsberg
+canton: AG
+bfs: 4257
+zip: 4305
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Olsberg, Quelle: GAF Entsorgungs- und Recyclingkalender 2027 (Gemeindeverband Abfallbewirtschaftung unteres
+# Fricktal), https://www.olsberg.ch/sites/default/files/2026-12/GAF%20Kalender%202027.pdf
+# Kehricht jeweils Montag (Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5., Allerheiligen -> Di 2.11.), in die
+# Container bei den Sammelstellen. Grüngut jeweils Freitag (Neujahr -> Sa 2.1., Karfreitag -> Sa 27.3.),
+# Weihnachtsbäume am 8. und 15.1. mit der Grünabfuhr. Sperrgut wird nicht mit dem Kehricht, sondern 4x (Fr) abgeholt,
+# gleichentags Annahme Elektroschrott im Werkhof. Papier/Karton 3x (Di) als Sammlung, im Dezember Bringsystem
+# (Container Chillweg, Fr 3.12. bis Mo 6.12.). Kunststoff (gelbe Säcke): Container Etzmatt, keine Abfuhrtermine.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      exclude: [2027-03-29, 2027-05-17, 2027-11-01]
+      holiday_replacement: next day
+      description: "Hauskehricht in Säcken mit GAF-Vignetten, in die Container bei den Sammelstellen"
+  bulky_goods:
+    - schedule: &werkhoftage
+        - 2027-03-12
+        - 2027-06-04
+        - 2027-09-10
+        - 2027-12-03
+      description: "Sperrgut, gebührenpflichtig mit GAF-Vignetten, wird zu Hause abgeholt. Gut sichtbar bis spätestens 09.00 Uhr am Strassenrand bereitstellen"
+  special:
+    - schedule: *werkhoftage
+      station: "Sammelstelle Werkhof"
+      description: "Annahme Elektroschrott und Leuchtmittel im Werkhof, 15.00-16.30 Uhr"
+  organic:
+    - schedule:
+        - weekly every Friday
+      exclude: [2027-01-01, 2027-03-26]
+      holiday_replacement:
+        2027-01-01: 2027-01-02
+        2027-03-26: 2027-03-27
+      description: "Grüngutcontainer mit Datenträger (Chip), Weihnachtsbäume am 8. und 15.1. mit der Grünabfuhr, nur herausstellen, wenn sich die Leerung lohnt"
+  paper:
+    - schedule:
+        - 2027-03-09
+        - 2027-06-01
+        - 2027-09-07
+      description: "Papier gebündelt (kein Karton, nicht in Papiertaschen), bis 08.00 Uhr bereitstellen"
+    - schedule: &dezember
+        - 2027-12-03
+        - 2027-12-04
+        - 2027-12-05
+        - 2027-12-06
+      station: "Chillweg (bei der Schule)"
+      description: "Bringsammlung Papier und Karton: Container am Chillweg, von Freitag 3.12. 14.00 Uhr bis Montag 6.12. 11.00 Uhr"
+  cardboard:
+    - schedule:
+        - 2027-03-09
+        - 2027-06-01
+        - 2027-09-07
+      description: "Karton gebündelt (kein Papier), bis 08.00 Uhr bereitstellen"
+    - schedule: *dezember
+      station: "Chillweg (bei der Schule)"
+      description: "Bringsammlung Papier und Karton: Container am Chillweg, von Freitag 3.12. 14.00 Uhr bis Montag 6.12. 11.00 Uhr"
+  chipping_service:
+    - schedule:
+        - 2027-03-19
+        - 2027-10-22
+      description: "Häckseldienst, gebührenpflichtig (GAF-Vignetten), Anmeldung bis 3 Arbeitstage vorher bei Kämpfer Forst GmbH (www.kaempferforst.ch, 078 224 49 51), Bereitstellung bis 07.00 Uhr"
