@@ -19,10 +19,11 @@ status: done
 # Engelweihe (14.9.); diese stehen als Ausnahme mit Ersatzdatum bei den betroffenen Gebieten.
 # Kehricht: Verschiebung auf den Mittwoch; Montag -> Dienstag und dann auch die Dienstagstour -> Mittwoch;
 # Freitag -> Donnerstag. Grüngut: Mittwoch -> Freitag, Freitag -> Mittwoch.
+# Sperrgut: mit jeder normalen Kehrichtabfuhr, gleiche Termine wie Kehricht.
 # Trachslau: kein Grüngut erfasst (Wochentag laut Quellen nicht eindeutig).
 
 collections:
-  waste:
+  waste: &waste
     - area: "Dorfkern und Zürichstrasse"
       zip: 8840
       schedule:
@@ -155,6 +156,9 @@ collections:
       holiday_replacement: previous day
       exclude:
         - holidays
+
+  # Sperrgut (bis 25 kg, max. 150 x 70 x 70 cm) wird mit jeder Kehrichtabfuhr mitgenommen («Güsel»)
+  bulky_goods: *waste
 
   organic:
     - area: "Dorfkern und Zürichstrasse"
