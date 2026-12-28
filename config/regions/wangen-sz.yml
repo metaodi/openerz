@@ -1,0 +1,61 @@
+region: wangen-sz
+name: Wangen (SZ)
+canton: SZ
+bfs: 1349
+area_label: "Wangen, Nuolen und Siebnen-Wangen"
+places: [Nuolen, Siebnen-Wangen]
+zip: 8855
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wangen (Kanton Schwyz, Bezirk March) mit Nuolen und Siebnen-Wangen,
+# Abfuhr durch den Zweckverband Abfallentsorgung March (ZAM).
+# Quelle: zwei ICS-Dateien der Gemeinde (https://www.wangensz.ch/), von Hand heruntergeladen (die Website lässt
+# die Cloud-Umgebung nicht zu), Stand 7.12.2026: "Grüngut und Abfallentsorgung Wangen 2027" und
+# "Altpapiersammlung Wangen 2027". Fürs Jahresupdate müssen die ICS wieder von Hand geladen werden.
+#
+# Gebiete: wangen-nuolen (Wangen und Nuolen) und siebnen-wangen. Hauskehricht und Grüngut gelten für die ganze
+# Gemeinde (ohne Gebiet). Altpapier: die Sammlungen für die ganze Gemeinde stehen in beiden Gebieten,
+# Siebnen-Wangen hat zwei zusätzliche.
+#
+# Hauskehricht: Montag und Donnerstag. Die fünf Feiertage an diesen Tagen fallen laut ICS ohne Ersatz aus.
+# Grüngut: Freitag, ab 2.4. wöchentlich bis 19.11. Christbäume: Freitag 8.1.
+# Karton: in den ICS 2027 nicht enthalten (2026 gemäss Merkblatt zusammen mit dem Papier), deshalb nicht erfasst.
+# Sperrgut: nicht in den ICS genannt, deshalb nicht erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: nur Christbäume
+    - schedule:
+        - 2027-01-22
+        - 2027-02-12
+        - 2027-03-05
+        - 2027-03-12
+        - every Friday from 2027-04-02 until 2027-11-19
+        - 2027-12-17
+
+  paper:
+    - area: wangen-nuolen
+      schedule: &ganze_gemeinde
+        - 2027-02-06
+        - 2027-04-24
+        - 2027-07-03
+        - 2027-09-25
+        - 2027-11-20
+    - area: siebnen-wangen
+      schedule: *ganze_gemeinde
+    - area: siebnen-wangen
+      schedule:
+        - 2027-01-23
+        - 2027-06-12
+
+# Feiertage im Kanton Schwyz
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
