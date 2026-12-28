@@ -1,0 +1,45 @@
+---
+region: ermensee
+name: Ermensee
+canton: LU
+bfs: 1025
+area_label: "Siedlungsgebiet"
+zip: 6294
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/ermensee.csv
+
+# Grüngut, Papier und Karton, Häckseldienst und Entsorgungstag (Alteisen und Sperrgut) kommen aus der
+# Tabelle https://www.ermensee.ch/abfallsammlungen (ermensee.py).
+# Christbäume: Anlass "Christbaumentsorgis 2027" https://www.ermensee.ch/_rte/anlass/7360105
+# (fehlt in der Tabelle). Grüngut kommt deshalb aus Tabelle und Regel (source_types in ermensee.py).
+# Kehricht: Siedlungsgebiet jeden Montag (https://www.ermensee.ch/_rte/regelmaessigeranlass/833).
+# Die Aussentour (alle 2 Wochen) ist nicht erfasst: https://www.gall-lu.ch/gemeinden/ermensee/ nennt
+# "gerade Wochen" (Stand 2026), wegen der 53. Kalenderwoche 2026 kann der Rhythmus 2027 umgekehrt sein,
+# und eine Gemeindequelle für 2027 fehlt.
+# Für 2027 sind noch keine Verschiebedaten publiziert: Ostermontag, Pfingstmontag und Allerheiligen
+# sind ohne Ersatz ausgeschlossen. Die Gemeinde meldet Verschiebungen kurzfristig unter
+# https://www.ermensee.ch/aktuellesinformationen (2026: Samstag vor Ostern bzw. Pfingsten).
+collections:
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  metal: ~
+  bulky_goods: ~
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: "Christbäume, Abgabe bei der Halle Elmiger (Aargauerstrasse), 18.00-21.00 Uhr"
+
+  waste:
+    - area: Siedlungsgebiet
+      schedule:
+        - weekly every Monday
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+        - 2027-11-01 # Allerheiligen

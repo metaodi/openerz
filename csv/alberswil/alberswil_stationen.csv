@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"alberswil",6248,"Sammelstelle beim Gemeindemagazin",True,True,True,False,True,,,,,,True,,"Gemeindemagazin, 6248 Alberswil (Glas, Altöl, Aluminium, Konservendosen, Kleinbatterien)"
+"alberswil",6218,"Werkhof Ettiswil (Kartonsammlung)",False,False,False,False,,,,True,,,,,"Werkhof Ettiswil, 6218 Ettiswil; Karton am letzten Montag im Monat, 09.00-11.00 Uhr"

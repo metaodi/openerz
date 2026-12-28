@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"rain",6026,"Entsorgungsstelle Schulhaus Petermann",False,True,True,True,True,False,True,False,False,True,False,False,"Dorfstrasse 20, beim Schulhaus Petermann. Mo-Fr 07.30-17.00 Uhr, an Feiertagen geschlossen. Altpapier (kein Karton), Glas, PET-Getränkeflaschen, Aludosen und Weissblech, Textilien und Schuhe"
+"rain",6026,"Entsorgungsstelle Oberbürgle",True,True,True,True,True,True,True,True,True,True,True,True,"Oberbürgle 5, ca. 500 m nach der Dorfausfahrt Richtung Eschenbach. Mi 13.30-17.00, Fr 16.00-18.00, Sa 08.00-12.00 Uhr; an Feiertagen und am Samstag vor Ostern geschlossen. Betrieb: Leisibach Entsorgungs AG"

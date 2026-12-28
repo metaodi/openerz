@@ -1,0 +1,116 @@
+region: schlierbach
+name: Schlierbach
+canton: LU
+bfs: 1100
+area_label: Siedlungsgebiet oder Aussentour Butterberg
+zip: 6231
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Jahreskalender 2027» (PDF), verlinkt auf https://www.schlierbach.ch/verwaltung/entsorgung
+# https://www.schlierbach.ch/files/pdf1/schlierbach_jahreskalender-2027.pdf, am gerenderten Bild abgelesen.
+# - Kehricht montags; Aussentour Butterberg alle 14 Tage (gerade Wochen).
+#   Verschiebungen: 29.03. -> 30.03., 17.05. -> 18.05., 01.11. -> 02.11.
+# - Grüngut donnerstags (Fr 28.05. statt Fronleichnam). «Grüngut + Butterberg» bedient auch Butterberg,
+#   «Grüngut» nur das Siedlungsgebiet.
+# - Der Kalender schreibt «Butterberg», das Infoschreiben 2026 «Buttenberg».
+# - Papier- und Kartonsammlungen sind nicht publiziert.
+collections:
+  waste:
+    - area: "Siedlungsgebiet"
+      schedule:
+        - weekly every Monday
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-11-02
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-11-01
+      description: "Wöchentlich am Montag"
+    - area: "Aussentour Butterberg"
+      schedule:
+        - every 2 weeks on Monday starting 2027-01-11
+        - 2027-05-18
+        - 2027-11-02
+      exclude:
+        - 2027-05-17
+        - 2027-11-01
+      description: "Alle 14 Tage am Montag (gerade Wochen)"
+
+  organic:
+    - area: "Siedlungsgebiet"
+      schedule:
+        - 2027-01-21
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-08
+        - 2027-04-15
+        - 2027-04-22
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-20
+        - 2027-05-28
+        - 2027-06-03
+        - 2027-06-10
+        - 2027-06-17
+        - 2027-06-24
+        - 2027-07-01
+        - 2027-07-08
+        - 2027-07-15
+        - 2027-07-22
+        - 2027-07-29
+        - 2027-08-05
+        - 2027-08-12
+        - 2027-08-19
+        - 2027-08-26
+        - 2027-09-02
+        - 2027-09-09
+        - 2027-09-16
+        - 2027-09-23
+        - 2027-09-30
+        - 2027-10-07
+        - 2027-10-14
+        - 2027-10-21
+        - 2027-10-28
+        - 2027-11-04
+        - 2027-11-11
+        - 2027-11-18
+        - 2027-11-25
+        - 2027-12-02
+        - 2027-12-16
+    - area: "Aussentour Butterberg"
+      schedule:
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-28
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-16
+    - schedule:
+        - 2027-01-07
+        - 2027-01-14
+      description: "Entsorgung Weihnachtsbäume, bis 7.00 Uhr bereitstellen"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-01
+        - 2027-10-28
+      description: "Häckseldienst"

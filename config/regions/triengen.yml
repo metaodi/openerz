@@ -1,0 +1,185 @@
+region: triengen
+name: Triengen
+canton: LU
+bfs: 1104
+area_label: Triengen/Kulmerau, Winikon oder Wilihof, je mit Aussengebieten
+places: [Kulmerau, Wilihof, Winikon]
+zip: 6234
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen (verlinkt auf https://www.triengen.ch/verwabfall):
+# - «Entsorgungskalender 2027» (https://www.triengen.ch/_doc/7319521): Abfuhrtage, Verschiebungen,
+#   Aussentouren, Papier und Karton, Sammelstellen.
+# - «Jahreskalender 2027» Triengen (/_doc/7319524), Winikon (/_doc/7319527), Wilihof (/_doc/7319530):
+#   Kehrichttermine, am gerenderten Bild geprüft.
+# - Triengen, Kulmerau und Winikon freitags, Wilihof montags. Aussentouren alle 14 Tage.
+# - Am Fr 01.01.2027 zeigt kein Kalender eine Abfuhr, ein Ersatz ist nicht publiziert.
+# - Papier und Karton Wilihof: Der Flyer nennt Fr 26.03. (Karfreitag). Die Gemeinde korrigiert auf
+#   https://www.triengen.ch/verwabfall: Die Sammlung ist am Fr 26.02.2027.
+# - Für Grüngut ist kein Sammeltermin publiziert (Abgabe bei Hug & Wüest, siehe Stationen).
+collections:
+  organic: ~
+  chipping_service: ~
+
+  waste:
+    - area: "Triengen und Kulmerau"
+      schedule:
+        - weekly every Friday
+        - 2027-03-27
+        - 2027-05-08
+        - 2027-05-29
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+        - 2027-05-07
+        - 2027-05-28
+      description: "Siedlungsgebiet, wöchentlich am Freitag"
+    - area: "Aussentour Kulmerau/Triengen (Burg, Wellnau, Moosgrund)"
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-15
+        - 2027-03-27
+        - 2027-05-08
+      exclude:
+        - 2027-03-26
+        - 2027-05-07
+      description: "Aussengebiet, alle 14 Tage am Freitag (gerade Wochen)"
+    - area: "Aussentour Triengen (Feld, Marchstein, Schäracher)"
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-08
+        - 2027-05-29
+      exclude:
+        - 2027-05-28
+      description: "Aussengebiet, alle 14 Tage am Freitag (ungerade Wochen)"
+    - area: "Winikon"
+      schedule:
+        - weekly every Friday
+        - 2027-03-27
+        - 2027-05-08
+        - 2027-05-29
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+        - 2027-05-07
+        - 2027-05-28
+      description: "Siedlungsgebiet, wöchentlich am Freitag"
+    - area: "Winikon Aussengebiete"
+      schedule:
+        - every 2 weeks on Friday starting 2027-01-08
+        - 2027-05-29
+      exclude:
+        - 2027-05-28
+      description: "Alle 14 Tage am Freitag (ungerade Wochen)"
+    - area: "Wilihof"
+      schedule:
+        - weekly every Monday
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-11-02
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-11-01
+      description: "Siedlungsgebiet, wöchentlich am Montag"
+    - area: "Wilihof Aussengebiete"
+      schedule:
+        - every 2 weeks on Monday starting 2027-01-11
+        - 2027-05-18
+        - 2027-11-02
+      exclude:
+        - 2027-05-17
+        - 2027-11-01
+      description: "Inkl. Ruetsche, Eige und Dieboldswil, alle 14 Tage am Montag (gerade Wochen)"
+
+  paper:
+    - area: "Triengen und Kulmerau"
+      schedule:
+        - 2027-01-02
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-06-26
+        - 2027-09-04
+        - 2027-11-06
+    - area: "Aussentour Kulmerau/Triengen (Burg, Wellnau, Moosgrund)"
+      schedule:
+        - 2027-01-02
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-06-26
+        - 2027-09-04
+        - 2027-11-06
+    - area: "Aussentour Triengen (Feld, Marchstein, Schäracher)"
+      schedule:
+        - 2027-01-02
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-06-26
+        - 2027-09-04
+        - 2027-11-06
+    - area: "Winikon"
+      schedule:
+        - 2027-03-09
+        - 2027-06-29
+        - 2027-10-26
+    - area: "Winikon Aussengebiete"
+      schedule:
+        - 2027-03-09
+        - 2027-06-29
+        - 2027-10-26
+    - area: "Wilihof"
+      schedule:
+        - 2027-02-26
+        - 2027-06-11
+        - 2027-10-22
+    - area: "Wilihof Aussengebiete"
+      schedule:
+        - 2027-02-26
+        - 2027-06-11
+        - 2027-10-22
+
+  cardboard:
+    - area: "Triengen und Kulmerau"
+      schedule:
+        - 2027-01-02
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-06-26
+        - 2027-09-04
+        - 2027-11-06
+    - area: "Aussentour Kulmerau/Triengen (Burg, Wellnau, Moosgrund)"
+      schedule:
+        - 2027-01-02
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-06-26
+        - 2027-09-04
+        - 2027-11-06
+    - area: "Aussentour Triengen (Feld, Marchstein, Schäracher)"
+      schedule:
+        - 2027-01-02
+        - 2027-03-06
+        - 2027-05-01
+        - 2027-06-26
+        - 2027-09-04
+        - 2027-11-06
+    - area: "Winikon"
+      schedule:
+        - 2027-03-09
+        - 2027-06-29
+        - 2027-10-26
+    - area: "Winikon Aussengebiete"
+      schedule:
+        - 2027-03-09
+        - 2027-06-29
+        - 2027-10-26
+    - area: "Wilihof"
+      schedule:
+        - 2027-02-26
+        - 2027-06-11
+        - 2027-10-22
+    - area: "Wilihof Aussengebiete"
+      schedule:
+        - 2027-02-26
+        - 2027-06-11
+        - 2027-10-22

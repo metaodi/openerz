@@ -1,0 +1,106 @@
+region: escholzmatt-marbach
+name: Escholzmatt-Marbach
+canton: LU
+bfs: 1010
+area_label: "Escholzmatt, Wiggen, Marbach, Lehn"
+places: [Escholzmatt, Wiggen, Marbach, Lehn]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Escholzmatt-Marbach (Kanton Luzern, Bezirk Entlebuch)
+# Quelle: Merkblatt «Kehrichtabfuhr 2027» vom 4.12.2026
+# https://www.escholzmatt-marbach.ch/wp-content/uploads/2026/12/Merkblatt-Kehrichtabfuhr-2027.pdf
+# Seite: https://www.escholzmatt-marbach.ch/wirtschaft-wohnen/umwelt-energie-verkehr/entsorgung/
+# Kehricht: Montag (Lehn: Dienstag); Verschiebungen auf Dienstag bzw. beim Nikolaustag auf Samstag
+# gelten laut Merkblatt für «Escholzmatt und Marbach» (Wiggen gehört zu Escholzmatt), nicht für das Lehn.
+# Grüngut: Donnerstag entlang der Kehrichtroute (mit Vignette), März bis November wöchentlich.
+# Januar, Februar und Dezember 1x pro Monat: Daten nicht publiziert, deshalb nicht erfasst.
+# Papier/Karton Escholzmatt: letzter Freitag im Monat (Bringsammlung). Das Merkblatt nennt «Montag, 2. April»;
+# der 2.4.2027 ist ein Freitag (so auch im Veranstaltungskalender 2027).
+# https://www.escholzmatt-marbach.ch/wp-content/uploads/2026/12/Veranstaltungskalender_2027.pdf
+# Wiggen: Papier/Karton während den Öffnungszeiten im privaten Sammelhof Egghus (siehe Sammelstellen).
+collections:
+  waste:
+    - area: Escholzmatt
+      schedule: &monday
+        - weekly every Monday
+        - 2027-12-04   # Samstag statt 6.12. (Nikolaustag)
+      exclude: &monday_exclude
+        - holidays
+        - 2027-12-06
+      holiday_replacement: next day
+      description: Kehricht und Sperrgut mit Gebührenmarken, bis 7.15 Uhr bereitstellen
+    - area: Wiggen
+      schedule: *monday
+      exclude: *monday_exclude
+      holiday_replacement: next day
+      description: Kehricht und Sperrgut mit Gebührenmarken, bis 7.15 Uhr bereitstellen
+    - area: Marbach
+      schedule: *monday
+      exclude: *monday_exclude
+      holiday_replacement: next day
+      description: Kehricht und Sperrgut mit Gebührenmarken, bis 7.15 Uhr bereitstellen
+    - area: Lehn
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+      description: Kehricht und Sperrgut mit Gebührenmarken, bis 7.15 Uhr bereitstellen
+
+  organic:
+    - schedule:
+        - weekly every Thursday from March until end of November
+      exclude:
+        - holidays
+      holiday_replacement: previous day
+      description: Grüngut mit Vignette, entlang der Kehrichtsammelroute
+
+  paper:
+    - area: Escholzmatt
+      schedule: &paper_escholzmatt
+        - 2027-01-29
+        - 2027-02-26
+        - 2027-04-02   # statt Karfreitag, 26.3.
+        - 2027-04-30
+        - 2027-05-28
+        - 2027-06-25
+        - 2027-07-30
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-10-29
+        - 2027-11-26
+        - 2027-12-27   # Montag statt Freitag, 24.12.
+      station: Werkhof Ebnet, Escholzmatt
+      description: Bringsammlung, 13.00-17.00 Uhr
+    - area: Marbach
+      schedule: &paper_marbach
+        - 2027-04-01
+        - 2027-09-23
+      station: Dorfparkplatz Marbach
+      description: Bringsammlung, 13.00-18.00 Uhr
+
+  cardboard:
+    - area: Escholzmatt
+      schedule: *paper_escholzmatt
+      station: Werkhof Ebnet, Escholzmatt
+      description: Bringsammlung, 13.00-17.00 Uhr
+    - area: Marbach
+      schedule: *paper_marbach
+      station: Dorfparkplatz Marbach
+      description: Bringsammlung, 13.00-18.00 Uhr
+
+  # Giftsammlungen des Kantons gemäss Merkblatt, 9.00-12.00 Uhr
+  special:
+    - schedule:
+        - 2027-04-17
+      station: "Werkhof Zimmeregg, Littau"
+      description: "Giftsammlung des Kantons Luzern, 9.00-12.00 Uhr"
+    - schedule:
+        - 2027-04-24
+      station: "Seevogtey, Sempach"
+      description: "Giftsammlung des Kantons Luzern, 9.00-12.00 Uhr"
+    - schedule:
+        - 2027-09-18
+      station: "Martignyplatz, Sursee"
+      description: "Giftsammlung des Kantons Luzern, 9.00-12.00 Uhr"

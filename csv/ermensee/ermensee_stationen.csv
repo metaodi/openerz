@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"ermensee",6294,"Kleidersammelbehälter Bahnhof / Richenseerstrasse",False,False,False,True,False,False,False,False,False,False,False,False,"Beim Bahnhof und Ecke Richenseerstrasse, 6294 Ermensee (Tell-Tex)"
+"ermensee",6285,"Sammelstelle Hitzkirch",True,True,True,True,True,True,True,True,True,True,True,False,"Bahnhofstrasse 55, 6285 Hitzkirch (Mo und Mi 13.30-17.30 Uhr, Sa 8.00-11.30 Uhr)"
+"ermensee",6280,"Regionale Sammelstelle Hochdorf",True,True,True,True,True,True,True,True,False,True,True,False,"Nunwilstrasse 40, 6280 Hochdorf (Mo-Fr 7.15-12.00 und 13.00-17.15 Uhr, Sa 7.45-15.00 Uhr)"

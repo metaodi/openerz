@@ -1,0 +1,86 @@
+region: alberswil
+name: Alberswil
+canton: LU
+bfs: 1121
+area_label: Siedlungsgebiet und Aussentour (nur Kehricht)
+zip: 6248
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: "Terminkalender Abfallsammlungen 2027" der Gemeinde (Jahresraster, Termine nur als Farbe markiert)
+# https://www.alberswil.ch/wp-content/uploads/2026/11/Terminkalender-Abfallsammlung-2027.pdf
+# (verlinkt auf https://www.alberswil.ch/wirtschaft/entsorgung/)
+# Kehricht (hellblau) und Kehricht + Aussentour (dunkelblau) mittwochs, ab 07:00 Uhr.
+# Verschiebungen gemäss Kalender: Mi 03.02. -> Fr 05.02. (St. Blasius), Mi 08.12. -> Mo 06.12. (Mariä Empfängnis).
+# Am Mi 30.06. ist im Kalender kein Termin markiert (weder Siedlungsgebiet noch Aussentour), darum ausgelassen.
+collections:
+  waste:
+    - area: Siedlungsgebiet
+      schedule:
+        - weekly every Wednesday
+        - 2027-02-05
+        - 2027-12-06
+      exclude:
+        - 2027-02-03 # verschoben auf Fr 05.02.
+        - 2027-06-30 # im Kalender nicht markiert
+        - 2027-12-08 # Mariä Empfängnis, verschoben auf Mo 06.12.
+    - area: Aussentour
+      schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-01-29
+        - 2027-02-19
+        - 2027-03-12
+        - 2027-04-02
+        - 2027-04-23
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-06-04
+        - 2027-06-18
+        - 2027-07-02
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-10-22
+        - 2027-11-05
+        - 2027-11-26
+        - 2027-12-17
+
+  chipping_service:
+    - schedule:
+        - 2027-04-24
+        - 2027-08-28
+        - 2027-10-02
+        - 2027-11-06
