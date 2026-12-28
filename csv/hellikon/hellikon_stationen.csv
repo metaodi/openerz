@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hellikon",4316,"Entsorgungsplatz Schulstrasse",True,True,True,True,True,False,False,False,False,True,True,False,"Kiesplatz, Schulstrasse 17; Altglas, PET, Aluminium, Weissblech, Kaffeekapseln, Altöl, Batterien, Altkleider; Mo-Sa 07.00-12.00 und 13.00-19.00 Uhr, nur für Einwohner von Hellikon"
+"hellikon",4316,"Grüngutsammelstelle Werkhof",False,False,False,False,False,False,False,False,True,False,False,False,"Beim Gemeindewerkhof; Kleinmengen Astmaterial und Gartenabfälle; März bis Dezember dienstags 13.00-18.30 Uhr (Daten gemäss Abfallkalender)"
+"hellikon",4316,"Sammelstelle Mergelplatz",False,False,True,False,False,True,False,False,False,False,False,False,"Mergelplatz vis-à-vis Schulhaus; Altmetall, gratis, 2027 vom 13.-16.4. und 12.-15.10. (Di ab 14.00 bis Fr 12.00 Uhr)"
