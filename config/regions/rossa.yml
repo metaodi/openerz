@@ -1,7 +1,7 @@
 # CRER (Corporazione dei Comuni del Moesano), Kalender 2027:
 # https://www.crer.ch/images/Crer/calendari/calendario_2027.pdf
 # Der Kalender nennt keine Verschiebungen an Feiertagen, deshalb keine Ausnahmen.
-# Kehricht fehlt: die Titelseite nennt nur «Calanca», die Zuordnung zu dieser Gemeinde ist nicht belegt.
+# Kehricht: Zeile «Calanca» der Titelseite, gilt gemäss Entscheid vom 29.12.2026 für das ganze Tal (von CRER nicht bestätigt).
 # Papier: der Kalender 2027 nennt nur Termine von Januar bis April.
 region: rossa
 name: "Rossa"
@@ -16,6 +16,10 @@ end_date: 2027-12-31
 status: done
 
 collections:
+  waste:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-12-31
+        - every Friday from 2027-05-01 until 2027-10-31
   bulky_goods:
     - schedule:
         - 2027-05-15
