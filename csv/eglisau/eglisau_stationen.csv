@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"eglisau",8193,"Sammelstelle Stampfi",True,True,True,True,True,True,True,True,,True,True,,"Entsorgungsgebäude Stampfi (Areal der Kläranlage); Sa 9.00-11.30 und 13.00-15.00 Uhr (ohne Feiertage); Glas-, Alu-/Stahlblech- und Textilcontainer auch ausserhalb der Öffnungszeiten"
+"eglisau",8193,"Mobile Sammelstelle Seglingen",False,True,True,False,True,False,True,True,False,True,True,False,"Friedhof Eglisau; montags 8.30-17.30 Uhr (ohne Feiertage)"
+"eglisau",8193,"Mobile Sammelstelle Bahnhof",False,True,True,False,True,False,True,True,False,True,True,False,"Bahnhof Eglisau; dienstags 8.30-17.30 Uhr (ohne Feiertage)"
+"eglisau",8193,"Mobile Sammelstelle Stampfi",False,True,True,False,True,False,True,True,False,True,True,False,"Ende Werkgebäude, Stampfistrasse 43; mittwochs 8.30-17.30 Uhr (ohne Feiertage)"
+"eglisau",8193,"Mobile Sammelstelle altes Werkgebäude",False,True,True,False,True,False,True,True,False,True,True,False,"Stadtbergstrasse 9; mittwochs 8.30-17.30 Uhr (ohne Feiertage)"
+"eglisau",8193,"Mobile Sammelstelle Tössriederen",False,True,True,False,True,False,True,True,False,True,True,False,"Tössriederenstrasse 40; donnerstags 8.30-17.30 Uhr (ohne Feiertage)"
