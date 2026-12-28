@@ -1,0 +1,75 @@
+region: eggenwil
+name: Eggenwil
+canton: AG
+bfs: 4066
+zip: 5445
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Eggenwil, Bezirk Bremgarten.
+# Quelle: Abfall-Kalender 2027 mit Beiblatt "Grüngutabfuhrdaten 2027" (PDF, 6 Seiten)
+#   https://www.eggenwil.ch/public/upload/assets/5146/Abfall-Kalender%20inkl.%20Gr%C3%BCngutabfuhrdaten%20Eggenwil%202027.pdf?fp=1
+# Kehricht jeden Montag, "bei Feiertagen am darauffolgenden Werktag": Ostermontag -> 30.3., Pfingstmontag -> 18.5.,
+# Allerheiligen -> 2.11. Diese drei Daten sind aus der Regel abgeleitet, nicht einzeln publiziert.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+        - 2027-11-02  # statt Allerheiligen
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-11-01
+      description: "Ab 12.00 Uhr. Säcke mit Gebührenmarken am Strassenrand"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+        - 2027-03-30  # statt Ostermontag
+        - 2027-05-18  # statt Pfingstmontag
+        - 2027-11-02  # statt Allerheiligen
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-11-01
+      description: "Brennbares Sperrgut mit dem Kehricht, mit Gebührenmarken (max. 200 x 100 x 100 cm und 50 kg)"
+
+  organic:
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-12 until 2027-02-23
+        - every Tuesday from 2027-03-02 until 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+      description: "Vor 12.00 Uhr bereitstellen. Behälter mit Jahresvignette oder Gebührenmarke, Bündel mit Gebührenmarke"
+
+  chipping_service:
+    - schedule:
+        - 2027-03-13
+        - 2027-10-30
+      description: "Ab 8.00 Uhr, auf Anmeldung bei der Gemeindeverwaltung. Häckselgut muss zurückgenommen werden"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-06
+        - 2027-08-28
+      description: "Strassensammlung ab 8.00 Uhr. Papier und Karton getrennt gebündelt"
+    - schedule:
+        - 2027-01-09
+        - 2027-11-06
+      station: "Dorfplatz"
+      description: "Annahme beim Anhänger, 9.00-11.00 Uhr"
+    - schedule:
+        - 2027-06-04
+      station: "Dorfplatz"
+      description: "Annahme am Spezialsammelabend, 16.00-19.00 Uhr"
+
+  cardboard: *papier
+
+  special:
+    - schedule:
+        - 2027-06-04
+      station: "Dorfplatz"
+      description: "Spezialsammelabend 16.00-19.00 Uhr: Sonderabfälle, Elektro- und Elektronikgeräte, Leuchtmittel"

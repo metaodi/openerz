@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"eggenwil",5445,"Dorfplatz",True,True,True,True,True,False,False,False,False,False,True,False,"Montag-Freitag 7.00-12.00 und 13.00-20.00 Uhr, Samstag 7.00-12.00 und 13.00-18.00 Uhr, nicht an Sonn- und Feiertagen. Auch Alukapseln und Korkzapfen"
+"eggenwil",5445,"Bauamt",False,False,True,False,False,True,False,False,False,False,False,False,"Beim Gemeindehaus. Jeden ersten Montag im Monat 16.30-18.30 Uhr, sonst auf Voranmeldung. Alteisen bis 25 kg und mineralische Abfälle bis 0,1 m³"
