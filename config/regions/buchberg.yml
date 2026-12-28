@@ -1,0 +1,62 @@
+region: buchberg
+name: Buchberg
+canton: SH
+bfs: 2933
+zip: 8454
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Buchberg (Kanton Schaffhausen).
+# Quelle: Entsorgungsplan Buchberg 2027 (PDF)
+# https://www.buchberg.ch/public/upload/assets/1071/Entsorgungsplan_2027.pdf
+# Das PDF wird jährlich von Hand geladen: die robots.txt von buchberg.ch sperrt ClaudeBot.
+# Kehricht und Sperrgut jeweils Mittwoch, Verschiebedaten «keine».
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: Mit Sperrgutmarken, in Bündeln von max. 2 m und max. 30 kg
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - weekly every Tuesday from March until end of November
+        - 2027-12-07
+        - 2027-12-21
+
+  chipping_service:
+    - schedule:
+        - 2027-03-03
+        - 2027-03-04
+        - 2027-04-14
+        - 2027-04-15
+        - 2027-11-17
+        - 2027-11-18
+      description: Häckseltour (Mi.-Do.), Anmeldung mit dem Talon oder QR-Code des Häcksel-Flugblatts, Häufen bis Mittwoch 7 Uhr bereitlegen
+
+  paper:
+    - schedule:
+        - 2027-02-20
+        - 2027-04-10
+        - 2027-06-12
+        - 2027-08-21
+        - 2027-10-30
+        - 2027-12-18
+
+  special:
+    - schedule:
+        - 2027-08-26
+      description: Sonderabfälle, 17.00-18.00 Uhr, kostenlos, maximal 30 kg
+      station: "Entsorgungsgebäude Rüdlingen, Nackerstrasse 2, 8455 Rüdlingen"
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)

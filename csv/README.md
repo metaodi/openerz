@@ -115,6 +115,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bubikon`
     - `buch-am-irchel`
     - `buch-sh`
+    - `buchberg`
     - `buchegg`
     - `buchrain`
     - `buchs-ag`
@@ -257,6 +258,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `fuerstenau`
     - `fulenbach`
     - `gachnang`
+    - `gaechlingen`
     - `gais`
     - `gaiserwald`
     - `galgenen`
@@ -305,6 +307,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `haeggenschwil`
     - `haegglingen`
     - `hagenbuch`
+    - `hallau`
     - `hauptwil-gottshaus`
     - `haut-intyamon`
     - `hefenhofen`
@@ -528,6 +531,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberengstringen`
     - `oberentfelden`
     - `obergoesgen`
+    - `oberhallau`
     - `oberkirch`
     - `oberkulm`
     - `oberlunkhofen`
@@ -747,6 +751,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `thal`
     - `thalheim-an-der-thur`
     - `thalwil`
+    - `thayngen`
     - `thierachern`
     - `thun`
     - `thundorf`
@@ -845,6 +850,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wigoltingen`
     - `wil-sg`
     - `wil-zh`
+    - `wilchingen`
     - `wildhaus-alt-st-johann`
     - `wilen-tg`
     - `wileroltigen`
@@ -983,6 +989,7 @@ The collection stations must be available as CSV with the following structure:
     - `brugg`
     - `bubikon`
     - `buch-am-irchel`
+    - `buchberg`
     - `buchegg`
     - `buchrain`
     - `buchs-ag`
@@ -1104,6 +1111,7 @@ The collection stations must be available as CSV with the following structure:
     - `freienstein-teufen`
     - `fribourg`
     - `fulenbach`
+    - `gaechlingen`
     - `gais`
     - `gaiserwald`
     - `galgenen`
@@ -1148,6 +1156,7 @@ The collection stations must be available as CSV with the following structure:
     - `haeggenschwil`
     - `haegglingen`
     - `hagenbuch`
+    - `hallau`
     - `haut-intyamon`
     - `heiden`
     - `heimberg`
@@ -1339,6 +1348,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberengstringen`
     - `oberentfelden`
     - `obergoesgen`
+    - `oberhallau`
     - `oberkirch`
     - `oberkulm`
     - `oberlunkhofen`
@@ -1520,6 +1530,7 @@ The collection stations must be available as CSV with the following structure:
     - `teufen`
     - `thal`
     - `thalwil`
+    - `thayngen`
     - `thierachern`
     - `thun`
     - `thunstetten`
@@ -1604,6 +1615,7 @@ The collection stations must be available as CSV with the following structure:
     - `wiesendangen`
     - `wil-sg`
     - `wil-zh`
+    - `wilchingen`
     - `wildhaus-alt-st-johann`
     - `wilen-tg`
     - `willisau`
@@ -2719,6 +2731,12 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Bünzen: rules from the 2027 waste calendar PDF, small bulky goods from the waste regulations, [`buenzen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buenzen.yml), stations from the same PDF
 - Buttwil: rules from the 2027 waste calendar PDF (scan), [`buttwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buttwil.yml), stations from the website
 - Büttikon: rules from the 2027 waste calendar PDF, paper only until summer 2027, [`buettikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buettikon.yml), stations from the same PDF
+- Buchberg: rules from the 2027 waste plan PDF (`buchberg.ch/public/upload/assets/1071/Entsorgungsplan_2027.pdf`; `robots.txt` blocks ClaudeBot, download it manually), [`buchberg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/buchberg.yml), stations from the same PDF
+- Gächlingen: rules from the 2027 village calendar PDF and the corrections of the municipality (gaechlingen.ch), [`gaechlingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/gaechlingen.yml), stations from the 2027 waste leaflet
+- Hallau: rules from the 2027 waste calendar PDF, [`hallau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hallau.yml), stations from the same PDF; hazardous waste date from the leaflet of the Interkantonales Labor
+- Oberhallau: rules from the 2027 waste calendar and leaflet PDF, [`oberhallau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberhallau.yml), stations from the same PDF; green waste and cardboard are drop-off dates
+- Thayngen: rules from the 2027 waste calendar PDFs (Thayngen/Barzheim, Unterer Reiat), checked against the ICS files in `thayngen.ch/fileadmin/kalender/`, [`thayngen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/thayngen.yml), stations from the website
+- Wilchingen: rules from the graphical 2027 calendar PDF (areas Wilchingen and Osterfingen), [`wilchingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wilchingen.yml), stations from the waste leaflet; hazardous waste date from the leaflet of the Interkantonales Labor
 - Gansingen: rules from the 2027 waste plan PDF, [`gansingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/gansingen.yml), stations from the same PDF
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)

@@ -1,0 +1,38 @@
+region: hallau
+name: Hallau
+canton: SH
+bfs: 2971
+# Quelle: Abfallkalender 2027 (Stand 22.12.2026)
+# https://hallau.ch/CMS/get/file/54d13c9a-f6f4-4d2c-ade5-4c2db9bad239
+start_date: 2027-01-01
+end_date: 2027-12-31
+zip: 8215
+status: done
+
+collections:
+  # Kehricht jeden Freitag; Karfreitag wird am Donnerstag vorgeholt, Neujahr fällt aus
+  waste: &kehricht
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+      exclude: [holidays]
+
+  # Sperrgut wird mit dem Kehricht eingesammelt
+  bulky_goods: *kehricht
+
+  paper:
+    - schedule:
+        - 2027-03-06
+        - 2027-06-12
+        - 2027-09-11
+        - 2027-12-04
+
+  # Giftsammlung: Merkblatt des Interkantonalen Labors «Giftsammlungen im Kanton Schaffhausen, 2027 – 2029»
+  # (Stand Okt. 2026, Seite 2): https://wilchingen.ch/CMS/get/file/96c06f95-56b6-4418-b966-4f47f813f915
+  # Der Gemeindekalender nennt abweichend Di 14.9.
+  special:
+    - schedule:
+        - 2027-09-13
+      station: "Sammelplatz Wasserfallen, 17 bis 18 Uhr"

@@ -1,0 +1,77 @@
+region: wilchingen
+name: Wilchingen
+canton: SH
+bfs: 2974
+area_label: Ortsteile Wilchingen und Osterfingen (gleiche Termine)
+places: [Osterfingen]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wilchingen (mit Osterfingen), Kanton Schaffhausen.
+# Quelle: Kalender 2027 (grafisch, Termine aus den Symbolen abgelesen)
+# https://wilchingen.ch/CMS/get/file/68643e29-67ea-4934-8062-4219d843061f
+# Seite: https://wilchingen.ch/CMS/Webseite/x-2085007-DE.html
+# Abfallmerkblatt (Stand März 2024)
+# https://wilchingen.ch/CMS/get/file/c3825d5a-f8d6-4548-af21-7ca081d4e70e
+# Giftsammlungen im Kanton Schaffhausen 2027 (Interkantonales Labor)
+# https://wilchingen.ch/CMS/get/file/96c06f95-56b6-4418-b966-4f47f813f915
+# Alle 52 Mittwoche haben im Kalender ein Kehrichtsymbol, kein Feiertag fällt auf einen Mittwoch.
+# Kalender und Merkblatt gelten für die ganze Gemeinde ohne Unterscheidung der Ortsteile; die Termine
+# sind deshalb für die Gebiete wilchingen (PLZ 8217) und osterfingen (PLZ 8218) gleich (YAML-Anker).
+# PLZ gemäss amtlichem Ortschaftenverzeichnis (data.geo.admin.ch).
+# Die Öffnungssamstage des Entsorgungsplatzes Betten sind keine Sammeltermine (siehe Stationen).
+collections:
+  # Hauskehricht jeden Mittwochvormittag, bis 7.00 Uhr bereitstellen (6.1. bis 29.12.)
+  waste:
+    - area: wilchingen
+      zip: 8217
+      schedule: &waste
+        - every Wednesday from 2027-01-06 until 2027-12-29
+      exclude: [holidays]
+    - area: osterfingen
+      zip: 8218
+      schedule: *waste
+      exclude: [holidays]
+
+  bulky_goods:
+    - area: wilchingen
+      zip: 8217
+      schedule: &bulky
+        - 2027-05-12
+        - 2027-10-13
+    - area: osterfingen
+      zip: 8218
+      schedule: *bulky
+
+  # Altpapier und Karton: März TeeVau, September Pfadi
+  paper:
+    - area: wilchingen
+      zip: 8217
+      schedule: &paper
+        - 2027-03-20
+        - 2027-09-11
+    - area: osterfingen
+      zip: 8218
+      schedule: *paper
+
+  cardboard:
+    - area: wilchingen
+      zip: 8217
+      schedule: &cardboard
+        - 2027-03-20
+        - 2027-09-11
+    - area: osterfingen
+      zip: 8218
+      schedule: *cardboard
+
+  special:
+    - area: wilchingen
+      zip: 8217
+      schedule: &special
+        - 2027-07-06
+      description: "Giftsammlung 17.00 bis 18.00 Uhr, Entsorgungsplatz Betten"
+    - area: osterfingen
+      zip: 8218
+      schedule: *special
+      description: "Giftsammlung 17.00 bis 18.00 Uhr, Entsorgungsplatz Betten"

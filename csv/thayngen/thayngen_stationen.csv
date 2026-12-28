@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"thayngen",8240,"Weiherli",True,True,True,True,True,False,False,False,False,True,True,True,"Sammelstelle Weiherli, Barzheimerstrasse, 8240 Thayngen; auch Alu-Kaffeekapseln"
+"thayngen",8240,"Coop",False,True,False,True,False,False,False,False,False,False,True,True,"Sammelstelle Coop, Bahnhofstrasse, 8240 Thayngen"
+"thayngen",8242,"Bibern",True,True,True,True,True,False,False,False,False,False,True,True,"Sammelstelle beim Schlachthaus, Hauptstrasse, 8242 Bibern"
+"thayngen",8240,"Wippel",False,False,True,False,False,True,False,False,False,False,False,False,"Sammelstelle Wippel (Frei AG), Thayngen, kostenpflichtig; Mi 16:00-17:00, Sa 10:30-11:30 Uhr; auch Altholz, Bauschutt, Sperrgut und Leuchtstofflampen"

@@ -23,6 +23,12 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `schlierbach` in Lucerne for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `triengen` in Lucerne for 2027 based on rules from the PDF calendar, with 8 collection stations
 - New region `willisau` in Lucerne for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `buchberg` in Schaffhausen for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `gaechlingen` in Schaffhausen for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `hallau` in Schaffhausen for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `oberhallau` in Schaffhausen for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `thayngen` in Schaffhausen for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `wilchingen` in Schaffhausen for 2027 based on rules from the PDF calendar, with 4 collection stations
 - New region `gansingen` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `buettikon` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `buttwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station

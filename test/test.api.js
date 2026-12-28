@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(867);
-            response.result.result.length.should.equal(867);
+            response.result._metadata.total_count.should.equal(873);
+            response.result.result.length.should.equal(873);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -346,6 +346,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bubikon',
                 'buch-am-irchel',
                 'buch-sh',
+                'buchberg',
                 'buchegg',
                 'buchrain',
                 'buchs-ag',
@@ -488,6 +489,7 @@ describe('make sure the server is running (test.api)', function() {
                 'fuerstenau',
                 'fulenbach',
                 'gachnang',
+                'gaechlingen',
                 'gais',
                 'gaiserwald',
                 'galgenen',
@@ -536,6 +538,7 @@ describe('make sure the server is running (test.api)', function() {
                 'haeggenschwil',
                 'haegglingen',
                 'hagenbuch',
+                'hallau',
                 'hauptwil-gottshaus',
                 'haut-intyamon',
                 'hefenhofen',
@@ -759,6 +762,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberengstringen',
                 'oberentfelden',
                 'obergoesgen',
+                'oberhallau',
                 'oberkirch',
                 'oberkulm',
                 'oberlunkhofen',
@@ -978,6 +982,7 @@ describe('make sure the server is running (test.api)', function() {
                 'thal',
                 'thalheim-an-der-thur',
                 'thalwil',
+                'thayngen',
                 'thierachern',
                 'thun',
                 'thundorf',
@@ -1076,6 +1081,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wigoltingen',
                 'wil-sg',
                 'wil-zh',
+                'wilchingen',
                 'wildhaus-alt-st-johann',
                 'wilen-tg',
                 'wileroltigen',
