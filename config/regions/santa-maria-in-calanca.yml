@@ -1,0 +1,24 @@
+# CRER (Corporazione dei Comuni del Moesano), Kalender 2027:
+# https://www.crer.ch/images/Crer/calendari/calendario_2027.pdf
+# Der Kalender nennt keine Verschiebungen an Feiertagen, deshalb keine Ausnahmen.
+# Kehricht fehlt: die Titelseite nennt nur «Calanca», die Zuordnung zu dieser Gemeinde ist nicht belegt.
+region: santa-maria-in-calanca
+name: "Santa Maria in Calanca"
+canton: GR
+bfs: 3810
+# Feiertage gemäss Kalender (katholisches Moesano)
+holidays: ["Neujahr", "Heilige Drei Könige", "Josefstag", "Karfreitag", "Ostersonntag", "Ostermontag", "Auffahrt", "Pfingstsonntag", "Pfingstmontag", "Fronleichnam", "Nationalfeiertag", "Mariä Himmelfahrt", "Allerheiligen", "Mariä Empfängnis", "Weihnachten", "Stephanstag"]
+zip: 6541
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  bulky_goods:
+    - schedule:
+        - 2027-05-29
+        - 2027-09-11
+  special:
+    - station: "Piazzale dietro la Torre (13.00-13.30)"
+      schedule:
+        - 2027-03-09

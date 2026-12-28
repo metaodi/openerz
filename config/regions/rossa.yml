@@ -1,0 +1,32 @@
+# CRER (Corporazione dei Comuni del Moesano), Kalender 2027:
+# https://www.crer.ch/images/Crer/calendari/calendario_2027.pdf
+# Der Kalender nennt keine Verschiebungen an Feiertagen, deshalb keine Ausnahmen.
+# Kehricht fehlt: die Titelseite nennt nur «Calanca», die Zuordnung zu dieser Gemeinde ist nicht belegt.
+# Papier: der Kalender 2027 nennt nur Termine von Januar bis April.
+region: rossa
+name: "Rossa"
+canton: GR
+bfs: 3808
+places: ["Augio"]
+# Feiertage gemäss Kalender (katholisches Moesano)
+holidays: ["Neujahr", "Heilige Drei Könige", "Josefstag", "Karfreitag", "Ostersonntag", "Ostermontag", "Auffahrt", "Pfingstsonntag", "Pfingstmontag", "Fronleichnam", "Nationalfeiertag", "Mariä Himmelfahrt", "Allerheiligen", "Mariä Empfängnis", "Weihnachten", "Stephanstag"]
+zip: 6548
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  bulky_goods:
+    - schedule:
+        - 2027-05-15
+        - 2027-10-09
+  paper:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+  special:
+    - station: "Al Ponte (08.30-09.00)"
+      schedule:
+        - 2027-03-09

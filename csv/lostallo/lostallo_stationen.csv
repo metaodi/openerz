@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"lostallo",6558,"Centro di raccolta campo di calcio",True,True,True,True,True,,True,,,True,,,"Campo di calcio, Lostallo. Sempre aperto"
+"lostallo",6558,"Centro di raccolta Cabbiolo",True,True,True,,True,,True,,,True,,,"Zona industriale, Cabbiolo"
+"lostallo",6558,"Centro di raccolta Sorte",True,True,True,True,True,,,,,True,,,"Sorte"
+"lostallo",6558,"Discarica vegetali Lostallo",,,,,,,,,True,,,,"9 marzo - 26 ottobre: me 17.00-18.00, sa 11.30-12.00 e 17.00-18.00"

@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"calanca",6543,"Centro di raccolta Arvigo",True,True,True,True,True,,True,,,True,,,"Arvigo, parcheggio ponte"
+"calanca",6546,"Centro di raccolta Cauco",True,True,True,True,True,,True,,,True,,,"Cauco, al ponte"
+"calanca",6545,"Centro di raccolta Selma",True,True,True,True,True,,True,,,True,,,"Selma, zona teleferica"
