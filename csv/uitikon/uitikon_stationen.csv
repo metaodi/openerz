@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"uitikon",8142,"Sammelstelle Im Spilhöfler",False,True,True,True,True,,,,,,,,"Im Spilhöfler, Montag bis Freitag 7-12 und 13-19 Uhr, Samstag 7-12 und 13-18 Uhr"
+"uitikon",8142,"Sammelstelle Zentrum Waldegg",False,True,True,True,True,,,,,,,,"Zentrum Waldegg, Montag bis Freitag 7-12 und 13-19 Uhr, Samstag 7-12 und 13-18 Uhr"
+"uitikon",8142,"Gemeindewerke",True,False,False,False,,,,,,,,,"Speise- und Altöl, Zürcherstrasse 130, Montag bis Freitag 7.30-16.30 Uhr"
