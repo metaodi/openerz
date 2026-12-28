@@ -1,0 +1,41 @@
+region: oberiberg
+name: Oberiberg
+canton: SZ
+bfs: 1368
+zip: 8843
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 der Gemeinde Oberiberg
+# https://www.oberiberg.ch/libraries.files/Abfallkalender_2027.pdf (verlinkt auf https://www.oberiberg.ch/home)
+# Kehricht und Sperrgut jeden Montag; an Feiertagen «am darauf folgenden Werktag».
+# Nicht als Termine erfasst: Christbäume (Abgabe an der Sammelstelle bis 7.1.), Grubengut (Abgabe bei einer Firma),
+# Altpapiercontainer vom 3. bis 6.12. (keine Abfuhr). Altmetall: keine Sammeltage mehr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+
+  paper:
+    - schedule:
+        - 2027-02-20
+        - 2027-04-12
+        - 2027-06-14
+        - 2027-09-04
+
+  cardboard:
+    - schedule:
+        - 2027-02-20
+        - 2027-04-12
+        - 2027-06-14
+        - 2027-09-04
+
+exclude:
+  - holidays
