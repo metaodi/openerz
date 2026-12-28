@@ -1,0 +1,52 @@
+region: schlossrued
+name: Schlossrued
+canton: AG
+bfs: 4142
+area_label: "Gebiet (Kehricht)"
+zip: 5044
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Schlossrued, Bezirk Kulm.
+# Quelle: Abfallkalender / Abfuhrplan 2027 (PDF, 2 Seiten)
+#   https://www.schlossrued.ch/sites/default/files/2026-12/Abfallkalender%202027_1.pdf
+# Kehricht und Sperrgut alle zwei Wochen am Dienstag, Aussenhöfe alle vier Wochen am Montag.
+# Sperrgut ist nur bei der Abfuhr des übrigen Gemeindegebiets genannt, nicht bei den Aussenhöfen.
+collections:
+  waste:
+    - area: Übriges Gemeindegebiet
+      schedule: &kehricht
+        - every 2 weeks on Tuesday starting 2027-01-12 until 2027-12-28
+      description: "Ab 06.50 Uhr"
+    - area: Aussenhöfe
+      schedule:
+        - every 4 weeks on Monday starting 2027-01-11 until 2027-12-13
+      description: "Ab 13.00 Uhr"
+
+  bulky_goods:
+    - area: Übriges Gemeindegebiet
+      schedule: *kehricht
+      description: "Sperrgut mit dem Kehricht ab 06.50 Uhr, max. 150 x 50 x 50 cm und 50 kg"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-13
+        - 2027-10-26
+      description: "Ab 07.30 Uhr, nur mit Anmeldung beim Werkhof bis am Freitag davor"
+
+  metal:
+    - schedule: &sammeltag
+        - 2027-04-03
+      station: &platz "Multisammelstelle Turnhallenplatz"
+      description: "Sammeltag: Annahme Alteisen 9.00 bis 11.00 Uhr"
+
+  incombustibles:
+    - schedule: *sammeltag
+      station: *platz
+      description: "Sammeltag: Annahme Bauschutt 9.00 bis 11.00 Uhr"
+
+  special:
+    - schedule: *sammeltag
+      station: *platz
+      description: "Sammeltag: Annahme Elektro- und Elektronikgeräte, Batterien, Lampen und Pneus 9.00 bis 11.00 Uhr, teils kostenpflichtig"
