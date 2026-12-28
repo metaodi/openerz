@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hergiswil-lu",6133,"Sammelstelle Steinacherhalle",True,True,True,True,True,,,,,,,,"Parkplatz Steinacherhalle: Glas, Dosen, Aluminium, Öl, Textilien und Schuhe"
+"hergiswil-lu",6133,"Sammelstelle Skiliftbeizli Hübeli",False,False,False,True,False,,,,,,,,"Beim Skiliftbeizli: Textilien und Schuhe"
+"hergiswil-lu",6133,"Grüngut- und Astmaterialsammelstelle Luegetalmatte",False,False,False,False,False,False,,,True,,,,"Hinter der Halle der Zettel AG, Luegetalmatte 1: Grüngutcontainer und Astmaterial"
