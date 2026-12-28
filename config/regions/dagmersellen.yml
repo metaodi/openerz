@@ -1,0 +1,205 @@
+region: dagmersellen
+name: Dagmersellen
+canton: LU
+bfs: 1125
+area_label: Dagmersellen, Uffikon oder Buchs, je mit Aussentouren
+places: [Uffikon, Buchs]
+zip: 6252
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen (verlinkt auf https://dagmersellen.ch/wirtschaft/entsorgung/):
+# - «Entsorgungsplan 2027» (https://dagmersellen.ch/wp-content/uploads/2024/11/Entsorgungsplan-2027.pdf)
+# - «Jahreskalender 2027» je für Dagmersellen, Uffikon und Buchs
+#   (https://dagmersellen.ch/wp-content/uploads/2026/12/Jahreskalender-2027-Dagmersellen.pdf, -Uffikon.pdf, -Buchs.pdf),
+#   am gerenderten Bild geprüft.
+# - Kehricht Dagmersellen und Uffikon dienstags, Buchs montags. Aussentouren alle 14 Tage.
+# - Verschiebungen in Buchs: 29.03. -> 30.03., 17.05. -> 18.05. (nur im Jahreskalender), 01.11. -> 02.11.
+# - Nur noch eine Papiersammlung (08.03.).
+collections:
+  waste:
+    - area: "Dagmersellen"
+      schedule:
+        - weekly every Tuesday
+      description: "Siedlungsgebiet, wöchentlich am Dienstag"
+    - area: "Dagmersellen Aussentour Letten und Rumi"
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-12
+      description: "Alle 14 Tage am Dienstag (gerade Wochen)"
+    - area: "Dagmersellen Aussentour Zügholz"
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05
+      description: "Alle 14 Tage am Dienstag (ungerade Wochen)"
+    - area: "Uffikon"
+      schedule:
+        - weekly every Tuesday
+      description: "Siedlungsgebiet, wöchentlich am Dienstag"
+    - area: "Uffikon Aussentour"
+      schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05
+      description: "Alle 14 Tage am Dienstag (ungerade Wochen)"
+    - area: "Buchs"
+      schedule:
+        - weekly every Monday
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-11-02
+      exclude:
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-11-01
+      description: "Siedlungsgebiet, wöchentlich am Montag"
+    - area: "Buchs Aussentour"
+      schedule:
+        - every 2 weeks on Monday starting 2027-01-04
+        - 2027-03-30
+      exclude:
+        - 2027-03-29
+      description: "Alle 14 Tage am Montag (ungerade Wochen)"
+
+  organic:
+    - area: "Dagmersellen"
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-07
+        - 2027-04-28
+        - 2027-05-19
+        - 2027-06-09
+        - 2027-06-30
+        - 2027-07-21
+        - 2027-08-11
+        - 2027-09-01
+        - 2027-09-22
+        - 2027-10-13
+        - 2027-11-03
+        - 2027-11-24
+        - 2027-12-15
+    - area: "Dagmersellen Aussentour Letten und Rumi"
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-07
+        - 2027-04-28
+        - 2027-05-19
+        - 2027-06-09
+        - 2027-06-30
+        - 2027-07-21
+        - 2027-08-11
+        - 2027-09-01
+        - 2027-09-22
+        - 2027-10-13
+        - 2027-11-03
+        - 2027-11-24
+        - 2027-12-15
+    - area: "Dagmersellen Aussentour Zügholz"
+      schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-07
+        - 2027-04-28
+        - 2027-05-19
+        - 2027-06-09
+        - 2027-06-30
+        - 2027-07-21
+        - 2027-08-11
+        - 2027-09-01
+        - 2027-09-22
+        - 2027-10-13
+        - 2027-11-03
+        - 2027-11-24
+        - 2027-12-15
+    - area: "Uffikon"
+      schedule:
+        - 2027-01-18
+        - 2027-02-15
+        - 2027-03-15
+        - 2027-04-05
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-06-07
+        - 2027-06-28
+        - 2027-07-19
+        - 2027-08-09
+        - 2027-08-30
+        - 2027-09-20
+        - 2027-10-11
+        - 2027-11-08
+        - 2027-11-29
+        - 2027-12-13
+    - area: "Uffikon Aussentour"
+      schedule:
+        - 2027-01-18
+        - 2027-02-15
+        - 2027-03-15
+        - 2027-04-05
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-06-07
+        - 2027-06-28
+        - 2027-07-19
+        - 2027-08-09
+        - 2027-08-30
+        - 2027-09-20
+        - 2027-10-11
+        - 2027-11-08
+        - 2027-11-29
+        - 2027-12-13
+    - area: "Buchs"
+      schedule:
+        - 2027-01-21
+        - 2027-02-18
+        - 2027-03-18
+        - 2027-04-08
+        - 2027-04-29
+        - 2027-05-20
+        - 2027-06-10
+        - 2027-07-01
+        - 2027-07-22
+        - 2027-08-12
+        - 2027-09-02
+        - 2027-09-23
+        - 2027-10-14
+        - 2027-11-04
+        - 2027-11-25
+        - 2027-12-16
+    - area: "Buchs Aussentour"
+      schedule:
+        - 2027-01-21
+        - 2027-02-18
+        - 2027-03-18
+        - 2027-04-08
+        - 2027-04-29
+        - 2027-05-20
+        - 2027-06-10
+        - 2027-07-01
+        - 2027-07-22
+        - 2027-08-12
+        - 2027-09-02
+        - 2027-09-23
+        - 2027-10-14
+        - 2027-11-04
+        - 2027-11-25
+        - 2027-12-16
+    - schedule:
+        - 2027-01-07
+      description: "Christbaumabfuhr"
+
+  paper:
+    - schedule:
+        - 2027-03-08
+
+  chipping_service:
+    - schedule:
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-04-12
+        - 2027-08-30
+        - 2027-10-11
+        - 2027-11-22
+      description: "Ohne Voranmeldung, Äste vor der Liegenschaft oder auf dem Quartiersammelplatz bereitlegen"

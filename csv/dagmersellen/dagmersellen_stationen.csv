@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"dagmersellen",6252,"Recyclingzentrum Gasser AG",True,True,True,True,True,True,True,True,True,True,True,True,"Baselstrasse 67, 6252 Dagmersellen; Mo-Fr 7.00-11.45 und 13.00-16.45 Uhr, Sa 7.30-11.45 Uhr; teilweise kostenpflichtig"
+"dagmersellen",6253,"Sammelstelle Uffikon",False,True,True,True,True,,,,,True,,,"Uffikon: Glas, Weissblechdosen, PET, Textilien"
+"dagmersellen",6211,"Sammelstelle Buchs",False,True,True,True,True,,,,,True,,,"Buchs: Glas, Weissblechdosen, PET, Textilien"
+"dagmersellen",6252,"Textilcontainer Bahnhof",False,False,False,True,,,,,,,,,"Bahnhof SBB, 6252 Dagmersellen"

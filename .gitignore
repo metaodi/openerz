@@ -738,3 +738,6 @@ docs/**/*.quarto_ipynb
 !csv/escholzmatt-marbach/escholzmatt-marbach_stationen.csv
 !csv/geuensee/geuensee_stationen.csv
 !csv/grossdietwil/grossdietwil_stationen.csv
+!csv/triengen/triengen_stationen.csv
+!csv/dagmersellen/dagmersellen_stationen.csv
+!csv/schlierbach/schlierbach_stationen.csv
