@@ -1,0 +1,309 @@
+region: einsiedeln
+name: Einsiedeln
+canton: SZ
+bfs: 1301
+area_label: Viertel oder Teil des Dorfs
+places: [Bennau, Egg, Euthal, Gross, Willerzell, Trachslau]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen (Bezirk Einsiedeln):
+# - «Güsel auf einen Blick» (ab Januar 2025, https://www.einsiedeln.ch/libraries.files/GueselBlick.pdf):
+#   Sammelgebiete, Wochentage, Grüngut in den Vierteln (Dezember bis März nur am 1. Mittwoch des Monats),
+#   Feiertage und Verschiebungen
+# - Kehricht- und Grünabfuhrtouren mit Strassenlisten (https://www.einsiedeln.ch/?page=347)
+# - Infoblatt 2027 (https://www.einsiedeln.ch/libraries.files/Infoblatt_Kerhrichtentsorgung.pdf): Papier, Häckseldienst
+#
+# Feiertage laut «Güsel»: neben den gesetzlichen auch Meinradstag (21.1.), Fasnachtsdienstag (9.2.) und
+# Engelweihe (14.9.); diese stehen als Ausnahme mit Ersatzdatum bei den betroffenen Gebieten.
+# Kehricht: Verschiebung auf den Mittwoch; Montag -> Dienstag und dann auch die Dienstagstour -> Mittwoch;
+# Freitag -> Donnerstag. Grüngut: Mittwoch -> Freitag, Freitag -> Mittwoch.
+# Trachslau: kein Grüngut erfasst (Wochentag laut Quellen nicht eindeutig).
+
+collections:
+  waste:
+    - area: "Dorfkern und Zürichstrasse"
+      zip: 8840
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+        - 2027-01-20
+      holiday_replacement:
+        default: previous day
+        Ostermontag: next day
+        Pfingstmontag: next day
+        Allerheiligen: next day
+      exclude:
+        - holidays
+        - 2027-01-21
+    - area: "Dorf übriger Teil westlich der Alp"
+      zip: 8840
+      schedule:
+        - weekly every Thursday
+        - 2027-01-20
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+        - 2027-01-21
+    - area: "Dorf Langrüti, Obere Allmeind, nördlich Eisenbahnstrasse, Fuchsen-, Ochsner- und Nordstrasse, Birchli, Horgenberg"
+      zip: 8840
+      schedule:
+        - weekly every Tuesday
+        - 2027-02-10
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-09-15
+        - 2027-11-03
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-02-09
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-09-14
+        - 2027-11-02
+    - area: "Dorf Freitagstour (Kobiboden, Teile Allmeind-, Rappenmöösli- und Zürichstrasse)"
+      zip: 8840
+      schedule:
+        - weekly every Friday
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+    - area: "Bennau"
+      zip: 8836
+      schedule:
+        - weekly every Thursday
+        - 2027-01-20
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+        - 2027-01-21
+    - area: "Egg"
+      zip: 8847
+      schedule:
+        - weekly every Thursday
+        - 2027-01-20
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+        - 2027-01-21
+    - area: "Euthal"
+      zip: 8844
+      schedule:
+        - weekly every Tuesday
+        - 2027-02-10
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-09-15
+        - 2027-11-03
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-02-09
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-09-14
+        - 2027-11-02
+    - area: "Gross"
+      zip: 8841
+      schedule:
+        - weekly every Tuesday
+        - 2027-02-10
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-09-15
+        - 2027-11-03
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-02-09
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-09-14
+        - 2027-11-02
+    - area: "Willerzell (bis Dreieck ab Egg)"
+      zip: 8846
+      schedule:
+        - weekly every Thursday
+        - 2027-01-20
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+        - 2027-01-21
+    - area: "Willerzell (bis Dreieck ab Euthal)"
+      zip: 8846
+      schedule:
+        - weekly every Tuesday
+        - 2027-02-10
+        - 2027-03-31
+        - 2027-05-19
+        - 2027-09-15
+        - 2027-11-03
+      holiday_replacement: next day
+      exclude:
+        - holidays
+        - 2027-02-09
+        - 2027-03-30
+        - 2027-05-18
+        - 2027-09-14
+        - 2027-11-02
+    - area: "Trachslau"
+      zip: 8840
+      schedule:
+        - weekly every Friday
+      holiday_replacement: previous day
+      exclude:
+        - holidays
+
+  organic:
+    - area: "Dorfkern und Zürichstrasse"
+      zip: 8840
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement: next friday
+      exclude:
+        - holidays
+    - area: "Dorf übriger Teil westlich der Alp"
+      zip: 8840
+      schedule:
+        - weekly every Wednesday
+      holiday_replacement: next friday
+      exclude:
+        - holidays
+    - area: "Dorf Langrüti, Obere Allmeind, nördlich Eisenbahnstrasse, Fuchsen-, Ochsner- und Nordstrasse, Birchli, Horgenberg"
+      zip: 8840
+      schedule:
+        - weekly every Friday
+      holiday_replacement: previous wednesday
+      exclude:
+        - holidays
+    - area: "Bennau"
+      zip: 8836
+      schedule:
+        - weekly every Wednesday from April until end of November
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-12-01
+      holiday_replacement: next friday
+      exclude:
+        - holidays
+    - area: "Egg"
+      zip: 8847
+      schedule:
+        - weekly every Wednesday from April until end of November
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-12-01
+      holiday_replacement: next friday
+      exclude:
+        - holidays
+    - area: "Euthal"
+      zip: 8844
+      schedule:
+        - weekly every Wednesday from April until end of November
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-12-01
+      holiday_replacement: next friday
+      exclude:
+        - holidays
+    - area: "Gross"
+      zip: 8841
+      schedule:
+        - weekly every Wednesday from April until end of November
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-12-01
+      holiday_replacement: next friday
+      exclude:
+        - holidays
+    - area: "Willerzell (bis Dreieck ab Egg)"
+      zip: 8846
+      schedule:
+        - weekly every Wednesday from April until end of November
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-12-01
+      holiday_replacement: next friday
+      exclude:
+        - holidays
+    - area: "Willerzell (bis Dreieck ab Euthal)"
+      zip: 8846
+      schedule:
+        - weekly every Wednesday from April until end of November
+        - 2027-01-06
+        - 2027-02-03
+        - 2027-03-03
+        - 2027-12-01
+      holiday_replacement: next friday
+      exclude:
+        - holidays
+
+  paper:
+    - area: "Dorfkern und Zürichstrasse"
+      zip: 8840
+      schedule:
+        - 2027-01-16
+        - 2027-03-06
+        - 2027-04-17
+        - 2027-06-12
+        - 2027-08-14
+        - 2027-09-11
+        - 2027-10-23
+        - 2027-12-11
+    - area: "Dorf übriger Teil westlich der Alp"
+      zip: 8840
+      schedule:
+        - 2027-01-16
+        - 2027-03-06
+        - 2027-04-17
+        - 2027-06-12
+        - 2027-08-14
+        - 2027-09-11
+        - 2027-10-23
+        - 2027-12-11
+    - area: "Dorf Langrüti, Obere Allmeind, nördlich Eisenbahnstrasse, Fuchsen-, Ochsner- und Nordstrasse, Birchli, Horgenberg"
+      zip: 8840
+      schedule:
+        - 2027-01-16
+        - 2027-03-06
+        - 2027-04-17
+        - 2027-06-12
+        - 2027-08-14
+        - 2027-09-11
+        - 2027-10-23
+        - 2027-12-11
+    - area: "Dorf Freitagstour (Kobiboden, Teile Allmeind-, Rappenmöösli- und Zürichstrasse)"
+      zip: 8840
+      schedule:
+        - 2027-01-16
+        - 2027-03-06
+        - 2027-04-17
+        - 2027-06-12
+        - 2027-08-14
+        - 2027-09-11
+        - 2027-10-23
+        - 2027-12-11
+    - area: "Trachslau"
+      zip: 8840
+      schedule:
+        - 2027-04-14
+    - area: "Bennau"
+      zip: 8836
+      schedule:
+        - 2027-03-20
+        - 2027-06-19
+        - 2027-10-16
+
+  chipping_service:
+    - zip: 8840
+      description: "Häckseldienst auf Anmeldung beim Maschinenring Etzel & Linth, Tel. 055 422 27 59"
+      schedule:
+        - 2027-04-24
+        - 2027-10-23
