@@ -735,3 +735,4 @@ docs/**/*.quarto_ipynb
 !csv/rain/rain_stationen.csv
 !csv/ettiswil/ettiswil_stationen.csv
 !csv/willisau/willisau_stationen.csv
+!csv/escholzmatt-marbach/escholzmatt-marbach_stationen.csv
