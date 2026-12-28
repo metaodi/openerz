@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(876);
-            response.result.result.length.should.equal(876);
+            response.result._metadata.total_count.should.equal(877);
+            response.result.result.length.should.equal(877);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -769,6 +769,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberkirch',
                 'oberkulm',
                 'oberlunkhofen',
+                'obermumpf',
                 'oberrieden',
                 'oberriet',
                 'oberrohrdorf',
