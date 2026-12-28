@@ -736,3 +736,4 @@ docs/**/*.quarto_ipynb
 !csv/ettiswil/ettiswil_stationen.csv
 !csv/willisau/willisau_stationen.csv
 !csv/escholzmatt-marbach/escholzmatt-marbach_stationen.csv
+!csv/geuensee/geuensee_stationen.csv
