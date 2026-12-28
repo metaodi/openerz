@@ -102,6 +102,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bonaduz`
     - `boniswil`
     - `bonstetten`
+    - `bottenwil`
     - `bottighofen`
     - `boudry`
     - `braunau`
@@ -265,6 +266,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gams`
     - `gansingen`
     - `gebenstorf`
+    - `geltwil`
     - `geneve`
     - `gerlafingen`
     - `geroldswil`
@@ -981,6 +983,7 @@ The collection stations must be available as CSV with the following structure:
     - `bolligen`
     - `boniswil`
     - `bonstetten`
+    - `bottenwil`
     - `boudry`
     - `braunau`
     - `breitenbach`
@@ -2741,6 +2744,8 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Wilchingen: rules from the graphical 2027 calendar PDF (areas Wilchingen and Osterfingen), [`wilchingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wilchingen.yml), stations from the waste leaflet; hazardous waste date from the leaflet of the Interkantonales Labor
 - Gansingen: rules from the 2027 waste plan PDF, [`gansingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/gansingen.yml), stations from the same PDF
 - Münchwilen (AG): waste and bulky goods weekly on Thursday (replacement dates for 6 and 27 May not yet published), paper and cardboard on six Mondays, [`muenchwilen-ag.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/muenchwilen-ag.yml), stations from the same PDF
+- Bottenwil: waste on Friday in odd weeks (weekly from June to August), organic on Thursday in odd weeks, paper and cardboard on four Wednesdays, [`bottenwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bottenwil.yml), stations from the same PDF
+- Geltwil: waste, bulky goods and organic as dates from the colour grid, [`geltwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/geltwil.yml), no collection station in the municipality
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)
