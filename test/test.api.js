@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(881);
-            response.result.result.length.should.equal(881);
+            response.result._metadata.total_count.should.equal(882);
+            response.result.result.length.should.equal(882);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -1074,6 +1074,7 @@ describe('make sure the server is running (test.api)', function() {
                 'warth-weiningen',
                 'wassen',
                 'wattwil',
+                'wegenstetten',
                 'weggis',
                 'weiach',
                 'weinfelden',
