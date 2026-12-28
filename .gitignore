@@ -710,6 +710,7 @@ docs/**/*.quarto_ipynb
 !csv/oeschgen/oeschgen_stationen.csv
 !csv/staffelbach/staffelbach_stationen.csv
 !csv/tegerfelden/tegerfelden_stationen.csv
+!csv/uezwil/uezwil_stationen.csv
 !csv/uerkheim/uerkheim_stationen.csv
 !csv/taegerig/taegerig_stationen.csv
 !csv/schneisingen/schneisingen_stationen.csv

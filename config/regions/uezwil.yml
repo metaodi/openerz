@@ -1,0 +1,74 @@
+region: uezwil
+name: Uezwil
+canton: AG
+bfs: 4078
+zip: 5619
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Uezwil, Bezirk Bremgarten.
+# Quellen (Seite https://www.uezwil.ch/abfalldaten):
+# - Entsorgungskalender 2027 (Text-PDF, 1 Seite), https://www.uezwil.ch/_doc/7413025
+# - Entsorgungsblatt 2027 (PDF, 4 Seiten), https://www.uezwil.ch/_doc/7413037
+# Kehricht: alle zwei Wochen am Mittwoch, wegen Mariä Empfängnis (8.12.) am Di 7.12.
+# Sperrgut läuft gemäss Entsorgungsblatt mit dem Hauskehricht.
+# Grüngut: von März bis November alle zwei Wochen am Dienstag, sonst einmal im Monat.
+# «Grün GROSS» (23.10.) ist die grosse Grünabfuhr für Astmaterial aus dem Herbstschnitt.
+# «Alteisen/Steine» (6.11.): Altmetallsammlung und Steingutmulde bei der Brückenwaage.
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-22
+      exclude:
+        - 2027-12-08
+      description: "Ab 7.00 Uhr"
+    - schedule:
+        - 2027-12-07  # statt Mi 8.12. (Mariä Empfängnis)
+      description: "Ab 7.00 Uhr, am Dienstag statt Mittwoch"
+
+  bulky_goods:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-12-22
+      exclude:
+        - 2027-12-08
+      description: "Zusammen mit dem Hauskehricht, ab 7.00 Uhr"
+    - schedule:
+        - 2027-12-07  # statt Mi 8.12. (Mariä Empfängnis)
+      description: "Zusammen mit dem Hauskehricht, ab 7.00 Uhr, am Dienstag statt Mittwoch"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - every 2 weeks on Tuesday starting 2027-03-02 until 2027-12-07
+      description: "Ab 7.00 Uhr"
+    - schedule:
+        - 2027-01-09
+      description: "Christbaumabfuhr"
+    - schedule:
+        - 2027-10-23
+      description: "Grosse Grünabfuhr: nur Astmaterial aus dem Herbstschnitt, kein Grüngut, kostenlos"
+      station: "Zentraler Sammelplatz hinter dem Sportplatz"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-23
+        - 2027-06-08
+        - 2027-08-24
+        - 2027-11-16
+      description: "Papier und Karton getrennt gebündelt"
+
+  cardboard: *papier
+
+  metal:
+    - schedule:
+        - 2027-11-06
+      description: "Annahme Altmetall (ohne Pneus und Kühlschränke), betreute Sammlung"
+      station: "Brückenwaage"
+
+  incombustibles:
+    - schedule:
+        - 2027-11-06
+      description: "Annahme Natursteine, Backsteine, Blumentöpfe usw. in der Steingutmulde"
+      station: "Brückenwaage"
