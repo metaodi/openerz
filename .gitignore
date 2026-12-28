@@ -731,6 +731,7 @@ docs/**/*.quarto_ipynb
 !csv/ammerswil/ammerswil_stationen.csv
 !csv/rottenschwil/rottenschwil_stationen.csv
 !csv/hallwil/hallwil_stationen.csv
+!csv/islisberg/islisberg_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
