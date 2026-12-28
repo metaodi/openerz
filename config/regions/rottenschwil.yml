@@ -1,0 +1,84 @@
+region: rottenschwil
+name: Rottenschwil
+canton: AG
+bfs: 4238
+# Bezirk Muri: die im Kalender als Feiertage markierten Tage weichen vom Kanton Aargau ab (Ostermontag,
+# Pfingstmontag, Mariä Empfängnis)
+holidays: [Neujahr, Berchtoldstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag,
+           Fronleichnam, Nationalfeiertag, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten,
+           Stephanstag]
+zip: 8919
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rottenschwil, Bezirk Muri.
+# Quellen:
+# - Abfallkalender 2027 (PDF, 1 Seite, Raster mit Symbolen)
+#   https://rottenschwil.ch/files/rottenschwil/uploads/verwaltung/online-schalter/Abfallkalender%202027.pdf
+# - Merkblatt Entsorgung ab 2027
+#   https://rottenschwil.ch/files/rottenschwil/uploads/verwaltung/online-schalter/Merkblatt%20-%20Entsorgung%20ab%202027.pdf
+# - Mitteilung https://rottenschwil.ch/news/aktuelle-mitteilungen/abfallkalender-2027-3
+# Kehricht und Sperrgut: freitags; 1.1. ohne Abfuhr, Karfreitag 26.3. -> Do 25.3.
+# Am Fr 24.12. und Fr 31.12. wird laut Kalender gesammelt.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Bis 7.00 Uhr, Säcke mit Kehrichtmarken oder Container mit Plombe"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+        - 2027-03-25  # statt Karfreitag
+      exclude:
+        - 2027-01-01
+        - 2027-03-26
+      description: "Brennbare Einzelstücke bis 1.50 x 0.50 x 0.50 m und 25 kg mit 2 Kehrichtmarken, zusammen mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-12
+      description: "Grüngutabfuhr, Weihnachtsbäume werden gratis mitgenommen, bis 7.00 Uhr"
+    - schedule:
+        - 2027-02-09
+        - every 2 weeks on Tuesday starting 2027-03-09 until 2027-11-16
+        - 2027-12-07
+      description: "Bis 7.00 Uhr, Container mit Jahresvignette oder mit Plomben"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-13
+        - 2027-06-12
+        - 2027-10-23
+      description: "Bis 8.00 Uhr, Papier und Karton separat gebündelt (höchstens 5 kg), keine Tragtaschen"
+
+  cardboard: *papier
+
+  metal:
+    - schedule:
+        - 2027-03-15
+        - 2027-09-13
+      station: "Entsorgungsplatz, Werdstrasse 3, 8919 Rottenschwil"
+      description: "Annahme Altmetall in der Mulde, kleine Mengen, 16.00 bis 18.00 Uhr"
+    - schedule:
+        - 2027-03-16
+        - 2027-09-14
+      station: "Entsorgungsplatz, Werdstrasse 3, 8919 Rottenschwil"
+      description: "Annahme Altmetall in der Mulde, kleine Mengen, 8.00 bis 12.00 Uhr"
+
+  incombustibles:
+    - schedule:
+        - 2027-03-15
+        - 2027-09-13
+      station: "Entsorgungsplatz, Werdstrasse 3, 8919 Rottenschwil"
+      description: "Annahme Steingut (Keramik, Porzellan, Fensterglas, Spiegel) in der Mulde, kleine Mengen, 16.00 bis 18.00 Uhr"
+    - schedule:
+        - 2027-03-16
+        - 2027-09-14
+      station: "Entsorgungsplatz, Werdstrasse 3, 8919 Rottenschwil"
+      description: "Annahme Steingut (Keramik, Porzellan, Fensterglas, Spiegel) in der Mulde, kleine Mengen, 8.00 bis 12.00 Uhr"

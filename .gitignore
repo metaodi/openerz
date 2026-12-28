@@ -729,6 +729,7 @@ docs/**/*.quarto_ipynb
 !csv/schlossrued/schlossrued_stationen.csv
 !csv/uezwil/uezwil_stationen.csv
 !csv/ammerswil/ammerswil_stationen.csv
+!csv/rottenschwil/rottenschwil_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
