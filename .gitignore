@@ -741,3 +741,4 @@ docs/**/*.quarto_ipynb
 !csv/triengen/triengen_stationen.csv
 !csv/dagmersellen/dagmersellen_stationen.csv
 !csv/schlierbach/schlierbach_stationen.csv
+!csv/alberswil/alberswil_stationen.csv
