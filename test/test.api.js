@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(882);
-            response.result.result.length.should.equal(882);
+            response.result._metadata.total_count.should.equal(892);
+            response.result.result.length.should.equal(892);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -268,6 +268,7 @@ describe('make sure the server is running (test.api)', function() {
                 'altnau',
                 'altstaetten',
                 'amlikon-bissegg',
+                'ammerswil',
                 'amriswil',
                 'andeer',
                 'andelfingen',
@@ -543,11 +544,13 @@ describe('make sure the server is running (test.api)', function() {
                 'haegglingen',
                 'hagenbuch',
                 'hallau',
+                'hallwil',
                 'hauptwil-gottshaus',
                 'haut-intyamon',
                 'hefenhofen',
                 'heiden',
                 'heimberg',
+                'hellikon',
                 'hemishofen',
                 'henggart',
                 'herdern',
@@ -585,11 +588,13 @@ describe('make sure the server is running (test.api)', function() {
                 'interlaken',
                 'inwil',
                 'isenthal',
+                'islisberg',
                 'ittigen',
                 'jegenstorf',
                 'jonen',
                 'jonschwil',
                 'kaiseraugst',
+                'kallern',
                 'kallnach',
                 'kaltbrunn',
                 'kappel-so',
@@ -704,6 +709,7 @@ describe('make sure the server is running (test.api)', function() {
                 'misery-courtion',
                 'moehlin',
                 'moenchaltorf',
+                'moenthal',
                 'moeriken-wildegg',
                 'moerschwil',
                 'mont-tramelan',
@@ -784,6 +790,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oeschgen',
                 'oetwil-an-der-limmat',
                 'oftringen',
+                'olsberg',
                 'olten',
                 'onex',
                 'opfikon',
@@ -863,6 +870,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rothenburg',
                 'rothenthurm',
                 'rothrist',
+                'rottenschwil',
                 'ruemlang',
                 'rueschlikon',
                 'ruethi-sg',
@@ -899,6 +907,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schleinikon',
                 'schlierbach',
                 'schlieren',
+                'schlossrued',
                 'schmerikon',
                 'schmiedrued',
                 'schmitten-fr',
@@ -1014,6 +1023,7 @@ describe('make sure the server is running (test.api)', function() {
                 'uesslingen-buch',
                 'uetendorf',
                 'uetikon',
+                'uezwil',
                 'unteraegeri',
                 'untereggen',
                 'unterengstringen',

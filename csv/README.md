@@ -37,6 +37,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `altnau`
     - `altstaetten`
     - `amlikon-bissegg`
+    - `ammerswil`
     - `amriswil`
     - `andeer`
     - `andelfingen`
@@ -312,11 +313,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `haegglingen`
     - `hagenbuch`
     - `hallau`
+    - `hallwil`
     - `hauptwil-gottshaus`
     - `haut-intyamon`
     - `hefenhofen`
     - `heiden`
     - `heimberg`
+    - `hellikon`
     - `hemishofen`
     - `henggart`
     - `herdern`
@@ -354,11 +357,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `interlaken`
     - `inwil`
     - `isenthal`
+    - `islisberg`
     - `ittigen`
     - `jegenstorf`
     - `jonen`
     - `jonschwil`
     - `kaiseraugst`
+    - `kallern`
     - `kallnach`
     - `kaltbrunn`
     - `kappel-so`
@@ -473,6 +478,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `misery-courtion`
     - `moehlin`
     - `moenchaltorf`
+    - `moenthal`
     - `moeriken-wildegg`
     - `moerschwil`
     - `mont-tramelan`
@@ -553,6 +559,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oeschgen`
     - `oetwil-an-der-limmat`
     - `oftringen`
+    - `olsberg`
     - `olten`
     - `onex`
     - `opfikon`
@@ -632,6 +639,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rothenburg`
     - `rothenthurm`
     - `rothrist`
+    - `rottenschwil`
     - `ruemlang`
     - `rueschlikon`
     - `ruethi-sg`
@@ -668,6 +676,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schleinikon`
     - `schlierbach`
     - `schlieren`
+    - `schlossrued`
     - `schmerikon`
     - `schmiedrued`
     - `schmitten-fr`
@@ -783,6 +792,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `uesslingen-buch`
     - `uetendorf`
     - `uetikon`
+    - `uezwil`
     - `unteraegeri`
     - `untereggen`
     - `unterengstringen`
@@ -941,6 +951,7 @@ The collection stations must be available as CSV with the following structure:
     - `altdorf-ur`
     - `altikon`
     - `altstaetten`
+    - `ammerswil`
     - `andeer`
     - `andermatt`
     - `andwil`
@@ -1169,9 +1180,11 @@ The collection stations must be available as CSV with the following structure:
     - `haegglingen`
     - `hagenbuch`
     - `hallau`
+    - `hallwil`
     - `haut-intyamon`
     - `heiden`
     - `heimberg`
+    - `hellikon`
     - `henggart`
     - `hergiswil`
     - `hergiswil-lu`
@@ -1202,11 +1215,13 @@ The collection stations must be available as CSV with the following structure:
     - `interlaken`
     - `inwil`
     - `isenthal`
+    - `islisberg`
     - `ittigen`
     - `jegenstorf`
     - `jonen`
     - `jonschwil`
     - `kaiseraugst`
+    - `kallern`
     - `kallnach`
     - `kaltbrunn`
     - `kappel-so`
@@ -1303,6 +1318,7 @@ The collection stations must be available as CSV with the following structure:
     - `misery-courtion`
     - `moehlin`
     - `moenchaltorf`
+    - `moenthal`
     - `moeriken-wildegg`
     - `moerschwil`
     - `mont-tramelan`
@@ -1378,6 +1394,7 @@ The collection stations must be available as CSV with the following structure:
     - `oeschgen`
     - `oetwil-an-der-limmat`
     - `oftringen`
+    - `olsberg`
     - `olten`
     - `onex`
     - `opfikon`
@@ -1441,6 +1458,7 @@ The collection stations must be available as CSV with the following structure:
     - `rorschacherberg`
     - `rothenburg`
     - `rothrist`
+    - `rottenschwil`
     - `ruemlang`
     - `rueschlikon`
     - `ruethi-sg`
@@ -1470,6 +1488,7 @@ The collection stations must be available as CSV with the following structure:
     - `schleinikon`
     - `schlierbach`
     - `schlieren`
+    - `schlossrued`
     - `schmerikon`
     - `schmiedrued`
     - `schmitten-fr`
@@ -1564,6 +1583,7 @@ The collection stations must be available as CSV with the following structure:
     - `uerkheim`
     - `uetendorf`
     - `uetikon`
+    - `uezwil`
     - `unteraegeri`
     - `untereggen`
     - `unterengstringen`
@@ -2764,6 +2784,16 @@ These rule configs are transferred manually from the yearly PDF calendars, the c
 - Bettwil: waste and bulky goods every other Wednesday, organic on Tuesday, paper and cardboard on seven Mondays, drop-off dates for metal, electronics and mineral waste, [`bettwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bettwil.yml), stations from the same PDF
 - Wiliberg: waste every other Saturday (Monday 27 December instead of Christmas), paper in April and October, scrap metal in April, [`wiliberg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wiliberg.yml), stations from the same PDF
 - Wegenstetten: waste and bulky goods weekly on Friday, organic on Wednesday, plastic every other Thursday, paper and cardboard four times (GAF calendar), [`wegenstetten.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/wegenstetten.yml), stations from the same PDF
+- Schlossrued: waste and bulky goods, separate route for the outlying farms, chipping service, one date each for scrap metal, mineral and special waste, [`schlossrued.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/schlossrued.yml), stations from the calendar and the municipality website
+- Uezwil: waste and bulky goods every other Wednesday, organic every other Tuesday (monthly in winter), [`uezwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/uezwil.yml), stations from the calendar and the municipality website
+- Ammerswil: waste and bulky goods weekly on Wednesday, organic on Friday, [`ammerswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/ammerswil.yml), stations from the calendar and the municipality website
+- Rottenschwil: waste and bulky goods on Friday, [`rottenschwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rottenschwil.yml), stations from the calendar and the municipality website
+- Hallwil: waste weekly on Tuesday, organic every other Friday from March to December, [`hallwil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hallwil.yml), stations from the calendar and the municipality website
+- Islisberg: waste and bulky goods weekly on Monday, no organic collection, paper dates provisional, [`islisberg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/islisberg.yml), stations from the calendar and the municipality website
+- Kallern: waste and bulky goods every other Wednesday, [`kallern.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/kallern.yml), stations from the calendar and the municipality website
+- Olsberg: waste weekly on Monday, organic on Friday, bulky goods four times (GAF calendar), [`olsberg.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/olsberg.yml), stations from the calendar and the municipality website
+- Hellikon: waste and bulky goods weekly on Friday, organic on Wednesday (GAF calendar), [`hellikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hellikon.yml), stations from the calendar and the municipality website
+- Mönthal: waste and bulky goods weekly on Wednesday, organic dates only published in the bulletin (so far 8 January), [`moenthal.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/moenthal.yml), stations from the calendar and the municipality website
 - Rupperswil: Sammelkalender 2027 (PDF and iCalendar, downloaded manually, not found on the [website](https://www.rupperswil.ch/abfalldaten)), [`rupperswil.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/rupperswil.yml); checked against the iCalendar file
 - Hägglingen: Entsorgungsplan 2027 (PDF, downloaded manually, not found on the [website](https://www.haegglingen.ch/entsorgung)), [`haegglingen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/haegglingen.yml)
 - Niederlenz: [Informationsblatt 2027](https://www.niederlenz.ch/domains/niederlenz_tpl_128/data/free_docs/Abfallkalender%202027.pdf) and the leaflet for organic waste on the [website](https://www.niederlenz.ch/de/Themen/Abfallentsorgung), [`niederlenz.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederlenz.yml)

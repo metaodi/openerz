@@ -6,21 +6,22 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 352 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 362 weiteren Städten und Gemeinden:
 
-- **Aargau:** Aarburg, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon, Berikon,
-  Bettwil, Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bottenwil, Bremgarten, Brugg, Buchs, Bünzen, Büttikon,
-  Buttwil, Dintikon, Dürrenäsch, Eggenwil, Egliswil, Ehrendingen, Endingen, Ennetbaden, Erlinsbach, Fahrwangen,
-  Fischbach-Göslikon, Fislisbach, Gansingen, Gebenstorf, Geltwil, Gipf-Oberfrick, Gontenschwil, Hägglingen,
-  Hirschthal, Holderbank (AG), Hunzenschwil, Jonen, Kaiseraugst, Killwangen, Klingnau, Koblenz, Kölliken, Künten,
-  Laufenburg, Leuggern, Leutwil, Mägenwil, Meisterschwanden, Mellingen, Menziken, Merenschwand, Möhlin,
-  Möriken-Wildegg, Muhen, Mülligen, Mumpf, Münchwilen (AG), Murgenthal, Neuenhof, Niederlenz, Niederrohrdorf,
-  Oberentfelden, Oberkulm, Oberlunkhofen, Obermumpf, Oberrohrdorf, Obersiggenthal, Oeschgen, Oftringen, Othmarsingen,
-  Reinach, Remetschwil, Rheinfelden, Rothrist, Rupperswil, Safenwil, Sarmenstorf, Schafisheim, Schmiedrued,
-  Schneisingen, Seengen, Sins, Spreitenbach, Staffelbach, Staufen, Stetten, Strengelbach, Suhr, Tägerig, Tegerfelden,
-  Uerkheim, Unterentfelden, Unterkulm, Unterlunkhofen, Veltheim (AG), Villigen, Villmergen, Vordemwald, Wallbach,
-  Waltenschwil, Wegenstetten, Widen, Wiliberg, Windisch, Wittnau, Wohlenschwil, Würenlingen, Würenlos, Zeiningen,
-  Zetzwil, Zofingen, Zufikon, Zurzach
+- **Aargau:** Aarburg, Ammerswil, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon,
+  Berikon, Bettwil, Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bottenwil, Bremgarten, Brugg, Buchs, Bünzen,
+  Büttikon, Buttwil, Dintikon, Dürrenäsch, Eggenwil, Egliswil, Ehrendingen, Endingen, Ennetbaden, Erlinsbach,
+  Fahrwangen, Fischbach-Göslikon, Fislisbach, Gansingen, Gebenstorf, Geltwil, Gipf-Oberfrick, Gontenschwil,
+  Hägglingen, Hallwil, Hellikon, Hirschthal, Holderbank (AG), Hunzenschwil, Islisberg, Jonen, Kaiseraugst, Kallern,
+  Killwangen, Klingnau, Koblenz, Kölliken, Künten, Laufenburg, Leuggern, Leutwil, Mägenwil, Meisterschwanden,
+  Mellingen, Menziken, Merenschwand, Möhlin, Mönthal, Möriken-Wildegg, Muhen, Mülligen, Mumpf, Münchwilen (AG),
+  Murgenthal, Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberkulm, Oberlunkhofen, Obermumpf, Oberrohrdorf,
+  Obersiggenthal, Oeschgen, Oftringen, Olsberg, Othmarsingen, Reinach, Remetschwil, Rheinfelden, Rothrist,
+  Rottenschwil, Rupperswil, Safenwil, Sarmenstorf, Schafisheim, Schlossrued, Schmiedrued, Schneisingen, Seengen, Sins,
+  Spreitenbach, Staffelbach, Staufen, Stetten, Strengelbach, Suhr, Tägerig, Tegerfelden, Uerkheim, Uezwil,
+  Unterentfelden, Unterkulm, Unterlunkhofen, Veltheim (AG), Villigen, Villmergen, Vordemwald, Wallbach, Waltenschwil,
+  Wegenstetten, Widen, Wiliberg, Windisch, Wittnau, Wohlenschwil, Würenlingen, Würenlos, Zeiningen, Zetzwil, Zofingen,
+  Zufikon, Zurzach
 - **Basel-Landschaft:** Münchenstein, Pratteln
 - **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Ersigen,
   Ferenbalm, Finsterhennen, Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Gurbrü, Heimberg, Hindelbank,

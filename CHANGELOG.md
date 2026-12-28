@@ -5,6 +5,16 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `moenthal` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `hellikon` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `olsberg` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `kallern` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `islisberg` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `hallwil` in Aargau for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `rottenschwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `ammerswil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `uezwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `schlossrued` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `wegenstetten` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `wiliberg` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `bettwil` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
