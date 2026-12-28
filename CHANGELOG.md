@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `leutwil` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `eggenwil` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `obermumpf` in Aargau for 2027 based on rules from the website, with 3 collection stations
 - New region `geltwil` in Aargau for 2027 based on rules from the PDF calendar

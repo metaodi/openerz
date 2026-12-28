@@ -1,0 +1,46 @@
+region: leutwil
+name: Leutwil
+canton: AG
+bfs: 4138
+zip: 5725
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Leutwil, Bezirk Kulm.
+# Quelle: Entsorgungskalender 2027 (PDF, 2 Seiten: Merkblatt und Kalender)
+#   https://www.leutwil.ch/public/upload/assets/1021/Gemeinde%20Leutwil%3B%20Entsorgungskalender%202027.pdf?fp=1
+# Kehricht donnerstags, statt Auffahrt (6.5.) am Freitag 7.5. Am 27.5. (Fronleichnam) normale Abfuhr.
+# Grüngut alle zwei Wochen donnerstags von Februar bis 9.12., dazu laut Kalender am 4.11. ausserhalb des Rhythmus.
+# Die Sammelstelle ist jeden Samstag eingetragen, siehe Stationen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Bis 8.00 Uhr an die Strasse stellen, Säcke mit Gebührenmarken"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+        - 2027-05-07  # statt Auffahrt
+      exclude:
+        - 2027-05-06
+      description: "Mit dem Kehricht, mit Gebührenmarken (pro Marke Durchmesser max. 50 cm, Länge max. 150 cm)"
+
+  organic:
+    - schedule:
+        - 2027-02-04
+        - 2027-02-18
+        - every 2 weeks on Thursday starting 2027-03-04 until 2027-04-29
+        - every 2 weeks on Thursday starting 2027-05-13 until 2027-12-09
+        - 2027-11-04
+      description: "Bis 7.00 Uhr bereitstellen. Rollcontainer (140 und 240 Liter) mit Jahresvignette, keine Küchenabfälle"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-23
+        - 2027-10-22
+      description: "Material bis 8.00 Uhr an die Strasse stellen. Anmeldung erforderlich"
