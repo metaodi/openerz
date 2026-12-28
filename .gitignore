@@ -706,6 +706,7 @@ docs/**/*.quarto_ipynb
 !csv/duerrenaesch/duerrenaesch_stationen.csv
 !csv/wittnau/wittnau_stationen.csv
 !csv/zetzwil/zetzwil_stationen.csv
+!csv/moenthal/moenthal_stationen.csv
 !csv/muelligen/muelligen_stationen.csv
 !csv/oeschgen/oeschgen_stationen.csv
 !csv/staffelbach/staffelbach_stationen.csv
