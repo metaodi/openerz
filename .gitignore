@@ -695,6 +695,7 @@ docs/**/*.quarto_ipynb
 !csv/auenstein/auenstein_stationen.csv
 !csv/unterlunkhofen/unterlunkhofen_stationen.csv
 !csv/egliswil/egliswil_stationen.csv
+!csv/hallwil/hallwil_stationen.csv
 !csv/bellikon/bellikon_stationen.csv
 !csv/veltheim/veltheim_stationen.csv
 !csv/mumpf/mumpf_stationen.csv
