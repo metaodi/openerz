@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `quarten` in St. Gallen for 2027 based on rules from the PDF calendar, with 7 collection stations
 - New region `moenthal` in Aargau for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `hellikon` in Aargau for 2027 based on rules from the PDF calendar, with 3 collection stations
 - New region `olsberg` in Aargau for 2027 based on rules from the PDF calendar, with 2 collection stations
