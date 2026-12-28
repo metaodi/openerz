@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"greifensee","8606","Werkhof","True","True","True","True","True","True","False","False","False","False","True","True","Tumigerstrasse 32, Montag bis Samstag 8.00-12.00 und 13.00-16.00 Uhr"
+"greifensee","8606","Zentrum Meierwis","False","True","True","False","True","False","False","False","False","True","True","False","Zentrum Meierwis 1"
+"greifensee","8606","Textil-Container","False","False","False","True","False","False","False","False","False","False","False","False","Burstwiesenstrasse 33"

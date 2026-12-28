@@ -1,0 +1,46 @@
+region: greifensee
+name: Greifensee
+canton: ZH
+bfs: 194
+zip: 8606
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/greifensee.csv
+
+# Papier, Karton, Häckseldienst, Christbäume, Schuhe und Lederwaren und Sonderabfall kommen aus der Tabelle
+# https://www.greifensee.ch/abfalldaten (greifensee.py).
+# Kehricht, Sperrgut und Grüngut: https://www.greifensee.ch/_rte/regelmaessigeranlass/4639
+# "Kehricht und Sperrgut wird jeden Freitag abgeholt. Grüngut und Gartenabraum wird von März bis November jeden
+# Freitag (von Dezember bis Februar jeden zweiten Freitag) abgeholt."
+# Für 2027 gibt es (Stand 28.12.2026) noch keinen Entsorgungskalender. Die Daten des Grünguts im Winter
+# (jeden zweiten Freitag) sind deshalb nicht erfasst, ausser den Christbaumsammlungen vom 8.1. und 22.1.
+# Ausfallende Freitage werden wie im Kalender 2026
+# (https://www.greifensee.ch/_docn/6560744/Entsorgungskalender_2026.pdf) am Vortag nachgeholt (Karfreitag).
+# Der Ersatz für Neujahr (Donnerstag, 31.12.2026) liegt vor dem Zeitraum.
+exclude: [holidays]
+collections:
+  paper: ~
+  cardboard: ~
+  chipping_service: ~
+  special: ~
+  textile: ~
+
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: previous day
+
+  organic:
+    - schedule:
+        - every Friday from 2027-03-05 until 2027-11-26
+      holiday_replacement:
+        Karfreitag: previous day

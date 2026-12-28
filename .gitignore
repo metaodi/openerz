@@ -769,3 +769,4 @@ docs/**/*.quarto_ipynb
 !csv/buchberg/buchberg_stationen.csv
 !csv/hallau/hallau_stationen.csv
 !csv/oberhallau/oberhallau_stationen.csv
+!csv/greifensee/greifensee_stationen.csv
