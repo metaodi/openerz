@@ -16,9 +16,8 @@ cache:
 # Freitag (von Dezember bis Februar jeden zweiten Freitag) abgeholt."
 # Für 2027 gibt es (Stand 28.12.2026) noch keinen Entsorgungskalender. Die Daten des Grünguts im Winter
 # (jeden zweiten Freitag) sind deshalb nicht erfasst, ausser den Christbaumsammlungen vom 8.1. und 22.1.
-# Ausfallende Freitage werden wie im Kalender 2026
-# (https://www.greifensee.ch/_docn/6560744/Entsorgungskalender_2026.pdf) am Vortag nachgeholt (Karfreitag).
-# Der Ersatz für Neujahr (Donnerstag, 31.12.2026) liegt vor dem Zeitraum.
+# Karfreitag (26.3.2027) ist ausgeschlossen: der Ersatztermin 2027 ist noch nicht publiziert
+# (2026 war es der Vortag). Nachtragen, sobald der Kalender 2027 publiziert ist.
 exclude: [holidays]
 collections:
   paper: ~
@@ -30,17 +29,11 @@ collections:
   waste:
     - schedule:
         - weekly every Friday
-      holiday_replacement:
-        Karfreitag: previous day
 
   bulky_goods:
     - schedule:
         - weekly every Friday
-      holiday_replacement:
-        Karfreitag: previous day
 
   organic:
     - schedule:
         - every Friday from 2027-03-05 until 2027-11-26
-      holiday_replacement:
-        Karfreitag: previous day
