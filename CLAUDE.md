@@ -105,6 +105,8 @@ dann `server.inject({method: 'GET', url: '/api/calendar.json?region=…'})` bzw.
 - Stand und Notizen pro Gemeinde stehen in `research/gemeinden.csv`, Plattformen und Status in `research/README.md`.
   Eine erste Recherche kann Claude übernehmen: `research_sources.py` bzw. der manuelle Workflow `research_sources.yml`
   (eine Gemeinde, Kanton und/oder Bezirk, fehlende werden aus den swisstopo-Daten ergänzt; Ergebnis als PR, Notiz mit `[Claude <Datum>] … ||` am Anfang von `notizen`).
+  Wann eine Gemeinde erneut geprüft werden soll, steht in `naechste_pruefung` (Datum oder leer; auch bei integrierten mit Datenlücken).
+  Fällige auflisten: `uv run research_sources.py --faellig --list`.
   Der Fortschritt läuft über Issue #229, eine Checkliste pro Bezirk.
 - In der Cloud-Umgebung muss jede Gemeinde-Website in der Netzwerkfreigabe stehen (pro Antrag max. 20 Hosts).
 - Häufige Plattformen:

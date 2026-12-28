@@ -53,7 +53,8 @@ Eingabe: Kanton oder Bezirk (z.B. «Bezirk Meilen», «Kanton Schaffhausen»).
    Format (`ics|pdf|html|api`), Zweckverband. Mehrere Gemeinden mit **demselben Anbieter/Verband** zu *einer* Gruppe zusammenfassen:
    Dafür gibt es oft ein gemeinsames Skript (siehe `zimmerberg.py`, `real.py`, `a-region.py`) → ein Worker für die Gruppe.
    Die Recherche darf Explore-Agenten parallel nutzen (nur Lesen). Ergebnis in `research/gemeinden.csv` eintragen
-   (`status`, `quelle_url`, `format`, `plattform`, `verband`, `notizen`).
+   (`status`, `quelle_url`, `format`, `plattform`, `verband`, `naechste_pruefung`, `notizen`).
+   Bei `nicht-publiziert` immer `naechste_pruefung` setzen. Fällige zeigt `uv run research_sources.py --faellig --list`.
 3. **Plan dem User zeigen** (Tabelle: Gemeinde → Plattform → Format → Aufwand → Worker ja/nein) und Hosts für die Netzwerkfreigabe
    gesammelt auflisten (max. 20 pro Antrag). Nicht integrierbare Gemeinden (`ungeeignet`, nur Papierkalender) bekommen keinen Worker.
 4. **Worker starten** (`modus: neu`), 3–6 parallel, einfachste Gemeinden (strukturierte Quelle) zuerst. Briefing enthält die Rechercheergebnisse,

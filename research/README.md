@@ -25,11 +25,12 @@ Städte des BFS (Typologie «Statistische Städte 2020» aus den [Raumgliederung
 | `bfs_nr`, `gemeinde`, `kanton`, `bezirk`, `einwohner`, `plz` | Stammdaten (generiert) |
 | `raumtyp` | `Stadt` (statistische Stadt des BFS) oder `Gemeinde` (generiert) |
 | `openerz_region` | Name der Region in `config/regions/`, falls integriert |
-| `status` | `offen`, `recherchiert`, `kandidat`, `ungeeignet`, `integriert` |
+| `status` | `offen`, `recherchiert`, `kandidat`, `nicht-publiziert`, `ungeeignet`, `integriert` |
 | `quelle_url` | beste gefundene Quelle für den Kalender |
 | `format` | `ics`, `pdf`, `html`, `api`, `app`, `keins` (kombinierbar, z.B. `ics+pdf`) |
 | `plattform` | CMS bzw. Anbieter, z.B. `i-web`, `GOViS`, `WordPress` |
 | `verband` | Zweckverband oder Entsorger, falls relevant |
+| `naechste_pruefung` | Datum (`JJJJ-MM-TT`), ab dem die Quelle erneut geprüft werden soll; leer: keine Prüfung geplant |
 | `notizen` | Freitext: aktuelles Jahr, Zonen, Besonderheiten |
 
 Automatische Recherche mit Claude (Websuche und Abruf der Seiten/PDFs), Ergebnis direkt in `gemeinden.csv`:
@@ -38,7 +39,14 @@ Automatische Recherche mit Claude (Websuche und Abruf der Seiten/PDFs), Ergebnis
 uv run research_sources.py --gemeinde Allschwil           # eine Gemeinde (Name oder BFS-Nummer)
 uv run research_sources.py --kanton SO --bezirk Olten     # ein Bezirk, grösste Gemeinden zuerst, max. 20
 uv run research_sources.py --kanton BL --status recherchiert --limit 10
+uv run research_sources.py --faellig --list               # alle fälligen Gemeinden auflisten (ohne Claude)
+uv run research_sources.py --faellig --kanton LU          # fällige Gemeinden recherchieren
 ```
+
+`naechste_pruefung`: Findet die Recherche den Kalender des gesuchten Jahres (ab November das nächste Jahr), wird das Datum geleert,
+sonst neu gesetzt: von November bis Februar auf 14 Tage später, sonst auf den 1. Dezember. Ein Datum bei einer integrierten
+Gemeinde heisst, dass Daten fehlen (Grund in `notizen`); `--faellig` listet sie nur auf, recherchiert werden sie nicht.
+`build_gemeinden.py` leert das Datum, wenn eine Gemeinde neu integriert ist, danach kann es für Datenlücken wieder gesetzt werden.
 
 Auf GitHub als manueller Workflow «Research municipalities» (`research_sources.yml`), der die Änderungen als PR vorschlägt.
 Die Notiz von Claude steht am Anfang von `notizen` (`[Claude <Datum>] … || <bisherige Notizen>`) und wird bei einem

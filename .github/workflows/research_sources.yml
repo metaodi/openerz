@@ -2,7 +2,8 @@ name: Research municipalities
 
 # Researches the waste collection calendars of municipalities in research/gemeinden.csv with Claude
 # (research_sources.py) and proposes the updated research columns as pull request (branch research/<run id>).
-# Only started manually: one municipality (name or BFS number), a canton and/or a district.
+# Only started manually: one municipality (name or BFS number), a canton and/or a district, or all that are due
+# (column naechste_pruefung).
 #
 # Credentials as in refresh_data.yml (Workload Identity Federation: the federation rule must allow this
 # workflow, i.e. not be pinned to refresh_data.yml via workflow_ref; alternatively the secret ANTHROPIC_API_KEY).
@@ -27,6 +28,10 @@ on:
         description: 'Only municipalities with this status (comma separated)'
         required: false
         default: 'offen,recherchiert,kandidat'
+      faellig:
+        description: 'Only municipalities whose check date (naechste_pruefung) is reached (status filter is ignored)'
+        type: boolean
+        default: false
       limit:
         description: 'Maximum number of municipalities (biggest first)'
         required: false
@@ -71,11 +76,13 @@ jobs:
           BEZIRK: ${{ inputs.bezirk }}
           STATUS: ${{ inputs.status }}
           LIMIT: ${{ inputs.limit }}
+          FAELLIG: ${{ inputs.faellig }}
         run: |
           args=(--report report.md --status "$STATUS" --limit "${LIMIT:-20}")
           if [ -n "$GEMEINDE" ]; then args+=(--gemeinde "$GEMEINDE"); fi
           if [ -n "$KANTON" ]; then args+=(--kanton "$KANTON"); fi
           if [ -n "$BEZIRK" ]; then args+=(--bezirk "$BEZIRK"); fi
+          if [ "$FAELLIG" = "true" ]; then args+=(--faellig); fi
           uv run research_sources.py "${args[@]}"
 
       - name: Create pull request
@@ -100,7 +107,7 @@ jobs:
             echo "_Erstellt vom Workflow \"Research municipalities\". Die Angaben stammen von einem Sprachmodell und können falsch sein._"
           } > pr.md
           branch="research/${{ github.run_id }}"
-          title="Recherche Abfallkalender: $(echo "$INPUTS" | jq -r '[.gemeinde, .kanton, .bezirk] | map(select(. != "")) | join(", ")')"
+          title="Recherche Abfallkalender: $(echo "$INPUTS" | jq -r '[.gemeinde, .kanton, .bezirk, (if (.faellig | tostring) == "true" then "fällige" else "" end)] | map(select(. != "")) | join(", ")')"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"

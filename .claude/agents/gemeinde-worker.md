@@ -39,8 +39,10 @@ Trage alle Zweifel, Hinweise und Besonderheiten in die Spalte `notizen` deiner Z
 - `status` auf `integriert` (bzw. `nicht-publiziert`/`blockiert`/`ungeeignet`), `openerz_region`, `quelle_url`, `format`, `plattform` ergänzen.
 - `notizen`: bisherige Notiz behalten, dahinter `Zu prüfen: …` mit allen offenen Punkten (angenommene Werte, fehlende Daten,
   nicht übernommene Termine/Stationen, abgeleitete Verschiebungen, Hinweise fürs nächste Jahresupdate).
+- `naechste_pruefung` (Datum `JJJJ-MM-TT`): leeren, wenn die Daten vollständig sind. Fehlen noch Daten, die später publiziert werden, oder ist der
+  Kalender `nicht-publiziert`, das Datum der nächsten Prüfung setzen (Dezember bis Februar etwa 14 Tage später) und den Grund in `notizen` nennen.
 - Das gilt auch bei Abbruch (`nicht-publiziert`, `blockiert`): Grund und Stand mit Datum in `notizen`.
-Danach `uv run research/build_gemeinden.py` laufen lassen: es darf nichts an deiner Zeile ändern (Notizen bleiben erhalten).
+Danach `uv run research/build_gemeinden.py` laufen lassen: es darf nichts an deiner Zeile ändern (Notizen und Prüfdatum bleiben erhalten).
 
 ## PR
 
