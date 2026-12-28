@@ -727,6 +727,7 @@ docs/**/*.quarto_ipynb
 !csv/wiliberg/wiliberg_stationen.csv
 !csv/wegenstetten/wegenstetten_stationen.csv
 !csv/schlossrued/schlossrued_stationen.csv
+!csv/uezwil/uezwil_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
