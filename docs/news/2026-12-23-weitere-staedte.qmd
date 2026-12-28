@@ -6,7 +6,7 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 362 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 371 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Ammerswil, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon,
   Berikon, Bettwil, Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bottenwil, Bremgarten, Brugg, Buchs, Bünzen,
@@ -40,13 +40,13 @@ OpenERZ hat für 2027 die Abfuhrtermine von 362 weiteren Städten und Gemeinden:
   Geuensee, Grossdietwil, Hergiswil bei Willisau, Hildisrieden, Hochdorf, Rain, Ruswil, Schlierbach, Triengen, Willisau
 - **Neuenburg:** Rochefort
 - **Schaffhausen:** Buchberg, Gächlingen, Hallau, Oberhallau, Thayngen, Wilchingen
-- **Schwyz:** Lachen
+- **Schwyz:** Alpthal, Altendorf, Einsiedeln, Lachen, Oberiberg, Reichenburg, Schübelbach, Tuggen, Wangen
 - **Solothurn:** Buchegg, Deitingen, Dornach, Egerkingen, Erlinsbach, Hofstetten-Flüh, Langendorf, Lommiswil, Luterbach,
   Neuendorf, Niedergösgen, Obergösgen, Oensingen, Recherswil, Subingen, Trimbach, Wangen bei Olten, Wolfwil
 - **St. Gallen:** Altstätten, Au, Bad Ragaz, Balgach, Benken, Berneck, Buchs, Bütschwil-Ganterschwil, Degersheim,
   Diepoldsau, Ebnat-Kappel, Eichberg, Eschenbach, Flawil, Flums, Gams, Gommiswald, Jonschwil, Kaltbrunn, Kirchberg,
   Lichtensteig, Lütisburg, Marbach, Mels, Mosnang, Neckertal, Nesslau, Niederbüren, Niederhelfenschwil, Oberbüren,
-  Oberriet, Oberuzwil, Pfäfers, Rebstein, Rheineck, Rüthi, Sargans, Schmerikon, Sennwald, Sevelen, St. Margrethen,
+  Oberriet, Oberuzwil, Pfäfers, Quarten, Rebstein, Rheineck, Rüthi, Sargans, Schmerikon, Sennwald, Sevelen, St. Margrethen,
   Steinach, Uzwil, Vilters-Wangs, Walenstadt, Wartau, Wattwil, Widnau, Wildhaus-Alt St. Johann, Zuzwil
 - **Thurgau:** Aadorf, Bichelsee-Balterswil, Eschlikon, Fischingen, Münchwilen
 - **Waadt:** Aigle, Chardonne, Chavannes-près-Renens, Corsier-sur-Vevey, Echallens, Echandens, Echichens, Ecublens,

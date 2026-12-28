@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(892);
-            response.result.result.length.should.equal(892);
+            response.result._metadata.total_count.should.equal(901);
+            response.result.result.length.should.equal(901);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -263,7 +263,9 @@ describe('make sure the server is running (test.api)', function() {
                 'alberswil',
                 'albula-alvra',
                 'alpnach',
+                'alpthal',
                 'altdorf-ur',
+                'altendorf',
                 'altikon',
                 'altnau',
                 'altstaetten',
@@ -440,6 +442,7 @@ describe('make sure the server is running (test.api)', function() {
                 'egolzwil',
                 'ehrendingen',
                 'eichberg',
+                'einsiedeln',
                 'ellikon-an-der-thur',
                 'elsau',
                 'embrach',
@@ -775,6 +778,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberentfelden',
                 'obergoesgen',
                 'oberhallau',
+                'oberiberg',
                 'oberkirch',
                 'oberkulm',
                 'oberlunkhofen',
@@ -823,6 +827,7 @@ describe('make sure the server is running (test.api)', function() {
                 'preverenges',
                 'prez',
                 'prilly',
+                'quarten',
                 'quinto',
                 'rain',
                 'ramsen',
@@ -836,6 +841,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rechthalten',
                 'regensdorf',
                 'rehetobel',
+                'reichenburg',
                 'reinach-ag',
                 'remetschwil',
                 'renan',
@@ -917,6 +923,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schoenengrund',
                 'schoenenwerd',
                 'schoenholzerswilen',
+                'schuebelbach',
                 'schuepfen',
                 'schwarzenberg',
                 'schwarzenburg',
@@ -1016,6 +1023,7 @@ describe('make sure the server is running (test.api)', function() {
                 'truttikon',
                 'tschappina',
                 'tuebach',
+                'tuggen',
                 'turbenthal',
                 'udligenswil',
                 'ueberstorf',
@@ -1080,6 +1088,7 @@ describe('make sure the server is running (test.api)', function() {
                 'waltenschwil',
                 'wangen-bei-olten',
                 'wangen-bruttisellen',
+                'wangen-sz',
                 'wartau',
                 'warth-weiningen',
                 'wassen',
