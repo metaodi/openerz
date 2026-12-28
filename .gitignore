@@ -744,3 +744,4 @@ docs/**/*.quarto_ipynb
 !csv/alberswil/alberswil_stationen.csv
 !csv/egolzwil/egolzwil_stationen.csv
 !csv/hergiswil-lu/hergiswil-lu_stationen.csv
+!csv/fischbach-lu/fischbach-lu_stationen.csv

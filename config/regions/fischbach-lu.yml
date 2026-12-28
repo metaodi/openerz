@@ -1,0 +1,66 @@
+region: fischbach-lu
+name: Fischbach
+canton: LU
+bfs: 1129
+area_label: Siedlungsgebiet und Aussentour
+zip: 6145
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Fischbach (LU), Bezirk Willisau. Der Schlüssel unterscheidet die Gemeinde von Fischbach-Göslikon.
+# Quelle: Abfallentsorgungskalender Fischbach 2027 (PDF, 2 Seiten),
+# https://www.fischbach-lu.ch/images/content/Abfallentsorgungkalender-2027.pdf
+# (verlinkt unter /verwaltung/reglemente, News /aktuelles/abfallentsorgungskalender-fischbach-2027).
+# Kehricht Siedlungsgebiet jeden Donnerstag; Verschiebungen laut Kalender: Auffahrt auf Sa 8.5.,
+# Fronleichnam auf Sa 29.5. Aussentour als Einzeldaten von der Rückseite (26 Termine, inkl. Sa 8.5.).
+# Grüngut: keine Abfuhr, nur Grünsammelstelle Leimbütz (siehe Stationen).
+collections:
+  waste:
+    - area: Siedlungsgebiet
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-08
+        Fronleichnam: 2027-05-29
+      exclude: [holidays]
+      description: "Ab 7.00 Uhr"
+    - area: Aussentour
+      schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-08
+        - 2027-05-20
+        - 2027-06-03
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+      description: "Ab 7.00 Uhr"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-18
+        - 2027-05-20
+        - 2027-08-19
+        - 2027-11-18
+      description: "Altpapier und Karton, Josef Aregger AG"
+
+  cardboard: *papier
