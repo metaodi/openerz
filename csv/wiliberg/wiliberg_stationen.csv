@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"wiliberg",5058,"Multisammelstelle Moosersagi",True,True,True,True,True,False,False,,False,,False,,"Altglas, Altöle, Alu und Blechdosen, Kleidercontainer"
+"wiliberg",5058,"Grüngutmulde Buchacker",False,False,False,False,False,False,False,False,True,False,False,False,"Mulde im Wald, links des Buchacker-Quartiers, ab ca. März bis November. Rasenschnitt, Äste, Stauden"

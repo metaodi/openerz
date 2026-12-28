@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(880);
-            response.result.result.length.should.equal(880);
+            response.result._metadata.total_count.should.equal(881);
+            response.result.result.length.should.equal(881);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -1092,6 +1092,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wildhaus-alt-st-johann',
                 'wilen-tg',
                 'wileroltigen',
+                'wiliberg',
                 'willisau',
                 'windisch',
                 'winkel',

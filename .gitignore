@@ -724,6 +724,7 @@ docs/**/*.quarto_ipynb
 !csv/eggenwil/eggenwil_stationen.csv
 !csv/leutwil/leutwil_stationen.csv
 !csv/bettwil/bettwil_stationen.csv
+!csv/wiliberg/wiliberg_stationen.csv
 !csv/strengelbach/strengelbach_stationen.csv
 !csv/niederrohrdorf/niederrohrdorf_stationen.csv
 !csv/unterentfelden/unterentfelden_stationen.csv
