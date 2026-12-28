@@ -315,6 +315,7 @@ docs/**/*.quarto_ipynb
 !csv/fehraltorf/fehraltorf_stationen.csv
 !csv/castel-san-pietro/castel-san-pietro_stationen.csv
 !csv/neerach/neerach_stationen.csv
+!csv/niederglatt/niederglatt_stationen.csv
 !csv/niederhasli/niederhasli_stationen.csv
 !csv/niederweningen/niederweningen_stationen.csv
 !csv/regensdorf/regensdorf_stationen.csv
