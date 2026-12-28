@@ -454,6 +454,7 @@ docs/**/*.quarto_ipynb
 !csv/rheinfelden/rheinfelden_stationen.csv
 !csv/hochdorf/hochdorf_stationen.csv
 !csv/lachen/lachen_stationen.csv
+!csv/tuggen/tuggen_stationen.csv
 !csv/prilly/prilly_stationen.csv
 !csv/ecublens-vd/ecublens-vd_stationen.csv
 !csv/lutry/lutry_stationen.csv
