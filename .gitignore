@@ -678,6 +678,7 @@ docs/**/*.quarto_ipynb
 !csv/gontenschwil/gontenschwil_stationen.csv
 !csv/oberlunkhofen/oberlunkhofen_stationen.csv
 !csv/remetschwil/remetschwil_stationen.csv
+!csv/islisberg/islisberg_stationen.csv
 !csv/jonen/jonen_stationen.csv
 !csv/vordemwald/vordemwald_stationen.csv
 !csv/ehrendingen/ehrendingen_stationen.csv
