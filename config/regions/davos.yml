@@ -1,0 +1,183 @@
+region: davos
+name: Davos
+canton: GR
+bfs: 3851
+area_label: Abfalltour A (Platz bis Wiesen) und B (Dorf bis Laret)
+places: ["Davos Platz", "Davos Dorf", "Wolfgang", "Laret", "Clavadel", "Sertig", "Frauenkirch", "Glaris", "Monstein", "Wiesen", "Dischma", "Flüela"]
+zip: 7270
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Davos (Gemeinde Davos, Kanton Graubünden).
+# Quellen:
+# - Abfallkalender 2027: https://www.gemeindedavos.ch/_doc/7412896 (PDF, verlinkt auf /_rtr/publikation_529330)
+# - Sammeltouren (Feiertage, Aussenrayons): https://www.gemeindedavos.ch/_rte/regelmaessigeranlass/4207
+# - Tourenplan A + B: https://www.gemeindedavos.ch/_docn/6429272/Abfalltouren_Plan_2025.pdf
+# - Stationen: https://www.gemeindedavos.ch/abfallorte
+# Tour A: Davos Platz, Frauenkirch, Glaris, Monstein, Sertig, Clavadel, Wiesen.
+# Tour B: Davos Dorf, Dischmatal, Wolfgang, Laret, Flüelatal.
+# Keine Feiertagsausnahmen: die Abfuhr arbeitet laut Website auch an Feiertagen nach dem normalen Tourenplan.
+# Kehricht (Haus-zu-Haus) nur in Gebieten ohne Moloks; Papier/Karton gilt auch in den Molok-Gebieten.
+# Aussenrayons: Kehricht nur einmal wöchentlich, Papier/Karton kommt dort mit dem Kehricht (keine Daten
+# publiziert, nicht erfasst). Flüelatal ab Färich (jeden 2. Freitag, ohne Startdatum) fehlt.
+# Die Glasabfuhr gilt nur für Gastrobetriebe und ist nicht übernommen.
+
+collections:
+
+  waste:
+    - area: Tour A
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+    - area: Tour B
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+    - area: Bolgen- und Edenstrasse
+      schedule:
+        - weekly every Monday
+    - area: Sertigtal ab Mühle und Monstein
+      schedule:
+        - weekly every Thursday
+    - area: Dischmatal
+      schedule:
+        - weekly every Tuesday
+
+  # Sperrgut mit Sperrgutmarke an den Abfalltouren.
+  bulky_goods:
+    - area: Tour A
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      description: "Sperrgut mit offizieller Sperrgutmarke, zusammen mit der Abfalltour"
+    - area: Tour B
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      description: "Sperrgut mit offizieller Sperrgutmarke, zusammen mit der Abfalltour"
+
+  paper:
+    - area: Tour A
+      schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+    - area: Tour B
+      schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+
+  cardboard:
+    - area: Tour A
+      schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+    - area: Tour B
+      schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: "Christbaumsammlung (Tour A und B)"
+    - schedule:
+        - 2027-05-28
+        - 2027-10-29
+      description: "Separatabfuhr Baum- und Strauchschnitt (Tour A und B)"
