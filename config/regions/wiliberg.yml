@@ -1,0 +1,35 @@
+region: wiliberg
+name: Wiliberg
+canton: AG
+bfs: 4288
+zip: 5058
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wiliberg, Bezirk Zofingen.
+# Quelle: Kehrichtabfuhrkalender 2027 (PDF, 2 Seiten)
+#   https://www.wiliberg.ch/public/upload/assets/3743/Kehrichtabfuhrkalender%202027.pdf?fp=1
+# Kehricht jeden zweiten Samstag (ungerade Kalenderwochen), statt Weihnachten (Sa 25.12.) am Montag 27.12.
+# Keine Grüngutabfuhr (Mulde im Wald, siehe Stationen). Der Häckseldienst der Gemeinde ist per Ende 2026 eingestellt.
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Saturday starting 2027-01-09 until 2027-12-11
+      description: "Mit Kehrichtmarken bzw. Containerplomben"
+    - schedule:
+        - 2027-12-27  # statt Weihnachten
+      description: "Am Morgen. Mit Kehrichtmarken bzw. Containerplomben"
+
+  paper:
+    - schedule:
+        - 2027-04-09
+        - 2027-04-10
+        - 2027-10-15
+        - 2027-10-16
+      description: "Altpapiersammlung, Freitag und Samstag"
+
+  metal:
+    - schedule:
+        - 2027-04-17
+      description: "Alteisensammlung 9.00-11.00 Uhr, auch Autobatterien und Pneus"

@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"muenchwilen-ag",4333,"Parkplatz Gemeindehaus",True,True,True,True,True,False,False,False,False,False,False,False,"Parkplatz östlich des Gemeindehauses. Montag-Samstag 7.00-20.00 Uhr. Auch Nespresso-Kapseln"
+"muenchwilen-ag",4333,"Grüngutmulde Gemeindewerk",False,False,False,False,False,False,False,False,True,False,False,False,"Beim Gemeindewerk unterhalb des Sportplatzes. Kostenlos, keine Säcke"

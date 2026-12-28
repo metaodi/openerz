@@ -1,0 +1,48 @@
+region: bottenwil
+name: Bottenwil
+canton: AG
+bfs: 4273
+zip: 4814
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bottenwil, Bezirk Zofingen.
+# Quelle: Entsorgungskalender 2027 (PDF, 2 Seiten)
+#   https://www.bottenwil.ch/public/upload/assets/3740/Entsorgungskalender%202027.pdf?fp=1
+# Kehricht freitags in den ungeraden Kalenderwochen, im Juni, Juli und August jede Woche.
+# Grüngut donnerstags in den ungeraden Kalenderwochen, "ausgenommen Feiertage". Von den Terminen fällt nur der 27.5. auf
+# Fronleichnam, das im Bezirk Zofingen kein Feiertag ist: Termin bleibt.
+# Häckseldienst der Gemeinde per 2027 eingestellt.
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Friday starting 2027-01-08 until 2027-05-28
+        - every Friday from 2027-06-04 until 2027-08-27
+        - every 2 weeks on Friday starting 2027-09-03 until 2027-12-24
+      description: "Ab 7.00 Uhr. Kehricht mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule:
+        - every 2 weeks on Friday starting 2027-01-08 until 2027-05-28
+        - every Friday from 2027-06-04 until 2027-08-27
+        - every 2 weeks on Friday starting 2027-09-03 until 2027-12-24
+      description: "Kleinsperrgut mit dem Kehricht, mit Gebührenmarke"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: "Zusätzliche Grüngutabfuhr mit Weihnachtsbäumen (ohne Marke), ab 7.00 Uhr"
+    - schedule:
+        - every 2 weeks on Thursday starting 2027-02-18 until 2027-12-23
+      description: "Ab 7.00 Uhr. Container mit Einzelmarke oder Jahresmarke"
+
+  paper: &papier
+    - schedule:
+        - 2027-02-10
+        - 2027-04-21
+        - 2027-08-11
+        - 2027-11-03
+      description: "Ab 7.00 Uhr"
+
+  cardboard: *papier

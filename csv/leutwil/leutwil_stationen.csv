@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"leutwil",5725,"Sammelstelle Gemeindehof",False,True,True,True,True,True,True,True,False,False,False,False,"Laut Kalender samstags. Glas, Papier, Karton, Alteisen, Aluminium, Konservendosen, Kleider und Schuhe, Bauschutt (Kleinmengen bis 0,5 m³)"
+"leutwil",5725,"Abgabestelle Altöl (Velos-Motos)",True,False,False,False,False,False,False,False,False,False,False,False,"Velo- und Motogeschäft in Leutwil. Verbrauchte Speiseöle, max. 10 Liter pro Haushalt"

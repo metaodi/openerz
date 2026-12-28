@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"islisberg",8905,"Sammelstelle Schulhaus Steindler",False,True,True,True,True,False,False,False,True,False,False,False,"Beim Schulhaus Steindler. Mo-Sa 8.00-12.00 und 13.30-19.00 Uhr, Sonn- und Feiertage geschlossen. Glas, Weinflaschen, Aluminium und Weissblech, Textilien und Schuhe, Steingut, Nespresso-Kapseln. Grüngutmulde hinter dem Parkplatz"
+"islisberg",8905,"Altmetallmulde Haldenstrasse",False,False,True,False,False,True,False,False,False,False,False,False,"Haldenstrasse. Mulde nur für Metallteile, keine Elektrogeräte. Nur tagsüber, nicht an Sonn- und Feiertagen"

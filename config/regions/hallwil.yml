@@ -1,0 +1,52 @@
+region: hallwil
+name: Hallwil
+canton: AG
+bfs: 4197
+zip: 5705
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Hallwil, Bezirk Lenzburg.
+# Quellen:
+# - «Entsorgungskalender 2027» (PDF, S. 1 Farbraster, S. 2 Datenliste und Texte):
+#   https://www.hallwil.ch/sites/default/files/2026-11/GZD_hallwil%20entsorgungskalender%202027_kalendarium.pdf
+# - Christbäume: https://www.hallwil.ch/entsorgung-weihnachtsbaeume-5
+# - Abfallreglement ab 2022 (Kleinsperrgut geht mit dem Kehricht mit, § 18):
+#   https://www.hallwil.ch/sites/default/files/2021-11/Abfallreglement%2C%20ab%202022.pdf
+# Kehricht jeden Dienstag; 2027 fällt kein Feiertag auf einen Dienstag.
+# Grünabfuhr alle zwei Wochen freitags von März bis Dezember (Raster und Datenliste stimmen überein).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Bis 7.00 Uhr, Kehrichtsäcke mit Gebührenmarke oder Container mit Plombe"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Sperrgut mit 110-l-Gebührenmarke(n) mit dem Kehricht; pro Marke Durchmesser max. 50 cm, Länge max. 100 cm, max. 25 kg"
+
+  organic:
+    - schedule:
+        - 2027-01-05
+      description: "Weihnachtsbäume gratis mit der Kehrichtabfuhr, bis 7.00 Uhr, ohne Schmuck und Fremdmaterial"
+    - schedule:
+        - every 2 weeks on Friday starting 2027-03-05 until 2027-12-10
+      description: "Grünabfuhr, Grüncontainer mit Einzelmarke oder Jahresvignette, bis 7.00 Uhr"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-04
+        - 2027-06-03
+        - 2027-09-02
+        - 2027-12-02
+      description: "Papier- und Kartonsammlung ab 7.00 Uhr"
+
+  cardboard: *papier
+
+  metal:
+    - schedule:
+        - 2027-04-24
+      station: "Parkplatz Gemeindehaus"
+      description: "Alteisen (Beschläge): Annahme im Container, 10.00 bis 12.00 Uhr"

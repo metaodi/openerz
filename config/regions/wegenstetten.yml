@@ -1,0 +1,77 @@
+region: wegenstetten
+name: Wegenstetten
+canton: AG
+bfs: 4262
+zip: 4317
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Wegenstetten, Bezirk Rheinfelden. Quelle: GAF Entsorgungs- und Recyclingkalender 2027 (Gemeindeverband
+# Abfallbewirtschaftung unteres Fricktal, PDF, 6 Seiten), verlinkt auf https://www.wegenstetten.ch/abfalldaten
+#   https://gaf.mopage.ch/appl/download.php?objid=669908818&id=2017252508&nr=2&filename=Wegenstetten_Kalender_2027.pdf&cmd=viewinline
+# Kehricht freitags (Neujahr -> Mo 4.1., Karfreitag -> Sa 27.3.), Sperrgut brennbar geht mit dem Hauskehricht.
+# Grüngut mittwochs, Weihnachtsbäume am 6. und 13.1. mit der Grünabfuhr. Kunststoff Do alle 14 Tage.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude: [2027-01-01, 2027-03-26]
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-27
+      description: "Hauskehricht und Container, spätestens bis 07.00 Uhr des Abfuhrtages bereitstellen"
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude: [2027-01-01, 2027-03-26]
+      holiday_replacement:
+        2027-01-01: 2027-01-04
+        2027-03-26: 2027-03-27
+      description: "Sperrgut brennbar mit dem Hauskehricht, eine GAF-Vignette pro 5 kg, max. 2 m lang und 1.4 m breit"
+  organic:
+    - schedule:
+        - weekly every Wednesday
+      exclude: [2027-01-06, 2027-01-13]
+      description: "Grüngutcontainer mit Datenträger (Chip), gebührenpflichtig, nur herausstellen, wenn sich die Leerung lohnt"
+    - schedule:
+        - 2027-01-06
+        - 2027-01-13
+      description: "Grüngutabfuhr und gratis Weihnachtsbaumentsorgung (ohne Dekoration, auf 1.5 m gekürzt)"
+  paper:
+    - schedule:
+        - 2027-02-01
+        - 2027-05-10
+        - 2027-09-13
+        - 2027-12-06
+      description: "Papier gebündelt (kein Karton, nicht in Papiertaschen), bis 07.00 Uhr gut sichtbar bereitstellen"
+  cardboard:
+    - schedule:
+        - 2027-02-02
+        - 2027-05-11
+        - 2027-09-14
+        - 2027-12-07
+      description: "Karton gebündelt (kein Papier), bis 07.00 Uhr gut sichtbar bereitstellen"
+  chipping_service:
+    - schedule:
+        - 2027-03-01
+        - 2027-05-24
+        - 2027-10-18
+        - 2027-11-15
+      description: "Gebührenpflichtig (GAF-Vignetten), Anmeldung bis drei Arbeitstage vorher (www.kaempferforst.ch), bis 07.00 Uhr bereitstellen"
+  plastic:
+    - schedule:
+        - every 2 weeks on Thursday starting 2027-01-07 until 2027-12-23
+      description: "Kunststoff in gelben GAF-Gebührensäcken, spätestens bis 07.00 Uhr"
+  special:
+    - schedule:
+        - 2027-02-06
+        - 2027-08-28
+      station: "Dreschschopf"
+      description: "Annahme von Elektroschrott und Leuchtmitteln, 10.00-11.00 Uhr"
+  metal:
+    - schedule:
+        - 2027-02-06
+        - 2027-08-28
+      station: "Dreschschopf"
+      description: "Annahme von Altmetall, 10.00-11.00 Uhr"

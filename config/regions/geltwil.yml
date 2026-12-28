@@ -1,0 +1,35 @@
+region: geltwil
+name: Geltwil
+canton: AG
+bfs: 4232
+zip: 5637
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Geltwil, Bezirk Muri.
+# Quellen: Abfuhrdaten 2027 (PDF, 1 Seite, Farbraster) und Abfall-Merkblatt 2026 (PDF, 4 Seiten)
+#   https://www.geltwil.ch/public/upload/assets/1460/Abfallkalender2027.pdf?fp=1
+#   https://www.geltwil.ch/public/upload/assets/1417/Abfallmerkblatt2026.pdf?fp=1
+# Kehricht alle zwei Wochen am Mittwoch, statt Mariä Empfängnis (8.12.) am Donnerstag 9.12.
+# Keine eigene Sammelstelle, die Gemeinde verweist auf das Recycling-Paradies in Muri.
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-11-24
+        - 2027-12-09  # statt Mi 8.12.
+        - 2027-12-22
+      description: "Bis 7.00 Uhr bereitstellen, mit Gebührenmarke"
+
+  bulky_goods:
+    - schedule:
+        - every 2 weeks on Wednesday starting 2027-01-06 until 2027-11-24
+        - 2027-12-09  # statt Mi 8.12.
+        - 2027-12-22
+      description: "Mit dem Kehricht, mit gelber Gebührenmarke. Kleinsperrgut 150 x 50 x 50 cm und 30 kg (1 Marke), Grobsperrgut 200 x 100 cm und 50 kg (2 Marken)"
+
+  organic:
+    - schedule:
+        - 2027-01-13
+        - every 2 weeks on Wednesday starting 2027-02-10 until 2027-12-15
+      description: "Bis 7.00 Uhr bereitstellen, Container mit Jahresvignette, Bündel bis 150 cm und 25 kg mit Marke. Im Herbst Laub gratis"

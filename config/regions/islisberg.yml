@@ -1,0 +1,50 @@
+region: islisberg
+name: Islisberg
+canton: AG
+bfs: 4084
+zip: 8905
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Islisberg, Bezirk Bremgarten.
+# Quelle: Abfallkalender 2027 (Text-PDF, 2 Seiten)
+#   https://www.islisberg.ch/sites/default/files/2026-12/Abfallkalender_2027.pdf
+# Kehricht montags, Ausweichdaten laut Kalender: Ostermontag, Pfingstmontag und Allerheiligen am Samstag davor.
+# Das Klein-Sperrgut sammelt laut https://www.islisberg.ch/verwaltung/werke-und-entsorgung die DILECA
+# zusammen mit dem Hauskehricht (eigene Termine dafür nennt die Gemeinde nicht).
+# Grüngut (inkl. Christbäume) nur über die Mulde beim Schulhaus, keine Abfuhr.
+collections:
+  waste:
+    - schedule: &montag
+        - weekly every Monday
+        - 2027-03-27  # statt Ostermontag
+        - 2027-05-15  # statt Pfingstmontag
+        - 2027-10-30  # statt Allerheiligen
+      exclude: &feiertage
+        - 2027-03-29
+        - 2027-05-17
+        - 2027-11-01
+      description: "Bis 7.00 Uhr in den DILECA-Gebührensäcken bereitstellen"
+
+  bulky_goods:
+    - schedule: *montag
+      exclude: *feiertage
+      description: "Klein-Sperrgut bis 150 cm und 30 kg mit Sperrgutmarken der DILECA"
+
+  paper: &papier
+    - schedule:
+        - 2027-03-23
+        - 2027-06-29
+      description: "Papier und Karton separat bündeln, Sammlung ab 13.00 Uhr (Primarschule bzw. Vereine). Datum laut Kalender provisorisch, Amtlichen Anzeiger beachten"
+    - schedule:
+        - 2027-11-13
+      description: "Papier und Karton separat bündeln, Sammlung ab 9.00 Uhr (Primarschule bzw. Vereine). Datum laut Kalender provisorisch, Amtlichen Anzeiger beachten"
+
+  cardboard: *papier
+
+  chipping_service:
+    - schedule:
+        - 2027-03-25
+        - 2027-11-05
+      description: "Häckseltour, nur für dickes und grobes Astmaterial. Frühzeitig bei der Gemeindeverwaltung anmelden"
