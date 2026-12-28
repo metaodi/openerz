@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- Column `naechste_pruefung` in `research/gemeinden.csv` with the date of the next check, `research_sources.py --faellig` selects (or lists with `--list`) the municipalities that are due
 - New region `alberswil` in Lucerne for 2027 based on rules from the PDF calendar, with 2 collection stations
 - New region `ballwil` in Lucerne for 2027 based on the table on the website and rules from the PDF calendar, with 2 collection stations
 - New region `bueron` in Lucerne for 2027 based on the lists of dates on the website, with 1 collection station
@@ -300,6 +301,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
 
 ### Fixed
+- `research_sources.py` knows the status `nicht-publiziert`
 - The map of the website showed 23 integrated municipalities (e.g. Altdorf UR) as without data, because the map files used different region names; regenerated with `research/build_karte.py`, a test now checks this
 - The map of the website shows the municipal boundaries of 2027 (e.g. Greppen merged into Weggis); Greppen is an area of the region `weggis` instead of an own region
 - `csv/zurich/zurich.py`: a missing list of collection stations for a year of the config (e.g. 2027, published later than the collection dates) no longer stops the download; the list of the most recent available year is used

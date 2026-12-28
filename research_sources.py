@@ -5,7 +5,7 @@
 For each selected municipality (not yet integrated), Claude searches the official website of the
 municipality or its waste association (web search/fetch) and reports where and in which format the
 collection calendar is published. The research columns of research/gemeinden.csv are updated
-(`status`, `quelle_url`, `format`, `plattform`, `verband`, `notizen`), a report is written with --report.
+(`status`, `quelle_url`, `format`, `plattform`, `verband`, `naechste_pruefung`, `notizen`), a report is written with --report.
 
 Municipalities and cantons not yet in gemeinden.csv are added first with research/build_gemeinden.py
 (official swisstopo data). The selection needs at least one filter, the biggest municipalities come first (--limit caps the costs):
@@ -13,6 +13,8 @@ Municipalities and cantons not yet in gemeinden.csv are added first with researc
   research_sources.py --gemeinde Allschwil              # one municipality (name or BFS number)
   research_sources.py --kanton SO --bezirk Olten         # a district
   research_sources.py --kanton BL --status recherchiert --limit 10
+  research_sources.py --faellig                         # check date (`naechste_pruefung`) reached
+  research_sources.py --faellig --kanton LU --list      # only list them, including integrated ones
 
 Credentials as in check_sources.py (Workload Identity Federation in GitHub Actions or the Anthropic SDK defaults).
 """
@@ -34,7 +36,7 @@ import build_gemeinden  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent
 CSV_PATH = ROOT / "research" / "gemeinden.csv"
-STATUSES = ["offen", "recherchiert", "kandidat", "ungeeignet"]
+STATUSES = ["offen", "recherchiert", "kandidat", "nicht-publiziert", "ungeeignet"]
 NOTE_RE = re.compile(r"^\[Claude [^\]]*\] .*? \|\| ")  # automatic note of an earlier run
 
 log = logging.getLogger(__name__)
@@ -47,7 +49,8 @@ RESULT_SCHEMA = {
             "enum": STATUSES,
             "description": "kandidat: maschinenlesbare Quelle (ICS, API, strukturierte HTML-Tabelle mit Einzelterminen); "
                            "recherchiert: Kalender gefunden, aber nur schwer maschinell lesbar (meist PDF); "
-                           "ungeeignet: kein Abfallkalender publiziert; offen: Website nicht erreichbar oder unklar",
+                           "nicht-publiziert: Kalender für das gesuchte Jahr noch nicht online (nur ältere); "
+                           "ungeeignet: Gemeinde publiziert grundsätzlich keinen Abfallkalender; offen: Website nicht erreichbar oder unklar",
         },
         "quelle_url": {"type": "string", "description": "beste gefundene Quelle für den Kalender (direkte URL), sonst leer"},
         "format": {"type": "string", "description": "ics, pdf, html, api, app oder keins, kombinierbar mit + (z.B. ics+pdf)"},
@@ -109,7 +112,27 @@ def add_missing(args):
     subprocess.run([sys.executable, str(ROOT / "research" / "build_gemeinden.py"), *args], check=True)
 
 
-def select(rows, gemeinden, kanton, bezirk, statuses, limit):
+def target_year(today):
+    """Year of the calendar that is looked for: from November on the next one."""
+    return today.year + 1 if today.month >= 11 else today.year
+
+
+def is_due(row, today):
+    value = row.get("naechste_pruefung")
+    return bool(value) and datetime.date.fromisoformat(value) <= today
+
+
+def next_check(status, jahr, today):
+    """Date of the next check after a research, empty if none is needed."""
+    if status == "ungeeignet" or str(target_year(today)) in jahr:
+        return ""
+    if today.month >= 11 or today.month <= 2:
+        return (today + datetime.timedelta(days=14)).isoformat()  # the calendars are published around new year
+    return datetime.date(today.year, 12, 1).isoformat()
+
+
+def select(rows, gemeinden, kanton, bezirk, statuses, limit, due=None):
+    """Municipalities to research. With `due` (date) only those to be checked until then, whatever their status."""
     result = []
     found = set()
     for row in rows:
@@ -121,23 +144,25 @@ def select(rows, gemeinden, kanton, bezirk, statuses, limit):
             continue
         if bezirk and row["bezirk"].casefold() != bezirk.casefold():
             continue
+        if due and not is_due(row, due):
+            continue
         if row["status"] == "integriert":
             if gemeinden:
                 log.warning(f"{row['gemeinde']} ist bereits integriert ({row['openerz_region']}), siehe check_sources.py")
             continue
-        if not gemeinden and row["status"] not in statuses:
+        if not gemeinden and not due and row["status"] not in statuses:
             continue  # a municipality given by name is researched whatever its status
         result.append(row)
     for gemeinde in gemeinden:
         if gemeinde not in found:
             log.warning(f"Gemeinde {gemeinde!r} nicht gefunden")
-    result.sort(key=lambda r: -int(r["einwohner"] or 0))
+    result.sort(key=lambda r: (r["naechste_pruefung"] if due else "", -int(r["einwohner"] or 0)))
     return result[:limit] if limit else result
 
 
 def build_prompt(row, today):
     lines = [
-        f"Heute ist der {today.isoformat()}. Gesucht ist der Abfallkalender des laufenden bzw. kommenden Jahres.",
+        f"Heute ist der {today.isoformat()}. Gesucht ist der Abfallkalender {target_year(today)}.",
         f"Gemeinde: {row['gemeinde']} (Kanton {row['kanton']}"
         + (f", Bezirk {row['bezirk']}" if row["bezirk"] else "")
         + f", BFS {row['bfs_nr']}, PLZ {row['plz'] or '?'}, {row['einwohner'] or '?'} Einwohner)",
@@ -154,9 +179,10 @@ def build_prompt(row, today):
 def apply_result(row, result, today):
     old_status = row["status"]
     status = result["status"]
-    if status == "offen" and old_status in ("recherchiert", "kandidat"):
+    if status == "offen" and old_status in ("recherchiert", "kandidat", "nicht-publiziert"):
         status = old_status  # website unreachable this time: keep what is known
     row["status"] = status
+    row["naechste_pruefung"] = next_check(status, result["jahr"], today)
     for key in ("quelle_url", "format", "plattform", "verband"):
         if result[key].strip():
             row[key] = result[key].strip()
@@ -165,6 +191,17 @@ def apply_result(row, result, today):
         note = f"Neuester Kalender: {result['jahr'].strip()}. {note}"
     old_note = NOTE_RE.sub("", row.get("notizen") or "")
     row["notizen"] = f"[Claude {today.strftime('%d.%m.%Y')}] {note}" + (f" || {old_note}" if old_note else "")
+
+
+def print_due(rows, gemeinden, kanton, bezirk, today):
+    due = [r for r in rows if is_due(r, today)
+           and (not gemeinden or any(is_gemeinde(r, g) for g in gemeinden))
+           and (not kanton or r["kanton"].casefold() == kanton.casefold())
+           and (not bezirk or r["bezirk"].casefold() == bezirk.casefold())]
+    due.sort(key=lambda r: (r["status"] != "integriert", r["naechste_pruefung"], r["kanton"], r["gemeinde"]))
+    for r in due:
+        print(f"{r['naechste_pruefung']}  {r['kanton']}  {r['status']:16}  {r['gemeinde']:28}  {r['quelle_url']}")
+    print(f"{len(due)} fällig (davon {sum(r['status'] == 'integriert' for r in due)} integriert)")
 
 
 def cell(text):
@@ -179,7 +216,11 @@ def main():
     parser.add_argument("--kanton")
     parser.add_argument("--bezirk")
     parser.add_argument("--status", default="offen,recherchiert,kandidat",
-                        help="only municipalities with this status (comma separated), ignored for --gemeinde")
+                        help="only municipalities with this status (comma separated), ignored for --gemeinde and --faellig")
+    parser.add_argument("--faellig", action="store_true",
+                        help="only municipalities whose check date (naechste_pruefung) is reached")
+    parser.add_argument("--list", action="store_true",
+                        help="with --faellig: only list the due municipalities, including integrated ones")
     parser.add_argument("--limit", type=int, default=20, help="maximum number of municipalities (0 = no limit)")
     parser.add_argument("--model", default=os.environ.get("SOURCES_MODEL") or DEFAULT_MODEL)
     parser.add_argument("--report", help="write a Markdown report to this file")
@@ -189,8 +230,10 @@ def main():
     args = parser.parse_args()
 
     gemeinden = [g for value in args.gemeinde for g in split(value)]
-    if not (gemeinden or args.kanton or args.bezirk):
-        parser.error("at least one of --gemeinde, --kanton or --bezirk is required")
+    if not (gemeinden or args.kanton or args.bezirk or args.faellig):
+        parser.error("at least one of --gemeinde, --kanton, --bezirk or --faellig is required")
+    if args.list and not args.faellig:
+        parser.error("--list needs --faellig")
     statuses = split(args.status)
     unknown = set(statuses) - set(STATUSES)
     if unknown:
@@ -198,11 +241,14 @@ def main():
 
     today = datetime.date.today()
     fieldnames, rows = read_rows()
-    to_add = [] if args.no_add else missing(rows, gemeinden, args.kanton)
+    if args.list:
+        print_due(rows, gemeinden, args.kanton, args.bezirk, today)
+        return
+    to_add = [] if args.no_add or args.faellig else missing(rows, gemeinden, args.kanton)
     if to_add:
         add_missing(to_add)
         fieldnames, rows = read_rows()
-    todo = select(rows, gemeinden, args.kanton, args.bezirk, statuses, args.limit)
+    todo = select(rows, gemeinden, args.kanton, args.bezirk, statuses, args.limit, today if args.faellig else None)
     log.info(f"{len(todo)} municipalities selected")
     if not todo:
         sys.exit(1 if gemeinden else 0)

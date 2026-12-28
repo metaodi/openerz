@@ -47,6 +47,7 @@ RESEARCH_COLUMNS = [
     "format",
     "plattform",
     "verband",
+    "naechste_pruefung",  # date (YYYY-MM-DD) from which the source has to be checked again, empty: no check planned
     "notizen",
 ]
 COLUMNS = BASE_COLUMNS + RESEARCH_COLUMNS
@@ -174,6 +175,8 @@ def main():
             raumtyp="Stadt" if bfs in cities else "Gemeinde",
         )
         if bfs in region_by_bfs:
+            if row["status"] != "integriert":
+                row["naechste_pruefung"] = ""  # newly integrated, can be set again for missing data
             row["openerz_region"] = region_by_bfs[bfs]
             row["status"] = "integriert"
         row["status"] = row["status"] or "offen"
