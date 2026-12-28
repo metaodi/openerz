@@ -567,6 +567,7 @@ docs/**/*.quarto_ipynb
 !csv/villmergen/villmergen_stationen.csv
 !csv/bremgarten-ag/bremgarten-ag_stationen.csv
 !csv/oftringen/oftringen_stationen.csv
+!csv/olsberg/olsberg_stationen.csv
 !csv/aarburg/aarburg_stationen.csv
 !csv/suhr/suhr_stationen.csv
 !csv/kaiseraugst/kaiseraugst_stationen.csv

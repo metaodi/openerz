@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"olsberg",4305,"Sammelstelle Etzmatt",True,True,True,False,,True,,,,True,,True,"Etzmatt, Glas, Altöl (grosse Mengen beim Werkhof anmelden), Eisenmulde, PET, Kunststoffsäcke GAF, Nespresso-Kapseln"
+"olsberg",4305,"Sammelstelle Werkhof",False,False,False,True,,,,,,,,,"Werkhof, Kleider und Schuhe. Annahme Elektroschrott und Leuchtmittel Fr 12.3., 4.6., 10.9. und 3.12., 15.00-16.30 Uhr"
