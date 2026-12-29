@@ -6,7 +6,7 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 362 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 374 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Ammerswil, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon,
   Berikon, Bettwil, Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bottenwil, Bremgarten, Brugg, Buchs, Bünzen,
@@ -51,7 +51,8 @@ OpenERZ hat für 2027 die Abfuhrtermine von 362 weiteren Städten und Gemeinden:
 - **Thurgau:** Aadorf, Bichelsee-Balterswil, Eschlikon, Fischingen, Münchwilen
 - **Waadt:** Aigle, Chardonne, Chavannes-près-Renens, Corsier-sur-Vevey, Echallens, Echandens, Echichens, Ecublens,
   Le Mont-sur-Lausanne, Lutry, Morges, Orbe, Prilly, Saint-Sulpice
-- **Zürich:** Affoltern am Albis, Obfelden
+- **Zürich:** Affoltern am Albis, Bauma, Dättlikon, Eglisau, Greifensee, Hittnau, Kappel am Albis, Niederglatt, Oberweningen,
+  Obfelden, Russikon, Seegräben, Steinmaur, Uitikon
 
 Bei den meisten Gemeinden sind auch die Sammelstellen für Öl, Glas, Metall und Textilien erfasst.
 Einige Kalender gibt es nur als Grafik: Bei Prilly, Ecublens, Le Grand-Saconnex, Le Mont-sur-Lausanne,

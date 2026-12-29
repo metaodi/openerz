@@ -57,12 +57,14 @@ csv/**/*.ics
 !csv/gossau-zh/gossau-zh_stationen.csv
 !csv/haegendorf/haegendorf_stationen.csv
 !csv/henggart/henggart_stationen.csv
+!csv/hittnau/hittnau_stationen.csv
 !csv/hochfelden/hochfelden_stationen.csv
 !csv/hoeri/hoeri_stationen.csv
 !csv/hombrechtikon/hombrechtikon_stationen.csv
 !csv/horgen/horgen_stationen.csv
 !csv/horw/horw_stationen.csv
 !csv/inwil/inwil_stationen.csv
+!csv/kappel-am-albis/kappel-am-albis_stationen.csv
 !csv/kilchberg/kilchberg_stationen.csv
 !csv/kloten/kloten_stationen.csv
 !csv/koeniz/koeniz_stationen.csv
@@ -80,6 +82,7 @@ csv/**/*.ics
 !csv/olten/olten_stationen.csv
 !csv/oberrieden/oberrieden_stationen.csv
 !csv/opfikon/opfikon_stationen.csv
+!csv/bauma/bauma_stationen.csv
 !csv/pfaeffikon/pfaeffikon_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
 !csv/rickenbach-zh/rickenbach-zh_stationen.csv
@@ -315,8 +318,10 @@ docs/**/*.quarto_ipynb
 !csv/fehraltorf/fehraltorf_stationen.csv
 !csv/castel-san-pietro/castel-san-pietro_stationen.csv
 !csv/neerach/neerach_stationen.csv
+!csv/niederglatt/niederglatt_stationen.csv
 !csv/niederhasli/niederhasli_stationen.csv
 !csv/niederweningen/niederweningen_stationen.csv
+!csv/oberweningen/oberweningen_stationen.csv
 !csv/regensdorf/regensdorf_stationen.csv
 !csv/schleinikon/schleinikon_stationen.csv
 !csv/stadel/stadel_stationen.csv
@@ -770,3 +775,8 @@ docs/**/*.quarto_ipynb
 !csv/hallau/hallau_stationen.csv
 !csv/oberhallau/oberhallau_stationen.csv
 !csv/steinmaur/steinmaur_stationen.csv
+!csv/seegraeben/seegraeben_stationen.csv
+!csv/russikon/russikon_stationen.csv
+!csv/greifensee/greifensee_stationen.csv
+!csv/eglisau/eglisau_stationen.csv
+!csv/daettlikon/daettlikon_stationen.csv
