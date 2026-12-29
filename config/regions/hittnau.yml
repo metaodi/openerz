@@ -12,9 +12,9 @@ cache:
 # Grüngut, Karton, Papier, Häckseldienst und Sonderabfall kommen aus der Tabelle
 # https://www.hittnau.ch/abfalldaten (hittnau.py).
 # Kehricht und Sperrgut jeden Montag (https://www.hittnau.ch/abfall).
-# Der Abfallkalender 2027 ist noch nicht publiziert. Die Verschiebung auf Dienstag nach Ostermontag und
-# Pfingstmontag ist vom Entsorgungsplan 2026 (https://www.hittnau.ch/_doc/6424160) übernommen (7.4. und 26.5.2026);
-# prüfen, sobald der Kalender 2027 publiziert ist.
+# Der Abfallkalender 2027 ist noch nicht publiziert: Ostermontag und Pfingstmontag sind ohne Ersatz ausgeschlossen.
+# 2026 wurde am Dienstag danach gesammelt (https://www.hittnau.ch/_doc/6424160, 7.4. und 26.5.2026);
+# Ersatztermine nachtragen, sobald der Kalender 2027 publiziert ist.
 collections:
   organic: ~
   cardboard: ~
@@ -25,7 +25,6 @@ collections:
   waste:
     - schedule:
         - weekly every Monday
-      holiday_replacement: next day
       exclude:
         - 2027-03-29 # Ostermontag
         - 2027-05-17 # Pfingstmontag
@@ -33,7 +32,6 @@ collections:
   bulky_goods:
     - schedule:
         - weekly every Monday
-      holiday_replacement: next day
       exclude:
         - 2027-03-29 # Ostermontag
         - 2027-05-17 # Pfingstmontag
