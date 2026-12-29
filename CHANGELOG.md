@@ -5,7 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
-- Website: on small screens the area can be chosen directly next to the PDF download, without scrolling back to the filters
+- Website: on small screens the area can be chosen at the top of the block with the calendar subscription and the PDF download, without scrolling back to the filters
 - New region `davos` in Graubünden for 2027 based on rules from the PDF calendar, with 16 collection stations
 - New region `trimmis` in Graubünden for 2027 based on the online calendar, with 4 collection stations
 - New regions `buseno`, `calanca`, `cama`, `castaneda`, `grono`, `lostallo`, `mesocco`, `rossa`, `roveredo-gr`, `san-vittore`, `santa-maria-in-calanca` and `soazza` in Graubünden (Moesano) for 2027 based on rules from the CRER calendar, with collection stations

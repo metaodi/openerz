@@ -167,8 +167,8 @@
             btn.addEventListener('click', function () { locate(btn); });
         });
         $('areas-all').addEventListener('click', function () { setAreas([]); });
-        $('pdf-area-select').addEventListener('change', function (e) {
-            if (e.target.value) { toggleArea(e.target.value, $('print')); }
+        $('sub-area-select').addEventListener('change', function (e) {
+            if (e.target.value) { toggleArea(e.target.value, $('sub-areas')); }
         });
         $('types-all').addEventListener('click', function () {
             state.types = null;
@@ -548,7 +548,7 @@
         var chips = $('areas');
         var search = areaSearch();
         chips.innerHTML = '';
-        renderPdfAreas();
+        renderSubscribeAreas();
         $('areas-all').hidden = true;
         input.disabled = false;
         $('area-label').textContent = streetAreas() ? 'Strasse' : (zipAreas() ? 'Postleitzahl' : 'Gebiet');
@@ -614,21 +614,21 @@
         });
     }
 
-    // the same choice of areas next to the PDF download (small screens, see .print__areas in app.css):
+    // the same choice of areas at the top of the subscription block (small screens, see .subscribe__areas in app.css):
     // chips, or a native select for long lists
-    function renderPdfAreas() {
-        var box = $('pdf-areas');
-        var chips = $('pdf-area-chips');
-        var select = $('pdf-area-select');
+    function renderSubscribeAreas() {
+        var box = $('sub-areas');
+        var chips = $('sub-area-chips');
+        var select = $('sub-area-select');
         var search = areaSearch();
         // streets: one is always chosen here (see needsArea), only surplus ones have to be removed
         box.hidden = state.areasStatus !== 'ok' || state.areas.length < 2 ||
             (streetAreas() && state.area.length < 2);
         if (box.hidden) { return; }
-        $('pdf-areas-label').textContent = streetAreas() ? 'Strasse' : (zipAreas() ? 'Postleitzahl' : 'Gebiet');
+        $('sub-areas-label').textContent = streetAreas() ? 'Strasse' : (zipAreas() ? 'Postleitzahl' : 'Gebiet');
 
         var focused = chips.contains(document.activeElement) ? document.activeElement.getAttribute('data-area') : null;
-        renderAreaChips(chips, $('print'));
+        renderAreaChips(chips, box);
         chips.hidden = !chips.children.length;
         if (focused !== null) {
             Array.prototype.forEach.call(chips.children, function (btn) {
@@ -647,8 +647,8 @@
                 }).join('');
         }
         var info = REGIONS[state.region] && REGIONS[state.region].areas;
-        $('pdf-areas-info').hidden = !info;
-        $('pdf-areas-info').textContent = info ? 'Aufteilung: ' + info + '.' : '';
+        $('sub-areas-info').hidden = !info;
+        $('sub-areas-info').textContent = info ? 'Aufteilung: ' + info + '.' : '';
     }
 
     // streets and long lists of areas are chosen with a search field instead of chips
@@ -667,8 +667,10 @@
         keepInPlace(keep, function () {
             renderAreas();
             renderRules();
+            // the subscription links do not depend on the dates: update them right away
+            if (state.areasStatus === 'ok' && !needsArea()) { renderSubscribe(); }
         });
-        // the links still belong to the previous areas until the new dates are loaded
+        // the PDF links still belong to the previous areas until the new dates are loaded
         Array.prototype.forEach.call($('pdf-links').querySelectorAll('a'), function (a) {
             a.setAttribute('aria-disabled', 'true');
             a.tabIndex = -1;
@@ -1107,7 +1109,7 @@
             (state.types.size ? sortTypes(Array.from(state.types)).map(typeName).join(', ') : 'keine Abfallart gewählt');
         $('subscribe-summary').textContent = parts.join(', ') + ' · ' + typeText +
             '. Wird automatisch aktualisiert, sobald neue Termine (z.B. fürs nächste Jahr) verfügbar sind.' +
-            (allAreas() ? ' Tipp: Wähle oben ' + areaNoun() + ', damit dein Kalender nur deine Termine enthält.' : '');
+            (allAreas() ? ' Tipp: Wähle ' + areaNoun() + ', damit dein Kalender nur deine Termine enthält.' : '');
         renderApiExample();
         renderReportLink();
     }

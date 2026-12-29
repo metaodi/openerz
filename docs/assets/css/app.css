@@ -363,6 +363,11 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 .subscribe { display: grid; grid-template-columns: minmax(0, 1fr); gap: .9rem; border-color: color-mix(in srgb, var(--primary) 35%, var(--border)); }
 .subscribe h3 { margin-bottom: .25rem; }
 .subscribe .muted { margin: 0; }
+/* Choice of the area for subscription and PDF: only if the filters are not visible beside the results (see .app) */
+.subscribe__areas { display: none; }
+@media (max-width: 900px) {
+  .subscribe__areas:not([hidden]) { display: grid; gap: .5rem; min-width: 0; }
+}
 .sub-buttons { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .6rem; }
 @media (max-width: 640px) {
   .sub-buttons { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
@@ -398,11 +403,6 @@ body.quarto-dark .next__item--first { background: linear-gradient(135deg, #1b5fa
 .print__text { flex: 1 1 14rem; min-width: 0; }
 .print__text strong { display: block; font-size: .95rem; }
 .print__text small { color: var(--muted); font-size: .8rem; }
-/* Choice of the area next to the PDF: only if the filters are not visible beside the results (see .app) */
-.print__areas { display: none; }
-@media (max-width: 900px) {
-  .print__areas:not([hidden]) { display: grid; gap: .5rem; flex: 1 1 100%; min-width: 0; }
-}
 .print__links { display: flex; flex-wrap: wrap; gap: .5rem; }
 .print__links a[aria-disabled="true"] { pointer-events: none; opacity: .45; }
 .print > .hint { flex: 1 1 100%; margin: 0; }
