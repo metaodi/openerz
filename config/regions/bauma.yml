@@ -1,0 +1,39 @@
+region: bauma
+name: Bauma
+canton: ZH
+bfs: 297
+area_label: ganze Gemeinde
+places: [Saland, Juckern, Lipperschwendi, Sternenberg]
+zip: 8494
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Recyclingkalender 2027 der Gemeinde Bauma (mit Saland und Sternenberg), verlinkt auf
+# https://www.bauma.ch/_rte/regelmaessigeranlass/1913
+# https://www.bauma.ch/_docn/7438354/Recycling_Kalender_Bauma_2027-2.pdf
+# Die Abfuhren gelten für die ganze Gemeinde, in Sternenberg ab Gemeinde-Containern.
+# Eine Kartonsammlung gibt es nicht (Hauptsammelstelle Werkhof bzw. Rossweid).
+collections:
+  waste: &kehricht
+    - schedule:
+        - weekly every Wednesday
+      description: "ab 7 Uhr, Sammelpunkte mit grüner Tanne, in Sternenberg Gemeinde-Container. Gebührenpflichtig"
+
+  bulky_goods: *kehricht
+
+  # am 8. Januar mit Christbäumen (gratis)
+  organic:
+    - schedule:
+        - every 2 weeks on Friday starting 2027-01-08 until 2027-12-24
+      description: "gebührenpflichtig, am 8. Januar mit Christbäumen (gratis)"
+
+  paper:
+    - schedule:
+        - 2027-04-17
+        - 2027-10-30
+
+  special:
+    - schedule:
+        - 2027-06-04
+      description: "Hauptsammelstelle Werkhof, Gublenstrasse 32, 8 bis 10 Uhr; Parkplatz reformierte Kirche Sternenberg, 10.30 bis 11.30 Uhr"
