@@ -1,0 +1,32 @@
+# CRER (Corporazione dei Comuni del Moesano), Kalender 2027:
+# https://www.crer.ch/images/Crer/calendari/calendario_2027.pdf
+# Der Kalender nennt keine Verschiebungen an Feiertagen, deshalb keine Ausnahmen.
+region: lostallo
+name: "Lostallo"
+canton: GR
+bfs: 3821
+places: ["Cabbiolo", "Sorte"]
+# Feiertage gemäss Kalender (katholisches Moesano)
+holidays: ["Neujahr", "Heilige Drei Könige", "Josefstag", "Karfreitag", "Ostersonntag", "Ostermontag", "Auffahrt", "Pfingstsonntag", "Pfingstmontag", "Fronleichnam", "Nationalfeiertag", "Mariä Himmelfahrt", "Allerheiligen", "Mariä Empfängnis", "Weihnachten", "Stephanstag"]
+zip: 6558
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  waste:
+    - schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - every Thursday from 2027-01-01 until 2027-12-31
+  bulky_goods:
+    - schedule:
+        - 2027-02-27
+        - 2027-06-12
+        - 2027-10-30
+  special:
+    - station: "Centro raccolta rifiuti presso campo di calcio, Lostallo (08.00-09.30)"
+      schedule:
+        - 2027-04-28
+    - station: "Centro raccolta rifiuti presso campo di calcio, Lostallo (08.00-09.00)"
+      schedule:
+        - 2027-10-20

@@ -32,7 +32,9 @@ The calendar must be available as CSV with the following structure to ensure the
     - `alberswil`
     - `albula-alvra`
     - `alpnach`
+    - `alpthal`
     - `altdorf-ur`
+    - `altendorf`
     - `altikon`
     - `altnau`
     - `altstaetten`
@@ -137,9 +139,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bulle`
     - `buochs`
     - `burgdorf`
+    - `buseno`
     - `bussnang`
     - `buttwil`
+    - `calanca`
+    - `cama`
     - `carouge`
+    - `castaneda`
     - `castel-san-pietro`
     - `cazis`
     - `celerina`
@@ -173,6 +179,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dagmersellen`
     - `dallenwil`
     - `dalpe`
+    - `davos`
     - `degersheim`
     - `deitingen`
     - `develier`
@@ -212,6 +219,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `egolzwil`
     - `ehrendingen`
     - `eichberg`
+    - `einsiedeln`
     - `ellikon-an-der-thur`
     - `elsau`
     - `embrach`
@@ -302,6 +310,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `greng`
     - `grindelwald`
     - `grolley-ponthaux`
+    - `grono`
     - `grossaffoltern`
     - `grossdietwil`
     - `grosshoechstetten`
@@ -440,6 +449,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lindau`
     - `lommis`
     - `lommiswil`
+    - `lostallo`
     - `lostorf`
     - `loveresse`
     - `luetisburg`
@@ -479,6 +489,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `menziken`
     - `menzingen`
     - `merenschwand`
+    - `mesocco`
     - `meyriez`
     - `milvignes`
     - `misery-courtion`
@@ -551,6 +562,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberentfelden`
     - `obergoesgen`
     - `oberhallau`
+    - `oberiberg`
     - `oberkirch`
     - `oberkulm`
     - `oberlunkhofen`
@@ -600,6 +612,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `preverenges`
     - `prez`
     - `prilly`
+    - `quarten`
     - `quinto`
     - `rain`
     - `ramsen`
@@ -613,6 +626,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rechthalten`
     - `regensdorf`
     - `rehetobel`
+    - `reichenburg`
     - `reinach-ag`
     - `remetschwil`
     - `renan`
@@ -643,11 +657,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rorbas`
     - `rorschach`
     - `rorschacherberg`
+    - `rossa`
     - `rothenbrunnen`
     - `rothenburg`
     - `rothenthurm`
     - `rothrist`
     - `rottenschwil`
+    - `roveredo-gr`
     - `ruemlang`
     - `rueschlikon`
     - `ruethi-sg`
@@ -669,6 +685,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `salmsach`
     - `samedan`
     - `samnaun`
+    - `san-vittore`
+    - `santa-maria-in-calanca`
     - `sargans`
     - `sarmenstorf`
     - `sarnen`
@@ -695,6 +713,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schoenengrund`
     - `schoenenwerd`
     - `schoenholzerswilen`
+    - `schuebelbach`
     - `schuepfen`
     - `schwarzenberg`
     - `schwarzenburg`
@@ -720,6 +739,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sirnach`
     - `siselen`
     - `sisikon`
+    - `soazza`
     - `solothurn`
     - `sommeri`
     - `sonceboz-sombeval`
@@ -790,12 +810,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `treiten`
     - `triengen`
     - `trimbach`
+    - `trimmis`
     - `trin`
     - `trogen`
     - `truellikon`
     - `truttikon`
     - `tschappina`
     - `tuebach`
+    - `tuggen`
     - `turbenthal`
     - `udligenswil`
     - `ueberstorf`
@@ -861,6 +883,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `waltenschwil`
     - `wangen-bei-olten`
     - `wangen-bruttisellen`
+    - `wangen-sz`
     - `wartau`
     - `warth-weiningen`
     - `wassen`
@@ -960,7 +983,9 @@ The collection stations must be available as CSV with the following structure:
     - `affoltern-am-albis`
     - `alberswil`
     - `alpnach`
+    - `alpthal`
     - `altdorf-ur`
+    - `altendorf`
     - `altikon`
     - `altstaetten`
     - `ammerswil`
@@ -1041,8 +1066,12 @@ The collection stations must be available as CSV with the following structure:
     - `bulle`
     - `buochs`
     - `burgdorf`
+    - `buseno`
     - `buttwil`
+    - `calanca`
+    - `cama`
     - `carouge`
+    - `castaneda`
     - `castel-san-pietro`
     - `cazis`
     - `celerina`
@@ -1073,6 +1102,7 @@ The collection stations must be available as CSV with the following structure:
     - `daettlikon`
     - `dagmersellen`
     - `dallenwil`
+    - `davos`
     - `degersheim`
     - `deitingen`
     - `develier`
@@ -1106,6 +1136,7 @@ The collection stations must be available as CSV with the following structure:
     - `egolzwil`
     - `ehrendingen`
     - `eichberg`
+    - `einsiedeln`
     - `ellikon-an-der-thur`
     - `elsau`
     - `embrach`
@@ -1182,6 +1213,7 @@ The collection stations must be available as CSV with the following structure:
     - `greng`
     - `grindelwald`
     - `grolley-ponthaux`
+    - `grono`
     - `grossaffoltern`
     - `grossdietwil`
     - `grosshoechstetten`
@@ -1298,6 +1330,7 @@ The collection stations must be available as CSV with the following structure:
     - `lignieres`
     - `lindau`
     - `lommiswil`
+    - `lostallo`
     - `lostorf`
     - `luetisburg`
     - `luetzelflueh`
@@ -1331,6 +1364,7 @@ The collection stations must be available as CSV with the following structure:
     - `menziken`
     - `menzingen`
     - `merenschwand`
+    - `mesocco`
     - `meyriez`
     - `milvignes`
     - `misery-courtion`
@@ -1398,6 +1432,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberentfelden`
     - `obergoesgen`
     - `oberhallau`
+    - `oberiberg`
     - `oberkirch`
     - `oberkulm`
     - `oberlunkhofen`
@@ -1443,6 +1478,7 @@ The collection stations must be available as CSV with the following structure:
     - `preverenges`
     - `prez`
     - `prilly`
+    - `quarten`
     - `rain`
     - `rapperswil`
     - `rapperswil-jona`
@@ -1453,6 +1489,7 @@ The collection stations must be available as CSV with the following structure:
     - `rechthalten`
     - `regensdorf`
     - `rehetobel`
+    - `reichenburg`
     - `reinach-ag`
     - `remetschwil`
     - `renan`
@@ -1476,9 +1513,11 @@ The collection stations must be available as CSV with the following structure:
     - `rorbas`
     - `rorschach`
     - `rorschacherberg`
+    - `rossa`
     - `rothenburg`
     - `rothrist`
     - `rottenschwil`
+    - `roveredo-gr`
     - `ruemlang`
     - `rueschlikon`
     - `ruethi-sg`
@@ -1495,6 +1534,8 @@ The collection stations must be available as CSV with the following structure:
     - `saint-maurice`
     - `saint-sulpice-vd`
     - `samnaun`
+    - `san-vittore`
+    - `santa-maria-in-calanca`
     - `sargans`
     - `sarmenstorf`
     - `sarnen`
@@ -1517,6 +1558,7 @@ The collection stations must be available as CSV with the following structure:
     - `schoefflisdorf`
     - `schoenengrund`
     - `schoenenwerd`
+    - `schuebelbach`
     - `schuepfen`
     - `schwarzenberg`
     - `schwarzenburg`
@@ -1541,6 +1583,7 @@ The collection stations must be available as CSV with the following structure:
     - `sirnach`
     - `siselen`
     - `sisikon`
+    - `soazza`
     - `solothurn`
     - `sonceboz-sombeval`
     - `sonvilier`
@@ -1597,9 +1640,11 @@ The collection stations must be available as CSV with the following structure:
     - `treiten`
     - `triengen`
     - `trimbach`
+    - `trimmis`
     - `trogen`
     - `truellikon`
     - `tuebach`
+    - `tuggen`
     - `turbenthal`
     - `udligenswil`
     - `ueberstorf`
@@ -1659,6 +1704,7 @@ The collection stations must be available as CSV with the following structure:
     - `waltenschwil`
     - `wangen-bei-olten`
     - `wangen-bruttisellen`
+    - `wangen-sz`
     - `wartau`
     - `wassen`
     - `wattwil`
@@ -2475,6 +2521,7 @@ Rules from the 2027 PDFs of [Spreitenbach](https://www.spreitenbach.ch/fileadmin
 - `flums`: script for the [i-web table](https://www.flums.ch/abfalldaten) (garden waste, cardboard, paper, scrap metal), waste and bulky goods as rules from the [yearly plan](https://www.flums.ch/_docn/6460874/Abfallplan_2026.pdf) (valid for 2027 despite the file name).
 - `mels`: rules from the [Abfallkalender 2027](https://www.mels.ch/_doc/7426717) and [Entsorgungskalender 2027](https://www.mels.ch/_doc/7426720).
 - `sargans`: rules from the [Entsorgungskalender 2027](https://www.sargans.ch/_doc/7426543).
+- `quarten`: rules and stations from the [Entsorgungskalender 2027](https://www.quarten.ch/_docn/7421779/Entsorgungskalender_Quarten_Einzelseiten_2027.pdf) (PDF, the collections are symbols in the yearly grid), Quinten as separate area.
 - `buchs-sg`: rules from the [Abfallkalender 2027](https://buchs-sg.ch/wp-content/uploads/2026/12/Stadt-Buchs-Abfallkalender-2027.pdf), checked against the [dates on the website](https://buchs-sg.ch/abfallkalender/).
 - `sennwald`: rules from the [Entsorgungsplan 2027](https://www.sennwald.ch/_doc/7386733), special tours as separate areas.
 - `eschenbach-sg`: rules from the [Abfallkalender 2027](https://www.eschenbach.ch/_doc/7439632), checked against the [i-web table](https://www.eschenbach.ch/abfallsammlungen).
@@ -2501,6 +2548,21 @@ Rules from the KVR Abfallpläne (text PDFs, `kvr.swiss/images/ap<year>/AP_<Gemei
 ### Möhlin and Rheinfelden (GAF)
 
 The GAF app (anthrazit, [m.abfall-gaf.ch](https://m.abfall-gaf.ch)) has one ICS per tour (`/appl/ical.php?apid=<id>`) with dates from today only. `csv/gaf/gaf.py` reads them for `moehlin` (Nord/Süd) and `rheinfelden` (Sektor A, Sektor B und Augarten, Sektor C), removes cancelled holiday dates still in the feeds and keeps older dates from the cache. Bulky goods are collected with the household waste. The server throttles (429), so `.github/refresh_intervals.yml` limits a download to once a week. The collection stations come from the PDF calendars and the app.
+
+### Canton of Schwyz: further regions for 2027
+
+The CSV files are generated from the config files in `config/regions/`, `schuebelbach` additionally uses a script. The stations come from the same sources unless noted otherwise.
+
+- `alpthal`: rules and stations from the [website of the municipality](https://www.alpthal.ch/abfallentsorgung), there is no yearly calendar.
+- `altendorf`: [Merkblatt zur Entsorgung 2027](https://www.altendorf.ch/public/upload/assets/6092/web_Altendorf_Abfallplan_2027.pdf?fp=1) (PDF), checked against the ICS file of the municipality.
+- `einsiedeln`: rules from [«Güsel auf einen Blick»](https://www.einsiedeln.ch/libraries.files/GueselBlick.pdf) and the [list of routes](https://www.einsiedeln.ch/?page=347), paper and chipping service from the [Infoblatt 2027](https://www.einsiedeln.ch/libraries.files/Infoblatt_Kerhrichtentsorgung.pdf). 11 areas (villages and parts of Einsiedeln). Stations from the [website](https://www.einsiedeln.ch/?page=298).
+- `oberiberg`: [Abfallkalender 2027](https://www.oberiberg.ch/libraries.files/Abfallkalender_2027.pdf) (PDF).
+- `reichenburg`: [Entsorgungsmerkblatt 2027](https://www.reichenburg.ch/public/upload/assets/3568/Entsorgungsmerkblatt%202027.pdf?fp=2) (PDF), checked against the dates on the [ZAM website](https://z-a-m.ch/reichenburg/).
+- `schuebelbach`: paper, cardboard, Christmas trees and the winter dates for organic waste come from the [i-web table](https://www.schuebelbach.ch/abfalldaten) (`csv/schuebelbach/schuebelbach.py`), waste, bulky goods and organic waste from April to October are rules, checked against the [Entsorgungsmerkblatt 2027](https://www.schuebelbach.ch/_docn/7331554/Entsorgungsmerkblatt_2027.pdf). Haslenboden and Eisenburg as separate area. Stations from [/abfallorte](https://www.schuebelbach.ch/abfallorte).
+- `tuggen`: [Entsorgungskalender 2027](https://www.tuggen.ch/public/upload/assets/2073/Entsorgungskalender%202027.pdf?fp=1) and [Entsorgungsmerkblatt](https://www.tuggen.ch/public/upload/assets/2080/Entsorgungsmerkblatt.pdf?fp=1) (PDF).
+- `wangen-sz`: two ICS files of the municipality (wangensz.ch), Siebnen-Wangen as separate area for paper and cardboard (collected together). Stations from the Merkblatt 2026 on the [ZAM website](https://z-a-m.ch/wangen/).
+
+The websites of Altendorf, Reichenburg, Tuggen and Wangen don't allow automated downloads, the files have to be downloaded manually.
 
 ### Hochdorf and Lachen
 
@@ -3037,6 +3099,20 @@ Collection stations are taken from the leaflets and websites of the municipaliti
 
 Rules from the joint collection plans (PDF) of the [Region Maloja](https://www.regio-maloja.ch/abfallbewirtschaftung),
 which run from June to May. Collection stations are taken from the websites of the municipalities.
+
+### Graubünden: Davos
+Davos is maintained as rules in [`davos.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/davos.yml), based on the [Abfallkalender 2027](https://www.gemeindedavos.ch/_doc/7412896) (PDF, the `_doc` id changes every year) and the page [Sammeltouren](https://www.gemeindedavos.ch/_rte/regelmaessigeranlass/4207).
+Household waste and bulky goods are collected on Monday/Thursday (`tour a`) and Tuesday/Friday (`tour b`), also on holidays, and once a week in three outlying areas. Paper and cardboard are listed as dates, Christmas trees and shrub cuttings are organic waste. The glass collection for restaurants is left out.
+The stations are taken from [/abfallorte](https://www.gemeindedavos.ch/abfallorte).
+
+### Graubünden: Moesano (CRER)
+Buseno, Calanca, Cama, Castaneda, Grono, Lostallo, Mesocco, Rossa, Roveredo, San Vittore, Santa Maria in Calanca and Soazza are maintained as rules, based on the [calendar](https://www.crer.ch/discarica-sorte/calendari) (PDF) of the Corporazione dei Comuni del Moesano.
+The household waste row "Calanca" of the calendar is applied to the whole valley (Buseno, Calanca, Castaneda, Rossa and Santa Maria in Calanca).
+The stations are taken from the [inventory sheets](https://www.crer.ch/servizio-rifiuti/il-tuo-comune) of the collection points (2019).
+
+### Graubünden: Trimmis
+The collection dates are read from the [online waste calendar](https://www.trimmis.ch/abfallkalender) (Drupal `fullcalendar_view`, JSON in the Drupal settings) by `csv/trimmis/trimmis.py`. The dates of the paper collection are not published.
+The stations are taken from the [waste disposal page](https://www.trimmis.ch/versorgung/entsorgung/abfallentsorgung) and the waste calendar 2026.
 
 ### Thun
 

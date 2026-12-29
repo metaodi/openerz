@@ -70,6 +70,14 @@
               </div>
             </div>
 
+            <!-- schmale Bildschirme: Gebiet für Abo und PDF direkt hier wählen, die Filter sind dort weit weg -->
+            <div class="subscribe__areas" id="sub-areas" hidden>
+              <span class="label" id="sub-areas-label">Gebiet</span>
+              <div class="select" hidden><select id="sub-area-select" aria-labelledby="sub-areas-label"></select></div>
+              <div class="chips" id="sub-area-chips" role="group" aria-labelledby="sub-areas-label"></div>
+              <p class="hint" id="sub-areas-info" hidden></p>
+            </div>
+
             <div class="sub-buttons">
               <a class="sub-btn" id="sub-apple" href="#">
                 <span class="sub-btn__icon sub-btn__icon--apple" aria-hidden="true">📅</span>
@@ -106,8 +114,8 @@
                 <strong>Zum Ausdrucken</strong>
                 <small>Jahreskalender als PDF (A4 quer) mit einem Symbol pro Abfallart – passend zu deiner Auswahl.</small>
               </div>
-              <div class="print__links" id="pdf-links"></div>
-              <p class="hint" id="pdf-hint" hidden>Wähle oben ein zweites Gebiet, damit beide nebeneinander im PDF erscheinen – z.B. Kehrichtkreis und Ökibus-Tour.</p>
+              <div class="print__links" id="pdf-links" aria-live="polite"></div>
+              <p class="hint" id="pdf-hint" hidden>Wähle ein zweites Gebiet, damit beide nebeneinander im PDF erscheinen – z.B. Kehrichtkreis und Ökibus-Tour.</p>
             </div>
           </div>
           <div class="oe-card">

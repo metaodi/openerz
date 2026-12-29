@@ -1,0 +1,63 @@
+region: tuggen
+name: Tuggen
+canton: SZ
+bfs: 1347
+zip: 8856
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Tuggen (Kanton Schwyz, Bezirk March), Abfuhr durch den Zweckverband Abfallentsorgung March (ZAM).
+# Quellen (die PDFs müssen von Hand geladen werden, die Website bricht Verbindungen aus der Cloud ab):
+# Entsorgungskalender 2027 (Termine, Seite 2, farbiges Monatsraster)
+# https://www.tuggen.ch/public/upload/assets/2073/Entsorgungskalender%202027.pdf?fp=1
+# Entsorgungsmerkblatt (November 2026, Regeln)
+# https://www.tuggen.ch/public/upload/assets/2080/Entsorgungsmerkblatt.pdf?fp=1
+#
+# Kehricht (inkl. Sperrgut mit Gebührenmarke): Freitag. Vor Josefstag (Do 18.3.) und Karfreitag (Do 25.3.)
+# vorgezogen, an Neujahr ohne Ersatz.
+# Grünabfuhr (ab 1.2.2027 gebührenpflichtig): Donnerstag, Einzeltermine bis März, ab 1.4. wöchentlich bis 18.11.
+# (ohne Auffahrt 6.5. und Fronleichnam 27.5.) sowie 16.12.; Christbäume Do 7.1.
+# Karton und Altpapier: Einzeltermine gemäss Kalender. Häckseldienst nur auf Anmeldung (nicht erfasst).
+collections:
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+      holiday_replacement: &ersatz
+        default: previous thursday
+        Neujahr: none
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *ersatz
+
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: nur Christbäume
+    - schedule:
+        - 2027-01-21
+        - 2027-02-11
+        - 2027-03-11
+        - 2027-03-25
+        - every Thursday from 2027-04-01 until 2027-11-18
+        - 2027-12-16
+
+  cardboard:
+    - schedule:
+        - 2027-01-15
+        - 2027-03-12
+        - 2027-06-18
+        - 2027-08-27
+        - 2027-11-19
+
+  paper:
+    - schedule:
+        - 2027-03-20
+        - 2027-06-26
+        - 2027-09-18
+        - 2027-12-11
+
+# Feiertage im Kanton Schwyz
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)

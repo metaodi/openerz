@@ -1,0 +1,23 @@
+region: trimmis
+name: Trimmis
+canton: GR
+bfs: 3945
+places: [Says]
+zip: 7203
+# Der Online-Kalender wurde im Dezember 2026 erfasst
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/trimmis.csv
+
+# Termine aus csv/trimmis/trimmis.py (Online-Kalender https://www.trimmis.ch/abfallkalender).
+# Hauskehricht: donnerstags nur noch für die Sammelplätze Calandaweg, Underhaagweg und Deutsche Strasse 1
+# sowie das Gewerbe- und Industriegebiet, sonst Molok-Standorte
+# (https://www.trimmis.ch/versorgung/entsorgung/abfallentsorgung).
+# Für die Papiersammlung der Schule sind keine Termine publiziert.
+collections:
+  bulky_goods: ~
+  cardboard: ~
+  organic: ~
+  waste: ~

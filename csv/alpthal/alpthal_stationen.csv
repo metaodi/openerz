@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"alpthal",8849,"Abfallsammelgebäude bei der MZA",False,True,True,True,True,,True,False,True,,True,,"Dorfstrasse 19, 8849 Alpthal (bei der Mehrzweckanlage). Glas, Weissblech, Kleinbatterien, Kleider und Schuhe, Grüngut (ganzjährig), Papier (ohne Karton), Nespresso-Kapseln"
+"alpthal",8849,"Grüngutmulde Parkplatz Brunni",False,False,False,False,False,False,False,False,True,,,,"Parkplatz nördlich Hotel Brunni, 8849 Alpthal. Grüngut (nur von Frühling bis Herbst)"

@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schuebelbach",8854,"Sammelstelle Kraftwerk Siebnen",True,True,True,True,True,False,False,False,False,False,True,,"Landigweg / Eisenburgstrasse, 8854 Siebnen"
+"schuebelbach",8862,"Sammelstelle Notschlachtlokal Schübelbach",False,True,True,True,True,False,False,False,False,False,True,,"Haslenstrasse, 8862 Schübelbach (auch Tierkadaver)"
+"schuebelbach",8862,"Sammelstelle Bahnhof Schübelbach",False,True,True,True,True,False,False,False,False,False,True,,"Bahnhofstrasse 5, 8862 Schübelbach"
+"schuebelbach",8863,"Sammelstelle Kirchenplatz Buttikon",False,True,True,False,True,False,False,False,False,False,True,,"Kirchweg 1, 8863 Buttikon"
+"schuebelbach",8853,"Entsorgungshof Steinauer AG, Lachen",True,True,True,True,True,True,True,True,True,True,True,,"Alpenblickstrasse 9b, 8853 Lachen. Öffnungszeiten Mo-Fr 7.00-12.00 und 13.00-17.00 Uhr, Sa 8.00-12.00 und 13.00-16.00 Uhr"

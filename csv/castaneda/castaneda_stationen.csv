@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"castaneda",6540,"Centro di raccolta Crosc",True,True,True,True,True,,True,,,True,True,,"Piazza Crosc, Castaneda. Vetro 07.00-19.00"
+"castaneda",6540,"Centro di raccolta Gerlat",True,,True,True,True,,True,,,True,True,,"Gerlat, Castaneda. Sempre aperto"
+"castaneda",6540,"Discarica vegetali Castaneda",,,,,,,,,True,,,,"Sempre aperta, solo vegetali di Castaneda"

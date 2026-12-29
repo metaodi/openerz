@@ -1,0 +1,36 @@
+# CRER (Corporazione dei Comuni del Moesano), Kalender 2027:
+# https://www.crer.ch/images/Crer/calendari/calendario_2027.pdf
+# Der Kalender nennt keine Verschiebungen an Feiertagen, deshalb keine Ausnahmen.
+# Kehricht: Zeile «Calanca» der Titelseite, gilt gemäss Entscheid vom 29.12.2026 für das ganze Tal (von CRER nicht bestätigt).
+# Papier: der Kalender 2027 nennt nur Termine von Januar bis April.
+region: buseno
+name: "Buseno"
+canton: GR
+bfs: 3804
+places: ["Giova"]
+# Feiertage gemäss Kalender (katholisches Moesano)
+holidays: ["Neujahr", "Heilige Drei Könige", "Josefstag", "Karfreitag", "Ostersonntag", "Ostermontag", "Auffahrt", "Pfingstsonntag", "Pfingstmontag", "Fronleichnam", "Nationalfeiertag", "Mariä Himmelfahrt", "Allerheiligen", "Mariä Empfängnis", "Weihnachten", "Stephanstag"]
+zip: 6542
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  waste:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-12-31
+        - every Friday from 2027-05-01 until 2027-10-31
+  bulky_goods:
+    - schedule:
+        - 2027-05-15
+        - 2027-10-09
+  paper:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+  special:
+    - station: "Al Ponte (11.30-12.00)"
+      schedule:
+        - 2027-03-09

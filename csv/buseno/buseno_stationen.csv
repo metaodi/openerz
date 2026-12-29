@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"buseno",6542,"Centro di raccolta accesso paese",True,True,True,True,True,,True,,,True,,,"Buseno, accesso paese"
+"buseno",6542,"Centro di raccolta Giova",True,True,True,,True,,,,,True,,,"Buseno, Giova"
