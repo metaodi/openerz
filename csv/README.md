@@ -64,6 +64,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `basadingen-schlattingen`
     - `basel`
     - `bassersdorf`
+    - `bauma`
     - `beckenried`
     - `bedretto`
     - `beinwil-ag`
@@ -168,6 +169,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `daegerlen`
     - `daeniken`
     - `daenikon`
+    - `daettlikon`
     - `dagmersellen`
     - `dallenwil`
     - `dalpe`
@@ -204,6 +206,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `egg`
     - `eggenwil`
     - `eggersriet`
+    - `eglisau`
     - `egliswil`
     - `egnach`
     - `egolzwil`
@@ -295,6 +298,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `grandval`
     - `grandvillard`
     - `granges-paccot`
+    - `greifensee`
     - `greng`
     - `grindelwald`
     - `grolley-ponthaux`
@@ -331,6 +335,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `hindelbank`
     - `hinwil`
     - `hirschthal`
+    - `hittnau`
     - `hochdorf`
     - `hochfelden`
     - `hoeri`
@@ -366,6 +371,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kallern`
     - `kallnach`
     - `kaltbrunn`
+    - `kappel-am-albis`
     - `kappel-so`
     - `kehrsatz`
     - `kemmental`
@@ -525,6 +531,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `neunforn`
     - `nidau`
     - `niederbueren`
+    - `niederglatt`
     - `niedergoesgen`
     - `niederhasli`
     - `niederhelfenschwil`
@@ -553,6 +560,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberrohrdorf`
     - `obersiggenthal`
     - `oberuzwil`
+    - `oberweningen`
     - `oberwil-bl`
     - `obfelden`
     - `oensingen`
@@ -646,6 +654,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rueti-zh`
     - `rumendingen`
     - `rupperswil`
+    - `russikon`
     - `ruswil`
     - `s-chanf`
     - `sachseln`
@@ -693,6 +702,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `schwerzenbach`
     - `schwyz`
     - `seedorf-ur`
+    - `seegraeben`
     - `seelisberg`
     - `seengen`
     - `sennwald`
@@ -743,6 +753,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `steinen`
     - `steinerberg`
     - `steinhausen`
+    - `steinmaur`
     - `stetten-ag`
     - `stettfurt`
     - `stettlen`
@@ -793,6 +804,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `uetendorf`
     - `uetikon`
     - `uezwil`
+    - `uitikon`
     - `unteraegeri`
     - `untereggen`
     - `unterengstringen`
@@ -972,6 +984,7 @@ The collection stations must be available as CSV with the following structure:
     - `ballwil`
     - `basel`
     - `bassersdorf`
+    - `bauma`
     - `beckenried`
     - `beinwil-ag`
     - `beinwil-am-see`
@@ -1057,6 +1070,7 @@ The collection stations must be available as CSV with the following structure:
     - `daegerlen`
     - `daeniken`
     - `daenikon`
+    - `daettlikon`
     - `dagmersellen`
     - `dallenwil`
     - `degersheim`
@@ -1087,6 +1101,7 @@ The collection stations must be available as CSV with the following structure:
     - `egg`
     - `eggenwil`
     - `eggersriet`
+    - `eglisau`
     - `egliswil`
     - `egolzwil`
     - `ehrendingen`
@@ -1163,6 +1178,7 @@ The collection stations must be available as CSV with the following structure:
     - `grandval`
     - `grandvillard`
     - `granges-paccot`
+    - `greifensee`
     - `greng`
     - `grindelwald`
     - `grolley-ponthaux`
@@ -1194,6 +1210,7 @@ The collection stations must be available as CSV with the following structure:
     - `hindelbank`
     - `hinwil`
     - `hirschthal`
+    - `hittnau`
     - `hochdorf`
     - `hochfelden`
     - `hoeri`
@@ -1224,6 +1241,7 @@ The collection stations must be available as CSV with the following structure:
     - `kallern`
     - `kallnach`
     - `kaltbrunn`
+    - `kappel-am-albis`
     - `kappel-so`
     - `kehrsatz`
     - `kernenried`
@@ -1360,6 +1378,7 @@ The collection stations must be available as CSV with the following structure:
     - `neuheim`
     - `nidau`
     - `niederbueren`
+    - `niederglatt`
     - `niedergoesgen`
     - `niederhasli`
     - `niederhelfenschwil`
@@ -1388,6 +1407,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberrohrdorf`
     - `obersiggenthal`
     - `oberuzwil`
+    - `oberweningen`
     - `oberwil-bl`
     - `obfelden`
     - `oensingen`
@@ -1464,6 +1484,7 @@ The collection stations must be available as CSV with the following structure:
     - `ruethi-sg`
     - `rueti-zh`
     - `rupperswil`
+    - `russikon`
     - `ruswil`
     - `s-chanf`
     - `sachseln`
@@ -1503,6 +1524,7 @@ The collection stations must be available as CSV with the following structure:
     - `schwerzenbach`
     - `schwyz`
     - `seedorf-ur`
+    - `seegraeben`
     - `seelisberg`
     - `seengen`
     - `sennwald`
@@ -1547,6 +1569,7 @@ The collection stations must be available as CSV with the following structure:
     - `stein-ar`
     - `steinach`
     - `steinhausen`
+    - `steinmaur`
     - `stetten-ag`
     - `stettlen`
     - `stgallen`
@@ -1584,6 +1607,7 @@ The collection stations must be available as CSV with the following structure:
     - `uetendorf`
     - `uetikon`
     - `uezwil`
+    - `uitikon`
     - `unteraegeri`
     - `untereggen`
     - `unterengstringen`
@@ -2819,6 +2843,31 @@ The servers of Fislisbach, Neuenhof, Obersiggenthal and Würenlingen answer some
 Affoltern am Albis publishes a yearly [Entsorgungskalender as PDF](https://www.stadtaffoltern.ch/_doc/7357378) (year grid, east and west of the railway line as areas `ost` and `west`).
 The data is transferred manually into rules in the config file [`affoltern-am-albis.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/affoltern-am-albis.yml) and was checked against every day of the grid.
 The collection station comes from the [list on the municipality website](https://www.stadtaffoltern.ch/abfallorte), the stops of the Öki-Mobil are not included.
+
+### Bauma, Dättlikon, Eglisau, Kappel am Albis, Niederglatt, Oberweningen, Russikon, Seegräben, Steinmaur and Uitikon
+
+These municipalities in the canton of Zurich publish a yearly waste calendar as PDF. The data is transferred manually into rules in the config files. The document ids change every year, start from the page of the municipality.
+
+- **Bauma** ([`bauma.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/bauma.yml)): [Recyclingkalender](https://www.bauma.ch/_docn/7438354/Recycling_Kalender_Bauma_2027-2.pdf), linked on the [waste page](https://www.bauma.ch/_rte/regelmaessigeranlass/1913), symbols in a year grid
+- **Dättlikon** ([`daettlikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/daettlikon.yml)): [Entsorgungsmerkblatt](https://www.daettlikon.ch/_doc/7402573), checked against the [ICS](https://www.daettlikon.ch/_doc/7402576) of the same [publication](https://www.daettlikon.ch/_rte/publikation/654667)
+- **Eglisau** ([`eglisau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/eglisau.yml)): [Entsorgungskalender](https://www.eglisau.ch/fileadmin/user_upload/Diverse/Entsorgung/Entsorgungskalender_27.pdf)
+- **Kappel am Albis** ([`kappel-am-albis.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/kappel-am-albis.yml)): [Abfallkalender](https://www.kappel-am-albis.ch/online-schalter/116503/download)
+- **Niederglatt** ([`niederglatt.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/niederglatt.yml)): [Abfallkalender](https://www.niederglatt-zh.ch/_doc/7445650)
+- **Oberweningen** ([`oberweningen.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/oberweningen.yml)): [Abfallkalender](https://www.oberweningen.ch/_doc/7377337), shared with Schöfflisdorf
+- **Russikon** ([`russikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/russikon.yml)): [Entsorgungsplan](https://www.russikon.ch/online-schalter/89206/download), symbols per day
+- **Seegräben** ([`seegraeben.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/seegraeben.yml)): [Entsorgungskalender](https://www.seegraeben.ch/online-schalter/161698/download), symbols in a year grid
+- **Steinmaur** ([`steinmaur.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/steinmaur.yml)): [Abfallkalender](https://www.steinmaur.ch/online-schalter/160507/download)
+- **Uitikon** ([`uitikon.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/uitikon.yml)): [Entsorgungsunterlagen](https://www.uitikon.ch/_doc/7411600)
+
+The stations come from the calendars and the pages `/abfallorte` of the municipalities.
+
+### Greifensee and Hittnau
+
+[Greifensee](https://www.greifensee.ch/abfalldaten) and [Hittnau](https://www.hittnau.ch/abfalldaten) list the single dates in a table on the website (i-web, parsed with `openerzpy.parse_iweb` in `csv/<region>/<region>.py`).
+The weekly collections are rules in the config files [`greifensee.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/greifensee.yml) and [`hittnau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hittnau.yml), based on the texts on the websites.
+The calendars 2027 are not published yet, so **the replacement dates for holidays are missing** (Greifensee: Good Friday; Hittnau: Easter Monday and Whit Monday).
+The organic waste dates of Greifensee in winter are derived from the rule "every second Friday", those in December are provisional.
+The stations come from the pages `/abfallorte`.
 
 ### Obfelden
 

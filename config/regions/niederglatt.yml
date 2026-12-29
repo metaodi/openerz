@@ -1,0 +1,48 @@
+region: niederglatt
+name: Niederglatt
+canton: ZH
+bfs: 89
+zip: 8172
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Niederglatt ZH (Bezirk Dielsdorf), nicht Niederglatt SG (Oberuzwil).
+# Quelle: Abfallkalender 2027 (https://www.niederglatt-zh.ch/_doc/7445650, Publikation https://www.niederglatt-zh.ch/publikationen/657577)
+# Kehricht jeden Dienstag, Grüngut März bis November jeden Mittwoch, sonst die im Kalender genannten Mittwoche.
+# Im Jahr 2027 fällt kein Feiertag auf einen Dienstag oder Mittwoch.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude: ~
+
+  organic:
+    - schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - every Wednesday from 2027-03-01 until 2027-11-30
+        - 2027-12-08
+        - 2027-12-22
+      exclude: ~
+
+  # Sammlung durch die Vereine, ab 08.00 Uhr
+  paper:
+    - schedule:
+        - 2027-02-13
+        - 2027-04-03
+        - 2027-06-12
+        - 2027-07-17
+        - 2027-08-28
+        - 2027-10-02
+        - 2027-11-06
+        - 2027-12-11
+
+  # Sonderabfallmobil des Kantons Zürich in Niederglatt (Standort laut Abfallkalender 2027 von Weiach)
+  special:
+    - schedule:
+        - 2027-05-12
+      station: "Zentrale Entsorgungsstelle, Brunnenwiesenstrasse 21, 8172 Niederglatt"
+      description: "Sonderabfallmobil, 14.30 bis 18.00 Uhr"

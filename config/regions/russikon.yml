@@ -1,0 +1,73 @@
+region: russikon
+name: Russikon
+canton: ZH
+bfs: 178
+places: [Madetswil, Rumlikon, Gündisau]
+zip: 8332
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Russikon (Bezirk Pfäffikon), i-web.
+# Quelle: Abfallkalender Russikon 2027 (PDF «Wertstoffsammelstellen – Ausgabe 2027» mit Entsorgungsplan 2027,
+# https://www.russikon.ch/online-schalter/89206/download), Seite https://www.russikon.ch/wertstoffagenda
+# Der Entsorgungsplan ist grafisch (Symbole pro Tag), alle Tage wurden aus dem gerenderten PDF gelesen.
+# Nicht übernommen: Kompostabgabe Sa 2027-04-03 (keine passende Abfallart) und die Sonderabfallmobil-Daten
+# beim Tiefbauamt Pfäffikon.
+collections:
+  # Kehricht jeden Freitag, Sperrgut wird mit dem Kehricht mitgenommen.
+  # Neujahr: keine Abfuhr, Karfreitag: vorgezogen auf Mittwoch.
+  waste:
+    - schedule: &kehricht
+        - every Friday from 2027-01-01 until 2027-12-31
+      holiday_replacement: &ersatz
+        Karfreitag: 2027-03-24
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *ersatz
+      exclude:
+        - holidays
+
+  # Grüngut am Donnerstag: Januar und Februar sowie Dezember alle zwei Wochen, Ende Februar bis November
+  # wöchentlich (7.1. mit Christbäumen). Auffahrt: vorgezogen auf Mittwoch.
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - every Thursday from 2027-02-25 until 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+      holiday_replacement:
+        Auffahrt: 2027-05-05
+      exclude:
+        - holidays
+
+  # Papier- und Kartonsammlung durch Vereine am Samstag
+  paper:
+    - schedule: &papier_karton
+        - 2027-01-23  # Turnverein
+        - 2027-04-10  # Fussballclub
+        - 2027-07-03  # Pfadfinder
+        - 2027-10-23  # Turnverein
+
+  cardboard:
+    - schedule: *papier_karton
+
+  chipping_service:
+    - schedule:
+        - 2027-03-08
+        - 2027-05-24
+        - 2027-08-16
+        - 2027-11-01
+      description: "Häckseldienst (Gartenabfälle), gebührenpflichtig"
+
+  # Sonderabfallmobil
+  special:
+    - schedule:
+        - 2027-07-15
+      description: "Beim Gemeindehaus Russikon, 08:00 bis 11:30 Uhr"
