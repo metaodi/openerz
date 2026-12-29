@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hittnau",8335,"Kleinsammelstelle Hittnau",False,True,True,True,True,False,False,False,False,False,False,False,"Jakob Stutz-Strasse 50 (beim Werkhof); Mo-Fr 07.00-12.00 und 13.00-19.00, Sa 08.00-12.00 und 13.00-17.00"
+"hittnau",8330,"Wertstoffsammelstelle Schanz, Pfäffikon",True,True,True,True,True,True,True,True,True,True,True,True,"Schanzstrasse 3, 8330 Pfäffikon; Mo-Fr 09.00-12.00 und 14.00-17.00 (Mi bis 19.00), Sa 08.00-16.00"
