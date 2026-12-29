@@ -774,6 +774,7 @@ docs/**/*.quarto_ipynb
 !csv/buchberg/buchberg_stationen.csv
 !csv/hallau/hallau_stationen.csv
 !csv/oberhallau/oberhallau_stationen.csv
+!csv/russikon/russikon_stationen.csv
 !csv/greifensee/greifensee_stationen.csv
 !csv/eglisau/eglisau_stationen.csv
 !csv/daettlikon/daettlikon_stationen.csv
