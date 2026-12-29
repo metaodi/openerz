@@ -167,6 +167,9 @@
             btn.addEventListener('click', function () { locate(btn); });
         });
         $('areas-all').addEventListener('click', function () { setAreas([]); });
+        $('pdf-area-select').addEventListener('change', function (e) {
+            if (e.target.value) { toggleArea(e.target.value, $('print')); }
+        });
         $('types-all').addEventListener('click', function () {
             state.types = null;
             onTypesChanged();
@@ -246,6 +249,16 @@
         root.style.scrollBehavior = 'auto';
         target.scrollIntoView({ block: 'start' });
         root.style.scrollBehavior = previous;
+    }
+
+    // Run a function that changes the page without moving the element on the screen
+    // (Safari has no scroll anchoring)
+    function keepInPlace(el, change) {
+        var before = el && el.getClientRects().length ? el.getBoundingClientRect().top : null;
+        change();
+        if (before === null || !el.getClientRects().length) { return; }
+        var diff = el.getBoundingClientRect().top - before;
+        if (Math.abs(diff) > 1) { window.scrollBy({ top: diff, behavior: 'instant' }); }
     }
 
     // Scroll to the target and keep it there while content above it changes (async data, closing menu),
@@ -378,7 +391,8 @@
             });
     }
 
-    function loadEntries() {
+    // keep: element that stays at its position on the screen when the content above it changes
+    function loadEntries(keep) {
         updateVisibility();
         // without a chosen area the entries of all areas are shown (except for streets, see needsArea)
         if (!state.region || state.areasStatus !== 'ok' || needsArea()) {
@@ -401,7 +415,7 @@
             state.listLimit = LIST_PAGE;
             state.selectedDay = null;
             setStatus('');
-            renderAll();
+            keepInPlace(keep, renderAll);
         }).catch(function (err) {
             if (token !== loadToken) { return; }
             state.entries = [];
@@ -534,6 +548,7 @@
         var chips = $('areas');
         var search = areaSearch();
         chips.innerHTML = '';
+        renderPdfAreas();
         $('areas-all').hidden = true;
         input.disabled = false;
         $('area-label').textContent = streetAreas() ? 'Strasse' : (zipAreas() ? 'Postleitzahl' : 'Gebiet');
@@ -563,16 +578,7 @@
         }
         combo.hidden = !search;
         // few areas: one chip per area; with the search field: one chip per chosen area (click removes it)
-        (search ? state.area : state.areas).forEach(function (area) {
-            var btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'chip chip--area' + (search ? ' chip--remove' : '');
-            btn.setAttribute('aria-pressed', state.area.indexOf(area) >= 0 ? 'true' : 'false');
-            btn.textContent = areaLabel(area);
-            if (search) { btn.setAttribute('aria-label', areaLabel(area) + ' entfernen'); }
-            btn.addEventListener('click', function () { toggleArea(area); });
-            chips.appendChild(btn);
-        });
+        renderAreaChips(chips);
         chips.hidden = !chips.children.length;
         $('areas-all').hidden = !state.area.length || state.areas.length < 2;
         syncAreaCombo(true);
@@ -591,22 +597,83 @@
         $('area-hint').textContent = hint;
     }
 
+    // keep: see loadEntries
+    function renderAreaChips(chips, keep) {
+        var search = areaSearch();
+        chips.innerHTML = '';
+        (search ? state.area : state.areas).forEach(function (area) {
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'chip chip--area' + (search ? ' chip--remove' : '');
+            btn.setAttribute('data-area', area);
+            btn.setAttribute('aria-pressed', state.area.indexOf(area) >= 0 ? 'true' : 'false');
+            btn.textContent = areaLabel(area);
+            if (search) { btn.setAttribute('aria-label', areaLabel(area) + ' entfernen'); }
+            btn.addEventListener('click', function () { toggleArea(area, keep); });
+            chips.appendChild(btn);
+        });
+    }
+
+    // the same choice of areas next to the PDF download (small screens, see .print__areas in app.css):
+    // chips, or a native select for long lists
+    function renderPdfAreas() {
+        var box = $('pdf-areas');
+        var chips = $('pdf-area-chips');
+        var select = $('pdf-area-select');
+        var search = areaSearch();
+        // streets: one is always chosen here (see needsArea), only surplus ones have to be removed
+        box.hidden = state.areasStatus !== 'ok' || state.areas.length < 2 ||
+            (streetAreas() && state.area.length < 2);
+        if (box.hidden) { return; }
+        $('pdf-areas-label').textContent = streetAreas() ? 'Strasse' : (zipAreas() ? 'Postleitzahl' : 'Gebiet');
+
+        var focused = chips.contains(document.activeElement) ? document.activeElement.getAttribute('data-area') : null;
+        renderAreaChips(chips, $('print'));
+        chips.hidden = !chips.children.length;
+        if (focused !== null) {
+            Array.prototype.forEach.call(chips.children, function (btn) {
+                if (btn.getAttribute('data-area') === focused) { btn.focus({ preventScroll: true }); }
+            });
+        }
+
+        select.parentNode.hidden = !search || streetAreas();
+        if (!select.parentNode.hidden) {
+            var placeholder = state.area.length ?
+                (zipAreas() ? 'Weitere PLZ hinzufügen …' : 'Weiteres Gebiet hinzufügen …') :
+                (zipAreas() ? 'PLZ wählen …' : 'Gebiet wählen …');
+            select.innerHTML = '<option value="">' + placeholder + '</option>' +
+                state.areas.filter(function (a) { return state.area.indexOf(a) < 0; }).map(function (a) {
+                    return '<option value="' + esc(a) + '">' + esc(areaLabel(a)) + '</option>';
+                }).join('');
+        }
+        var info = REGIONS[state.region] && REGIONS[state.region].areas;
+        $('pdf-areas-info').hidden = !info;
+        $('pdf-areas-info').textContent = info ? 'Aufteilung: ' + info + '.' : '';
+    }
+
     // streets and long lists of areas are chosen with a search field instead of chips
     function areaSearch() { return streetAreas() || state.areas.length > AREA_CHIPS_MAX; }
 
-    function toggleArea(area) {
+    function toggleArea(area, keep) {
         var selected = state.area.slice();
         var i = selected.indexOf(area);
         if (i >= 0) { selected.splice(i, 1); } else { selected.push(area); }
-        setAreas(selected);
+        setAreas(selected, keep);
     }
 
-    function setAreas(areas) {
+    function setAreas(areas, keep) {
         state.area = uniqueAreas(areas);
         writeSelection();
-        renderAreas();
-        renderRules();
-        loadEntries();
+        keepInPlace(keep, function () {
+            renderAreas();
+            renderRules();
+        });
+        // the links still belong to the previous areas until the new dates are loaded
+        Array.prototype.forEach.call($('pdf-links').querySelectorAll('a'), function (a) {
+            a.setAttribute('aria-disabled', 'true');
+            a.tabIndex = -1;
+        });
+        loadEntries(keep);
     }
 
     /* ---------------- Area search (combobox) ---------------- */
@@ -1088,14 +1155,14 @@
         var noun = zipAreas() ? 'Postleitzahlen' : (streetAreas() ? 'Strassen' : 'Gebiete');
         // the PDF has room for at most two areas and does not mark the area of a collection
         if (allAreas()) {
-            $('pdf-links').innerHTML = '<small class="muted">Für das PDF wähle oben ' +
+            $('pdf-links').innerHTML = '<small class="muted">Wähle für das PDF ' +
                 (zipAreas() ? 'eine oder zwei Postleitzahlen' : 'ein oder zwei Gebiete') + '.</small>';
             hint.hidden = true;
             return;
         }
         if (pdfColumns() > PDF_MAX_AREAS) {
             $('pdf-links').innerHTML = '<small class="muted">Im PDF können lediglich ' + PDF_MAX_AREAS + ' ' + noun +
-                ' angezeigt werden, du hast ' + state.area.length + ' gewählt. Wähle oben höchstens ' + PDF_MAX_AREAS +
+                ' angezeigt werden, du hast ' + state.area.length + ' gewählt. Wähle höchstens ' + PDF_MAX_AREAS +
                 ' aus, um das PDF herunterzuladen.</small>';
             hint.hidden = true;
             return;

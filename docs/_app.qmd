@@ -106,8 +106,15 @@
                 <strong>Zum Ausdrucken</strong>
                 <small>Jahreskalender als PDF (A4 quer) mit einem Symbol pro Abfallart – passend zu deiner Auswahl.</small>
               </div>
-              <div class="print__links" id="pdf-links"></div>
-              <p class="hint" id="pdf-hint" hidden>Wähle oben ein zweites Gebiet, damit beide nebeneinander im PDF erscheinen – z.B. Kehrichtkreis und Ökibus-Tour.</p>
+              <!-- schmale Bildschirme: Gebiet direkt beim PDF wählen, die Filter sind dort weit weg -->
+              <div class="print__areas" id="pdf-areas" hidden>
+                <span class="label" id="pdf-areas-label">Gebiet</span>
+                <div class="select" hidden><select id="pdf-area-select" aria-labelledby="pdf-areas-label"></select></div>
+                <div class="chips" id="pdf-area-chips" role="group" aria-labelledby="pdf-areas-label"></div>
+                <p class="hint" id="pdf-areas-info" hidden></p>
+              </div>
+              <div class="print__links" id="pdf-links" aria-live="polite"></div>
+              <p class="hint" id="pdf-hint" hidden>Wähle ein zweites Gebiet, damit beide nebeneinander im PDF erscheinen – z.B. Kehrichtkreis und Ökibus-Tour.</p>
             </div>
           </div>
           <div class="oe-card">
