@@ -1793,6 +1793,28 @@ describe('make sure the server is running (test.api)', function() {
     });
 
     describe('/api/calendar.ics API is returning a correct entry', function() {
+        it('adds a localized display reminder to each event when requested', async function() {
+            var response = await server.inject({
+                method: 'GET',
+                url: '/api/calendar.ics?types=paper&types=cardboard&zip=8038&lang=de&start=2023-01-01&end=2023-01-20&reminder=6'
+            });
+            response.statusCode.should.equal(200);
+            var events = response.payload.split('BEGIN:VEVENT\r\n').slice(1);
+            events.length.should.equal(2);
+            events.forEach(function(event) {
+                var summary = event.match(/SUMMARY:(.*)\r\n/)[1];
+                event.should.containEql('BEGIN:VALARM\r\nACTION:DISPLAY\r\nTRIGGER:-PT6H\r\n' +
+                    'DESCRIPTION:' + summary + '\r\nEND:VALARM\r\nEND:VEVENT');
+            });
+        });
+
+        it('rejects invalid reminder hours', async function() {
+            for (const value of ['-1', '0', '1.5', 'abc', '169']) {
+                var response = await server.inject({ method: 'GET', url: '/api/calendar.ics?reminder=' + value });
+                response.statusCode.should.equal(400);
+            }
+        });
+
         it('should return something', async function() {
             var expectedLines = [
                 'BEGIN:VCALENDAR',

@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- Optional `reminder` parameter for display alarms in iCalendar subscriptions (#106)
 - Website: on small screens the area can be chosen at the top of the block with the calendar subscription and the PDF download, without scrolling back to the filters
 - New region `alpthal` in Schwyz for 2027 based on rules from the website, with 2 collection stations
 - New region `altendorf` in Schwyz for 2027 based on rules from the PDF calendar, with 3 collection stations
