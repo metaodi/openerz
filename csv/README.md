@@ -2508,7 +2508,7 @@ The CSV files are generated from the config files in `config/regions/`, `schuebe
 - `reichenburg`: [Entsorgungsmerkblatt 2027](https://www.reichenburg.ch/public/upload/assets/3568/Entsorgungsmerkblatt%202027.pdf?fp=2) (PDF), checked against the dates on the [ZAM website](https://z-a-m.ch/reichenburg/).
 - `schuebelbach`: paper, cardboard, Christmas trees and the winter dates for organic waste come from the [i-web table](https://www.schuebelbach.ch/abfalldaten) (`csv/schuebelbach/schuebelbach.py`), waste, bulky goods and organic waste from April to October are rules, checked against the [Entsorgungsmerkblatt 2027](https://www.schuebelbach.ch/_docn/7331554/Entsorgungsmerkblatt_2027.pdf). Haslenboden and Eisenburg as separate area. Stations from [/abfallorte](https://www.schuebelbach.ch/abfallorte).
 - `tuggen`: [Entsorgungskalender 2027](https://www.tuggen.ch/public/upload/assets/2073/Entsorgungskalender%202027.pdf?fp=1) and [Entsorgungsmerkblatt](https://www.tuggen.ch/public/upload/assets/2080/Entsorgungsmerkblatt.pdf?fp=1) (PDF).
-- `wangen-sz`: two ICS files of the municipality (wangensz.ch), Siebnen-Wangen as separate area for paper. Stations from the Merkblatt 2026 on the [ZAM website](https://z-a-m.ch/wangen/).
+- `wangen-sz`: two ICS files of the municipality (wangensz.ch), Siebnen-Wangen as separate area for paper and cardboard (collected together). Stations from the Merkblatt 2026 on the [ZAM website](https://z-a-m.ch/wangen/).
 
 The websites of Altendorf, Reichenburg, Tuggen and Wangen don't allow automated downloads, the files have to be downloaded manually.
 
