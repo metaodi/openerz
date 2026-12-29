@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"steinmaur",8162,"Entsorgungsanlage Werkhof",True,True,True,True,True,True,True,True,,True,True,,"Hauptstrasse 30; nur für Einwohner; Mo-Do 9-11.45 und 13.30-16 Uhr (nicht gebührenpflichtiger Bereich), Di 17-19 Uhr, Sa 9-11 Uhr"
+"steinmaur",8162,"Textil-Nebensammelstelle Volg",False,False,False,True,False,False,False,False,False,False,False,False,"Beim Volg (Kleider und Schuhe)"
+"steinmaur",8162,"Textil-Nebensammelstelle Bahnhof",False,False,False,True,False,False,False,False,False,False,False,False,"Beim Bahnhof (Kleider und Schuhe)"
