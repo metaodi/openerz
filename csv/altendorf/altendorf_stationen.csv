@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"altendorf",8852,"Sammelstelle Dorfgaden (Werkhof)",True,True,True,True,True,True,False,False,True,True,True,True,"Büelhof 2, 8852 Altendorf. Montag bis Freitag 6.30-20.00 Uhr, Samstag 6.30-17.00 Uhr (Organisches: nur Küchenabfälle)"
+"altendorf",8852,"Glascontainer Talstrasse",False,True,False,False,,,,,,,,,"Talstrasse, 8852 Altendorf"
+"altendorf",8852,"Textilcontainer bei Livique",False,False,False,True,,,,,,,,,"Zürcherstrasse 104, 8852 Altendorf"

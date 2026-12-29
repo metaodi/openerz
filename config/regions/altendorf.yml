@@ -1,0 +1,72 @@
+region: altendorf
+name: Altendorf
+canton: SZ
+bfs: 1341
+zip: 8852
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Altendorf (Kanton Schwyz, Bezirk March), Abfuhr durch den Zweckverband Abfallentsorgung March (ZAM).
+# Quelle: Merkblatt zur Entsorgung 2027 mit Entsorgungs-Kalender (Seite 1) und Regeln (Seite 2)
+# https://www.altendorf.ch/public/upload/assets/6092/web_Altendorf_Abfallplan_2027.pdf?fp=1
+# Alle Termine sind mit der ICS-Datei der Gemeinde zum Merkblatt abgeglichen (Abfalldaten_Altendorf_2027.ics).
+# Die Website lässt automatische Abrufe nicht zu (403): PDF und ICS fürs Jahresupdate von Hand laden.
+#
+# Ein Gebiet. Kehricht und Sperrgut: Dienstag und Freitag, an Feiertagen fällt die Abfuhr ersatzlos aus.
+# Karton: Donnerstag, meist der erste im Monat. Papier: fünf Sammlungen (Schule und Vereine).
+# Grüngut: Mittwoch, Termine aus dem Kalender (1x im Januar, Februar und 2x im März, ab 7.4. wöchentlich
+# bis 17.11., 15.12.). Christbäume: Mittwoch 13.1.2027.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: none
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: none
+
+  organic:
+    - schedule:
+        - 2027-01-13
+      description: nur Christbäume
+    - schedule:
+        - 2027-01-20
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-03-24
+        - every Wednesday from 2027-04-07 until 2027-11-17
+        - 2027-12-15
+
+  paper:
+    - schedule:
+        - 2027-02-19
+      description: Schulsammlung am Freitagnachmittag ab 13.30 Uhr
+    - schedule:
+        - 2027-04-24
+        - 2027-06-26
+        - 2027-09-18
+        - 2027-12-04
+
+  cardboard:
+    - schedule:
+        - 2027-01-07
+        - 2027-02-04
+        - 2027-03-04
+        - 2027-04-01
+        - 2027-05-13
+        - 2027-06-10
+        - 2027-07-01
+        - 2027-08-05
+        - 2027-09-02
+        - 2027-10-07
+        - 2027-11-04
+        - 2027-12-02
+
+# Feiertage im Kanton Schwyz
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
