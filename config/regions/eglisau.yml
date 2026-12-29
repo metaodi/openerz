@@ -1,0 +1,91 @@
+region: eglisau
+name: Eglisau
+canton: ZH
+bfs: 55
+zip: 8193
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Entsorgungskalender 2027 der Gemeinde Eglisau
+# https://www.eglisau.ch/fileadmin/user_upload/Diverse/Entsorgung/Entsorgungskalender_27.pdf
+# Seite: https://www.eglisau.ch/de/wohnen-gewerbe/richtig-entsorgen/termine-abfallkalender/
+collections:
+  # Kehricht und Sperrgut: jeden Dienstag (2027 fällt kein Feiertag auf einen Dienstag)
+  waste:
+    - schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+
+  bulky_goods:
+    - schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+
+  # Grüngut: April und Juni bis November jeden Montag, sonst die Daten aus dem Kalender
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-15
+        - 2027-03-01
+        - 2027-03-08
+        - 2027-03-15
+        - 2027-03-22
+        - 2027-03-30 # Dienstag (nach Ostermontag)
+        - every Monday from 2027-04-05 until 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-15 # Samstag (anstelle Pfingstmontag)
+        - 2027-05-24
+        - 2027-05-31
+        - every Monday from 2027-06-07 until 2027-11-29
+        - 2027-12-20
+
+  # Altpapier und Karton (Samstag, bis 8.00 Uhr bereitstellen)
+  paper:
+    - schedule:
+        - 2027-02-13
+        - 2027-04-10
+        - 2027-06-12
+        - 2027-08-28
+        - 2027-10-30
+        - 2027-12-11
+
+  cardboard:
+    - schedule:
+        - 2027-02-13
+        - 2027-04-10
+        - 2027-06-12
+        - 2027-08-28
+        - 2027-10-30
+        - 2027-12-11
+
+  # Häckselservice (nur mit Anmeldung), jeweils an zwei Tagen
+  chipping_service:
+    - schedule:
+        - 2027-02-19
+        - 2027-02-20
+        - 2027-04-09
+        - 2027-04-10
+        - 2027-10-01
+        - 2027-10-02
+        - 2027-11-12
+        - 2027-11-13
+
+  # Sonderabfall: Sammlungen im Rafzerfeld, in Eglisau am 26.10.;
+  # die anderen Sammlungen sind im Kalender ebenfalls aufgeführt
+  special:
+    - schedule:
+        - 2027-01-13
+      description: "Wil ZH, Werkhof, Schützenhausstrasse 10, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-04-10
+      description: "Rafz, Werkgebäude, Tannewäg 6, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-06-30
+      description: "Hüntwangen, Volg/Post, Dorfstrasse 31, 08.00 - 10.00 Uhr"
+    - schedule:
+        - 2027-10-26
+      description: "Eglisau, Viehmarktplatz, Obergass 4, 08.00 - 11.30 Uhr"
+    - schedule:
+        - 2027-10-27
+      description: "Wasterkingen, Parkplatz Rest. Traube, Vorwiesenstrasse 100, 10.30 - 12.30 Uhr"

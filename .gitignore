@@ -80,6 +80,7 @@ csv/**/*.ics
 !csv/olten/olten_stationen.csv
 !csv/oberrieden/oberrieden_stationen.csv
 !csv/opfikon/opfikon_stationen.csv
+!csv/bauma/bauma_stationen.csv
 !csv/pfaeffikon/pfaeffikon_stationen.csv
 !csv/richterswil/richterswil_stationen.csv
 !csv/rickenbach-zh/rickenbach-zh_stationen.csv
@@ -770,3 +771,5 @@ docs/**/*.quarto_ipynb
 !csv/hallau/hallau_stationen.csv
 !csv/oberhallau/oberhallau_stationen.csv
 !csv/greifensee/greifensee_stationen.csv
+!csv/eglisau/eglisau_stationen.csv
+!csv/daettlikon/daettlikon_stationen.csv
