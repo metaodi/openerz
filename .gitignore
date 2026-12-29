@@ -64,6 +64,7 @@ csv/**/*.ics
 !csv/horgen/horgen_stationen.csv
 !csv/horw/horw_stationen.csv
 !csv/inwil/inwil_stationen.csv
+!csv/kappel-am-albis/kappel-am-albis_stationen.csv
 !csv/kilchberg/kilchberg_stationen.csv
 !csv/kloten/kloten_stationen.csv
 !csv/koeniz/koeniz_stationen.csv
