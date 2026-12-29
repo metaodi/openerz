@@ -20,7 +20,10 @@ status: done
 # Kehricht: Verschiebung auf den Mittwoch; Montag -> Dienstag und dann auch die Dienstagstour -> Mittwoch;
 # Freitag -> Donnerstag. Grüngut: Mittwoch -> Freitag, Freitag -> Mittwoch.
 # Sperrgut: mit jeder normalen Kehrichtabfuhr, gleiche Termine wie Kehricht.
-# Trachslau: kein Grüngut erfasst (Wochentag laut Quellen nicht eindeutig).
+# Trachslau: vermutlich keine Grünabfuhr. In der Mittwochsliste fehlt das Viertel, und die Freitagstour des Dorfs endet
+# laut Karte (https://gis.bezirkeinsiedeln.ch/gr_webmaps/wsgi/short/cScw) am Ortseingang: An der Trachslauerstrasse und
+# am Rütiweg gilt das Grüngut vom Freitag. Die Moosstrasse in der Mittwochstour der Karte ist wohl mit jener in Bennau
+# verwechselt. Dagegen spricht nur der «Güsel», der den Mittwoch pauschal für alle Viertel nennt.
 
 collections:
   waste: &waste
