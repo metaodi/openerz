@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- Optional `reminder` parameter for display alarms in iCalendar subscriptions (#106)
 - New region `bauma` (ZH) for 2027 based on rules from the PDF calendar, with 8 collection stations
 - New region `daettlikon` (ZH) for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `eglisau` (ZH) for 2027 based on rules from the PDF calendar, with 6 collection stations

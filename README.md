@@ -19,6 +19,8 @@ Get all **cardboard** and **paper** collection date as **iCal** calendar (.ics) 
 https://openerz.metaodi.ch/api/calendar.ics?zip=8800&area=b&types=cardboard&types=paper&sort=date&offset=0&limit=0&lang=de
 ```
 
+Append `&reminder=6` to the iCal URL to request a display reminder six hours before each collection day starts (18:00 the previous evening). The value must be a whole number of hours from 1 to 168. Omit it for a calendar without reminders.
+
 Get a printable **PDF** calendar (A4 landscape, one symbol per waste type) for **Thalwil area A** for **2027**:
 
 ```
