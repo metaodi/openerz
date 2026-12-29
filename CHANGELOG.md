@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ## [Unreleased][unreleased]
 ### Added
 - Website: on small screens the area can be chosen at the top of the block with the calendar subscription and the PDF download, without scrolling back to the filters
+- New region `alpthal` in Schwyz for 2027 based on rules from the website, with 2 collection stations
+- New region `altendorf` in Schwyz for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `einsiedeln` in Schwyz for 2027 based on rules from the PDF leaflets and the website (11 areas), with 13 collection stations
+- New region `oberiberg` in Schwyz for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `reichenburg` in Schwyz for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `schuebelbach` (with Buttikon and Siebnen) in Schwyz for 2027 based on the i-web table and rules, with 5 collection stations
+- New region `tuggen` in Schwyz for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `wangen-sz` (with Nuolen and Siebnen-Wangen) in Schwyz for 2027 based on rules from the ICS files, with 5 collection stations
 - New region `davos` in Graubünden for 2027 based on rules from the PDF calendar, with 16 collection stations
 - New region `trimmis` in Graubünden for 2027 based on the online calendar, with 4 collection stations
 - New regions `buseno`, `calanca`, `cama`, `castaneda`, `grono`, `lostallo`, `mesocco`, `rossa`, `roveredo-gr`, `san-vittore`, `santa-maria-in-calanca` and `soazza` in Graubünden (Moesano) for 2027 based on rules from the CRER calendar, with collection stations

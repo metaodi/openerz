@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"wangen-sz",8855,"Sammelstelle Wangen (Mehrzweckgebäude)",True,True,True,True,True,True,False,False,,False,True,False,"Beim Mehrzweckgebäude (MZG), 8855 Wangen (auch Tierkadaver, Lampen, Häckselgut, Korkzapfen, Nespresso-Kapseln)"
+"wangen-sz",8855,"Sammelstelle Nuolen",True,True,True,True,True,False,False,False,False,False,True,False,"Seestrasse, 8855 Nuolen"
+"wangen-sz",8854,"Textilcontainer Siebnen Bahnhof",False,False,False,True,False,False,False,False,False,False,False,False,"Östlich des Bahnhofplatzes beim Stationsweg, 8854 Siebnen"
+"wangen-sz",8854,"Textilcontainer Siebnen Bahnhofstrasse",False,False,False,True,False,False,False,False,False,False,False,False,"Bahnhofstrasse, 8854 Siebnen"
+"wangen-sz",8853,"Entsorgungshof Steinauer AG, Lachen",True,True,True,True,True,True,True,True,True,True,True,,"Alpenblickstrasse 9b, 8853 Lachen. Öffnungszeiten Mo-Fr 7.00-12.00 und 13.00-17.00 Uhr, Sa 8.00-12.00 und 13.00-16.00 Uhr"
