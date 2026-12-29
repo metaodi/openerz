@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"grono",6537,"Centro di raccolta al Pascolet",True,True,True,True,True,,True,,,True,True,,"Pascolet, Grono"
+"grono",6556,"Centro di raccolta Leggia",True,True,True,True,True,,True,,,True,True,,"Leggia"
+"grono",6538,"Centro di raccolta Verdabbio",True,True,True,,True,,True,,,True,,,"Verdabbio. Sempre aperto"
+"grono",6537,"Discarica vegetali Grono",,,,,,,,,True,,,,"Discarica vegetali"
+"grono",6556,"Discarica vegetali Leggia",,,,,,,,,True,,,,"Discarica vegetali"
+"grono",6538,"Discarica vegetali Verdabbio",,,,,,,,,True,,,,"Chiave presso la Cancelleria comunale di Grono"

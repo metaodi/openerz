@@ -1,0 +1,31 @@
+# CRER (Corporazione dei Comuni del Moesano), Kalender 2027:
+# https://www.crer.ch/images/Crer/calendari/calendario_2027.pdf
+# Der Kalender nennt keine Verschiebungen an Feiertagen, deshalb keine Ausnahmen.
+region: san-vittore
+name: "San Vittore"
+canton: GR
+bfs: 3835
+# Feiertage gemäss Kalender (katholisches Moesano)
+holidays: ["Neujahr", "Heilige Drei Könige", "Josefstag", "Karfreitag", "Ostersonntag", "Ostermontag", "Auffahrt", "Pfingstsonntag", "Pfingstmontag", "Fronleichnam", "Nationalfeiertag", "Mariä Himmelfahrt", "Allerheiligen", "Mariä Empfängnis", "Weihnachten", "Stephanstag"]
+zip: 6534
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  waste:
+    - schedule:
+        - every Tuesday from 2027-01-01 until 2027-12-31
+        - every Friday from 2027-01-01 until 2027-12-31
+  bulky_goods:
+    - schedule:
+        - 2027-03-17
+        - 2027-07-10
+        - 2027-10-06
+  special:
+    - station: "Hangar Santa Croce (10.45-11.30)"
+      schedule:
+        - 2027-03-08
+    - station: "Hangar Santa Croce (11.00-12.00)"
+      schedule:
+        - 2027-09-17

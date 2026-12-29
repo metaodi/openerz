@@ -138,9 +138,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bulle`
     - `buochs`
     - `burgdorf`
+    - `buseno`
     - `bussnang`
     - `buttwil`
+    - `calanca`
+    - `cama`
     - `carouge`
+    - `castaneda`
     - `castel-san-pietro`
     - `cazis`
     - `celerina`
@@ -173,6 +177,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dagmersellen`
     - `dallenwil`
     - `dalpe`
+    - `davos`
     - `degersheim`
     - `deitingen`
     - `develier`
@@ -301,6 +306,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `greng`
     - `grindelwald`
     - `grolley-ponthaux`
+    - `grono`
     - `grossaffoltern`
     - `grossdietwil`
     - `grosshoechstetten`
@@ -437,6 +443,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lindau`
     - `lommis`
     - `lommiswil`
+    - `lostallo`
     - `lostorf`
     - `loveresse`
     - `luetisburg`
@@ -476,6 +483,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `menziken`
     - `menzingen`
     - `merenschwand`
+    - `mesocco`
     - `meyriez`
     - `milvignes`
     - `misery-courtion`
@@ -641,11 +649,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rorbas`
     - `rorschach`
     - `rorschacherberg`
+    - `rossa`
     - `rothenbrunnen`
     - `rothenburg`
     - `rothenthurm`
     - `rothrist`
     - `rottenschwil`
+    - `roveredo-gr`
     - `ruemlang`
     - `rueschlikon`
     - `ruethi-sg`
@@ -666,6 +676,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `salmsach`
     - `samedan`
     - `samnaun`
+    - `san-vittore`
+    - `santa-maria-in-calanca`
     - `sargans`
     - `sarmenstorf`
     - `sarnen`
@@ -717,6 +729,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `sirnach`
     - `siselen`
     - `sisikon`
+    - `soazza`
     - `solothurn`
     - `sommeri`
     - `sonceboz-sombeval`
@@ -786,6 +799,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `treiten`
     - `triengen`
     - `trimbach`
+    - `trimmis`
     - `trin`
     - `trogen`
     - `truellikon`
@@ -1039,8 +1053,12 @@ The collection stations must be available as CSV with the following structure:
     - `bulle`
     - `buochs`
     - `burgdorf`
+    - `buseno`
     - `buttwil`
+    - `calanca`
+    - `cama`
     - `carouge`
+    - `castaneda`
     - `castel-san-pietro`
     - `cazis`
     - `celerina`
@@ -1070,6 +1088,7 @@ The collection stations must be available as CSV with the following structure:
     - `daenikon`
     - `dagmersellen`
     - `dallenwil`
+    - `davos`
     - `degersheim`
     - `deitingen`
     - `develier`
@@ -1178,6 +1197,7 @@ The collection stations must be available as CSV with the following structure:
     - `greng`
     - `grindelwald`
     - `grolley-ponthaux`
+    - `grono`
     - `grossaffoltern`
     - `grossdietwil`
     - `grosshoechstetten`
@@ -1292,6 +1312,7 @@ The collection stations must be available as CSV with the following structure:
     - `lignieres`
     - `lindau`
     - `lommiswil`
+    - `lostallo`
     - `lostorf`
     - `luetisburg`
     - `luetzelflueh`
@@ -1325,6 +1346,7 @@ The collection stations must be available as CSV with the following structure:
     - `menziken`
     - `menzingen`
     - `merenschwand`
+    - `mesocco`
     - `meyriez`
     - `milvignes`
     - `misery-courtion`
@@ -1471,9 +1493,11 @@ The collection stations must be available as CSV with the following structure:
     - `rorbas`
     - `rorschach`
     - `rorschacherberg`
+    - `rossa`
     - `rothenburg`
     - `rothrist`
     - `rottenschwil`
+    - `roveredo-gr`
     - `ruemlang`
     - `rueschlikon`
     - `ruethi-sg`
@@ -1489,6 +1513,8 @@ The collection stations must be available as CSV with the following structure:
     - `saint-maurice`
     - `saint-sulpice-vd`
     - `samnaun`
+    - `san-vittore`
+    - `santa-maria-in-calanca`
     - `sargans`
     - `sarmenstorf`
     - `sarnen`
@@ -1535,6 +1561,7 @@ The collection stations must be available as CSV with the following structure:
     - `sirnach`
     - `siselen`
     - `sisikon`
+    - `soazza`
     - `solothurn`
     - `sonceboz-sombeval`
     - `sonvilier`
@@ -1590,6 +1617,7 @@ The collection stations must be available as CSV with the following structure:
     - `treiten`
     - `triengen`
     - `trimbach`
+    - `trimmis`
     - `trogen`
     - `truellikon`
     - `tuebach`
@@ -3022,6 +3050,20 @@ Collection stations are taken from the leaflets and websites of the municipaliti
 
 Rules from the joint collection plans (PDF) of the [Region Maloja](https://www.regio-maloja.ch/abfallbewirtschaftung),
 which run from June to May. Collection stations are taken from the websites of the municipalities.
+
+### Graubünden: Davos
+Davos is maintained as rules in [`davos.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/davos.yml), based on the [Abfallkalender 2027](https://www.gemeindedavos.ch/_doc/7412896) (PDF, the `_doc` id changes every year) and the page [Sammeltouren](https://www.gemeindedavos.ch/_rte/regelmaessigeranlass/4207).
+Household waste and bulky goods are collected on Monday/Thursday (`tour a`) and Tuesday/Friday (`tour b`), also on holidays, and once a week in three outlying areas. Paper and cardboard are listed as dates, Christmas trees and shrub cuttings are organic waste. The glass collection for restaurants is left out.
+The stations are taken from [/abfallorte](https://www.gemeindedavos.ch/abfallorte).
+
+### Graubünden: Moesano (CRER)
+Buseno, Calanca, Cama, Castaneda, Grono, Lostallo, Mesocco, Rossa, Roveredo, San Vittore, Santa Maria in Calanca and Soazza are maintained as rules, based on the [calendar](https://www.crer.ch/discarica-sorte/calendari) (PDF) of the Corporazione dei Comuni del Moesano.
+The household waste row "Calanca" of the calendar is applied to the whole valley (Buseno, Calanca, Castaneda, Rossa and Santa Maria in Calanca).
+The stations are taken from the [inventory sheets](https://www.crer.ch/servizio-rifiuti/il-tuo-comune) of the collection points (2019).
+
+### Graubünden: Trimmis
+The collection dates are read from the [online waste calendar](https://www.trimmis.ch/abfallkalender) (Drupal `fullcalendar_view`, JSON in the Drupal settings) by `csv/trimmis/trimmis.py`. The dates of the paper collection are not published.
+The stations are taken from the [waste disposal page](https://www.trimmis.ch/versorgung/entsorgung/abfallentsorgung) and the waste calendar 2026.
 
 ### Thun
 

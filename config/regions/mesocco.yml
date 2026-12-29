@@ -1,0 +1,58 @@
+# CRER (Corporazione dei Comuni del Moesano), Kalender 2027:
+# https://www.crer.ch/images/Crer/calendari/calendario_2027.pdf
+# Der Kalender nennt keine Verschiebungen an Feiertagen, deshalb keine Ausnahmen.
+region: mesocco
+name: "Mesocco"
+canton: GR
+bfs: 3822
+area_label: Ortschaften
+places: ["San Bernardino", "Pian San Giacomo"]
+# Feiertage gemäss Kalender (katholisches Moesano)
+holidays: ["Neujahr", "Heilige Drei Könige", "Josefstag", "Karfreitag", "Ostersonntag", "Ostermontag", "Auffahrt", "Pfingstsonntag", "Pfingstmontag", "Fronleichnam", "Nationalfeiertag", "Mariä Himmelfahrt", "Allerheiligen", "Mariä Empfängnis", "Weihnachten", "Stephanstag"]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  waste:
+    - area: "Mesocco"
+      zip: 6563
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - every Thursday from 2027-01-01 until 2027-12-31
+    - area: "San Bernardino"
+      zip: 6565
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - every Thursday from 2027-01-01 until 2027-03-31
+        - every Thursday from 2027-06-15 until 2027-09-30
+    - area: "Pian San Giacomo"
+      zip: 6565
+      schedule:
+        - every Monday from 2027-01-01 until 2027-12-31
+        - every Thursday from 2027-01-01 until 2027-03-31
+        - every Thursday from 2027-06-15 until 2027-09-30
+  bulky_goods:
+    - area: "Mesocco"
+      zip: 6563
+      schedule:
+        - 2027-03-13
+        - 2027-07-09
+        - 2027-11-13
+    - area: "San Bernardino"
+      zip: 6565
+      schedule:
+        - 2027-06-26
+    - area: "Pian San Giacomo"
+      zip: 6565
+      schedule:
+        - 2027-08-06
+  special:
+    - zip: 6563
+      station: "Centro raccolta rifiuti Spin de Cogn (08.15-09.00)"
+      schedule:
+        - 2027-03-08
+    - zip: 6563
+      station: "Centro raccolta rifiuti Spin de Cogn (08.00-09.00)"
+      schedule:
+        - 2027-09-17
