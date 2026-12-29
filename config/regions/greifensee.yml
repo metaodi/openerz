@@ -14,8 +14,9 @@ cache:
 # Kehricht, Sperrgut und Grüngut: https://www.greifensee.ch/_rte/regelmaessigeranlass/4639
 # "Kehricht und Sperrgut wird jeden Freitag abgeholt. Grüngut und Gartenabraum wird von März bis November jeden
 # Freitag (von Dezember bis Februar jeden zweiten Freitag) abgeholt."
-# Für 2027 gibt es (Stand 28.12.2026) noch keinen Entsorgungskalender. Die Daten des Grünguts im Winter
-# (jeden zweiten Freitag) sind deshalb nicht erfasst, ausser den Christbaumsammlungen vom 8.1. und 22.1.
+# Für 2027 gibt es (Stand 29.12.2026) noch keinen Entsorgungskalender. Grüngut im Winter ist aus der Regel abgeleitet:
+# Januar und Februar im Zweiwochentakt der Christbaumsammlungen vom 8.1. und 22.1. (diese kommen aus der Tabelle),
+# Dezember provisorisch ab dem ersten Freitag wie 2026. Mit dem Kalender 2027 abgleichen.
 # Karfreitag (26.3.2027) ist ausgeschlossen: der Ersatztermin 2027 ist noch nicht publiziert
 # (2026 war es der Vortag). Nachtragen, sobald der Kalender 2027 publiziert ist.
 exclude: [holidays]
@@ -36,4 +37,9 @@ collections:
 
   organic:
     - schedule:
+        - 2027-02-05
+        - 2027-02-19
         - every Friday from 2027-03-05 until 2027-11-26
+        - 2027-12-03
+        - 2027-12-17
+        - 2027-12-31
