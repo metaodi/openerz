@@ -1,0 +1,54 @@
+region: schuebelbach
+name: Schübelbach
+canton: SZ
+bfs: 1346
+area_label: "Schübelbach, Buttikon und Siebnen"
+places: [Buttikon, Siebnen]
+zip: 8862
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/schuebelbach.csv
+
+# Schübelbach (Kanton Schwyz, Bezirk March), Abfuhr durch den Zweckverband Abfallentsorgung March (ZAM).
+# Papier, Karton, Christbäume und Grüngut im Winter kommen aus der Tabelle
+# https://www.schuebelbach.ch/abfalldaten (schuebelbach.py).
+# Die wöchentlichen Abfuhren stammen aus den Regeltexten derselben Seite und dem Entsorgungsmerkblatt 2027
+# (https://www.schuebelbach.ch/_docn/7331554/Entsorgungsmerkblatt_2027.pdf).
+#
+# Hauskehricht und Sperrgut: Montag in der ganzen Gemeinde (Gebiete gemeinde und haslenboden-eisenburg),
+# Donnerstag ohne Haslenboden und Eisenburg (nur Gebiet gemeinde).
+# Grüngut: April bis Oktober jeden Mittwoch. Der 3. und 10. November stehen nur im Merkblatt, nicht in der Tabelle.
+# Fällt eine Abfuhr auf einen Feiertag, wird sie nicht nachgeholt.
+collections:
+  cardboard: ~
+  paper: ~
+
+  waste:
+    - area: gemeinde
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+    - area: haslenboden-eisenburg
+      schedule:
+        - weekly every Monday
+
+  bulky_goods:
+    - area: gemeinde
+      schedule:
+        - weekly every Monday
+        - weekly every Thursday
+    - area: haslenboden-eisenburg
+      schedule:
+        - weekly every Monday
+
+  organic:
+    - schedule:
+        - every Wednesday from 2027-04-01 until 2027-10-31
+        - 2027-11-03
+        - 2027-11-10
+
+# Feiertage im Kanton Schwyz
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
