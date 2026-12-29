@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"niederglatt",8172,"Zentrale Entsorgungsstelle",True,True,True,True,True,True,False,True,False,True,True,True,"Brunnenwiesenstrasse 21 (Mi 16-19, Sa 9-12 Uhr)"
+"niederglatt",8172,"Sammelstelle Schulstrasse",False,True,True,False,True,False,False,False,False,False,False,False,"Schulstrasse (altes Schulhaus)"
+"niederglatt",8172,"Sammelstelle Kiesplatz Eichi",False,True,True,False,True,False,False,False,False,False,False,False,"Kiesplatz beim Zentrum Eichi"
+"niederglatt",8172,"Sammelstelle Bahnhof",False,True,False,False,False,False,False,False,False,False,False,False,"Bahnhof, hinter dem Güterschuppen"
+"niederglatt",8172,"Sammelstelle Coop",False,False,False,True,False,False,False,False,False,True,False,False,"Beim Coop"
