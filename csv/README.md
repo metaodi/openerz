@@ -2865,7 +2865,8 @@ The stations come from the calendars and the pages `/abfallorte` of the municipa
 
 [Greifensee](https://www.greifensee.ch/abfalldaten) and [Hittnau](https://www.hittnau.ch/abfalldaten) list the single dates in a table on the website (i-web, parsed with `openerzpy.parse_iweb` in `csv/<region>/<region>.py`).
 The weekly collections are rules in the config files [`greifensee.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/greifensee.yml) and [`hittnau.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/hittnau.yml), based on the texts on the websites.
-The calendars 2027 are not published yet, so **the replacement dates for holidays are missing** (Greifensee: Good Friday; Hittnau: Easter Monday and Whit Monday), and in Greifensee also most dates for organic waste in winter.
+The calendars 2027 are not published yet, so **the replacement dates for holidays are missing** (Greifensee: Good Friday; Hittnau: Easter Monday and Whit Monday).
+The organic waste dates of Greifensee in winter are derived from the rule "every second Friday", those in December are provisional.
 The stations come from the pages `/abfallorte`.
 
 ### Obfelden
