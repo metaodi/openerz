@@ -782,3 +782,4 @@ docs/**/*.quarto_ipynb
 !csv/roveredo-gr/roveredo-gr_stationen.csv
 !csv/san-vittore/san-vittore_stationen.csv
 !csv/calanca/calanca_stationen.csv
+!csv/davos/davos_stationen.csv
