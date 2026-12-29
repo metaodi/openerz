@@ -1,0 +1,96 @@
+region: seegraeben
+name: Seegräben
+canton: ZH
+bfs: 119
+places: [Aathal, Aathal-Seegräben]
+zip: 8607
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Seegräben (Bezirk Hinwil, mit Aathal).
+# Quelle: Entsorgungskalender 2027, https://www.seegraeben.ch/online-schalter/161698/download
+# Kehricht und Sperrgut jeden Dienstag (2027 fällt kein Feiertag auf einen Dienstag, der Kalender zeigt alle 52).
+# Die übrigen Termine sind einzeln aus dem Jahreskalender übernommen.
+# Grobabfuhr (Astmaterial, auf Voranmeldung) ist zusammen mit dem Häcksler unter `chipping_service` erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ab 7.00 Uhr an den Kehrichtsammelstellen, erst am Sammeltag bereitstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Sperrgut mit Gebührenmarken, ab 7.00 Uhr an den Kehrichtsammelstellen"
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-13
+        - 2027-12-27
+      description: "Ab 7.00 Uhr an den Kehrichtsammelstellen, in Normcontainern oder gebunden (mit Marke oder Vignette)"
+
+  cardboard:
+    - schedule:
+        - 2027-01-08
+        - 2027-02-19
+        - 2027-04-30
+        - 2027-06-11
+        - 2027-07-23
+        - 2027-09-03
+        - 2027-11-12
+        - 2027-12-24
+      description: "Gefaltet, gebündelt und verschnürt, ab 7.00 Uhr an den Kehrichtsammelstellen"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-09
+      description: "Häckseldienst, auf Voranmeldung (seegraeben.ch/online-schalter)"
+    - schedule:
+        - 2027-04-16
+        - 2027-11-05
+      description: "Grobabfuhr von Astmaterial und Baumschnitt, auf Voranmeldung (seegraeben.ch/online-schalter)"
+
+  incombustibles:
+    - schedule:
+        - 2027-03-10
+        - 2027-06-16
+        - 2027-10-20
+      description: "Grubengut, max. 30 kg pro Stück, ab 7.00 Uhr an den Kehrichtsammelstellen"
+
+  metal:
+    - schedule:
+        - 2027-03-17
+        - 2027-06-23
+        - 2027-10-27
+      description: "Altmetall, ab 7.00 Uhr an den Kehrichtsammelstellen"
+
+  special:
+    - schedule:
+        - 2027-09-29
+      description: "Sonderabfälle 8.00 bis 10.00 Uhr, max. 20 kg pro Haushalt"
+      station: "Bahnhofareal Aathal, 8607 Aathal-Seegräben"

@@ -1,0 +1,66 @@
+region: kappel-am-albis
+name: Kappel am Albis
+canton: ZH
+bfs: 6
+zip: 8926
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Kappel am Albis (Bezirk Affoltern), Abfallwesen über das Dienstleistungscenter Amt (DILECA).
+# Quelle: Abfallkalender 2027 (Text-PDF)
+# https://www.kappel-am-albis.ch/online-schalter/116503/download
+# Die i-web-Seite /abfalldaten enthält nur Regeltexte (Stand 2026).
+collections:
+  # Kehricht jeden Montag. Die Touren vom Ostermontag (29.3.) und Pfingstmontag (17.5.)
+  # werden auf den Samstag davor vorverschoben.
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement:
+        2027-03-29: 2027-03-27 # Ostermontag
+        2027-05-17: 2027-05-15 # Pfingstmontag
+      exclude:
+        - 2027-03-29 # Ostermontag
+        - 2027-05-17 # Pfingstmontag
+
+  # Grüngut am Donnerstag: 4.3. bis 25.11. wöchentlich, sonst einzelne Daten.
+  # Auffahrt (6.5.) wird am Samstag, 8.5. nachgeholt.
+  organic:
+    - schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - weekly every Thursday starting 2027-03-04 until 2027-11-25
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+      holiday_replacement:
+        2027-05-06: 2027-05-08 # Auffahrt
+      exclude:
+        - 2027-05-06 # Auffahrt
+
+  paper:
+    - schedule:
+        - 2027-01-29
+        - 2027-04-30
+        - 2027-08-20
+        - 2027-10-29
+
+  cardboard:
+    - schedule:
+        - 2027-01-29
+        - 2027-04-30
+        - 2027-08-20
+        - 2027-10-29
+
+  bulky_goods:
+    - schedule:
+        - 2027-06-05
+      description: "Sperrgut inkl. Alteisen und Metall, Parkplatz Restaurant Adler, 08.00 - 11.00 Uhr"
+
+  special:
+    - schedule:
+        - 2027-06-09
+      description: "Abfallmobil, Dorfplatz Uerzlikon beim Prima Laden, 08.00 - 10.00 Uhr"

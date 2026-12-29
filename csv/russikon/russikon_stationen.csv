@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"russikon",8332,"Russikon Poststrasse",False,True,True,True,True,False,False,False,,False,False,False,"Poststrasse, 8332 Russikon; Mo-Sa 7-12 und 13-19 Uhr; Glas, Alu, Weissblech, Textilien und Schuhe"
+"russikon",8322,"Madetswil Reitistrasse",False,True,True,False,True,False,False,False,,False,False,False,"Reitistrasse (Dorfplatz), 8322 Madetswil; Mo-Sa 7-12 und 13-19 Uhr; Glas, Alu, Weissblech"
+"russikon",8332,"Rumlikon Dorfstrasse",False,True,True,False,True,False,False,False,,False,False,False,"Dorfstrasse, 8332 Rumlikon; Mo-Sa 7-12 und 13-19 Uhr; Glas, Alu, Weissblech"
+"russikon",8322,"Gündisau Rennweg",False,True,True,False,True,False,False,False,,False,False,False,"Rennweg (Schulhaus), 8322 Gündisau; Mo-Sa 7-12 und 13-19 Uhr; Glas, Alu, Weissblech"
+"russikon",8330,"Wertstoffsammelstelle Schanz, Pfäffikon",True,True,True,True,True,True,True,True,,True,True,True,"Hauptsammelstelle, Schanzstrasse 3, Pfäffikon ZH; Mo-Fr 9-12 und 14-17 Uhr (Mi bis 19 Uhr), Sa 8-16 Uhr; Kunststoff im gebührenpflichtigen Sammelsack"
