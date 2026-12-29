@@ -600,6 +600,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `preverenges`
     - `prez`
     - `prilly`
+    - `quarten`
     - `quinto`
     - `rain`
     - `ramsen`
@@ -1445,6 +1446,7 @@ The collection stations must be available as CSV with the following structure:
     - `preverenges`
     - `prez`
     - `prilly`
+    - `quarten`
     - `rain`
     - `rapperswil`
     - `rapperswil-jona`
@@ -2479,6 +2481,7 @@ Rules from the 2027 PDFs of [Spreitenbach](https://www.spreitenbach.ch/fileadmin
 - `flums`: script for the [i-web table](https://www.flums.ch/abfalldaten) (garden waste, cardboard, paper, scrap metal), waste and bulky goods as rules from the [yearly plan](https://www.flums.ch/_docn/6460874/Abfallplan_2026.pdf) (valid for 2027 despite the file name).
 - `mels`: rules from the [Abfallkalender 2027](https://www.mels.ch/_doc/7426717) and [Entsorgungskalender 2027](https://www.mels.ch/_doc/7426720).
 - `sargans`: rules from the [Entsorgungskalender 2027](https://www.sargans.ch/_doc/7426543).
+- `quarten`: rules and stations from the [Entsorgungskalender 2027](https://www.quarten.ch/_docn/7421779/Entsorgungskalender_Quarten_Einzelseiten_2027.pdf) (PDF, the collections are symbols in the yearly grid), Quinten as separate area.
 - `buchs-sg`: rules from the [Abfallkalender 2027](https://buchs-sg.ch/wp-content/uploads/2026/12/Stadt-Buchs-Abfallkalender-2027.pdf), checked against the [dates on the website](https://buchs-sg.ch/abfallkalender/).
 - `sennwald`: rules from the [Entsorgungsplan 2027](https://www.sennwald.ch/_doc/7386733), special tours as separate areas.
 - `eschenbach-sg`: rules from the [Abfallkalender 2027](https://www.eschenbach.ch/_doc/7439632), checked against the [i-web table](https://www.eschenbach.ch/abfallsammlungen).

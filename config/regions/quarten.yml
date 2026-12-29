@@ -1,0 +1,126 @@
+region: quarten
+name: Quarten
+canton: SG
+bfs: 3295
+area_label: Gebiet
+places: [Murg, Quinten, Unterterzen, Oberterzen, Mols]
+zip: 8883
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quarten, Quelle: Entsorgungskalender 2027
+# https://www.quarten.ch/_docn/7421779/Entsorgungskalender_Quarten_Einzelseiten_2027.pdf
+# S. 3 und 6: Jahresraster (Sammlungen als Symbole), S. 4 und 5: Regeltexte.
+# Gebiet «übriges gemeindegebiet»: Kehricht und Sperrgut am Mittwoch.
+# Gebiet «quinten»: Kehricht am Dienstag, kein Sperrgut. Grünabfuhr gemäss Regeltext von März bis Dezember am
+# ersten Montag, von Juni bis November zusätzlich am dritten Montag (nicht im Raster). Der 1.11. (Allerheiligen)
+# fehlt hier, der Kalender nennt für Quinten kein Ersatzdatum.
+# Altmetall Quinten: 15.4. und 30.9. gemäss Raster (S. 5 nennt «30. Okt.», das ist ein Samstag).
+collections:
+  waste:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - weekly every Wednesday
+    - area: Quinten
+      schedule:
+        - weekly every Tuesday
+  bulky_goods:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - weekly every Wednesday
+  organic:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - 2027-01-04
+      description: inkl. Christbäume
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - 2027-02-01
+        - 2027-03-01
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-06
+    - area: Quinten
+      schedule:
+        - 2027-03-01
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-15
+        - 2027-12-06
+  paper:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - 2027-02-27
+        - 2027-06-26
+        - 2027-10-30
+    - area: Quinten
+      schedule:
+        - 2027-02-26
+        - 2027-06-25
+        - 2027-10-29
+  cardboard:
+    - area: Übriges Gemeindegebiet
+      schedule:
+        - 2027-01-15
+        - 2027-02-12
+        - 2027-03-12
+        - 2027-04-16
+        - 2027-05-21
+        - 2027-06-18
+        - 2027-07-16
+        - 2027-08-13
+        - 2027-09-10
+        - 2027-10-08
+        - 2027-11-12
+        - 2027-12-10
+    - area: Quinten
+      schedule:
+        - 2027-01-14
+        - 2027-03-11
+        - 2027-05-20
+        - 2027-06-17
+        - 2027-07-15
+        - 2027-08-12
+        - 2027-09-09
+        - 2027-11-11
+  metal:
+    - area: Quinten
+      schedule:
+        - 2027-04-15
+        - 2027-09-30
+      description: Alteisen/Altmetall, bis 9.00 Uhr
+  chipping_service:
+    - schedule:
+        - 2027-11-08
+        - 2027-11-09
+      description: Anmeldung bei der Gemeindeverwaltung
