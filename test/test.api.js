@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(892);
-            response.result.result.length.should.equal(892);
+            response.result._metadata.total_count.should.equal(904);
+            response.result.result.length.should.equal(904);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -295,6 +295,7 @@ describe('make sure the server is running (test.api)', function() {
                 'basadingen-schlattingen',
                 'basel',
                 'bassersdorf',
+                'bauma',
                 'beckenried',
                 'bedretto',
                 'beinwil-ag',
@@ -399,6 +400,7 @@ describe('make sure the server is running (test.api)', function() {
                 'daegerlen',
                 'daeniken',
                 'daenikon',
+                'daettlikon',
                 'dagmersellen',
                 'dallenwil',
                 'dalpe',
@@ -435,6 +437,7 @@ describe('make sure the server is running (test.api)', function() {
                 'egg',
                 'eggenwil',
                 'eggersriet',
+                'eglisau',
                 'egliswil',
                 'egnach',
                 'egolzwil',
@@ -526,6 +529,7 @@ describe('make sure the server is running (test.api)', function() {
                 'grandval',
                 'grandvillard',
                 'granges-paccot',
+                'greifensee',
                 'greng',
                 'grindelwald',
                 'grolley-ponthaux',
@@ -562,6 +566,7 @@ describe('make sure the server is running (test.api)', function() {
                 'hindelbank',
                 'hinwil',
                 'hirschthal',
+                'hittnau',
                 'hochdorf',
                 'hochfelden',
                 'hoeri',
@@ -597,6 +602,7 @@ describe('make sure the server is running (test.api)', function() {
                 'kallern',
                 'kallnach',
                 'kaltbrunn',
+                'kappel-am-albis',
                 'kappel-so',
                 'kehrsatz',
                 'kemmental',
@@ -756,6 +762,7 @@ describe('make sure the server is running (test.api)', function() {
                 'neunforn',
                 'nidau',
                 'niederbueren',
+                'niederglatt',
                 'niedergoesgen',
                 'niederhasli',
                 'niederhelfenschwil',
@@ -784,6 +791,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberrohrdorf',
                 'obersiggenthal',
                 'oberuzwil',
+                'oberweningen',
                 'oberwil-bl',
                 'obfelden',
                 'oensingen',
@@ -877,6 +885,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rueti-zh',
                 'rumendingen',
                 'rupperswil',
+                'russikon',
                 'ruswil',
                 's-chanf',
                 'sachseln',
@@ -924,6 +933,7 @@ describe('make sure the server is running (test.api)', function() {
                 'schwerzenbach',
                 'schwyz',
                 'seedorf-ur',
+                'seegraeben',
                 'seelisberg',
                 'seengen',
                 'sennwald',
@@ -974,6 +984,7 @@ describe('make sure the server is running (test.api)', function() {
                 'steinen',
                 'steinerberg',
                 'steinhausen',
+                'steinmaur',
                 'stetten-ag',
                 'stettfurt',
                 'stettlen',
@@ -1024,6 +1035,7 @@ describe('make sure the server is running (test.api)', function() {
                 'uetendorf',
                 'uetikon',
                 'uezwil',
+                'uitikon',
                 'unteraegeri',
                 'untereggen',
                 'unterengstringen',
