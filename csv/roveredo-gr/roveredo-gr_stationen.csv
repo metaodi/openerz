@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"roveredo-gr",6535,"Centro di raccolta ex Piazzale Retica",True,True,True,True,True,,,,,True,,,"Piazzale ex ferrovia, Roveredo"
+"roveredo-gr",6535,"Centro di raccolta ex Segheria Zendralli",True,True,True,True,True,,,,,True,,,"Presso ex Segheria Zendralli, Roveredo"
+"roveredo-gr",6535,"Centro di raccolta Grotti",True,True,True,True,True,,,,,True,,,"Zona Grotti, strada per Laura, Roveredo"
+"roveredo-gr",6535,"Discarica vegetali Roveredo",,,,,,,,,True,,,,"Marzo: sa 14.00-16.00; aprile - ottobre: me 16.30-18.00, sa 10.00-11.30 e 15.30-17.00; novembre: sa 14.00-15.30"

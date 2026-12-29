@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"soazza",6562,"Centro di raccolta ex Stazione",True,True,True,True,True,,True,,,True,True,,"Ex stazione, Soazza. Sempre aperto"
+"soazza",6562,"Discarica vegetali Soazza",,,,,,,,,True,,,,"Chiave in cancelleria durante la settimana"

@@ -1,0 +1,29 @@
+# CRER (Corporazione dei Comuni del Moesano), Kalender 2027:
+# https://www.crer.ch/images/Crer/calendari/calendario_2027.pdf
+# Der Kalender nennt keine Verschiebungen an Feiertagen, deshalb keine Ausnahmen.
+region: calanca
+name: "Calanca"
+canton: GR
+bfs: 3837
+places: ["Arvigo", "Braggio", "Cauco", "Selma", "Landarenca"]
+# Feiertage gemäss Kalender (katholisches Moesano)
+holidays: ["Neujahr", "Heilige Drei Könige", "Josefstag", "Karfreitag", "Ostersonntag", "Ostermontag", "Auffahrt", "Pfingstsonntag", "Pfingstmontag", "Fronleichnam", "Nationalfeiertag", "Mariä Himmelfahrt", "Allerheiligen", "Mariä Empfängnis", "Weihnachten", "Stephanstag"]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+collections:
+  waste:
+    - schedule:
+        - every Wednesday from 2027-01-01 until 2027-12-31
+        - every Friday from 2027-05-01 until 2027-10-31
+  special:
+    - station: "Cauco, Al Ponte (09.15-09.45)"
+      schedule:
+        - 2027-03-09
+    - station: "Selma, Deposito rifiuti presso funivia Selma-Landarenca (10.00-10.30)"
+      schedule:
+        - 2027-03-09
+    - station: "Arvigo, Centro raccolta Arvigo nord (10.45-11.15)"
+      schedule:
+        - 2027-03-09
