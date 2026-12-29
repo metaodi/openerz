@@ -1,0 +1,61 @@
+region: uitikon
+name: Uitikon
+canton: ZH
+bfs: 248
+places: [Waldegg, Ringlikon]
+zip: 8142
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungsunterlagen 2027, https://www.uitikon.ch/_doc/7411600
+# (Dienstleistungsseite https://www.uitikon.ch/_rtr/dienst_106513).
+# Kehricht und Grosssperrgut (mit Sperrgutmarke) jeden Montag, an Oster- und Pfingstmontag am Samstag davor.
+# Grüngut am Mittwoch: März bis November wöchentlich, Dezember bis Februar alle zwei Wochen.
+# Der Häckseldienst braucht eine Anmeldung. Die Feiertage der übrigen Montage treffen 2027 keine Abfuhr.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: previous saturday
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: previous saturday
+  organic:
+    - schedule:
+        - 2027-01-06 # auch Christbäume
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - weekly every Wednesday from March until end of November
+        - 2027-12-08
+        - 2027-12-22
+  paper:
+    - schedule:
+        - every 2 weeks on Friday starting 2027-01-08 until 2027-12-31
+  cardboard:
+    - schedule:
+        - every 2 weeks on Friday starting 2027-01-08 until 2027-12-31
+  metal:
+    - schedule:
+        - 2027-04-23
+        - 2027-09-24
+  chipping_service:
+    - schedule:
+        - 2027-02-02
+        - 2027-03-02
+        - 2027-04-06
+        - 2027-05-11
+        - 2027-06-08
+        - 2027-09-07
+        - 2027-10-05
+        - 2027-11-02
+        - 2027-12-07
+  special:
+    - schedule:
+        - 2027-06-03
+      station: "Werkhof, Zürcherstrasse 130, 8142 Uitikon"
+
+exclude:
+  - holidays

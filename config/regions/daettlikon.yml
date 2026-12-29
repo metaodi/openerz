@@ -1,0 +1,76 @@
+region: daettlikon
+name: Dättlikon
+canton: ZH
+bfs: 215
+zip: 8421
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Dättlikon (Bezirk Winterthur), i-web.
+# Quelle: Entsorgungsmerkblatt 2027 (PDF, Kalender auf Seite 2) https://www.daettlikon.ch/_doc/7402573
+# Zum Abgleich: Entsorgungskalender 2027 (ICS) https://www.daettlikon.ch/_doc/7402576
+# Beide unter https://www.daettlikon.ch/_rte/publikation/654667
+collections:
+  # Kehricht und Sperrgut jeden Dienstag; 2027 fällt kein Feiertag auf einen Dienstag
+  waste:
+    - schedule: &kehricht
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule: *kehricht
+
+  # Grüngut alle 14 Tage am Mittwoch, dazu die Christbaumtour am Freitag, 8.1.2027
+  organic:
+    - schedule:
+        - every other Wednesday from 2027-01-06 until 2027-12-22
+        - 2027-01-08
+
+  cardboard:
+    - schedule:
+        - 2027-01-15
+        - 2027-02-05
+        - 2027-03-12
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-06-11
+        - 2027-07-16
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-10-29
+        - 2027-11-19
+        - 2027-12-17
+
+  # Sammeltage (Samstag) bei der Hauptsammelstelle
+  metal:
+    - schedule:
+        - 2027-05-22
+        - 2027-11-06
+      description: "Grob- und Kleinmetalle"
+      station: "Werkgebäude Ausserdorf, Ausserdorf 14, 8421 Dättlikon"
+
+  # Häckseltouren am Montag, Verschiebungen witterungsbedingt möglich
+  chipping_service:
+    - schedule:
+        - 2027-03-15
+        - 2027-06-14
+        - 2027-11-08
+      description: "Anmeldung bei der Gemeindeverwaltung"
+
+  # Sonderabfallmobil: das Merkblatt führt auch die Termine in Pfungen und Neftenbach auf
+  special:
+    - schedule:
+        - 2027-02-25
+      description: "Sonderabfallmobil 08.00 bis 11.30 Uhr"
+      station: "Werkgebäude, Pfungen"
+    - schedule:
+        - 2027-03-19
+      description: "Sonderabfallmobil 08.00 bis 11.30 Uhr"
+      station: "Teggenberg, Neftenbach"
+    - schedule:
+        - 2027-05-05
+      description: "Sonderabfallmobil 08.00 bis 10.00 Uhr"
+      station: "Werkgebäude Ausserdorf, Dättlikon"
+
+exclude:
+  - holidays

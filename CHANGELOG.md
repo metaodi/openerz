@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ## [Unreleased][unreleased]
 ### Added
 - Optional `reminder` parameter for display alarms in iCalendar subscriptions (#106)
+- New region `bauma` (ZH) for 2027 based on rules from the PDF calendar, with 8 collection stations
+- New region `daettlikon` (ZH) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `eglisau` (ZH) for 2027 based on rules from the PDF calendar, with 6 collection stations
+- New region `greifensee` (ZH) for 2027 based on the table on the website and rules for the weekly collections, with 3 collection stations
+- New region `hittnau` (ZH) for 2027 based on the table on the website and rules for the weekly collections, with 2 collection stations
+- New region `kappel-am-albis` (ZH) for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `niederglatt` (ZH) for 2027 based on rules from the PDF calendar, with 5 collection stations
+- New region `oberweningen` (ZH) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `russikon` (ZH) for 2027 based on rules from the PDF calendar, with 5 collection stations
+- New region `seegraeben` (ZH) for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `steinmaur` (ZH) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `uitikon` (ZH) for 2027 based on rules from the PDF calendar, with 3 collection stations
 - Website: on small screens the area can be chosen at the top of the block with the calendar subscription and the PDF download, without scrolling back to the filters
 - New region `alpthal` in Schwyz for 2027 based on rules from the website, with 2 collection stations
 - New region `altendorf` in Schwyz for 2027 based on rules from the PDF calendar, with 3 collection stations

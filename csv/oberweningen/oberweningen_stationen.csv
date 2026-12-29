@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"oberweningen",8165,"Sammelstelle Schulstrasse",,True,True,True,True,True,,,,,True,,"Schulstrasse oberhalb Sennerei / Ecke Wehntalerstrasse, werktags 07:00-19:00 Uhr"
+"oberweningen",8165,"Volg",,,,True,,,,,,True,True,,"Dorfstrasse 3, während den Ladenöffnungszeiten"
+"oberweningen",8165,"Werkhof Schöfflisdorf",True,True,True,True,True,True,,,,,True,True,"Dorfwisenstrasse 4, 8165 Schöfflisdorf, werktags 07:00-19:00 Uhr; Kunststoff in gebührenpflichtigen Sammelsäcken"
