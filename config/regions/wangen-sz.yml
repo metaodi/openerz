@@ -21,7 +21,8 @@ status: done
 #
 # Hauskehricht: Montag und Donnerstag. Die fünf Feiertage an diesen Tagen fallen laut ICS ohne Ersatz aus.
 # Grüngut: Freitag, ab 2.4. wöchentlich bis 19.11. Christbäume: Freitag 8.1.
-# Karton: in den ICS 2027 nicht enthalten (2026 gemäss Merkblatt zusammen mit dem Papier), deshalb nicht erfasst.
+# Karton: zusammen mit dem Altpapier. Die Website nennt den Kalender «Papier- und Kartonsammlung» und das Merkblatt 2026
+# führt «Papier + Karton», die Termine in der ICS heissen nur «Altpapiersammlung».
 # Sperrgut: nicht in den ICS genannt, deshalb nicht erfasst.
 collections:
   waste:
@@ -41,7 +42,7 @@ collections:
         - every Friday from 2027-04-02 until 2027-11-19
         - 2027-12-17
 
-  paper:
+  paper: &papier_karton
     - area: wangen-nuolen
       schedule: &ganze_gemeinde
         - 2027-02-06
@@ -55,6 +56,8 @@ collections:
       schedule:
         - 2027-01-23
         - 2027-06-12
+
+  cardboard: *papier_karton
 
 # Feiertage im Kanton Schwyz
 exclude:
