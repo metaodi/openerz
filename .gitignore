@@ -57,6 +57,7 @@ csv/**/*.ics
 !csv/gossau-zh/gossau-zh_stationen.csv
 !csv/haegendorf/haegendorf_stationen.csv
 !csv/henggart/henggart_stationen.csv
+!csv/hittnau/hittnau_stationen.csv
 !csv/hochfelden/hochfelden_stationen.csv
 !csv/hoeri/hoeri_stationen.csv
 !csv/hombrechtikon/hombrechtikon_stationen.csv
