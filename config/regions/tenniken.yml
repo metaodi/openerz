@@ -1,0 +1,54 @@
+region: tenniken
+name: Tenniken
+canton: BL
+bfs: 2863
+zip: 4456
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen (AGSE), Seite
+# https://www.agse.ch/de/gemeinde/tenniken.php
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Tenniken-2027_01_Druck.pdf
+# Kehricht donnerstags. Auffahrt (6.5.) wird auf Samstag, 8.5. verschoben.
+# Am Do 1.7. ist im Kalender keine Kehrichtabfuhr eingetragen (so übernommen).
+# Die Grünabfuhr ist unregelmässig 14-täglich, darum mit Einzeldaten.
+# Papier, Karton, Glas und Metalle nimmt die Sammelstelle entgegen (keine Abfuhr).
+collections:
+  waste: &kehricht
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-08
+      exclude:
+        - holidays
+        - 2027-07-01
+
+  bulky_goods: *kehricht
+
+  organic:
+    - schedule:
+        - 2027-01-05
+        - 2027-02-02
+        - 2027-02-16
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-20
+        - 2027-08-03
+        - 2027-08-17
+        - 2027-08-31
+        - 2027-09-14
+        - 2027-09-28
+        - 2027-10-12
+        - 2027-10-26
+        - 2027-11-09
+        - 2027-11-23
+        - 2027-12-14
