@@ -112,6 +112,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `boudry`
     - `braunau`
     - `bregaglia`
+    - `breil-brigels`
     - `breitenbach`
     - `bremgarten-ag`
     - `broc`
@@ -157,6 +158,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `chur`
     - `coldrerio`
     - `collombey-muraz`
+    - `conters-im-praettigau`
     - `corcelles-be`
     - `corminboeuf`
     - `cormoret`
@@ -248,12 +250,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `faellanden`
     - `fahrwangen`
     - `faido`
+    - `falera`
     - `fehraltorf`
     - `felben-wellhausen`
     - `felsberg`
     - `ferenbalm`
     - `ferrera`
     - `feuerthalen`
+    - `fideris`
     - `finsterhennen`
     - `fischbach-goeslikon`
     - `fischbach-lu`
@@ -262,6 +266,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `flaach`
     - `flawil`
     - `flerden`
+    - `flims`
     - `flueelen`
     - `flums`
     - `fraeschels`
@@ -374,6 +379,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `islisberg`
     - `ittigen`
     - `jegenstorf`
+    - `jenaz`
     - `jonen`
     - `jonschwil`
     - `kaiseraugst`
@@ -396,6 +402,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kleinandelfingen`
     - `kleinboesingen`
     - `klingnau`
+    - `klosters`
     - `kloten`
     - `koblenz`
     - `koelliken`
@@ -406,6 +413,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `kreuzlingen`
     - `kriechenwil`
     - `kriens`
+    - `kueblis`
     - `kuenten`
     - `kuesnacht`
     - `kuessnacht`
@@ -414,6 +422,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `la-neuveville`
     - `la-punt-chamues-ch`
     - `la-tour-de-peilz`
+    - `laax`
     - `lachen`
     - `lajoux-ju`
     - `lancy`
@@ -459,6 +468,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `luterbach`
     - `lutry`
     - `lutzenberg`
+    - `luzein`
     - `luzern`
     - `lyss`
     - `madulain`
@@ -466,6 +476,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `maennedorf`
     - `maerstetten`
     - `maienfeld`
+    - `malans`
     - `malters`
     - `mammern`
     - `manno`
@@ -675,6 +686,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `s-chanf`
     - `sachseln`
     - `safenwil`
+    - `safiental`
     - `saicourt`
     - `saint-aubin-fr`
     - `saint-brais`
@@ -698,12 +710,14 @@ The calendar must be available as CSV with the following structure to ensure the
     - `scharans`
     - `schattdorf`
     - `schelten`
+    - `schiers`
     - `schlatt-tg`
     - `schlatt-zh`
     - `schleinikon`
     - `schlierbach`
     - `schlieren`
     - `schlossrued`
+    - `schluein`
     - `schmerikon`
     - `schmiedrued`
     - `schmitten-fr`
@@ -724,6 +738,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `seegraeben`
     - `seelisberg`
     - `seengen`
+    - `seewis-im-praettigau`
     - `sennwald`
     - `seon`
     - `serravalle`
@@ -785,6 +800,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `suhr`
     - `sulgen`
     - `sumiswald`
+    - `sumvitg`
     - `sursee`
     - `surses`
     - `taegerig`
@@ -818,6 +834,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `tschappina`
     - `tuebach`
     - `tuggen`
+    - `tujetsch`
     - `turbenthal`
     - `udligenswil`
     - `ueberstorf`
@@ -849,6 +866,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `valbirse`
     - `vallon`
     - `vaulruz`
+    - `vaz-obervaz`
     - `vechigen`
     - `veltheim`
     - `vernayaz`
@@ -1042,6 +1060,7 @@ The collection stations must be available as CSV with the following structure:
     - `bottenwil`
     - `boudry`
     - `braunau`
+    - `breil-brigels`
     - `breitenbach`
     - `bremgarten-ag`
     - `brot-plamboz`
@@ -1083,6 +1102,7 @@ The collection stations must be available as CSV with the following structure:
     - `chur`
     - `coldrerio`
     - `collombey-muraz`
+    - `conters-im-praettigau`
     - `corcelles-be`
     - `corminboeuf`
     - `cormoret`
@@ -1161,10 +1181,12 @@ The collection stations must be available as CSV with the following structure:
     - `evionnaz`
     - `faellanden`
     - `fahrwangen`
+    - `falera`
     - `fehraltorf`
     - `felsberg`
     - `ferenbalm`
     - `feuerthalen`
+    - `fideris`
     - `finsterhennen`
     - `fischbach-goeslikon`
     - `fischbach-lu`
@@ -1172,6 +1194,7 @@ The collection stations must be available as CSV with the following structure:
     - `fislisbach`
     - `flawil`
     - `flerden`
+    - `flims`
     - `flueelen`
     - `flums`
     - `fraeschels`
@@ -1267,6 +1290,7 @@ The collection stations must be available as CSV with the following structure:
     - `islisberg`
     - `ittigen`
     - `jegenstorf`
+    - `jenaz`
     - `jonen`
     - `jonschwil`
     - `kaiseraugst`
@@ -1286,6 +1310,7 @@ The collection stations must be available as CSV with the following structure:
     - `kirchlindach`
     - `kleinboesingen`
     - `klingnau`
+    - `klosters`
     - `kloten`
     - `koblenz`
     - `koelliken`
@@ -1294,6 +1319,7 @@ The collection stations must be available as CSV with the following structure:
     - `krauchthal`
     - `kriechenwil`
     - `kriens`
+    - `kueblis`
     - `kuenten`
     - `kuesnacht`
     - `la-chaux-de-fonds`
@@ -1301,6 +1327,7 @@ The collection stations must be available as CSV with the following structure:
     - `la-neuveville`
     - `la-punt-chamues-ch`
     - `la-tour-de-peilz`
+    - `laax`
     - `lachen`
     - `lajoux-ju`
     - `lancy`
@@ -1339,11 +1366,13 @@ The collection stations must be available as CSV with the following structure:
     - `luterbach`
     - `lutry`
     - `lutzenberg`
+    - `luzein`
     - `luzern`
     - `lyss`
     - `maegenwil`
     - `maennedorf`
     - `maienfeld`
+    - `malans`
     - `malters`
     - `manno`
     - `marbach-sg`
@@ -1528,6 +1557,7 @@ The collection stations must be available as CSV with the following structure:
     - `s-chanf`
     - `sachseln`
     - `safenwil`
+    - `safiental`
     - `saicourt`
     - `saint-aubin-fr`
     - `saint-brais`
@@ -1546,11 +1576,13 @@ The collection stations must be available as CSV with the following structure:
     - `scharans`
     - `schattdorf`
     - `schelten`
+    - `schiers`
     - `schlatt-zh`
     - `schleinikon`
     - `schlierbach`
     - `schlieren`
     - `schlossrued`
+    - `schluein`
     - `schmerikon`
     - `schmiedrued`
     - `schmitten-fr`
@@ -1569,6 +1601,7 @@ The collection stations must be available as CSV with the following structure:
     - `seegraeben`
     - `seelisberg`
     - `seengen`
+    - `seewis-im-praettigau`
     - `sennwald`
     - `seon`
     - `seuzach`
@@ -1621,6 +1654,7 @@ The collection stations must be available as CSV with the following structure:
     - `subingen`
     - `suhr`
     - `sumiswald`
+    - `sumvitg`
     - `sursee`
     - `taegerig`
     - `tafers`
@@ -1645,6 +1679,7 @@ The collection stations must be available as CSV with the following structure:
     - `truellikon`
     - `tuebach`
     - `tuggen`
+    - `tujetsch`
     - `turbenthal`
     - `udligenswil`
     - `ueberstorf`
@@ -1673,6 +1708,7 @@ The collection stations must be available as CSV with the following structure:
     - `valbirse`
     - `vallon`
     - `vaulruz`
+    - `vaz-obervaz`
     - `vechigen`
     - `veltheim`
     - `vernier`
@@ -3109,6 +3145,12 @@ The stations are taken from [/abfallorte](https://www.gemeindedavos.ch/abfallort
 Buseno, Calanca, Cama, Castaneda, Grono, Lostallo, Mesocco, Rossa, Roveredo, San Vittore, Santa Maria in Calanca and Soazza are maintained as rules, based on the [calendar](https://www.crer.ch/discarica-sorte/calendari) (PDF) of the Corporazione dei Comuni del Moesano.
 The household waste row "Calanca" of the calendar is applied to the whole valley (Buseno, Calanca, Castaneda, Rossa and Santa Maria in Calanca).
 The stations are taken from the [inventory sheets](https://www.crer.ch/servizio-rifiuti/il-tuo-comune) of the collection points (2019).
+
+### Graubünden: Prättigau, Surselva, Flims, Malans and Vaz/Obervaz
+Breil/Brigels, Conters, Falera, Fideris, Flims, Jenaz, Klosters, Küblis, Laax, Luzein, Malans, Safiental, Schiers, Schluein, Seewis, Sumvitg, Tujetsch and Vaz/Obervaz are maintained as rules, based on the waste pages and leaflets of the municipalities (sources in the comments of the region configs), because there are no yearly calendars for 2027.
+Only Luzein (next working day) and Safiental (no collection) publish a rule for public holidays. For the others the collections run through and the description points this out.
+Seewis has no household waste collection (Molok containers). For Vaz/Obervaz only cardboard is included, because the day of the household waste collection is not published.
+The stations are taken from the same sources.
 
 ### Graubünden: Trimmis
 The collection dates are read from the [online waste calendar](https://www.trimmis.ch/abfallkalender) (Drupal `fullcalendar_view`, JSON in the Drupal settings) by `csv/trimmis/trimmis.py`. The dates of the paper collection are not published.

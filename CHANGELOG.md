@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New regions `conters-im-praettigau`, `fideris`, `jenaz`, `klosters`, `kueblis`, `luzein`, `schiers` and `seewis-im-praettigau` in Graubünden (Prättigau) for 2027 based on rules from the websites, with collection stations
+- New regions `breil-brigels`, `falera`, `flims`, `laax`, `safiental`, `schluein`, `sumvitg` and `tujetsch` in Graubünden (Surselva and Flims) for 2027 based on rules from the websites, with collection stations
+- New regions `malans` (household waste only) and `vaz-obervaz` (cardboard only) in Graubünden for 2027 based on rules from the websites, with collection stations
 - New region `bauma` (ZH) for 2027 based on rules from the PDF calendar, with 8 collection stations
 - New region `daettlikon` (ZH) for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `eglisau` (ZH) for 2027 based on rules from the PDF calendar, with 6 collection stations
