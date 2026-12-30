@@ -804,3 +804,7 @@ docs/**/*.quarto_ipynb
 !csv/san-vittore/san-vittore_stationen.csv
 !csv/calanca/calanca_stationen.csv
 !csv/davos/davos_stationen.csv
+!csv/hemmiken/hemmiken_stationen.csv
+!csv/kilchberg-bl/kilchberg-bl_stationen.csv
+!csv/oltingen/oltingen_stationen.csv
+!csv/rickenbach-bl/rickenbach-bl_stationen.csv
