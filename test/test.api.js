@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(927);
-            response.result.result.length.should.equal(927);
+            response.result._metadata.total_count.should.equal(931);
+            response.result.result.length.should.equal(931);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -385,6 +385,7 @@ describe('make sure the server is running (test.api)', function() {
                 'chardonne',
                 'chavannes-pres-renens',
                 'chene-bougeries',
+                'chiasso',
                 'chur',
                 'coldrerio',
                 'collombey-muraz',
@@ -413,6 +414,7 @@ describe('make sure the server is running (test.api)', function() {
                 'davos',
                 'degersheim',
                 'deitingen',
+                'delemont',
                 'develier',
                 'dielsdorf',
                 'diepoldsau',
@@ -678,6 +680,7 @@ describe('make sure the server is running (test.api)', function() {
                 'liestal',
                 'lignieres',
                 'lindau',
+                'locarno',
                 'lommis',
                 'lommiswil',
                 'lostallo',
@@ -819,6 +822,7 @@ describe('make sure the server is running (test.api)', function() {
                 'ossingen',
                 'ostermundigen',
                 'othmarsingen',
+                'payerne',
                 'perrefitte',
                 'personico',
                 'pery-la-heutte',

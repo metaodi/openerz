@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `chiasso` in Ticino for 2027 based on rules from the PDF calendar (2 areas for paper and cardboard), with 8 collection stations
+- New region `delemont` in Jura for 2027 based on MEMODéchets (2 zones, dates until the end of March), with 7 collection stations
+- New region `locarno` in Ticino for 2027 based on rules from the PDF calendar (2 areas for organic waste), with 19 collection stations
+- New region `payerne` in Vaud for 2027 based on MEMODéchets (3 areas), with 2 collection stations
 - New region `bauma` (ZH) for 2027 based on rules from the PDF calendar, with 8 collection stations
 - New region `daettlikon` (ZH) for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `eglisau` (ZH) for 2027 based on rules from the PDF calendar, with 6 collection stations
