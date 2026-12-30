@@ -1,0 +1,23 @@
+region: delemont
+name: Delémont
+canton: JU
+bfs: 6711
+area_label: Zone 1 (Ville et Bellerive) oder Zone 2 (Gare), Zone der Adresse auf memodechets.ch
+zip: 2800
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/delemont.csv
+
+# Delémont: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets),
+# https://www.memodechets.ch/MemoDechets/Delemont-Zone-1-Ville-et-Bellerive und .../Delemont-Zone-2-Gare
+# Die Termine stammen aus den Tournées der Zonen, siehe csv/memodechets/memodechets.py.
+# ACHTUNG: Die Termine 2027 sind nur bis Ende März publiziert (MEMODéchets: «Suite des tournées dans le nouveau
+# MEMODéchets avril-décembre 2027»). Nachladen ab Mitte März 2027.
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~
+  organic: ~
+  bulky_goods: ~

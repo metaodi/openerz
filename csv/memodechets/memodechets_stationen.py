@@ -163,6 +163,10 @@ REGIONS = {
     'bulle': {'slug': 'Bulle-Bulle-Nord', 'bfs': [2125], 'skip_only': {'paper', 'cardboard'}},
     'courtepin': {'slug': 'Courtepin-Courtepin-francais', 'bfs': [2254]},
     'saint-aubin-fr': {'slug': 'Saint-Aubin', 'bfs': [2041]},
+    # Gruppe Städte
+    # skip_ids: die Déchetterie mobile hat keinen festen Standort (8 Halte in den Quartieren mit eigenen Zeiten)
+    'payerne': {'slug': 'Payerne-2026', 'bfs': [5822], 'skip_ids': {33347}},
+    'delemont': {'slug': 'Delemont-Zone-1-Ville-et-Bellerive', 'bfs': [6711]},
 }
 
 CANS = {'Aluminium et boîtes de conserve', 'Aluminium', 'Boîtes de conserve (fer-blanc / tôle d’acier)'}
@@ -278,7 +282,7 @@ def generate_stations(region):
     rows = []
     for point in points:
         # first the cheap check on the materials, then the municipality
-        if not is_station(point, options.get('skip_only', ())):
+        if point['id'] in options.get('skip_ids', ()) or not is_station(point, options.get('skip_only', ())):
             continue
         if options.get('bfs') and not in_municipality(point, options['bfs']):
             log.info(f"{region}: skip {point['kind']} {point['name']} (outside of {options['bfs']})")
