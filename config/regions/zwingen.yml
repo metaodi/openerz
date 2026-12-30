@@ -14,11 +14,14 @@ status: done
 # publiziert die Gemeinde im «Gmeindsblättli».
 # Grüngutmulden (März bis November) stehen am Bahnhof, keine Abfuhr. Sonderabfallsammlung im Juni 2027: noch ohne Datum.
 collections:
-  waste:
+  waste: &kehricht
     - schedule:
         - weekly every Wednesday
       exclude:
         - holidays
+
+  # Kleinsperrgut kann laut Kalender wöchentlich mit der Hauskehrichtabfuhr mitgegeben werden
+  bulky_goods: *kehricht
 
   paper:
     - schedule:

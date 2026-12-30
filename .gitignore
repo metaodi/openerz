@@ -806,3 +806,4 @@ docs/**/*.quarto_ipynb
 !csv/davos/davos_stationen.csv
 !csv/dittingen/dittingen_stationen.csv
 !csv/zwingen/zwingen_stationen.csv
+!csv/duggingen/duggingen_stationen.csv

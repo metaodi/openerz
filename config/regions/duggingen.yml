@@ -13,6 +13,8 @@ status: done
 # Kehricht freitags, Biomasse montags, «ausgenommen an Feiertagen». Verschiebedaten 2027: Mi 24.3. Kehricht (Karfreitag),
 # Mi 31.3. Biomasse (Ostermontag), Mi 19.5. Biomasse (Pfingstmontag). Für Neujahr (Fr 1.1.) nennt die Seite den
 # 30.12.2026, der vor dem Zeitraum liegt.
+# Sammelstelle: https://recycling-map.ch/de/sammelstellen/636209 (Textilien nicht übernommen: laut Gemeindeseite
+# gibt es keine Kleidersammelstelle).
 collections:
   waste:
     - schedule:
