@@ -1,0 +1,110 @@
+region: chiasso
+name: Chiasso
+canton: TI
+bfs: 5250
+area_label: "Settore carta 1 und 2 (Altpapier und Karton)"
+places: [Pedrinate, Seseglio]
+zip: 6830
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Chiasso (Kanton Tessin, Bezirk Mendrisio) mit Pedrinate und Seseglio.
+# Quelle: "Calendario ecologico 2027" (PDF, 16 Seiten),
+# https://www.chiasso.ch/wp-content/uploads/2026/11/Calendario-ecologico-Chiasso-2027.pdf
+# Regeln in Worten: https://www.chiasso.ch/ambiente-territorio-sicurezza/ambiente/rifiuti/raccolta-porta-a-porta/
+# Die Termine stehen im PDF nur als Symbole neben dem Tag. Abgeglichen wurden alle Tage des Jahres.
+#
+# Gebiete: carta-1 und carta-2 ("Settore carta 1/2", nur als Plan auf Seite 15, ohne Strassenliste).
+# Sie gelten nur für Altpapier und Karton, Kehricht und Grüngut gelten für die ganze Gemeinde (ohne Gebiet).
+#
+# Kehricht (RSU): Dienstag und Freitag. Fällt der Tag auf einen Feiertag, verschiebt der Kalender:
+# Neujahr und San Giuseppe auf den Samstag, Peter und Paul auf den Montag davor.
+# Grüngut (Giro verde): März bis November jeden Mittwoch, im Januar und Februar alle zwei Wochen
+# (6.1. Epifania: Donnerstag 7.1.), im Dezember nur am 1. und 15.
+# Altpapier und Karton ("Carta e cartone"): abwechselnd am Mittwoch, carta 2 an Epifania und
+# Mariä Empfängnis (8.12.) am Donnerstag.
+# Nicht erfasst: Sperrgut (nur Ecocentro bzw. Abholung auf Anruf), Öffnungssamstage des Ecocentro.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement:
+        Neujahr: next day
+        Josefstag: next day
+        Peter und Paul: previous day
+
+  organic:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - every Wednesday from 2027-03-03 until 2027-11-24
+        - 2027-12-01
+        - 2027-12-15
+
+  paper: &papier_karton
+    - area: carta-1
+      schedule:
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - 2027-03-10
+        - 2027-03-24
+        - 2027-04-07
+        - 2027-04-21
+        - 2027-05-05
+        - 2027-05-19
+        - 2027-06-02
+        - 2027-06-16
+        - 2027-06-30
+        - 2027-07-14
+        - 2027-07-28
+        - 2027-08-11
+        - 2027-08-25
+        - 2027-09-08
+        - 2027-09-22
+        - 2027-10-06
+        - 2027-10-20
+        - 2027-11-03
+        - 2027-11-17
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
+    - area: carta-2
+      schedule:
+        - 2027-01-07
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-09
+        - 2027-12-22
+
+  cardboard: *papier_karton
+
+# Feiertage im Kanton Tessin
+exclude:
+  - holidays # Feiertage der Region (Kanton bzw. holidays, siehe config/holidays.yml)
