@@ -804,3 +804,11 @@ docs/**/*.quarto_ipynb
 !csv/san-vittore/san-vittore_stationen.csv
 !csv/calanca/calanca_stationen.csv
 !csv/davos/davos_stationen.csv
+!csv/conters-im-praettigau/conters-im-praettigau_stationen.csv
+!csv/fideris/fideris_stationen.csv
+!csv/jenaz/jenaz_stationen.csv
+!csv/klosters/klosters_stationen.csv
+!csv/kueblis/kueblis_stationen.csv
+!csv/luzein/luzein_stationen.csv
+!csv/schiers/schiers_stationen.csv
+!csv/seewis-im-praettigau/seewis-im-praettigau_stationen.csv
