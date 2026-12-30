@@ -804,3 +804,5 @@ docs/**/*.quarto_ipynb
 !csv/san-vittore/san-vittore_stationen.csv
 !csv/calanca/calanca_stationen.csv
 !csv/davos/davos_stationen.csv
+!csv/buus/buus_stationen.csv
+!csv/wintersingen/wintersingen_stationen.csv
