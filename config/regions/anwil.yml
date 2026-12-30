@@ -1,0 +1,44 @@
+region: anwil
+name: Anwil
+canton: BL
+bfs: 2841
+zip: 4469
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Anwil (Bezirk Sissach, BL), ein Kalender für das ganze Gemeindegebiet.
+# Quelle: Abfall – Merkblatt und Kalender 2027 (PDF), verlinkt auf
+# https://www.anwil.ch/index.php?apid=8588918
+# Sonderabfälle: in Anwil nur alle zwei Jahre, wieder 2028.
+# Auffahrt (Do 6.5.): das Merkblatt nennt keinen Ersatztermin, deshalb keine Abfuhr eingetragen.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+
+  # Sperrgut mit Gebührenmarken zusammen mit dem Kehricht
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+
+  paper:
+    - schedule:
+        - 2027-02-05
+        - 2027-09-10
+
+  cardboard:
+    - schedule:
+        - 2027-02-05
+        - 2027-06-11
+        - 2027-09-10
+
+  # Alteisen/Metalle: Bringsammlung des OBAV
+  metal:
+    - schedule:
+        - 2027-09-11
+      description: "Sammlung durch den OBAV, 9.00 bis 16.00 Uhr"
+      station: "Werkhof, Hostmattweg 94, 4469 Anwil"
+
+exclude:
+  - holidays

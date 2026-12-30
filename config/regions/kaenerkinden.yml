@@ -1,0 +1,70 @@
+region: kaenerkinden
+name: Känerkinden
+canton: BL
+bfs: 2850
+zip: 4447
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Känerkinden (Bezirk Sissach, BL), ein Kalender für das ganze Gemeindegebiet.
+# Quelle: Abfallmerkblatt 2027 (PDF)
+# https://www.kaenerkinden.ch/sites/default/files/service-2026/Abfallmerkblatt%20K%C3%A4nerkinden%202027.pdf
+# (Seite https://www.kaenerkinden.ch/abfallentsorgung)
+collections:
+  # Auffahrt (Do 6.5.): Ersatzdatum Mi 5.5. laut Merkblatt
+  waste:
+    - schedule: &kehricht
+        - weekly every Thursday
+      holiday_replacement: &kehricht_ersatz
+        2027-05-06: 2027-05-05
+        default: none
+
+  # Sperrgut mit Gebührenmarken zusammen mit dem Kehricht
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-02-15
+        - 2027-03-15
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-31
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-22
+        - 2027-12-13
+
+  paper:
+    - schedule:
+        - 2027-03-17
+        - 2027-06-16
+        - 2027-09-22
+        - 2027-12-15
+
+  cardboard:
+    - schedule:
+        - 2027-01-07
+        - 2027-03-04
+        - 2027-04-15
+        - 2027-06-10
+        - 2027-08-19
+        - 2027-10-28
+      description: "Bereitstellung bis 09.00 Uhr"
+      station: "Sammelplatz hinter dem Gemeindezentrum"
+
+exclude:
+  - holidays
