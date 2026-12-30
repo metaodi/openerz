@@ -1,0 +1,52 @@
+region: nusshof
+name: Nusshof
+canton: BL
+bfs: 2854
+zip: 4453
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen AG (AGSE)
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Nusshof-2027_01_Druck.pdf
+# (Seite https://www.agse.ch/de/gemeinde/nusshof.php)
+# Kehricht (zentrale Sammelstelle) und Kleinsperrgut jeden Donnerstag, Auffahrt am Fr 7.5.
+# Grüngut gemäss Jahresraster (Mi 19.5. statt Pfingstmontag).
+# Papier, Karton und übrige Wertstoffe: zentrale Sammelstelle, keine Termine.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: next day
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - description: Kleinsperrgut (mit dem Hauskehricht)
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: next day
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-03-01
+        - 2027-04-05
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-19
+        - 2027-05-31
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-15

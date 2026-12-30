@@ -804,3 +804,8 @@ docs/**/*.quarto_ipynb
 !csv/san-vittore/san-vittore_stationen.csv
 !csv/calanca/calanca_stationen.csv
 !csv/davos/davos_stationen.csv
+!csv/liedertswil/liedertswil_stationen.csv
+!csv/niederdorf/niederdorf_stationen.csv
+!csv/nusshof/nusshof_stationen.csv
+!csv/oberdorf-bl/oberdorf-bl_stationen.csv
+!csv/reigoldswil/reigoldswil_stationen.csv
