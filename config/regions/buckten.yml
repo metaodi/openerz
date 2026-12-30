@@ -1,0 +1,72 @@
+region: buckten
+name: Buckten
+canton: BL
+bfs: 2843
+zip: 4446
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Buckten (PLZ 4446, BFS 2843).
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen AG (AGSE), PDF
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Buckten_2027_mit-neuer-Sammelstelle_01_Druck.pdf
+# Alle Daten gegen das Jahresraster (Text und Seitenbild) abgeglichen.
+#
+# Kehricht: jeden Freitag; Neujahr (1.1.) entfällt, Karfreitag wird am Samstag, 27.3. nachgeholt.
+# Grünabfuhr (mit Küchenabfällen): 9 Freitage; am 8.1. mit Christbaum-Symbol.
+# Altmetall (Sammelmulde MZ-Halle): 11.-13.5. und 2.-4.11.
+# Häckseldienst: 22.-24.4. und 28.-30.10.
+# Nicht erfasst: Bring- und Holtag (Sa 6.11.).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-27
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-03-19
+        - 2027-05-21
+        - 2027-06-18
+        - 2027-07-09
+        - 2027-08-13
+        - 2027-09-10
+        - 2027-10-08
+        - 2027-11-05
+
+  paper:
+    - schedule:
+        - 2027-03-17
+        - 2027-06-16
+        - 2027-09-22
+        - 2027-12-15
+
+  cardboard:
+    - schedule:
+        - 2027-01-07
+        - 2027-04-01
+        - 2027-08-05
+        - 2027-10-21
+
+  metal:
+    - schedule:
+        - 2027-05-11
+        - 2027-05-12
+        - 2027-05-13
+        - 2027-11-02
+        - 2027-11-03
+        - 2027-11-04
+      station: "Mehrzweckhalle (MZH), 4446 Buckten"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-22
+        - 2027-04-23
+        - 2027-04-24
+        - 2027-10-28
+        - 2027-10-29
+        - 2027-10-30

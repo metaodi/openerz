@@ -804,3 +804,8 @@ docs/**/*.quarto_ipynb
 !csv/san-vittore/san-vittore_stationen.csv
 !csv/calanca/calanca_stationen.csv
 !csv/davos/davos_stationen.csv
+!csv/bennwil/bennwil_stationen.csv
+!csv/buckten/buckten_stationen.csv
+!csv/haefelfingen/haefelfingen_stationen.csv
+!csv/diegten/diegten_stationen.csv
+!csv/lauwil/lauwil_stationen.csv

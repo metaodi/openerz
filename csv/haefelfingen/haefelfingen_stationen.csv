@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"haefelfingen","4445","Gemeindeplatz","False","False","False","False","","","","","True","","","","Gemeindeplatz, 4445 Häfelfingen; Grüngutmulde"
+"haefelfingen","4445","Bürgerschopf","True","False","False","False","","","","","False","","","","Bürgerschopf, 4445 Häfelfingen; Öle (und Tierkadaver)"
+"haefelfingen","4444","Sammelstelle Rümlingen","False","True","True","True","True","False","","","False","","","","Sammelstelle Rümlingen, 4444 Rümlingen (für Häfelfingen: Glas, Alu, Textilien)"

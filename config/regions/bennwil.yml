@@ -1,0 +1,30 @@
+region: bennwil
+name: Bennwil
+canton: BL
+bfs: 2882
+zip: 4431
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bennwil (PLZ 4431, BFS 2882).
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen AG (AGSE), PDF
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Bennwil_2027_01_Druck.pdf
+# Alle Daten gegen das Jahresraster (Text und Seitenbild) abgeglichen.
+#
+# Kehricht: 14-täglich am Dienstag ab 5.1. (Sammelpunkte, vor 7 Uhr), kein Feiertag fällt auf diese Tage.
+# Altmetall: 18.-22.10. (Sammelmulde bei der zentralen Sammelstelle Eimatt).
+# Papier, Karton, Grüngut usw. nimmt nur die Sammelstelle an (keine Abfuhr).
+collections:
+  waste:
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-05
+
+  metal:
+    - schedule:
+        - 2027-10-18
+        - 2027-10-19
+        - 2027-10-20
+        - 2027-10-21
+        - 2027-10-22
+      station: "Sammelstelle Eimatt, 4431 Bennwil"
