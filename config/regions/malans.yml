@@ -1,0 +1,19 @@
+region: malans
+name: Malans
+canton: GR
+bfs: 3954
+zip: 7208
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Malans, Bezirk Landquart. Kein Jahreskalender 2027 publiziert (Stand 30.12.2026).
+# Quelle: https://www.malans.ch/abfalldaten (Regeltext "jeweils Mittwochs", Bereitstellung bis 09.00 Uhr)
+#   https://www.malans.ch/_rte/abfallart/7294 ("Änderungen werden im Bezirks-Amtsblatt publiziert")
+# Keine Feiertagsregel publiziert: die Termine laufen durch.
+# Grünabfuhr, Altpapier (Sammlung der Schule), Christbaum- und Sperrgutsammlung: keine Daten publiziert.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bereitstellung bis 09.00 Uhr. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
