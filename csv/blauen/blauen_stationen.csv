@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"blauen",4223,"Sammelstelle Parkplatz Schützenhaus",False,True,True,False,True,False,False,False,True,False,False,False,"Kirchägerten 4"
+"blauen",4223,"Sammelstelle Hanfgarten",False,False,False,False,False,False,False,False,True,False,False,False,"Grüngutmulde beim Wendeplatz Hanfgartenweg"
+"blauen",4223,"Sammelstelle Mehrzweckanlage",True,False,False,True,False,False,False,False,False,False,False,False,"Hotzlerweg 16"
