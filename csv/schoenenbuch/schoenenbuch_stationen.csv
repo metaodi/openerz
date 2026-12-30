@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schoenenbuch",4124,"Unterflursammelstelle Hagenthalerstrasse",True,True,True,False,True,,True,False,,,False,,"Hagenthalerstrasse. Glas, Weissblech, Alu, Altöl, Nespresso-Kapseln, Papier (kein Karton). Mo-Sa 07.00-20.00 Uhr"
+"schoenenbuch",4124,"Sammelstelle Brunngasse",False,False,False,True,,,,,,,,,"Brunngasse. Kleidercontainer (Einwurf nur an Werktagen), Tierkadaver nach telefonischer Voranmeldung"
