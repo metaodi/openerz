@@ -1,0 +1,26 @@
+region: sumvitg
+name: Sumvitg
+canton: GR
+bfs: 3985
+places: [Rabius, Surrein, Cumpadials, Clavadi, S. Benedetg, Chischliun]
+zip: 7175
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bezirk Surselva. Regel-Config ohne Jahreskalender 2027 (Stand 30.12.2026).
+# Quelle: https://sumvitg.ch/de/dienstleistungen/entsorgung/
+# Kehricht "jeweils Mittwoch vormittags ab 08.00 Uhr"; Kleinsperrgut mit Gebührenmarken mit dem Kehricht.
+# Keine Feiertagsregel publiziert: Termine laufen durch.
+# Sperrgutsammlung Igniu: nur Daten 2026 publiziert, 2027 nicht übernommen. Altpapier: Daten im Amtsblatt Surselva.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Vormittags ab 08.00 Uhr an den bestimmten Standorten. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikationen der Gemeinde beachten"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Kleinsperrgut mit Gebührenmarken mit dem Kehricht (bis 100 x 60 x 60 cm, 30 kg). An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikationen der Gemeinde beachten"

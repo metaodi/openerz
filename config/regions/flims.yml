@@ -1,0 +1,21 @@
+region: flims
+name: Flims
+canton: GR
+bfs: 3732
+places: [Flims Dorf, Flims Waldhaus, Fidaz]
+zip: 7017
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bezirk Imboden. Regel-Config ohne Jahreskalender 2027 (Stand 30.12.2026).
+# Quelle: Merkblatt "Recycling und Entsorgung von Abfällen" (ohne Datum), https://www.gemeindeflims.ch/_doc/5305336
+# Kehrichtcontainer werden am Dienstag und Freitag geleert. Keine Feiertagsregel publiziert: Termine laufen durch.
+# Das Merkblatt nennt noch die alte Sammelstelle Werkhof (ersetzt am 5.12.2026). Biomüll nur für Restaurants/Hotels.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      description: "Leerung der Kehrichtcontainer. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikationen der Gemeinde beachten"

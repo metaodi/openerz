@@ -1,0 +1,20 @@
+region: breil-brigels
+name: Breil/Brigels
+canton: GR
+bfs: 3981
+places: [Brigels, Breil, Andiast, Waltensburg, Dardin, Danis, Tavanasa]
+zip: 7165
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bezirk Surselva. Regel-Config ohne Jahreskalender 2027 (Stand 30.12.2026).
+# Quelle: https://www.breil.ch/de/leben-in-brigels/abfall-und-entsorgung/
+# Kehricht "Jeden Mittwoch um 7.30 Uhr". Keine Feiertagsregel publiziert: Termine laufen durch (nichts angenommen).
+# Altpapier/Karton (Schulen, Frühjahr und Herbst): Daten nicht publiziert. Sperrgut nur im Werkhof Bostg.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Bereitstellen bis 07.30 Uhr. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikationen der Gemeinde beachten"
