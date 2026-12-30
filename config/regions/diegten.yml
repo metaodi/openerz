@@ -16,14 +16,17 @@ status: done
 # Im Raster fehlt der Eintrag am Do 1.7. (kein Feiertag). Titelseite «jeweils donnerstags», daher übernommen.
 # Grünabfuhr: einzelne Dienstage (unregelmässig), 5.1. mit Christbaum-Symbol.
 # Altmetall (Sammelmulde Werkhof): 22.4. und 23.9. Häckseldienst: 17.4. und 6.11. (Anmeldung Gemeindeverwaltung).
+# Klein-Sperrgut (brennbares Material) wird laut Kalender mit dem Hauskehricht mitgenommen (bulky_goods).
 collections:
-  waste:
+  waste: &kehricht
     - schedule:
         - weekly every Thursday
       holiday_replacement:
         Auffahrt: 2027-05-08
       exclude:
         - holidays
+
+  bulky_goods: *kehricht
 
   organic:
     - schedule:

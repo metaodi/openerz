@@ -15,10 +15,13 @@ status: done
 # Kehricht: 14-täglich am Dienstag ab 5.1. (Sammelpunkte, vor 7 Uhr), kein Feiertag fällt auf diese Tage.
 # Altmetall: 18.-22.10. (Sammelmulde bei der zentralen Sammelstelle Eimatt).
 # Papier, Karton, Grüngut usw. nimmt nur die Sammelstelle an (keine Abfuhr).
+# Klein-Sperrgut (brennbares Material) wird laut Kalender mit dem Hauskehricht mitgenommen (bulky_goods).
 collections:
-  waste:
+  waste: &kehricht
     - schedule:
         - every 2 weeks on Tuesday starting 2027-01-05
+
+  bulky_goods: *kehricht
 
   metal:
     - schedule:

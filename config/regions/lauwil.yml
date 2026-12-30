@@ -14,7 +14,10 @@ status: done
 #
 # Kehricht: jeden Mittwoch (Sammelpunkte, vor 7 Uhr), kein Feiertag fällt auf einen Mittwoch.
 # Alles andere nimmt nur die Sammelstelle an (keine Abfuhr).
+# Klein-Sperrgut (brennbares Material) wird laut Kalender mit dem Hauskehricht mitgenommen (bulky_goods).
 collections:
-  waste:
+  waste: &kehricht
     - schedule:
         - weekly every Wednesday
+
+  bulky_goods: *kehricht

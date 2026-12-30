@@ -17,14 +17,17 @@ status: done
 # Altmetall (Sammelmulde MZ-Halle): 11.-13.5. und 2.-4.11.
 # Häckseldienst: 22.-24.4. und 28.-30.10.
 # Nicht erfasst: Bring- und Holtag (Sa 6.11.).
+# Klein-Sperrgut (brennbares Material) wird laut Kalender mit dem Hauskehricht mitgenommen (bulky_goods).
 collections:
-  waste:
+  waste: &kehricht
     - schedule:
         - weekly every Friday
       holiday_replacement:
         Karfreitag: 2027-03-27
       exclude:
         - holidays
+
+  bulky_goods: *kehricht
 
   organic:
     - schedule:

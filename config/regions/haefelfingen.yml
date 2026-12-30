@@ -15,14 +15,17 @@ status: done
 # Kehricht: jeden Freitag; Neujahr (1.1.) entfällt, Karfreitag wird am Samstag, 27.3. nachgeholt.
 # Papier (im Kalender «Papier / EZB») und Karton (beim Milchhaus): je 4 Sammlungen.
 # Metalle: laut Kalender 2027 keine Sammlung.
+# Klein-Sperrgut (brennbares Material) wird laut Kalender mit dem Hauskehricht mitgenommen (bulky_goods).
 collections:
-  waste:
+  waste: &kehricht
     - schedule:
         - weekly every Friday
       holiday_replacement:
         Karfreitag: 2027-03-27
       exclude:
         - holidays
+
+  bulky_goods: *kehricht
 
   paper:
     - schedule:
