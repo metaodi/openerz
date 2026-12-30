@@ -11,7 +11,7 @@ status: done
 # https://www.agse.ch/de/gemeinde/tenniken.php
 # https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Tenniken-2027_01_Druck.pdf
 # Kehricht donnerstags. Auffahrt (6.5.) wird auf Samstag, 8.5. verschoben.
-# Am Do 1.7. ist im Kalender keine Kehrichtabfuhr eingetragen (so übernommen).
+# Am Do 1.7. fehlt der Eintrag im Raster. Wegen «jeweils donnerstags» trotzdem erfasst, bei der AGSE zu klären.
 # Die Grünabfuhr ist unregelmässig 14-täglich, darum mit Einzeldaten.
 # Papier, Karton, Glas und Metalle nimmt die Sammelstelle entgegen (keine Abfuhr).
 collections:
@@ -22,7 +22,6 @@ collections:
         Auffahrt: 2027-05-08
       exclude:
         - holidays
-        - 2027-07-01
 
   bulky_goods: *kehricht
 
