@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"zwingen",4222,"Annahmestelle Kirchweg",True,True,True,True,True,False,False,False,True,False,True,False,"Kirchweg"
+"zwingen",4222,"Annahmestelle Weidenweg",True,True,True,True,True,False,False,False,True,False,True,False,"Weidenweg (im Abfallkalender 2027: Araweg bzw. Kehrplatz Weidenweg für Bioabfall)"
+"zwingen",4222,"Kartonsammelstelle",False,False,False,False,False,False,False,True,False,False,False,False,"Kleebodenweg 7, ehemaliges Feuerwehrmagazin; Privatpersonen montags 18.00 bis 19.00 Uhr"
+"zwingen",4222,"Grüngut und Bioabfall Bahnhof",False,False,False,False,False,False,False,False,True,False,False,False,"Bahnhofstrasse; Mulden für Baumschnitt und Grüngut März bis November"
+"zwingen",4222,"Bioabfall Strengenfeldweg",False,False,False,False,False,False,False,False,True,False,False,False,"Kehrplatz Strengenfeldweg"
+"zwingen",4222,"Bioabfall Friedhofweg",False,False,False,False,False,False,False,False,True,False,False,False,"Friedhofweg"

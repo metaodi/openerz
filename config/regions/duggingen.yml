@@ -1,0 +1,53 @@
+region: duggingen
+name: Duggingen
+canton: BL
+bfs: 2785
+zip: 4202
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Duggingen (Bezirk Laufen).
+# Quelle: https://www.duggingen.ch/verwaltung/abfall (aktueller Block mit Regeln und «Verschiebedaten 2026/2027»;
+# der zweite Block der Seite mit Daten 2022 ist veraltet und nicht berücksichtigt).
+# Kehricht freitags, Biomasse montags, «ausgenommen an Feiertagen». Verschiebedaten 2027: Mi 24.3. Kehricht (Karfreitag),
+# Mi 31.3. Biomasse (Ostermontag), Mi 19.5. Biomasse (Pfingstmontag). Für Neujahr (Fr 1.1.) nennt die Seite den
+# 30.12.2026, der vor dem Zeitraum liegt.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-24
+      exclude:
+        - holidays
+
+  organic:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-31
+        Pfingstmontag: 2027-05-19
+      exclude:
+        - holidays
+      description: "Biomasse"
+
+  paper:
+    - schedule:
+        - every first Tuesday of the month
+
+  cardboard:
+    - schedule:
+        - every first Tuesday of the month
+
+  metal:
+    - schedule:
+        - 2027-03-17
+        - 2027-09-15
+      description: "Alteisen"
+
+  bulky_goods:
+    - schedule:
+        - 2027-04-14
+        - 2027-10-13
+      description: "Grobsperrgut"
