@@ -863,3 +863,4 @@ docs/**/*.quarto_ipynb
 !csv/mendrisio/mendrisio_stationen.csv
 !csv/payerne/payerne_stationen.csv
 !csv/renens/renens_stationen.csv
+!csv/bussigny/bussigny_stationen.csv
