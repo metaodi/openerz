@@ -348,8 +348,6 @@ docs/**/*.quarto_ipynb
 !csv/milvignes/milvignes_stationen.csv
 !csv/duedingen/duedingen_stationen.csv
 !csv/moutier/moutier_stationen.csv
-!csv/payerne/payerne_stationen.csv
-!csv/delemont/delemont_stationen.csv
 !csv/boudry/boudry_stationen.csv
 !csv/preverenges/preverenges_stationen.csv
 !csv/avenches/avenches_stationen.csv
