@@ -1,0 +1,73 @@
+region: seltisberg
+name: Seltisberg
+canton: BL
+bfs: 2833
+zip: 4411
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Seltisberg (Bezirk Liestal, BL), ein Kalender für das ganze Gemeindegebiet.
+# Quelle: Entsorgungsdaten 2027 (PDF)
+# https://www.seltisberg.ch/sites/default/files/2026-11/Entsorgungsdaten%20Seltisberg%202027.pdf
+# (Seite https://www.seltisberg.ch/umwelt-wirtschaft/entsorgung)
+collections:
+  # Karfreitag (26.3.) wird am Samstag (27.3.) abgeholt, an Neujahr (1.1.) keine Abfuhr (laut Kalender)
+  waste:
+    - schedule: &kehricht
+        - weekly every Friday
+      holiday_replacement: &kehricht_ersatz
+        2027-03-26: 2027-03-27
+        default: none
+
+  # Keine separate Sperrgutabfuhr, Sperrgut mit Gebührenmarken zusammen mit dem Kehricht
+  bulky_goods:
+    - schedule: *kehricht
+      holiday_replacement: *kehricht_ersatz
+
+  organic:
+    - schedule:
+        - 2027-01-05
+      description: "Grünabfuhr, auch Weihnachtsbäume"
+    - schedule:
+        - 2027-01-26
+        - 2027-02-16
+        - 2027-03-09
+        - 2027-04-01
+        - 2027-04-20
+        - 2027-05-11
+        - 2027-06-01
+        - 2027-06-22
+        - 2027-07-13
+        - 2027-08-03
+        - 2027-08-24
+        - 2027-09-14
+        - 2027-10-05
+        - 2027-10-26
+        - 2027-11-16
+        - 2027-12-07
+        - 2027-12-28
+
+  # Gemeinsame Papier- und Kartonsammlung
+  paper:
+    - schedule: &papier_karton
+        - 2027-03-04
+        - 2027-06-03
+        - 2027-09-02
+        - 2027-12-02
+
+  cardboard:
+    - schedule: *papier_karton
+
+  chipping_service:
+    - schedule:
+        - 2027-04-24
+      description: "Anmeldung zwingend (Formular im Gemeindeanzeiger vom März)"
+
+  special:
+    - schedule:
+        - 2027-08-14
+      description: "Sammelaktion Sonderabfälle"
+
+exclude:
+  - holidays

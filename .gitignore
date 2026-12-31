@@ -822,3 +822,6 @@ docs/**/*.quarto_ipynb
 !csv/haefelfingen/haefelfingen_stationen.csv
 !csv/diegten/diegten_stationen.csv
 !csv/lauwil/lauwil_stationen.csv
+!csv/anwil/anwil_stationen.csv
+!csv/kaenerkinden/kaenerkinden_stationen.csv
+!csv/seltisberg/seltisberg_stationen.csv
