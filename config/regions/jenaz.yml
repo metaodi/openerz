@@ -1,0 +1,44 @@
+region: jenaz
+name: Jenaz
+canton: GR
+bfs: 3863
+places: ["Pragg-Jenaz"]
+zip: 7233
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Jenaz (mit Pragg-Jenaz), Bezirk Prättigau/Davos.
+# Quellen (abgerufen 30.12.2026), kein Jahreskalender 2027:
+#   https://jenaz.ch/verwaltung/entsorgungen-abfall/ (Kehricht Dienstag, Bring-Plastic-Back bis 22.3.2027)
+#   https://jenaz.ch/voranzeige-kartonsammlung-2/ (Karton Sa 9.1.2027)
+#   https://jenaz.ch/wp-content/uploads/2020/12/Abfallmerkblatt-Jenaz-2020.pdf (Kleinsperrgut an den Abfuhrtagen)
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+# Christbaumsammlung nicht übernommen: https://jenaz.ch/christbaum-entsorgung/ nennt "Montag, 7. Januar 2027"
+# (der 7.1.2027 ist ein Donnerstag).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Kleinsperrgut mit Sperrgutmarke an den Sammelstellen. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+
+  plastic:
+    - schedule:
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+      description: "Bring-Plastic-Back Sammelsäcke bis 13.00 Uhr zum Sagaplatz oder Beigenplatz bringen"
+
+  cardboard:
+    - schedule:
+        - 2027-01-09
+      station: "Beigenplatz, Pragg-Jenaz"
+      description: "Kartonabgabe 10.00-11.30 Uhr"

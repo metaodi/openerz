@@ -1,0 +1,30 @@
+region: safiental
+name: Safiental
+canton: GR
+bfs: 3672
+places: [Valendas, Versam, Tenna, Safien Platz]
+zip: 7107
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bezirk Surselva. Regel-Config ohne Jahreskalender 2027 (Stand 30.12.2026).
+# Quelle: https://gemeinde.safiental.ch/DE/gemeinde/forst-werke/entsorgung.html
+# "Die Müllabfuhr erfolgt jeweils am Freitagnachmittag (ausser an Feiertagen)": Feiertage ausgeschlossen ohne Ersatz
+# (2027: 1.1. und 26.3.). Angenommen: reformierte Gemeinde, Feiertage des Kantons (ohne Fronleichnam u.a.).
+# Grobsperrgut/Metall (Frühjahr) und Papier/Karton (Schulen): Daten nicht publiziert.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      description: "Jeweils am Freitagnachmittag, an Feiertagen keine Abfuhr"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      description: "Kleinsperrgut mit Gebührenmarke mit dem Kehricht (max. 100 x 60 x 60 cm, 30 kg). Jeweils am Freitagnachmittag, an Feiertagen keine Abfuhr"

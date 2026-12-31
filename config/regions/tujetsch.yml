@@ -1,0 +1,22 @@
+region: tujetsch
+name: Tujetsch
+canton: GR
+bfs: 3986
+places: [Sedrun, Rueras, Selva, Tschamut, Bugnei, Camischolas, Cavorgia, Surrein]
+zip: 7188
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bezirk Surselva. Regel-Config ohne Jahreskalender 2027 (Stand 30.12.2026).
+# Quelle: https://www.tujetsch.ch/de/gemeindeverwaltung/abfallentsorgung/
+# Haushaltkehricht "jeweils montags und donnerstags" in den Dorfdeponien. Keine Feiertagsregel publiziert:
+# Termine laufen durch.
+# Altpapier durch die Oberstufe Ende Februar, Juni und Oktober: genaue Daten (La Tuatschina) nicht übernommen.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      description: "Abholung in den Dorfdeponien. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikationen der Gemeinde beachten"

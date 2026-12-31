@@ -6,7 +6,7 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 432 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 450 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Ammerswil, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon,
   Berikon, Bettwil, Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bottenwil, Bremgarten, Brugg, Buchs, Bünzen,
@@ -38,8 +38,10 @@ OpenERZ hat für 2027 die Abfuhrtermine von 432 weiteren Städten und Gemeinden:
   Sorvilier (Ferenbalm, Treiten und Wileroltigen vorerst nur mit Grüngut)
 - **Freiburg:** Avry, Bulle, Courgevaux, Courtepin, Cressier, Fräschels, Giffers, Greng, Gurmels, Kerzers, Kleinbösingen, Matran, Meyriez, Misery-Courtion, Muntelier, Prez, Rechthalten, Ried bei Kerzers, Saint-Aubin, St. Silvester, Tafers, Tentlingen
 - **Genf:** Chêne-Bougeries, Le Grand-Saconnex, Plan-les-Ouates, Versoix
-- **Graubünden:** Buseno, Calanca, Cama, Castaneda, Davos, Grono, Lostallo, Mesocco, Rossa, Roveredo, San Vittore,
-  Santa Maria in Calanca, Soazza, Trimmis
+- **Graubünden:** Breil/Brigels, Buseno, Calanca, Cama, Castaneda, Conters im Prättigau, Davos, Falera, Fideris, Flims,
+  Grono, Jenaz, Klosters, Küblis, Laax, Lostallo, Luzein, Malans, Mesocco, Rossa, Roveredo, Safiental, San Vittore,
+  Santa Maria in Calanca, Schiers, Schluein, Seewis im Prättigau, Soazza, Sumvitg, Trimmis, Tujetsch, Vaz/Obervaz
+  (Malans vorerst nur mit Kehricht, Vaz/Obervaz vorerst nur mit Karton)
 - **Jura:** Les Genevez, Soubey, Val Terbi
 - **Luzern:** Alberswil, Ballwil, Büron, Dagmersellen, Egolzwil, Ermensee, Escholzmatt-Marbach, Ettiswil, Fischbach,
   Geuensee, Grossdietwil, Hergiswil bei Willisau, Hildisrieden, Hochdorf, Rain, Ruswil, Schlierbach, Triengen, Willisau
