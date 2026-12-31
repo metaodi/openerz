@@ -1,0 +1,71 @@
+region: buus
+name: Buus
+canton: BL
+bfs: 2844
+zip: 4463
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Buus, Bezirk Sissach. Quelle: GAF Entsorgungs- und Recyclingkalender 2027 (Gemeindeverband
+# Abfallbewirtschaftung unteres Fricktal, PDF, 6 Seiten)
+#   https://www.buus.ch/sites/default/files/service-2026/Abfallkalender_Buus_2027.pdf
+# Kehricht dienstags (2027 fällt kein Feiertag auf einen Dienstag), Sperrgut brennbar geht mit dem Hauskehricht.
+# Grüngut montags (Ostermontag -> Sa 27.3., Pfingstmontag -> Sa 15.5.), Weihnachtsbäume am 4. und 11.1. mit der
+# Grünabfuhr. Kunststoff Di alle 14 Tage. Papier samstags, Karton freitags.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Hauskehricht und Container, spätestens bis 07.00 Uhr des Abfuhrtages bereitstellen"
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      description: "Sperrgut brennbar mit dem Hauskehricht, eine GAF-Vignette pro 5 kg, max. 2 m lang und 1.4 m breit"
+  organic:
+    - schedule:
+        - weekly every Monday
+      exclude: [2027-01-04, 2027-01-11, 2027-03-29, 2027-05-17]
+      holiday_replacement:
+        2027-03-29: 2027-03-27
+        2027-05-17: 2027-05-15
+      description: "Grüngutcontainer mit Datenträger (Chip), gebührenpflichtig, nur herausstellen, wenn sich die Leerung lohnt"
+    - schedule:
+        - 2027-01-04
+        - 2027-01-11
+      description: "Grüngutabfuhr und gratis Weihnachtsbaumentsorgung (ohne Dekoration, auf 1.5 m gekürzt)"
+  paper:
+    - schedule:
+        - 2027-01-16
+        - 2027-05-22
+        - 2027-09-11
+        - 2027-12-18
+      description: "Papier gebündelt (kein Karton, nicht in Papiertaschen), bis 07.00 Uhr gut sichtbar bereitstellen"
+  cardboard:
+    - schedule:
+        - 2027-01-22
+        - 2027-03-19
+        - 2027-05-28
+        - 2027-09-17
+        - 2027-11-12
+        - 2027-12-24
+      description: "Karton gebündelt (kein Papier), bis 07.00 Uhr gut sichtbar bereitstellen"
+  chipping_service:
+    - schedule:
+        - 2027-03-12
+        - 2027-11-19
+      description: "Häckseldienst, gebührenpflichtig (GAF-Vignetten), Anmeldung bis drei Arbeitstage vorher (www.kaempferforst.ch), bis 07.00 Uhr bereitstellen"
+  plastic:
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-12 until 2027-12-28
+      description: "Kunststoff in gelben GAF-Gebührensäcken, spätestens bis 07.00 Uhr"
+  special:
+    - schedule:
+        - 2027-02-05
+        - 2027-04-09
+        - 2027-06-04
+        - 2027-08-06
+        - 2027-10-01
+        - 2027-12-03
+      station: "Sammelstelle Dreschschopf"
+      description: "Werkhofentsorgung: Annahme von Elektroschrott und Leuchtmitteln, 11.00-12.00 Uhr"
