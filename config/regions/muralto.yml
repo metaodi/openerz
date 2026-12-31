@@ -1,0 +1,184 @@
+region: muralto
+name: Muralto
+canton: TI
+bfs: 5120
+area_label: Zona Nord und Zona Sud
+zip: 6600
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Muralto (TI, Bezirk Locarno).
+# Quelle: Calendario per la raccolta separata dei rifiuti 2027 (deutsche Fassung: Kalender für die getrennte
+# Abfallsammlung), PDF vom 9.12.2026,
+# https://www.muralto.ch/Calendario-per-la-raccolta-rifiuti-Italiano-2027-30bbd800?i=1
+# https://www.muralto.ch/Calendario-per-la-raccolta-rifiuti-Tedesco-2027-3e163f00?i=1
+# Die Termine sind nur als farbige Markierungen im Monatsraster vorhanden (pro Tag aus den PDF-Objekten ausgelesen,
+# italienische und deutsche Fassung identisch). Marker N/S = Zona Nord/Süd, oberhalb bzw. unterhalb von
+# Via S. Gottardo und Via della Stazione. Die Textebene enthält für Mai/Juni noch ein unsichtbares
+# «date da definire»; gedruckt sind beide Monate vollständig.
+# Kehricht (gelbe Säcke, in die Container der Sammelpunkte): Montag und Freitag, März bis Oktober auch Mittwoch,
+# im Juli und August auch Samstag. Verschiebungen: Ostermontag, Pfingstmontag und Allerheiligen auf Dienstag,
+# Josefstag auf Donnerstag, an Neujahr keine Abfuhr.
+# Grüngut: Termine ohne Buchstaben gelten für die ganze Gemeinde (in beiden Zonen eingetragen).
+# Sperrgut und Altmetall: keine Abfuhr, Annahme im Ecocentro an einem Mittwoch im Monat.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - weekly every Friday
+        - weekly every Wednesday from 2027-03-01 until 2027-10-31
+        - weekly every Saturday from 2027-07-01 until 2027-08-31
+      holiday_replacement:
+        Ostermontag: next day
+        Pfingstmontag: next day
+        Allerheiligen: next day
+        Josefstag: previous day
+      exclude:
+        - holidays
+
+  paper:
+    - area: Zona Nord
+      schedule: &carta_n
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-05
+        - 2027-05-20
+        - 2027-06-02
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+    - area: Zona Sud
+      schedule: &carta_s
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-17
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-26
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+
+  cardboard:
+    - area: Zona Nord
+      schedule: *carta_n
+    - area: Zona Sud
+      schedule: *carta_s
+
+  organic:
+    - area: Zona Nord
+      schedule:
+        - 2027-01-12
+        - 2027-01-26
+        - 2027-02-09
+        - 2027-02-23
+        - 2027-03-09
+        - 2027-03-23
+        - 2027-04-06
+        - 2027-04-20
+        - 2027-05-04
+        - 2027-05-19
+        - 2027-06-01
+        - 2027-06-15
+        - 2027-06-22
+        - 2027-06-30
+        - 2027-07-13
+        - 2027-07-20
+        - 2027-07-27
+        - 2027-08-03
+        - 2027-08-10
+        - 2027-08-24
+        - 2027-09-07
+        - 2027-09-21
+        - 2027-09-28
+        - 2027-10-05
+        - 2027-10-19
+        - 2027-11-03
+        - 2027-11-16
+        - 2027-11-30
+        - 2027-12-14
+        - 2027-12-28
+    - area: Zona Sud
+      schedule:
+        - 2027-01-05
+        - 2027-01-19
+        - 2027-02-02
+        - 2027-02-16
+        - 2027-03-02
+        - 2027-03-16
+        - 2027-03-31
+        - 2027-04-13
+        - 2027-04-27
+        - 2027-05-11
+        - 2027-05-25
+        - 2027-06-01
+        - 2027-06-08
+        - 2027-06-22
+        - 2027-07-06
+        - 2027-07-13
+        - 2027-07-20
+        - 2027-08-03
+        - 2027-08-17
+        - 2027-08-24
+        - 2027-08-31
+        - 2027-09-07
+        - 2027-09-14
+        - 2027-09-28
+        - 2027-10-12
+        - 2027-10-26
+        - 2027-11-09
+        - 2027-11-23
+        - 2027-12-07
+        - 2027-12-21
+
+  bulky_goods:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-14
+        - 2027-05-12
+        - 2027-06-09
+        - 2027-07-07
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-10
+        - 2027-12-15
+      description: "Sperrgut und Altmetall: Annahme im Ecocentro, Via G. G. Nessi, 14.00-18.30 Uhr (keine Abfuhr)"
