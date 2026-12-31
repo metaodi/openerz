@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(980);
-            response.result.result.length.should.equal(980);
+            response.result._metadata.total_count.should.equal(986);
+            response.result.result.length.should.equal(986);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -392,6 +392,7 @@ describe('make sure the server is running (test.api)', function() {
                 'chardonne',
                 'chavannes-pres-renens',
                 'chene-bougeries',
+                'chiasso',
                 'chur',
                 'coldrerio',
                 'collombey-muraz',
@@ -421,6 +422,7 @@ describe('make sure the server is running (test.api)', function() {
                 'davos',
                 'degersheim',
                 'deitingen',
+                'delemont',
                 'develier',
                 'diegten',
                 'dielsdorf',
@@ -702,6 +704,7 @@ describe('make sure the server is running (test.api)', function() {
                 'liestal',
                 'lignieres',
                 'lindau',
+                'locarno',
                 'lommis',
                 'lommiswil',
                 'lostallo',
@@ -743,6 +746,7 @@ describe('make sure the server is running (test.api)', function() {
                 'meisterschwanden',
                 'mellingen',
                 'mels',
+                'mendrisio',
                 'menziken',
                 'menzingen',
                 'merenschwand',
@@ -849,6 +853,7 @@ describe('make sure the server is running (test.api)', function() {
                 'ossingen',
                 'ostermundigen',
                 'othmarsingen',
+                'payerne',
                 'perrefitte',
                 'personico',
                 'pery-la-heutte',
@@ -892,6 +897,7 @@ describe('make sure the server is running (test.api)', function() {
                 'reinach-ag',
                 'remetschwil',
                 'renan',
+                'renens',
                 'rhaezuens',
                 'rheinau',
                 'rheineck',

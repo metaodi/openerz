@@ -1,0 +1,22 @@
+region: payerne
+name: Payerne
+canton: VD
+bfs: 5822
+area_label: Secteur Ouest, Secteur Est oder Hameaux et Trey (Plan im Guide des déchets)
+zip: 1530
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/payerne.csv
+
+# Payerne: Abfallkalender in der App MEMODéchets, https://www.memodechets.ch/MemoDechets/Payerne-2026
+# (der Eintrag heisst «Payerne - 2026», die Termine 2027 liegen darin).
+# Die Termine stammen aus der Tour 4138, siehe csv/memodechets/memodechets.py.
+# Drei Sektoren beim Kehricht (Plan im Guide des déchets 2026, https://www.memodechets.ch/PDF/Payerne-2026.2026.pdf):
+# Secteur ouest dienstags und freitags, Secteur est montags und donnerstags, Hameaux und Trey donnerstags.
+# Papier und Karton viermal im Jahr mittwochs für alle. Trey (eigene Gemeinde) fährt in der Tour der Weiler mit.
+collections:
+  waste: ~
+  paper: ~
+  cardboard: ~

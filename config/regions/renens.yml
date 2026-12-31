@@ -1,0 +1,156 @@
+region: renens
+name: Renens
+canton: VD
+bfs: 5591
+area_label: Zone 1 und 2 (Kehricht)
+zip: 1020
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Renens (Kanton Waadt): «Info-Déchets 2027, Directives communales» (A3-PDF, 3 Seiten, Ville de Renens)
+# https://www.renens.ch/media/document/0/info-dechets-2027.pdf
+# Die robots.txt von renens.ch sperrt Claude: Das PDF wurde vom User heruntergeladen und hochgeladen (31.12.2026),
+# die Website wurde nicht abgerufen. Fürs Jahresupdate muss wieder ein Mensch das PDF laden.
+# Die Abfallarten sind im Kalender (S. 3) farbige Punkte; Farbe und Position wurden programmatisch pro Tag gelesen,
+# am Bild gegengelesen und mit den Regeln unten für alle Tage des Jahres abgeglichen.
+#
+# Kehricht: Zone 1 Di, Zone 2 Do. Biodéchets (Küche und Garten): Mo, von Juni bis September zusätzlich Do
+# (ausser Do 23.9., Woche des Lundi du Jeûne: im Raster kein Punkt). Papier/Karton: Mi.
+# Verschiebungen (rot umrandet): Bio Mo 29.3., 17.5. und 20.9. auf Di; Kehricht Zone 2 Do 6.5. (Auffahrt) auf Fr 7.5.
+# Die Zonen gelten nur für den Kehricht; die übrigen Abfallarten gelten für die ganze Gemeinde (ohne Gebiet).
+#
+# Strassen Zone 1: Alpes, Arzillier, Avenir, 14-Avril, Baumettes, Biondes, Bois, Borjod, Bugnon (n°1), Caudray,
+# Censuy, Cerisiers, Corbettes, Corjon, Crissier, Église-Catholique, Entrepôts, Epenex, Eterpy, Gare de Triage,
+# Gare (avenue), Gare (place), Industrie, 24-Janvier (28 à 32), Lausanne (1 à 37), Léman, Lilas, 1er-Mai, Mèbre,
+# Midi, Neuve, Pallettes, Pépinières, Piscine, Place du Marché, Poste, Préfaully, Pré-Fleuri, Publiaz,
+# Traverses (Quai), Saugiaz, Savonnerie, Sentier des Pins, Silo, Simplon, Source, Temple, Terminus, Verdeaux,
+# Villas du Mont.
+# Strassen Zone 2: Airelles, Belle Vue, Bourg-Dessus, Broye, Bruyère, Bugnon (sauf n°1), Carroz, Chablais, Château,
+# Chenalette, Chêne, Clos, Cossonay, Côtes, Côtes de la Bourdonnette, Creuse, Florissant, Follieu,
+# 24-Janvier (2 à 24), Jonquilles, Jouxtens, Lac, Lausanne (37 et plus), Levant, Longemalle, Martinet, Marais,
+# Mont Robert, Mottey, Novalles, Noyerettes, Paix, Paudex, Perrelet, Pierregrosse, Pralet, Rionza, Roche, Roses,
+# Rueyre, Saint-Georges, Sécheron, Sentier de la Gare, Sur la Croix, Usine-à-Gaz, Vignes, Village, Vorsiaz.
+#
+# Mobile Déchèteries (gelbe Punkte mit Buchstabe): Sa 9-12 bzw. Mi 9-14 Uhr, für Personen zu Fuss oder mit dem Velo.
+# Nicht übernommen: Verre (1 Freitag im Monat, kein Abfalltyp für Glas: 15.1., 12.2., 12.3., 9.4., 14.5., 11.6., 9.7.,
+# 6.8., 3.9., 1.10., 5.11., 10.12.), Encombrants auf Anmeldung (ED, CHF 50.-), Vide-greniers (29.5., 2.10.).
+collections:
+  waste:
+    - area: Zone 1
+      schedule:
+        - weekly every Tuesday
+      holiday_replacement: next day
+    - area: Zone 2
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+
+  organic:
+    - schedule:
+        - weekly every Monday
+        - every Thursday from 2027-06-03 until 2027-09-30
+      holiday_replacement: next day
+      exclude:
+        - 2027-09-23
+
+  paper: &papier_karton
+    - schedule:
+        - weekly every Wednesday
+      holiday_replacement: next day
+
+  cardboard: *papier_karton
+
+  mobile:
+    - station: "Déchèterie mobile Biondes, Ch. de Biondes 44"
+      description: "samedi 9h-12h"
+      schedule:
+        - 2027-02-20
+        - 2027-04-24
+        - 2027-09-11
+        - 2027-11-13
+    - station: "Déchèterie mobile Biondes, Ch. de Biondes 44"
+      description: "mercredi 9h-14h"
+      schedule:
+        - 2027-03-17
+        - 2027-06-30
+        - 2027-10-13
+    - station: "Déchèterie mobile Église catholique, Av. de l’Église-Catholique 2b"
+      description: "samedi 9h-12h"
+      schedule:
+        - 2027-03-06
+        - 2027-05-22
+        - 2027-07-03
+        - 2027-09-25
+        - 2027-11-20
+    - station: "Déchèterie mobile Église catholique, Av. de l’Église-Catholique 2b"
+      description: "mercredi 9h-14h"
+      schedule:
+        - 2027-02-10
+        - 2027-04-07
+        - 2027-06-16
+        - 2027-08-25
+        - 2027-10-20
+    - station: "Déchèterie mobile Florissant, Ch. de la Roche 24"
+      description: "samedi 9h-12h"
+      schedule:
+        - 2027-02-06
+        - 2027-04-03
+        - 2027-08-28
+        - 2027-10-16
+    - station: "Déchèterie mobile Florissant, Ch. de la Roche 24"
+      description: "mercredi 9h-14h"
+      schedule:
+        - 2027-03-03
+        - 2027-06-02
+        - 2027-09-22
+        - 2027-11-17
+    - station: "Déchèterie mobile Piscine, Av. de la Piscine 8"
+      description: "samedi 9h-12h"
+      schedule:
+        - 2027-02-13
+        - 2027-04-17
+        - 2027-06-19
+        - 2027-11-06
+    - station: "Déchèterie mobile Piscine, Av. de la Piscine 8"
+      description: "mercredi 9h-14h"
+      schedule:
+        - 2027-03-10
+        - 2027-05-19
+        - 2027-09-08
+        - 2027-12-01
+    - station: "Déchèterie mobile Simplon, Rue du Simplon 7a"
+      description: "samedi 9h-12h"
+      schedule:
+        - 2027-04-10
+        - 2027-06-05
+        - 2027-10-09
+    - station: "Déchèterie mobile Simplon, Rue du Simplon 7a"
+      description: "mercredi 9h-14h"
+      schedule:
+        - 2027-02-17
+        - 2027-05-12
+        - 2027-09-01
+        - 2027-11-03
+    - station: "Déchèterie mobile Tennis, Av. des Baumettes 25"
+      description: "samedi 9h-12h"
+      schedule:
+        - 2027-03-13
+        - 2027-05-15
+        - 2027-10-23
+    - station: "Déchèterie mobile Village, Sentier de la Gare 9"
+      description: "samedi 9h-12h"
+      schedule:
+        - 2027-03-20
+        - 2027-06-26
+        - 2027-10-30
+    - station: "Déchèterie mobile Village, Sentier de la Gare 9"
+      description: "mercredi 9h-14h"
+      schedule:
+        - 2027-04-21
+        - 2027-09-15
+        - 2027-11-24
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)

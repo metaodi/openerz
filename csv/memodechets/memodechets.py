@@ -555,6 +555,26 @@ municipalities = {
         # 33: Öffnungszeiten der Encombrants-Mulde in der Déchèterie, keine Abfuhr
         'tours': [{'slug': 'Saint-Aubin', 'skip_types': [33]}],
     },
+    # Gruppe Städte
+    'payerne': {
+        'zip': '1530',
+        # Eine Tour (4138) mit drei Kehricht-Typen, je einer pro Sektor (Plan im Guide des déchets, gleiche Farben im
+        # Kalender): 116 (gelb) Secteur ouest di/fr, 130 (rot) Secteur est mo/do, 109 (blau) Hameaux und Trey do.
+        # Papier und Karton gilt für alle
+        'tours': [
+            {'slug': 'Payerne-2026', 'area': 'Secteur Ouest', 'skip_types': [109, 130]},
+            {'slug': 'Payerne-2026', 'area': 'Secteur Est', 'skip_types': [109, 116]},
+            {'slug': 'Payerne-2026', 'area': 'Hameaux et Trey', 'zip': '1551', 'skip_types': [116, 130]},
+        ],
+    },
+    'delemont': {
+        'zip': '2800',
+        # Termine 2027 nur bis Ende März («Suite des tournées dans le nouveau MEMODéchets avril-décembre 2027»)
+        'tours': [
+            {'slug': 'Delemont-Zone-1-Ville-et-Bellerive', 'area': 'Zone 1 (Ville et Bellerive)'},
+            {'slug': 'Delemont-Zone-2-Gare', 'area': 'Zone 2 (Gare)'},
+        ],
+    },
 }
 
 # TypeDechetId -> waste_type, 0 sind Feiertage
