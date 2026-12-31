@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"oltingen",4494,"Sammelstelle Treffpunkt Laden",False,True,True,False,True,,False,False,False,,False,False,"Beim Treffpunkt Laden: Glas, Aluminium, Konservendosen, Alukapseln (werktags 8.00-20.00 Uhr)"
+"oltingen",4494,"Sammelstelle Schulhaus",False,False,False,False,False,,True,False,False,,False,True,"Beim Schulhaus: Papier, Kunststoff (werktags 8.00-20.00 Uhr)"
+"oltingen",4494,"Sammelstelle Werkhof",True,False,False,False,False,,False,False,False,,False,False,"Beim Werkhof: Speise- und Motorenöl (werktags 8.00-20.00 Uhr)"
+"oltingen",4494,"Textilsammlung Gemeindescheune",False,False,False,True,False,,False,False,False,,False,False,"Container Gemeindescheune (werktags 8.00-20.00 Uhr)"
+"oltingen",4494,"Grünabfälle Risi",False,False,False,False,False,,False,False,True,,False,False,"Risi: Astmaterial sowie Mulde für Garten- und Rasenmaterial (werktags 8.00-20.00 Uhr)"

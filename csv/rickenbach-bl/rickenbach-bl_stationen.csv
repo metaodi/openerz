@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"rickenbach-bl",4462,"Sammelstelle Bushaltestelle Weier",True,True,True,True,True,,False,False,False,,True,False,"Bei der Bushaltestelle Weier: Glas, Konservendosen, Alukapseln, Batterien, Öl, Textilien (Montag bis Samstag)"
+"rickenbach-bl",4462,"Sammelstelle Friedhof",False,False,False,False,False,,True,False,True,,False,True,"Friedhof bzw. Friedhofparkplatz: Papier, Kunststoff, Gartenabfälle (gebührenpflichtig)"

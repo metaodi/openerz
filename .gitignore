@@ -806,3 +806,7 @@ docs/**/*.quarto_ipynb
 !csv/davos/davos_stationen.csv
 !csv/buus/buus_stationen.csv
 !csv/wintersingen/wintersingen_stationen.csv
+!csv/hemmiken/hemmiken_stationen.csv
+!csv/kilchberg-bl/kilchberg-bl_stationen.csv
+!csv/oltingen/oltingen_stationen.csv
+!csv/rickenbach-bl/rickenbach-bl_stationen.csv
