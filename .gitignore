@@ -857,3 +857,9 @@ docs/**/*.quarto_ipynb
 !csv/luzein/luzein_stationen.csv
 !csv/schiers/schiers_stationen.csv
 !csv/seewis-im-praettigau/seewis-im-praettigau_stationen.csv
+!csv/chiasso/chiasso_stationen.csv
+!csv/delemont/delemont_stationen.csv
+!csv/locarno/locarno_stationen.csv
+!csv/mendrisio/mendrisio_stationen.csv
+!csv/payerne/payerne_stationen.csv
+!csv/renens/renens_stationen.csv
