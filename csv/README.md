@@ -515,6 +515,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `meisterschwanden`
     - `mellingen`
     - `mels`
+    - `mendrisio`
     - `menziken`
     - `menzingen`
     - `merenschwand`
@@ -665,6 +666,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `reinach-ag`
     - `remetschwil`
     - `renan`
+    - `renens`
     - `rhaezuens`
     - `rheinau`
     - `rheineck`
@@ -1447,6 +1449,7 @@ The collection stations must be available as CSV with the following structure:
     - `meisterschwanden`
     - `mellingen`
     - `mels`
+    - `mendrisio`
     - `menziken`
     - `menzingen`
     - `merenschwand`
@@ -1585,6 +1588,7 @@ The collection stations must be available as CSV with the following structure:
     - `reinach-ag`
     - `remetschwil`
     - `renan`
+    - `renens`
     - `rheineck`
     - `rheinfelden`
     - `richterswil`
@@ -3304,9 +3308,15 @@ For Ferenbalm, Treiten and Wileroltigen there is no published source for 2027 ye
 The stations come from [recycling-map.ch](https://recycling-map.ch/), except the Multisammelstelle Chatoney for Meyriez and Greng ([website of Greng](https://www.greng.ch/de/informationen/abfallentsorgung)); plastic in Muntelier and Kerzers is taken from their website and leaflet.
 Finsterhennen and Siselen share one station, its list comes from the leaflet of the two municipalities. For Wileroltigen no station is known.
 
-### Canton of Ticino: Chiasso and Locarno
+### Canton of Ticino: Chiasso, Locarno and Mendrisio
 
-The dates in both PDF calendars are only shown as symbols and colours. They were read per day and transferred to the config files in `config/regions/`.
+The dates are rules in the config files in `config/regions/`. In the PDF calendars of Chiasso and Locarno they are only shown as symbols and colours and were read per day.
 
 - `chiasso`: [Calendario ecologico 2027](https://www.chiasso.ch/wp-content/uploads/2026/11/Calendario-ecologico-Chiasso-2027.pdf) (PDF), rules on the [website](https://www.chiasso.ch/ambiente-territorio-sicurezza/ambiente/rifiuti/). The two areas (carta 1 and carta 2) only apply to paper and cardboard, their borders are only shown on a map. Stations from the same PDF and the website.
 - `locarno`: [Calendario rifiuti 2027](https://www.locarno.ch/files/documenti/Calendario_rifiuti_2027.pdf) (PDF), two areas for organic waste. Household waste is only collected at the Ecopunti, so there are no dates. The stations (Ecocentro and 18 Ecopunti) come from the same PDF, their postcodes are assumed.
+- `mendrisio`: flyer «Calendario ecologico 2027» (PDF, linked on the [website](https://mendrisio.ch/de/home/vivere-e-visitare/ambiente/rifiuti/tipologia-e-smaltimento.html)), one area per quartiere. The website blocks automated requests, so the PDF has to be downloaded by hand. Salorino, Somazzo and Tremona only have containers for household waste, for Cragno the weekday is not published. The stations come from [recycling-map.ch](https://recycling-map.ch/) (`csv/mendrisio/mendrisio_stationen.py`, run by hand).
+
+### Renens
+
+The dates come from the PDF [«Info-Déchets 2027»](https://www.renens.ch/media/document/0/info-dechets-2027.pdf) of the city (coloured dots, read per day), the stations from the same PDF. The two areas (Zone 1 and Zone 2) only apply to household waste, the streets are listed in the config.
+The robots.txt of the website excludes Claude, so the PDF has to be downloaded by hand. The monthly glass collection is left out because there is no waste type for it.

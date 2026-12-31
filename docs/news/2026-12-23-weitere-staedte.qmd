@@ -6,7 +6,7 @@ categories: [Neue Gemeinde]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 454 weiteren Städten und Gemeinden:
+OpenERZ hat für 2027 die Abfuhrtermine von 456 weiteren Städten und Gemeinden:
 
 - **Aargau:** Aarburg, Ammerswil, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon,
   Berikon, Bettwil, Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bottenwil, Bremgarten, Brugg, Buchs, Bünzen,
@@ -55,15 +55,15 @@ OpenERZ hat für 2027 die Abfuhrtermine von 454 weiteren Städten und Gemeinden:
   Lichtensteig, Lütisburg, Marbach, Mels, Mosnang, Neckertal, Nesslau, Niederbüren, Niederhelfenschwil, Oberbüren,
   Oberriet, Oberuzwil, Pfäfers, Quarten, Rebstein, Rheineck, Rüthi, Sargans, Schmerikon, Sennwald, Sevelen, St. Margrethen,
   Steinach, Uzwil, Vilters-Wangs, Walenstadt, Wartau, Wattwil, Widnau, Wildhaus-Alt St. Johann, Zuzwil
-- **Tessin:** Chiasso, Locarno
+- **Tessin:** Chiasso, Locarno, Mendrisio
 - **Thurgau:** Aadorf, Bichelsee-Balterswil, Eschlikon, Fischingen, Münchwilen
 - **Waadt:** Aigle, Chardonne, Chavannes-près-Renens, Corsier-sur-Vevey, Echallens, Echandens, Echichens, Ecublens,
-  Le Mont-sur-Lausanne, Lutry, Morges, Orbe, Payerne, Prilly, Saint-Sulpice
+  Le Mont-sur-Lausanne, Lutry, Morges, Orbe, Payerne, Prilly, Renens, Saint-Sulpice
 - **Zürich:** Affoltern am Albis, Bauma, Dättlikon, Eglisau, Greifensee, Hittnau, Kappel am Albis, Niederglatt, Oberweningen,
   Obfelden, Russikon, Seegräben, Steinmaur, Uitikon
 
 Bei den meisten Gemeinden sind auch die Sammelstellen für Öl, Glas, Metall und Textilien erfasst.
-Einige Kalender gibt es nur als Grafik: Bei Chiasso, Locarno, Prilly, Ecublens, Le Grand-Saconnex, Le Mont-sur-Lausanne,
+Einige Kalender gibt es nur als Grafik: Bei Chiasso, Locarno, Renens, Prilly, Ecublens, Le Grand-Saconnex, Le Mont-sur-Lausanne,
 Interlaken, Ittigen, Langenthal, Muri bei Bern und Spiez
 haben wir die Termine aus den Farben und Symbolen der PDFs gelesen und Tag für Tag geprüft.
 

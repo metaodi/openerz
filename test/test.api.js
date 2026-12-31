@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(984);
-            response.result.result.length.should.equal(984);
+            response.result._metadata.total_count.should.equal(986);
+            response.result.result.length.should.equal(986);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -746,6 +746,7 @@ describe('make sure the server is running (test.api)', function() {
                 'meisterschwanden',
                 'mellingen',
                 'mels',
+                'mendrisio',
                 'menziken',
                 'menzingen',
                 'merenschwand',
@@ -896,6 +897,7 @@ describe('make sure the server is running (test.api)', function() {
                 'reinach-ag',
                 'remetschwil',
                 'renan',
+                'renens',
                 'rhaezuens',
                 'rheinau',
                 'rheineck',
