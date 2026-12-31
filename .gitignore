@@ -360,6 +360,8 @@ docs/**/*.quarto_ipynb
 !csv/boesingen/boesingen_stationen.csv
 !csv/la-neuveville/la-neuveville_stationen.csv
 !csv/moudon/moudon_stationen.csv
+!csv/bex/bex_stationen.csv
+!csv/lucens/lucens_stationen.csv
 !csv/murten/murten_stationen.csv
 !csv/plaffeien/plaffeien_stationen.csv
 !csv/porrentruy/porrentruy_stationen.csv

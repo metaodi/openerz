@@ -167,6 +167,9 @@ REGIONS = {
     # skip_ids: die Déchetterie mobile hat keinen festen Standort (8 Halte in den Quartieren mit eigenen Zeiten)
     'payerne': {'slug': 'Payerne-2026', 'bfs': [5822], 'skip_ids': {33347}},
     'delemont': {'slug': 'Delemont-Zone-1-Ville-et-Bellerive', 'bfs': [6711]},
+    'bex': {'slug': 'Bex', 'bfs': [5402]},
+    # Déchetterie in Curtilles (Nachbargemeinde), deshalb ohne bfs
+    'lucens': {'slug': 'Lucens-Cremin-Forel-Oulens-Brenles-Chesalles-Sarzens'},
 }
 
 CANS = {'Aluminium et boîtes de conserve', 'Aluminium', 'Boîtes de conserve (fer-blanc / tôle d’acier)'}
