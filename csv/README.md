@@ -103,6 +103,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `birrwil`
     - `birwinken`
     - `bischofszell`
+    - `bissone`
     - `blauen`
     - `blenio`
     - `boesingen`
@@ -173,10 +174,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `corsier-sur-vevey`
     - `cottens-fr`
     - `courgevaux`
+    - `courrendlin`
+    - `courroux`
     - `court`
     - `courtedoux`
     - `courtelary`
     - `courtepin`
+    - `courtetelle`
     - `cremines`
     - `cressier-fr`
     - `cressier-ne`
@@ -534,6 +538,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `monthey`
     - `montreux`
     - `moosseedorf`
+    - `morbio-inferiore`
     - `morges`
     - `morlon`
     - `morschach`
@@ -555,6 +560,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `muntogna-da-schons`
     - `muolen`
     - `muotathal`
+    - `muralto`
     - `murgenthal`
     - `muri-bei-bern`
     - `muriaux`
@@ -1097,6 +1103,7 @@ The collection stations must be available as CSV with the following structure:
     - `birmenstorf`
     - `birr`
     - `birrwil`
+    - `bissone`
     - `blauen`
     - `boesingen`
     - `bolligen`
@@ -1158,10 +1165,13 @@ The collection stations must be available as CSV with the following structure:
     - `corsier-sur-vevey`
     - `cottens-fr`
     - `courgevaux`
+    - `courrendlin`
+    - `courroux`
     - `court`
     - `courtedoux`
     - `courtelary`
     - `courtepin`
+    - `courtetelle`
     - `cremines`
     - `cressier-fr`
     - `dachsen`
@@ -1469,6 +1479,7 @@ The collection stations must be available as CSV with the following structure:
     - `monthey`
     - `montreux`
     - `moosseedorf`
+    - `morbio-inferiore`
     - `morges`
     - `morlon`
     - `mosnang`
@@ -1486,6 +1497,7 @@ The collection stations must be available as CSV with the following structure:
     - `muntelier`
     - `muntogna-da-schons`
     - `muolen`
+    - `muralto`
     - `murgenthal`
     - `muri-bei-bern`
     - `muriaux`
@@ -2415,16 +2427,17 @@ Glass and the mobile déchèteries are left out. The collection stations are the
 
 ### MEMODéchets
 
-Municipalities: La Chaux-de-Fonds, Villars-sur-Glâne, Marly, Düdingen, Mont-Vully, Le Locle, Val-de-Travers, Milvignes, Boudry, Le Landeron, Préverenges, Avenches, Moutier, and since the second group (2027) 61 further municipalities in the cantons of Fribourg, Neuchâtel, Jura, Vaud and in the Bernese Jura (region keys in `memodechets.py`, e.g. `murten`, `porrentruy`, `moudon`, `tramelan`, `granges-paccot`), plus 14 more in the Bernese Jura: `belprahon`, `corcelles-be`, `cormoret`, `court`, `loveresse`, `mont-tramelan`, `nods`, `orvin`, `perrefitte`, `pery-la-heutte`, `petit-val`, `rebevelier`, `sonceboz-sombeval`, `sorvilier`, and 11 more in the cantons of Fribourg, Jura and Neuchâtel: `avry`, `giffers`, `les-genevez-ju`, `matran`, `prez`, `rechthalten`, `rochefort`, `soubey`, `st-silvester`, `tentlingen`, `val-terbi`, and two more in the canton of Fribourg: `bulle`, `saint-aubin-fr`, and the towns `delemont` (JU) and `payerne` (VD).
+Municipalities: La Chaux-de-Fonds, Villars-sur-Glâne, Marly, Düdingen, Mont-Vully, Le Locle, Val-de-Travers, Milvignes, Boudry, Le Landeron, Préverenges, Avenches, Moutier, and since the second group (2027) 61 further municipalities in the cantons of Fribourg, Neuchâtel, Jura, Vaud and in the Bernese Jura (region keys in `memodechets.py`, e.g. `murten`, `porrentruy`, `moudon`, `tramelan`, `granges-paccot`), plus 14 more in the Bernese Jura: `belprahon`, `corcelles-be`, `cormoret`, `court`, `loveresse`, `mont-tramelan`, `nods`, `orvin`, `perrefitte`, `pery-la-heutte`, `petit-val`, `rebevelier`, `sonceboz-sombeval`, `sorvilier`, and 11 more in the cantons of Fribourg, Jura and Neuchâtel: `avry`, `giffers`, `les-genevez-ju`, `matran`, `prez`, `rechthalten`, `rochefort`, `soubey`, `st-silvester`, `tentlingen`, `val-terbi`, and two more in the canton of Fribourg: `bulle`, `saint-aubin-fr`, and the towns `delemont` (JU) and `payerne` (VD), and in the canton of Jura `courrendlin`, `courroux` and `courtetelle`.
 
 [MEMODéchets](https://www.memodechets.ch) (Fondation Arc Jurassien Déchets) is the waste app of about 250 municipalities in the cantons of Jura, Fribourg, Neuchâtel, the Bernese Jura and some municipalities of Vaud.
 `csv/memodechets/memodechets.py` reads the zones of a municipality from its street list (`/Main/Streets`), the tour of every zone from its page (`/Main/Logo/<id>`) and the dates from the JSON of the tour (`/Main/Tournees/<id>`, holidays are ignored).
 To add a municipality, an entry in the dict `municipalities` of the script and a config with `cache:` are enough (further waste types may need an entry in `waste_type_map`). Municipalities without a street list or with several entries (e.g. Le Locle and Les Brenets, Moutier Quartier 1/2, Düdingen with four tours) list their tours explicitly (`tours`: page, area, zip, ignored waste types, area per weekday).
 The check of all MEMODéchets entries for 2027 is noted per municipality in `research/gemeinden.csv`; Bex, Lucens and Romanel-sur-Lausanne are not integrated because their data does not match the PDF of the municipality.
 Delémont (two zones) is integrated although its dates are only published until March 2027. Payerne has one tour with three types of household waste, one per sector (map in the guide of the municipality: Secteur Ouest, Secteur Est, Hameaux et Trey).
+In Courrendlin and Courtételle the household waste dates are those of the official calendar although the bags go into Moloks; Courroux only lists containers of 800 litres, which are left out. Organic waste in Courrendlin is only published until March 2027. The stations of Courrendlin and Courtételle are entered by hand from the guides.
 In La Chaux-de-Fonds the household waste goes into underground containers, so only organic waste, paper and cardboard are collected door to door (zones A–K). The collection stations of all MEMODéchets regions come from the map of MEMODéchets (`csv/memodechets/memodechets_stationen.py`, only places within the municipality, zip codes from swisstopo). Points for organic waste only (mostly containers along the streets, e.g. in Plaffeien and Lajoux) are skipped.
 
-Some tours carry an annotation (`annotation`) with the area they apply to (e.g. Ueberstorf «Hostettle»); Murten has duplicate tours in German and French (the German one is used); type 11 «Papier et carton» yields both paper and cardboard. Several entries also list opening hours of a déchèterie or a skip (e.g. Sorens, Vaulruz, Morlon, Marsens); they are not collections and are ignored with `skip_types`. Some municipalities collect household waste only in containers or Moloks, so MEMODéchets has no door-to-door household waste for them (e.g. Tramelan, Valbirse, Porrentruy, Eschert, Romont BE, Develier). Stations of municipalities whose déchèterie belongs to the association and lies in another municipality are taken without the BFS filter (e.g. Granges-Paccot, Givisiez, Morlon, Pierrafortscha, Vallon, Brot-Plamboz). The tour option `type_map` maps a type only for one tour: in Loveresse the weekly «Conteneur 800 litres» is the household waste. In Giffers, Tentlingen, Rechthalten and Rochefort the branch collections (types «Souche et tronc d'arbre» or «Déchets de jardin») are mapped to `chipping_service`. In Val Terbi only the first bulky goods collection of 2027 was published in December 2026. Bulle has two sectors (Nord, Sud) with identical dates in 2027, so it has no areas; its about 100 street containers for bags and paper are not collection stations. In Saint-Aubin FR the weekly tour is for private containers. For Perrefitte, Belprahon and Cormoret (Village) MEMODéchets lists no household waste. Not integrated (see `research/gemeinden.csv`): Laténa (tour incomplete), Saignelégier (mixed localities), Marsens, Billens-Hennens, La Côte-aux-Fées, Pleigne, Courchavon (no regular collection), Haute-Sorne, Courrendlin (dates only until March 2027) and the municipalities whose waste types end early in the year.
+Some tours carry an annotation (`annotation`) with the area they apply to (e.g. Ueberstorf «Hostettle»); Murten has duplicate tours in German and French (the German one is used); type 11 «Papier et carton» yields both paper and cardboard. Several entries also list opening hours of a déchèterie or a skip (e.g. Sorens, Vaulruz, Morlon, Marsens); they are not collections and are ignored with `skip_types`. Some municipalities collect household waste only in containers or Moloks, so MEMODéchets has no door-to-door household waste for them (e.g. Tramelan, Valbirse, Porrentruy, Eschert, Romont BE, Develier). Stations of municipalities whose déchèterie belongs to the association and lies in another municipality are taken without the BFS filter (e.g. Granges-Paccot, Givisiez, Morlon, Pierrafortscha, Vallon, Brot-Plamboz). The tour option `type_map` maps a type only for one tour: in Loveresse the weekly «Conteneur 800 litres» is the household waste. In Giffers, Tentlingen, Rechthalten and Rochefort the branch collections (types «Souche et tronc d'arbre» or «Déchets de jardin») are mapped to `chipping_service`. In Val Terbi only the first bulky goods collection of 2027 was published in December 2026. Bulle has two sectors (Nord, Sud) with identical dates in 2027, so it has no areas; its about 100 street containers for bags and paper are not collection stations. In Saint-Aubin FR the weekly tour is for private containers. For Perrefitte, Belprahon and Cormoret (Village) MEMODéchets lists no household waste. Not integrated (see `research/gemeinden.csv`): Laténa (tour incomplete), Saignelégier (mixed localities), Marsens, Billens-Hennens, La Côte-aux-Fées, Pleigne, Courchavon (no regular collection), Haute-Sorne (only organic waste until March 2027) and the municipalities whose waste types end early in the year.
 
 ### Rapperswil-Jona
 
@@ -3309,13 +3322,16 @@ For Ferenbalm, Treiten and Wileroltigen there is no published source for 2027 ye
 The stations come from [recycling-map.ch](https://recycling-map.ch/), except the Multisammelstelle Chatoney for Meyriez and Greng ([website of Greng](https://www.greng.ch/de/informationen/abfallentsorgung)); plastic in Muntelier and Kerzers is taken from their website and leaflet.
 Finsterhennen and Siselen share one station, its list comes from the leaflet of the two municipalities. For Wileroltigen no station is known.
 
-### Canton of Ticino: Chiasso, Locarno and Mendrisio
+### Canton of Ticino: Bissone, Chiasso, Locarno, Mendrisio, Morbio Inferiore and Muralto
 
-The dates are rules in the config files in `config/regions/`. In the PDF calendars of Chiasso and Locarno they are only shown as symbols and colours and were read per day.
+The dates are rules in the config files in `config/regions/`. In the PDF calendars (except Mendrisio) they are only shown as symbols and colours and were read per day.
 
+- `bissone`: [Calendario ecologico 2027](https://bissone.ch/wp-content/uploads/2026/12/Calendario-e-modalita-per-la-consegna-dei-rifiuti-2027.pdf) (PDF), only organic and special waste. Stations from the [website](https://bissone.ch/gestione-dei-rifiuti/), including the Ecocentro Valmara in Melano.
 - `chiasso`: [Calendario ecologico 2027](https://www.chiasso.ch/wp-content/uploads/2026/11/Calendario-ecologico-Chiasso-2027.pdf) (PDF), rules on the [website](https://www.chiasso.ch/ambiente-territorio-sicurezza/ambiente/rifiuti/). The two areas (carta 1 and carta 2) only apply to paper and cardboard, their borders are only shown on a map. Stations from the same PDF and the website.
 - `locarno`: [Calendario rifiuti 2027](https://www.locarno.ch/files/documenti/Calendario_rifiuti_2027.pdf) (PDF), two areas for organic waste. Household waste is only collected at the Ecopunti, so there are no dates. The stations (Ecocentro and 18 Ecopunti) come from the same PDF, their postcodes are assumed.
 - `mendrisio`: flyer «Calendario ecologico 2027» (PDF, linked on the [website](https://mendrisio.ch/de/home/vivere-e-visitare/ambiente/rifiuti/tipologia-e-smaltimento.html)), one area per quartiere. The website blocks automated requests, so the PDF has to be downloaded by hand. Salorino, Somazzo and Tremona only have containers for household waste, for Cragno the weekday is not published. The stations come from [recycling-map.ch](https://recycling-map.ch/) (`csv/mendrisio/mendrisio_stationen.py`, run by hand).
+- `morbio-inferiore`: [Calendario ecologico 2027](https://www.morbioinf.ch/Calendario-ecologico-2027-f5628e00) (PDF). Household waste (Monday and Friday, bags into containers) is only described in words, without a rule for holidays, so these dates are dropped. Stations from the guide on the [website](https://www.morbioinf.ch/Rifiuti-5ebcd300).
+- `muralto`: [Calendario per la raccolta separata dei rifiuti 2027](https://www.muralto.ch/Calendario-per-la-raccolta-rifiuti-Italiano-2027-30bbd800?i=1) (PDF), two areas (Zona Nord and Zona Sud) for paper, cardboard and organic waste. Bulky goods are only accepted at the Ecocentro on the listed dates.
 
 ### Renens
 

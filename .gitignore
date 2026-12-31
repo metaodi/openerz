@@ -867,6 +867,5 @@ docs/**/*.quarto_ipynb
 !csv/courrendlin/courrendlin_stationen.csv
 !csv/courroux/courroux_stationen.csv
 !csv/courtetelle/courtetelle_stationen.csv
-!csv/haute-sorne/haute-sorne_stationen.csv
 !csv/morbio-inferiore/morbio-inferiore_stationen.csv
 !csv/muralto/muralto_stationen.csv

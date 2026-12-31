@@ -72,7 +72,8 @@ Danke an alle, die Kalender geschickt und Fehler gemeldet haben!
   Grono, Jenaz, Klosters, Küblis, Laax, Lostallo, Luzein, Malans, Mesocco, Rossa, Roveredo, Safiental, San Vittore,
   Santa Maria in Calanca, Schiers, Schluein, Seewis im Prättigau, Soazza, Sumvitg, Trimmis, Tujetsch, Vaz/Obervaz
   (Malans vorerst nur mit Kehricht, Vaz/Obervaz vorerst nur mit Karton)
-- **Jura:** Delémont (Termine vorerst bis März), Les Genevez, Soubey, Val Terbi
+- **Jura:** Courrendlin (Grüngut vorerst bis März), Courroux (ohne Kehricht), Courtételle, Delémont (Termine vorerst bis März),
+  Les Genevez, Soubey, Val Terbi
 - **Luzern:** Alberswil, Ballwil, Büron, Dagmersellen, Egolzwil, Ermensee, Escholzmatt-Marbach, Ettiswil, Fischbach,
   Geuensee, Grossdietwil, Hergiswil bei Willisau, Hildisrieden, Hochdorf, Rain, Ruswil, Schlierbach, Triengen, Willisau
 - **Neuenburg:** Rochefort
@@ -85,7 +86,7 @@ Danke an alle, die Kalender geschickt und Fehler gemeldet haben!
   Lichtensteig, Lütisburg, Marbach, Mels, Mosnang, Neckertal, Nesslau, Niederbüren, Niederhelfenschwil, Oberbüren,
   Oberriet, Oberuzwil, Pfäfers, Quarten, Rebstein, Rheineck, Rüthi, Sargans, Schmerikon, Sennwald, Sevelen, St. Margrethen,
   Steinach, Uzwil, Vilters-Wangs, Walenstadt, Wartau, Wattwil, Widnau, Wildhaus-Alt St. Johann, Zuzwil
-- **Tessin:** Chiasso, Locarno, Mendrisio
+- **Tessin:** Bissone, Chiasso, Locarno, Mendrisio, Morbio Inferiore, Muralto
 - **Thurgau:** Aadorf, Bichelsee-Balterswil, Eschlikon, Fischingen, Münchwilen
 - **Waadt:** Aigle, Chardonne, Chavannes-près-Renens, Corsier-sur-Vevey, Echallens, Echandens, Echichens, Ecublens,
   Le Mont-sur-Lausanne, Lutry, Morges, Orbe, Payerne, Prilly, Renens, Saint-Sulpice
