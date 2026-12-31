@@ -15,7 +15,7 @@ Angefangen hat OpenERZ im [Dezember 2014](2014-12-11-openerz-ist-online.qmd) mit
 - **Komplett:** In Basel-Stadt, Glarus, Nidwalden, Obwalden, Thurgau, Uri und Zug ist jede Gemeinde dabei.
 - **Fast komplett:** In den Kantonen Zürich, St. Gallen, Schwyz und Appenzell Ausserrhoden deckt OpenERZ über 90 % der Bevölkerung ab.
 - **Städte:** Rund 150 der 173 Städte sind dabei. Neu sind zum Beispiel Rheinfelden, Langenthal, Interlaken, Einsiedeln, Davos, Altstätten, Prilly, Renens, Delémont, Locarno und Mendrisio.
-- **Sammelstellen:** Über 3700 Orte für Glas, Metall, Textilien, Altöl und mehr sind erfasst.
+- **Sammelstellen:** Über 3800 Orte für Glas, Metall, Textilien, Altöl und mehr sind erfasst.
 
 Am meisten fehlt noch im Wallis und im Tessin. Dort kommt der Kehricht vielerorts in Container, und nicht jede Gemeinde publiziert einen Kalender.
 
