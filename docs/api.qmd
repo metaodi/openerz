@@ -76,6 +76,7 @@ Statt der Dateiendung kann das Format auch über den HTTP-Header `Accept` gewäh
 | `cardboard` | Karton |
 | `plastic` | Kunststoff |
 | `metal` | Metall / Grobmetall |
+| `glass` | Glas (Holsammlung) |
 | `incombustibles` | Unbrennbares / Grubengut |
 | `bulky_goods` | Sperrgut |
 | `special` | Sonderabfall |
