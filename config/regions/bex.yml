@@ -19,22 +19,27 @@ status: done
 collections:
   waste:
     - area: Secteur jaune
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten. Säcke nur am Abfuhrtag vor 6.30 Uhr."
       schedule:
         - weekly every Tuesday
     - area: Secteur bleu
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten. Säcke nur am Abfuhrtag vor 6.30 Uhr."
       schedule:
         - weekly every Friday
     - area: Secteur orange (Bex Centre)
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten. Säcke nur am Abfuhrtag vor 6.30 Uhr."
       schedule:
         - weekly every Tuesday
         - weekly every Friday
 
   paper:
     - area: Secteur orange (Bex Centre)
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"
       schedule:
         - every first Thursday of the month
 
   cardboard:
     - area: Secteur orange (Bex Centre)
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"
       schedule:
         - every first Thursday of the month
