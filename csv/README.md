@@ -1014,6 +1014,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `cargotram`
     - `chipping_service`
     - `etram`
+    - `glass`
     - `incombustibles`
     - `metal`
     - `organic`
@@ -3319,4 +3320,4 @@ The dates are rules in the config files in `config/regions/`. In the PDF calenda
 ### Renens
 
 The dates come from the PDF [«Info-Déchets 2027»](https://www.renens.ch/media/document/0/info-dechets-2027.pdf) of the city (coloured dots, read per day), the stations from the same PDF. The two areas (Zone 1 and Zone 2) only apply to household waste, the streets are listed in the config.
-The robots.txt of the website excludes Claude, so the PDF has to be downloaded by hand. The monthly glass collection is left out because there is no waste type for it.
+The robots.txt of the website excludes Claude, so the PDF has to be downloaded by hand. The monthly glass collection is included as `glass`.
