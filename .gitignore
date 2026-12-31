@@ -791,6 +791,8 @@ docs/**/*.quarto_ipynb
 !csv/schuebelbach/schuebelbach_stationen.csv
 !csv/wangen-sz/wangen-sz_stationen.csv
 !csv/trimmis/trimmis_stationen.csv
+!csv/malans/malans_stationen.csv
+!csv/vaz-obervaz/vaz-obervaz_stationen.csv
 !csv/buseno/buseno_stationen.csv
 !csv/castaneda/castaneda_stationen.csv
 !csv/rossa/rossa_stationen.csv
