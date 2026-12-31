@@ -1,0 +1,60 @@
+region: tecknau
+name: Tecknau
+canton: BL
+bfs: 2862
+zip: 4492
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Tecknau, Bezirk Sissach (OBAV).
+# Quelle: «Abfallkalender Gemeinde Tecknau 2027» (PDF), https://www.tecknau.ch/verwaltung/abfall
+#   https://www.tecknau.ch/sites/default/files/2026-12/Abfallkalender2027.pdf
+# Kehricht und Sperrgut: jeden Donnerstag, Auffahrt 6.5. -> Fr 7.5.
+# Altmetall «04. - 12.09.»: jeder Tag ohne die Sonntage 5.9. und 12.9. (Sammelstelle sonntags nicht benützbar).
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      # Auffahrt 6.5. -> Fr 7.5.
+      holiday_replacement: 2027-05-07
+      exclude:
+        - holidays
+      description: "Bis 07.00 Uhr am Strassenrand, mit Kehrichtmarke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      # Auffahrt 6.5. -> Fr 7.5.
+      holiday_replacement: 2027-05-07
+      exclude:
+        - holidays
+      description: "Bis 07.00 Uhr am Strassenrand, mit Sperrgutmarke, bis 25 kg"
+
+  paper:
+    - schedule:
+        - 2027-04-24
+      description: "Papierbündel (max. 5 kg) bis 07.00 Uhr am Strassenrand, Sammlung durch die Jugendriege"
+    - schedule:
+        - 2027-09-18
+      description: "Papierbündel (max. 5 kg) bis 07.00 Uhr am Strassenrand, Sammlung durch den Volleyballclub"
+
+  metal:
+    - schedule:
+        - 2027-09-04
+        - 2027-09-06
+        - 2027-09-07
+        - 2027-09-08
+        - 2027-09-09
+        - 2027-09-10
+        - 2027-09-11
+      station: "Parkplatz Zivilschutzanlage, Hauptstrasse 75"
+      description: "Altmetall vom 4. bis 12.9., Montag bis Samstag 07.00-20.00 Uhr"
+
+  special:
+    - schedule:
+        - 2027-01-07
+        - 2027-08-26
+      station: "Werkhof, Dorfstrasse 22"
+      description: "Styropor (EPS), 16.00-18.00 Uhr"

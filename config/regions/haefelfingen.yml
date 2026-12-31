@@ -1,0 +1,42 @@
+region: haefelfingen
+name: Häfelfingen
+canton: BL
+bfs: 2847
+zip: 4445
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Häfelfingen (PLZ 4445, BFS 2847).
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen AG (AGSE), PDF
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Ha-felfingen-2027_01_Druck.pdf
+# Alle Daten gegen das Jahresraster (Text und Seitenbild) abgeglichen.
+#
+# Kehricht: jeden Freitag; Neujahr (1.1.) entfällt, Karfreitag wird am Samstag, 27.3. nachgeholt.
+# Papier (im Kalender «Papier / EZB») und Karton (beim Milchhaus): je 4 Sammlungen.
+# Metalle: laut Kalender 2027 keine Sammlung.
+# Klein-Sperrgut (brennbares Material) wird laut Kalender mit dem Hauskehricht mitgenommen (bulky_goods).
+collections:
+  waste: &kehricht
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-27
+      exclude:
+        - holidays
+
+  bulky_goods: *kehricht
+
+  paper:
+    - schedule:
+        - 2027-03-17
+        - 2027-06-16
+        - 2027-09-22
+        - 2027-12-15
+
+  cardboard:
+    - schedule:
+        - 2027-01-07
+        - 2027-04-01
+        - 2027-08-05
+        - 2027-10-21

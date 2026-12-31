@@ -1,0 +1,77 @@
+region: thuernen
+name: Thürnen
+canton: BL
+bfs: 2864
+zip: 4441
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 (https://www.thuernen.ch/_doc/7422769)
+# Die Haus-zu-Haus-Sammlung gilt nicht für Grabackerstrasse 64-68, Haldenstrasse, Im Fluhblick,
+# Rebgasse 12-18, 15-21 und 20-40 (Sammelpunkte, gleiche Daten).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+      description: "Vor 07.00 Uhr, mit Gebührenvignette"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+      holiday_replacement:
+        default: none
+        Karfreitag: previous day
+      description: "Kleinsperrgut bis 15 kg (max. 150 x 100 x 50 cm) mit 3 Vignetten, mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - weekly every Tuesday
+      description: "Grün- und Bioabfuhr, vor 07.00 Uhr, mit Vignette. Weihnachtsbäume an den ersten drei Terminen des Jahres"
+
+  paper:
+    - schedule:
+        - 2027-01-28
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-04-29
+        - 2027-05-27
+        - 2027-06-24
+        - 2027-07-29
+        - 2027-08-26
+        - 2027-09-30
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-30
+      description: "Gebündelt, vor 07.00 Uhr"
+
+  cardboard:
+    - schedule:
+        - 2027-01-28
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-04-29
+        - 2027-05-27
+        - 2027-06-24
+        - 2027-07-29
+        - 2027-08-26
+        - 2027-09-30
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-30
+      description: "Gebündelt, vor 07.00 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-10-21
+        - 2027-10-22
+        - 2027-10-23
+      station: "Sammelstelle Mehrzweckhalle, Böckterstrasse 10, Thürnen"
+      description: "Altmetall, Abgabe bei der Sammelstelle"

@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"sissach",4450,"Sammelstelle Allmendweg (Voliere)",False,True,True,True,True,False,False,False,False,False,False,False,"Allmendweg"
+"sissach",4450,"Sammelstelle Teichweg (Coop)",False,True,True,True,True,False,False,False,False,False,False,False,"Teichweg"
+"sissach",4450,"Sammelstelle Zunzgerstrasse (Tannenbrunn)",False,True,True,True,True,False,False,False,False,False,False,False,"Zunzgerstrasse (Schützenhaus-Parkplatz Tannenbrunn)"
+"sissach",4450,"Sammelstelle Güterstrasse (Migros)",False,True,True,False,True,False,False,False,False,False,False,False,"Güterstrasse"
+"sissach",4450,"Recyhof REWAG AG",True,True,True,True,True,True,,True,False,True,True,False,"Stierenmattweg 1"
+"sissach",4450,"Waser Entsorgung AG",True,True,True,False,True,True,,True,False,True,True,True,"Gewerbestrasse 5a"
+"sissach",4450,"Brockenstube Nikodemus",False,False,False,True,False,False,False,False,False,False,False,False,"Bahnhofstrasse 18, nur Brauchbares"

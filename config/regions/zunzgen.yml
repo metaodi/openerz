@@ -1,0 +1,80 @@
+region: zunzgen
+name: Zunzgen
+canton: BL
+bfs: 2869
+zip: 4455
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 (https://www.zunzgen.ch/_doc/440116, Seite https://www.zunzgen.ch/abfallfs)
+# Auffahrt (6.5.): Kehricht am Samstag, 8.5.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      exclude:
+        - holidays
+      holiday_replacement:
+        Auffahrt: 2027-05-08
+      description: "Bis 07.00 Uhr, mit Gebührenmarken"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      exclude:
+        - holidays
+      holiday_replacement:
+        Auffahrt: 2027-05-08
+      description: "Sperrgut ohne Eisenteile bis 200 x 100 x 50 cm und 20 kg mit 3 Gebührenmarken, mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - 2027-01-11
+      description: "Grünabfuhr inkl. Weihnachtsbäume, bis 07.00 Uhr"
+    - schedule:
+        - 2027-02-08
+        - 2027-02-22
+        - 2027-03-08
+        - 2027-03-22
+        - 2027-04-12
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-13
+      description: "Grünabfuhr, bis 07.00 Uhr"
+
+  paper:
+    - schedule:
+        - 2027-03-17
+        - 2027-06-16
+        - 2027-09-22
+        - 2027-12-15
+      description: "Gebündelt, bis 07.30 Uhr"
+
+  metal:
+    - schedule:
+        - 2027-03-20
+        - 2027-06-19
+        - 2027-09-18
+        - 2027-12-18
+      station: "Gemeindewerkhof, Dammstrasse, Zunzgen"
+      description: "Altmetall, Alu und Altöl, 08.00-09.00 Uhr"
+
+  chipping_service:
+    - schedule:
+        - 2027-10-19
+      description: "Häckseldienst"
