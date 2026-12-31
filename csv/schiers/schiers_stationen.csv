@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schiers","7220","Sammelstelle Chestenenrank","True","True","True","True","True","True","True","True","","True","True","","Anschluss Nationalstrasse Ost, Fuchsenwinkel; Sommer Mo-Fr 07.30-11.45 und 13.00-17.00, Winter Mo, Mi, Fr 13.15-16.30, Sa 09.30-11.30 Uhr"
+"schiers","7220","Ascherapark","False","False","False","False","","","","","","True","True","","während den Öffnungszeiten"
+"schiers","7220","Hinter dem Ascherapark","False","True","True","True","True","","","","","","","","Sammelcontainer"
+"schiers","7220","Werkhof Schiers","False","True","False","False","","","","","","","","","Glascontainer"
+"schiers","7220","Grüngutsammelstelle Tersierbach-Schuttfang","False","False","False","False","","","","","True","","","","Sommer: Mittwoch 15.30-17.00, Freitag 17.00-19.00, Samstag 13.30-16.00 Uhr"
