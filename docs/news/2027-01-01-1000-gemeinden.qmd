@@ -1,12 +1,42 @@
 ---
-title: "200 weitere Städte und Gemeinden"
-description: "Neu dabei sind unter anderem Rheinfelden, Interlaken, Langenthal, Altstätten, Prilly und Le Grand-Saconnex."
-date: 2026-12-23
-categories: [Neue Gemeinde]
+title: "1000 Gemeinden bei OpenERZ"
+description: "Zum Jahreswechsel sind über 1000 Gemeinden mit ihren Abfuhrterminen 2027 dabei. Dort leben fast drei Viertel der Schweizer Bevölkerung."
+date: 2027-01-01
+categories: [Neue Gemeinde, Neue Daten]
 draft: true
 ---
 
-OpenERZ hat für 2027 die Abfuhrtermine von 456 weiteren Städten und Gemeinden:
+Das neue Jahr beginnt mit einer runden Zahl: Bei OpenERZ findest du jetzt die Abfuhrtermine 2027 von **über 1000 Gemeinden**. Das ist fast die Hälfte aller Gemeinden der Schweiz. Weil viele grosse dabei sind, leben dort rund 6,7 Millionen Menschen, also fast drei Viertel der Bevölkerung.
+
+Angefangen hat OpenERZ im [Dezember 2014](2014-12-11-openerz-ist-online.qmd) mit einer einzigen Stadt: Zürich. Noch Anfang Dezember 2026 waren es gut 20 Gemeinden, vor Weihnachten [über 530 in allen 26 Kantonen](2026-12-22-alle-kantone.qmd). Seither sind mehr als 450 dazugekommen.
+
+## So weit sind wir
+
+- **Komplett:** In Basel-Stadt, Glarus, Nidwalden, Obwalden, Thurgau, Uri und Zug ist jede Gemeinde dabei.
+- **Fast komplett:** In den Kantonen Zürich, St. Gallen, Schwyz und Appenzell Ausserrhoden deckt OpenERZ über 90 % der Bevölkerung ab.
+- **Städte:** Rund 150 der 173 Städte sind dabei. Neu sind zum Beispiel Rheinfelden, Langenthal, Interlaken, Einsiedeln, Davos, Altstätten, Prilly, Renens, Delémont, Locarno und Mendrisio.
+- **Sammelstellen:** Über 3700 Orte für Glas, Metall, Textilien, Altöl und mehr sind erfasst.
+
+Am meisten fehlt noch im Wallis und im Tessin. Dort kommt der Kehricht vielerorts in Container, und nicht jede Gemeinde publiziert einen Kalender.
+
+## Deine Termine im Kalender
+
+[Wähle deine Gemeinde](../index.qmd#termine) und abonniere die Termine mit einem Klick in deiner Kalender-App. Du kannst sie auch als PDF ausdrucken. In grösseren Gemeinden hängen die Abfuhrtage oft vom Quartier, von der Zone oder von der Strasse ab: Wähle dann dein Gebiet, damit du die richtigen Termine erhältst.
+
+## Was noch fehlt
+
+Einige Gemeinden haben ihren Kalender 2027 noch nicht publiziert, darunter Bellinzona, Neuenburg und Sitten. Sie folgen, sobald die Daten da sind. Bei anderen ist erst ein Teil des Jahres bekannt, zum Beispiel in Delémont bis Ende März.
+
+Manche Kalender gibt es nur als Grafik. Dort haben wir die Termine aus den Farben und Symbolen gelesen und Tag für Tag mit dem Original verglichen. Trotzdem kann sich ein Fehler einschleichen, massgebend ist immer der Kalender deiner Gemeinde.
+
+## Hilf mit
+
+Fehlt deine Gemeinde oder stimmt ein Termin nicht? [Melde es uns](../mitmachen.qmd): Ein Link zum Abfallkalender genügt. Kennst du die Regeln, kannst du sie im [Regel-Editor](../editor.qmd) auch selbst erfassen. Ein Konto brauchst du dafür nicht.
+
+Danke an alle, die Kalender geschickt und Fehler gemeldet haben!
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Alle neuen Gemeinden seit dem 22. Dezember
 
 - **Aargau:** Aarburg, Ammerswil, Arni (AG), Auenstein, Beinwil (Freiamt), Beinwil am See, Bellikon, Bergdietikon,
   Berikon, Bettwil, Biberstein, Birmenstorf, Birr, Birrwil, Boniswil, Bottenwil, Bremgarten, Brugg, Buchs, Bünzen,
@@ -61,10 +91,6 @@ OpenERZ hat für 2027 die Abfuhrtermine von 456 weiteren Städten und Gemeinden:
   Le Mont-sur-Lausanne, Lutry, Morges, Orbe, Payerne, Prilly, Renens, Saint-Sulpice
 - **Zürich:** Affoltern am Albis, Bauma, Dättlikon, Eglisau, Greifensee, Hittnau, Kappel am Albis, Niederglatt, Oberweningen,
   Obfelden, Russikon, Seegräben, Steinmaur, Uitikon
-
-Bei den meisten Gemeinden sind auch die Sammelstellen für Öl, Glas, Metall und Textilien erfasst.
-Einige Kalender gibt es nur als Grafik: Bei Chiasso, Locarno, Renens, Prilly, Ecublens, Le Grand-Saconnex, Le Mont-sur-Lausanne,
-Interlaken, Ittigen, Langenthal, Muri bei Bern und Spiez
-haben wir die Termine aus den Farben und Symbolen der PDFs gelesen und Tag für Tag geprüft.
+:::
 
 [Jetzt Termine ansehen →](../index.qmd#termine)
