@@ -1,0 +1,117 @@
+region: mendrisio
+name: Mendrisio
+canton: TI
+bfs: 5254
+area_label: Quartiere
+places: [Arzo, Besazio, Capolago, Genestrerio, Ligornetto, Meride, Rancate, Salorino, Somazzo, Cragno, Tremona]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Flyer «Calendario ecologico 2027» (PDF, 12 Seiten) der Città di Mendrisio,
+# https://mendrisio.ch/de/home/vivere-e-visitare/ambiente/rifiuti/tipologia-e-smaltimento.html
+# mendrisio.ch blockt automatisierte Abrufe (403): das PDF muss von Hand geladen werden.
+# Gebiete sind die Quartiere (eine Seite pro Quartier im Flyer).
+# Kehricht: Salorino und Somazzo (Unterflurcontainer), Cragno (einmal pro Woche, Wochentag nicht genannt) und
+# Tremona (Unterflurcontainer Via Gurnaga) haben keine Termine.
+# Papier und Karton: Besazio, Ligornetto, Meride und Rancate haben einen Presscontainer, keine Abfuhr.
+# Grüngut: keine Abfuhr.
+# Feiertage TI (config/holidays.yml), Karfreitag ist im Tessin kein Feiertag.
+collections:
+  waste:
+    # Verschiebung jeweils auf den nächsten ordentlichen Abfuhrtag, die Abfuhr am Feiertag entfällt also
+    - area: Mendrisio
+      schedule:
+        - weekly every Monday
+        - weekly every Wednesday
+        - weekly every Friday
+      exclude: [holidays]
+
+    # Montag -> Dienstag, Donnerstag -> Freitag
+    - area: Arzo
+      schedule: &mo_do
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+    - area: Besazio
+      schedule: *mo_do
+      holiday_replacement: next day
+      exclude: [holidays]
+    - area: Ligornetto
+      schedule: *mo_do
+      holiday_replacement: next day
+      exclude: [holidays]
+    - area: Meride
+      schedule: *mo_do
+      holiday_replacement: next day
+      exclude: [holidays]
+
+    # vorgezogen: Dienstag -> Montag, Freitag -> Donnerstag
+    # (Neujahr, Fr 1.1.2027: der Ersatz am 31.12.2026 liegt ausserhalb des Zeitraums)
+    - area: Capolago
+      schedule: &di_fr
+        - weekly every Tuesday
+        - weekly every Friday
+      holiday_replacement: previous day
+      exclude: [holidays]
+    - area: Genestrerio
+      schedule: *di_fr
+      holiday_replacement: previous day
+      exclude: [holidays]
+    - area: Rancate
+      schedule: *di_fr
+      holiday_replacement: previous day
+      exclude: [holidays]
+
+  paper:
+    - area: Mendrisio
+      schedule: &donnerstag
+        - 2027-01-28
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-04-29
+        - 2027-05-20
+        - 2027-06-24
+        - 2027-07-29
+        - 2027-08-26
+        - 2027-09-30
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-30
+    - area: Salorino
+      schedule: *donnerstag
+    - area: Arzo
+      schedule: &mittwoch
+        - 2027-01-27
+        - 2027-02-24
+        - 2027-03-31
+        - 2027-04-28
+        - 2027-05-26
+        - 2027-06-30
+        - 2027-07-28
+        - 2027-08-25
+        - 2027-09-29
+        - 2027-10-27
+        - 2027-11-24
+        - 2027-12-29
+    - area: Capolago
+      schedule: *mittwoch
+    - area: Genestrerio
+      schedule: *mittwoch
+    - area: Tremona
+      schedule: *mittwoch
+
+  cardboard:
+    - area: Mendrisio
+      schedule: *donnerstag
+    - area: Salorino
+      schedule: *donnerstag
+    - area: Arzo
+      schedule: *mittwoch
+    - area: Capolago
+      schedule: *mittwoch
+    - area: Genestrerio
+      schedule: *mittwoch
+    - area: Tremona
+      schedule: *mittwoch
