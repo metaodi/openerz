@@ -1253,12 +1253,13 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/types'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(13);
-            response.result.result.length.should.equal(13);
+            response.result._metadata.total_count.should.equal(14);
+            response.result.result.length.should.equal(14);
             response.result.result.should.deepEqual([
                 'bulky_goods',
                 'cardboard',
                 'chipping_service',
+                'glass',
                 'incombustibles',
                 'metal',
                 'mobile',

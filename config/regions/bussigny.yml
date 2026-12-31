@@ -21,8 +21,8 @@ status: done
 # Mo 20.9. auf Di 21.9.
 #
 # Ab 1.1.2027 werden Plastikflaschen/-flacons und Getränkekartons nicht mehr gesammelt (S. 4).
-# Nicht übernommen: Verre (letzter Freitag im Monat, im März Do 25.3.; kein Abfalltyp für Glas: 29.1., 26.2.,
-# 25.3., 30.4., 28.5., 25.6., 30.7., 27.8., 24.9., 29.10., 26.11., 31.12.), Encombrants auf Anmeldung
+# Verre (Glas): letzter Freitag im Monat, im März Do 25.3. statt Karfreitag; Einzeldaten aus dem Kalender.
+# Nicht übernommen: Encombrants auf Anmeldung
 # (021 637 66 66, CHF 60.- bis 2 m3).
 collections:
   waste:
@@ -47,6 +47,21 @@ collections:
         - weekly every Wednesday
 
   cardboard: *papier_karton
+
+  glass:
+    - schedule:
+        - 2027-01-29
+        - 2027-02-26
+        - 2027-03-25
+        - 2027-04-30
+        - 2027-05-28
+        - 2027-06-25
+        - 2027-07-30
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-10-29
+        - 2027-11-26
+        - 2027-12-31
 
   mobile:
     - station: "Déchèterie mobile M1, Place du Four"

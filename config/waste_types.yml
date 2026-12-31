@@ -88,6 +88,21 @@ metal:
   - offset
   - limit
   - lang
+glass:
+  name: Glass waste collection
+  type: glass
+  description: Calendar of glass waste collection
+  notes: Return the current calendar of the glass waste collection (Altglas)
+  params:
+  - region
+  - zip
+  - area
+  - start
+  - end
+  - sort
+  - offset
+  - limit
+  - lang
 special:
   name: Special waste collection
   type: special

@@ -52,9 +52,14 @@ class PreviewTest(SubmitTestCase):
         self.assertEqual(data["count"], 5)
 
     def test_preview_invalid_waste_type(self):
-        r = self.client.post("/preview", json={"yaml": CONFIG.replace("paper:", "glass:")})
+        r = self.client.post("/preview", json={"yaml": CONFIG.replace("paper:", "unknown_type:")})
         self.assertEqual(r.status_code, 422)
         self.assertIn("ungültig", r.get_json()["error"])
+
+    def test_preview_glass(self):
+        r = self.client.post("/preview", json={"yaml": CONFIG.replace("paper:", "glass:")})
+        self.assertEqual(r.status_code, 200, r.get_json())
+        self.assertIn(("2027-01-02", "glass"), [(e["date"], e["waste_type"]) for e in r.get_json()["events"]])
 
     def test_preview_invalid_rule(self):
         r = self.client.post("/preview", json={"yaml": CONFIG.replace("weekly every Friday", "blabla")})

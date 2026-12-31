@@ -1025,6 +1025,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `cargotram`
     - `chipping_service`
     - `etram`
+    - `glass`
     - `incombustibles`
     - `metal`
     - `organic`
@@ -3340,7 +3341,7 @@ The dates are rules in the config files in `config/regions/`. In the PDF calenda
 ### Canton of Vaud: Aubonne, Bex, Bourg-en-Lavaux, Bussigny, Etoy, Founex, Gimel, Gland, Lucens, Penthalaz and Rolle
 All sources are listed in the comments of the region configs.
 
-- Bussigny: rules from the leaflet "Bussitri, Info déchets 2027" (PDF with symbols). The website blocks automated requests, the PDF has to be downloaded by hand. Glass is left out.
+- Bussigny: rules from the leaflet "Bussitri, Info déchets 2027" (PDF with symbols). The website blocks automated requests, the PDF has to be downloaded by hand. The monthly glass collection is included as `glass`.
 - Gland: rules from the calendar 2027 (PDF with coloured cells, areas `Nord` and `Sud`). Three Mondays and Tuesdays (May 31, August 30 and 31) are not coloured in the calendar and were added according to the weekly rule on the website.
 - Penthalaz: only organic waste (calendar 2027 as an image), no collection stations.
 - Bex: rules from the Guide des déchets 2027 of MEMODéchets (3 sectors). The dates of the app contradict the guide and are not used.
@@ -3350,4 +3351,4 @@ All sources are listed in the comments of the region configs.
 ### Renens
 
 The dates come from the PDF [«Info-Déchets 2027»](https://www.renens.ch/media/document/0/info-dechets-2027.pdf) of the city (coloured dots, read per day), the stations from the same PDF. The two areas (Zone 1 and Zone 2) only apply to household waste, the streets are listed in the config.
-The robots.txt of the website excludes Claude, so the PDF has to be downloaded by hand. The monthly glass collection is left out because there is no waste type for it.
+The robots.txt of the website excludes Claude, so the PDF has to be downloaded by hand. The monthly glass collection is included as `glass`.
