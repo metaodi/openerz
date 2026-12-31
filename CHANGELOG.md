@@ -9,6 +9,44 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New region `delemont` in Jura for 2027 based on MEMODéchets (2 zones, dates until the end of March), with 7 collection stations
 - New region `locarno` in Ticino for 2027 based on rules from the PDF calendar (2 areas for organic waste), with 19 collection stations
 - New region `payerne` in Vaud for 2027 based on MEMODéchets (3 areas), with 2 collection stations
+- New region `anwil` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `bennwil` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `blauen` (BL) for 2027 based on the table on the website and rules for the weekly collections, with 3 collection stations
+- New region `brislach` (BL) for 2027 based on the table on the website and rules for the weekly collections, with 1 collection station
+- New region `buckten` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `buus` (BL) for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `diegten` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `dittingen` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `duggingen` (BL) for 2027 based on rules from the website, with 1 collection station
+- New region `haefelfingen` (BL) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `hemmiken` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `kaenerkinden` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `kilchberg-bl` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `lauwil` (BL) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `liedertswil` (BL) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `niederdorf` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `nusshof` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `oberdorf-bl` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `oltingen` (BL) for 2027 based on rules from the PDF calendar, with 5 collection stations
+- New region `reigoldswil` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `rickenbach-bl` (BL) for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `rothenfluh` (BL) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `schoenenbuch` (BL) for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `seltisberg` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `sissach` (BL) for 2027 based on the table on the website and rules for the weekly collections, with 7 collection stations
+- New region `tecknau` (BL) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `tenniken` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `thuernen` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `titterten` (BL) for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `waldenburg` (BL) for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `wenslingen` (BL) for 2027 based on rules from the PDF calendar, with 2 collection stations
+- New region `wintersingen` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `wittinsburg` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `zunzgen` (BL) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `zwingen` (BL) for 2027 based on rules from the PDF calendar, with 6 collection stations
+- New regions `conters-im-praettigau`, `fideris`, `jenaz`, `klosters`, `kueblis`, `luzein`, `schiers` and `seewis-im-praettigau` in Graubünden (Prättigau) for 2027 based on rules from the websites, with collection stations
+- New regions `breil-brigels`, `falera`, `flims`, `laax`, `safiental`, `schluein`, `sumvitg` and `tujetsch` in Graubünden (Surselva and Flims) for 2027 based on rules from the websites, with collection stations
+- New regions `malans` (household waste only) and `vaz-obervaz` (cardboard only) in Graubünden for 2027 based on rules from the websites, with collection stations
 - New region `bauma` (ZH) for 2027 based on rules from the PDF calendar, with 8 collection stations
 - New region `daettlikon` (ZH) for 2027 based on rules from the PDF calendar, with 1 collection station
 - New region `eglisau` (ZH) for 2027 based on rules from the PDF calendar, with 6 collection stations

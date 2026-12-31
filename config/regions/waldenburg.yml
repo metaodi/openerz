@@ -1,0 +1,78 @@
+region: waldenburg
+name: Waldenburg
+canton: BL
+bfs: 2895
+zip: 4437
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen (AGSE), Seite
+# https://www.agse.ch/de/gemeinde/waldenburg.php
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Waldenburg-2027_01_Druck.pdf
+# Kehricht dienstags (2027 fällt kein Feiertag auf einen Dienstag), Klein-Sperrgut mit dem Kehricht.
+# Baum- und Strauchschnitt wird nach Voranmeldung bei der Gemeindeverwaltung abgeholt (kostenpflichtig).
+collections:
+  waste: &kehricht
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  bulky_goods: *kehricht
+
+  organic:
+    - schedule:
+        - 2027-03-12
+        - 2027-04-09
+        - 2027-04-23
+        - 2027-05-07
+        - 2027-05-21
+        - 2027-06-04
+        - 2027-06-18
+        - 2027-07-02
+        - 2027-07-16
+        - 2027-07-30
+        - 2027-08-13
+        - 2027-08-27
+        - 2027-09-10
+        - 2027-09-24
+        - 2027-10-08
+        - 2027-10-22
+        - 2027-11-19
+
+  paper:
+    - schedule:
+        - 2027-01-06
+        - 2027-04-07
+        - 2027-08-18
+        - 2027-11-17
+
+  cardboard:
+    - schedule:
+        - 2027-01-11
+        - 2027-04-05
+        - 2027-07-05
+        - 2027-09-06
+        - 2027-12-06
+
+  metal:
+    - description: Metall und EPS (Styropor)
+      schedule:
+        - 2027-02-04
+        - 2027-05-20
+        - 2027-08-26
+        - 2027-10-21
+
+  chipping_service:
+    - description: Baum- und Strauchschnitt (Abholung nach Voranmeldung)
+      schedule:
+        - 2027-04-08
+        - 2027-09-09
+        - 2027-11-04
+
+  special:
+    - description: Sonderabfalltag, Schulhausplatz Waldenburg, 09.00 bis 13.00 Uhr
+      station: "Schulhausplatz, 4437 Waldenburg"
+      schedule:
+        - 2027-04-24

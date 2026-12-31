@@ -1,0 +1,31 @@
+region: liedertswil
+name: Liedertswil
+canton: BL
+bfs: 2890
+zip: 4436
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen AG (AGSE)
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Liedertswil-2027_01_Druck.pdf
+# (Seite https://www.agse.ch/de/gemeinde/liedertswil.php)
+# Kehricht und Kleinsperrgut jeden Freitag an den Sammelpunkten, Karfreitag am Samstag 27.3.; Neujahr ohne Ersatz.
+# Papier, Karton, Grüngut und Metall werden nicht abgeholt (Sammelstellen, keine Termine im Kalender).
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-27
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - description: Kleinsperrgut (mit dem Hauskehricht)
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-27
+      exclude:
+        - holidays

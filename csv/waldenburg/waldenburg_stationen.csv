@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"waldenburg",4437,"Sammelstelle Holzschopf",True,True,True,True,True,False,False,False,False,False,False,False,"Holzschopf, 4437 Waldenburg (werktags 07.00-20.00 Uhr)"
+"waldenburg",4437,"Sammelstelle Werkhof",False,False,True,False,False,True,True,False,False,False,False,True,"Werkhof, 4437 Waldenburg (Metall, EPS, Papier-Einwurf, Plastik-Recycling)"

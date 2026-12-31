@@ -1,0 +1,61 @@
+region: schiers
+name: Schiers
+canton: GR
+bfs: 3962
+area_label: "Dorf, Lunden und übrige Fraktionen (Maria, Pusserein, Schuders, Fajauna, Stels)"
+places: ["Lunden", "Maria", "Pusserein", "Schuders", "Fajauna", "Stels"]
+zip: 7220
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Schiers, Bezirk Prättigau/Davos.
+# Quellen (abgerufen 30.12.2026), kein Jahreskalender 2027:
+#   https://www.schiers.ch/_doc/6890641 (Abfallmerkblatt vom 23.3.2026: Abfuhrtage je Gebiet)
+#   https://www.schiers.ch/anlaesseaktuelles (Papiersammlung 15.1. ohne und 21.5.2027 mit Fraktionen;
+#   Lunden gilt als Fraktion)
+#   https://www.schiers.ch/_rte/information/3086542 (Christbäume Di 5.1.2027)
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+collections:
+  waste:
+    - area: "Dorf"
+      schedule:
+        - weekly every Tuesday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+    - area: "Lunden"
+      schedule:
+        - weekly every Thursday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+    - area: "Fraktionen"
+      schedule:
+        - weekly every Wednesday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+
+  paper:
+    - area: "Dorf"
+      schedule:
+        - 2027-01-15
+        - 2027-05-21
+      description: "Sammlung der Primarschule"
+    - area: "Lunden"
+      schedule:
+        - 2027-05-21
+      description: "Sammlung der Primarschule"
+    - area: "Fraktionen"
+      schedule:
+        - 2027-05-21
+      description: "Sammlung der Primarschule"
+
+  organic:
+    - area: "Dorf"
+      schedule:
+        - 2027-01-05
+      description: "Christbaumsammlung, bis 13.00 Uhr an den Kehrichtsammelstellen"
+    - area: "Lunden"
+      schedule:
+        - 2027-01-05
+      description: "Christbaumsammlung, bis 13.00 Uhr an den Kehrichtsammelstellen"
+    - area: "Fraktionen"
+      schedule:
+        - 2027-01-05
+      description: "Christbaumsammlung, bis 13.00 Uhr an den Kehrichtsammelstellen"

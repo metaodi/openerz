@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"liedertswil","4436","Sammelstelle Gemeindeverwaltung","False","False","False","False","False","","True","True","","False","False","False","Sammelstelle Gemeindeverwaltung Liedertswil: Papier und Karton"
+"liedertswil","4436","Sammelstelle beim Holzschopf","True","False","False","False","False","","False","False","","False","False","False","Sammelstelle beim Holzschopf: Speiseöl und Altöl"
+"liedertswil","4436","Sammelstelle Oberdorf","False","True","True","False","True","","False","False","","False","False","False","Sammelstelle in Oberdorf BL: Glas, Alu und Blechdosen"

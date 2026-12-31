@@ -1,0 +1,52 @@
+region: zwingen
+name: Zwingen
+canton: BL
+bfs: 2793
+zip: 4222
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Zwingen (Bezirk Laufen).
+# Quelle: Abfallkalender 2027 (PDF) https://www.zwingen.ch/_doc/7312306
+# (verlinkt auf https://www.zwingen.ch/dienstleistungen/27455).
+# Kehricht (inkl. Kleinsperrgut) jeden Mittwoch; 2027 fällt kein Feiertag auf einen Mittwoch. Allfällige Verschiebungen
+# publiziert die Gemeinde im «Gmeindsblättli».
+# Grüngutmulden (März bis November) stehen am Bahnhof, keine Abfuhr. Sonderabfallsammlung im Juni 2027: noch ohne Datum.
+collections:
+  waste: &kehricht
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  # Kleinsperrgut kann laut Kalender wöchentlich mit der Hauskehrichtabfuhr mitgegeben werden
+  bulky_goods: *kehricht
+
+  paper:
+    - schedule:
+        - 2027-02-25
+        - 2027-06-10
+        - 2027-09-02
+        - 2027-11-04
+      description: "Papier und Karton gemischt, ab 7.00 Uhr an den Kehrichtsammelstellen"
+
+  cardboard:
+    - schedule:
+        - 2027-02-25
+        - 2027-06-10
+        - 2027-09-02
+        - 2027-11-04
+      description: "Papier und Karton gemischt, ab 7.00 Uhr an den Kehrichtsammelstellen"
+
+  metal:
+    - schedule:
+        - 2027-03-04
+        - 2027-09-09
+      station: "Bahnhof-Areal"
+      description: "Alteisen, bereitstellen ab 10.00 Uhr bis Freitag 7.00 Uhr"
+
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: "Christbaumabfuhr, ab 7.00 Uhr an der Strasse, max. 2.5 m ohne Schmuck"

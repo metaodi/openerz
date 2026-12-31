@@ -1,0 +1,26 @@
+region: seewis-im-praettigau
+name: Seewis im Prättigau
+canton: GR
+bfs: 3972
+places: ["Seewis Dorf", "Pardisla"]
+zip: 7212
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Seewis im Prättigau, Bezirk Prättigau/Davos.
+# Quelle (abgerufen 30.12.2026): https://www.seewis.ch/verwaltung/abfall/
+# Kein Kehrichttag: Hauskehricht an den Molok-Sammelstellen.
+collections:
+  paper:
+    - schedule:
+        - 2027-03-18
+        - 2027-11-04
+      description: "Gebündelt bis 08.00 Uhr gut sichtbar bereitstellen"
+
+  cardboard:
+    - schedule:
+        - 2027-01-21
+        - 2027-08-19
+      station: "Werkhof Sand, Seewis Dorf"
+      description: "Kartonabgabe 16.00-19.00 Uhr"

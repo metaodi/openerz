@@ -1,0 +1,33 @@
+region: blauen
+name: Blauen
+canton: BL
+bfs: 2781
+zip: 4223
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/blauen.csv
+
+# Papier/Karton und Alteisen kommen aus der Tabelle
+# https://www.blauen.ch/abfalldaten (blauen.py).
+# Kehricht jeden Dienstag, Sperrgut (mit Sperrgutmarke) mit dem Kehricht gemäss
+# Entsorgungskalender 2027 (https://www.blauen.ch/_rte/information/3094498).
+# 2027 fällt kein Feiertag auf einen Dienstag. Grüngut und Bioabfall: permanente Sammelstellen.
+collections:
+  paper: ~
+  cardboard: ~
+  metal: ~
+
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays

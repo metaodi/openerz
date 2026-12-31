@@ -1,0 +1,74 @@
+region: oberdorf-bl
+name: Oberdorf (BL)
+canton: BL
+bfs: 2892
+zip: 4436
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen AG (AGSE)
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Oberdorf-2027_01_Druck.pdf
+# (Seite https://www.agse.ch/de/gemeinde/oberdorf.php)
+# Kehricht und Kleinsperrgut jeden Dienstag. Papier, Karton und Grüngut gemäss Jahresraster.
+# Metall: Sammelstelle Eimatt (keine Termine).
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - description: Kleinsperrgut (mit dem Hauskehricht)
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  paper:
+    - schedule:
+        - 2027-01-21
+        - 2027-02-25
+        - 2027-04-22
+        - 2027-06-24
+        - 2027-08-19
+        - 2027-09-30
+        - 2027-10-28
+        - 2027-12-16
+
+  cardboard:
+    - schedule:
+        - 2027-01-07
+        - 2027-03-18
+        - 2027-05-13
+        - 2027-07-01
+        - 2027-09-02
+        - 2027-11-04
+
+  organic:
+    - schedule:
+        - 2027-01-08
+        - 2027-02-12
+        - 2027-03-12
+        - 2027-04-02
+        - 2027-04-16
+        - 2027-04-30
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-25
+        - 2027-07-16
+        - 2027-08-20
+        - 2027-09-03
+        - 2027-09-17
+        - 2027-10-01
+        - 2027-10-15
+        - 2027-11-05
+        - 2027-11-26
+
+  special:
+    - description: Sondermüll
+      schedule:
+        - 2027-04-24
+      station: "Schulhaus Waldenburg"

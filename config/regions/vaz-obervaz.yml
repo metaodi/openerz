@@ -1,0 +1,20 @@
+region: vaz-obervaz
+name: "Vaz/Obervaz"
+canton: GR
+bfs: 3506
+places: [Lenzerheide, Valbella, Lain, Muldain, Zorten]
+zip: 7078
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Vaz/Obervaz, Bezirk Albula. Kein Jahreskalender 2027 publiziert (Stand 30.12.2026).
+# Quelle: https://www.vazobervaz.ch/gemeinde/bau/abfall/ (Kartonabfuhr, ganzes Gemeindegebiet: donnerstags)
+# Der Abfuhrtag des Kehrichts ist nirgends publiziert, deshalb nur Karton.
+# Keine Feiertagsregel publiziert: die Termine laufen durch. Über Weihnachten/Neujahr publiziert die Gemeinde
+# Sondertage (2026/27: https://www.vazobervaz.ch/aktuell/allgemein/kehricht-und-kartonabfuhr-i-weihnachten-und-neujahr-2).
+collections:
+  cardboard:
+    - schedule:
+        - weekly every Thursday
+      description: "Karton gebündelt in den Sammelstellen. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
