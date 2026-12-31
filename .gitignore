@@ -872,3 +872,4 @@ docs/**/*.quarto_ipynb
 !csv/founex/founex_stationen.csv
 !csv/gimel/gimel_stationen.csv
 !csv/gland/gland_stationen.csv
+!csv/bussigny/bussigny_stationen.csv
