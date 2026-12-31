@@ -1,0 +1,34 @@
+region: wittinsburg
+name: Wittinsburg
+canton: BL
+bfs: 2867
+zip: 4443
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen (AGSE), Seite
+# https://www.agse.ch/de/gemeinde/wittinsburg.php
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Wittinsburg-2027_02_Druck.pdf
+# Kehricht dienstags (2027 fällt kein Feiertag auf einen Dienstag), Klein-Sperrgut mit dem Kehricht.
+# Papier und Karton werden gemeinsam gesammelt.
+# Der Bring- und Holtag (6.11.) ist keine Abfallart der API. Für die Neophytensäcke sind keine Daten publiziert.
+collections:
+  waste: &kehricht
+    - schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+
+  bulky_goods: *kehricht
+
+  paper: &papier
+    - schedule:
+        - 2027-01-04
+        - 2027-03-01
+        - 2027-05-03
+        - 2027-06-28
+        - 2027-08-30
+        - 2027-11-01
+
+  cardboard: *papier

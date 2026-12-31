@@ -1,0 +1,21 @@
+region: schluein
+name: Schluein
+canton: GR
+bfs: 3582
+places: []
+zip: 7151
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bezirk Surselva. Regel-Config ohne Jahreskalender 2027 (Stand 30.12.2026).
+# Quelle: Merkblatt Recycling und Entsorgung 2024, https://www.schluein.ch/_doc/5256145
+# Moloks/Kehrichtcontainer werden am Freitag geleert. "Fallen Sammeltage auf Feiertage, sind die Publikationen im
+# Amtsblatt Surselva zu beachten": Termine laufen durch.
+# Altpapier, Karton und Sperrgut: Abgabe in der Regionaldeponie (ca. Mitte März/November), keine Daten publiziert.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      description: "Leerung der Kehrichtcontainer und Moloks. Fällt der Tag auf einen Feiertag, Publikationen im Amtsblatt Surselva beachten"

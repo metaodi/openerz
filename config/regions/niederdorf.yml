@@ -1,0 +1,102 @@
+region: niederdorf
+name: Niederdorf
+canton: BL
+bfs: 2891
+zip: 4435
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen AG (AGSE)
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Niederdorf-2027_01_Druck.pdf
+# (Seite https://www.agse.ch/de/gemeinde/niederdorf.php)
+# Kehricht und Kleinsperrgut jeden Mittwoch. Papier, Karton und Grüngut gemäss Jahresraster.
+# Sondermüll am Sa 24.4. (Ort im Kalender von Niederdorf nicht genannt).
+# Häckseldienst auf Anmeldung (bis Montag 17.00 Uhr vor der Tour), Di/Mi gemäss Merkblatt:
+# https://www.niederdorf.ch/sites/default/files/2026-11/H%C3%A4ckseldienst%202027.pdf
+# Altmetall: Werkhof (Sammelstelle).
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - description: Kleinsperrgut (mit dem Hauskehricht)
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  paper:
+    - schedule:
+        - 2027-01-04
+        - 2027-03-01
+        - 2027-05-03
+        - 2027-06-28
+        - 2027-08-02
+        - 2027-09-27
+        - 2027-11-01
+        - 2027-12-13
+
+  cardboard:
+    - schedule:
+        - 2027-01-25
+        - 2027-03-08
+        - 2027-04-26
+        - 2027-05-31
+        - 2027-07-05
+        - 2027-08-09
+        - 2027-10-04
+        - 2027-11-29
+
+  organic:
+    - schedule:
+        - 2027-01-15
+        - 2027-02-12
+        - 2027-03-05
+        - 2027-03-19
+        - 2027-04-02
+        - 2027-04-16
+        - 2027-04-30
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-25
+        - 2027-07-09
+        - 2027-07-23
+        - 2027-08-06
+        - 2027-08-20
+        - 2027-09-03
+        - 2027-09-17
+        - 2027-10-01
+        - 2027-10-15
+        - 2027-10-29
+        - 2027-11-12
+        - 2027-12-10
+
+  special:
+    - description: Sondermüll
+      schedule:
+        - 2027-04-24
+
+  chipping_service:
+    - description: Häckseldienst (auf Anmeldung)
+      schedule:
+        - 2027-03-30
+        - 2027-03-31
+        - 2027-04-27
+        - 2027-04-28
+        - 2027-05-25
+        - 2027-05-26
+        - 2027-06-29
+        - 2027-06-30
+        - 2027-08-31
+        - 2027-09-01
+        - 2027-09-28
+        - 2027-09-29
+        - 2027-10-26
+        - 2027-10-27
+        - 2027-11-23
+        - 2027-11-24

@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"rothenfluh",4467,"Sammelstelle Etzmatten",False,True,True,True,True,,True,False,,,,True,"Etzmatten, Mo-Fr 08.00-20.00, Sa 08.00-18.00 Uhr"
+"rothenfluh",4467,"Werkhof der Einwohnergemeinde",True,False,False,False,,,,,,,,,"Rankweg 110, Sammelstelle für Motoren- und Speiseöl"
+"rothenfluh",4467,"Werkhof der Bürgergemeinde",False,False,False,False,,,,,True,,,,"Hegmatt, Grüngut ganzjährig, Gebühr CHF 150 pro Jahr"

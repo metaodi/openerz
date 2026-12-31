@@ -1,0 +1,23 @@
+region: lauwil
+name: Lauwil
+canton: BL
+bfs: 2889
+zip: 4426
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Lauwil (PLZ 4426, BFS 2889).
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen AG (AGSE), PDF
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Lauwil-2027_01_Druck.pdf
+# Alle Daten gegen das Jahresraster (Text und Seitenbild) abgeglichen.
+#
+# Kehricht: jeden Mittwoch (Sammelpunkte, vor 7 Uhr), kein Feiertag fällt auf einen Mittwoch.
+# Alles andere nimmt nur die Sammelstelle an (keine Abfuhr).
+# Klein-Sperrgut (brennbares Material) wird laut Kalender mit dem Hauskehricht mitgenommen (bulky_goods).
+collections:
+  waste: &kehricht
+    - schedule:
+        - weekly every Wednesday
+
+  bulky_goods: *kehricht

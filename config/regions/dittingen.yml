@@ -1,0 +1,54 @@
+region: dittingen
+name: Dittingen
+canton: BL
+bfs: 2784
+zip: 4243
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Dittingen (Bezirk Laufen).
+# Quelle: Entsorgungskalender 2027 (PDF) https://www.dittingen.ch/sites/default/files/2026-11/2027_Entsorgungskalender.pdf
+# (verlinkt auf https://www.dittingen.ch/verwaltung/online-schalter). Alle Daten aus den Monatsblättern (Seiten 2 und 3).
+# Kehricht jeden Mittwoch ab 6.1.; 2027 fällt kein Feiertag auf einen Mittwoch.
+# Grüngut (März bis November) und Küchenabfälle werden nicht abgeholt, sondern beim Entsorgungsplatz abgegeben.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  paper:
+    - schedule:
+        - 2027-02-26
+        - 2027-06-11
+        - 2027-08-13
+        - 2027-11-12
+      description: "Papier und Karton separat bündeln"
+
+  cardboard:
+    - schedule:
+        - 2027-02-26
+        - 2027-06-11
+        - 2027-08-13
+        - 2027-11-12
+      description: "Papier und Karton separat bündeln"
+
+  metal:
+    - schedule:
+        - 2027-03-15
+        - 2027-09-14
+      station: "Entsorgungsplatz Dittingen"
+      description: "Alteisen und Grobaluminium, 09.00 bis 20.00 Uhr abgeben, kein Elektroschrott"
+
+  organic:
+    - schedule:
+        - 2027-01-07
+      description: "Christbaumabfuhr durch den Werkhof"
+
+  chipping_service:
+    - schedule:
+        - 2027-04-08
+        - 2027-11-04
+      description: "Häckseldienst, nur auf Anmeldung"

@@ -1,0 +1,43 @@
+region: kilchberg-bl
+name: Kilchberg (BL)
+canton: BL
+bfs: 2851
+zip: 4496
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 der Gemeinde Kilchberg
+# https://www.rue-ki-ze.ch/sites/default/files/2026-12/Abfallkalender%20Kilchberg%202027.pdf
+# Kehricht und Sperrgut jeden Donnerstag, Auffahrt 6.5. -> Fr 7.5.
+# Styropor nur in Gelterkinden. Weihnachtsbäume: Gipsi Zeglingen, ohne Datum (nicht erfasst).
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  metal:
+    - schedule:
+        - 2027-04-24
+      station: "Parkplatz beim Gemeindehaus"
+      description: "Mulde für Metalle"
+
+  special:
+    - schedule:
+        - 2027-01-09
+        - 2027-05-22
+        - 2027-08-28
+        - 2027-11-13
+      station: "Werkhof Fääli, Gelterkinden"
+      description: "Styropor (nur weisses EPS), 9.00-12.00 Uhr"

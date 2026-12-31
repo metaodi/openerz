@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"tecknau",4492,"Sammelstelle Zivilschutzanlage",False,True,True,True,True,,,,True,,True,True,"Hauptstrasse 75, Mo-Sa 07.00-20.00 Uhr, Gartenabfälle und Äste in die Mulde"
+"tecknau",4492,"Werkhof",True,False,False,False,,,,,,,,,"Dorfstrasse 22, Öl-Sammelstelle, Mo-Sa 07.00-20.00 Uhr"
+"tecknau",4492,"Hans Grieder AG",False,False,False,False,,,True,,,,,,"Voreimatt, Altpapier; weitere Abfälle gegen Gebühr. Mo-Fr 07.30-11.30 und 13.30-16.30, Sa 09.30-11.30 Uhr"

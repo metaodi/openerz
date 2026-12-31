@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"lauwil","4426","Sammelstelle Gemeindehaus","True","True","True","True","True","False","True","True","False","True","False","True","Lammetstrasse 3, 4426 Lauwil (Kunststoffsäcke bei der Gemeindeverwaltung)"
+"lauwil","4426","Sammelstelle Bachacker","False","False","False","False","","","","","True","","","","Sammelstelle Bachacker, 4426 Lauwil; Grüngut"
+"lauwil","4426","Werkhof","False","False","True","False","False","True","","","","","","","Werkhof, 4426 Lauwil; Mulde für Alteisen"

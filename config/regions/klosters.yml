@@ -1,0 +1,80 @@
+region: klosters
+name: Klosters
+canton: GR
+bfs: 3871
+area_label: "Klosters, Monbiel, Serneus und Saas"
+places: ["Klosters Dorf", "Selfranga", "Monbiel", "Serneus", "Mezzaselva", "Saas im Prättigau"]
+zip: 7250
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Klosters (Gemeinde Klosters, ehemals Klosters-Serneus), Bezirk Prättigau/Davos.
+# Quellen (abgerufen 30.12.2026), kein Jahreskalender 2027:
+#   https://www.gemeindeklosters.ch/_rte/regelmaessigeranlass/1475 (Kehricht je Ortsteil, Karton letzter Dienstag im Monat)
+#   https://www.gemeindeklosters.ch/_rte/abfallart/7615 (Papiersammlungen, Daten bis Juni 2027)
+#   https://www.gemeindeklosters.ch/_doc/4391884 (Abfallmerkblatt, Stand April 2023)
+# Karton: in Saas keine Abfuhr (Abgabe bei Fitschi). Monbiel wird bei Karton und Papier wie Klosters behandelt
+# (die Quelle nennt "Klosters und Serneus").
+# Grünabfuhr "in den Sommermonaten gemäss amtlicher Publikation": keine Daten.
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+collections:
+  waste:
+    - area: "Klosters"
+      schedule:
+        - weekly every Monday
+        - weekly every Wednesday
+        - weekly every Friday
+      description: "Je nach Sammelstelle ein- bis dreimal pro Woche. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+    - area: "Monbiel"
+      schedule:
+        - weekly every Wednesday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+    - area: "Serneus"
+      schedule:
+        - weekly every Monday
+        - weekly every Friday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+    - area: "Saas"
+      schedule:
+        - weekly every Wednesday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+
+  cardboard:
+    - area: "Klosters"
+      schedule:
+        - every last Tuesday of the month
+      description: "Bis 07.30 Uhr bei den Kehrichtsammelstellen deponieren"
+    - area: "Monbiel"
+      schedule:
+        - every last Tuesday of the month
+      description: "Bis 07.30 Uhr bei den Kehrichtsammelstellen deponieren"
+    - area: "Serneus"
+      schedule:
+        - every last Tuesday of the month
+      description: "Bis 07.30 Uhr bei den Kehrichtsammelstellen deponieren"
+
+  paper:
+    - area: "Klosters"
+      schedule:
+        - 2027-02-02
+        - 2027-04-06
+        - 2027-06-01
+      description: "Gebündelt vor 08.00 Uhr vor der Haustüre bereitstellen"
+    - area: "Monbiel"
+      schedule:
+        - 2027-02-02
+        - 2027-04-06
+        - 2027-06-01
+      description: "Gebündelt vor 08.00 Uhr vor der Haustüre bereitstellen"
+    - area: "Serneus"
+      schedule:
+        - 2027-02-02
+        - 2027-04-06
+        - 2027-06-01
+      description: "Gebündelt vor 08.00 Uhr vor der Haustüre bereitstellen"
+    - area: "Saas"
+      schedule:
+        - 2027-02-09
+        - 2027-06-08
+      description: "Gebündelt vor 08.00 Uhr vor der Haustüre bereitstellen"

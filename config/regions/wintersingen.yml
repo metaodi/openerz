@@ -1,0 +1,69 @@
+region: wintersingen
+name: Wintersingen
+canton: BL
+bfs: 2866
+zip: 4451
+status: done
+start_date: 2027-01-01
+end_date: 2027-12-31
+
+# Wintersingen, Bezirk Sissach. Quelle: GAF Entsorgungs- und Recyclingkalender 2027 (Gemeindeverband
+# Abfallbewirtschaftung unteres Fricktal, PDF, 6 Seiten), verlinkt auf https://www.wintersingen.ch/abfallkalender-2027
+#   https://www.wintersingen.ch/sites/default/files/2026-12/Entsorgungs-%20und%20Recyclingkalender_Wintersingen_2027.pdf
+# Kehricht montags (Ostermontag -> Di 30.3., Pfingstmontag -> Di 18.5.), Sperrgut brennbar geht mit dem Hauskehricht.
+# Grüngut montags (Ostermontag -> Sa 27.3., Pfingstmontag -> Sa 15.5.), Weihnachtsbäume am 4. und 11.1. mit der
+# Grünabfuhr. Kunststoff Di alle 14 Tage. Papier und Karton mittwochs.
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      exclude: [2027-03-29, 2027-05-17]
+      holiday_replacement: next day
+      description: "Hauskehricht und Container, frühestens am Vorabend ab 19.00 Uhr, spätestens bis 07.00 Uhr des Abfuhrtages bereitstellen"
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      exclude: [2027-03-29, 2027-05-17]
+      holiday_replacement: next day
+      description: "Sperrgut brennbar mit dem Hauskehricht, eine GAF-Vignette pro 5 kg, max. 2 m lang und 1.4 m breit"
+  organic:
+    - schedule:
+        - weekly every Monday
+      exclude: [2027-01-04, 2027-01-11, 2027-03-29, 2027-05-17]
+      holiday_replacement:
+        2027-03-29: 2027-03-27
+        2027-05-17: 2027-05-15
+      description: "Grüngutcontainer mit Datenträger (Chip), gebührenpflichtig, nur herausstellen, wenn sich die Leerung lohnt"
+    - schedule:
+        - 2027-01-04
+        - 2027-01-11
+      description: "Grüngutabfuhr und gratis Weihnachtsbaumentsorgung (ohne Dekoration, auf 1.5 m gekürzt)"
+  paper:
+    - schedule: &papierkarton
+        - 2027-03-17
+        - 2027-06-16
+        - 2027-09-22
+        - 2027-12-15
+      description: "Papier gebündelt (kein Karton, nicht in Papiertaschen, max. 5 kg pro Bündel), bis 07.00 Uhr gut sichtbar bereitstellen"
+  cardboard:
+    - schedule: *papierkarton
+      description: "Karton gebündelt (kein Papier), bis 07.00 Uhr gut sichtbar bereitstellen"
+  chipping_service:
+    - schedule:
+        - 2027-03-19
+        - 2027-10-22
+      description: "Häckseldienst, gebührenpflichtig (GAF-Vignetten), Anmeldung bis drei Arbeitstage vorher (www.kaempferforst.ch), bis 07.00 Uhr bereitstellen"
+  plastic:
+    - schedule:
+        - every 2 weeks on Tuesday starting 2027-01-12 until 2027-12-28
+      description: "Kunststoff in gelben GAF-Gebührensäcken, spätestens bis 07.00 Uhr"
+  special:
+    - schedule:
+        - 2027-11-06
+      station: "Sammelstelle Gewerbegebiet Blumatt"
+      description: "Werkhofentsorgung: Elektroschrott, Leuchtmittel, Altöl und Bausperrgut (gebührenpflichtig), 10.00-11.30 Uhr"
+  metal:
+    - schedule:
+        - 2027-11-06
+      station: "Sammelstelle Gewerbegebiet Blumatt"
+      description: "Werkhofentsorgung: Annahme von Altmetall, 10.00-11.30 Uhr"

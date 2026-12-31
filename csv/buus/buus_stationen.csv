@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"buus",4463,"Sammelstelle Dreschschopf",True,True,True,True,True,False,False,False,False,False,,False,"Altglas, Altöl, Aluminium, Weiss- und Stahlblech, Textilien und Schuhe, Nespresso-Kapseln, Elektrogeräte und Leuchtmittel (Werkhofentsorgung 2027: 5.2., 9.4., 4.6., 6.8., 1.10. und 3.12., 11.00-12.00 Uhr)"
+"buus",4463,"Sammelstelle Grube Wibital",False,False,True,False,False,True,False,False,False,False,,False,"Altmetall, permanente Sammelstelle, gratis"

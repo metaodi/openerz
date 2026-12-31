@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"jenaz","7233","Sagaplatz","False","True","True","True","True","","","","","","","","Sagaplatz, Jenaz"
+"jenaz","7231","Beigenplatz","False","True","True","True","True","True","","True","","","","","Beigenplatz, Pragg-Jenaz; Alteisen samstags 10.00-11.00 Uhr (Winter nur 1. Samstag im Monat), Karton nur an den publizierten Daten"
+"jenaz","7231","Deponie oberer Schweineboden","False","False","False","False","","","","","True","","","","Grünabfälle, Frühjahr bis Herbst, Mittwoch 17.00-18.00 (Winterzeit 16.00-17.00) und Samstag 14.00-16.00 Uhr"

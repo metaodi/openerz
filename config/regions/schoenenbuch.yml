@@ -1,0 +1,79 @@
+region: schoenenbuch
+name: Schönenbuch
+canton: BL
+bfs: 2774
+zip: 4124
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen:
+# - Abfall-Kalender 2027 (https://www.schoenenbuch.ch/public/upload/assets/1507/Abfallkalender%202027.pdf?fp=1)
+# - Bio-Abfuhr 2027 (https://www.schoenenbuch.ch/public/upload/assets/1508/Bio-Abfuhr_2027.pdf?fp=1),
+#   nennt für Juni den 29.07.2027, laut Kalender ist es der 29.06.
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      exclude:
+        - holidays
+      holiday_replacement: next day
+      description: "Ab 07.00 Uhr, mit Gebührenmarken"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      exclude:
+        - holidays
+      holiday_replacement: next day
+      description: "Sperrgut bis 200 x 100 x 50 cm und 25 kg mit Gebührenmarken, mit dem Kehricht"
+
+  organic:
+    - schedule:
+        - every 2nd and 4th Tuesday in Jan
+        - every 2nd and 4th Tuesday in Feb
+        - every 2nd and 4th Tuesday in Mar
+        - every Tuesday from 2027-04-01 until 2027-11-30
+        - 2027-12-07
+        - 2027-12-21
+      description: "Bioabfuhr, ab 07.00 Uhr, in Containern zu 140 oder 240 l mit Jahresvignette"
+
+  paper:
+    - schedule:
+        - 2027-01-04
+        - 2027-02-01
+        - 2027-03-01
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-06-07
+        - 2027-07-05
+        - 2027-08-02
+        - 2027-08-30
+        - 2027-09-27
+        - 2027-10-18
+        - 2027-11-08
+        - 2027-12-06
+      description: "Haus-zu-Haus-Sammlung Papier und Karton"
+
+  cardboard:
+    - schedule:
+        - 2027-01-04
+        - 2027-02-01
+        - 2027-03-01
+        - 2027-04-05
+        - 2027-05-03
+        - 2027-06-07
+        - 2027-07-05
+        - 2027-08-02
+        - 2027-08-30
+        - 2027-09-27
+        - 2027-10-18
+        - 2027-11-08
+        - 2027-12-06
+      description: "Haus-zu-Haus-Sammlung Papier und Karton"
+
+  metal:
+    - schedule:
+        - 2027-04-12
+        - 2027-09-13
+      description: "Alteisen und Altmetall, Haus-zu-Haus-Sammlung, max. 100 x 100 x 100 cm"
