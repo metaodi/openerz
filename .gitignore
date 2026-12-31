@@ -817,3 +817,8 @@ docs/**/*.quarto_ipynb
 !csv/rothenfluh/rothenfluh_stationen.csv
 !csv/tecknau/tecknau_stationen.csv
 !csv/wenslingen/wenslingen_stationen.csv
+!csv/bennwil/bennwil_stationen.csv
+!csv/buckten/buckten_stationen.csv
+!csv/haefelfingen/haefelfingen_stationen.csv
+!csv/diegten/diegten_stationen.csv
+!csv/lauwil/lauwil_stationen.csv
