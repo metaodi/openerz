@@ -1,0 +1,25 @@
+region: titterten
+name: Titterten
+canton: BL
+bfs: 2894
+zip: 4425
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen (AGSE), Seite
+# https://www.agse.ch/de/gemeinde/titterten.php
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Titterten-2027_01_Druck.pdf
+# Kehricht freitags. Karfreitag (26.3.) wird auf Samstag, 27.3. verschoben, für Neujahr gibt es keinen Ersatz.
+# Die Wertstoffe werden an Sammelstellen abgegeben (keine weiteren Abfuhren).
+# Der Bring- und Holtag (11.9.) ist keine Abfallart der API.
+collections:
+  waste: &kehricht
+    - schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Karfreitag: 2027-03-27
+      exclude:
+        - holidays
+
+  bulky_goods: *kehricht
