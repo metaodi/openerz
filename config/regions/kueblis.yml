@@ -1,0 +1,33 @@
+region: kueblis
+name: Küblis
+canton: GR
+bfs: 3882
+places: ["Tälfsch"]
+zip: 7240
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Küblis (mit Tälfsch), Bezirk Prättigau/Davos.
+# Quellen (abgerufen 30.12.2026), Abfuhrplan 2027 noch nicht online:
+#   https://www.kueblis.ch/de/dienste-betrieb/abfallentsorgung.php (Kehricht Küblis und Tälfsch Mittwoch)
+#   https://www.kueblis.ch/de/veranstaltungen/termine/Gruenabfuhr-Kueblis.php (Grünabfuhr 8.4. und 21.10.2027)
+#   https://www.kueblis.ch/ (Veranstaltungen: Papiersammeln 13.4.2027; 5.10.2027)
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+
+  organic:
+    - schedule:
+        - 2027-04-08
+        - 2027-10-21
+      description: "Grünabfuhr"
+
+  paper:
+    - schedule:
+        - 2027-04-13
+        - 2027-10-05
+      description: "Sammlung durch die Schule"

@@ -1,0 +1,29 @@
+region: falera
+name: Falera
+canton: GR
+bfs: 3572
+places: []
+zip: 7153
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bezirk Surselva. Regel-Config ohne Jahreskalender 2027 (Stand 30.12.2026).
+# Quellen: https://www.falera.net/verwaltung/abfallbewirtschaftung/
+#   https://www.falera.net/wp-content/uploads/2025/09/kehricht-Informationsblatt.pdf
+# Kehricht "jeweils am Dienstag- und Freitagvormittag". Keine Feiertagsregel publiziert: Termine laufen durch.
+# Grobsperrgut "am 1. Samstag im Mai und am 1. Samstag nach Allerheiligen/Allerseelen im November":
+# 2027 abgeleitet 1.5. und 6.11. (Allerheiligen Mo 1.11., Allerseelen Di 2.11.).
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      description: "Kehrichtabfuhr am Vormittag; Kleinsperrgut mit roter Gebührenmarke zu den Sammelstellen. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikationen der Gemeinde beachten"
+
+  bulky_goods:
+    - schedule:
+        - 2027-05-01
+        - 2027-11-06
+      description: "Grobsperrgutsammlung (Datum aus der Regel abgeleitet, Publikation im Amtsblatt Surselva, in der Ruinaulta und auf falera.net beachten)"

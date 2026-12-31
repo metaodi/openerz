@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"schluein","7151","Molok Val Vedra","False","True","True","True","True","","","","","","","","Val Vedra, 7151 Schluein"
+"schluein","7151","Molok Via Isla Sura","False","True","True","False","True","","","","","","","","Via Isla Sura, 7151 Schluein"
+"schluein","7151","Molok Arcuaul","False","True","True","False","True","","","","","","","","Arcuaul, 7151 Schluein"
+"schluein","7151","Kompostplatz Isla","False","False","False","False","","","","","True","","","","Schluein Isla, März bis November (Gartenabfälle)"
