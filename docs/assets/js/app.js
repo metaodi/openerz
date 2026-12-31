@@ -39,6 +39,7 @@
         'cardboard': 'Karton',
         'plastic': 'Kunststoff',
         'metal': 'Metall',
+        'glass': 'Glas',
         'incombustibles': 'Unbrennbares',
         'bulky_goods': 'Sperrgut',
         'special': 'Sonderabfall',

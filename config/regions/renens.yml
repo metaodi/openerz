@@ -33,8 +33,8 @@ status: done
 # Rueyre, Saint-Georges, Sécheron, Sentier de la Gare, Sur la Croix, Usine-à-Gaz, Vignes, Village, Vorsiaz.
 #
 # Mobile Déchèteries (gelbe Punkte mit Buchstabe): Sa 9-12 bzw. Mi 9-14 Uhr, für Personen zu Fuss oder mit dem Velo.
-# Nicht übernommen: Verre (1 Freitag im Monat, kein Abfalltyp für Glas: 15.1., 12.2., 12.3., 9.4., 14.5., 11.6., 9.7.,
-# 6.8., 3.9., 1.10., 5.11., 10.12.), Encombrants auf Anmeldung (ED, CHF 50.-), Vide-greniers (29.5., 2.10.).
+# Verre (Glas): 1 Freitag im Monat, Einzeldaten.
+# Nicht übernommen: Encombrants auf Anmeldung (ED, CHF 50.-), Vide-greniers (29.5., 2.10.).
 collections:
   waste:
     - area: Zone 1
@@ -60,6 +60,21 @@ collections:
       holiday_replacement: next day
 
   cardboard: *papier_karton
+
+  glass:
+    - schedule:
+        - 2027-01-15
+        - 2027-02-12
+        - 2027-03-12
+        - 2027-04-09
+        - 2027-05-14
+        - 2027-06-11
+        - 2027-07-09
+        - 2027-08-06
+        - 2027-09-03
+        - 2027-10-01
+        - 2027-11-05
+        - 2027-12-10
 
   mobile:
     - station: "Déchèterie mobile Biondes, Ch. de Biondes 44"
