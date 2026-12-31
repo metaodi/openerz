@@ -814,3 +814,6 @@ docs/**/*.quarto_ipynb
 !csv/kilchberg-bl/kilchberg-bl_stationen.csv
 !csv/oltingen/oltingen_stationen.csv
 !csv/rickenbach-bl/rickenbach-bl_stationen.csv
+!csv/rothenfluh/rothenfluh_stationen.csv
+!csv/tecknau/tecknau_stationen.csv
+!csv/wenslingen/wenslingen_stationen.csv

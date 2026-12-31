@@ -1,0 +1,48 @@
+region: rothenfluh
+name: Rothenfluh
+canton: BL
+bfs: 2858
+zip: 4467
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rothenfluh, Bezirk Sissach (OBAV).
+# Quelle: «Abfallkalender Gemeinde Rothenfluh 2027» (PDF), https://www.rothenfluh.ch/abfallkalender-2027
+#   https://www.rothenfluh.ch/sites/default/files/2026-12/Abfallkalender%202027.pdf
+# Kehricht und Sperrgut: jeden Donnerstag, Auffahrt 6.5. -> Fr 7.5. Papier, Glas, Karton nur Sammelstellen (keine Abfuhr),
+# Grüngut ganzjährig beim Werkhof der Bürgergemeinde (keine Termine).
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      # Auffahrt 6.5. -> Fr 7.5.
+      holiday_replacement: 2027-05-07
+      exclude:
+        - holidays
+      description: "Ab 07.00 Uhr, mit Kehrichtmarke"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      # Auffahrt 6.5. -> Fr 7.5.
+      holiday_replacement: 2027-05-07
+      exclude:
+        - holidays
+      description: "Mit der Kehrichtabfuhr, mit Sperrgutmarke, max. 120x50x50 cm, bis 30 kg"
+
+  metal:
+    - schedule:
+        - 2027-08-28
+      station: "Sammelstelle Etzmatten"
+      description: "Metalle in die bereitgestellte Mulde"
+
+  special:
+    - schedule:
+        - 2027-01-08
+        - 2027-05-21
+        - 2027-08-27
+        - 2027-11-12
+      station: "Werkhof der Einwohnergemeinde, Rankweg 110"
+      description: "Styropor (EPS): Rückgabe bis Mittwoch vor dem Sammeltag, Säcke bei der Gemeindeverwaltung"

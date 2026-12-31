@@ -1,0 +1,48 @@
+region: wenslingen
+name: Wenslingen
+canton: BL
+bfs: 2865
+zip: 4493
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Wenslingen, Bezirk Sissach (OBAV).
+# Quelle: «Abfallkalender 2027» der Gemeinde (PDF), https://www.wenslingen.ch/abfallkalender
+#   https://www.wenslingen.ch/sites/default/files/2026-12/Abfallkalender%20Wenslingen%202027_0.pdf
+# Kehricht und Sperrgut: jeden Donnerstag, Auffahrt 6.5. -> Fr 7.5. Papier, Karton, Glas nur Container beim Prima Laden.
+# Styropor wird im Werkhof Fääli in Gelterkinden abgegeben. Weihnachtsbaum (Sammelplatz Buech) ohne Datum, nicht erfasst.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      # Auffahrt 6.5. -> Fr 7.5.
+      holiday_replacement: 2027-05-07
+      exclude:
+        - holidays
+      description: "Bis 07.00 Uhr am Strassenrand bzw. an den Sammelstellen"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      # Auffahrt 6.5. -> Fr 7.5.
+      holiday_replacement: 2027-05-07
+      exclude:
+        - holidays
+      description: "Mit der Kehrichtabfuhr, mit Sperrgutmarke, max. 150x100x50 cm, bis 30 kg"
+
+  metal:
+    - schedule:
+        - 2027-05-22
+      station: "Mulde am Grundweg"
+      description: "Selbständig in der Mulde deponieren"
+
+  special:
+    - schedule:
+        - 2027-01-09
+        - 2027-05-22
+        - 2027-08-28
+        - 2027-11-13
+      station: "Werkhof Fääli, Gelterkinden"
+      description: "Styropor (EPS), 09.00-12.00 Uhr"
