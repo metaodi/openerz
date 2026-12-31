@@ -834,3 +834,8 @@ docs/**/*.quarto_ipynb
 !csv/dittingen/dittingen_stationen.csv
 !csv/zwingen/zwingen_stationen.csv
 !csv/duggingen/duggingen_stationen.csv
+!csv/liedertswil/liedertswil_stationen.csv
+!csv/niederdorf/niederdorf_stationen.csv
+!csv/nusshof/nusshof_stationen.csv
+!csv/oberdorf-bl/oberdorf-bl_stationen.csv
+!csv/reigoldswil/reigoldswil_stationen.csv
