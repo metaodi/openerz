@@ -1,0 +1,26 @@
+region: aubonne
+name: Aubonne
+canton: VD
+bfs: 5422
+zip: 1170
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Aubonne, Bezirk Morges.
+# Quelle (abgerufen 31.12.2026), kein Jahreskalender 2027:
+#   https://www.aubonne.ch/administration/services-techniques/services-exterieurs/dechets-et-dechetterie
+#   (sacs poubelles taxés «mardi et vendredi», déchets méthanisables «mercredi»)
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+# In der Altstadt (Vieille Ville) keine Abfuhr vor der Haustür, Kehricht in die Eco-Points.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      description: "Gebührensäcke. Altstadt: keine Abfuhr vor der Haustür, Säcke in die Eco-Points. Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"
+
+  organic:
+    - schedule:
+        - weekly every Wednesday
+      description: "Déchets méthanisables im braunen Container. Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"

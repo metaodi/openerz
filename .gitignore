@@ -863,3 +863,9 @@ docs/**/*.quarto_ipynb
 !csv/mendrisio/mendrisio_stationen.csv
 !csv/payerne/payerne_stationen.csv
 !csv/renens/renens_stationen.csv
+!csv/rolle/rolle_stationen.csv
+!csv/bourg-en-lavaux/bourg-en-lavaux_stationen.csv
+!csv/aubonne/aubonne_stationen.csv
+!csv/etoy/etoy_stationen.csv
+!csv/founex/founex_stationen.csv
+!csv/gimel/gimel_stationen.csv

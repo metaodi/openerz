@@ -1,0 +1,24 @@
+region: rolle
+name: Rolle
+canton: VD
+bfs: 5861
+zip: 1180
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Rolle, Bezirk Nyon.
+# Quelle (abgerufen 31.12.2026), kein Jahreskalender 2027:
+#   https://www.rolle.ch/N447/dechets-dechetterie.html (Collectes au porte-à-porte: déchets organiques «tous les mardis»,
+#   ordures ménagères «tous les vendredis»), https://www.rolle.ch/N527/ (Merkblatt zur Bioabfuhr, dienstags)
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+collections:
+  organic:
+    - schedule:
+        - weekly every Tuesday
+      description: "Déchets organiques im braunen Container. Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"
+
+  waste:
+    - schedule:
+        - weekly every Friday
+      description: "Ordures ménagères. Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"
