@@ -1,0 +1,27 @@
+region: reigoldswil
+name: Reigoldswil
+canton: BL
+bfs: 2893
+zip: 4418
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Entsorgungskalender 2027 der Autogesellschaft Sissach-Eptingen AG (AGSE)
+# https://www.agse.ch/wAssets/docs/abfallkalender/248507_2611082_Entsorgungskalender_Reigoldswil-2027_01_Druck.pdf
+# (Seite https://www.agse.ch/de/gemeinde/reigoldswil.php)
+# Kehricht und Kleinsperrgut jeden Mittwoch an den Sammelpunkten.
+# Grüngut, Papier, Karton, Metall usw.: Sammelstelle beim Werkhof, keine Termine.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - description: Kleinsperrgut (mit dem Hauskehricht)
+      schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays

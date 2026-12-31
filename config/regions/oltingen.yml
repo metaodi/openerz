@@ -1,0 +1,43 @@
+region: oltingen
+name: Oltingen
+canton: BL
+bfs: 2855
+zip: 4494
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 der Gemeinde Oltingen
+# https://www.oltingen.ch/medien/3bcf6631-5067-594a-9159-f89c05990877.pdf
+# Kehricht und Sperrgut jeden Donnerstag, Auffahrt 6.5. -> Fr 7.5.
+# Styropor nur in Gelterkinden. Weihnachtsbäume: Risi, ohne Datum (nicht erfasst).
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  metal:
+    - schedule:
+        - 2027-09-04
+      station: "Mulde beim Feuerwehrmagazin"
+      description: "Mulde für Metalle"
+
+  special:
+    - schedule:
+        - 2027-01-09
+        - 2027-05-22
+        - 2027-08-28
+        - 2027-11-13
+      station: "Werkhof Fääli, Gelterkinden"
+      description: "Styropor (nur weisses EPS), 9.00-12.00 Uhr"

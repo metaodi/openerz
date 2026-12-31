@@ -1,0 +1,22 @@
+region: laax
+name: Laax
+canton: GR
+bfs: 3575
+places: [Murschetg]
+zip: 7031
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bezirk Surselva. Regel-Config ohne Jahreskalender 2027 (Stand 30.12.2026).
+# Quelle: Merkblatt "Recycling und Entsorgung von Abfällen" (13.10.2023)
+#   https://www.laax-gr.ch/wp-content/uploads/2023/10/8.2_Recycling_und_Entsorgung_von_Abfaellen.pdf
+# Kehricht (Molok-Standplätze und Container) jeden Dienstag und Freitag. Keine Feiertagsregel publiziert:
+# Termine laufen durch. Biomüll (Mittwoch) nur für Restaurants und Hotels, nicht aufgenommen.
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+      description: "Leerung der Kehrichtcontainer und Moloks. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikationen der Gemeinde beachten"

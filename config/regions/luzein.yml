@@ -1,0 +1,32 @@
+region: luzein
+name: Luzein
+canton: GR
+bfs: 3891
+places: ["Pany", "St. Antönien", "Putz", "Buchen", "Dalvazza", "Gadenstätt", "Ascharina"]
+zip: 7242
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Luzein (mit Pany, Putz, Buchen und St. Antönien), Bezirk Prättigau/Davos.
+# Quelle (abgerufen 30.12.2026), kein Jahreskalender 2027:
+#   https://www.luzein.ch/de/verwaltung/entsorgung
+# "Der Hauskehricht wird jeden Donnerstag abgeführt. Fällt eine Abfuhr auf einen Feiertag, so findet diese am
+# nächstfolgenden Werktag statt." 2027 betrifft das Auffahrt (6.5. -> 7.5.), aus der Regel abgeleitet.
+# Feiertage des Kantons (ohne Fronleichnam, mehrheitlich reformiert: angenommen).
+# Kleinsperrgut mit der Kehrichtabfuhr (Seite Sperrgut).
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude:
+        - holidays
+      description: "Kleinsperrgut mit Sperrgutmarke, mit dem Kehricht"

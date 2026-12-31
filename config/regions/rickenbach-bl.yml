@@ -1,0 +1,46 @@
+region: rickenbach-bl
+name: Rickenbach (BL)
+canton: BL
+bfs: 2857
+zip: 4462
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 der Gemeinde Rickenbach BL
+# https://www.rickenbach-bl.ch/images/OBAV/Abfallkalender_2027.pdf
+# Kehricht und Sperrgut jeden Dienstag, laut Kalender keine Verschiebedaten.
+# Metalle 21. bis 28.8.2027 beim Hof Rosenau (ohne Sonntag 22.8.).
+
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - 2027-01-09
+      description: "Christbaumabfuhr (Weihnachtsbaum wird vor dem Haus abgeholt)"
+
+  metal:
+    - schedule:
+        - 2027-08-21
+        - 2027-08-23
+        - 2027-08-24
+        - 2027-08-25
+        - 2027-08-26
+        - 2027-08-27
+        - 2027-08-28
+      station: "Hof Rosenau"
+      description: "Mulde für Alu und Metalle (keine Elektrogeräte), sonntags keine Annahme"
+
+  special:
+    - schedule:
+        - 2027-01-09
+        - 2027-08-07
+      station: "Hof Rosenau"
+      description: "Styropor, 8.00-12.00 Uhr"

@@ -1,0 +1,105 @@
+region: sissach
+name: Sissach
+canton: BL
+bfs: 2861
+zip: 4450
+area_label: Nord/Süd (nördlich bzw. südlich der Hauptstrasse)
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/sissach.csv
+
+# Häckseldienst, Papier und Weihnachtsbäume 2027 kommen aus der Tabelle
+# https://www.sissach.ch/abfalldaten (sissach.py).
+# Kehricht: nördlich der Hauptstrasse Dienstag, südlich inkl. Hauptstrasse Freitag, Kleinsperrgut mit
+# dem Kehricht. Ersatztouren und Grünabfuhr (Montag) gemäss Flyer und Übersichtskalender 2027
+# (https://www.sissach.ch/_doc/7418245, https://www.sissach.ch/_doc/7418242).
+# Dezember 2026 (Ersatz für den 25.12., Grünabfuhr, Papier) gemäss Flyer und Kalender 2026
+# (https://www.sissach.ch/_doc/6469766, https://www.sissach.ch/_doc/6469790).
+collections:
+  chipping_service: ~
+
+  paper:
+    - schedule:
+        - 2026-12-09
+
+  organic:
+    - schedule:
+        - 2026-12-14
+        - 2027-01-04
+        - 2027-01-18
+        - 2027-02-01
+        - 2027-02-22
+        - 2027-03-01
+        - 2027-03-08
+        - 2027-03-15
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-12
+        - 2027-04-19
+        - 2027-04-26
+        - 2027-05-03
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-05-31
+        - 2027-06-07
+        - 2027-06-14
+        - 2027-06-21
+        - 2027-06-28
+        - 2027-07-05
+        - 2027-07-12
+        - 2027-07-19
+        - 2027-07-26
+        - 2027-08-02
+        - 2027-08-09
+        - 2027-08-16
+        - 2027-08-23
+        - 2027-08-30
+        - 2027-09-06
+        - 2027-09-13
+        - 2027-09-20
+        - 2027-09-27
+        - 2027-10-04
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-01
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-11-22
+        - 2027-11-29
+        - 2027-12-13
+
+  waste:
+    - area: nord
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: sued
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2026-12-25: 2026-12-24
+        2027-01-01: 2026-12-31
+        Karfreitag: 2027-03-25
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - area: nord
+      schedule:
+        - weekly every Tuesday
+      exclude:
+        - holidays
+    - area: sued
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        2026-12-25: 2026-12-24
+        2027-01-01: 2026-12-31
+        Karfreitag: 2027-03-25
+      exclude:
+        - holidays

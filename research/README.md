@@ -180,6 +180,15 @@ Viele Gemeinden nutzen dasselbe CMS. Ein Parser pro Plattform kann deshalb viele
 - 403 bei Ramlinsburg, Maisprach, Eptingen; Zertifikatsfehler unter `www.<name>.ch` u.a. bei Arisdorf, Augst, Giebenach,
   Hersberg, Nenzlingen, Wahlen (vermutlich kantonal gehostet, ungeprüft).
 
+**Nachtrag 2026-12-30 (Abrufe aus der Cloud, Kalender 2027):**
+
+- **AGSE** hat pro Gemeinde eine Seite mit dem Kalender 2027 als PDF (`https://www.agse.ch/de/gemeinde/<name>.php`, gleiches Layout mit
+  Jahresraster): 14 Gemeinden in BL und Nuglar-St. Pantaleon (SO).
+- **OBAV** verlinkt die Kalender aller 12 Mitglieder unter `https://www.obav.ch/index.php/verbands-gebiet/mitgliedsgemeinden`, dort zum Teil noch 2026;
+  die Gemeindeseiten sind teilweise aktueller.
+- Die Server von 20 Gemeinden (u.a. Allschwil, Reinach, Binningen, Therwil, Laufen) lassen die TLS-Verbindung aus der Cloud auslaufen:
+  von einem lokalen Rechner prüfen.
+
 Die folgenden Befunde sind vom 2026-12-09.
 
 Recherche per Websuche (PDFs nicht geöffnet); alle 86 Gemeinden stehen in `gemeinden.csv`.

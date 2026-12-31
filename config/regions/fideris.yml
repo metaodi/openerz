@@ -1,0 +1,24 @@
+region: fideris
+name: Fideris
+canton: GR
+bfs: 3861
+zip: 7235
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Fideris, Bezirk Prättigau/Davos.
+# Quelle (abgerufen 30.12.2026), kein Jahreskalender 2027:
+#   https://www.fideris.ch/abfalldaten (Kehricht jeden Donnerstag, Kunststoff-Sammelsack jeden 1. Montag im Monat)
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+# Papiersammlung (April und Oktober) ohne Daten; Grüngut ist nur Abgabe (siehe Stationen).
+collections:
+  waste:
+    - schedule:
+        - weekly every Thursday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+
+  plastic:
+    - schedule:
+        - every 1st Monday of the month
+      description: "Kunststoff-Recycling im separaten Sammelsack. An Feiertagen Publikation der Gemeinde beachten"

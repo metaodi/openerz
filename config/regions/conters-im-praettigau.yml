@@ -1,0 +1,27 @@
+region: conters-im-praettigau
+name: Conters im Prättigau
+canton: GR
+bfs: 3881
+zip: 7241
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Conters im Prättigau, Bezirk Prättigau/Davos.
+# Quellen (abgerufen 30.12.2026), kein Jahreskalender 2027:
+#   https://www.conters.ch/_rte/dienst/88459 ("Die Kehrichtabfuhr erfolgt jeweils am Mittwoch.")
+#   https://www.conters.ch/_doc/4036495 (Abfallmerkblatt, Ausgabe Mai 2003: Mittwoch vor 07.30 Uhr,
+#   Sperrgut mit Gebührenmarken über die wöchentliche Kehrichtabfuhr)
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+# Karton ist keine Abfuhr (Sammelstelle Malut, Kleinmengen in den Kehricht).
+# Papiersammlung der Gemeindeschule und Altmetall "gemäss Publikation": keine Daten.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      description: "Sperrgut mit Gebührenmarke mit dem Kehricht. An Feiertagen kann die Abfuhr ausfallen oder verschoben werden, Publikation der Gemeinde beachten"
