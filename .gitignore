@@ -825,3 +825,6 @@ docs/**/*.quarto_ipynb
 !csv/anwil/anwil_stationen.csv
 !csv/kaenerkinden/kaenerkinden_stationen.csv
 !csv/seltisberg/seltisberg_stationen.csv
+!csv/schoenenbuch/schoenenbuch_stationen.csv
+!csv/thuernen/thuernen_stationen.csv
+!csv/zunzgen/zunzgen_stationen.csv
