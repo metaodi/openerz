@@ -575,6 +575,21 @@ municipalities = {
             {'slug': 'Delemont-Zone-2-Gare', 'area': 'Zone 2 (Gare)'},
         ],
     },
+    # Gruppe Bezirk Delémont: «Conteneur 800 litres» (128, «conteneurs pucés») ist hier nicht die Kehrichtabfuhr der
+    # Haushalte (diese bringen die Säcke in die Moloks) und bleibt ignoriert
+    'courrendlin': {
+        'zip': '2830',
+        # die zweite Seite «Validité : Janvier - Mars 2027» enthält dieselben Termine; Grüngut nur bis 31.3.
+        'tours': [{'slug': 'Courrendlin-Courrendlin-Rebeuvelier-Vellerat'}],
+    },
+    'courroux': {
+        'zip': '2822',
+        'tours': [{'slug': 'Courroux'}],
+    },
+    'courtetelle': {
+        'zip': '2852',
+        'tours': [{'slug': 'Courtetelle'}],
+    },
 }
 
 # TypeDechetId -> waste_type, 0 sind Feiertage

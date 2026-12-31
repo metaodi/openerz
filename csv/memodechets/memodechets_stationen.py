@@ -167,6 +167,11 @@ REGIONS = {
     # skip_ids: die Déchetterie mobile hat keinen festen Standort (8 Halte in den Quartieren mit eigenen Zeiten)
     'payerne': {'slug': 'Payerne-2026', 'bfs': [5822], 'skip_ids': {33347}},
     'delemont': {'slug': 'Delemont-Zone-1-Ville-et-Bellerive', 'bfs': [6711]},
+    # Gruppe Bezirk Delémont
+    # courrendlin und courtetelle fehlen absichtlich: MEMODéchets nennt dort keine Materialien, die Stationen
+    # stammen von Hand aus dem Guide des déchets (nicht überschreiben). courroux ebenfalls von Hand aus Guide und
+    # MEMODéchets angelegt (ohne swisstopo); der Eintrag hier ersetzt die Adressen durch die von swisstopo
+    'courroux': {'slug': 'Courroux', 'bfs': [6709]},
 }
 
 CANS = {'Aluminium et boîtes de conserve', 'Aluminium', 'Boîtes de conserve (fer-blanc / tôle d’acier)'}

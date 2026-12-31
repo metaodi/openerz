@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"courroux",2822,"Déchèterie Rue de l'Industrie 10",True,True,True,True,True,True,True,True,True,True,True,False,"Déchèterie, Rue de l'Industrie 10, Courroux (Verre, Papier, Carton propre, Aluminium et boîtes de conserve, Ferraille, Huiles minérales et végétales, PET, Piles, batteries et accumulateurs, Textiles et chaussures, Déchets compostables ménagers)"
+"courroux",2823,"Eco-point Grand-Rue Courcelon",False,True,True,True,True,False,False,False,False,False,False,False,"Eco-point, Grand-Rue, Courcelon (Verre, Aluminium et boîtes de conserve, Textiles et chaussures)"
