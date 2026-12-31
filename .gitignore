@@ -122,6 +122,9 @@ csv/**/*.ics
 !csv/aarwangen/aarwangen_stationen.csv
 !csv/muttenz/muttenz_stationen.csv
 !csv/pfeffingen/pfeffingen_stationen.csv
+!csv/blauen/blauen_stationen.csv
+!csv/brislach/brislach_stationen.csv
+!csv/sissach/sissach_stationen.csv
 !csv/unterengstringen/unterengstringen_stationen.csv
 !csv/urdorf/urdorf_stationen.csv
 !csv/uster/uster_stationen.csv

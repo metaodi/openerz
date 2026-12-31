@@ -1,0 +1,56 @@
+region: brislach
+name: Brislach
+canton: BL
+bfs: 2782
+zip: 4225
+# Feiertage des Kantons plus Allerheiligen (Kehrichtabfuhr vom 1.11.2027 verschoben)
+holidays:
+  - Neujahr
+  - Karfreitag
+  - Ostersonntag
+  - Ostermontag
+  - Tag der Arbeit
+  - Auffahrt
+  - Pfingstsonntag
+  - Pfingstmontag
+  - Nationalfeiertag
+  - Allerheiligen
+  - Weihnachten
+  - Stephanstag
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2026-12-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/brislach.csv
+
+# Papier, Karton, Alteisen, Häckseldienst und Weihnachtsbäume kommen aus der Tabelle
+# https://www.brislach.ch/abfalldaten (brislach.py).
+# Kehricht jeden Montag (Regeltext derselben Seite), Kleinsperrgut mit Marke mit dem Kehricht
+# (https://www.brislach.ch/abfallarten), Verschiebedaten aus der Tabelle.
+collections:
+  paper: ~
+  cardboard: ~
+  metal: ~
+  organic: ~
+  chipping_service: ~
+
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-27
+        Pfingstmontag: 2027-05-15
+        Allerheiligen: 2027-10-30
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement:
+        Ostermontag: 2027-03-27
+        Pfingstmontag: 2027-05-15
+        Allerheiligen: 2027-10-30
+      exclude:
+        - holidays
