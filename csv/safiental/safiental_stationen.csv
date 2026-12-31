@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"safiental","7122","Werkhof Valendas","True","True","True","True","True","","","","","True","False","","Castulien 24, 7122 Valendas"
+"safiental","7104","Sammelstelle Buocha Versam","True","True","True","True","True","","","","","True","False","","Hauptstrasse 16, 7104 Versam"
+"safiental","7106","Werkhof Tenna","False","True","True","True","True","","","","","True","False","","Mitte 46, 7106 Tenna"
+"safiental","7107","Werkhof Safien Platz","False","True","True","True","True","","","","","True","False","","Gewerbestrasse 2, 7107 Safien Platz"

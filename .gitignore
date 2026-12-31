@@ -804,3 +804,11 @@ docs/**/*.quarto_ipynb
 !csv/san-vittore/san-vittore_stationen.csv
 !csv/calanca/calanca_stationen.csv
 !csv/davos/davos_stationen.csv
+!csv/breil-brigels/breil-brigels_stationen.csv
+!csv/falera/falera_stationen.csv
+!csv/laax/laax_stationen.csv
+!csv/safiental/safiental_stationen.csv
+!csv/schluein/schluein_stationen.csv
+!csv/sumvitg/sumvitg_stationen.csv
+!csv/tujetsch/tujetsch_stationen.csv
+!csv/flims/flims_stationen.csv
