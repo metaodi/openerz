@@ -519,7 +519,7 @@ describe('make sure the server is running (test.api)', function() {
                 'freienstein-teufen',
                 'fribourg',
                 'frutigen',
-            'fuerstenau',
+                'fuerstenau',
                 'fulenbach',
                 'gachnang',
                 'gaechlingen',
