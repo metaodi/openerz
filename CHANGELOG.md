@@ -419,6 +419,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Hombrechtikon: add data for 2027 and update the collection stations (textiles at Sammelstelle Holflüe, Parkplatz Volg Supermarkt)
 - Dübendorf: the ICS files are no longer available, the dates are now taken from the table on the website, data until 2027-12-31
 - St. Gallen: adapt script to the new format of the open data dataset (one row per street, column `abfuhrgebiet`), data now available until 2027-06-30
+- `basel` reads the dates of years that are missing in the open data from the PDF calendars on bs.ch, with the dates for 2027
 
 ### Fixed
 - `research_sources.py` knows the status `nicht-publiziert`
