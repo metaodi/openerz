@@ -262,6 +262,10 @@ collections:
         - 2027-11-02
         - 2027-11-16
         - 2027-12-14
+    - schedule:
+        - 2027-01-08
+      station: "Werkhof, Längermoosweg 1, Madiswil"
+      description: "Weihnachtsbäume (ungeschmückt): Annahme im Werkhof, 13.00-17.00 Uhr"
   paper:
     - schedule:
         - 2027-03-13
@@ -272,8 +276,3 @@ collections:
         - 2027-03-23
         - 2027-11-08
         - 2027-11-09
-  special:
-    - schedule:
-        - 2027-01-08
-      station: "Werkhof, Längermoosweg 1, Madiswil"
-      description: "Weihnachtsbäume (ungeschmückt): Annahme im Werkhof, 13.00-17.00 Uhr"
