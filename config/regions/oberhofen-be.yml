@@ -1,0 +1,93 @@
+region: oberhofen-be
+name: Oberhofen am Thunersee
+canton: BE
+bfs: 934
+zip: 3653
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Oberhofen am Thunersee (BE), Quelle: Abfallkalender 2027 (PDF, 2 Seiten)
+# https://www.oberhofen.ch/images/files/Bauen-Liegenschaften/Abfallkalender/Abfallkalender-2027.pdf
+# Infoseite https://www.oberhofen.ch/verwaltung/bauwesen/abfall
+# Daten am gerenderten Seitenbild den Monatsspalten zugeordnet, Wochentage geprüft.
+# Kehricht und Sperrgut: ganzjährig dienstags, vom 29.3. bis 31.10. zusätzlich freitags. Kein Feiertag 2027 fällt
+# auf einen Abfuhrtag. Das PDF nennt die Zeit bis 28.3.; die Dienstage im November und Dezember folgen aus der
+# Infoseite (November bis März nur dienstags).
+# Kunststoff wird nicht abgeführt (Sammelstelle Rossweid). Waschtage der Grüncontainer sind nicht erfasst.
+collections:
+  waste:
+    - schedule:
+        - weekly every Tuesday
+        - every Friday from 2027-03-29 until 2027-10-31
+      exclude: [holidays]
+  bulky_goods:
+    - schedule:
+        - weekly every Tuesday
+        - every Friday from 2027-03-29 until 2027-10-31
+      exclude: [holidays]
+  organic:
+    - schedule:
+        - 2027-01-20
+        - 2027-02-10
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-24
+    - schedule:
+        - 2027-12-08
+      description: "Grünabfuhr und gratis Laubabfuhr"
+    - schedule:
+        - 2027-11-17
+      description: "Gratis Laubabfuhr"
+  paper:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-17
+        - 2027-03-24
+        - 2027-04-21
+        - 2027-05-19
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-10
+        - 2027-12-15
+  cardboard:
+    - schedule:
+        - 2027-01-13
+        - 2027-02-17
+        - 2027-03-24
+        - 2027-04-21
+        - 2027-05-19
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-10
+        - 2027-12-15
+  metal:
+    - schedule:
+        - 2027-09-22
+      description: "Gratis Metallabfuhr"
+  special:
+    - schedule:
+        - 2027-10-14
+      description: "Sonderabfalltag"
