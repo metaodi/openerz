@@ -867,3 +867,5 @@ docs/**/*.quarto_ipynb
 !csv/renens/renens_stationen.csv
 !csv/hilterfingen/hilterfingen_stationen.csv
 !csv/oberhofen-be/oberhofen-be_stationen.csv
+!csv/riggisberg/riggisberg_stationen.csv
+!csv/toffen/toffen_stationen.csv

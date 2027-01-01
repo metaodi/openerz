@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"toffen",3125,"Sammelstelle Gemeindeverwaltung",True,True,True,True,True,False,False,False,False,True,True,True,"Bahnhofstrasse 1, 3125 Toffen"
+"toffen",3125,"Bahnhof (Kleidercontainer)",False,False,False,True,False,False,False,False,False,False,False,False,"Bahnhof, 3125 Toffen"
+"toffen",3125,"Coop (Kleidercontainer)",False,False,False,True,False,False,False,False,False,False,False,False,"Coop, 3125 Toffen"

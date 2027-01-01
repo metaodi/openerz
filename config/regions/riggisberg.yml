@@ -1,0 +1,108 @@
+region: riggisberg
+name: Riggisberg
+canton: BE
+bfs: 879
+area_label: Riggisberg, Rüti, Rümligen (oberer/unterer Teil), Gurnigelbad und Laas
+places: [Rüti, Rümligen, Gurnigelbad, Laas]
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen: Seite https://www.riggisberg.ch/de/verwaltung/dienstleistungen/abfall_kehricht, PDFs unter
+# https://www.riggisberg.ch/media/web/2018.riggisberg.ch/media/verwaltung/dienstleistungen/abfall_kehricht/
+# (Achtung, dort liegen auch die Fassungen 2026):
+# - ABFALLKALENDER 2027.pdf (Kehrichttage und Verschiebungen je Ortsteil, Sammelstellen)
+# - Merkblatt Grünabfuhr_Rümligen 2027.pdf (Einzeldaten, nur unterer Teil von Rümligen)
+# - KEHRICHTABFUHR Gurnigelbad - Gurnigelberghaus - Laas.pdf (Einzeldaten 2027; Restaurant Gantrisch Lodge,
+#   Restaurant Gurnigelbad, Siedlung Laas)
+# Papier, Karton, Sperrgut: keine Sammeltermine (Abfallzentrum; Sperrgut mit Marke in der Kehrichtabfuhr).
+# Grüngut: ausser im unteren Teil von Rümligen nur Abgabe im Abfallzentrum.
+# PLZ je Gebiet (3132 Riggisberg, 3099 Rüti, 3128 Rümligen). Für Gurnigelbad/Laas nennt die Quelle keine: 3099
+# angenommen (jedes Gebiet braucht eine PLZ, sonst wird die Spalte beim Export zur Kommazahl und der PLZ-Filter leer).
+collections:
+  waste:
+    # «Kein Feiertag betroffen»
+    - area: Riggisberg
+      zip: 3132
+      schedule:
+        - weekly every Wednesday
+      exclude: [holidays]
+    # Auffahrt -> Freitag
+    - area: Rüti
+      zip: 3099
+      schedule:
+        - weekly every Thursday
+      holiday_replacement: next day
+      exclude: [holidays]
+    # Ostermontag, Pfingstmontag -> Dienstag
+    - area: Rümligen oberer Teil
+      zip: 3128
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+      exclude: [holidays]
+    # Neujahr -> Di 5.1., Karfreitag -> Do 25.3.
+    - area: Rümligen unterer Teil
+      zip: 3128
+      schedule:
+        - weekly every Friday
+      holiday_replacement:
+        Neujahr: 2027-01-05
+        Karfreitag: previous day
+      exclude: [holidays]
+    - area: Gurnigelbad und Laas
+      zip: 3099
+      description: "Restaurant Gantrisch Lodge, Restaurant Gurnigelbad, Siedlung Laas"
+      schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-07
+        - 2027-05-20
+        - 2027-05-31
+        - 2027-06-14
+        - 2027-06-28
+        - 2027-07-12
+        - 2027-07-26
+        - 2027-08-09
+        - 2027-08-23
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+
+  organic:
+    - area: Rümligen unterer Teil
+      zip: 3128
+      description: "Grüngutcontainer bis 7.00 Uhr bei den Kehricht-Sammelstellen"
+      schedule:
+        - 2027-03-01
+        - 2027-03-15
+        - 2027-04-05
+        - 2027-04-19
+        - 2027-05-03
+        - 2027-05-19 # Mittwoch
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-09-06
+        - 2027-09-20
+        - 2027-10-04
+        - 2027-10-18
+        - 2027-11-01
+        - 2027-11-15
+        - 2027-12-06
+        # 2027-12-20: laut Merkblatt keine Abfuhr
