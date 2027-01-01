@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"zweisimmen",3770,"Entsorgungszentrum Galgenbühl",True,True,True,False,True,True,True,True,True,False,True,True,"Galgenbühlweg 2j"
+"zweisimmen",3770,"Sammelstelle Schulstrasse",False,True,True,True,True,False,False,False,False,False,True,True,"Schulstrasse 1c"
+"zweisimmen",3770,"Sammelstelle Hüsy Blankenburg",False,True,True,False,True,False,False,False,False,False,False,False,"Hüsy-Stutz 1, beim Parkplatz des Restaurants"
+"zweisimmen",3770,"Sammelstelle Grubenwald",False,True,False,False,False,False,False,False,False,False,False,False,"Schulweg 8d"
+"zweisimmen",3770,"Altkleidercontainer Landi",False,False,False,True,False,False,False,False,False,False,False,False,"Thunstrasse 29h"

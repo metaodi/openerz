@@ -873,3 +873,6 @@ docs/**/*.quarto_ipynb
 !csv/madiswil/madiswil_stationen.csv
 !csv/rueegsau/rueegsau_stationen.csv
 !csv/signau/signau_stationen.csv
+!csv/ringgenberg/ringgenberg_stationen.csv
+!csv/wynigen/wynigen_stationen.csv
+!csv/zweisimmen/zweisimmen_stationen.csv
