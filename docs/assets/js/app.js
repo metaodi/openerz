@@ -539,7 +539,7 @@
             grid.appendChild(li);
         });
         Array.prototype.forEach.call(document.querySelectorAll('[data-region-count]'), function (el) {
-            el.textContent = state.regions.length;
+            el.textContent = formatNumber(state.regions.length);
         });
     }
 
@@ -933,7 +933,7 @@
                     var more = document.createElement('button');
                     more.type = 'button';
                     more.className = 'oe-btn oe-btn--ghost stations__more';
-                    more.textContent = 'Alle ' + rows.length + ' Sammelstellen anzeigen';
+                    more.textContent = 'Alle ' + formatNumber(rows.length) + ' Sammelstellen anzeigen';
                     more.addEventListener('click', function () {
                         Array.prototype.forEach.call(list.children, function (li) { li.hidden = false; });
                         more.remove();
@@ -1583,7 +1583,7 @@
             var badges = [];
             kantone.forEach(function (k) {
                 var n = counts[k.kt] || 0;
-                var label = 'Kanton ' + k.name + ': ' + (n ? (n === 1 ? '1 Gemeinde' : n + ' Gemeinden') + ' mit Daten' : 'noch keine Daten');
+                var label = 'Kanton ' + k.name + ': ' + (n ? (n === 1 ? '1 Gemeinde' : formatNumber(n) + ' Gemeinden') + ' mit Daten' : 'noch keine Daten');
                 if (soon[k.kt]) {
                     label += soon[k.kt] === n ? ', noch keine für ' + nextYear
                         : ', davon ' + soon[k.kt] + ' noch nicht für ' + nextYear;
@@ -1637,7 +1637,7 @@
             highlightMap();
             $('karte-title').textContent = 'Kanton ' + data.name;
             $('karte-back').hidden = false;
-            setInfo(ok ? (ok === 1 ? '1 Gemeinde' : ok + ' Gemeinden') + ' im Kanton ' + data.name +
+            setInfo(ok ? (ok === 1 ? '1 Gemeinde' : formatNumber(ok) + ' Gemeinden') + ' im Kanton ' + data.name +
                 ' mit Daten. Klicke auf eine farbige Gemeinde, um ihre Termine zu sehen.' +
                 (soon ? ' Bei schraffierten Gemeinden enden die Daten bald.' : '')
                 : 'Im Kanton ' + data.name + ' gibt es leider noch keine Gemeinden mit Daten.');
@@ -1911,6 +1911,11 @@
 
     function unique(list) {
         return list.filter(function (v, i, a) { return v && a.indexOf(v) === i; });
+    }
+
+    // Swiss thousands separator: 1013 -> 1'013 (toLocaleString uses ’ or ' depending on the browser)
+    function formatNumber(n) {
+        return String(n).replace(/\B(?=(\d{3})+$)/g, '\'');
     }
 
     function esc(s) {

@@ -1,11 +1,11 @@
 ---
-title: "1000 Gemeinden bei OpenERZ"
-description: "Zum Jahreswechsel sind über 1000 Gemeinden mit ihren Abfuhrterminen 2027 dabei. Dort leben fast drei Viertel der Schweizer Bevölkerung."
+title: "1'000 Gemeinden bei OpenERZ"
+description: "Zum Jahreswechsel sind über 1'000 Gemeinden mit ihren Abfuhrterminen 2027 dabei. Dort leben fast drei Viertel der Schweizer Bevölkerung."
 date: 2027-01-01
 categories: [Neue Gemeinde, Neue Daten]
 ---
 
-Das neue Jahr beginnt mit einer runden Zahl: Bei OpenERZ findest du jetzt die Abfuhrtermine 2027 von **über 1000 Gemeinden**. Das ist fast die Hälfte aller Gemeinden der Schweiz. Weil viele grosse dabei sind, leben dort rund 6,7 Millionen Menschen, also fast drei Viertel der Bevölkerung.
+Das neue Jahr beginnt mit einer runden Zahl: Bei OpenERZ findest du jetzt die Abfuhrtermine 2027 von **über 1'000 Gemeinden**. Das ist fast die Hälfte aller Gemeinden der Schweiz. Weil viele grosse dabei sind, leben dort rund 6,7 Millionen Menschen, also fast drei Viertel der Bevölkerung.
 
 Angefangen hat OpenERZ im [Dezember 2014](2014-12-11-openerz-ist-online.qmd) mit einer einzigen Stadt: Zürich. Noch Anfang Dezember 2026 waren es gut 20 Gemeinden, vor Weihnachten [über 530 in allen 26 Kantonen](2026-12-22-alle-kantone.qmd). Seither sind fast 500 dazugekommen.
 
@@ -14,7 +14,7 @@ Angefangen hat OpenERZ im [Dezember 2014](2014-12-11-openerz-ist-online.qmd) mit
 - **Komplett:** In Basel-Stadt, Glarus, Nidwalden, Obwalden, Thurgau, Uri und Zug ist jede Gemeinde dabei.
 - **Fast komplett:** In den Kantonen Zürich, St. Gallen, Schwyz und Appenzell Ausserrhoden deckt OpenERZ über 90 % der Bevölkerung ab.
 - **Städte:** Rund 150 der 173 Städte sind dabei. Neu sind zum Beispiel Rheinfelden, Langenthal, Interlaken, Einsiedeln, Davos, Altstätten, Prilly, Renens, Delémont, Locarno und Mendrisio.
-- **Sammelstellen:** Rund 3900 Orte für Glas, Metall, Textilien, Altöl und mehr sind erfasst.
+- **Sammelstellen:** Rund 3'900 Orte für Glas, Metall, Textilien, Altöl und mehr sind erfasst.
 
 Am meisten fehlt noch im Wallis und im Tessin. Dort kommt der Kehricht vielerorts in Container, und nicht jede Gemeinde publiziert einen Kalender.
 

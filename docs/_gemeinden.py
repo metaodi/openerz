@@ -44,6 +44,11 @@ def esc(text):
     return html.escape(str(text), quote=True)
 
 
+def format_number(number):
+    """Swiss thousands separator: 1013 -> 1'013"""
+    return f"{number:,}".replace(",", "'")
+
+
 def upper_first(text):
     return text[:1].upper() + text[1:]
 
@@ -222,11 +227,11 @@ def overview(regions):
         items = sorted(by_canton[canton], key=lambda item: item[0].lower())
         links = "".join(f'<li><a href="{esc(region)}/">{esc(name)}</a></li>' for name, region in items)
         title = f"Kanton {CANTONS[canton]}" if canton in CANTONS else "Weitere"
-        sections.append(f'<h2>{esc(title)} <span class="muted small">({len(items)})</span></h2>'
+        sections.append(f'<h2>{esc(title)} <span class="muted small">({format_number(len(items))})</span></h2>'
                         f'<ul class="gemeinde-list">{links}</ul>')
     return f'''---
 pagetitle: "Abfuhrtermine aller Gemeinden"
-description: "Die Abfuhrtermine von {len(regions)} Schweizer Gemeinden, eine Seite pro Gemeinde – ansehen, als Kalender abonnieren oder als PDF ausdrucken."
+description: "Die Abfuhrtermine von {format_number(len(regions))} Schweizer Gemeinden, eine Seite pro Gemeinde – ansehen, als Kalender abonnieren oder als PDF ausdrucken."
 page-layout: custom
 anchor-sections: false
 ---
@@ -238,7 +243,7 @@ anchor-sections: false
   <div class="oe-container">
     <div class="oe-section__head">
       <h1>Abfuhrtermine aller Gemeinden</h1>
-      <p class="lead">Jede der {len(regions)} Gemeinden hat eine eigene Seite: die nächsten Termine, die Regeln in Worten,
+      <p class="lead">Jede der {format_number(len(regions))} Gemeinden hat eine eigene Seite: die nächsten Termine, die Regeln in Worten,
         die Sammelstellen und das Kalender-Abo. Die Termine aller Gemeinden findest du auch auf der
         <a href="../index.html#termine">Startseite</a>.</p>
     </div>
