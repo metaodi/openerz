@@ -1,0 +1,100 @@
+region: bussigny
+name: Bussigny
+canton: VD
+bfs: 5624
+zip: 1030
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bussigny (Kanton Waadt): «Bussitri, Info déchets 2027» (Faltblatt-PDF, 4 Seiten, Commune de Bussigny).
+# Webseite: https://www.bussigny.ch/guichet-virtuel/environnements/dechets
+# Die Website sperrt automatische Abrufe (robots.txt sperrt /images/, wo das PDF liegt; die Seite selbst
+# antwortet mit 403): Das PDF wurde vom User hochgeladen (31.12.2026). Fürs Jahresupdate muss wieder ein
+# Mensch das PDF laden.
+# Die Abfallarten sind im Kalender (S. 3) farbige Symbole; sie wurden programmatisch pro Tag gelesen, am Bild
+# jeden Monat gegengelesen und mit den Regeln unten für alle Tage des Jahres abgeglichen.
+#
+# Incinérables: Mo und Do. Biodéchets: Di. Papier/Karton: Mi.
+# «Dates modifiées pour cause de fériés» (rotes Ausrufezeichen: keine Abfuhr): 26.3., 29.3., 6.5., 17.5., 20.9.
+# Ersatz Incinérables: Mo 29.3. auf Di 30.3., Auffahrt Do 6.5. auf Mi 5.5., Mo 17.5. auf Di 18.5.,
+# Mo 20.9. auf Di 21.9.
+#
+# Ab 1.1.2027 werden Plastikflaschen/-flacons und Getränkekartons nicht mehr gesammelt (S. 4).
+# Verre (Glas): letzter Freitag im Monat, im März Do 25.3. statt Karfreitag; Einzeldaten aus dem Kalender.
+# Nicht übernommen: Encombrants auf Anmeldung
+# (021 637 66 66, CHF 60.- bis 2 m3).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+        - weekly every Thursday
+      holiday_replacement:
+        default: next day
+        Auffahrt: previous day
+
+  organic:
+    - schedule:
+        - every Tuesday from 2027-01-19 until 2027-12-31
+    # Am 5. und 12.1. steht im Kalender neben dem Bio-Symbol ein Tannenbaum (ohne Legende).
+    - schedule:
+        - 2027-01-05
+        - 2027-01-12
+      description: "Biodéchets et sapins de Noël"
+
+  paper: &papier_karton
+    - schedule:
+        - weekly every Wednesday
+
+  cardboard: *papier_karton
+
+  glass:
+    - schedule:
+        - 2027-01-29
+        - 2027-02-26
+        - 2027-03-25
+        - 2027-04-30
+        - 2027-05-28
+        - 2027-06-25
+        - 2027-07-30
+        - 2027-08-27
+        - 2027-09-24
+        - 2027-10-29
+        - 2027-11-26
+        - 2027-12-31
+
+  mobile:
+    - station: "Déchèterie mobile M1, Place du Four"
+      description: "samedi 13h30-17h30"
+      schedule:
+        - 2027-01-09
+        - 2027-02-06
+        - 2027-03-06
+        - 2027-04-03
+        - 2027-05-01
+        - 2027-06-05
+        - 2027-07-03
+        - 2027-08-07
+        - 2027-09-04
+        - 2027-10-02
+        - 2027-11-06
+        - 2027-12-04
+    - station: "Déchèterie mobile M2, Parking St-Germain"
+      description: "samedi 8h-12h"
+      schedule:
+        - 2027-01-23
+        - 2027-02-20
+        - 2027-03-20
+        - 2027-04-17
+        - 2027-05-15
+        - 2027-06-19
+        - 2027-07-17
+        - 2027-08-21
+        - 2027-09-18
+        - 2027-10-16
+        - 2027-11-20
+        - 2027-12-18
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)

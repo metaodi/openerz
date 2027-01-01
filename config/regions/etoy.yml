@@ -1,0 +1,18 @@
+region: etoy
+name: Etoy
+canton: VD
+bfs: 5636
+zip: 1163
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Etoy, Bezirk Morges.
+# Quelle (abgerufen 31.12.2026), kein Jahreskalender 2027:
+#   https://www.etoy.ch/N1262/info-dechets.html (ordures ménagères «tous les mercredis matin»)
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+collections:
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      description: "Ordures ménagères, erst am Morgen bereitstellen. Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"

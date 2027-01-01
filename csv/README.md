@@ -52,6 +52,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `arth`
     - `attinghausen`
     - `au-sg`
+    - `aubonne`
     - `auenstein`
     - `avenches`
     - `avers`
@@ -92,6 +93,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bettwiesen`
     - `bettwil`
     - `bever`
+    - `bex`
     - `biasca`
     - `biberstein`
     - `bichelsee-balterswil`
@@ -113,6 +115,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `bottenwil`
     - `bottighofen`
     - `boudry`
+    - `bourg-en-lavaux`
     - `braunau`
     - `bregaglia`
     - `breil-brigels`
@@ -146,6 +149,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `buochs`
     - `burgdorf`
     - `buseno`
+    - `bussigny`
     - `bussnang`
     - `buttwil`
     - `buus`
@@ -256,6 +260,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `eschert`
     - `eschlikon`
     - `escholzmatt-marbach`
+    - `etoy`
     - `ettiswil`
     - `evionnaz`
     - `faellanden`
@@ -280,6 +285,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `flims`
     - `flueelen`
     - `flums`
+    - `founex`
     - `fraeschels`
     - `fraubrunnen`
     - `frauenfeld`
@@ -303,11 +309,13 @@ The calendar must be available as CSV with the following structure to ensure the
     - `gersau`
     - `geuensee`
     - `giffers`
+    - `gimel`
     - `giornico`
     - `gipf-oberfrick`
     - `gisikon`
     - `giswil`
     - `givisiez`
+    - `gland`
     - `glarus`
     - `glarus-nord`
     - `glarus-sued`
@@ -479,6 +487,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `lostallo`
     - `lostorf`
     - `loveresse`
+    - `lucens`
     - `luetisburg`
     - `luetzelflueh`
     - `lufingen`
@@ -623,6 +632,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ostermundigen`
     - `othmarsingen`
     - `payerne`
+    - `penthalaz`
     - `perrefitte`
     - `personico`
     - `pery-la-heutte`
@@ -687,6 +697,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `roches-be`
     - `roggwil-be`
     - `roggwil-tg`
+    - `rolle`
     - `romanshorn`
     - `romont-be`
     - `romont-fr`
@@ -1057,6 +1068,7 @@ The collection stations must be available as CSV with the following structure:
     - `arni-ag`
     - `attinghausen`
     - `au-sg`
+    - `aubonne`
     - `auenstein`
     - `avenches`
     - `avry`
@@ -1089,6 +1101,7 @@ The collection stations must be available as CSV with the following structure:
     - `bettwiesen`
     - `bettwil`
     - `bever`
+    - `bex`
     - `biberstein`
     - `bichelsee-balterswil`
     - `biel`
@@ -1104,6 +1117,7 @@ The collection stations must be available as CSV with the following structure:
     - `bonstetten`
     - `bottenwil`
     - `boudry`
+    - `bourg-en-lavaux`
     - `braunau`
     - `breil-brigels`
     - `breitenbach`
@@ -1133,6 +1147,7 @@ The collection stations must be available as CSV with the following structure:
     - `buochs`
     - `burgdorf`
     - `buseno`
+    - `bussigny`
     - `buttwil`
     - `buus`
     - `calanca`
@@ -1230,6 +1245,7 @@ The collection stations must be available as CSV with the following structure:
     - `eschert`
     - `eschlikon`
     - `escholzmatt-marbach`
+    - `etoy`
     - `ettiswil`
     - `evionnaz`
     - `faellanden`
@@ -1250,6 +1266,7 @@ The collection stations must be available as CSV with the following structure:
     - `flims`
     - `flueelen`
     - `flums`
+    - `founex`
     - `fraeschels`
     - `fraubrunnen`
     - `freienbach`
@@ -1268,10 +1285,12 @@ The collection stations must be available as CSV with the following structure:
     - `geroldswil`
     - `geuensee`
     - `giffers`
+    - `gimel`
     - `gipf-oberfrick`
     - `gisikon`
     - `giswil`
     - `givisiez`
+    - `gland`
     - `glarus`
     - `glarus-nord`
     - `glarus-sued`
@@ -1419,6 +1438,7 @@ The collection stations must be available as CSV with the following structure:
     - `lommiswil`
     - `lostallo`
     - `lostorf`
+    - `lucens`
     - `luetisburg`
     - `luetzelflueh`
     - `lufingen`
@@ -1605,6 +1625,7 @@ The collection stations must be available as CSV with the following structure:
     - `rochefort`
     - `roches-be`
     - `roggwil-be`
+    - `rolle`
     - `romont-be`
     - `romont-fr`
     - `root`
@@ -3316,6 +3337,16 @@ The dates are rules in the config files in `config/regions/`. In the PDF calenda
 - `chiasso`: [Calendario ecologico 2027](https://www.chiasso.ch/wp-content/uploads/2026/11/Calendario-ecologico-Chiasso-2027.pdf) (PDF), rules on the [website](https://www.chiasso.ch/ambiente-territorio-sicurezza/ambiente/rifiuti/). The two areas (carta 1 and carta 2) only apply to paper and cardboard, their borders are only shown on a map. Stations from the same PDF and the website.
 - `locarno`: [Calendario rifiuti 2027](https://www.locarno.ch/files/documenti/Calendario_rifiuti_2027.pdf) (PDF), two areas for organic waste. Household waste is only collected at the Ecopunti, so there are no dates. The stations (Ecocentro and 18 Ecopunti) come from the same PDF, their postcodes are assumed.
 - `mendrisio`: flyer «Calendario ecologico 2027» (PDF, linked on the [website](https://mendrisio.ch/de/home/vivere-e-visitare/ambiente/rifiuti/tipologia-e-smaltimento.html)), one area per quartiere. The website blocks automated requests, so the PDF has to be downloaded by hand. Salorino, Somazzo and Tremona only have containers for household waste, for Cragno the weekday is not published. The stations come from [recycling-map.ch](https://recycling-map.ch/) (`csv/mendrisio/mendrisio_stationen.py`, run by hand).
+
+### Canton of Vaud: Aubonne, Bex, Bourg-en-Lavaux, Bussigny, Etoy, Founex, Gimel, Gland, Lucens, Penthalaz and Rolle
+All sources are listed in the comments of the region configs.
+
+- Bussigny: rules from the leaflet "Bussitri, Info déchets 2027" (PDF with symbols). The website blocks automated requests, the PDF has to be downloaded by hand. The monthly glass collection is included as `glass`.
+- Gland: rules from the calendar 2027 (PDF with coloured cells, areas `Nord` and `Sud`). Three Mondays and Tuesdays (May 31, August 30 and 31) are not coloured in the calendar and were added according to the weekly rule on the website.
+- Penthalaz: only organic waste (calendar 2027 as an image), no collection stations.
+- Bex: rules from the Guide des déchets 2027 of MEMODéchets (3 sectors). The dates of the app contradict the guide and are not used.
+- Lucens: tour 4131 in `csv/memodechets/memodechets.py`, split into 3 areas according to the annex of the municipality.
+- Aubonne, Bourg-en-Lavaux, Etoy, Founex, Gimel and Rolle: rules from the websites, there is no calendar for 2027. Only Founex (next working day) and Gimel (day before) publish a rule for public holidays, for the others the description points this out.
 
 ### Renens
 

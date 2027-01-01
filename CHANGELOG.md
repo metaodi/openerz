@@ -5,7 +5,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
-- New waste type `glass` for the door-to-door collection of glass (API, website, PDF calendar and rule editor), with the first dates for `renens`
+- New regions `aubonne`, `bourg-en-lavaux`, `etoy`, `founex`, `gimel` and `rolle` in Vaud for 2027 based on rules from the websites, with collection stations
+- New region `bex` in Vaud for 2027 based on rules from the MEMODéchets guide (3 sectors), with 24 collection stations
+- New region `bussigny` in Vaud for 2027 based on rules from the PDF calendar (with mobile recycling centres), with 3 collection stations
+- New region `gland` in Vaud for 2027 based on rules from the PDF calendar (2 areas), with 10 collection stations
+- New region `lucens` in Vaud for 2027 based on MEMODéchets (3 areas), with 8 collection stations
+- New region `penthalaz` in Vaud for 2027 (organic waste only)
+- New waste type `glass` for the door-to-door collection of glass (API, website, PDF calendar and rule editor), with the first dates for `bussigny` and `renens`
 - New region `chiasso` in Ticino for 2027 based on rules from the PDF calendar (2 areas for paper and cardboard), with 8 collection stations
 - New region `delemont` in Jura for 2027 based on MEMODéchets (2 zones, dates until the end of March), with 7 collection stations
 - New region `locarno` in Ticino for 2027 based on rules from the PDF calendar (2 areas for organic waste), with 19 collection stations
