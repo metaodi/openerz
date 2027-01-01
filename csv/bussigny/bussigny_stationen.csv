@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"bussigny",1030,"Déchettri, déchèterie intercommunale",True,True,True,True,True,True,True,True,True,,True,True,"Accès par la rue de Morges, zone commerciale de Crissier; lundi-vendredi 9h-12h et 14h-18h, samedi 9h-16h (fermeture des portes à 15h45); carte d'accès, réservée aux particuliers. Plastiques durs et sagex acceptés, plus de flacons en plastique ni de briques à boissons"
+"bussigny",1030,"Écopoint Place du Four",True,False,True,True,True,False,False,False,False,False,True,False,"Écopoint, Place du Four, 1030 Bussigny (huiles végétales et minérales, habits, piles, aluminium et fer blanc)"
+"bussigny",1030,"Écopoint Parking St-Germain",True,False,True,True,True,False,False,False,False,False,True,False,"Écopoint, Parking St-Germain, 1030 Bussigny (huiles végétales et minérales, habits, piles, aluminium et fer blanc)"

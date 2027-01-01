@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(1002);
-            response.result.result.length.should.equal(1002);
+            response.result._metadata.total_count.should.equal(1013);
+            response.result.result.length.should.equal(1013);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -283,6 +283,7 @@ describe('make sure the server is running (test.api)', function() {
                 'arth',
                 'attinghausen',
                 'au-sg',
+                'aubonne',
                 'auenstein',
                 'avenches',
                 'avers',
@@ -323,6 +324,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bettwiesen',
                 'bettwil',
                 'bever',
+                'bex',
                 'biasca',
                 'biberstein',
                 'bichelsee-balterswil',
@@ -344,6 +346,7 @@ describe('make sure the server is running (test.api)', function() {
                 'bottenwil',
                 'bottighofen',
                 'boudry',
+                'bourg-en-lavaux',
                 'braunau',
                 'bregaglia',
                 'breil-brigels',
@@ -377,6 +380,7 @@ describe('make sure the server is running (test.api)', function() {
                 'buochs',
                 'burgdorf',
                 'buseno',
+                'bussigny',
                 'bussnang',
                 'buttwil',
                 'buus',
@@ -488,6 +492,7 @@ describe('make sure the server is running (test.api)', function() {
                 'eschert',
                 'eschlikon',
                 'escholzmatt-marbach',
+                'etoy',
                 'ettiswil',
                 'evionnaz',
                 'faellanden',
@@ -512,6 +517,7 @@ describe('make sure the server is running (test.api)', function() {
                 'flims',
                 'flueelen',
                 'flums',
+                'founex',
                 'fraeschels',
                 'fraubrunnen',
                 'frauenfeld',
@@ -536,11 +542,13 @@ describe('make sure the server is running (test.api)', function() {
                 'gersau',
                 'geuensee',
                 'giffers',
+                'gimel',
                 'giornico',
                 'gipf-oberfrick',
                 'gisikon',
                 'giswil',
                 'givisiez',
+                'gland',
                 'glarus',
                 'glarus-nord',
                 'glarus-sued',
@@ -715,6 +723,7 @@ describe('make sure the server is running (test.api)', function() {
                 'lostallo',
                 'lostorf',
                 'loveresse',
+                'lucens',
                 'luetisburg',
                 'luetzelflueh',
                 'lufingen',
@@ -861,6 +870,7 @@ describe('make sure the server is running (test.api)', function() {
                 'ostermundigen',
                 'othmarsingen',
                 'payerne',
+                'penthalaz',
                 'perrefitte',
                 'personico',
                 'pery-la-heutte',
@@ -927,6 +937,7 @@ describe('make sure the server is running (test.api)', function() {
                 'roches-be',
                 'roggwil-be',
                 'roggwil-tg',
+                'rolle',
                 'romanshorn',
                 'romont-be',
                 'romont-fr',
