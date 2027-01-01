@@ -1,0 +1,20 @@
+region: courtetelle
+name: Courtételle
+canton: JU
+bfs: 6710
+zip: 2852
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/courtetelle.csv
+
+# Courtételle: Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets),
+# https://www.memodechets.ch/MemoDechets/Courtetelle
+# Die Termine stammen aus der Tour der Seite, siehe csv/memodechets/memodechets.py. Eine Tour für die ganze Gemeinde.
+# Kehricht: mittwochs (Säcke in die Moloks); Sperrgut: 11. März. «Plastiques agricoles» ist nicht übernommen.
+# ACHTUNG: Ein Guide 2027 ist noch nicht publiziert (2026 gab es zwei Sperrgutsammlungen).
+# Nachladen ab Mitte März 2027.
+collections:
+  waste: ~
+  bulky_goods: ~
