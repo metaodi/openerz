@@ -13,7 +13,7 @@ status: done
 # https://www.morges.ch/vivre-a-morges/trier-ses-dechets/gerer-et-trier-ses-dechets-proprete-urbaine-200984
 # Die robots.txt sperrt Claude: PDFs von Hand herunterladen.
 # Farben Tag für Tag aus dem Seitenbild gelesen: Orange = Kehricht, Gelb = Papier/Karton, Grün = Déchets organiques,
-# Blau = Glas (alle zwei Wochen, noch nicht erfasst, Abfallart `glass`). Geteilte Felder = mehrere Abfuhren am gleichen Tag.
+# Blau = Glas (alle zwei Wochen am Fr, A und B: Karfreitag -> Do 25.3.). Geteilte Felder = mehrere Abfuhren am gleichen Tag.
 # Kehricht: A und B Do (Auffahrt 6.5. -> Fr 7.5.), C und D Di. Papier/Karton alle zwei Wochen: A und D Mi, B und C Do
 # (B: Auffahrt -> Fr 7.5.). Déchets organiques: A und B Di, C und D Mo.
 # In den Wochen mit Ostermontag, Pfingstmontag und Lundi du Jeûne verschiebt sich das Grüngut in allen Zonen um einen Tag
@@ -97,6 +97,22 @@ collections:
     - area: D
       schedule:
         - every other Wednesday from 2027-01-06 until 2027-12-22
+
+  glass:
+    - area: A
+      schedule:
+        - every other Friday from 2027-01-15 until 2027-12-31
+      holiday_replacement: previous day
+    - area: B
+      schedule:
+        - every other Friday from 2027-01-15 until 2027-12-31
+      holiday_replacement: previous day
+    - area: C
+      schedule:
+        - every other Friday from 2027-01-08 until 2027-12-24
+    - area: D
+      schedule:
+        - every other Friday from 2027-01-08 until 2027-12-24
 
 # Feiertage 2027
 exclude:

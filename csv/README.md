@@ -2652,7 +2652,7 @@ Rules from the 2027 PDFs of [Aigle](https://www.aigle.ch/data/dataimages/Upload/
 
 ### Further municipalities in Vaud
 
-Rules from the 2027 calendars of the municipalities, read by colour or symbol where the PDF is graphical. Glass is included for Echandens, Lutry (only the quarter Taillepied, in the area Sud) and Saint-Sulpice, not yet for Morges. Christmas trees and collections on request are left out:
+Rules from the 2027 calendars of the municipalities, read by colour or symbol where the PDF is graphical. Glass is included for Echandens, Lutry (only the quarter Taillepied, in the area Sud), Morges and Saint-Sulpice. Christmas trees and collections on request are left out:
 
 - Chardonne: [calendar](https://www.chardonne.ch/wp-content/uploads/2026/12/INFO-DECHETERIE-2027WEB.pdf), stations from the [website](https://www.chardonne.ch/gestion-des-dechets/) (only glass and PET are stated)
 - Chavannes-près-Renens: [calendar](https://www.chavannes.ch/images/pdf/Pages_de_261123-RECYCLE-CHAVANNES-A3-calendrier2027.pdf) (`robots.txt` disallows `/images/`, download the PDF manually), station from [recycling-map.ch](https://recycling-map.ch/)
