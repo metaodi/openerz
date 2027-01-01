@@ -30,8 +30,8 @@ status: done
 #   Auffahrt (Do 6.5.): PL Kehricht -> Fr 7.5.; Pfingstmontag (Mo 17.5.): PL Kehricht -> Di 18.5., PL Organique -> Mi 19.5.,
 #   GL Organique (Di 18.5.) ebenfalls -> Mi 19.5.; Genfer Bettag (Do 9.9.): PL Kehricht -> Fr 10.9.
 #   Papier-Karton (Mi) ohne Verschiebungen. Wiederherstellung der Republik (Fr 31.12.) und Weihnachten (Sa 25.12.) ohne Änderung.
-# Nicht übernommen: Glas (Do, keine Abfallart in OpenERZ), Christbaum-Abfuhr (Januar, Éco-points), Verschiebung von Glas
-# (5.5., 8.9.).
+#   Glas (Do, beide Gebiete): Auffahrt -> Mi 5.5., Genfer Bettag -> Mi 8.9.
+# Nicht übernommen: Christbaum-Abfuhr (Januar, Éco-points).
 exclude:
   - holidays
 
@@ -94,3 +94,17 @@ collections:
         - every last Thursday of the month
 
   metal: *sperrgut
+
+  glass:
+    - area: Petit-Lancy
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-05
+        Genfer Bettag: 2027-09-08
+    - area: Grand-Lancy
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-05
+        Genfer Bettag: 2027-09-08

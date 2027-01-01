@@ -15,7 +15,8 @@ status: done
 # Kehricht: Zone 1 Di, Zone 2 Mo + Do (Strassenlisten stehen im PDF, hier nicht hinterlegt). Biodéchets cuisine et jardin: Mi.
 # Papier/Karton: Fr (ganze Gemeinde). Verschiebungen 2027: Mo 29.3., Do 6.5., Mo 17.5. und Mo 20.9. (Zone 2) auf den nächsten Tag,
 # Papier Fr 26.3. (Karfreitag) auf Do 25.3.; am 1.1. (Neujahr) fällt die Papierabfuhr aus (ohne Ersatz).
-# Nicht übernommen: Glas (2x pro Monat am Mittwoch, kein Abfalltyp), Christbäume (Mi 6.1., Mi 13.1., Mi 29.12.),
+# Glas: jeden zweiten Mittwoch ab 6.1. (ganze Gemeinde).
+# Nicht übernommen: Christbäume (Mi 6.1., Mi 13.1., Mi 29.12.),
 # Encombrants auf Anmeldung, Déchetterie communale (Mo, Mi, Sa), Déchetterie mobile (letzter Samstag im Monat, Ecopoint du Pontet).
 collections:
   waste:
@@ -47,6 +48,35 @@ collections:
       holiday_replacement:
         default: none
         Karfreitag: previous day
+
+  glass:
+    - schedule:
+        - 2027-01-06
+        - 2027-01-20
+        - 2027-02-03
+        - 2027-02-17
+        - 2027-03-03
+        - 2027-03-17
+        - 2027-03-31
+        - 2027-04-14
+        - 2027-04-28
+        - 2027-05-12
+        - 2027-05-26
+        - 2027-06-09
+        - 2027-06-23
+        - 2027-07-07
+        - 2027-07-21
+        - 2027-08-04
+        - 2027-08-18
+        - 2027-09-01
+        - 2027-09-15
+        - 2027-09-29
+        - 2027-10-13
+        - 2027-10-27
+        - 2027-11-10
+        - 2027-11-24
+        - 2027-12-08
+        - 2027-12-22
 
 # Feiertage 2027
 exclude:

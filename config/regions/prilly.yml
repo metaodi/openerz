@@ -16,7 +16,8 @@ status: done
 # Kehricht: Nord Mo, Sud Di. Papier/Karton: Mi (ganze Gemeinde). Biodéchets alimentaires et végétaux: Nord Do, Sud Fr.
 # Verschiebungen 2027: Mo 29.3., 17.5. und 20.9. (Kehricht Nord) sowie Do 6.5. (Bio Nord) auf den nächsten Tag,
 # Bio Sud Fr 26.3. (Karfreitag) auf Do 25.3.; am 1.1. (Neujahr) fällt die Bio-Abfuhr Sud aus (ohne Ersatz).
-# Nicht übernommen: Glas (2x pro Monat am Donnerstag, kein Abfalltyp), Christbäume (Do 7.1., Fr 8.1., Do 14.1., Fr 15.1.),
+# Glas: jeden zweiten Donnerstag ab 7.1. (ganze Gemeinde).
+# Nicht übernommen: Christbäume (Do 7.1., Fr 8.1., Do 14.1., Fr 15.1.),
 # Sperrgut auf Anmeldung, mobile Déchèteries (Sa 9-12 und Mi 16-19), Vide-grenier (Sa 2.10.).
 collections:
   waste:
@@ -50,6 +51,35 @@ collections:
     - schedule:
         - weekly every Wednesday
       holiday_replacement: next day
+
+  glass:
+    - schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
 
 # Feiertage 2027
 exclude:

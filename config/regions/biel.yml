@@ -15,7 +15,7 @@ cache:
 # «Abfuhrdaten Kreis 1-4» https://www.biel-bienne.ch/de/abfall.html/34 (biel.py). Den Kreis pro Strasse nennt das
 # Strassenverzeichnis im «Abfuhrplan 2027»
 # https://www.biel-bienne.ch/public/upload/assets/41909/Abfuhrplan%20Stadt%20Biel%202027.pdf
-# Kleinsperrgut wird mit dem Kehricht abgeholt. Die monatliche Glassammlung fehlt (keine Abfallart in OpenERZ).
+# Kleinsperrgut wird mit dem Kehricht abgeholt. Glas wird einmal pro Monat am Mittwoch gesammelt.
 collections:
   waste: ~
   organic: ~
@@ -23,3 +23,4 @@ collections:
   cardboard: ~
   metal: ~
   plastic: ~
+  glass: ~

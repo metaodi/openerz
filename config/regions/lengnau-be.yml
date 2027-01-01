@@ -16,7 +16,8 @@ status: done
 # Grünabfuhr: mittwochs, Januar 2. und 4., Februar 2. und 4., März bis November wöchentlich, Dezember 1., 15. und 29.
 #   Am 13. und 27. Januar werden auch die Weihnachtsbäume gratis mitgenommen.
 # Haushalt-Kunststoff: erster Dienstag im Monat.
-# Nicht erfasst: Altglas (17 Montage, keine Abfallart in OpenERZ) und Clean-Up-Day (17./18.9., keine Abfuhr).
+# Altglas: alle drei Wochen am Montag (17 Daten aus dem ICS).
+# Nicht erfasst: Clean-Up-Day (17./18.9., keine Abfuhr).
 collections:
   waste:
     - schedule:
@@ -84,3 +85,22 @@ collections:
     - schedule:
         - 2027-05-11
       description: "Strassensammlung Textilien und Schuhe"
+  glass:
+    - schedule:
+        - 2027-01-18
+        - 2027-02-08
+        - 2027-03-01
+        - 2027-03-22
+        - 2027-04-12
+        - 2027-05-03
+        - 2027-05-24
+        - 2027-06-14
+        - 2027-07-05
+        - 2027-07-26
+        - 2027-08-16
+        - 2027-09-06
+        - 2027-09-27
+        - 2027-10-18
+        - 2027-11-08
+        - 2027-11-29
+        - 2027-12-20

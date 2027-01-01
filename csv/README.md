@@ -1992,7 +1992,7 @@ The stations are taken from the [list of Sammelstellen](https://www.bern.ch/them
 
 The city of Biel publishes one public Google calendar per collection district (Kreis 1-4), linked on the pages «Abfuhrdaten Kreis 1-4» of the [Abfall page](https://www.biel-bienne.ch/de/abfall.html/34).
 The calendars contain yearly series (`RRULE`) with the holidays as exceptions (`EXDATE`); the dates of 2027 match the [Abfuhrplan 2027](https://www.biel-bienne.ch/public/upload/assets/41909/Abfuhrplan%20Stadt%20Biel%202027.pdf) (PDF), which also contains the street directory per district.
-The script [`biel.py`](https://github.com/metaodi/openerz/blob/main/csv/biel/biel.py) reads the four calendars (`area` = Kreis). Paper and cardboard are collected together, small bulky goods with the household waste; the monthly glass collection is left out (no waste type in OpenERZ).
+The script [`biel.py`](https://github.com/metaodi/openerz/blob/main/csv/biel/biel.py) reads the four calendars (`area` = Kreis). Paper and cardboard are collected together, small bulky goods with the household waste. The monthly glass collection is included as `glass`.
 biel-bienne.ch blocks automated requests (403), the calendar URLs are therefore fixed in the script.
 
 The stations are taken from [recycling-map.ch](https://recycling-map.ch/) with the script `biel_stationen.py` (run manually). The list is incomplete (4 places), the Quartiersammelstellen of the city are missing.
@@ -2449,7 +2449,7 @@ The collection stations come from the i-web list `/abfallorte` and the PDF.
 ### Vernier
 
 Vernier publishes the [Calendrier des déchets 2027](https://www.vernier.ch/vie-pratique/proprete-et-dechets/levee-des-dechets) (PDF with icons), transferred into rules in [`vernier.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/vernier.yml) with the replacement dates of the holidays.
-There are two areas: `Immeubles` and `Zone villas` (no collection of waste and paper on Wednesday); the PDF has no list of the streets of the zone villas. Glass and PET are collected door to door but are not waste types of OpenERZ.
+There are two areas: `Immeubles` and `Zone villas` (no collection of waste and paper on Wednesday); the PDF has no list of the streets of the zone villas. Glass is included as `glass`; PET is also collected door to door but is not a waste type of OpenERZ.
 The collection stations are the points de récupération communaux of the SITG layer `GOL_DECHETTERIE` (`vernier_stationen.py`, zip codes from swisstopo).
 
 ### Lancy
@@ -2475,7 +2475,7 @@ The collection stations are the public écopoints of the city (layer 117, `genev
 
 The city of Lausanne publishes the [Calendrier des déchets 2027](https://www.lausanne.ch/calendrier-des-dechets) (PDF, with a street index of the zones) and an [online calendar per address](https://www.lausanne.ch/apps/ramassage/calendrier-ramassage.php).
 The rule config [`lausanne.yml`](https://github.com/metaodi/openerz/blob/main/config/regions/lausanne.yml) follows the weekdays of the 7 zones (1, 2, 3A, 3B, 4, 5, 6) and was checked against the yearly grid of every zone in the PDF: waste, paper and cardboard are dropped on holidays, organic waste is moved.
-Glass and the mobile déchèteries are left out. The collection stations are the 63 écopoints of the app (`lausanne_stationen.py`, zip codes from swisstopo); the fixed déchèteries are not included.
+The glass collection is not included yet and the mobile déchèteries are left out. The collection stations are the 63 écopoints of the app (`lausanne_stationen.py`, zip codes from swisstopo); the fixed déchèteries are not included.
 
 ### MEMODéchets
 
@@ -2592,7 +2592,7 @@ Unless noted otherwise, the collections are generated from rules in `config/regi
 Scripts `csv/<region>/<region>.py` for the Weblication lists (dates from today only, older dates from the cache), collection stations from the websites (Nidau: from the leaflet PDF of the city):
 
 - [Worb](https://www.worb.ch/de/abfallwirtschaft/abfallkalender/): areas Kreis 1 to 4, compared with the [Abfallweisung 2027](https://www.worb.ch/wAssets/docs/Wohnen-Arbeiten/Wohnen/Entsorgung/261027_worb_abfallweisung-2027_web.pdf) (PDF, also lists the streets per Kreis). The chipping service is a rule from the [Infoblatt](https://www.worb.ch/wAssets/docs/Wohnen-Arbeiten/Wohnen/Entsorgung/Infoblatt-Haeckseldienst.pdf).
-- [Nidau](https://www.nidau.ch/de/abfallwirtschaft/abfallkalender/): areas Tour 1 to 3 (the streets per tour are not published). The glass collection is left out because there is no waste type for it.
+- [Nidau](https://www.nidau.ch/de/abfallwirtschaft/abfallkalender/): areas Tour 1 to 3 (the streets per tour are not published). The monthly glass collection is included as `glass`.
 - [Thierachern](https://www.thierachern.ch/de/abfallwirtschaft/abfallkalender/): household waste (every Wednesday) and special waste are missing in the list, they are rules from the [Abfuhrkalender 2027](https://www.thierachern.ch/wAssets/docs/Abfuhrkalender_2027.pdf).
 - [Wohlen bei Bern](https://www.wohlen-be.ch/de/abfallwirtschaft/abfallkalender/): different markup, therefore with its own parser. The zones are mapped to 16 localities, plus «Grüngut Zone 9» for single addresses. Chipping service and special waste are rules from the calendar PDF.
 
@@ -2612,7 +2612,7 @@ Rules from the calendars 2027 (PDF), collection stations from the same documents
 - [Urtenen-Schönbühl](https://www.urtenen-schoenbuehl.ch/abfalldaten) (`csv/urtenen-schoenbuehl/urtenen-schoenbuehl.py`): i-web table, compared with the [Abfuhrplan 2027](https://www.urtenen-schoenbuehl.ch/_doc/7334536) (PDF), which also lists the dates for incombustibles.
 - [Kirchberg BE](https://www.kirchberg-be.ch/abfalldaten): rules for organic waste compared with the i-web table, waste from the [Kehrichtflyer 2026](https://www.kirchberg-be.ch/_doc/6454196) and paper from the [calendar 2027 of Schwendimann AG](https://schwendimann.ch/entsorgung-kirchberg-be/), which also confirms the other dates. The chipping service 2027 is not published yet.
 - [Konolfingen](https://www.konolfingen.ch/verwaltung/bau-2/abfall): rules from the Abfallkalender 2027 (PDF, dates only as colours and symbols in a grid).
-- [Lengnau BE](https://www.lengnau.ch/themen/abfall/abfuhrkalender/): rules compared with the ICS file and the PDF calendar 2027. The glass collection is missing (no waste type in OpenERZ).
+- [Lengnau BE](https://www.lengnau.ch/themen/abfall/abfuhrkalender/): rules compared with the ICS file and the PDF calendar 2027. The glass collection is included as `glass`.
 - [Schwarzenburg](https://www.schwarzenburg.ch/blog/online_schalter/abfallentsorgung/): rules from the website, the chipping service is published about one month in advance.
 - [Unterseen](https://www.unterseen.ch/informationen/abfallentsorgung_unterseen.html): rules from the Abfallratgeber 2027 (PDF), areas Ost and West. Tschingeley 22-30 follows the calendar of `interlaken`.
 
@@ -2699,19 +2699,19 @@ The streets are not assigned to the areas. The collection stations come from the
 
 ### Chêne-Bougeries, Plan-les-Ouates and Versoix
 
-Rules from the calendriers 2027 (PDF) of [Chêne-Bougeries](https://chene-bougeries.ch/download/297/proprete-et-dechets/88937/calendrier-des-levees-des-dechets-2027.pdf), [Plan-les-Ouates](https://www.plan-les-ouates.ch/files/sites/default/files/misc/calendrier_2027.pdf) and [Versoix](https://www.versoix.ch/media/document/2/calendrier-2027-def_.pdf) (Versoix only collects garden waste, bulky goods and metal at the door). Glass has no waste type and is left out. The écopoints come from the SITG layer `GOL_DECHETTERIE` (`csv/ge-communes/ge_communes_stationen.py`, run manually, also for Le Grand-Saconnex).
+Rules from the calendriers 2027 (PDF) of [Chêne-Bougeries](https://chene-bougeries.ch/download/297/proprete-et-dechets/88937/calendrier-des-levees-des-dechets-2027.pdf), [Plan-les-Ouates](https://www.plan-les-ouates.ch/files/sites/default/files/misc/calendrier_2027.pdf) and [Versoix](https://www.versoix.ch/media/document/2/calendrier-2027-def_.pdf) (Versoix only collects garden waste, bulky goods and metal at the door). The glass collection of Chêne-Bougeries and Plan-les-Ouates is included as `glass`. The écopoints come from the SITG layer `GOL_DECHETTERIE` (`csv/ge-communes/ge_communes_stationen.py`, run manually, also for Le Grand-Saconnex).
 
 ### Le Grand-Saconnex and Le Mont-sur-Lausanne
 
-Rules from graphical PDF calendars, read with pdfplumber and compared day by day: [Le Grand-Saconnex](https://www.grand-saconnex.ch/sites/default/files/documents/calendrier-des-dechets-2027-web.pdf) (colour table, garden and kitchen waste as `organic`, bulky goods on the first Wednesday) and [Le Mont-sur-Lausanne](https://www.lemontsurlausanne.ch/fileadmin/documents/Tous_documents/4_Le_Mont_officiel/4.5_Services_communaux/4.5.9_SENV/calendrier-dechets-a5_2027_WEB.pdf) (icons, with the five mobile déchèteries as `mobile`; glass is left out). Stations: the 8 écopoints of Le Grand-Saconnex from SITG, Le Mont-sur-Lausanne from [lemontsurlausanne.ch/dechets](https://www.lemontsurlausanne.ch/dechets).
+Rules from graphical PDF calendars, read with pdfplumber and compared day by day: [Le Grand-Saconnex](https://www.grand-saconnex.ch/sites/default/files/documents/calendrier-des-dechets-2027-web.pdf) (colour table, garden and kitchen waste as `organic`, bulky goods on the first Wednesday) and [Le Mont-sur-Lausanne](https://www.lemontsurlausanne.ch/fileadmin/documents/Tous_documents/4_Le_Mont_officiel/4.5_Services_communaux/4.5.9_SENV/calendrier-dechets-a5_2027_WEB.pdf) (icons, with the five mobile déchèteries as `mobile`, glass as `glass`). Stations: the 8 écopoints of Le Grand-Saconnex from SITG, Le Mont-sur-Lausanne from [lemontsurlausanne.ch/dechets](https://www.lemontsurlausanne.ch/dechets).
 
 ### Aigle, Prilly and Ecublens VD
 
-Rules from the 2027 PDFs of [Aigle](https://www.aigle.ch/data/dataimages/Upload/Commune-Aigle-DEP-20261116-001-RVB-web.pdf) (brochure p. 4, four areas, no stations: the eco-points are only on a map), [Prilly](https://www.prilly.ch/fileadmin/ville_de_prilly/ENE/D%C3%A9chets/261123-RECYCLE-PRILLY-A3.pdf) (Nord/Sud) and [Ecublens](https://www.ecublens.ch/images/stories/Greffe/documents/Dechets/2027/Recyclo_2027_calendrier_collecte_dechets.pdf) (Zone 1/2). In Prilly and Ecublens the waste types are coloured circles, read from the PDF colours and positions. Glass, Christmas trees, bulky goods on request and the mobile déchèteries are left out. Stations: 7 points de collecte (Prilly) and 2 écopoints (Ecublens).
+Rules from the 2027 PDFs of [Aigle](https://www.aigle.ch/data/dataimages/Upload/Commune-Aigle-DEP-20261116-001-RVB-web.pdf) (brochure p. 4, four areas, no stations: the eco-points are only on a map), [Prilly](https://www.prilly.ch/fileadmin/ville_de_prilly/ENE/D%C3%A9chets/261123-RECYCLE-PRILLY-A3.pdf) (Nord/Sud) and [Ecublens](https://www.ecublens.ch/images/stories/Greffe/documents/Dechets/2027/Recyclo_2027_calendrier_collecte_dechets.pdf) (Zone 1/2). In Prilly and Ecublens the waste types are coloured circles, read from the PDF colours and positions. Glass is collected every second week in Prilly and Ecublens (`glass`). Christmas trees, bulky goods on request and the mobile déchèteries are left out. Stations: 7 points de collecte (Prilly) and 2 écopoints (Ecublens).
 
 ### Further municipalities in Vaud
 
-Rules from the 2027 calendars of the municipalities, read by colour or symbol where the PDF is graphical. Glass, Christmas trees and collections on request are left out:
+Rules from the 2027 calendars of the municipalities, read by colour or symbol where the PDF is graphical. Glass is included for Echandens, Lutry (only the quarter Taillepied, in the area Sud), Morges and Saint-Sulpice. Christmas trees and collections on request are left out:
 
 - Chardonne: [calendar](https://www.chardonne.ch/wp-content/uploads/2026/12/INFO-DECHETERIE-2027WEB.pdf), stations from the [website](https://www.chardonne.ch/gestion-des-dechets/) (only glass and PET are stated)
 - Chavannes-près-Renens: [calendar](https://www.chavannes.ch/images/pdf/Pages_de_261123-RECYCLE-CHAVANNES-A3-calendrier2027.pdf) (`robots.txt` disallows `/images/`, download the PDF manually), station from [recycling-map.ch](https://recycling-map.ch/)

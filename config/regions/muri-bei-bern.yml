@@ -24,7 +24,8 @@ status: done
 # Papier und Karton: Mittwoch alle 14 Tage, getrennt nach Muri und Gümligen.
 # Metall: Freitag, 1x pro Monat.
 # Plastik: Freitag alle 14 Tage, im März 12.3. und Mi 24.3. (Karfreitag 26.3.).
-# Nicht erfasst (kein passender Typ in OpenERZ): Glas (Freitag 1x pro Monat), Deponie (Freitag 4x pro Jahr: 19.3., 25.6., 24.9., 23.12.), Sonderabfälle (8.4. und 25.11.,
+# Glas: Freitag, 1x pro Monat.
+# Nicht erfasst (kein passender Typ in OpenERZ): Deponie (Freitag 4x pro Jahr: 19.3., 25.6., 24.9., 23.12.), Sonderabfälle (8.4. und 25.11.,
 # 13-16 Uhr, Sammelstelle), Häckseldienst (Termine laut Lokal-Nachrichten).
 collections:
   waste:
@@ -160,3 +161,18 @@ collections:
         - 2027-11-26
         - 2027-12-10
         - 2027-12-24
+
+  glass:
+    - schedule:
+        - 2027-01-08
+        - 2027-02-05
+        - 2027-03-05
+        - 2027-04-02
+        - 2027-05-07
+        - 2027-06-04
+        - 2027-07-02
+        - 2027-08-06
+        - 2027-09-03
+        - 2027-10-01
+        - 2027-11-05
+        - 2027-12-03

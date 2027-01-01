@@ -20,7 +20,8 @@ status: done
 # Papier/Karton: 1. und 3. Do, alle Sektoren; laut Liste 2027 zusätzlich 29.4. und 30.12., im Mai nur 13.5.
 # (6.5. Auffahrt; am 20.5. keine Abfuhr).
 # Encombrants (nur was nicht in einen 60-l-Sack passt): Nord 2. Mi, Sud und Bourg 1. Mi.
-# Nicht übernommen: Glas (nur Quartier Taillepied, kein Abfalltyp), Christbäume (im Januar mit dem Kehricht, ohne Daten).
+# Glas: nur im Quartier Taillepied (Sektor Sud), letzter Do im Monat, Zusatztouren am 15.7., 12.8. und 16.9.
+# Nicht übernommen: Christbäume (im Januar mit dem Kehricht, ohne Daten).
 # Keine Grünabfuhr: Rüstabfälle in die Écopoints, Gartenabfälle in die Déchèterie oder Compostière de la Coulette.
 collections:
   waste:
@@ -68,6 +69,26 @@ collections:
     - area: Bourg
       schedule:
         - every first Wednesday of the month
+
+  glass:
+    - area: Sud
+      description: Nur im Quartier Taillepied
+      schedule:
+        - 2027-01-28
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-04-29
+        - 2027-05-27
+        - 2027-06-24
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-30
 
 # Feiertage 2027
 exclude:
