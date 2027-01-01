@@ -531,6 +531,7 @@ docs/**/*.quarto_ipynb
 !csv/kallnach/kallnach_stationen.csv
 !csv/schwarzenburg/schwarzenburg_stationen.csv
 !csv/konolfingen/konolfingen_stationen.csv
+!csv/koppigen/koppigen_stationen.csv
 !csv/lengnau-be/lengnau-be_stationen.csv
 !csv/kirchberg-be/kirchberg-be_stationen.csv
 !csv/jegenstorf/jegenstorf_stationen.csv
@@ -594,6 +595,8 @@ docs/**/*.quarto_ipynb
 !csv/rapperswil/rapperswil_stationen.csv
 !csv/wengi/wengi_stationen.csv
 !csv/iffwil/iffwil_stationen.csv
+!csv/deisswil/deisswil_stationen.csv
+!csv/wiggiswil/wiggiswil_stationen.csv
 !csv/kernenried/kernenried_stationen.csv
 !csv/zuzwil-be/zuzwil-be_stationen.csv
 !csv/kirchlindach/kirchlindach_stationen.csv
@@ -865,6 +868,18 @@ docs/**/*.quarto_ipynb
 !csv/mendrisio/mendrisio_stationen.csv
 !csv/payerne/payerne_stationen.csv
 !csv/renens/renens_stationen.csv
+!csv/hilterfingen/hilterfingen_stationen.csv
+!csv/oberhofen-be/oberhofen-be_stationen.csv
+!csv/riggisberg/riggisberg_stationen.csv
+!csv/toffen/toffen_stationen.csv
+!csv/madiswil/madiswil_stationen.csv
+!csv/rueegsau/rueegsau_stationen.csv
+!csv/signau/signau_stationen.csv
+!csv/ringgenberg/ringgenberg_stationen.csv
+!csv/wynigen/wynigen_stationen.csv
+!csv/zweisimmen/zweisimmen_stationen.csv
+!csv/lauterbrunnen/lauterbrunnen_stationen.csv
+!csv/frutigen/frutigen_stationen.csv
 !csv/rolle/rolle_stationen.csv
 !csv/bourg-en-lavaux/bourg-en-lavaux_stationen.csv
 !csv/aubonne/aubonne_stationen.csv

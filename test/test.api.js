@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(997);
-            response.result.result.length.should.equal(997);
+            response.result._metadata.total_count.should.equal(1013);
+            response.result.result.length.should.equal(1013);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -425,6 +425,7 @@ describe('make sure the server is running (test.api)', function() {
                 'dalpe',
                 'davos',
                 'degersheim',
+                'deisswil',
                 'deitingen',
                 'delemont',
                 'develier',
@@ -523,6 +524,7 @@ describe('make sure the server is running (test.api)', function() {
                 'freienbach',
                 'freienstein-teufen',
                 'fribourg',
+                'frutigen',
                 'fuerstenau',
                 'fulenbach',
                 'gachnang',
@@ -598,6 +600,7 @@ describe('make sure the server is running (test.api)', function() {
                 'herisau',
                 'herrliberg',
                 'hildisrieden',
+                'hilterfingen',
                 'hindelbank',
                 'hinwil',
                 'hirschthal',
@@ -662,6 +665,7 @@ describe('make sure the server is running (test.api)', function() {
                 'koelliken',
                 'koeniz',
                 'konolfingen',
+                'koppigen',
                 'kradolf-schoenenberg',
                 'krauchthal',
                 'kreuzlingen',
@@ -691,6 +695,7 @@ describe('make sure the server is running (test.api)', function() {
                 'laufen-uhwiesen',
                 'laufenburg',
                 'lausanne',
+                'lauterbrunnen',
                 'lauwil',
                 'le-bemont-ju',
                 'le-grand-saconnex',
@@ -729,6 +734,7 @@ describe('make sure the server is running (test.api)', function() {
                 'luzein',
                 'luzern',
                 'lyss',
+                'madiswil',
                 'madulain',
                 'maegenwil',
                 'maennedorf',
@@ -835,6 +841,7 @@ describe('make sure the server is running (test.api)', function() {
                 'oberentfelden',
                 'obergoesgen',
                 'oberhallau',
+                'oberhofen-be',
                 'oberiberg',
                 'oberkirch',
                 'oberkulm',
@@ -922,6 +929,8 @@ describe('make sure the server is running (test.api)', function() {
                 'ried-bei-kerzers',
                 'riehen',
                 'rifferswil',
+                'riggisberg',
+                'ringgenberg',
                 'risch',
                 'riviera',
                 'rochefort',
@@ -945,6 +954,7 @@ describe('make sure the server is running (test.api)', function() {
                 'rothrist',
                 'rottenschwil',
                 'roveredo-gr',
+                'rueegsau',
                 'ruemlang',
                 'rueschlikon',
                 'ruethi-sg',
@@ -1017,6 +1027,7 @@ describe('make sure the server is running (test.api)', function() {
                 'seuzach',
                 'sevelen',
                 'sierre',
+                'signau',
                 'sigriswil',
                 'silenen',
                 'sils-im-domleschg',
@@ -1098,6 +1109,7 @@ describe('make sure the server is running (test.api)', function() {
                 'thusis',
                 'titterten',
                 'tobel-taegerschen',
+                'toffen',
                 'torricella-taverne',
                 'tramelan',
                 'treiten',
@@ -1197,6 +1209,7 @@ describe('make sure the server is running (test.api)', function() {
                 'widen',
                 'widnau',
                 'wiesendangen',
+                'wiggiswil',
                 'wigoltingen',
                 'wil-sg',
                 'wil-zh',
@@ -1205,6 +1218,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wilen-tg',
                 'wileroltigen',
                 'wiliberg',
+                'willadingen',
                 'willisau',
                 'windisch',
                 'winkel',
@@ -1224,6 +1238,7 @@ describe('make sure the server is running (test.api)', function() {
                 'wuerenlingen',
                 'wuerenlos',
                 'wuppenau',
+                'wynigen',
                 'zeiningen',
                 'zell',
                 'zetzwil',
@@ -1241,6 +1256,7 @@ describe('make sure the server is running (test.api)', function() {
                 'zurzach',
                 'zuzwil-be',
                 'zuzwil-sg',
+                'zweisimmen',
                 'zwingen',
             ]);
         });

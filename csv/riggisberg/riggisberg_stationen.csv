@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"riggisberg",3132,"Abfallzentrum Riggisberg",True,True,True,True,True,True,True,True,True,True,True,True,"Muristrasse 26, 3132 Riggisberg"
+"riggisberg",3132,"Ladehus Grünig",False,False,False,True,False,False,False,False,False,False,False,False,"Gurnigelstrasse 9, 3132 Riggisberg"
+"riggisberg",3132,"Viehschauplatz",False,False,False,True,False,False,False,False,False,False,False,False,"Viehschauplatz, 3132 Riggisberg"

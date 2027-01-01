@@ -1,0 +1,6 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"rueegsau",3415,"Sammelstelle Fussballplatz Rüegsauschachen",False,True,True,True,True,,,,,,,True,"Fussballplatz (Mo-Sa, sonntags verboten)"
+"rueegsau",3418,"Sammelstelle Parkplatz Turnhalle Rüegsbach",False,True,True,True,True,,,,,,,,"Parkplatz Turnhalle Rüegsbach"
+"rueegsau",3417,"Sammelstelle Flückiger AG Rüegsau",False,True,False,False,,,,,,,,,"Flückiger AG, Rüegsau"
+"rueegsau",3417,"Kleidersammlung Feuerwehrmagazin Rüegsau",False,False,False,True,,,,,,,,,"Feuerwehrmagazin Rüegsau"
+"rueegsau",3415,"Ölsammelstelle Gemeindehaus Rüegsau",True,False,False,False,,,,,,,,,"Beim Gemeindehaus, Eingang Militärküche"
