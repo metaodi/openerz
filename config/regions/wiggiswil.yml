@@ -1,0 +1,29 @@
+region: wiggiswil
+name: Wiggiswil
+canton: BE
+bfs: 553
+zip: 3053
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Abfallkalender 2027 der Schwendimann AG (Entsorgerin im Auftrag der Gemeinde)
+# https://schwendimann.ch/entsorgung-wiggiswil/
+# Kehricht: am letzten Donnerstag des Monats (2027 fällt keiner davon auf einen Feiertag).
+# Keine Grün-, Papier- und Kartonabfuhr; alle weiteren Abfälle gehen zur Sammelstelle brings in Münchenbuchsee (Stationen).
+collections:
+  waste:
+    - schedule:
+        - 2027-01-28
+        - 2027-02-25
+        - 2027-03-25
+        - 2027-04-29
+        - 2027-05-27
+        - 2027-06-24
+        - 2027-07-29
+        - 2027-08-26
+        - 2027-09-30
+        - 2027-10-28
+        - 2027-11-25
+        - 2027-12-30
+      description: "Bereitstellung bis 6.00 Uhr im Container mit Chip an den offiziellen Kehrichtstandplätzen"
