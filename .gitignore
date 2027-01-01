@@ -869,3 +869,6 @@ docs/**/*.quarto_ipynb
 !csv/oberhofen-be/oberhofen-be_stationen.csv
 !csv/riggisberg/riggisberg_stationen.csv
 !csv/toffen/toffen_stationen.csv
+!csv/madiswil/madiswil_stationen.csv
+!csv/rueegsau/rueegsau_stationen.csv
+!csv/signau/signau_stationen.csv

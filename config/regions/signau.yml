@@ -1,0 +1,90 @@
+region: signau
+name: Signau
+canton: BE
+bfs: 907
+area_label: Signau, Schüpbach, Häleschwand, Mutten, Höhe
+places: [Schüpbach, Häleschwand, Mutten, Höhe]
+zip: 3534
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: «Abfall- und Umweltmerkblatt 2027» (PDF), Seiten 1 und 5:
+# https://www.signau.ch/fileadmin/user_upload/08_Verwaltung/Abfall-_und_Umweltmerkblatt_2027.pdf
+# Seite https://www.signau.ch/verwaltung/abfallentsorgung (gleiche Tabelle Altpapier/Karton).
+# Hauskehricht (und Sperrgut mit der Kehrichtabfuhr) jeden Donnerstag, auf der Höhe in geraden
+# Kalenderwochen. Für Auffahrt (Do 6.5.) nennt die Quelle keinen Ersatztermin, deshalb ausgelassen.
+# Häleschwand, Mutten und Höhe: nur Altpapier, kein Karton.
+# Höhe 30.4.: Container vis-à-vis Käserei Höhe (Fr bis Mo), keine Sammlung durch die Schulen.
+collections:
+  waste:
+    - area: Signau
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+    - area: Schüpbach
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+    - area: Häleschwand
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+    - area: Mutten
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+    - area: Höhe
+      schedule:
+        - every 2 weeks on Thursday starting 2027-01-14 until 2027-12-30
+      exclude: [holidays]
+  bulky_goods:
+    - area: Signau
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+    - area: Schüpbach
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+    - area: Häleschwand
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+    - area: Mutten
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+    - area: Höhe
+      schedule:
+        - every 2 weeks on Thursday starting 2027-01-14 until 2027-12-30
+      exclude: [holidays]
+  paper:
+    - area: Signau
+      schedule:
+        - 2027-05-03
+        - 2027-10-28
+    - area: Schüpbach
+      schedule:
+        - 2027-05-05
+        - 2027-10-29
+    - area: Häleschwand
+      schedule:
+        - 2027-05-05
+        - 2027-10-29
+    - area: Mutten
+      schedule:
+        - 2027-10-27
+    - area: Höhe
+      schedule:
+        - 2027-04-30
+      station: "Container beim Velounterstand vis-à-vis Käserei Höhe (Freitagvormittag bis Montag ca. 7.00 Uhr)"
+  cardboard:
+    - area: Signau
+      schedule:
+        - 2027-05-03
+        - 2027-10-28
+    - area: Schüpbach
+      schedule:
+        - 2027-05-05
+        - 2027-10-29
