@@ -1,0 +1,33 @@
+region: ringgenberg
+name: Ringgenberg
+canton: BE
+bfs: 590
+zip: 3852
+places: [Goldswil]
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/ringgenberg.csv
+
+# Papier/Karton, Grünabfuhr und Sperrgutabfuhr kommen aus der Tabelle
+# https://www.ringgenberg.ch/abfalldaten (ringgenberg.py).
+# Kehricht und nicht metallhaltiges Sperrgut: jeden Freitag (Tabelle «Regelmässige Abfuhr», ohne Jahr).
+# Zu Feiertagen nennt die Quelle nichts: Neujahr (1.1.) und Karfreitag (26.3.) sind ohne Ersatz ausgeschlossen.
+collections:
+  paper: ~
+  cardboard: ~
+  organic: ~
+
+  waste:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Friday
+      exclude:
+        - holidays

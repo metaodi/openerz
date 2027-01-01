@@ -5,6 +5,29 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New region `deisswil` (BE) for 2027 based on the calendar of Schwendimann AG, with 2 collection stations
+- New region `frutigen` (BE) for 2027 based on rules from the leaflet of the municipality, with 6 collection stations
+- New region `hilterfingen` (BE) for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `koppigen` (BE) for 2027 based on the table on the website, with 1 collection station
+- New region `lauterbrunnen` (BE) for 2027 based on rules from the PDF calendar, with 21 collection stations
+- New region `madiswil` (BE) for 2027 based on rules from the PDF calendar, with 7 collection stations
+- New region `oberhofen-be` (BE) for 2027 based on rules from the PDF calendar, with 1 collection station
+- New region `riggisberg` (BE) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `ringgenberg` (BE) for 2027 based on the table on the website and rules for the weekly collections, with 4 collection stations
+- New region `rueegsau` (BE) for 2027 based on rules from the PDF calendar, with 5 collection stations
+- New region `signau` (BE) for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `toffen` (BE) for 2027 based on rules from the PDF calendar, with 3 collection stations
+- New region `wiggiswil` (BE) for 2027 based on the calendar of Schwendimann AG, with 1 collection station
+- New region `willadingen` (BE) for 2027 based on the table on the website of Koppigen
+- New region `wynigen` (BE) for 2027 based on the table on the website and rules for the weekly collections, with 2 collection stations
+- New region `zweisimmen` (BE) for 2027 based on the table on the website and rules for the weekly collections, with 5 collection stations
+- New waste type `glass` for the door-to-door collection of glass (API, website, PDF calendar and rule editor), with the first dates for `renens`
+- New region `bissone` in Ticino for 2027 based on rules from the PDF calendar, with 4 collection stations
+- New region `courrendlin` in Jura for 2027 based on MEMODéchets (organic waste until the end of March), with 1 collection station
+- New region `courroux` in Jura for 2027 based on MEMODéchets (without household waste), with 2 collection stations
+- New region `courtetelle` in Jura for 2027 based on MEMODéchets, with 1 collection station
+- New region `morbio-inferiore` in Ticino for 2027 based on rules from the PDF calendar, with 6 collection stations
+- New region `muralto` in Ticino for 2027 based on rules from the PDF calendar (2 areas), with 1 collection station
 - New regions `aubonne`, `bourg-en-lavaux`, `etoy`, `founex`, `gimel` and `rolle` in Vaud for 2027 based on rules from the websites, with collection stations
 - New region `bex` in Vaud for 2027 based on rules from the MEMODéchets guide (3 sectors), with 24 collection stations
 - New region `bussigny` in Vaud for 2027 based on rules from the PDF calendar (with mobile recycling centres), with 3 collection stations

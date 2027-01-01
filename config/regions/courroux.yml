@@ -1,0 +1,23 @@
+region: courroux
+name: Courroux
+canton: JU
+bfs: 6709
+zip: 2822
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/courroux.csv
+
+# Courroux (mit Courcelon): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets),
+# https://www.memodechets.ch/MemoDechets/Courroux (PDF https://www.memodechets.ch/PDF/Courroux.2027.pdf)
+# Die Termine stammen aus der Tour der Seite, siehe csv/memodechets/memodechets.py. Eine Tour für die ganze Gemeinde.
+# Kehricht: keine Haussammlung, die Säcke kommen in die Moloks, der SEOD leert sie nach Füllstand. Die
+# Freitagstermine «Conteneur 800 litres» sind deshalb nicht übernommen.
+# Grüngut: freitags (Sommer wöchentlich, Winter alle 2 Wochen); Papier und Karton: dreimal im Jahr samstags
+# (Haussammlung durch die FSG); Sperrgut: eine Sammlung im Februar
+collections:
+  paper: ~
+  cardboard: ~
+  organic: ~
+  bulky_goods: ~

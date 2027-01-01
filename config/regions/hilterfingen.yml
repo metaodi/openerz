@@ -1,0 +1,121 @@
+region: hilterfingen
+name: Hilterfingen
+canton: BE
+bfs: 929
+places: [Hünibach]
+zip: 3652
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Hilterfingen mit Hünibach (PLZ 3652, 3626), Quellen: Abfallkalender 2027 als ICS und PDF, verlinkt auf
+# https://hilterfingen.ch/themen/wohnen-arbeiten/infrastruktur/abfallentsorgung
+# https://admin.hilterfingen.ch/assets/content/Themen/Wohnen-und-Arbeiten/Abfallentsorgung/Abfallkalender_Hilterfingen_2027.ics
+# https://admin.hilterfingen.ch/assets/content/Themen/Politik-und-Verwaltung/Gemeinde-Information/Abfallkalender-2027.pdf
+# ICS und PDF stimmen in allen Abfuhrdaten überein (Wochentage geprüft).
+# Kehricht und Sperrgut jeden Montag, bei Feiertagen am darauffolgenden Mittwoch (31.3. und 19.5.).
+# Nicht erfasst: Waschtage der Grüncontainer und die Bring- und Holtage in Thun (8. bis 10.4.).
+collections:
+  waste:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next wednesday
+      exclude: [holidays]
+  bulky_goods:
+    - schedule:
+        - weekly every Monday
+      holiday_replacement: next wednesday
+      exclude: [holidays]
+  organic:
+    - schedule:
+        - 2027-01-08
+      description: "Grünabfuhr inkl. Weihnachtsbäume (gebührenfrei, ohne Schmuck)"
+    - schedule:
+        - 2027-02-05
+        - 2027-02-26
+        - 2027-03-12
+        - 2027-04-02
+        - 2027-04-16
+        - 2027-04-30
+        - 2027-05-14
+        - 2027-05-28
+        - 2027-06-11
+        - 2027-06-25
+        - 2027-07-09
+        - 2027-07-23
+        - 2027-08-06
+        - 2027-08-20
+        - 2027-09-03
+        - 2027-09-17
+        - 2027-10-01
+        - 2027-10-15
+    - schedule:
+        - 2027-10-29
+        - 2027-11-12
+        - 2027-12-10
+      description: "Grünabfuhr und Laubabfuhr (Laub gebührenfrei)"
+    - schedule:
+        - 2027-10-22
+      description: "Laubabfuhr (gebührenfrei)"
+    - schedule:
+        - 2027-03-05
+        - 2027-04-23
+        - 2027-09-10
+        - 2027-10-08
+      description: "Astabfuhr (gebührenfrei)"
+  paper:
+    - schedule:
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-17
+        - 2027-04-14
+        - 2027-05-12
+        - 2027-06-16
+        - 2027-07-14
+        - 2027-08-18
+        - 2027-09-22
+        - 2027-10-20
+        - 2027-11-17
+        - 2027-12-15
+  cardboard:
+    - schedule:
+        - 2027-01-06
+        - 2027-02-10
+        - 2027-03-10
+        - 2027-04-07
+        - 2027-05-05
+        - 2027-06-02
+        - 2027-07-07
+        - 2027-08-11
+        - 2027-09-08
+        - 2027-10-06
+        - 2027-11-10
+        - 2027-12-08
+  plastic:
+    - schedule:
+        - 2027-01-04
+        - 2027-02-08
+        - 2027-03-08
+        - 2027-04-12
+        - 2027-05-10
+        - 2027-06-14
+        - 2027-07-12
+        - 2027-08-09
+        - 2027-09-06
+        - 2027-10-04
+        - 2027-11-08
+        - 2027-12-06
+  metal:
+    - schedule:
+        - 2027-03-04
+        - 2027-05-20
+        - 2027-07-15
+        - 2027-09-02
+        - 2027-11-11
+      description: "Bringtag Altmetall, Elektroschrott und Altöl, 16.00 bis 19.00 Uhr"
+      station: "Gemeindewerkhof, Staatsstrasse 96, Hünibach"
+  special:
+    - schedule:
+        - 2027-10-14
+      description: "Sonderabfälle (gebührenfrei)"
+      station: "Parkplatz Kirchgemeindehaus, Hünibachstrasse 65, Hünibach"

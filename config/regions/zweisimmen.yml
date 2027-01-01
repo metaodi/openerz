@@ -1,0 +1,33 @@
+region: zweisimmen
+name: Zweisimmen
+canton: BE
+bfs: 794
+zip: 3770
+places: [Blankenburg, Grubenwald]
+# Die Tabelle auf der Website enthält nur Termine ab heute (erstmals erfasst im Dezember 2026)
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/zweisimmen.csv
+
+# Papier/Karton, Grünabfälle und Weihnachtsbäume kommen aus der Tabelle
+# https://www.zweisimmen.ch/abfall (zweisimmen.py).
+# Hauskehricht und Kleinsperrgut: wöchentlich am Mittwoch gemäss den Sammelrouten (Tabelle
+# «Regelmässige Abfuhr» ohne Jahr, ebenso Kehrichtmerkblatt 2026). 2027 fällt kein Feiertag auf einen Mittwoch.
+collections:
+  paper: ~
+  cardboard: ~
+  organic: ~
+
+  waste:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
+
+  bulky_goods:
+    - schedule:
+        - weekly every Wednesday
+      exclude:
+        - holidays
