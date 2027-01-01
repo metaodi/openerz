@@ -868,6 +868,12 @@ docs/**/*.quarto_ipynb
 !csv/mendrisio/mendrisio_stationen.csv
 !csv/payerne/payerne_stationen.csv
 !csv/renens/renens_stationen.csv
+!csv/bissone/bissone_stationen.csv
+!csv/courrendlin/courrendlin_stationen.csv
+!csv/courroux/courroux_stationen.csv
+!csv/courtetelle/courtetelle_stationen.csv
+!csv/morbio-inferiore/morbio-inferiore_stationen.csv
+!csv/muralto/muralto_stationen.csv
 !csv/hilterfingen/hilterfingen_stationen.csv
 !csv/oberhofen-be/oberhofen-be_stationen.csv
 !csv/riggisberg/riggisberg_stationen.csv

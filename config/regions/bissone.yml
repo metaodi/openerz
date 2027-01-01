@@ -1,0 +1,40 @@
+region: bissone
+name: Bissone
+canton: TI
+bfs: 5154
+zip: 6816
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quelle: Calendario ecologico 2027 und Modalità per la consegna dei rifiuti
+# https://bissone.ch/wp-content/uploads/2026/12/Calendario-e-modalita-per-la-consegna-dei-rifiuti-2027.pdf
+# https://bissone.ch/gestione-dei-rifiuti/
+# Die Termine stehen nur als farbige Felder im Jahresraster (pro Tageszelle ausgelesen):
+# grün = Scarti vegetali (Giro verde, Gebührensäcke bis 08:00 am Strassenrand), rot = Rifiuti speciali.
+# Grüngut: montags von April bis Oktober wöchentlich (Pfingstmontag 17.5. -> Di 18.5.), sonst einzelne Daten.
+# Am 1.11. (Allerheiligen) ist kein Termin eingezeichnet, auch kein Ersatz.
+# Kehricht (RSU), Papier, Glas usw. nur an den Sammelpunkten (Container, "di regola" Di und Fr geleert)
+# und im Ecocentro Valmara in Melano, keine Haushaltstermine.
+collections:
+  organic:
+    - schedule:
+        - 2027-01-11
+        - 2027-02-15
+        - 2027-03-15
+        - weekly every Monday from April until end of September
+        - 2027-10-04 # "until end of October" kann der Parser nicht lesen
+        - 2027-10-11
+        - 2027-10-18
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-15
+        - 2027-12-13
+      holiday_replacement: next day
+      exclude:
+        - holidays
+
+  special:
+    - schedule:
+        - 2027-04-21
+      station: "Parkplatz San Carpoforo, 6816 Bissone"

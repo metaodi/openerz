@@ -242,8 +242,8 @@ describe('make sure the server is running (test.api)', function() {
                 url: '/api/parameter/regions'
             });
             response.statusCode.should.equal(200);
-            response.result._metadata.total_count.should.equal(1013);
-            response.result.result.length.should.equal(1013);
+            response.result._metadata.total_count.should.equal(1019);
+            response.result.result.length.should.equal(1019);
             response.result.result.should.deepEqual([
                 'aadorf',
                 'aarau',
@@ -336,6 +336,7 @@ describe('make sure the server is running (test.api)', function() {
                 'birrwil',
                 'birwinken',
                 'bischofszell',
+                'bissone',
                 'blauen',
                 'blenio',
                 'boesingen',
@@ -408,10 +409,13 @@ describe('make sure the server is running (test.api)', function() {
                 'corsier-sur-vevey',
                 'cottens-fr',
                 'courgevaux',
+                'courrendlin',
+                'courroux',
                 'court',
                 'courtedoux',
                 'courtelary',
                 'courtepin',
+                'courtetelle',
                 'cremines',
                 'cressier-fr',
                 'cressier-ne',
@@ -780,6 +784,7 @@ describe('make sure the server is running (test.api)', function() {
                 'monthey',
                 'montreux',
                 'moosseedorf',
+                'morbio-inferiore',
                 'morges',
                 'morlon',
                 'morschach',
@@ -801,6 +806,7 @@ describe('make sure the server is running (test.api)', function() {
                 'muntogna-da-schons',
                 'muolen',
                 'muotathal',
+                'muralto',
                 'murgenthal',
                 'muri-bei-bern',
                 'muriaux',
