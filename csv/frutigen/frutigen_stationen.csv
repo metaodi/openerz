@@ -1,0 +1,7 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"frutigen",3714,"AVAG Entsorgungszentrum Kanderspitz",False,False,True,False,,True,True,True,True,,,True,"Kanderspitz. Mo-Fr 09.30-12.00 und 13.00-17.00, Sa 09.30-11.30. Grüngut bis 200 kg gratis, Kunststoff nur im Sammelsack"
+"frutigen",3714,"Sammelstelle Märitplatz",True,True,True,True,True,False,False,False,False,False,True,False,"Märitplatz"
+"frutigen",3714,"Sammelstelle Schulhaus Kanderbrück",False,True,True,False,True,False,False,False,False,False,True,False,"Parkplatz Schulhaus Kanderbrück"
+"frutigen",3714,"Sammelstelle Hallenbad/Freibad",False,True,True,False,True,False,False,False,False,False,True,False,"Parkplatz Hallenbad/Freibad"
+"frutigen",3714,"Kehrichthäuschen Elsigbach",False,True,False,False,False,False,False,False,False,False,True,False,"Elsigbach"
+"frutigen",3714,"Kehrichthäuschen Höchst",False,True,False,False,False,False,False,False,False,False,False,False,"Höchst"
