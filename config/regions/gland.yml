@@ -1,0 +1,154 @@
+region: gland
+name: Gland
+canton: VD
+bfs: 5721
+area_label: Nord und Sud (getrennt durch die Bahnlinie)
+zip: 1196
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gland (Kanton Waadt), Quellen abgerufen am 31.12.2026:
+# Kalender «Calendrier 2027 des ramassages Nord et Sud» (PDF, Farbraster, Zellfarben ausgelesen):
+# https://www.gland.ch/fileadmin/documents/pdf/Dechets/DECHETERIE_QUEFAIREDEVOSDECHETS_2027_AGENDA_A4.pdf
+# Regeln: https://www.gland.ch/vivre-a-gland/vie-pratique/dechets-decheterie/ramassage-des-dechets
+# Gebietsplan (S. 4): https://www.gland.ch/fileadmin/documents/pdf/Dechets/Que-faire-de-vos-dechets.pdf
+# - Kehricht: Nord Montag, Sud Dienstag. Laut Kalender Nord an Feiertagsmontagen am Dienstag (30.3., 18.5., 21.9.).
+# - 31.5. (Nord), 30.8. (Nord) und 31.8. (Sud) sind im Raster nicht eingefärbt (sechste Zeile, vermutlich
+#   Fehler im Kalender); hier gemäss der Wochenregel der Website aufgenommen.
+# - Grüngut: jeden Mittwoch, ganze Gemeinde.
+# - Papier/Karton: Donnerstag alle zwei Wochen, Daten aus dem Kalender (Nord Fr 7.5. statt Auffahrt).
+# - Januar 2028 im Kalender ist nicht übernommen.
+collections:
+  waste:
+    - area: Nord
+      schedule:
+        - weekly every Monday
+      holiday_replacement: next day
+    - area: Sud
+      schedule:
+        - weekly every Tuesday
+
+  organic:
+    - schedule:
+        - weekly every Wednesday
+
+  paper:
+    - area: Nord
+      schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-07
+        - 2027-05-20
+        - 2027-06-03
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+    - area: Sud
+      schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+
+  cardboard:
+    - area: Nord
+      schedule:
+        - 2027-01-14
+        - 2027-01-28
+        - 2027-02-11
+        - 2027-02-25
+        - 2027-03-11
+        - 2027-03-25
+        - 2027-04-08
+        - 2027-04-22
+        - 2027-05-07
+        - 2027-05-20
+        - 2027-06-03
+        - 2027-06-17
+        - 2027-07-01
+        - 2027-07-15
+        - 2027-07-29
+        - 2027-08-12
+        - 2027-08-26
+        - 2027-09-09
+        - 2027-09-23
+        - 2027-10-07
+        - 2027-10-21
+        - 2027-11-04
+        - 2027-11-18
+        - 2027-12-02
+        - 2027-12-16
+        - 2027-12-30
+    - area: Sud
+      schedule:
+        - 2027-01-07
+        - 2027-01-21
+        - 2027-02-04
+        - 2027-02-18
+        - 2027-03-04
+        - 2027-03-18
+        - 2027-04-01
+        - 2027-04-15
+        - 2027-04-29
+        - 2027-05-13
+        - 2027-05-27
+        - 2027-06-10
+        - 2027-06-24
+        - 2027-07-08
+        - 2027-07-22
+        - 2027-08-05
+        - 2027-08-19
+        - 2027-09-02
+        - 2027-09-16
+        - 2027-09-30
+        - 2027-10-14
+        - 2027-10-28
+        - 2027-11-11
+        - 2027-11-25
+        - 2027-12-09
+        - 2027-12-23
+
+# Feiertage 2027
+exclude:
+  - holidays # Feiertage des Kantons Waadt (config/holidays.yml)

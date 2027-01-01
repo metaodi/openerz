@@ -1,0 +1,45 @@
+region: bex
+name: Bex
+canton: VD
+bfs: 5402
+area_label: Secteur jaune, bleu oder orange (Bex Centre), Plan im Guide des déchets
+places: [Les Devens, Fenalet, Le Chêne, Les Posses-sur-Bex, Solalex, Le Bévieux, Frenières-sur-Bex, Les Plans-sur-Bex, Pont de Nant]
+zip: 1880
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bex: Guide des déchets 2027 in MEMODéchets, https://www.memodechets.ch/PDF/Bex.2027.pdf
+# (Seite https://www.memodechets.ch/MemoDechets/Bex), abgerufen am 31.12.2026.
+# Kehricht nach Sektor (Plan auf S. 4): Secteur jaune (Norden) dienstags, Secteur bleu (Süden und Osten) freitags,
+# Secteur orange (Bex Centre) dienstags und freitags. Papier und Karton am ersten Donnerstag im Monat, nur Sektor orange.
+# Das PDF nennt keine Feiertagsregel und keine Verschiebungen, deshalb gelten die regulären Wochentage (auch 1.1., 26.3.
+# und Auffahrt 6.5.). Die Termine der App (JSON-Tour 4191: Kehricht nur freitags, Papier jeden Montag) widersprechen
+# dem Guide und werden nicht verwendet.
+collections:
+  waste:
+    - area: Secteur jaune
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten. Säcke nur am Abfuhrtag vor 6.30 Uhr."
+      schedule:
+        - weekly every Tuesday
+    - area: Secteur bleu
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten. Säcke nur am Abfuhrtag vor 6.30 Uhr."
+      schedule:
+        - weekly every Friday
+    - area: Secteur orange (Bex Centre)
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten. Säcke nur am Abfuhrtag vor 6.30 Uhr."
+      schedule:
+        - weekly every Tuesday
+        - weekly every Friday
+
+  paper:
+    - area: Secteur orange (Bex Centre)
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"
+      schedule:
+        - every first Thursday of the month
+
+  cardboard:
+    - area: Secteur orange (Bex Centre)
+      description: "Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"
+      schedule:
+        - every first Thursday of the month

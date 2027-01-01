@@ -1,0 +1,3 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"etoy",1163,"Déchetterie",True,True,True,True,,True,,,True,True,True,True,"Chemin de la Vaux. Sommer: Mo und Mi 17-19, Sa 10-13 Uhr; Winter: Mo und Mi 16-17, Sa 10-13 Uhr. Glas, Öl, Batterien und Textilien jederzeit in den Mulden vor der Déchetterie"
+"etoy",1163,"Dépôt Route de la Plantay",True,True,False,True,False,False,False,False,False,False,True,False,"Glas, Batterien, Öl, Kleider und Schuhe, jederzeit zugänglich"

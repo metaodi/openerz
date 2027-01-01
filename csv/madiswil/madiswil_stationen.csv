@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"madiswil",4934,"Werkhof Madiswil",True,True,True,True,True,True,,True,,True,True,True,"Längermoosweg 1 (Altöl und Altmetall nur an der Monatsabgabe)"
+"madiswil",4934,"Grüngutsammelstelle Biopower Schürch AG",False,False,False,False,,,,,True,,,,"Steingasse 28 (mittwochs 17.30-18.30 Uhr gemäss Entsorgungsplan, kostenpflichtig)"
+"madiswil",4935,"Sammelstelle Sunneboden Leimiswil",False,True,True,False,True,,,,,True,True,,"Sunneboden"
+"madiswil",4936,"Sammelstelle ehemaliges Gemeindehaus Kleindietwil",True,True,True,False,True,,,,,True,True,,"Homattstrasse 1"
+"madiswil",4936,"Landi Shop Kleindietwil",False,False,False,True,,,,,,True,,,"Hauptstrasse 27"
+"madiswil",4934,"Kleidersammlung Bahnhof Madiswil",False,False,False,True,,,,,,,,,"Bahnhof Madiswil"
+"madiswil",4934,"Kleidersammlung Bahnhof Lindenholz",False,False,False,True,,,,,,,,,"Bahnhof Lindenholz"

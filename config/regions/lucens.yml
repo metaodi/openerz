@@ -1,0 +1,23 @@
+region: lucens
+name: Lucens
+canton: VD
+bfs: 5675
+area_label: Lucens, Cremin/Forel/Oulens oder Brenles/Chesalles/Sarzens
+places: [Brenles, Chesalles-sur-Moudon, Cremin, Forel-sur-Lucens, Oulens-sur-Lucens, Sarzens]
+zip: 1522
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+cache:
+  calendar: cache/lucens.csv
+
+# Lucens: Abfallkalender in der App MEMODéchets,
+# https://www.memodechets.ch/MemoDechets/Lucens-Cremin-Forel-Oulens-Brenles-Chesalles-Sarzens, abgerufen am 31.12.2026.
+# Die Termine stammen aus der Tour 4131, siehe csv/memodechets/memodechets.py.
+# Drei Kehrichttouren, Zuordnung laut Beilage «Ordures ménagères et tri dans les localités»
+# (https://www.memodechets.ch/AnnexePdf/Lucens-Cremin-Forel-Oulens-Brenles-Chesalles-Sarzens/PdfAnnexe1.pdf):
+# gelb Lucens (donnerstags), rot Cremin, Forel und Oulens (donnerstags), blau Brenles, Chesalles und Sarzens (montags).
+# Ein Guide 2027 ist noch nicht publiziert (PDF/<Zone>.2027.pdf liefert die Ausgabe 2026).
+# Keine Abfuhr von Papier und Karton vor der Haustüre (Déchetterie).
+collections:
+  waste: ~

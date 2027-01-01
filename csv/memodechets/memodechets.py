@@ -567,6 +567,20 @@ municipalities = {
             {'slug': 'Payerne-2026', 'area': 'Hameaux et Trey', 'zip': '1551', 'skip_types': [116, 130]},
         ],
     },
+    'lucens': {
+        'zip': '1522',
+        # Eine Tour (4131) mit drei Kehricht-Typen, Zuordnung laut Beilage der Gemeinde (Annexe 1, gleiche Farben im
+        # Kalender): 116 (gelb) Lucens do, 130 (rot) Cremin, Forel und Oulens do, 109 (blau) Brenles, Chesalles und
+        # Sarzens mo
+        'tours': [
+            {'slug': 'Lucens-Cremin-Forel-Oulens-Brenles-Chesalles-Sarzens', 'area': 'Lucens',
+             'skip_types': [109, 130]},
+            {'slug': 'Lucens-Cremin-Forel-Oulens-Brenles-Chesalles-Sarzens', 'area': 'Cremin, Forel und Oulens',
+             'zip': '1526', 'skip_types': [109, 116]},
+            {'slug': 'Lucens-Cremin-Forel-Oulens-Brenles-Chesalles-Sarzens',
+             'area': 'Brenles, Chesalles und Sarzens', 'zip': '1683', 'skip_types': [116, 130]},
+        ],
+    },
     'delemont': {
         'zip': '2800',
         # Termine 2027 nur bis Ende März («Suite des tournées dans le nouveau MEMODéchets avril-décembre 2027»)

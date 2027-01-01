@@ -1,0 +1,25 @@
+region: gimel
+name: Gimel
+canton: VD
+bfs: 5428
+zip: 1188
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gimel, Bezirk Morges.
+# Quelle (abgerufen 31.12.2026), kein Jahreskalender 2027:
+#   https://www.gimel.ch/decheterie-fr3684.html («Ramassage tous les vendredis matin dès 06h00
+#   (jours fériés, ramassage le jour d'avant)»)
+# Aus der Regel abgeleitet: Karfreitag 26.3. -> Do 25.3. Neujahr (Fr 1.1.) ohne Termin, der Vortag (31.12.2026)
+# liegt ausserhalb des Zeitraums. Auffahrt (Do) und Weihnachten (Sa) betreffen die Freitagstour 2027 nicht.
+collections:
+  waste:
+    - schedule:
+        - weekly every Friday
+      holiday_replacement: previous day
+      description: "Ordures ménagères ab 6 Uhr. An Feiertagen am Vortag"
+
+# Feiertage des Kantons Waadt (config/holidays.yml)
+exclude:
+  - holidays

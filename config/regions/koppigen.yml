@@ -1,0 +1,83 @@
+region: koppigen
+name: Koppigen
+canton: BE
+bfs: 413
+zip: 3425
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Gemeinsame Abfuhr von Koppigen und Willadingen (Kreis «Koppigen und Willadingen»).
+# Quelle (abgerufen am 31.12.2026): https://www.koppigen.ch/abfalldaten (Tabelle «Besondere Sammeltermine»,
+# 89 Termine 2027) und die Detailseiten der Termine. Keine Feiertagsverschiebungen in der Tabelle.
+# Die Daten sind gleich wie in config/regions/willadingen.yml.
+collections:
+  waste:
+    - description: "Bereitstellen ab 07.00 Uhr"
+      schedule:
+        - weekly every Wednesday
+
+  organic:
+    - description: "Bereitstellen bis 06.30 Uhr, inkl. gratis Weihnachtsbaum-Entsorgung"
+      schedule:
+        - 2027-01-04
+    - description: "Bereitstellen bis 06.30 Uhr"
+      schedule:
+        - 2027-02-08
+        - 2027-03-01
+        - 2027-03-22
+        - 2027-04-05
+        - 2027-04-26
+        - 2027-05-10
+        - 2027-05-24
+        - 2027-06-07
+        - 2027-06-21
+        - 2027-07-05
+        - 2027-07-19
+        - 2027-08-02
+        - 2027-08-16
+        - 2027-08-30
+        - 2027-09-13
+        - 2027-09-27
+        - 2027-10-11
+        - 2027-10-25
+        - 2027-11-08
+        - 2027-11-22
+        - 2027-12-13
+
+  cardboard:
+    - description: "Kartonsammlung beim Werkhof, Freitag und Samstag"
+      station: "Werkhof, Solothurnstrasse 17a, 3425 Koppigen"
+      schedule:
+        - 2027-01-08
+        - 2027-01-09
+        - 2027-02-12
+        - 2027-02-13
+        - 2027-03-12
+        - 2027-03-13
+        - 2027-04-09
+        - 2027-04-10
+        - 2027-05-28
+        - 2027-05-29
+        - 2027-06-25
+        - 2027-06-26
+        - 2027-07-23
+        - 2027-07-24
+        - 2027-08-20
+        - 2027-08-21
+        - 2027-09-17
+        - 2027-09-18
+        - 2027-10-15
+        - 2027-10-16
+        - 2027-11-05
+        - 2027-11-06
+        - 2027-11-26
+        - 2027-11-27
+        - 2027-12-17
+        - 2027-12-18
+
+  paper:
+    - description: "Sammlung der Schule, gebündelt vor 8.00 Uhr an den Strassenrand stellen"
+      schedule:
+        - 2027-05-12
+        - 2027-11-10

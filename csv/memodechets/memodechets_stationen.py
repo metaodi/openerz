@@ -172,6 +172,9 @@ REGIONS = {
     # stammen von Hand aus dem Guide des déchets (nicht überschreiben). courroux ebenfalls von Hand aus Guide und
     # MEMODéchets angelegt (ohne swisstopo); der Eintrag hier ersetzt die Adressen durch die von swisstopo
     'courroux': {'slug': 'Courroux', 'bfs': [6709]},
+    'bex': {'slug': 'Bex', 'bfs': [5402]},
+    # Déchetterie in Curtilles (Nachbargemeinde), deshalb ohne bfs
+    'lucens': {'slug': 'Lucens-Cremin-Forel-Oulens-Brenles-Chesalles-Sarzens'},
 }
 
 CANS = {'Aluminium et boîtes de conserve', 'Aluminium', 'Boîtes de conserve (fer-blanc / tôle d’acier)'}

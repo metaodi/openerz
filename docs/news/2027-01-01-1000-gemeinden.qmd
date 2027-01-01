@@ -3,19 +3,18 @@ title: "1000 Gemeinden bei OpenERZ"
 description: "Zum Jahreswechsel sind über 1000 Gemeinden mit ihren Abfuhrterminen 2027 dabei. Dort leben fast drei Viertel der Schweizer Bevölkerung."
 date: 2027-01-01
 categories: [Neue Gemeinde, Neue Daten]
-draft: true
 ---
 
 Das neue Jahr beginnt mit einer runden Zahl: Bei OpenERZ findest du jetzt die Abfuhrtermine 2027 von **über 1000 Gemeinden**. Das ist fast die Hälfte aller Gemeinden der Schweiz. Weil viele grosse dabei sind, leben dort rund 6,7 Millionen Menschen, also fast drei Viertel der Bevölkerung.
 
-Angefangen hat OpenERZ im [Dezember 2014](2014-12-11-openerz-ist-online.qmd) mit einer einzigen Stadt: Zürich. Noch Anfang Dezember 2026 waren es gut 20 Gemeinden, vor Weihnachten [über 530 in allen 26 Kantonen](2026-12-22-alle-kantone.qmd). Seither sind mehr als 450 dazugekommen.
+Angefangen hat OpenERZ im [Dezember 2014](2014-12-11-openerz-ist-online.qmd) mit einer einzigen Stadt: Zürich. Noch Anfang Dezember 2026 waren es gut 20 Gemeinden, vor Weihnachten [über 530 in allen 26 Kantonen](2026-12-22-alle-kantone.qmd). Seither sind fast 500 dazugekommen.
 
 ## So weit sind wir
 
 - **Komplett:** In Basel-Stadt, Glarus, Nidwalden, Obwalden, Thurgau, Uri und Zug ist jede Gemeinde dabei.
 - **Fast komplett:** In den Kantonen Zürich, St. Gallen, Schwyz und Appenzell Ausserrhoden deckt OpenERZ über 90 % der Bevölkerung ab.
 - **Städte:** Rund 150 der 173 Städte sind dabei. Neu sind zum Beispiel Rheinfelden, Langenthal, Interlaken, Einsiedeln, Davos, Altstätten, Prilly, Renens, Delémont, Locarno und Mendrisio.
-- **Sammelstellen:** Über 3800 Orte für Glas, Metall, Textilien, Altöl und mehr sind erfasst.
+- **Sammelstellen:** Rund 3900 Orte für Glas, Metall, Textilien, Altöl und mehr sind erfasst.
 
 Am meisten fehlt noch im Wallis und im Tessin. Dort kommt der Kehricht vielerorts in Container, und nicht jede Gemeinde publiziert einen Kalender.
 
@@ -56,16 +55,18 @@ Danke an alle, die Kalender geschickt und Fehler gemeldet haben!
   Hemmiken, Känerkinden, Kilchberg, Lauwil, Liedertswil, Münchenstein, Niederdorf, Nusshof, Oberdorf, Oltingen,
   Pratteln, Reigoldswil, Rickenbach, Rothenfluh, Schönenbuch, Seltisberg, Sissach, Tecknau, Tenniken, Thürnen,
   Titterten, Waldenburg, Wenslingen, Wintersingen, Wittinsburg, Zunzgen, Zwingen
-- **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare, Ersigen,
-  Ferenbalm, Finsterhennen, Fraubrunnen, Grindelwald, Grossaffoltern, Grosshöchstetten, Gurbrü, Heimberg, Hindelbank,
-  Huttwil, Iffwil, Ins, Interlaken, Ittigen, Jegenstorf, Kallnach, Kehrsatz, Kernenried, Kirchberg, Kirchlindach,
-  Konolfingen, Krauchthal, Kriechenwil, Langenthal, Langnau im Emmental, Lengnau, Lützelflüh, Mattstetten, Meikirch,
-  Moosseedorf, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Nidau, Oberdiessbach, Pieterlen,
-  Port, Rapperswil, Roggwil, Rumendingen, Schüpfen, Schwarzenburg, Sigriswil, Siselen, Spiez, Stettlen, Studen,
-  Sumiswald, Thierachern, Thunstetten, Treiten, Uetendorf, Unterseen, Urtenen-Schönbühl, Vechigen, Wengi,
-  Wileroltigen, Wohlen bei Bern, Worb, Zollikofen, Zuzwil und im Berner Jura Belprahon, Corcelles, Cormoret, Court,
-  Loveresse, Mont-Tramelan, Nods, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Rebévelier, Sonceboz-Sombeval,
-  Sorvilier (Ferenbalm, Treiten und Wileroltigen vorerst nur mit Grüngut)
+- **Bern:** Aarwangen, Adelboden, Aefligen, Bäriswil, Bätterkinden, Belp, Bolligen, Brügg, Büren an der Aare,
+  Deisswil, Ersigen, Ferenbalm, Finsterhennen, Fraubrunnen, Frutigen, Grindelwald, Grossaffoltern, Grosshöchstetten,
+  Gurbrü, Heimberg, Hilterfingen, Hindelbank, Huttwil, Iffwil, Ins, Interlaken, Ittigen, Jegenstorf, Kallnach,
+  Kehrsatz, Kernenried, Kirchberg, Kirchlindach, Konolfingen, Koppigen, Krauchthal, Kriechenwil, Langenthal, Langnau
+  im Emmental, Lauterbrunnen, Lengnau, Lützelflüh, Madiswil, Mattstetten, Meikirch, Moosseedorf, Münchenbuchsee,
+  Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Nidau, Oberdiessbach, Oberhofen, Pieterlen, Port, Rapperswil,
+  Riggisberg, Ringgenberg, Roggwil, Rüegsau, Rumendingen, Schüpfen, Schwarzenburg, Signau, Sigriswil, Siselen, Spiez,
+  Stettlen, Studen, Sumiswald, Thierachern, Thunstetten, Toffen, Treiten, Uetendorf, Unterseen, Urtenen-Schönbühl,
+  Vechigen, Wengi, Wiggiswil, Wileroltigen, Willadingen, Wohlen bei Bern, Worb, Wynigen, Zollikofen, Zuzwil,
+  Zweisimmen und im Berner Jura Belprahon, Corcelles, Cormoret, Court, Loveresse, Mont-Tramelan, Nods, Orvin,
+  Perrefitte, Péry-La Heutte, Petit-Val, Rebévelier, Sonceboz-Sombeval, Sorvilier (Ferenbalm, Treiten und Wileroltigen
+  vorerst nur mit Grüngut)
 - **Freiburg:** Avry, Bulle, Courgevaux, Courtepin, Cressier, Fräschels, Giffers, Greng, Gurmels, Kerzers, Kleinbösingen, Matran, Meyriez, Misery-Courtion, Muntelier, Prez, Rechthalten, Ried bei Kerzers, Saint-Aubin, St. Silvester, Tafers, Tentlingen
 - **Genf:** Chêne-Bougeries, Le Grand-Saconnex, Plan-les-Ouates, Versoix
 - **Graubünden:** Breil/Brigels, Buseno, Calanca, Cama, Castaneda, Conters im Prättigau, Davos, Falera, Fideris, Flims,
@@ -88,8 +89,9 @@ Danke an alle, die Kalender geschickt und Fehler gemeldet haben!
   Steinach, Uzwil, Vilters-Wangs, Walenstadt, Wartau, Wattwil, Widnau, Wildhaus-Alt St. Johann, Zuzwil
 - **Tessin:** Bissone, Chiasso, Locarno, Mendrisio, Morbio Inferiore, Muralto
 - **Thurgau:** Aadorf, Bichelsee-Balterswil, Eschlikon, Fischingen, Münchwilen
-- **Waadt:** Aigle, Chardonne, Chavannes-près-Renens, Corsier-sur-Vevey, Echallens, Echandens, Echichens, Ecublens,
-  Le Mont-sur-Lausanne, Lutry, Morges, Orbe, Payerne, Prilly, Renens, Saint-Sulpice
+- **Waadt:** Aigle, Aubonne, Bex, Bourg-en-Lavaux, Bussigny, Chardonne, Chavannes-près-Renens, Corsier-sur-Vevey, Echallens,
+  Echandens, Echichens, Ecublens, Etoy, Founex, Gimel, Gland, Le Mont-sur-Lausanne, Lucens, Lutry, Morges, Orbe, Payerne,
+  Penthalaz (vorerst nur Grüngut), Prilly, Renens, Rolle, Saint-Sulpice
 - **Zürich:** Affoltern am Albis, Bauma, Dättlikon, Eglisau, Greifensee, Hittnau, Kappel am Albis, Niederglatt, Oberweningen,
   Obfelden, Russikon, Seegräben, Steinmaur, Uitikon
 :::

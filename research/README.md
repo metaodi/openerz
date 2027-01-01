@@ -216,3 +216,13 @@ Recherche per Websuche (PDFs nicht geöffnet); alle 86 Gemeinden stehen in `geme
   Bubendorf, Sissach und die meisten Laufentaler Gemeinden; gezielte Suche bzw. Direktprüfung nötig.
 - Freigegebene Hosts in der Cloud-Umgebung (Auswahl): `baselland.ch`, `liestal.ch`, `reinach-bl.ch`, `allschwil.ch`, `www.binningen.ch`,
   `www.therwil.ch`, `www.bottmingen.ch`, `www.ruemlingen.ch`; für weitere Gemeinden zuerst die Domain belegen und freigeben lassen.
+
+## Kanton Bern: Nachtrag 2026-12-31
+
+- 54 Gemeinden ab 2000 Einwohnern geprüft (Adressen aus Wikipedia). 12 publizieren 2027 strukturierte oder als PDF lesbare Termine,
+  bei 15 war kein Kalender 2027 zu finden, 27 Websites waren aus der Cloud-Umgebung nicht erreichbar (Verbindungsabbruch). Notizen pro Gemeinde in `gemeinden.csv`.
+- **Schwendimann AG** (`schwendimann.ch/entsorgung-<gemeinde>/`): führt zusätzlich Deisswil und Wiggiswil mit Terminen 2027,
+  Diessbach und Wichtrach stehen dort noch ohne Termine.
+- **Koppigen** (`www.koppigen.ch/abfalldaten`): die Tabelle gilt auch für Willadingen, Alchenstorf ist als Kreis angelegt, aber ohne Termine 2027.
+- **Haldimann AG** (`abfuhrplan.haldimannag.ch`): das Formular antwortete am 31.12.2026 mit Fehler 500, weitere Berner Gemeinden sind dort ungeprüft.
+- Die rund 160 offenen Gemeinden unter 2000 Einwohnern sind noch nicht geprüft (Ausnahme: die oben genannten).

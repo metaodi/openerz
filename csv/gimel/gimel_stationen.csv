@@ -1,0 +1,4 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"gimel",1188,"Déchèterie de Gimel",False,True,True,False,True,,True,True,True,True,True,True,"Route de la Repentance. Mi 13.30-18, Fr 15-18, Sa 8.30-15 Uhr, nicht an Feiertagen"
+"gimel",1188,"Glassammelstelle Sept Fontaines",False,True,False,False,False,False,False,False,False,False,False,False,"Kreuzung Route de la Repentance / Route de Bauloz / Rue des Sept Fontaines"
+"gimel",1188,"Glassammelstelle Avenue de la Rosière",False,True,False,False,False,False,False,False,False,False,False,False,"Gegenüber dem Collège du Marais"

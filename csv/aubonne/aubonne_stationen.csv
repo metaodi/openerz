@@ -1,0 +1,8 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"aubonne",1170,"Déchetterie de Chétry",True,True,True,True,True,True,True,True,True,True,True,True,"Chemin des Rochettes. Nur für Einwohner von Aubonne, Zugang mit Karte. Mo 8.30-11.30 und 13.30-16.30, Mi 13.30-19, Sa 9-14 Uhr"
+"aubonne",1170,"Sammelpunkt Chemin des Clos",False,True,False,True,False,False,False,False,False,False,False,False,"Glas (nicht nach 22 Uhr), Kleider und Schuhe"
+"aubonne",1170,"Sammelpunkt Chemin des Glycines",False,True,False,True,False,False,False,False,False,False,False,False,"Glas (nicht nach 22 Uhr), Kleider und Schuhe"
+"aubonne",1170,"Sammelpunkt Chemin de la Traverse",False,True,False,True,False,False,False,False,False,False,False,False,"Glas (nicht nach 22 Uhr), Kleider und Schuhe"
+"aubonne",1170,"Sammelpunkt Porte du Château Verd",False,True,False,False,False,False,False,False,False,False,False,False,"Glas (nicht nach 22 Uhr)"
+"aubonne",1170,"Sammelpunkt Chemin des Charmilles",False,True,False,False,False,False,False,False,False,False,False,False,"Glas (nicht nach 22 Uhr)"
+"aubonne",1170,"Sammelpunkt Avenue du Chêne",False,True,False,False,False,False,False,False,False,False,False,False,"Glas (nicht nach 22 Uhr)"

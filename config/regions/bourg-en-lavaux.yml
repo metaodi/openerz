@@ -1,0 +1,25 @@
+region: bourg-en-lavaux
+name: Bourg-en-Lavaux
+canton: VD
+bfs: 5613
+places: [Cully, Epesses, Grandvaux, Riex, Villette, Aran]
+zip: 1096
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Bourg-en-Lavaux, Bezirk Lavaux-Oron.
+# Quelle (abgerufen 31.12.2026), kein Jahreskalender 2027:
+#   https://www.b-e-l.ch/fr/a-votre-service/propret%C3%A9-et-d%C3%A9chets/collectes-porte-%C3%A0-porte
+#   (déchets compostables «tous les lundis», ordures ménagères «tous les mardis»)
+# Keine Feiertagsregel publiziert: die Termine laufen durch, Hinweis in der description.
+collections:
+  organic:
+    - schedule:
+        - weekly every Monday
+      description: "Déchets compostables (Container ab 80 l mit Vignette). Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"
+
+  waste:
+    - schedule:
+        - weekly every Tuesday
+      description: "Ordures ménagères in Gebührensäcken, bis 7 Uhr bereitstellen. Keine Feiertagsregel publiziert: an Feiertagen Publikation der Gemeinde beachten"

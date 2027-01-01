@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"ringgenberg",3852,"Gemeindewerkhof Grueba",True,False,False,False,False,False,False,False,False,False,False,False,"Grubengasse 5"
+"ringgenberg",3800,"AVAG-Entsorgungszentrum Interlaken",True,True,True,False,True,True,True,True,True,False,True,False,"Geissgasse 36, Interlaken"
+"ringgenberg",3800,"BeO Recycling AG West",False,True,True,False,True,True,True,True,False,False,False,False,"Lütscherenstrasse 30, Interlaken"
+"ringgenberg",3800,"BeO Recycling AG Ost",False,True,True,False,True,True,True,True,False,False,False,False,"Geissgasse 26, Interlaken"

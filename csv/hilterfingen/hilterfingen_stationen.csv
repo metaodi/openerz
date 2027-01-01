@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"hilterfingen",3626,"MIGROS Hünibach",False,True,True,True,True,,False,,,,,,"MIGROS Hünibach, täglich 7.00 bis 20.00 Uhr, ausser an Sonn- und Feiertagen"
+"hilterfingen",3652,"COOP Hilterfingen",False,True,False,False,False,,False,,,,,,"COOP Hilterfingen, täglich 7.00 bis 20.00 Uhr, ausser an Sonn- und Feiertagen"
+"hilterfingen",3626,"Chartreusekreisel",False,False,False,False,False,,True,,,,,,"Chartreusekreisel (Altpapier), täglich 7.00 bis 20.00 Uhr, ausser an Sonn- und Feiertagen"
+"hilterfingen",3626,"Gemeindewerkhof",True,False,True,False,,True,,,,,,,"Staatsstrasse 96, Hünibach; Altmetall, Elektroschrott und Altöl nur an den Bringtagen (siehe Kalender)"
