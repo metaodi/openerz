@@ -190,6 +190,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `dalpe`
     - `davos`
     - `degersheim`
+    - `deisswil`
     - `deitingen`
     - `delemont`
     - `develier`
@@ -359,6 +360,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `herisau`
     - `herrliberg`
     - `hildisrieden`
+    - `hilterfingen`
     - `hindelbank`
     - `hinwil`
     - `hirschthal`
@@ -423,6 +425,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `koelliken`
     - `koeniz`
     - `konolfingen`
+    - `koppigen`
     - `kradolf-schoenenberg`
     - `krauchthal`
     - `kreuzlingen`
@@ -452,6 +455,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `laufen-uhwiesen`
     - `laufenburg`
     - `lausanne`
+    - `lauterbrunnen`
     - `lauwil`
     - `le-bemont-ju`
     - `le-grand-saconnex`
@@ -489,6 +493,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `luzein`
     - `luzern`
     - `lyss`
+    - `madiswil`
     - `madulain`
     - `maegenwil`
     - `maennedorf`
@@ -595,6 +600,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `oberentfelden`
     - `obergoesgen`
     - `oberhallau`
+    - `oberhofen-be`
     - `oberiberg`
     - `oberkirch`
     - `oberkulm`
@@ -681,6 +687,8 @@ The calendar must be available as CSV with the following structure to ensure the
     - `ried-bei-kerzers`
     - `riehen`
     - `rifferswil`
+    - `riggisberg`
+    - `ringgenberg`
     - `risch`
     - `riviera`
     - `rochefort`
@@ -703,6 +711,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `rothrist`
     - `rottenschwil`
     - `roveredo-gr`
+    - `rueegsau`
     - `ruemlang`
     - `rueschlikon`
     - `ruethi-sg`
@@ -775,6 +784,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `seuzach`
     - `sevelen`
     - `sierre`
+    - `signau`
     - `sigriswil`
     - `silenen`
     - `sils-im-domleschg`
@@ -856,6 +866,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `thusis`
     - `titterten`
     - `tobel-taegerschen`
+    - `toffen`
     - `torricella-taverne`
     - `tramelan`
     - `treiten`
@@ -955,6 +966,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `widen`
     - `widnau`
     - `wiesendangen`
+    - `wiggiswil`
     - `wigoltingen`
     - `wil-sg`
     - `wil-zh`
@@ -963,6 +975,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wilen-tg`
     - `wileroltigen`
     - `wiliberg`
+    - `willadingen`
     - `willisau`
     - `windisch`
     - `winkel`
@@ -982,6 +995,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `wuerenlingen`
     - `wuerenlos`
     - `wuppenau`
+    - `wynigen`
     - `zeiningen`
     - `zell`
     - `zetzwil`
@@ -999,6 +1013,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `zurzach`
     - `zuzwil-be`
     - `zuzwil-sg`
+    - `zweisimmen`
     - `zwingen`
 2. `zip`, sometimes a zip code is given
     - `8038`
@@ -1173,6 +1188,7 @@ The collection stations must be available as CSV with the following structure:
     - `dallenwil`
     - `davos`
     - `degersheim`
+    - `deisswil`
     - `deitingen`
     - `delemont`
     - `develier`
@@ -1317,6 +1333,7 @@ The collection stations must be available as CSV with the following structure:
     - `herisau`
     - `herrliberg`
     - `hildisrieden`
+    - `hilterfingen`
     - `hindelbank`
     - `hinwil`
     - `hirschthal`
@@ -1373,6 +1390,7 @@ The collection stations must be available as CSV with the following structure:
     - `koelliken`
     - `koeniz`
     - `konolfingen`
+    - `koppigen`
     - `krauchthal`
     - `kriechenwil`
     - `kriens`
@@ -1395,6 +1413,7 @@ The collection stations must be available as CSV with the following structure:
     - `langnau-im-emmental`
     - `laufenburg`
     - `lausanne`
+    - `lauterbrunnen`
     - `lauwil`
     - `le-bemont-ju`
     - `le-grand-saconnex`
@@ -1429,6 +1448,7 @@ The collection stations must be available as CSV with the following structure:
     - `luzein`
     - `luzern`
     - `lyss`
+    - `madiswil`
     - `maegenwil`
     - `maennedorf`
     - `maienfeld`
@@ -1525,6 +1545,7 @@ The collection stations must be available as CSV with the following structure:
     - `oberentfelden`
     - `obergoesgen`
     - `oberhallau`
+    - `oberhofen-be`
     - `oberiberg`
     - `oberkirch`
     - `oberkulm`
@@ -1600,6 +1621,8 @@ The collection stations must be available as CSV with the following structure:
     - `ried-bei-kerzers`
     - `riehen`
     - `rifferswil`
+    - `riggisberg`
+    - `ringgenberg`
     - `risch`
     - `riviera`
     - `rochefort`
@@ -1617,6 +1640,7 @@ The collection stations must be available as CSV with the following structure:
     - `rothrist`
     - `rottenschwil`
     - `roveredo-gr`
+    - `rueegsau`
     - `ruemlang`
     - `rueschlikon`
     - `ruethi-sg`
@@ -1679,6 +1703,7 @@ The collection stations must be available as CSV with the following structure:
     - `seuzach`
     - `sevelen`
     - `sierre`
+    - `signau`
     - `sigriswil`
     - `silenen`
     - `sils-im-domleschg`
@@ -1747,6 +1772,7 @@ The collection stations must be available as CSV with the following structure:
     - `thusis`
     - `titterten`
     - `tobel-taegerschen`
+    - `toffen`
     - `tramelan`
     - `treiten`
     - `triengen`
@@ -1834,6 +1860,7 @@ The collection stations must be available as CSV with the following structure:
     - `widen`
     - `widnau`
     - `wiesendangen`
+    - `wiggiswil`
     - `wil-sg`
     - `wil-zh`
     - `wilchingen`
@@ -1859,6 +1886,7 @@ The collection stations must be available as CSV with the following structure:
     - `wuerenlingen`
     - `wuerenlos`
     - `wuppenau`
+    - `wynigen`
     - `zeiningen`
     - `zell`
     - `zetzwil`
@@ -1873,6 +1901,7 @@ The collection stations must be available as CSV with the following structure:
     - `zurzach`
     - `zuzwil-be`
     - `zuzwil-sg`
+    - `zweisimmen`
     - `zwingen`
 2. `zip`, zip code where the station is located
     - `8815`
@@ -2603,6 +2632,20 @@ The disposal company [Schwendimann AG](https://schwendimann.ch/) publishes the c
 - [Wengi](https://schwendimann.ch/entsorgung-wengi-b-bueren/): compared with the [calendar 2027](https://wengi-be.ch/wp-content/uploads/2026/12/Abfallkalender-2027.pdf) (PDF) of the municipality, stations from its [website](https://wengi-be.ch/abfallentsorgung/).
 - [Iffwil](https://schwendimann.ch/entsorgung-iffwil/), [Kernenried](https://schwendimann.ch/entsorgung-kernenried/) and [Zuzwil BE](https://schwendimann.ch/entsorgung-zuzwil/): page and PDF of Schwendimann AG, including the stations.
 - [Bäriswil](https://schwendimann.ch/entsorgung-baeriswil/), [Grossaffoltern](https://schwendimann.ch/entsorgung-grossaffoltern/), [Hindelbank](https://schwendimann.ch/entsorgung-hindelbank/), [Kirchlindach](https://schwendimann.ch/entsorgung-kirchlindach/), [Krauchthal](https://schwendimann.ch/entsorgung-krauchthal/), [Mattstetten](https://schwendimann.ch/entsorgung-mattstetten/) and [Rapperswil BE](https://schwendimann.ch/entsorgung-rapperswil-be/): the websites of the municipalities reset connections from the cloud environment, so the dates are not compared with them. The stations come from Schwendimann AG and, for Hindelbank, Kirchlindach, Krauchthal and Rapperswil BE, from recycling-map.ch.
+
+### Further municipalities in the canton of Bern (2027)
+
+Rules in `config/regions/<region>.yml` unless noted otherwise:
+
+- [Deisswil](https://schwendimann.ch/entsorgung-deisswil/) and [Wiggiswil](https://schwendimann.ch/entsorgung-wiggiswil/): dates from the page source of Schwendimann AG, household waste only once a month. The collection point (brings, Münchenbuchsee) is outside of the municipalities.
+- Koppigen and Willadingen: common [i-web table](https://www.koppigen.ch/abfalldaten) with all dates of the year. Station from [/abfallorte](https://www.koppigen.ch/abfallorte), none for Willadingen.
+- [Ringgenberg](https://www.ringgenberg.ch/abfalldaten), [Wynigen](https://www.wynigen.ch/abfalldaten) and [Zweisimmen](https://www.zweisimmen.ch/abfall): single collections from the i-web table (script with cache, parsed with `openerzpy.parse_iweb`), waste and bulky goods as rules; Wynigen with the dates of the [Abfallkalender 2027](https://www.wynigen.ch/_doc/7425826) (PDF).
+- [Hilterfingen](https://hilterfingen.ch/themen/wohnen-arbeiten/infrastruktur/abfallentsorgung): calendar 2027 as PDF and iCalendar, compared with each other.
+- [Oberhofen am Thunersee](https://www.oberhofen.ch/verwaltung/bauwesen/abfall): calendar 2027 (PDF), waste twice a week from April to October.
+- [Riggisberg](https://www.riggisberg.ch/de/verwaltung/dienstleistungen/abfall_kehricht): three PDFs (calendar, organic waste in Rümligen, waste at Gurnigelbad and Laas).
+- [Toffen](https://www.toffen.ch/_docn/7376155/Abfallmerkblatt_2027.pdf), [Rüegsau](https://www.ruegsau.ch/inhalte/Verwaltung/Onlineschalter/uebrige/Abfallmerkblatt_ab_2027.pdf) and [Signau](https://www.signau.ch/verwaltung/abfallentsorgung): leaflets 2027 (PDF).
+- [Madiswil](https://www.madiswil.ch/abfall): graphical Entsorgungsplan 2027 (PDF) with two alternating waste routes, read from the cell colours.
+- [Lauterbrunnen](https://www.lauterbrunnen.ch/aktuellesinformationen/3094492): Abfallkalender 2027 (PDF) with one plan per district, three areas in Wengen according to the waste tours.
 
 ### Belp, Interlaken, Ittigen, Langenthal, Muri bei Bern and Spiez
 
