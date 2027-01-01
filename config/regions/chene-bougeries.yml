@@ -23,7 +23,6 @@ status: done
 # Déchets de jardin und Déchets de cuisine sind in `organic` zusammengefasst. Zusätzlich steht im Monatskalender am
 # Mo 27.12. ein Sapins-de-Noël-Symbol (Termin 2027-12-27 in `organic`).
 # Papier und Karton werden gemeinsam gesammelt (paper und cardboard haben dieselben Termine).
-# Nicht übernommen: Glas (keine Abfallart in OpenERZ, siehe Stationen).
 collections:
   waste:
     - schedule:
@@ -53,3 +52,6 @@ collections:
         - 2027-05-13
       exclude:
         - holidays
+  glass:
+    - schedule:
+        - every 4th Thursday of the month

@@ -33,13 +33,13 @@ logging.captureWarnings(True)
 # Termine werden aus dem Cache übernommen.
 calendar_url = 'https://www.nidau.ch/de/abfallwirtschaft/abfallkalender/'
 
-# Abfallart der Liste -> Abfallarten, None = nicht übernommen (Glas ist keine Abfallart in OpenERZ)
+# Abfallart der Liste -> Abfallarten
 types = {
     'Hauskehricht': ['waste'],
     'Grünabfälle': ['organic'],
     'Papier und Karton': ['paper', 'cardboard'],
     'Plastik': ['plastic'],
-    'Glas': None,
+    'Glas': ['glass'],
 }
 
 areas = ['Tour 1', 'Tour 2', 'Tour 3']
@@ -50,7 +50,7 @@ def rows_for_entries(entries):
     for e in entries:
         if e['name'] not in types or e['zone'] not in areas:
             raise ValueError(f"Could not map {e['name']!r} / {e['zone']!r}")
-        for waste_type in types[e['name']] or []:
+        for waste_type in types[e['name']]:
             rows.append({
                 'region': 'nidau',
                 'area': e['zone'],

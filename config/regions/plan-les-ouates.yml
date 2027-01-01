@@ -16,9 +16,9 @@ status: done
 # Gesammelt wird vor der Haustür (Container, nur Organiques) bzw. an Containerplätzen, eine Zone für die ganze Gemeinde.
 #   Déchets organiques (cuisine et jardin): Mo und Fr; Ersatz laut Tabelle Fr 26.3. -> Do 25.3., Mo 29.3. -> Di 30.3.,
 #     Mo 17.5. -> Di 18.5., Fr 31.12. -> Do 30.12. Neujahr (Fr 1.1.): im Monatskalender keine Levée, kein Ersatz.
-#   Ordures ménagères: jeden Mi; Papier & carton: zwei Do pro Monat; Verre: ein Do pro Monat (nicht übernommen).
+#   Ordures ménagères: jeden Mi; Papier & carton: zwei Do pro Monat; Verre: ein Do pro Monat (Einzeldaten aus der Tabelle).
 # Papier und Karton werden gemeinsam gesammelt (paper und cardboard haben dieselben Termine).
-# Nicht übernommen: Glas (keine Abfallart in OpenERZ, siehe Stationen), Encombrants & ferraille (nur auf Anfrage,
+# Nicht übernommen: Encombrants & ferraille (nur auf Anfrage,
 # Tel. 022 884 64 39 oder Online-Formular).
 collections:
   waste:
@@ -64,3 +64,17 @@ collections:
         - 2027-12-09
         - 2027-12-23
   cardboard: *papier
+  glass:
+    - schedule:
+        - 2027-01-14
+        - 2027-02-11
+        - 2027-03-11
+        - 2027-04-08
+        - 2027-05-20
+        - 2027-06-17
+        - 2027-07-15
+        - 2027-08-12
+        - 2027-09-23
+        - 2027-10-21
+        - 2027-11-18
+        - 2027-12-16

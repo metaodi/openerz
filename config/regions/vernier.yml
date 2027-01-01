@@ -24,7 +24,8 @@ status: done
 # Ersatztermine 2027 laut Kalender: Neujahr (Fr 1.1.) -> Sa 2.1., Karfreitag (Fr 26.3.) -> Sa 27.3.,
 # Ostermontag (Mo 29.3.) -> Di 30.3., Pfingstmontag (Mo 17.5.) -> Di 18.5. (jeweils Kehricht und Papier/Karton);
 # Auffahrt (Do 6.5.) und Genfer Bettag (Do 9.9.): Déchets organiques -> Fr 7.5. bzw. Fr 10.9.
-# Nicht übernommen: Glas (Do) und PET (Mo), keine Abfallarten in OpenERZ, Christbaum-Abfuhr (Di im Januar),
+# Glas: Do, Auffahrt -> Mi 5.5., Genfer Bettag -> Mi 8.9.
+# Nicht übernommen: PET (Mo, keine Abfallart in OpenERZ), Christbaum-Abfuhr (Di im Januar),
 # Déchetterie du Lignon (DSL, Sa alle 2 Wochen, keine Haustürsammlung), Atelier réparation.
 collections:
   waste:
@@ -84,5 +85,20 @@ collections:
   metal: *sperrgut
 
 # Ausfall an Feiertagen, Ersatztermine pro Sammlung (holiday_replacement)
+
+  glass:
+    - area: Immeubles
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-05
+        Genfer Bettag: 2027-09-08
+    - area: Zone villas
+      schedule:
+        - weekly every Thursday
+      holiday_replacement:
+        Auffahrt: 2027-05-05
+        Genfer Bettag: 2027-09-08
+
 exclude:
   - holidays

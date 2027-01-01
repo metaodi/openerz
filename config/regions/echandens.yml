@@ -13,7 +13,8 @@ status: done
 # Kehricht: Mittwoch; am Mi 31.3. (nach Ostern) führt die Liste keinen Termin. Papier und Karton: 2. Dienstag im Monat.
 # Déchets organiques (Küche und Garten): Montag, im Januar am 11. und 25., im Dezember am 13. und 27.;
 # nach den Feiertags-Montagen 29.3., 17.5. und 20.9. am Dienstag.
-# Nicht übernommen: Glas (1. Dienstag im Monat, kein Abfalltyp) und «Sacs LEO» (Säcke für rezyklierbare Kunststoffe
+# Glas: 1. Dienstag im Monat.
+# Nicht übernommen: «Sacs LEO» (Säcke für rezyklierbare Kunststoffe
 # und Getränkekartons; Abholung am letzten Freitag des Monats nur auf Anmeldung, sonst Abgabe im Centre de tri).
 collections:
   waste:
@@ -38,6 +39,10 @@ collections:
   cardboard:
     - schedule:
         - every 2nd Tuesday of the month
+
+  glass:
+    - schedule:
+        - every 1st Tuesday of the month
 
 # Feiertage 2027
 exclude:

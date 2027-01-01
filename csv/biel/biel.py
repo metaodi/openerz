@@ -42,7 +42,7 @@ calendars = {
 }
 
 # Titel zweisprachig "Deutsch / Français", zugeordnet wird der deutsche Teil.
-# Kleinsperrgut wird mit dem Kehricht abgeholt; Glas hat keine Abfallart in OpenERZ und wird ausgelassen.
+# Kleinsperrgut wird mit dem Kehricht abgeholt.
 waste_type_map = {
     'Hauskehricht und Kleinsperrgut': ['waste'],
     'Grünabfälle': ['organic'],
@@ -50,7 +50,7 @@ waste_type_map = {
     'Papier und Karton': ['paper', 'cardboard'],
     'Metall': ['metal'],
     'Haushalt-Kunststoff (Plastik)': ['plastic'],
-    'Glas': [],
+    'Glas': ['glass'],
 }
 
 ZURICH = ZoneInfo('Europe/Zurich')

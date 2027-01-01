@@ -17,7 +17,8 @@ status: done
 # Abweichung: Im Raster fehlt am Di 5.10. das Symbol, die gedruckte Regel («tous les mardis avril - octobre»)
 # nennt ihn; er ist hier enthalten.
 # Papier/Karton: 2. Mi; das Raster zeigt zusätzlich Mi 29.12.
-# Nicht übernommen: Glas (1. Mi, kein Abfalltyp), Christbäume (5. und 12.1.), Encombrants auf Anmeldung.
+# Glas: 1. Mi.
+# Nicht übernommen: Christbäume (5. und 12.1.), Encombrants auf Anmeldung.
 collections:
   waste:
     - schedule:
@@ -51,6 +52,10 @@ collections:
     - schedule:
         - every second Wednesday of the month
         - 2027-12-29
+
+  glass:
+    - schedule:
+        - every first Wednesday of the month
 
 # Feiertage 2027
 exclude:
