@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"signau",3535,"Sammelstelle Flurweg Schüpbachkanal",False,True,True,False,True,,,,,,,True,"Anfang Flurweg, Schüpbach (werktags 7.00-20.00 Uhr)"
+"signau",3534,"Sammelstelle Coop Signau",False,True,True,True,True,,,,,,,True,"Dorfstrasse 21 (werktags 7.00-20.00 Uhr, Kunststoff nur teilweise)"
+"signau",3535,"Kleidersammlung Stucki Beck Schüpbach",False,False,False,True,,,,,,,,,"Eggiwilstrasse 14"
+"signau",3534,"Grüngutsammelplatz Moos",False,False,False,False,,,,,True,,,,"Moos (nur Einwohner von Signau und Bowil, Deklaration der Mengen)"

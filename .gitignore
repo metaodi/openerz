@@ -863,3 +863,6 @@ docs/**/*.quarto_ipynb
 !csv/mendrisio/mendrisio_stationen.csv
 !csv/payerne/payerne_stationen.csv
 !csv/renens/renens_stationen.csv
+!csv/madiswil/madiswil_stationen.csv
+!csv/rueegsau/rueegsau_stationen.csv
+!csv/signau/signau_stationen.csv
