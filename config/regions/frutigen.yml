@@ -1,0 +1,32 @@
+region: frutigen
+name: Frutigen
+canton: BE
+bfs: 563
+zip: 3714
+start_date: 2027-01-01
+end_date: 2027-12-31
+status: done
+
+# Quellen (Regeltexte ohne Einzeldaten, ein Kalender 2027 ist nicht publiziert, Stand 1.1.2027):
+# - Abfuhrplan Kehricht (Stand 31.12.2019): https://www.frutigen.ch/wAssets/docs/Bauverwaltung/Abfuhrplan-Kehricht.pdf
+# - Kehricht-Info 2026 (Merkblatt, PDF, 3 Seiten): gleiche Abfuhrtage
+# - AVAG Kanderspitz, Öffnungszeiten ab 1.1.2026: https://www.frutigen.ch/wAssets/docs/Bauverwaltung/AVAG.pdf
+# Grobsperrgut wöchentlich mit dem Kehricht.
+# Feiertage: «Ausnahmen werden im Anzeiger publiziert.» Neujahr (Fr 1.1.), Karfreitag (Fr 26.3.) und Auffahrt (Do 6.5.)
+# sind deshalb ohne Ersatz ausgeschlossen.
+# Nicht erfasst: Papiersammlungen der Schulen (Daten nur im Anzeiger), Häckseldienst (Donnerstagvormittag, nur auf
+# Voranmeldung). Grüngut und Karton werden nicht abgeholt (Annahme im AVAG Entsorgungszentrum).
+collections:
+  waste: &kehricht
+    - area: Dorf
+      schedule:
+        - weekly every Thursday
+      exclude: [holidays]
+      description: "Dorf links (westlich) der Bahnlinie bis Waldegg, ohne Oberfeld, Altenweg und Reinisch; Dorf rechts (östlich) der Bahnlinie (underes Widi, Schwandi, Kanderbrück, Tellenfeld, Helke) bis Viadukt, ohne Rybrügg, Hasli und Achern"
+    - area: Übrige Gebiete
+      schedule:
+        - weekly every Friday
+      exclude: [holidays]
+      description: "Rybrügg, Hasli, Achern, Altenweg, Reinisch, Oberfeld, Adelbodenstrasse ab Waldegg bis Marchgraben, Innere Gebiete"
+
+  bulky_goods: *kehricht

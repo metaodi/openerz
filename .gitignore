@@ -877,3 +877,4 @@ docs/**/*.quarto_ipynb
 !csv/wynigen/wynigen_stationen.csv
 !csv/zweisimmen/zweisimmen_stationen.csv
 !csv/lauterbrunnen/lauterbrunnen_stationen.csv
+!csv/frutigen/frutigen_stationen.csv
