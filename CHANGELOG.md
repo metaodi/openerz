@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased][unreleased]
 ### Added
+- New waste type `glass` for the door-to-door collection of glass (API, website, PDF calendar and rule editor), with the first dates for `renens`
 - New region `chiasso` in Ticino for 2027 based on rules from the PDF calendar (2 areas for paper and cardboard), with 8 collection stations
 - New region `delemont` in Jura for 2027 based on MEMODéchets (2 zones, dates until the end of March), with 7 collection stations
 - New region `locarno` in Ticino for 2027 based on rules from the PDF calendar (2 areas for organic waste), with 19 collection stations

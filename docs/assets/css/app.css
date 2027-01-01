@@ -218,6 +218,7 @@ select:disabled { opacity: .6; cursor: default; }
 .t-cardboard        { --c: #b45309; }
 .t-plastic          { --c: #ca8a04; }
 .t-metal            { --c: #0891b2; }
+.t-glass            { --c: #0d9488; }
 .t-special          { --c: #dc2626; }
 .t-textile          { --c: #db2777; }
 .t-mobile           { --c: #7c3aed; }
@@ -232,6 +233,7 @@ body.quarto-dark .t-cardboard { --c: #f59e0b; }
 body.quarto-dark .t-plastic { --c: #facc15; }
 body.quarto-dark .t-organic { --c: #4ade80; }
 body.quarto-dark .t-metal { --c: #22d3ee; }
+body.quarto-dark .t-glass { --c: #2dd4bf; }
 body.quarto-dark .t-special { --c: #f87171; }
 body.quarto-dark .t-textile { --c: #f472b6; }
 body.quarto-dark .t-mobile { --c: #a78bfa; }
