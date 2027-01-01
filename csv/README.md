@@ -287,6 +287,7 @@ The calendar must be available as CSV with the following structure to ensure the
     - `freienbach`
     - `freienstein-teufen`
     - `fribourg`
+    - `frutigen`
     - `fuerstenau`
     - `fulenbach`
     - `gachnang`
@@ -1271,6 +1272,7 @@ The collection stations must be available as CSV with the following structure:
     - `freienbach`
     - `freienstein-teufen`
     - `fribourg`
+    - `frutigen`
     - `fulenbach`
     - `gaechlingen`
     - `gais`
@@ -2640,6 +2642,7 @@ Rules in `config/regions/<region>.yml` unless noted otherwise:
 - [Deisswil](https://schwendimann.ch/entsorgung-deisswil/) and [Wiggiswil](https://schwendimann.ch/entsorgung-wiggiswil/): dates from the page source of Schwendimann AG, household waste only once a month. The collection point (brings, Münchenbuchsee) is outside of the municipalities.
 - Koppigen and Willadingen: common [i-web table](https://www.koppigen.ch/abfalldaten) with all dates of the year. Station from [/abfallorte](https://www.koppigen.ch/abfallorte), none for Willadingen.
 - [Ringgenberg](https://www.ringgenberg.ch/abfalldaten), [Wynigen](https://www.wynigen.ch/abfalldaten) and [Zweisimmen](https://www.zweisimmen.ch/abfall): single collections from the i-web table (script with cache, parsed with `openerzpy.parse_iweb`), waste and bulky goods as rules; Wynigen with the dates of the [Abfallkalender 2027](https://www.wynigen.ch/_doc/7425826) (PDF).
+- Frutigen: weekdays from the [Abfuhrplan Kehricht](https://www.frutigen.ch/wAssets/docs/Bauverwaltung/Abfuhrplan-Kehricht.pdf) and the leaflet Kehricht-Info 2026 (PDF), both without dates. Replacement dates and the paper collections are only published in the local gazette (Anzeiger).
 - [Hilterfingen](https://hilterfingen.ch/themen/wohnen-arbeiten/infrastruktur/abfallentsorgung): calendar 2027 as PDF and iCalendar, compared with each other.
 - [Oberhofen am Thunersee](https://www.oberhofen.ch/verwaltung/bauwesen/abfall): calendar 2027 (PDF), waste twice a week from April to October.
 - [Riggisberg](https://www.riggisberg.ch/de/verwaltung/dienstleistungen/abfall_kehricht): three PDFs (calendar, organic waste in Rümligen, waste at Gurnigelbad and Laas).

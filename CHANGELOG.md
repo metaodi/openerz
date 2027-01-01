@@ -6,6 +6,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ## [Unreleased][unreleased]
 ### Added
 - New region `deisswil` (BE) for 2027 based on the calendar of Schwendimann AG, with 2 collection stations
+- New region `frutigen` (BE) for 2027 based on rules from the leaflet of the municipality, with 6 collection stations
 - New region `hilterfingen` (BE) for 2027 based on rules from the PDF calendar, with 4 collection stations
 - New region `koppigen` (BE) for 2027 based on the table on the website, with 1 collection station
 - New region `lauterbrunnen` (BE) for 2027 based on rules from the PDF calendar, with 21 collection stations
