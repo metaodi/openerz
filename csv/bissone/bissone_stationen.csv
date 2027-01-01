@@ -1,0 +1,5 @@
+"region","zip","name","oil","glass","metal","textile","cans","scrap_metal","paper","cardboard","organic","pet","batteries","plastic","description"
+"bissone",6816,"Isola ecologica nucleo",True,True,True,True,True,,True,True,True,True,True,True,"Contrada Paolo Veronese, Bissone. Einwurf 07:00–23:00. Auch Küchenabfälle (Umido)."
+"bissone",6816,"Punto Via Campione (Piccadilly)",False,True,True,False,True,,False,False,False,False,False,False,"Via Campione 4, Bissone. Einwurf 07:00–23:00."
+"bissone",6816,"Punto Collina 3",False,True,True,True,True,,False,False,False,True,False,True,"Via Collina 18, Bissone. Einwurf 07:00–23:00."
+"bissone",6818,"Ecocentro di Valmara",True,True,True,True,True,,True,True,,True,True,,"Via al Guasto 2, 6818 Melano (Gemeinde Val Mara). April–November Mo 9–11, Mi und Do 16–19, Sa 9–12 und 16–18; Dezember–März Mo 9–11, Mi 16–19, Do 16–18, Sa 9–12; an Feiertagen geschlossen. Auch Sperrgut."
