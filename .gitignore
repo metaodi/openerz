@@ -863,3 +863,5 @@ docs/**/*.quarto_ipynb
 !csv/mendrisio/mendrisio_stationen.csv
 !csv/payerne/payerne_stationen.csv
 !csv/renens/renens_stationen.csv
+!csv/riggisberg/riggisberg_stationen.csv
+!csv/toffen/toffen_stationen.csv
