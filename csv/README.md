@@ -2003,6 +2003,11 @@ The source file of Basel are published in their [Open Data Portal](https://data.
 The file from Basel is append to the corresponding CSV.
 
 You can use `basel.py` to download the latest version.
+
+The dates of a new year are often published on the [website](https://www.bs.ch/themen/umwelt-und-bauen/abfall-und-sauberkeit/abfallabfuhr#abfuhrplaene) (one PDF per zone) before they are part of the dataset.
+For years without any entry in the dataset, `basel.py` therefore reads the PDFs (`openerzpy/parse/parse_basel.py`, zone `G-UF` is called `GUF` in the dataset).
+As soon as the dataset contains the year, it is used again. Paper and cardboard are collected on the same days and are both listed as `paper`, as in the dataset.
+
 The stations are taken from the [Recyclingstationen dataset](https://data.bs.ch/explore/dataset/100027/), the stations of Riehen and Bettingen are part of their own regions.
 
 ### Riehen and Bettingen

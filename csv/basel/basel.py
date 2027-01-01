@@ -3,8 +3,12 @@
 import os
 import sys
 import logging
+import datetime
+from urllib.parse import urljoin
+from openerzpy import download as dl
 from openerzpy import csv_file
 from openerzpy import cache
+from openerzpy import parse_basel
 from openerzpy import parse_config
 import csv
 
@@ -59,13 +63,50 @@ def waste_type(in_type):
     return waste_type_map[in_type]
 
 
+# Die Stadtreinigung publiziert die Abfuhrpläne des neuen Jahres als PDF pro Zone auf der Webseite, bevor sie
+# im Open-Data-Datensatz stehen. Jahre, die im Datensatz noch ganz fehlen, werden deshalb aus den PDFs gelesen.
+PDF_PAGE_URL = 'https://www.bs.ch/themen/umwelt-und-bauen/abfall-und-sauberkeit/abfallabfuhr'
+ZONES = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'GUF', 'H']
+
+
+def missing_years(rows):
+    start_date, end_date = parse_config.date_range(config)
+    available = {row['col_date'][:4] for row in rows}
+    last_year = (end_date - datetime.timedelta(days=1)).year
+    return [year for year in range(start_date.year, last_year + 1) if str(year) not in available]
+
+
+def pdf_rows(year):
+    log.info(f"No open data for {year}, get the PDF calendars from {PDF_PAGE_URL}")
+    links = parse_basel.find_calendar_links(dl.download(PDF_PAGE_URL), year)
+    if not links and year > int(str(config['end_date'])[:4]):
+        # in refresh mode the end date is extended, the next calendar may not be published yet
+        log.info(f"Calendar {year} not available yet")
+        return []
+    if sorted(links) != ZONES:
+        raise ValueError(f"Expected PDF calendars {year} for the zones {ZONES}, found {sorted(links)}")
+    output_rows = []
+    for zone, link in sorted(links.items()):
+        url = urljoin(PDF_PAGE_URL, link)
+        log.info(f"Download PDF of zone {zone}: {url}")
+        for col_date, waste_type in parse_basel.parse_pdf(dl.download_content(url), zone, year):
+            output_rows.append({
+                'region': 'basel',
+                'area': zone,
+                'zip': '',
+                'col_date': col_date.isoformat(),
+                'waste_type': waste_type,
+                'description': '',
+            })
+    return output_rows
+
+
 # Abfuhrtermine
 def calendar_csv():
     calendar_url = "https://data.bs.ch/api/explore/v2.1/catalog/datasets/100096/exports/csv?lang=en&timezone=Europe%2FZurich&use_labels=true&delimiter=%2C"
     rows = csv_file.read_csv_from_url(calendar_url, encoding='utf-8-sig', quoting=csv.QUOTE_MINIMAL)
     output_rows = []
     for row in rows:
-        print(row)
         out = {
             'region': 'basel',
             'area': row['Zone'],
@@ -76,6 +117,9 @@ def calendar_csv():
         }
         if row['Termin']:
             output_rows.append(out)
+
+    for year in missing_years(output_rows):
+        output_rows.extend(pdf_rows(year))
 
     log.info("Start writing basel.csv")
     csv_path = os.path.join(__location__, 'basel.csv')

@@ -108,6 +108,7 @@ Falls `uv run` mit "missing `distutils`" scheitert (lokales venv auf Python 3.8)
      (`curl -sL -o /dev/null -w '%{http_code}'`). Datensatznamen ändern sich gelegentlich → auf
      data.stadt-zuerich.ch nach "entsorgungskalender" suchen.
    - Basel/St. Gallen: Datensatz enthält mehrere Jahre; prüfen, bis wann Daten vorhanden sind.
+     Fehlt ein Jahr im Basler Datensatz noch ganz, liest `basel.py` die PDF-Abfuhrpläne pro Zone von bs.ch.
      St. Gallen publiziert oft nur halbjährlich → `end_date` entsprechend setzen.
    - ICS-Gemeinden: Die Gemeinden publizieren oft neue Dokument-IDs (`_doc/…`, `_rtr/publikation_…`, `apid=…`).
      Website der Gemeinde (Abfallkalender/Entsorgung) im Browser öffnen und neue ICS-Links pro Zone holen.
