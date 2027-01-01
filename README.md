@@ -4,7 +4,7 @@
 
 The previous address https://openerz.metaodi.ch keeps working, existing calendar subscriptions do not need to be changed.
 
-**Anleitung für OpenERZ auf Deutsch: [https://metaodi.ch/openerz/](https://metaodi.ch/openerz/)**
+**Anleitung für OpenERZ auf Deutsch: [https://openerz.ch/](https://openerz.ch/)**
 
 Usage examples
 ==============

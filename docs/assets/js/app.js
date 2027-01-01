@@ -102,7 +102,7 @@
         });
     }
 
-    // e.g. «https://metaodi.ch/openerz/» from the URL of this script
+    // e.g. «https://openerz.ch/» from the URL of this script
     function siteRoot() {
         var script = document.currentScript;
         var src = script && script.src;
