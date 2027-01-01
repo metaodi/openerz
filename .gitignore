@@ -592,6 +592,8 @@ docs/**/*.quarto_ipynb
 !csv/rapperswil/rapperswil_stationen.csv
 !csv/wengi/wengi_stationen.csv
 !csv/iffwil/iffwil_stationen.csv
+!csv/deisswil/deisswil_stationen.csv
+!csv/wiggiswil/wiggiswil_stationen.csv
 !csv/kernenried/kernenried_stationen.csv
 !csv/zuzwil-be/zuzwil-be_stationen.csv
 !csv/kirchlindach/kirchlindach_stationen.csv
