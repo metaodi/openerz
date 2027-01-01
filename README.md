@@ -1,6 +1,8 @@
 [![Build Status](https://github.com/metaodi/openerz/workflows/Build%20OpenERZ/badge.svg)](https://github.com/metaodi/openerz/actions?query=workflow%3A%22Build+OpenERZ%22)
 
-**Access the public API here: [https://openerz.metaodi.ch](https://openerz.metaodi.ch)**
+**Access the public API here: [https://api.openerz.ch](https://api.openerz.ch)**
+
+The previous address https://openerz.metaodi.ch keeps working, existing calendar subscriptions do not need to be changed.
 
 **Anleitung für OpenERZ auf Deutsch: [https://metaodi.ch/openerz/](https://metaodi.ch/openerz/)**
 
@@ -10,25 +12,25 @@ Usage examples
 Get all **organic** waste collections in **Wollishofen** (zip code 8038) as **JSON** sorted by descending **date**:
 
 ```
-https://openerz.metaodi.ch/api/calendar.json?zip=8038&types=organic&sort=date:desc&offset=0&limit=0&lang=de
+https://api.openerz.ch/api/calendar.json?zip=8038&types=organic&sort=date:desc&offset=0&limit=0&lang=de
 ```
 
 Get all **cardboard** and **paper** collection date as **iCal** calendar (.ics) for **Thalwil** (zip code 8800) for **area B**:
 
 ```
-https://openerz.metaodi.ch/api/calendar.ics?zip=8800&area=b&types=cardboard&types=paper&sort=date&offset=0&limit=0&lang=de
+https://api.openerz.ch/api/calendar.ics?zip=8800&area=b&types=cardboard&types=paper&sort=date&offset=0&limit=0&lang=de
 ```
 
 Get a printable **PDF** calendar (A4 landscape, one symbol per waste type) for **Thalwil area A** for **2027**:
 
 ```
-https://openerz.metaodi.ch/api/calendar.pdf?region=thalwil&area=a&start=2027-01-01&end=2027-12-31&lang=de
+https://api.openerz.ch/api/calendar.pdf?region=thalwil&area=a&start=2027-01-01&end=2027-12-31&lang=de
 ```
 
 Get all waste collections for **bulky goods** and **incombustibles** in **Basel (area F)** as **JSON** sorted by ascending **date**:
 
 ```
-https://openerz.metaodi.ch/api/calendar.json?region=basel&area=f&types=bulky_goods&types=incombustibles&sort=date
+https://api.openerz.ch/api/calendar.json?region=basel&area=f&types=bulky_goods&types=incombustibles&sort=date
 ```
 
 Installation
@@ -100,7 +102,7 @@ Required secret: `FLY_API_TOKEN`.
 To compare two deployments route by route (status, content type, redirects and JSON/ICS bodies), use `compare_api.py`:
 
 ```bash
-uv run python compare_api.py https://openerz.metaodi.ch https://openerz.fly.dev --report report.md
+uv run python compare_api.py https://api.openerz.ch https://openerz.fly.dev --report report.md
 ```
 
 Add a new municipality
@@ -229,11 +231,11 @@ To create a new release follow these steps:
 1. Update the `CHANGELOG.md`
 1. Create a [new release/tag on GitHub](https://github.com/metaodi/openerz/releases)
 
-The new release on GitHub triggers a deployment of the application to fly.io (https://openerz.metaodi.ch).
+The new release on GitHub triggers a deployment of the application to fly.io (https://api.openerz.ch).
 
 Credits
 =======
 
 The logo was created by sagit milshtein from the Noun Project (CC-BY 3.0)
 
-<img src="https://openerz.metaodi.ch/static/logo.png" alt="OpenERZ-Logo" width="90"/>
+<img src="https://api.openerz.ch/static/logo.png" alt="OpenERZ-Logo" width="90"/>

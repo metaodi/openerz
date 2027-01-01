@@ -61,7 +61,7 @@ website:
       - text: "GitHub"
         href: https://github.com/metaodi/openerz
       - text: "API-Dokumentation"
-        href: https://openerz.metaodi.ch/documentation
+        href: https://api.openerz.ch/documentation
       - text: "RSS"
         href: news.xml
 

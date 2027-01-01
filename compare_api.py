@@ -16,7 +16,7 @@ Options:
                           [default: 2026-01-01:2026-12-31].
 
 Example:
-  compare_api.py https://openerz.metaodi.ch https://openerz.fly.dev --report report.md
+  compare_api.py https://api.openerz.ch https://openerz.fly.dev --report report.md
 """
 
 import json
