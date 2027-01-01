@@ -876,3 +876,4 @@ docs/**/*.quarto_ipynb
 !csv/ringgenberg/ringgenberg_stationen.csv
 !csv/wynigen/wynigen_stationen.csv
 !csv/zweisimmen/zweisimmen_stationen.csv
+!csv/lauterbrunnen/lauterbrunnen_stationen.csv
