@@ -9,7 +9,7 @@ dates from today on, older dates are kept from the cache (cache: calendar).
 
 Areas (`area`):
   - Gossau:           Kehricht on Tuesday, Papier und Karton "Gossau"
-  - Arnegg:           Kehricht on Tuesday (Gossau Nord inkl. Arnegg), Papier und Karton "Arnegg"
+  - Arnegg:           Kehricht on Tuesday (Gossau inkl. Arnegg), Papier und Karton "Arnegg"
   - Degenau:          Kehricht on Monday (Gewerbecontainer Degenau), Papier und Karton "Gossau"
   - Weiler und Höfe:  Kehricht on Tuesday, Papier und Karton only on the two dates "inkl. Weiler und Höfe"
 Organic waste, Metall and Häckseldienst are the same in the whole city.
@@ -69,7 +69,7 @@ PAPER_DESCRIPTION = 'Papier und Karton getrennt bündeln, Bereitstellung vor 7.0
 
 # feed: (apid, expected title of the events, waste types, description: text or dict per waste type)
 FEEDS = {
-    'waste_gossau': (269019599, 'Kehrichtsammlung Gossau Nord', ['waste', 'bulky_goods'], WASTE_DESCRIPTION),
+    'waste_gossau': (269019599, 'Kehrichtsammlung Gossau inkl. Arnegg', ['waste', 'bulky_goods'], WASTE_DESCRIPTION),
     'waste_degenau': (1847422605, 'Kehrichtsammlung Gewerbecontainer Degenau', ['waste', 'bulky_goods'], DEGENAU_DESCRIPTION),
     'paper_gossau': (6368758, 'Papier und Karton Gossau', ['paper', 'cardboard'], PAPER_DESCRIPTION),
     'paper_arnegg': (2920107, 'Papier und Karton Arnegg', ['paper', 'cardboard'], PAPER_DESCRIPTION),

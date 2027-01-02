@@ -513,10 +513,10 @@ municipalities = {
     'rochefort': {
         'zip': '2019',
         # Déchets de jardin (20) sind die «Tournées spéciales branches» (auf Anmeldung). Die Seite
-        # «... Champ-du-Moulin-2027» enthält dieselben Termine wie die ohne Jahr, eine genügt
+        # «... Champ-du-Moulin» ohne Jahr gibt es seit Januar 2027 nicht mehr
         'tours': [
             {'slug': 'Rochefort-Rochefort', 'area': 'Rochefort', 'type_map': {20: 'chipping_service'}},
-            {'slug': 'Rochefort-Brot-Dessous-Fretereules-Champ-du-Moulin',
+            {'slug': 'Rochefort-Brot-Dessous-Fretereules-Champ-du-Moulin-2027',
              'area': 'Brot-Dessous, Fretereules, Champ-du-Moulin', 'zip': '2149',
              'type_map': {20: 'chipping_service'}},
         ],
@@ -593,8 +593,9 @@ municipalities = {
     # Haushalte (diese bringen die Säcke in die Moloks) und bleibt ignoriert
     'courrendlin': {
         'zip': '2830',
-        # die zweite Seite «Validité : Janvier - Mars 2027» enthält dieselben Termine; Grüngut nur bis 31.3.
-        'tours': [{'slug': 'Courrendlin-Courrendlin-Rebeuvelier-Vellerat'}],
+        # «Validité : Janvier - Mars 2027» (die Seite ohne Gültigkeit gibt es seit Januar 2027 nicht mehr); Grüngut nur
+        # bis 31.3.
+        'tours': [{'slug': 'Courrendlin-Validite-Janvier-Mars-2027-Courrendlin-Rebeuvelier-Vellerat'}],
     },
     'courroux': {
         'zip': '2822',

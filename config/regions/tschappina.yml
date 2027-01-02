@@ -5,7 +5,7 @@ bfs: 3669
 area_label: Ortschaften
 places: ["Obertschappina", "Tschappina"]
 zip: 7428
-start_date: 2026-01-01
+start_date: 2027-01-01
 end_date: 2027-12-31
 status: done
 cache:

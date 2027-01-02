@@ -201,6 +201,9 @@ jobs:
           uv run "csv/$REGION/$REGION.py"
 
       - name: Collect calendar CSVs
+        # also after a failed download: a script with several regions (e.g. memodechets) writes those that worked,
+        # the regions without CSV are reported as failed
+        if: ${{ !cancelled() }}
         # some scripts write several regions (e.g. zimmerberg, real), collect all csv/<region>/<region>.csv,
         # for regions with a mapping of the areas also <region>_tours.csv and <region>_areas.csv (see compare_data.py);
         # for a skipped script only the names of its regions with the date of the last download (skipped/<region>.txt)
@@ -224,6 +227,7 @@ jobs:
           find out -type f
 
       - name: Upload CSVs
+        if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v7
         with:
           name: csv-${{ matrix.region }}

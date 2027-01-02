@@ -3,7 +3,7 @@ name: "Schmitten GR"
 canton: GR
 bfs: 3514
 zip: 7493
-start_date: 2026-01-01
+start_date: 2027-01-01
 end_date: 2027-12-31
 status: done
 cache:

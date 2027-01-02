@@ -5,7 +5,7 @@ bfs: 3542
 area_label: Ortschaften
 places: ["Alvaneu-Bad", "Alvaneu-Dorf", "Alvaschein", "Brienz", "Mon", "Solis", "Stierva", "Surava", "Tiefencastel", "Vazerol"]
 zip: 7450
-start_date: 2026-01-01
+start_date: 2027-01-01
 end_date: 2027-12-31
 status: done
 cache:
