@@ -5,7 +5,7 @@ bfs: 3701
 area_label: Ortschaften
 places: ["Andeer", "Clugin", "Pignia"]
 zip: 7440
-start_date: 2026-01-01
+start_date: 2027-01-01
 end_date: 2027-12-31
 status: done
 cache:

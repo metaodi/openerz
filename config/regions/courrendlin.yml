@@ -10,7 +10,7 @@ cache:
   calendar: cache/courrendlin.csv
 
 # Courrendlin (mit Rebeuvelier und Vellerat): Abfallkalender in der App MEMODéchets (Arc Jurassien Déchets),
-# https://www.memodechets.ch/MemoDechets/Courrendlin-Courrendlin-Rebeuvelier-Vellerat
+# https://www.memodechets.ch/MemoDechets/Courrendlin-Validite-Janvier-Mars-2027-Courrendlin-Rebeuvelier-Vellerat
 # Die Termine stammen aus der Tour der Seite, siehe csv/memodechets/memodechets.py. Eine Tour für die ganze Gemeinde.
 # Kehricht: donnerstags (Säcke in die Moloks); Papier und Karton: viermal im Jahr donnerstags; Grüngut: mittwochs
 # ACHTUNG: Grüngut ist nur bis 31. März publiziert (Kalender «Validité : Janvier - Mars 2027»).

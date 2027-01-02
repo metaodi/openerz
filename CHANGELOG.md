@@ -393,6 +393,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - New regions for the 70 municipalities of the Verband KVA Thurgau (cantons of Thurgau and Schaffhausen, e.g. `frauenfeld`, `kreuzlingen`, `weinfelden`, `arbon`, `amriswil`, `romanshorn`, `stein-am-rhein`) based on rules from the Entsorgungspläne 2027 (PDF), with areas where the waste or organic collection differs within the municipality
 
 ### Changed
+- AVM and ZAKU regions (Mittelbünden and Uri): dates from 2027 on, the dates of 2026 were removed
 - Website: numbers from 1000 are shown with the Swiss thousands separator (e.g. `1'013 Gemeinden`)
 - Region `kirchberg-be`: paper collection 2027 added from the calendar of Schwendimann AG
 - `research/gemeinden.csv` now lists all Swiss municipalities, 558 missing ones (mainly VD, AG, LU, FR and GE) are added with the status `offen`
@@ -422,6 +423,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - `basel` reads the dates of years that are missing in the open data from the PDF calendars on bs.ch, with the dates for 2027
 
 ### Fixed
+- Download script of `gossau-sg`: new title of the household waste calendar
+- Download script of the AVM regions: past years are no longer expected in the online calendar
+- MEMODéchets: new pages of `courrendlin` and `rochefort`
+- Workflow "Refresh data": if a script fails for some of its regions, the data of the other regions is still compared
 - `research_sources.py` knows the status `nicht-publiziert`
 - The map of the website showed 23 integrated municipalities (e.g. Altdorf UR) as without data, because the map files used different region names; regenerated with `research/build_karte.py`, a test now checks this
 - The map of the website shows the municipal boundaries of 2027 (e.g. Greppen merged into Weggis); Greppen is an area of the region `weggis` instead of an own region
