@@ -9,7 +9,7 @@ primary_region = 'fra'
 
 [env]
   SUBMIT_REPO = 'metaodi/openerz'
-  SUBMIT_ALLOWED_ORIGINS = 'https://metaodi.ch'
+  SUBMIT_ALLOWED_ORIGINS = 'https://openerz.ch,https://metaodi.ch'
   SUBMIT_LABELS = 'neue-gemeinde'
 
 [http_service]

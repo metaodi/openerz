@@ -394,6 +394,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### Changed
 - AVM and ZAKU regions (Mittelbünden and Uri): dates from 2027 on, the dates of 2026 were removed
+- The website moves from https://metaodi.ch/openerz/ to https://openerz.ch, the submit service accepts requests from both
+- The API is now available at https://api.openerz.ch, used by the website (new calendar subscriptions), the PDF calendar and the documentation. The previous address https://openerz.metaodi.ch keeps working, existing subscriptions do not need to be changed
+- The redirect to the API docs is now relative, so it works on every hostname without a detour via http
 - Website: numbers from 1000 are shown with the Swiss thousands separator (e.g. `1'013 Gemeinden`)
 - Region `kirchberg-be`: paper collection 2027 added from the calendar of Schwendimann AG
 - `research/gemeinden.csv` now lists all Swiss municipalities, 558 missing ones (mainly VD, AG, LU, FR and GE) are added with the status `offen`

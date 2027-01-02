@@ -1,7 +1,7 @@
 # Submit-Service
 
-Kleiner Dienst hinter der Seite [«Gemeinde hinzufügen/ändern»](https://metaodi.ch/openerz/mitmachen.html)
-(`docs/mitmachen.qmd`) und dem [Regel-Editor](https://metaodi.ch/openerz/editor.html) (`docs/editor.qmd`). Er läuft als eigene fly.io-App `openerz-submit`, getrennt vom read-only API.
+Kleiner Dienst hinter der Seite [«Gemeinde hinzufügen/ändern»](https://openerz.ch/mitmachen.html)
+(`docs/mitmachen.qmd`) und dem [Regel-Editor](https://openerz.ch/editor.html) (`docs/editor.qmd`). Er läuft als eigene fly.io-App `openerz-submit`, getrennt vom read-only API.
 
 | Endpoint | Zweck |
 |---|---|
@@ -56,7 +56,7 @@ Tests: `uv run python -m unittest discover -s test/python`
 | `SUBMIT_GITHUB_TOKEN` | – | statt der App ein Token (nur zum Testen) |
 | `SUBMIT_DRY_RUN` | – | `1`: nichts schreiben, nur loggen (automatisch ohne Zugangsdaten) |
 | `SUBMIT_REPO` | `metaodi/openerz` | |
-| `SUBMIT_ALLOWED_ORIGINS` | `https://metaodi.ch` + localhost | kommagetrennt |
+| `SUBMIT_ALLOWED_ORIGINS` | `https://openerz.ch`, `https://metaodi.ch` + localhost | kommagetrennt |
 | `SUBMIT_LABELS` | `neue-gemeinde` | Labels neuer Gemeinden (Issues und PRs), kommagetrennt |
 | `SUBMIT_FEEDBACK_LABELS` | `feedback` | Labels der Rückmeldungen (dazu ein Label pro Art: `frage`, `problem`, …) |
 | `SUBMIT_UPDATE_LABELS` | `data-update` | Labels von PRs, die eine Region ändern |
@@ -68,7 +68,7 @@ Tests: `uv run python -m unittest discover -s test/python`
 ## Einrichten (einmalig)
 
 1. **GitHub App** anlegen unter <https://github.com/settings/apps/new>:
-   - Name z.B. «OpenERZ Bot», Homepage `https://metaodi.ch/openerz/`;
+   - Name z.B. «OpenERZ Bot», Homepage `https://openerz.ch/`;
    - Webhook: *Active* ausschalten;
    - Repository permissions:
      - *Issues*: Read and write (Formular, Labels);

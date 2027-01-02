@@ -76,7 +76,7 @@ Erwartet werden Daten mindestens bis {limit.isoformat()} ({days} Tage in der Zuk
 
 - Config: [`config/regions/{region}.yml`]({repo_url}/blob/main/config/regions/{region}.yml), \
 Zeitraum {config.get('start_date')} bis {config.get('end_date')}, Status `{config.get('status')}`
-- API: https://openerz.metaodi.ch/api/calendar.json?region={region}&sort=date:desc
+- API: https://api.openerz.ch/api/calendar.json?region={region}&sort=date:desc
 
 Mögliche Ursachen: Die Gemeinde hat die neuen Daten noch nicht publiziert, die Quelle liefert nur ein
 rollendes Zeitfenster (z.B. entsorglos.swiss) oder die neuen Daten wurden noch nicht in `cache/` übernommen bzw. deployt.
@@ -89,7 +89,7 @@ _Dieses Issue wird vom Workflow "Check data coverage" erstellt und automatisch g
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--days", type=int, default=int(os.environ.get("COVERAGE_DAYS") or 14))
-    parser.add_argument("--api", default="https://openerz.metaodi.ch/api/calendar.json")
+    parser.add_argument("--api", default="https://api.openerz.ch/api/calendar.json")
     parser.add_argument("--issues", action="store_true", help="open/close GitHub issues")
     parser.add_argument("regions", nargs="*")
     args = parser.parse_args()
