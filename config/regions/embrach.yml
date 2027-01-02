@@ -4,9 +4,12 @@ canton: ZH
 bfs: 56
 area_label: Ost und West
 zip: 8424
-start_date: 2026-01-01
-end_date: 2026-12-31
+start_date: 2027-01-01
+end_date: 2027-12-31
 status: done
+
+# Quelle: Abfallkalender 2027, https://www.embrach.ch/_docn/7439320/Abfallkalender_2027.pdf
+# (Dienstleistung Entsorgung: https://www.embrach.ch/dienstleistungen/7338)
 
 collections:
   waste:
@@ -16,10 +19,7 @@ collections:
     - area: West
       schedule:
         - weekly every Friday
-        - 2026-04-02 # Ersatzdatum für Karfreitag
-        - 2026-04-30 # Ersatzdatum für 1. Mai, Freitag
-        - 2026-12-24 # Ersatzdatum für Weihnachten, Freitag
-        - 2026-12-31 # Ersatzdatum für Neujahr 2027, Freitag
+        - 2027-03-25 # Ersatzdatum für Karfreitag, Donnerstag
 
   bulky_goods:
     - area: Ost
@@ -28,86 +28,91 @@ collections:
     - area: West
       schedule:
         - weekly every Friday
-        - 2026-04-02 # Ersatzdatum für Karfreitag
-        - 2026-04-30 # Ersatzdatum für 1. Mai, Freitag
-        - 2026-12-24 # Ersatzdatum für Weihnachten, Freitag
-        - 2026-12-31 # Ersatzdatum für Neujahr 2027, Freitag
-  
+        - 2027-03-25 # Ersatzdatum für Karfreitag, Donnerstag
+
   organic:
     - area: Ost
       schedule:
-        - every other Wednesday in Jan and Feb starting jan 14th
-        - every Wednesday from feb 28th until end of November
-        - every other Wednesday in Dec
+        - 2027-01-13
+        - 2027-01-27
+        - 2027-02-10
+        - 2027-02-24
+        - weekly every Wednesday from March until end of November
+        - 2027-12-01
+        - 2027-12-15
+        - 2027-12-29
     - area: West
       schedule:
-        - every other Monday in Jan and Feb starting jan 12th
-        - every Monday from feb 26th until end of November
-        - every other Monday in Dec
-      holiday_replacement: next wednesday
+        - 2027-01-11
+        - 2027-01-25
+        - 2027-02-08
+        - 2027-02-22
+        - weekly every Monday from March until end of November
+        - 2027-12-13
+        - 2027-12-27
+      holiday_replacement: next wednesday # Ostermontag -> 31.3., Pfingstmontag -> 19.5.
 
   metal:
     - schedule:
-        - 2026-01-21
-        - 2026-02-18
-        - 2026-03-12
-        - 2026-04-09
-        - 2026-05-07
-        - 2026-06-11
-        - 2026-07-09
-        - 2026-08-13
-        - 2026-09-17
-        - 2026-10-15
-        - 2026-11-12
-        - 2026-12-10
+        - 2027-01-20
+        - 2027-02-17
+        - 2027-03-11
+        - 2027-04-08
+        - 2027-05-27
+        - 2027-06-24
+        - 2027-07-22
+        - 2027-08-19
+        - 2027-09-16
+        - 2027-10-14
+        - 2027-11-11
+        - 2027-12-08
 
   paper:
     - schedule:
         - every first Saturday of the month
-  
+        - 2027-01-09 # statt Berchtoldstag
+        - 2027-05-08 # statt Tag der Arbeit
+
   cardboard:
     - schedule:
-        - weekly every Thursday # gemäss Abfallkalender 2026: jeden Donnerstag, ausgenommen an Feiertagen
+        - weekly every Thursday # jeden Donnerstag, ausgenommen an Feiertagen
 
   incombustibles:
     - schedule:
-        - 2026-03-26
-        - 2026-06-25
-        - 2026-09-03
-        - 2026-11-26
+        - 2027-02-03
+        - 2027-06-10
+        - 2027-09-02
+        - 2027-11-25
 
   chipping_service:
     - schedule:
-        - 2026-03-23
-        - 2026-03-24
-        - 2026-10-20
-        - 2026-10-21
+        - 2027-03-22
+        - 2027-03-23
+        - 2027-10-18
+        - 2027-10-19
 
   special:
     - schedule:
-        - 2026-01-30
-      station: "Badi Talegg, Embrach"
-    - schedule:
-        - 2026-09-19
+        - 2027-01-28
+        - 2027-09-09
       station: "hinter dem Werkgebäude, Hardstrasse 3a, Embrach"
-    
     - schedule:
-        - 2026-02-13
-        - 2026-06-05
-        - 2026-09-18
-        - 2026-12-12
+        - 2027-01-16
+        - 2027-05-27
+        - 2027-09-16
+        - 2027-12-09
       station: "Einkaufszentrum Sonnenhof, Bülach"
     - schedule:
-        - 2026-05-15
+        - 2027-05-13
       station: "Werkhof, Mülistrasse 6, Lufingen"
     - schedule:
-        - 2026-06-12
+        - 2027-06-12
       station: "Entsorgungsstelle, Dorfstrasse 51, Freienstein"
     - schedule:
-        - 2026-12-09
+        - 2027-12-01
       station: "Werkgebäude, Obstgartenstrasse 3, Oberembrach"
     - schedule:
-        - 2026-10-21
+        - 2027-10-14
       station: "Werkhof, Tössstrasse, Rorbas"
 
 exclude:
