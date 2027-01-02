@@ -1,0 +1,26 @@
+---
+title: "Neue Adresse: openerz.ch"
+description: "OpenERZ hat eine eigene Domain. Abonnierte Kalender laufen unverändert weiter, du musst nichts ändern."
+date: 2027-01-02
+categories: [Webseite, API]
+---
+
+OpenERZ hat jetzt eine eigene Domain: Du findest die Webseite neu unter **[openerz.ch](https://openerz.ch/)**.
+
+**Hast du einen Kalender abonniert? Dann musst du nichts ändern.** Dein Abo läuft unverändert weiter und erhält auch künftig alle neuen Termine.
+
+## Was sich ändert
+
+- **Webseite:** Die bisherige Adresse metaodi.ch/openerz leitet automatisch auf openerz.ch weiter. Deine Lesezeichen und Links auf die Seite deiner Gemeinde funktionieren also weiterhin.
+- **Neue Abos:** Wenn du jetzt einen Kalender abonnierst, kommt er von `api.openerz.ch`.
+- **Deine Auswahl:** Hat sich die Startseite bisher deine Gemeinde gemerkt, musst du sie einmal [neu wählen](../index.qmd#termine).
+
+Bitte abonniere deinen Kalender nicht zusätzlich unter der neuen Adresse, sonst siehst du alle Termine doppelt. Möchtest du trotzdem wechseln, lösche zuerst das alte Abo.
+
+## Für Entwicklerinnen und Entwickler
+
+Das API ist neu unter `https://api.openerz.ch` erreichbar. Die bisherige Adresse `https://openerz.metaodi.ch` bleibt bestehen und liefert dieselben Daten. Für neue Projekte empfehlen wir die neue Adresse, mehr dazu in der [API-Dokumentation](../api.qmd).
+
+Funktioniert etwas nicht wie erwartet? [Melde dich bei uns](../feedback.qmd).
+
+[Jetzt Termine ansehen →](../index.qmd#termine)
