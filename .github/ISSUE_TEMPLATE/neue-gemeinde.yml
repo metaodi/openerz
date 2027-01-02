@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Danke für deinen Vorschlag! Ohne GitHub-Konto geht es auch über das Formular auf
-        [metaodi.ch/openerz/mitmachen](https://metaodi.ch/openerz/mitmachen.html).
+        [openerz.ch/mitmachen](https://openerz.ch/mitmachen.html).
   - type: input
     id: gemeinde
     attributes:

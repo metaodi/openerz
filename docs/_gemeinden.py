@@ -29,7 +29,7 @@ from openerzpy import summary  # noqa: E402
 
 DOCS = os.path.join(ROOT, "docs")
 OUT = os.path.join(DOCS, "gemeinde")
-SITE_URL = "https://metaodi.ch/openerz/"
+SITE_URL = "https://openerz.ch/"
 
 CANTONS = {
     "AG": "Aargau", "AI": "Appenzell Innerrhoden", "AR": "Appenzell Ausserrhoden", "BE": "Bern",

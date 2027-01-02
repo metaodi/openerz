@@ -184,8 +184,9 @@ class MiscTest(SubmitTestCase):
         self.assertIn("stgallen", by_region)
 
     def test_cors(self):
-        r = self.client.get("/config", headers={"Origin": "https://metaodi.ch"})
-        self.assertEqual(r.headers["Access-Control-Allow-Origin"], "https://metaodi.ch")
+        for origin in ("https://openerz.ch", "https://metaodi.ch"):
+            r = self.client.get("/config", headers={"Origin": origin})
+            self.assertEqual(r.headers["Access-Control-Allow-Origin"], origin)
         r = self.client.get("/config", headers={"Origin": "https://evil.example"})
         self.assertNotIn("Access-Control-Allow-Origin", r.headers)
 

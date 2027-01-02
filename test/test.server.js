@@ -69,5 +69,17 @@ describe('make sure the server is running (test.server)', function() {
             response.statusCode.should.equal(302);
             response.headers.location.should.match(/.*\/documentation$/);
         });
+
+        ['api.openerz.ch', 'openerz.metaodi.ch'].forEach(function(host) {
+            it('should stay on the same host and protocol for ' + host, async function() {
+                var response = await server.inject({
+                    method: 'GET',
+                    url: '/',
+                    headers: { host: host }
+                });
+                response.statusCode.should.equal(302);
+                response.headers.location.should.equal('/documentation');
+            });
+        });
     });
 });

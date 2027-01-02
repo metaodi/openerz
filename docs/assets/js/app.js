@@ -2,7 +2,7 @@
  * OpenERZ – Erklär- und Kalender-Webapp
  *
  * Plain JavaScript, no build step. Loads the data from the OpenERZ API
- * (https://openerz.metaodi.ch) and lets the user filter by region, area and
+ * (https://api.openerz.ch) and lets the user filter by region, area and
  * waste type. The selection is stored in the URL so it can be shared and is
  * used to build the calendar subscription links.
  *
@@ -13,7 +13,7 @@
 (function () {
     'use strict';
 
-    var DEFAULT_API = 'https://openerz.metaodi.ch';
+    var DEFAULT_API = 'https://api.openerz.ch';
     var LIST_PAGE = 20;
     var PDF_MAX_AREAS = 2;  // columns of the PDF, see MAX_AREAS and areaGroups in lib/pdf.js
     // words that stay in lower case in area names (the areas come in lower case from the rule configs)
@@ -102,7 +102,7 @@
         });
     }
 
-    // e.g. «https://metaodi.ch/openerz/» from the URL of this script
+    // e.g. «https://openerz.ch/» from the URL of this script
     function siteRoot() {
         var script = document.currentScript;
         var src = script && script.src;

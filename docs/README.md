@@ -1,6 +1,6 @@
 # OpenERZ Website
 
-Quelle der Webseite <https://metaodi.ch/openerz/>, gebaut mit [Quarto](https://quarto.org).
+Quelle der Webseite <https://openerz.ch/>, gebaut mit [Quarto](https://quarto.org).
 Diese Datei wird nicht mitgerendert.
 
 ## Struktur
@@ -21,7 +21,7 @@ Diese Datei wird nicht mitgerendert.
 
 ## Gemeindeseiten
 
-Jede Region hat eine eigene Seite `gemeinde/<region>/` (z.B. <https://metaodi.ch/openerz/gemeinde/kloten/>),
+Jede Region hat eine eigene Seite `gemeinde/<region>/` (z.B. <https://openerz.ch/gemeinde/kloten/>),
 gedacht als Link von der Website der Gemeinde. Sie zeigt nur diese Gemeinde: die Termin-App ohne Gemeindesuche
 (`#app-config` mit `data-region`, die Auswahl wird nicht für die Startseite gespeichert), den nächsten Termin pro
 Abfallart, die Regeln in Worten, die Sammelstellen, die Quelle (`quelle_url` aus `research/gemeinden.csv`) und

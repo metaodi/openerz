@@ -322,7 +322,7 @@ def create_app(github=None, root=ROOT, verify_captcha=None):
 
     gh = github or make_github()
     allowed_origins = env_list(
-        "SUBMIT_ALLOWED_ORIGINS", "https://metaodi.ch,http://localhost:4200,http://127.0.0.1:4200"
+        "SUBMIT_ALLOWED_ORIGINS", "https://openerz.ch,https://metaodi.ch,http://localhost:4200,http://127.0.0.1:4200"
     )
     labels = env_list("SUBMIT_LABELS", "neue-gemeinde")
     feedback_labels = env_list("SUBMIT_FEEDBACK_LABELS", "feedback")
