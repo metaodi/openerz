@@ -1,7 +1,4 @@
 "region","zip","area","station","waste_type","col_date","description"
-"montreux","1820","Ouest","","cardboard","2027-01-02",""
-"montreux","1820","Ouest","","paper","2027-01-02",""
-"montreux","1820","Ouest","","waste","2027-01-02",""
 "montreux","1820","Est","","organic","2027-01-04",""
 "montreux","1820","Est","","waste","2027-01-04",""
 "montreux","1820","Ouest","","organic","2027-01-05",""
